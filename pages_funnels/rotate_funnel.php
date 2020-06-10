@@ -1,0 +1,45 @@
+<?php
+# NUMER FOR SPLIT TESTING
+$num = rand(1, 100);
+
+if(!isset($_SESSION['funnelFlow'])){
+	$_SESSION['Place'] == 0;
+	
+	# Default
+    $funnelFlow = array('path','path','thankyou');
+
+    ########################
+	# Add more funnel flows
+	
+	# Funnel 9999 + Description
+	if($FunnelId == 9999){
+		$funnelFlow = array('path','path','thankyou');
+	}
+		
+	# End funnel flows
+	########################
+	
+	$_SESSION['funnelFlow'] = $funnelFlow;
+}
+
+
+
+####################################
+### LEAVE EVERYTHING BELOW HERE ALONE
+
+# store session as variable so it less to type; 
+$funnelFlow = $_SESSION['funnelFlow'];
+
+# add one to store next step
+$_SESSION['Place'] = $_SESSION['Place'] + 1;
+
+# set a max amount of steps
+if($_SESSION['Place'] > count($funnelFlow) ){ $_SESSION['Place'] = 1; }
+ 
+
+if($funnelFlow[$_SESSION['Place'] - 1 ] != ''){
+	redirect("/news/$FunnelId/".$funnelFlow[$_SESSION['Place'] - 1 ] ."?".$getVariables);
+} else {
+	redirect("/news/$FunnelId/thankyou?".$getVariables);
+}
+?>

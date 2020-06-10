@@ -1,0 +1,730 @@
+<?php
+/*
+	10-21-14 - change js to use local processor for IE8 issues
+	9-22-14 - add tracking vars [Var1, Var2, Var3]
+	8-20-14 - added function for getting all purchases
+	6-22-14 - stripe double button click check. 
+	1-19-16 - added Var1 thru Var3. 
+	3-10-16 - added Last Page. 
+	5-23-16 - added 3 step for thisPage on buy button function
+*/
+
+function ButtonUpsale($NextUrl, $ProductName, $Sku, $Price, $Shipping=1, $Qty=1, $Subscription=0, $Monthly=0){
+	$FunnelId = $_SESSION['FunnelId'];
+	
+	$PageData = explode('?', $_SERVER['REQUEST_URI']);
+	$Page = $PageData[0];
+	
+	echo '
+		<!-- check out code -->
+		<!-- check out code must be in each file one time and only one time -->
+		<!-- add onclick="processUpsale();" to an image, or href  -->
+		<form name="upsale" id="upsale">
+		<input type="hidden" name="file" id="file" value="order_process_upsale.php" />
+		<input type="hidden" name="domain" id="domain" value="'.$_SERVER['SERVER_NAME'].'" />
+		<input type="hidden" name="pageUrl" id="pageUrl" value="'.$Page.'" /> 
+		<input type="hidden" name="orderId" id="orderId" value="'.$_SESSION['OrderId'].'" />
+		<input type="hidden" name="contactId" id="contactId" value="'.$_SESSION['ContactId'].'" />
+		
+		<input type="hidden" name="productName" id="productName" value="'.$ProductName.'" />
+		<input type="hidden" name="sku" id="sku" value="'.$Sku.'" />
+		<input type="hidden" name="price" id="price" value="'.$Price.'" /> 
+		<input type="hidden" name="qty" id="qty" value="'.$Qty.'" />
+		<input type="hidden" name="shipping" id="shipping" value="'.$Shipping.'" />  		
+		
+		<input type="hidden" name="subscription" id="subscription" value="'.$Subscription.'" />
+		<input type="hidden" name="monthly" id="monthly" value="'.$Monthly.'" />  
+		
+		<input type="hidden" name="nextUrl" id="nextUrl" value="'.$NextUrl.'" />
+		<input type="hidden" name="funnelId" id="funnelId" value="'.$FunnelId.'" />  
+		</form>
+		<!-- Close checkout code --> 
+	';
+}
+
+#########################
+# ph-monitor.com for internal tracking
+function PHtrackVisits($Ip, $BrowserAgent, $Domain, $Page, $Vars=''){
+	$url = 'http://ph-monitor.com/ipns/visit_track.php';
+	$fields = array(
+				'Ip' => urlencode($Ip),
+				'BrowserAgent' => urlencode($BrowserAgent),
+				'Domain' => urlencode($Domain),
+				'Page' => urlencode($Page),
+				'Vars' => urlencode($Vars)
+		);
+
+	//url-ify the data for the POST
+	foreach($fields as $key=>$value) { $fields_string .= $key.'='.$value.'&'; }
+	rtrim($fields_string, '&');
+
+	//open connection
+	$ch = curl_init();
+
+	//set the url, number of POST vars, POST data
+	curl_setopt($ch, CURLOPT_URL, $url);
+	curl_setopt($ch, CURLOPT_HEADER, 0); // no headers in the output
+	curl_setopt($ch, CURLOPT_RETURNTRANSFER, 0); // output to variable
+	curl_setopt($ch, CURLOPT_POST, count($fields));
+	curl_setopt($ch, CURLOPT_POSTFIELDS, $fields_string);
+
+	//execute post
+	$result = curl_exec($ch);
+	//close connection
+	curl_close($ch);
+}
+
+function getUserIP()
+{
+    // Get real visitor IP behind CloudFlare network
+    if (isset($_SERVER["HTTP_CF_CONNECTING_IP"])) {
+        $_SERVER['REMOTE_ADDR'] = $_SERVER["HTTP_CF_CONNECTING_IP"];
+        $_SERVER['HTTP_CLIENT_IP'] = $_SERVER["HTTP_CF_CONNECTING_IP"];
+    }
+    $client = @$_SERVER['HTTP_CLIENT_IP'];
+    $forward = @$_SERVER['HTTP_X_FORWARDED_FOR'];
+    $remote = $_SERVER['REMOTE_ADDR'];
+
+    if (filter_var($client, FILTER_VALIDATE_IP)) {
+        $ip = $client;
+    } elseif (filter_var($forward, FILTER_VALIDATE_IP)) {
+        $ip = $forward;
+    } else {
+        $ip = $remote;
+    }
+
+    return $ip;
+}
+
+# need to look for mobile 
+function detect_mobile(){
+    if(preg_match('/(alcatel|amoi|android|avantgo|blackberry|benq|cell|cricket|docomo|elaine|htc|iemobile|iphone|ipad|ipaq|ipod|j2me|java|midp|mini|mmp|mobi|motorola|nec-|nokia|palm|panasonic|philips|phone|sagem|sharp|sie-|smartphone|sony|symbian|t-mobile|telus|up\.browser|up\.link|vodafone|wap|webos|wireless|xda|xoom|zte)/i', $_SERVER['HTTP_USER_AGENT']))
+        return true;
+    else
+        return false;
+}
+
+
+# Page Rotations
+function redirect($url) { 
+     if (!headers_sent()) {     
+          header('Location: '.$url); 
+		  exit; 
+     } else {                     
+          //If headers are sent... do javascript redirect... 
+          //if javascript disabled, do html redirect. 
+          echo '<script>'; 
+          echo 'window.location ="'.$url.'";'; 
+          echo '</script>'; 
+          echo '<noscript>'; 
+          echo '<meta http-equiv="refresh" content="0;url='.$url.'" />'; 
+          echo '</noscript>'; 
+		  exit; 
+     } 
+} 
+
+############################
+###		CONTACTS		###
+############################
+
+
+/* Create/Add new contact
+* 
+* Email is required
+* Password is only added for new contacts
+* it is not updated... 
+* $reponse = contactAdd($Email);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+* $ContactId = $reponse['value'];
+*/
+function contactAdd($Email, $FirstName='', $LastName='', $Phone='', $Password = 'changeme', $frustration=''){
+	
+	$url = 'http://' . CRM . '/IPN2/contact_add.php';
+	$fields = array(
+			'Email' => urlencode($Email),
+			'FirstName' => urlencode($FirstName),
+			'LastName' => urlencode($LastName),
+			'Phone' => urlencode($Phone),
+			'frustration' => urlencode($frustration),
+			'Password' => urlencode($Password)
+		);
+	return sendCurl($url, $fields);
+}
+
+/* Define or Update Address
+* 
+* Must define Type as Shipping or Billing
+* 
+* $reponse = addressUpdate($ContactId, $Type, $Street1, $Street2, $City, $State, $Zip, $Country);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function addressUpdate($ContactId, $Type, $Street1, $Street2, $City, $State, $Zip, $Country){
+	$url = 'http://' . CRM . '/IPN2/address_update.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId),
+			'Type' => urlencode($Type),
+			'Street1' => urlencode($Street1),
+			'Street2' => urlencode($Street2),
+			'City' => urlencode($City),
+			'State' => urlencode($State),
+			'Zip' => urlencode($Zip),
+			'Country' => urlencode($Country)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+/* Update Contact
+* 
+* ContactId is required
+* This will overwrite all feild, do not send in a blank 
+* name unless you want a blank name
+*  
+* $reponse = contactUpdate($ContactId, $Email, $FirstName, $LastName, $Phone, $Password);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function contactUpdate($ContactId, $Email, $FirstName, $LastName, $Phone, $Password){
+	$url = 'http://' . CRM . '/IPN2/contact_update.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId),
+			'Email' => urlencode($Email),
+			'FirstName' => urlencode($FirstName),
+			'LastName' => urlencode($LastName),
+			'Phone' => urlencode($Phone),
+			'Password' => urlencode($Password)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+/* Get all contact data
+* 
+* Email Or ContactId is required
+* When using Email set ContactId = 'NA'
+* 
+* $reponse = getProfile('NA', 'contactemail@gmail.com');
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+* $profile = $reponse['value'];
+*/
+function getProfile($ContactId, $Email=''){
+	$url = 'http://' . CRM . '/IPN2/contact_get.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId),
+			'Email' => urlencode($Email)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+/* Get all of a contacts Purchases
+* Will return an array off all tag ids 
+*
+* $reponse = contactGetpurchases(1);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+* if($success){
+* 		print_r( $reponse['value'] );
+* }
+*/
+function contactGetPurchases($ContactId){
+	$url = 'http://' . CRM . '/IPN2/contact_get_purchases.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId)
+	);
+	return sendCurl($url, $fields);
+}
+
+//Generate alphanumeric password between 8-12 characters
+function contactGeneratePassword() {
+    $passwordCharacters = '2345678923456789abcdefghijkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ';
+    $contactPassword = '';
+    $passwordLength = rand(8, 12);
+    $max = strlen($passwordCharacters) - 1;
+    for ($i = 0; $i < $passwordLength; ++$i) {
+        $contactPassword .= $passwordCharacters[mt_rand(0, $max)];
+    }
+    return $contactPassword;
+}
+
+############################
+###			ORDERS		 ###
+############################
+
+/* Get everything in an order
+* . 
+* $response = orderGet($OrderId);
+* $response = json_decode($reponse, true);
+* $success = $response['success'];
+*/
+function orderGet($OrderId, $ContactId){
+	
+	$url = 'http://' . CRM . '/IPN2/order.php';
+	$fields = array(
+			'Action' => 'Details',
+			'OrderId' => urlencode($OrderId),
+			'ContactId' => urlencode($ContactId)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+/* Create/Add new order
+* . 
+* $reponse = orderAdd($ContactId);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+* $OrderId = $reponse['value'];
+*/
+function orderAdd($ContactId, $BrandId, $Domain, $Gateway, $Ip, $funnelId='NA', $cid='NA', $tid='NA', $Var1='NA' , $Var2='NA' , $Var3='NA'  ){
+	
+	$url = 'http://' . CRM . '/IPN2/order_add.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId),
+			'BrandId' => urlencode($BrandId),
+			'Domain' => urlencode($Domain),
+			'Gateway' => urlencode($Gateway),
+			'Ip' => urlencode($Ip),
+			'funnelId' => urlencode($funnelId),
+			'cid' => urlencode($cid),
+			'tid' => urlencode($tid),
+			'Var1' => urlencode($Var1),
+			'Var2' => urlencode($Var2),
+			'Var3' => urlencode($Var3)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+/* Add Item to order
+* . 
+* $reponse = orderItemAdd($OrderId, $Sku, $ItemTitle, $Domain, $PageUrl, $Amount);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function orderItemAdd($OrderId, $Sku, $ItemTitle, $Domain, $PageUrl, $Amount){
+	$url = 'http://' . CRM . '/IPN2/order_item_add.php';
+	$fields = array(
+			'OrderId' => urlencode($OrderId),
+			'Sku' => urlencode($Sku),
+			'ItemTitle' => urlencode($ItemTitle),
+			'Domain' => urlencode($Domain),
+			'PageUrl' => urlencode($PageUrl),
+			'Amount' => urlencode($Amount)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+/* Charge Order
+* 
+* Charge a new credit card, there is a different function for charging card on file
+* 
+* $reponse = orderCharge($OrderId, $Amount, $cardNumber, $expMonth, $expYear, $cvCode);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function orderCharge($OrderId, $Amount, $cardNumber, $expMonth, $expYear, $cvCode ){
+	$url = 'http://' . CRM . '/IPN2/order_charge.php';
+	$fields = array(
+			'OrderId' => urlencode($OrderId),
+			'Amount' => urlencode($Amount),
+			'cardNumber' => urlencode($cardNumber),
+			'expMonth' => urlencode($expMonth),
+			'expYear' => urlencode($expYear),
+			'cvCode' => urlencode($cvCode),
+		);
+	return sendCurl($url, $fields);
+}
+
+
+/* Charge Order to Card On File
+* 
+* This will charge the credit card on file.
+* The OrderId tells us what Gateway to use. 
+* 
+* $reponse = orderChargeVault($OrderId, $ContactId, $Amount);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function orderChargeVault($OrderId, $ContactId, $Amount){
+	$url = 'http://' . CRM . '/IPN2/order_charge_vault.php';
+	$fields = array(
+			'OrderId' => urlencode($OrderId),
+			'ContactId' => urlencode($ContactId),
+			'Amount' => urlencode($Amount)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+/* Add Subscription. 
+* 
+* This will add them to a subscription plan. They will not be charged till first cycle
+* to charge immediatly make an order at the same time
+* Shipping will be set to zero if the product is digital
+* 
+* $reponse = subscriptionAdd($ContactId, $SubId, $Price, $Gateway );
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function subscriptionAdd($ContactId, $SubPlanId, $Price, $Gateway, $Tax=0, $Shipping=0, $funnelId='NA', $cid='NA', $tid='NA' ){
+	$url = 'http://' . CRM . '/IPN2/subscription_add.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId),
+			'SubPlanId' => urlencode($SubPlanId),
+			'Price' => urlencode($Price),
+			'Gateway' => urlencode($Gateway),
+			'Tax' => urlencode($Tax),
+			'Shipping' => urlencode($Shipping),
+			'funnelId' => urlencode($funnelId),
+			'cid' => urlencode($cid),
+			'tid' => urlencode($tid)
+		);
+	return sendCurl($url, $fields);
+}
+
+/* Get real shipping cost
+* 
+* $reponse = shippingCostGet('United States', 'Paleoburn-fbs2');
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+* $cost = $reponse['message']; 
+*/
+function shippingCostGet($Country, $Sku, $Qty=1){
+	$url = 'http://' . CRM . '/IPN2/shipping_cost_get.php';
+	$fields = array(
+			'Country' => urlencode($Country),
+			'Sku' => urlencode($Sku),
+			'Qty' => urlencode($Qty)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+
+
+
+############################
+###			TAGS		###
+############################
+
+
+/* Add a Tag/Group to the contact
+* 
+* $reponse = addTag(1, 303);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function addTag($ContactId, $TagId){
+	$url = 'http://' . CRM . '/IPN2/tag_add.php';
+	$fields = array(
+			'TagId' => urlencode($TagId),
+			'ContactId' => urlencode($ContactId)
+	);
+	return sendCurl($url, $fields);
+}
+
+/* Get all Tags/Groups assigned to a contact
+* Will return an array off all tag ids 
+*
+* $reponse = getTags(1);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+* if($success){
+* 		print_r( $reponse['message'] );
+* }
+*/
+function getTags($ContactId){
+	$url = 'http://' . CRM . '/IPN2/tag_get.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId)
+	);
+	return sendCurl($url, $fields);
+}
+
+
+/* Remove a Tag/Group to the contact
+* 
+* $reponse = removeTag(1, 303);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function removeTag($ContactId, $TagId){
+	$url = 'http://' . CRM . '/IPN2/tag_remove.php';
+	$fields = array(
+			'TagId' => urlencode($TagId),
+			'ContactId' => urlencode($ContactId)
+	);
+	return sendCurl($url, $fields);
+}
+
+
+
+/* Get all Skus in the system
+* Will return an array off all skus 
+*
+* $reponse = getSkus();
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+* if($success){
+* 		print_r( $reponse['message'] );
+* }
+*/
+function getSkus(){
+	$url = 'http://' . CRM . '/IPN2/sku_get.php';
+	$fields = array(
+			'null' => 1
+	);
+	return sendCurl($url, $fields);
+}
+
+
+
+############################
+###					EMAILS						###
+############################
+
+/* Send email direct, no sequence
+* 
+* $reponse = emailDirect(1, 5);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function emailDirect($ContactId, $MsgId){
+	
+	$url = 'http://' . CRM . '/IPN2/email_direct.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId),
+			'MsgId' => urlencode($MsgId)
+	);
+	return sendCurl($url, $fields);	
+}
+
+
+/* Add Contact to Sequence
+* 
+* $reponse = sequenceAdd(1, 5);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function sequenceAdd($ContactId, $SeqId){
+	$url = 'http://' . CRM . '/IPN2/sequence_add.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId),
+			'SeqId' => urlencode($SeqId)
+	);
+	return sendCurl($url, $fields);	
+}
+
+
+/* Remove Contact from Sequence
+* 
+* $reponse = sequenceRemove(1, 5);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+*/
+function sequenceRemove($ContactId, $SeqId){
+	$url = 'http://' . CRM . '/IPN2/sequence_remove.php';
+	$fields = array(
+			'ContactId' => urlencode($ContactId),
+			'SeqId' => urlencode($SeqId)
+	);
+	return sendCurl($url, $fields);	
+}
+
+
+
+############################
+###				PRODUCTS					###
+############################
+
+/* Get product Details
+* 
+* Sku is required
+* 
+* $reponse = getProduct($Sku);
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+* $profile = $reponse['value'];
+*/
+function getProduct($Sku){
+	$url = 'http://' . CRM . '/IPN2/product_get.php';
+	$fields = array(
+			'Sku' => urlencode($Sku)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+function  digitalVersion($Sku){
+	$reponse = getProduct($Sku);
+	$reponse = json_decode($reponse, true);
+	$product = $reponse['value'];
+	
+	if($product['DigitalVersion'] != ''){
+		return $product['DigitalVersion'];
+	} else {
+		return 'NA';
+	}
+}
+
+
+/* Get date of purchase
+* 
+* Sku and contact id are required
+* 
+* $reponse = purchaseDate($ContactId, $Sku)
+* $reponse = json_decode($reponse, true);
+* $success = $reponse['success'];
+* $purchaseDate = $reponse['message'];
+*/
+function purchaseDate($ContactId, $Sku){
+	$url = 'http://' . CRM . '/IPN2/purchases_verify.php';
+	$fields = array(
+			'Sku' => urlencode($Sku),
+			'ContactId' => urlencode($ContactId)
+		);
+	return sendCurl($url, $fields);
+}
+
+
+
+###############################
+###		Page Visits			###
+###############################
+
+function trackVisit($Page, $Domain, $FunnelId='NA'){
+	
+	$today = date('Y-m-d');
+	
+	$url = 'http://' . CRM . '/ipns/track_page_views.php';
+	$fields = array(
+				'page' => urlencode($Page),
+				'domain' => urlencode($Domain),
+				'groupId' => urlencode($FunnelId)
+		);
+	return sendCurl($url, $fields);	
+}
+
+function trackAllVisit($Page, $BrowserAgent, $Ip, $Domain, $QueryString){
+	
+	
+	$url = 'http://' . CRM . '/IPN2/visits_all.php';
+	$fields = array(
+				'Page' => urlencode($Page),
+				'BrowserAgent' => urlencode($BrowserAgent),
+				'Ip' => urlencode($Ip),
+				'Domain' => urlencode($Domain),
+				'QueryString' => urlencode($QueryString)
+		);
+	return sendCurl($url, $fields);	
+}
+
+
+
+############################
+###					IP Lookup					###
+############################
+function IpToNumber ($Ip){
+    if ($Ip == "") {
+        return 0;
+    } else {
+        $ips = split ("\.", "$Ip");
+        return ($ips[3] + $ips[2] * 256 + $ips[1] * 256 * 256 + $ips[0] * 256 * 256 * 256);
+    }
+}
+
+
+/* Get country based on ip
+* 
+* $reponse = international($Ip);
+* $reponse = true or false
+*/
+function international($Ip){
+	
+	$IpNum = IpToNumber ($Ip);
+	
+	$url = 'http://' . CRM . '/IPN2/ip_lookup.php';
+	$fields = array(
+				'IpNum' => urlencode($IpNum)
+		);
+	
+	$reponse = sendCurl($url, $fields);	
+	$reponse = json_decode($reponse, true);
+	$success = $reponse['success'];
+	
+	 if($success){
+		 if($reponse['message'] != 'US'){
+ 			return true;
+		 } else {
+		 	return false;
+		 }
+ 	} else {
+		return false;
+	}
+
+}
+
+############################
+###		MAROPOST		 ###
+############################
+
+function maropostAdd($ContactId, $ListId){
+	$url = 'http://' . CRM . '/IPN2/maropost_add.php';
+	$fields = array(
+			'ListId' => urlencode($ListId),
+			'ContactId' => urlencode($ContactId)
+	);
+	return sendCurl($url, $fields);
+}
+
+function maropostAddRemoveTag($Email, $Tag, $Type='add'){
+    $url = 'http://' . CRM . '/IPN2/maropost_add_remove_tag.php';
+    $fields = array(
+        'email' => urlencode($Email),
+        'tag' => urlencode($Tag),
+        'type' => urlencode($Type)
+    );
+    return sendCurl($url, $fields);
+}
+
+############################
+###	 Global function for all POST curl
+function sendCurl($url, $fields){
+	
+	//url-ify the data for the POST
+	foreach($fields as $key=>$value) { $fields_string .= $key.'='.$value.'&'; }
+	rtrim($fields_string, '&');
+
+	//open connection
+	$ch = curl_init();
+
+	//set the url, number of POST vars, POST data
+	curl_setopt($ch, CURLOPT_URL, $url);
+	curl_setopt($ch, CURLOPT_HEADER, 0); // no headers in the output
+	curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1); // output to variable
+	curl_setopt($ch, CURLOPT_POST, count($fields));
+	curl_setopt($ch, CURLOPT_POSTFIELDS, $fields_string);
+	curl_setopt($ch, CURLOPT_USERAGENT, 'Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.0.3705; .NET CLR 1.1.4322');
+	
+	$raw = curl_exec($ch);
+	$error = curl_error($ch);
+	$info = curl_getinfo($ch);
+	curl_close($ch);
+	
+	return $raw;
+}
+
+
+function GetGateway($theSite){
+  $url = 'http://' . CRM . '/IPN2/getgateway.php';
+  $fields = array(
+    'sitename' => urlencode($theSite)
+  );
+  return json_decode(sendCurl($url, $fields));
+}
+

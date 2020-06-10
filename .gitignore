@@ -1,0 +1,7 @@
+error_log
+images/Thumbs.db
+.buildpath
+.project
+.settings/
+.idea
+

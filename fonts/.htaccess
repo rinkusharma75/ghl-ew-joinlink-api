@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteBase /
+RewriteCond $1 !^(index\.php|images|assets|assets/js|assets/images|robots\.txt|.css|js|admin)
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ /00_funnels/index.php?fid=$1 [QSA]
+RewriteRule ^([a-zA-Z0-9_-]+)/([a-zA-Z0-9_-]+)/?$ /00_funnels/index.php?fid=$1&page=$2 [QSA]
+
+

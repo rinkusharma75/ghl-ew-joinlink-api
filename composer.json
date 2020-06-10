@@ -1,0 +1,23 @@
+{
+    "name": "primallabs/comptest",
+    "description": "Just a test file for private repos on composer",
+    "type": "Package",
+    "license": "Private",
+    "authors": [
+        {
+            "name": "EJ Rojas",
+            "email": "ejrojas78@gmail.com"
+        }
+    ],
+    "require": {
+        "primallabs/globalpack": "dev-master"
+
+    },
+
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "git@github.com:PrimalHealthLP/globalpack.git"
+        }
+    ]
+}
