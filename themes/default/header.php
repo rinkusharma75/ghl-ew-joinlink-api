@@ -4,17 +4,17 @@
 
 <div class="modal fade" id="myModal" tabindex="-1" role="dialog"></div>
 
-<div class="helpfull shadow rounded" >
+<div class="helpfull shadow rounded" style="display: none">
     <span class="helpfullContent"></span>
     <span class="helpfullClose" ><img src="<?=CDN10X?>/images/btn-close.png" alt="close popup" onclick="hideDiv('.helpfull')" /></span>
 </div>
 
-<div class="noticeFix ">
-    <div class="alert alert-warning notice shadow">
+<div class="noticeFix">
+    <div class="alert alert-warning notice shadow" style="display: none">
         <!--ajax--><img src="<?=CDN10X?>/images/ajax-loader-3.gif" alt="loading" />
         <small> <b>Please wait, validating...</b></small>
     </div>
-    <div class="alert alert-danger error shadow cursor" onClick="hideDiv('.error')"></div>
+    <div class="alert alert-danger error shadow cursor" onClick="hideDiv('.error')" style="display: none"></div>
     <div class="data" style="display:none"></div>
 </div>
 

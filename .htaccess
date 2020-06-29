@@ -1,7 +1,7 @@
 RewriteEngine on
 
-RewriteCond %{HTTP_HOST} ^www\.thebloodsugarblueprint\.com [NC]
-RewriteRule (.*) http://thebloodsugarblueprint.com/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\.liferenu\.com [NC]
+RewriteRule (.*) http://liferenu.com/$1 [R=301,L]
 
 RewriteCond %{REQUEST_FILENAME} !-d 
 RewriteCond %{REQUEST_FILENAME}\.php -f 

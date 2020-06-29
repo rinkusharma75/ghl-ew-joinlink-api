@@ -18,9 +18,15 @@
         border-top: none !important;
         background: #f0f9e9;
     }
+    <?php if(!$SaveReg || $SaveReg === 0) { ?>
     .widget-product-standard-text-no-save-full-price {
-        margin: 65px 0 66px;
+        margin: 52px 0;
     }
+    <?php } else { ?>
+    .widget-product-standard-text-no-save-full-price {
+        margin: 21px 0;
+    }
+    <?php } ?>
 </style>
 <?php if(isset($OfferType)) {
     if($OfferType == 'front') {
@@ -323,6 +329,9 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 if(offerType == 'front') {
                     //FE Order
                     addItem('jsondata<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
                 }
                 else {
                     //Upsell Order
@@ -335,6 +344,9 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 if(offerType == 'front') {
                     //FE Order
                     addItem('jsondata<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
                 }
                 else {
                     //Upsell Order
@@ -346,6 +358,9 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 if(offerType == 'front') {
                     //FE Order
                     addItem('jsondata<?=$QtyBest?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
                 }
                 else {
                     //Upsell Order
@@ -356,7 +371,6 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
     }
 
     function buySubscribe(amount) {
-        console.log('bs');
         let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
         let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
         switch(amount) {
@@ -365,6 +379,9 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 if(offerType == 'front') {
                     //FE Order
                     addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
                 }
                 else {
                     //Upsell Order
@@ -376,6 +393,9 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 if(offerType == 'front') {
                     //FE Order
                     addItem('jsondataAS<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
                 }
                 else {
                     //Upsell Order
@@ -387,6 +407,9 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 if(offerType == 'front') {
                     //FE Order
                     addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
                 }
                 else {
                     //Upsell Order

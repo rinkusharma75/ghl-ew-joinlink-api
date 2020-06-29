@@ -5,15 +5,15 @@ unset($_SESSION['cartcount']);
 
 ### OFFER DETAILS ###
 $headingText = 'Month Supply';
-$Sku = 'Gluco4X';
-$ProdName = 'Gluco4X';
+$Sku = '10XProduct';
+$ProdName = '10XProduct';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
 $QtyReg = 1;
-$ProdImgBest = '/images/gluco4x-4.png';
-$ProdImgGood = '/images/gluco4x-2.png';
-$ProdImgReg = '/images/gluco4x-1.png';
+$ProdImgBest = CDN . '/images/10x-btl4.png';
+$ProdImgGood = CDN . '/images/10x-btl2.png';
+$ProdImgReg = CDN . '/images/10x-btl1.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
 $PriceASReg = '62.96';
@@ -41,17 +41,17 @@ $ShippingAS = 0;
 
 <style>
     .widget-product-image-reg {
-        width: 117px;
+        width: 88px;
     }
     .widget-product-image-good {
-        width: 214px;
+        width: 177px;
     }
 </style>
 
 <?php require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') ?>
 
 <?php
-$video = 'https://gluco4x.s3.us-east-2.amazonaws.com/FE+VSL+V1+-+1A.mp4';
+$video = 'https://ph-video-backup.s3.amazonaws.com/113757669.mp4';
 $controls = false;
 $autoplay = false;
 $startimg="https://cdn.primalhealthcrm.com/images/tub-version-one-start.png";

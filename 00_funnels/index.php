@@ -28,8 +28,8 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     $_SESSION['domain'] = $_SERVER['HTTP_HOST'];
     $_SESSION['gateway'] = GATEWAY;
     $_SESSION['nextUrl'] = 'https://' . PARENT . '/news/' . $FunnelId . '/rotate_funnel';
-    $_SESSION['tagId'] = tagDefault;
-    $_SESSION['listId'] = listDefault;
+    $_SESSION['tagId'] = TAGDEFAULT;
+    $_SESSION['listId'] = LISTDEFAULT;
     $_SESSION['secureUrl'] = SECURE;
     ?>
 
@@ -94,19 +94,36 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
             else if (dataname == "jsondataAS6") {
                 var jsondata = "<?=$jsondataAS6?>";
             }
+            //make sure we're emptying the cart in cases where someone has made a selection already
             jQuery.ajax({
-                type: 'POST',
-                url: '/includes/cartfunctions.php',
-                data: {jsondata: jsondata, action: 'add'},
-                success: function (msg, status) {
-                    var n = msg.includes("success");
-                    console.log("function() ajaxPost : " + status);
-                    if (redirect == true) {
-                        jQuery(location).attr('href', '<?=$_SESSION['secureUrl']?>');
-                    }
+                url: '/handlers/clear_cart.php',
+                cache: false,
+                headers: {
+                    "cache-control": "no-cache"
                 },
-                error: function (XMLHttpRequest, textStatus, errorThrown) {
-                    alert("error" + textStatus + " - " + errorThrown);
+                success: function () {
+                    jQuery.ajax({
+                        type: 'POST',
+                        url: '/includes/cartfunctions.php',
+                        data: {jsondata: jsondata, action: 'add'},
+                        cache: false,
+                        headers: {
+                            "cache-control": "no-cache"
+                        },
+                        success: function (msg, status) {
+                            var n = msg.includes("success");
+                            console.log("function() ajaxPost : " + status);
+                            if (redirect == true) {
+                                jQuery(location).attr('href', '<?=$_SESSION['secureUrl']?>');
+                            }
+                        },
+                        error: function (XMLHttpRequest, textStatus, errorThrown) {
+                            alert("error" + textStatus + " - " + errorThrown);
+                        }
+                    })
+                },
+                error: function() {
+                    alert('There was a problem adding this item. If this problem persists please refresh the page or call us at <?=PHONE?>');
                 }
             });
         }

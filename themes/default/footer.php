@@ -7,8 +7,9 @@
             <a class="home" href="/">Home</a>
             <a class="terms" onclick="openModal('footer/terms.php')">Terms &amp; Conditions</a>
             <a class="policy" onclick="openModal('footer/privacy.php')">Privacy Policy</a>
-            <a class="shipping" onclick="openModal('footer/shipping.php')">Shipping</a>
-            <a class="contact" onclick="openModal('footer/contact.php')">Contact Us</a>
+            <a class="shipping" onclick="openModal('footer/about.php')">About Us</a>
+            <!-- <a class="shipping" onclick="openModal('footer/shipping.php')">Shipping</a> -->
+            <!-- <a class="contact" onclick="openModal('footer/contact.php')">Contact Us</a> -->
         </div>
 
         <div class="copyright text-center">All Content &copy; <?php echo date('Y'); ?> <?php echo COMPANY ?> - All Rights Reserved</div>
@@ -94,8 +95,8 @@
 
 <?php
 $fields = array('test' => urlencode('something'));
-	$mypixels=sendCurl('http://' . CRM . '/pixelframe.php?did='.DOMAINID.'&ptype=t&otype=f&oid='.$_SESSION['OrderId'].'&amnt='.$_SESSION['Total'].'&cid='.$_SESSION['cid'].'&tid='.$_SESSION['tid'], $fields);
-	echo $mypixels;
+$mypixels=sendCurl('http://' . CRM . '/pixelframe.php?did='.DOMAINID.'&ptype=t&otype=f&oid='.$_SESSION['OrderId'].'&amnt='.$_SESSION['Total'].'&cid='.$_SESSION['cid'].'&tid='.$_SESSION['tid'], $fields);
+echo $mypixels;
 ?>
 <!-- Core JavaScript
 ================================================== -->
@@ -218,7 +219,10 @@ if (!isset($_SESSION['purchasedUpsells'])) {
     };
 
     heap.track('Purchase - Upsell', {'OrderId': '<?=$_SESSION['OrderId']?>', 'SKU': '<?=$upsellSku?>', 'Price': '<?=$upsellTotal?>', 'Qty': '<?=$_GET['Qty']?>'});
-    <?php } ?>
+    <?php
+    require_once (ROOT . '/includes/upsell_conversion_logic.php');
+    }
+    ?>
 
     <?php } //close upsell order data ?>
 
@@ -230,3 +234,4 @@ if (!isset($_SESSION['purchasedUpsells'])) {
         'title': '<?=$ThePage?>',
     });
     <?php } ?>
+</script>

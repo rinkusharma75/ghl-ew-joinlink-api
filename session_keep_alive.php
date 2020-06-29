@@ -1,4 +1,6 @@
 <?php
+define('ROOT', $_SERVER['DOCUMENT_ROOT']);
+require_once (ROOT.'/includes/configs.php');
 if (session_status() == PHP_SESSION_NONE) {
     session_name(BRANDKEY);
     session_set_cookie_params(0, '/', '.' . PARENT);

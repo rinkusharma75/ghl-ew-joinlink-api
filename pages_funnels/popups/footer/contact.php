@@ -2,15 +2,16 @@
 define('ROOT', $_SERVER['DOCUMENT_ROOT']);
 require_once (ROOT.'/includes/configs.php');
 
-$url = CDN10X . '/footer_pages/contact.php';
+$url = CDN . '/footer_pages/contact.php';
 $fields = array(
     'email' => urlencode(SUPPORT_EMAIL),
     'phone' => urlencode(PHONE),
     'company' => urlencode(COMPANY),
     'address' => urlencode(ADDRESS_2LINE),
-    'brand' => urlencode(BRAND)
+    'hours' => urlencode(SUPPORT_HOURS)
 );
 $data = sendCurl($url, $fields);
+
 ?>
 
 <style>
@@ -20,7 +21,7 @@ $data = sendCurl($url, $fields);
 <div class="modal-dialog modal-lg" role="document">
     <div class="modal-content">
         <div class="modal-header">
-            <h5 class="modal-title">Contact Primal Health LP</h5>
+            <h5 class="modal-title">Contact <?=COMPANY?></h5>
             <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                 <span aria-hidden="true">&times;</span>
             </button>

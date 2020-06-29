@@ -21,17 +21,8 @@ $_SESSION['coupon']=0;
     </style>
 <?php } ?>
 
-<style>
-    .widget-product-image-reg {
-        width: 117px;
-    }
-    .widget-product-image-good {
-        width: 214px;
-    }
-</style>
-
 <?php
-$video = 'https://gluco4x.s3.us-east-2.amazonaws.com/FE+VSL+V1+-+1A.mp4';
+$video = 'https://ph-video-backup.s3.amazonaws.com/113757669.mp4';
 $controls = false;
 $autoplay = false;
 $startimg="https://cdn.primalhealthcrm.com/images/tub-version-one-start.png";
@@ -55,5 +46,5 @@ $btndrop="100";
 <div class="replayLink" onclick="seekTo('0')"><span>(Start Video From The Beginning)</span></div>
 
 <div class="hideit">
-    <img src="<?=CDN?>/images/bps-buybtn-test.jpg" class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata', 0); openModal('vsl_optin_ns.php')"  />
+    <img src="<?=CDN?>/images/bps-buybtn-test.jpg" class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 0); openModal('vsl_optin_ns.php')"  />
 </div>

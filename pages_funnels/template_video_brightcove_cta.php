@@ -21,15 +21,6 @@ $_SESSION['coupon']=0;
     </style>
 <?php } ?>
 
-<style>
-    .widget-product-image-reg {
-        width: 117px;
-    }
-    .widget-product-image-good {
-        width: 214px;
-    }
-</style>
-
 <?php
 #############################
 ### Video Autostart       ###
@@ -62,9 +53,9 @@ if($mobile){
 $videoid="5604353486001";
 $controls=$playerControls;
 $autoplay=$autoStart;
-$startimgurl = CDN.'/images/4-worst-drugs-47-v3-w:intro-start.png';
+$startimg=CDN.'/images/4-worst-drugs-47-v3-w:intro-start.png';
 $endimg=CDN.'/images/4-worst-drugs-47-v3-w-intro-end.png';
-$cookiename="BPS-4drugs-STK-VSL-";
+$cookiename="BPS-4drugs-VSL";
 $btndrop="1175";
 $btndroprtn="500";
 require_once(ROOT . "/includes/video_player_brightcove.php");
@@ -74,5 +65,5 @@ require_once(ROOT . "/includes/video_player_brightcove.php");
 <div class="replayLink" onclick="seekTo('0')"><span>(Start Video From The Beginning)</span></div>
 
 <div class="hideit">
-    <img src="<?=CDN?>/images/bps-buybtn-test.jpg" class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata', 0); openModal('vsl_optin_ns.php')"  />
+    <img src="<?=CDN?>/images/bps-buybtn-test.jpg" class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 0); openModal('vsl_optin_ns.php')"  />
 </div>

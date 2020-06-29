@@ -2,33 +2,42 @@
 
 # Company and domain related
 define('DOMAIN', $_SERVER['SERVER_NAME']);
-define('PARENT', 'funnels.10x-crm.com');
-define('PARENTSTAGE', 'stage.funnels.10x-crm.com');
+define('PARENT', 'liferenu.com');
+define('PARENTSTAGE', 'stage.liferenu.com');
 define('SECURE', 'https://secure.' . PARENT);
 define('STAGESECURE', 'https://stagesecure.' . PARENT);
-define('BRAND', '10X');
-define('COMPANY', '10X');
-define('PHONE', '888-888-8888');
-define('TEL', '18888888888');
-define('SUPPORT_EMAIL', 'support@10X.com');
+define('FULLDOMAIN', 'funnels.liferenu.com');
+define('BRAND', 'LifeRenu');
+define('COMPANY', 'Life Renu');
+define('PHONE', '813-413-7577');
+define('TEL', '18134137577');
+define('SUPPORT_EMAIL', 'help@liferenu.com');
 define('SUPPORT_HOURS', 'Monday - Friday from 8am to 5pm CT');
 define('ADDRESS', '3100 Technology Drive Plano, TX 75074');
 define('ADDRESS_2LINE', '3100 Technology Drive <br/> Plano, TX 75074');
 define('CDN10X', 'https://cdn.10x-crm.com');
-define('CRM', 'primalhealthcrm.com');
+define('CRM', 'liferenu.10x-crm.com');
 define('CDN', 'https://cdn.' . CRM);
 define('HEAP', '');
 define('HOTJAR', '');
 define('GA', '');
-define('LOGO', 'https://10x-crm.com/images/10X_logo.png');
+define('LOGO', '');
 define('ERROR_PAGE', '');
 # need a domain id for page tracking
 define('DOMAINID', '1');
 define('GATEWAY', '');
 //Used to encrypt json data - 20 random characters
-define('JSONKEY','hPexkcthovprf7zOJda5');
+define('JSONKEY','aJFeQeqLV0Y4eHhmDftF');
 //Used to name session and should be the default tid
-define('BRANDKEY', '10X');
+define('BRANDKEY', 'liferenu');
+//The default CRM buyer tag for this domain, can be reset on individual pages using $_SESSION['tagId']
+define('TAGDEFAULT', 1);
+//The default email list for this domain, can be reset on individual pages using $_SESSION['listId']
+define('LISTDEFAULT', 1);
+//Active campaign endpoint url
+define('ACTIVECAMPAIGNURL', '');
+//Active campaign api key
+define('ACTIVECAMPAIGNKEY', '');
 #Set a default them and define it as a variable if it hasnt been over ridden
 define('THEME', 'default');
 

@@ -65,25 +65,7 @@ $response = json_decode($response, true);
 
 ?>
 
-<!--START V2 PROGRESS BAR-->
-<div id="progress_wrapper">
-    <div class="progress_step progress_1 progress_complete">
-        <div class="progress_number">&#10003;</div>
-        <div class="progress_label">Started Order</div>
-        <div class="progress_fill progress_fill_full"></div>
-    </div>
-    <div class="progress_step progress_2 progress_complete">
-        <div class="progress_number">&#10003;</div>
-        <div class="progress_label">Special Announcement</div>
-        <div class="progress_fill progress_fill_full"></div>
-    </div>
-    <div class="progress_step progress_3 progress_complete">
-        <div class="progress_number">&#10003;</div>
-        <div class="progress_label">Order Complete</div>
-    </div>
-    <div class="progress_tip">You&rsquo;ve started your order. Please finish the special announcement below to complete your order.</div>
-</div>
-<!--END V2 PROGRESS BAR-->
+<?php include(ROOT . '/includes/page_template_parts/upsell-progress.php'); ?>
 
 <hr/>
 <div id="order-wrapper">
@@ -191,7 +173,7 @@ $response = json_decode($response, true);
 
     ?>
     <p>All the best,</p>
-    <p>The Primal Health Team</p>
+    <p>The <?=COMPANY?> Team</p>
 
 </div><!--close #order-wrapper-->
 

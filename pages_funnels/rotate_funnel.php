@@ -3,7 +3,7 @@
 $num = rand(1, 100);
 
 if(!isset($_SESSION['funnelFlow'])){
-	$_SESSION['Place'] == 0;
+	$_SESSION['Place'] = 0;
 	
 	# Default
     $funnelFlow = array('path','path','thankyou');

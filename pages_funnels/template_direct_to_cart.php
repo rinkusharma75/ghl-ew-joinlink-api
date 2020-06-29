@@ -26,7 +26,7 @@ echo "<style>body	{ display:none; } </style>";
 
 <script>
     jQuery( document ).ready(function() {
-        addItem('jsondata', 1);
+        addItem('jsondata1', 1);
 	   //setTimeout(document.location.href='<?php echo $_SESSION['secureUrl']; ?>', 5000);
     });
 </script>

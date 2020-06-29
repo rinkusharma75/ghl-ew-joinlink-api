@@ -7,15 +7,15 @@ unset($_SESSION['cartcount']);
 $OfferType = 'front';
 $skipEmailModal = 1;
 $headingText = 'Month Supply';
-$Sku = 'Gluco4X';
-$ProdName = 'Gluco4X';
+$Sku = '10XProduct';
+$ProdName = '10XProduct';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
 $QtyReg = 1;
-$ProdImgBest = '/images/gluco4x-4.png';
-$ProdImgGood = '/images/gluco4x-2.png';
-$ProdImgReg = '/images/gluco4x-1.png';
+$ProdImgBest = CDN . '/images/10x-btl4.png';
+$ProdImgGood = CDN . '/images/10x-btl2.png';
+$ProdImgReg = CDN . '/images/10x-btl1.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
 $PriceASReg = '62.96';
@@ -101,10 +101,10 @@ require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.
 
 <style>
     .widget-product-image-reg {
-        width: 117px;
+        width: 88px;
     }
     .widget-product-image-good {
-        width: 214px;
+        width: 177px;
     }
 </style>
 
@@ -140,9 +140,9 @@ if($mobile){
 $videoid="5604353486001";
 $controls=$playerControls;
 $autoplay=$autoStart;
-$startimgurl = CDN.'/images/4-worst-drugs-47-v3-w:intro-start.png';
+$startimg=CDN.'/images/4-worst-drugs-47-v3-w:intro-start.png';
 $endimg=CDN.'/images/4-worst-drugs-47-v3-w-intro-end.png';
-$cookiename="BPS-4drugs-STK-VSL-";
+$cookiename="BPS-4drugs-VSL";
 $btndrop="1175";
 $btndroprtn="500";
 require_once(ROOT . "/includes/video_player_brightcove.php");
