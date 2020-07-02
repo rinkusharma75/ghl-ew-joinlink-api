@@ -25,7 +25,7 @@ define('LOGO', '');
 define('ERROR_PAGE', '');
 # need a domain id for page tracking
 define('DOMAINID', '1');
-define('GATEWAY', '');
+define('GATEWAY', 'nmi');
 //Used to encrypt json data - 20 random characters
 define('JSONKEY','aJFeQeqLV0Y4eHhmDftF');
 //Used to name session and should be the default tid

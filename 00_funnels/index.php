@@ -27,7 +27,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     $_SESSION['pageUrl'] = $_SERVER['REQUEST_URI'];
     $_SESSION['domain'] = $_SERVER['HTTP_HOST'];
     $_SESSION['gateway'] = GATEWAY;
-    $_SESSION['nextUrl'] = 'https://' . PARENT . '/news/' . $FunnelId . '/rotate_funnel';
+    $_SESSION['nextUrl'] = 'https://' . FULLDOMAIN . '/news/' . $FunnelId . '/rotate_funnel';
     $_SESSION['tagId'] = TAGDEFAULT;
     $_SESSION['listId'] = LISTDEFAULT;
     $_SESSION['secureUrl'] = SECURE;
