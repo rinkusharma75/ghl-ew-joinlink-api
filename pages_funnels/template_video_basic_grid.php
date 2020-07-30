@@ -117,7 +117,7 @@ $endimg="https://cdn.primalhealthcrm.com/images/tub-version-one-end.png";
 $cookiename="G4X-v1";
 $btndrop="100";
 ?>
-<div id="videoWrapper">
+<div id="videoWrapper" class="video">
     <div id="videoStartImg" class="videoImg"><img src="<?=$startimg?>" alt=""/></div>
     <video id="mainVideo" <?=$controls ? 'controls' : ''?> <?=$autoplay ? 'autoplay' : ''?>>
         <source src="<?=$video?>" type="video/mp4">
