@@ -1,0 +1,7079 @@
+
+/* ==================================================
+ section1
+================================================== */
+.right-ring img {
+    width: 100%;
+}
+.logo {
+    text-align: center;
+}
+.Video-page {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    background-color: rgb(27, 30, 36);
+    outline: none;
+}
+.video-text h2 {
+    color: rgb(255, 255, 255);
+	line-height: 45px;
+}
+.video-text span {
+	color: rgb(216, 61, 137);
+}
+.video-frame {
+    padding: 0 15px;
+}
+.video-text {
+    text-align: center;
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    line-height: 40px;
+	margin-bottom: 50px;
+}
+p{
+color: #2f2f2f;
+    font-family: 'PT Sans', sans-serif;
+}
+ h2,h3,h4,h5{
+     font-family: 'Roboto Slab', serif;
+     color: #2f2f2f;
+}
+.jenny-head h1 {
+    text-align: center;
+    font-size: 52px;
+    color: rgb(215, 18, 133);
+    font-weight: 500;
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 41px;
+}
+.left-ring p {
+    font-size: 22px;
+    color: #2f2f2f;
+}
+.list-part ul li:before {
+    display: inline-block;
+    margin-left: -29px;
+    content: "\f055";
+    color: rgb(215, 18, 133);
+    font-size: 23px;
+    float: left;
+    font-family: FontAwesome;
+    margin-top: -2px;
+}
+.list-part ul li {
+    font-size: 18px;
+    color: #2f2f2f;
+    list-style: none;
+    padding-bottom: 12px;
+}
+.list-part ul {
+    padding-left: 31px;
+}
+.but {
+    background-color: rgb(255, 248, 34);
+    width: 45%;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    padding-left: 10px;
+}
+span.watch {
+    font-style: italic;
+    font-weight: 700;
+}
+sapn.watch {
+    font-style: italic;
+    font-weight: 700;
+}
+
+/* ==================================================
+ section2
+================================================== */
+.hero {
+  display: table;
+  position: relative;
+  background-image: url(https://www.liferenu.co/hosted/images/fc/213365c4a949ea81bae57a9c00315e/484.png);
+  background-size: cover;
+  padding: 50px 0  0;
+  width: 100%;
+}
+.keto-text {
+    text-align: center;
+}
+.moody {
+    text-align: center;
+}
+.keto-text p {
+    color: #2f2f2f;
+    font-size: 32px;
+    font-family: 'Roboto Slab', serif;
+    font-weight: 500;
+}
+span.hilight {
+    color: rgb(215, 18, 133);
+    font-weight: 600;
+    font-family: 'Roboto Slab', serif;
+}
+.moody p {
+    color: #2f2f2f;
+    font-size: 32px;
+}
+.old-mother p {
+    color: #2f2f2f;
+    line-height: 52px;
+    font-size: 44px;
+    font-family: 'Roboto Slab', serif;
+}
+.keto-left p {
+    color: #2f2f2f;
+    font-size: 24px;
+    line-height: 36px;
+    text-align: left;
+}
+.keto-img img {
+    width: 100%;
+}
+.dotted {
+    width: 75%;
+    margin: 0 auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border-color: rgb(162, 162, 162);
+    border-top-width: 2px;
+    border-top-style: dashed !important;
+}
+.old-mother {
+    text-align: center;
+}
+.keto-list ul li {
+    list-style: none;
+    font-size: 28px;
+    color: #2f2f2f;
+}
+.keto-list ul li:before {
+    display: inline-block;
+    margin-left: -42px;
+    content: "\f059";
+    font-size: 30px;
+    float: left;
+    font-family: FontAwesome;
+    margin-top: -1px;
+    color: rgb(215, 18, 133);
+}
+.keto-section {
+    width: 92%;
+    margin: 0 auto;
+}
+.keto-left {
+    width: 90%;
+    margin-top: 15px;
+    margin-bottom: 35px;
+}
+.keto-img img {
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+.old-mother {
+    margin-bottom: 35px !important;
+    width: 80%;
+    margin: 0 auto;
+}
+.agin h2 {
+    font-style: italic;
+    color: #2f2f2f;
+    font-size: 32px;
+    font-weight: 600;
+}
+/* ==================================================
+ section3
+================================================== */
+
+.she-cries img {
+    width: 100%;
+    box-shadow: 0 2px 5px 2px rgba(0,0,0,0.3);
+    border: 3px solid #FFF;
+}
+.she-cries-inner h2 {
+    color: #d71285;
+    font-size: 52px;
+    margin-bottom: 15px;
+    font-family: 'Roboto Slab', serif;
+}
+.she-cries-inner p {
+    color: #2f2f2f;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+.she-cries-inner b {
+    color: #2f2f2f;
+    font-size: 20px;
+}
+.cries-section {
+    width: 92%;
+    margin: 0 auto;
+}
+.section3 {
+    padding-top: 150px;
+    padding-bottom: 40px;
+}
+.she-cries-inner {
+    margin-top: 63px;
+}
+.sara-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+}
+.section4 {
+    padding-top: 60px;
+    padding-bottom: 40px;
+    background-color: rgb(233, 233, 233);
+}
+.sarah-heading h2 {
+    color: #d71285;
+    font-size: 70px;
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 22px;
+    font-family: "Dancing Script", Helvetica, sans-serif !important;
+}
+.sara-text p {
+    line-height: 28px;
+    color: #2f2f2f;
+    font-size: 20px;
+    margin-bottom: 28px;
+}
+p.stunned {
+    font-style: italic;
+    font-weight: 600;
+}
+.sarah-section {
+    width: 85%;
+    margin: 0 auto;
+}
+/* ==================================================
+ section4
+================================================== */
+.motivar img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px;
+}
+.eay-text p {
+    color: #2f2f2f;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+.pleas p {
+    color: #000000;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 600;
+}
+.driv p {
+    text-align: center;
+    font-size: 44px;
+    color: #2f2f2f;
+    font-family: 'Roboto Slab', serif;
+}
+.driv {
+    margin-bottom: 50px;
+}
+.red-part {
+    margin-bottom: 40px;
+}
+.red-part p {
+    color: #2f2f2f;
+    font-size: 26px;
+    font-style: italic;
+     text-align: center;
+}
+.motivation {
+    width: 85%;
+    margin: 0 auto;
+}
+.section5 {
+    padding: 54px 0px;
+}
+.walk-awy p {
+    color: #2f2f2f;
+    font-size: 26px;
+    font-style: italic;
+    text-align: center;
+}
+.movtion-section.clearfix {
+    margin-bottom: 50px;
+}
+.bounce {
+    text-align: center;
+    margin-top: 30px;
+}
+.bounce img {
+    width: 7%;
+}
+/* ==================================================
+ section6
+================================================== */
+.hero1 {
+  display: table;
+  position: relative;
+  background-image: url(https://www.liferenu.co/hosted/images/21/1e6858f93f427d87c41e0672eb5521/pattern-2.png);
+  padding-top: 65px;
+  padding-bottom: 70px;
+  width: 100%;
+}
+.finlay p {
+    color: #2f2f2f;
+    font-size: 50px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+}
+.diets p {
+    color: #2f2f2f;
+    font-size: 22px;
+    line-height: 31px;
+    text-align: center;
+}
+.revels p {
+    color: #2f2f2f;
+    font-size: 22px;
+    line-height: 31px;
+    text-align: center;
+}
+.diets {
+    margin-bottom: 40px;
+}
+.truth-section {
+    padding: 30px 40px;
+    margin: 0px auto;
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(129, 129, 129, 0.7);
+    outline: none;
+    width: 85%;
+    max-width: 100%;
+    border-width: 3px;
+    border-style: dashed;
+}
+/* ==================================================
+ section7
+================================================== */
+.section7 {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.food-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px;
+}
+.plus-head p {
+    text-align: center;
+    font-size: 44px;
+    line-height: 57px;
+    font-family: 'Roboto Slab', serif;
+}
+.food-text p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 25px;
+}
+.more-on {
+    font-style: italic;
+}
+.alwayes p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 25px;
+}
+.lack p:before {
+    display: inline-block;
+    margin-left: -42px;
+    content: "\f059";
+    font-size: 30px;
+    float: left;
+    font-family: FontAwesome;
+    margin-top: -4px;
+    color: rgb(215, 18, 133);
+}
+.lack-text p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 25px;
+}
+.lack p {
+    color: #000000;
+    font-size: 23px;
+    font-weight: 700;
+}
+.food-section.clearfix {
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 70px;
+}
+.food-section1.clearfix {
+    width: 90%;
+    margin: 0 auto;
+}
+.alwayes {
+    font-size: 20px;
+    background-color: rgb(255, 248, 34);
+}
+.lack {
+    margin-left: 43px;
+}
+.plus-head {
+    margin-bottom: 50px;
+}
+/* ==================================================
+ section8
+================================================== */
+.hero2 {
+  display: table;
+  position: relative;
+  background-image: url(https://www.liferenu.co/hosted/images/22/967a2d63144ea892a64077c2990bab/6554.png);
+  background-size: cover;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  width: 100%;
+}
+.women-part {
+    background-color: #ffffffe8;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border: 1px solid #cd124e;
+    padding: 45px 25px 25px;
+}
+.hads p {
+    text-align: left;
+    font-size: 38px;
+    line-height: 49px;
+    margin-bottom: 18px;
+    font-family: 'Roboto Slab', serif;
+}
+.head-text p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+/* ==================================================
+ section9
+================================================== */
+.section9 {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    background-color: rgb(242, 242, 242);
+}
+.woman-time1 p {
+    color: #2f2f2f;
+    font-size: 20px;
+    line-height: 31px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.woman-time p {
+    color: #2f2f2f;
+    font-size: 22px;
+    line-height: 31px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.woman-time {
+    background-color: rgb(255, 248, 34);
+}
+.dietst p {
+    color: #2f2f2f;
+    font-size: 20px;
+    line-height: 31px;
+    text-align: center;
+    margin-bottom: 13px;
+}
+.finlays p {
+    color: #2f2f2f;
+    font-size: 62px;
+    line-height: 81px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+}
+.revelst p {
+    color: #2f2f2f;
+    font-size: 20px;
+    line-height: 31px;
+    text-align: center;
+    margin-bottom: 13px;
+}
+.truth-section1 {
+    padding: 26px 40px 10px;
+    margin: 0px auto;
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(129, 129, 129, 0.7);
+    outline: none;
+    width: 85%;
+    max-width: 100%;
+    border-width: 3px;
+    border-style: dashed;
+}
+/* ==================================================
+ section10
+================================================== */
+.hero3 {
+  display: table;
+  position: relative;
+  background-image: url(https://www.liferenu.co/hosted/images/c2/c88e4b723a4ef0a814435a2cb16300/3w4ew.png);
+  background-size: cover;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  width: 100%;
+}
+.chrg-img img {
+    width: 30%;
+}
+.healthy-inner {
+    background-color: white;
+    border-radius: 7px;
+    padding: 35px 14px 15px 14px;
+    border: 1px solid #d71285;
+    height: 210px;
+}
+
+.keep-text p {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+}
+.steron p {
+    color: #2f2f2f;
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+.talking p {
+    color: #2f2f2f;
+    font-size: 40px;
+    line-height: 52px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Roboto Slab', serif;
+}
+.healthy-section.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+.chrg-img:hover {
+    transition: all 1s ease-out;
+    transform: scale(1.4) rotate(360deg);
+}
+.chrg-img {
+    text-align: center;
+    margin-bottom: 20px;
+    transition: all 1s ease-out;
+}
+/* ==================================================
+ section11
+================================================== */
+.hero4 {
+  display: table;
+  position: relative;
+  background-image: url(https://www.liferenu.co/hosted/images/95/be573c82674573bb66da0e485e81c6/23145.jpg);
+  background-size: cover;
+  padding-top: 110px;
+  padding-bottom: 80px;
+  width: 100%;
+}
+.suffer-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px ;
+}
+.however-text p {
+    color: #2f2f2f;
+    font-size: 40px;
+    line-height: 52px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Roboto Slab', serif;
+}
+.however-text1 p {
+    color: #2f2f2f;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.hormones p {
+    color: #2f2f2f;
+    font-size: 22px;
+    text-align: center;
+}
+
+.faults p {
+    color: #2f2f2f;
+    font-size: 28px;
+    text-align: center;
+    font-weight: 700;
+    font-style: italic;
+}
+.however-section {
+    padding-top: 65px;
+    padding-bottom: 45px;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 100%;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-color: rgba(0, 0, 0, 0.7);
+    border-width: 2px;
+    border-style: dashed;
+}
+/* ==================================================
+ section12
+================================================== */
+.section12 {
+    padding-top: 100px;
+    padding-bottom: 40px;
+    background-color: rgb(244, 244, 244);
+}
+.said-about {
+    width: 75%;
+    margin: 0 auto;
+}
+.diets-text p {
+    color: #2f2f2f;
+    font-size: 40px;
+    text-align: center;
+    line-height: 52px;
+    font-family: 'Roboto Slab', serif;
+}
+.said-about p {
+    color: #2f2f2f;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.fact-list ul li {
+    color: #2f2f2f;
+    font-size: 22px;
+    list-style: none;
+    border-bottom: 1px solid rgb(190, 190, 190);
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    padding-left: 39px;
+}   
+.fact-list ul li:before {
+    display: inline-block;
+    margin-left: -38px;
+    content: "\f00c";
+    float: left;
+    font-family: FontAwesome;
+    color: rgb(215, 18, 133);
+}
+.fact-list {
+    width: 60%;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+.diets-text {
+    margin-bottom: 30px;
+}
+/* ==================================================
+ section13
+================================================== */
+
+.hero5 {
+  display: table;
+  position: relative;
+  background-image: url(https://www.liferenu.co/hosted/images/bc/27619402ce4507be67a1fca147821c/content-bg.png);
+  padding-top: 60px;
+  padding-bottom: 25px;
+  width: 100%;
+}
+.blame p {
+    color: #2f2f2f;
+    font-size: 48px;
+    text-align: center;
+    line-height: 62px;
+    margin-bottom: 30px;
+    font-family: 'Roboto Slab', serif;
+}
+.unresponsive p {
+    color: #2f2f2f;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.unresponsive1 p {
+    color: #2f2f2f;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.unresponsive3 p {
+    color: #2f2f2f;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.unresponsive4 p {
+    color: #2f2f2f;
+    font-size: 24px;
+    text-align: center;
+}
+.bounce1 {
+    text-align: center;
+    margin-top: 20px;
+}
+.bounce1 img {
+    width: 4%;
+}
+
+/* ==================================================
+ section14
+================================================== */
+.hero6 {
+  display: table;
+  position: relative;
+  background-image: url(https://www.liferenu.co/hosted/images/f7/f2d8286809406b9b97dd6e3c0911f2/bg-images-for-sss.jpg);
+  background-size: cover;
+  width: 100%;
+}
+span.hilight1 {
+    color: rgb(215, 18, 133);
+    font-weight: 700;
+    font-style: italic;
+}
+.feel-text p {
+    font-size: 46px;
+    line-height: 60px;
+    margin-bottom: 20px;
+    font-family: 'Roboto Slab', serif;
+}
+.look-feel p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+.critical p {
+    font-size: 22px;
+}
+.section14 .col-sm-7 {
+    padding: 50px 0px 20px;
+}
+.sexymuscles.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+/* ==================================================
+ section15
+================================================== */
+.section15 {
+    padding-top: 50px;
+    padding-bottom: 25px;
+    background-color: rgb(239, 243, 247);
+}
+.for-too p {
+    text-align: center;
+    color: #d71285;
+    font-size: 64px;
+    line-height: 83px;
+    font-weight: 700;
+    margin-bottom: 0;
+    font-family: 'Roboto Slab', serif;
+}
+.unaware-too p {
+    text-align: center;
+    font-size: 24px;
+    line-height: 31px;
+}
+.unaware-too1 p {
+    text-align: center;
+    font-size: 24px;
+    padding-bottom: 6px;
+}
+.likely p {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 20px;
+}
+.likely1 p {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+.nears p {
+    text-align: center;
+    font-size: 24px;
+}
+.leval-line {
+    border-bottom: 1px solid #000;
+    width: 52%;
+    margin: 0 auto;
+    margin-bottom: 45px;
+}
+.likely {
+    background-color: rgb(255, 248, 34);
+}
+.many-womens.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* ==================================================
+ section16
+================================================== */
+.section16 {
+    padding-top: 50px;
+    padding-bottom: 35px;
+}
+.certainly-section.clearfix .col-sm-7 {
+    margin-top: 30px;
+}
+
+.commons.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+p.inste {
+    font-weight: 600;
+    font-style: italic;
+}
+.common-heading p {
+    text-align: center;
+    font-size: 52px;
+    line-height: 68px;
+    color: #000000;
+    margin-bottom: 35px;
+    font-family: 'Roboto Slab', serif;
+}
+.ertainly-text p {
+    text-align: left;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.particular p {
+    text-align: left;
+    font-size: 24px;
+}
+.destroying-text p {
+    text-align: left;
+    font-size: 24px;
+    line-height: 34px;
+    margin-bottom: 15px;
+}
+.circulating p {
+    text-align: left;
+    font-size: 24px;
+    line-height: 34px;
+    font-weight: 700;
+    font-style: italic;
+    margin-top: 30px;
+}
+.certainly-section {
+    margin-bottom: 50px;
+}
+.section16 {
+    padding-top: 50px;
+    padding-bottom: 35px;
+}
+/* ==================================================
+ section17
+================================================== */
+.section17 {
+    padding-top: 40px;
+    padding-bottom: 80px;
+    background-color: rgb(215, 18, 133);
+}
+.hormons-head p {
+    font-size: 52px;
+    line-height: 68px;
+    color: #fff;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+}
+.hormons-box p {
+    font-size: 26px;
+    line-height: 39px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+.hormons-box {
+    padding-top: 60px;
+    padding-bottom: 26px;
+    margin: 20px auto 0px;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    width: 90%;
+    border-radius: 0px 0px 10px 10px;
+}
+.hormons-line {
+    border-bottom: 1px solid #fff;
+    width: 40%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+/* ==================================================
+ section18
+================================================== */
+.hero7 {
+  display: table;
+  position: relative;
+  background-image: url(https://www.liferenu.co/hosted/images/82/ee19da77734ed99507a186f41dd1bd/289.png);
+  background-size: cover;
+  width: 100%;
+}
+.sarah-fawcett-head p {
+    font-size: 58px;
+    line-height: 75px;
+    margin-bottom: 15px;
+    font-family: "Dancing Script", Helvetica, sans-serif !important;
+    font-weight: 600;
+}
+.fitness-text p {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+.just-rently p {
+    font-size: 23px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-style: italic;
+}
+.section18 .col-sm-7 {
+    padding: 40px 0px 10px;
+}
+
+
+/* ==================================================
+ section19
+================================================== */
+
+
+.section19 {
+    padding-top: 20px;
+    padding-bottom: 45px;
+    background-color: rgb(215, 18, 133);
+}
+.blast-heading p {
+    color: #d71285;
+    font-size: 62px;
+    line-height: 81px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+}
+.blast.clearfix {
+    padding: 40px 34px 20px;
+    margin: 30px auto 0px;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(84, 84, 84, 0.7);
+    width: 95%;
+    max-width: 100%;
+    border-width: 2px;
+    border-style: dashed;
+}
+.blast-text p {
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 23px;
+}
+.blast-line {
+    border-bottom: 1px solid #000;
+    width: 50%;
+    margin: 0 auto;
+    margin-bottom: 28px;
+}
+
+/* ==================================================
+ section20
+================================================== */
+.bigger-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px;
+}
+.much-bigger p {
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+.listen-section p {
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+.section20 {
+    padding-top: 70px;
+    padding-bottom: 30px;
+}
+.much-bigger {
+    margin-top: 25px;
+}
+.section20 .container {
+    width: 85%;
+    margin: 0 auto;
+}
+/* ==================================================
+ section21
+================================================== */
+.armed-heading p {
+    font-size: 52px;
+    line-height: 68px;
+    text-align: center;
+    color: #000000;
+    margin-bottom: 15px;
+    font-family: 'Roboto Slab', serif;
+}
+.armed-text p {
+    font-size: 26px;
+    line-height: 36px;
+    text-align: center;
+}
+.can-lights {
+    text-align: center;
+}
+.can-lights img {
+    width: 50%;
+}
+.can-arow {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.can-arow img {
+    width: 5%;
+}
+.armed-text {
+    margin-bottom: 35px;
+}
+.greatly-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px;
+}
+.greatly-img1 {
+    margin-top: 46px;
+}
+.greatly-img1 img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px;
+}
+.greatly {
+    padding: 40px 25px 40px;
+    margin: 0px auto;
+    width: 90%;
+    max-width: 100%;
+    outline: none;
+    background-color: rgb(245, 245, 245);
+    border-color: rgb(215, 18, 133);
+    border-width: 2px;
+    border-style: dashed;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+.fatloss p {
+    font-size: 34px;
+    line-height: 44px;
+    color: #000;
+    font-family: 'Roboto Slab', serif;
+}
+.fatloss-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.fatloss-line {
+    border-bottom: 1px solid #000;
+    width: 23%;
+    margin-bottom: 27px;
+}
+.greatly .col-sm-8 {
+    margin-top: 12px;
+}
+.fatloss-text1 p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 25px;
+}
+/* ==================================================
+ section22
+================================================== */
+.diminish p {
+    font-size: 44px;
+    line-height: 57px;
+    text-align: center;
+    margin-bottom: 45px;
+    font-family: 'Roboto Slab', serif;
+}
+.levels-rise p {
+    font-size: 28px;
+    line-height: 31px;
+    font-weight: 700;
+}
+
+.level-hips p {
+    font-size: 20px;
+    line-height: 29px;
+    margin-bottom: 30px;
+}
+.satisfied-img img {
+    width: 100%;
+}
+.satisfied-img {
+    text-align: center;
+}
+
+.extra-processing p {
+    font-size: 28px;
+    color: #000;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+}
+.function-level p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.extra-process-line {
+    border-bottom: 1px solid #000;
+    width: 50%;
+    margin: 0 auto;
+    margin-bottom: 14px;
+}
+span.reallys {
+    font-weight: 700;
+    font-style: italic;
+}
+.extra-process {
+    width: 80%;
+    margin: 0 auto;
+}
+.satisfied.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+.food-cravings {
+    margin-bottom: 45px;
+}
+.section22 {
+    background-color: rgb(235, 234, 234);
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+
+
+/* ==================================================
+ section23
+================================================== */
+
+
+.sketetal-img img {
+    width: 100%;
+}
+.effict-head p {
+    color: #000000;
+    font-size: 44px;
+    line-height: 57px;
+    font-family: 'Roboto Slab', serif;
+}
+.effct-text p {
+    font-size: 19px;
+    line-height: 25px;
+    color: #2f2f2f;
+}
+.effict-lines {
+    border-bottom: 1px solid #000;
+    width: 24%;
+    margin-bottom: 15px;
+}
+.metabolism.clearfix {
+    width: 97%;
+    margin: 0 auto;
+}
+.effct-text1 p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 25px;
+}
+span.dirve-in {
+    font-style: italic;
+    font-weight: 700;
+}
+.tellings p {
+    color: #000;
+    font-size: 23px;
+    font-weight: 700;
+}
+.tellings {
+    background-color: rgb(255, 248, 34);
+    padding-left: 10px;
+}
+.cortisol p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 25px;
+}
+.section23 {
+    background-color: rgb(243, 245, 235);
+    padding-top: 45px;
+    padding-bottom: 20px;
+}
+
+/* ==================================================
+ section24
+================================================== */
+
+.cortisal-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+}
+.snapshot-head p {
+    font-size: 44px;
+    line-height: 57px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: 'Roboto Slab', serif;
+}
+.cortisal-text p {
+    color: #525252;
+    font-size: 36px;
+    line-height: 47px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+}
+.cortisal-text1 p {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.cortisal-text2 p {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.cortisal-text4 p {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.cortisal-text5 p {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+}
+.cortisal-text3 p {
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.cortisal-text3 {
+    background-color: rgb(255, 248, 34);
+    width: 67%;
+    margin: 0 auto;
+}
+span.femaled {
+    font-weight: 700;
+    font-style: italic;
+}
+.cortisal-img {
+    width: 60%;
+    margin: 0 auto;
+    margin-bottom: 35px;
+}
+.cortisal-line {
+    margin-bottom: 23px !important;
+    border-bottom: 1px solid #000;
+    width: 56%;
+    margin: 0 auto;
+}
+.section24 {
+    background-color: #ffff;
+    padding: 50px 0px;
+}
+
+/* ==================================================
+ section25
+================================================== */
+.carbohydrates-img img {
+    width: 25%;
+}
+.carbohydrates-box {
+    text-align: center;
+}
+.section25 {
+    padding-top: 45px;
+    padding-bottom: 50px;
+    outline: none;
+    background-color: rgb(239, 243, 247);
+}
+.nature-head p {
+    font-size: 44px;
+    line-height: 54px;
+    text-align: center;
+    color: #000;
+    font-family: 'Roboto Slab', serif;
+}
+.brain-text p {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+}
+.running-text p {
+    font-size: 24px;
+    line-height: 34px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.caveman-box p {
+    font-size: 30px;
+    line-height: 42px;
+    text-align: center;
+    color: #000000;
+    font-family: 'Roboto Slab', serif;
+}
+
+.caveman-box {
+    padding: 20px 31px 12px;
+    margin: 0px auto;
+    outline: none;
+    border-color: rgb(215, 18, 133);
+    width: 95%;
+    max-width: 100%;
+    border-width: 3px;
+    border-style: solid;
+    margin-bottom: 35px;
+}
+.boosts-arow {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.boosts-arow img {
+    width: 5%;
+}
+.for-it p {
+    text-align: center;
+    font-size: 38px;
+    line-height: 52px;
+    font-weight: 700;
+}
+.carbohydrates-box {
+    background-color: white;
+    padding: 50px 20px 35px;
+    height: 240px;
+}
+.carbohydrates-text p {
+    font-size: 18px;
+    line-height: 25px;
+}
+.carbohydrates-img {
+    margin-bottom: 15px;
+}
+.boosts-text p {
+    font-size: 26px;
+    line-height: 36px;
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+.boosts-text1 p {
+    font-size: 26px;
+    line-height: 36px;
+    text-align: center;
+    font-style: italic;
+}
+.boosts-line {
+    border-bottom: 1px solid #000;
+    width: 35%;
+    margin: 0 auto;
+    margin-bottom: 15px;
+}
+.carbohydrates-section {
+    margin-top: 35px;
+    margin-bottom: 50px;
+}
+.carbohydrates-box:hover {
+    border: 1px solid pink;
+    box-shadow: 0px 2px 25px #c5c5c5;
+    border-radius: 20px;
+    transition: .2s;
+    transform: scale(1.1);
+}
+.carbohydrates-section1 {
+    margin-bottom: 40px;
+}
+
+/* ==================================================
+ section26
+================================================== */
+.section26 {
+    padding-top: 40px;
+    padding-bottom: 200px;
+    background-color: rgb(215, 18, 133);
+}
+.university-head p {
+    font-size: 36px;
+    line-height: 47px;
+    color: #fff;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+}
+.researchers-left ul li {
+    font-size: 20px;
+    line-height: 29px;
+    color: #fff;
+    list-style: none;
+    margin-bottom: 25px;
+}
+.researchers-right img {
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    width: 100%;
+    background-color: #fff;
+}
+.researchers-left ul li:before {
+    content: '';
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    background-image: url('https://www.liferenu.co/hosted/images/70/1e0216d5a140b99ee86740850f4f0e/arrow-white.png');
+    background-size: cover;
+    background-position: center;
+    left: -12px;
+}
+.researchers-box {
+    padding: 50px 50px 50px;
+    margin: 50px auto 0px;
+    outline: none;
+    width: 95%;
+    max-width: 100%;
+    border-color: rgba(255, 255, 255, 0.7);
+    background-color: rgba(236, 62, 117, 0);
+    border-width: 2px;
+    border-style: dashed;
+}
+.university-head {
+    width: 80%;
+    margin: 0 auto;
+}
+.researchers-left {
+    margin-top: 15px;
+}
+
+/* ==================================================
+ section27
+================================================== */
+.producing-head p {
+    font-size: 44px;
+    line-height: 57px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-family: 'Roboto Slab', serif;
+}
+.producing-text p {
+    font-size: 22px;
+    line-height: 31px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.but-thay p {
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    font-weight: 700;
+    font-style: italic;
+}
+.producing-box {
+    padding: 40px 25px 7px;
+    margin: -135px auto 0px;
+    width: 85%;
+    max-width: 100%;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    border-color: rgb(215, 18, 133);
+    border-bottom: 3px solid rgb(215, 18, 133);
+    box-shadow: 0 1px 5px rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+.tremendous-left img {
+    width: 100%;
+}
+.lady-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+}
+.tremendous-text p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 30px;
+}
+.tremendous-text1 p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 30px;
+}
+.tremendous-light p {
+    font-size: 20px;
+    color: #000;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+.infact-text p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 30px;
+}
+.tremendous-light {
+    background-color: rgb(255, 248, 34);
+    padding-left: 5px;
+}
+.tremendous.clearfix {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 40px;
+    margin-top: 50px;
+}
+.in-fact.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+.infact-heading p {
+    font-size: 42px;
+    line-height: 59px;
+    font-style: italic;
+    font-family: "Dancing Script", Helvetica, sans-serif !important;
+}
+.less-line {
+    border-bottom: 2px solid rgb(180, 180, 180) !important;
+    width: 70%;
+    margin: 0 auto;
+    margin-bottom: 60px;
+}
+.tremendous-right {
+    margin-top: 25px;
+}
+.blood p {
+    font-size: 32px;
+    line-height: 42px;
+    text-align: center;
+    color: #000;
+    font-style: italic;
+}
+.blood {
+    background-color: rgb(255, 248, 34);
+    width: 88%;
+    margin: 0 auto;
+    padding: 0px 20px;
+}
+/* ==================================================
+ section28
+================================================== */
+.hero8 {
+  display: table;
+  position: relative;
+  background-image: url(https://www.liferenu.co/hosted/images/93/125fd9693940eb8d14f775d9c1896d/55484.png);
+  background-size: cover;
+  width: 100%;
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+.musclemass-head p {
+    font-size: 40px;
+    line-height: 52px;
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: 'Roboto Slab', serif;
+}
+.musclemass-list ul li {
+    list-style: none;
+    font-size: 21px;
+    line-height: 31px;
+    margin-bottom: 15px;
+}
+.for-pre p {
+    font-size: 32px;
+    line-height: 42px;
+    color: #000000;
+    font-family: 'Roboto Slab', serif;
+}
+.hormonest-left img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+.hormonest-left {
+    margin-top: 11px;
+}
+.for-pre1 p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 30px;
+}
+.muscle-mass {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 60px;
+}
+.musclemass-list ul li:before {
+    display: inline-block;
+    margin-left: -38px;
+   content: "\f44b";
+    float: left;
+    font-family: FontAwesome;
+    color: rgb(215, 18, 133);
+}
+/* ==================================================
+ section29
+================================================== */
+.crazy-head p {
+    font-size: 52px;
+    line-height: 68px;
+    text-align: center;
+    margin-bottom: 50px;
+    font-family: 'Roboto Slab', serif;
+}
+.left-preety {
+    width: 3%;
+    float: left;
+}
+.right-preety {
+    width: 97%;
+    float: left;
+    margin-top: 12px;
+}
+.right-preety ul li {
+    font-size: 24px;
+    line-height: 31px;
+    margin-bottom: 50px;
+    list-style: none;
+}
+.right-preety ul {
+    padding-left: 5px;
+}
+.section29 {
+    padding-top: 55px;
+    padding-bottom: 10px;
+}
+.crazy.clearfix {
+    width: 89%;
+    margin: 0 auto;
+}
+/* ==================================================
+ section30
+================================================== */
+
+.section30 {
+    padding-top: 50px;
+    padding-bottom: 25px;
+    background-color: rgb(239, 239, 239);
+    outline: none;
+}
+.database-right img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+.database-heading p {
+    font-size: 44px;
+    line-height: 57px;
+    text-align: center;
+    color: #000000;
+    margin-bottom: 45px;
+    font-family: 'Roboto Slab', serif;
+}
+.database-left p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 30px;
+}
+.database1.clearfix p {
+    font-size: 24px;
+    line-height: 24px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.havoc p {
+    font-size: 34px;
+    line-height: 44px;
+    text-align: center;
+}
+.havoc1 p {
+    font-size: 24px;
+    line-height: 34px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.havoc2 p {
+    font-size: 24px;
+    line-height: 34px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.just-heads p {
+    color: #d71285;
+    font-size: 56px;
+    line-height: 78px;
+    text-align: center;
+    font-style: italic;
+    font-family: "Dancing Script", Helvetica, sans-serif !important;
+    font-weight: 600;
+}
+.havoc {
+    padding: 8px 10px 3px;
+    margin: 0px auto;
+    background-color: rgb(240, 240, 240);
+    outline: none;
+    width: 70%;
+    max-width: 100%;
+    border-width: 1px;
+    border-style: dashed;
+    margin-bottom: 42px;
+}
+.database1.clearfix {
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+.database.clearfix {
+    width: 90%;
+    margin: 0 auto;
+}
+.database-right {
+    margin-top: 22px;
+}
+/* ==================================================
+ section31
+================================================== */
+
+.hero9 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/54/468a0f2e73492ebbb12b8f983f5f12/shape3.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    padding-top: 100px;
+    padding-bottom: 20px;
+}
+.especially-left img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+.especially-left {
+    margin-top: 30px;
+}
+.specially-head p {
+    font-size: 44px;
+    line-height: 57px;
+    color: #000000;
+    margin-bottom: 20px;
+    font-family: 'Roboto Slab', serif;
+}
+.specially-text p {
+    font-size: 24px;
+    line-height: 34px;
+    margin-bottom: 30px;
+}
+.especially.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* ==================================================
+ section32
+================================================== */
+
+.hero10 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/36/cf4cf00871454fa08adab045572f52/548.png);
+    width: 100%;
+    background-repeat: no-repeat;
+}
+.associatedd-head h2 {
+    font-size: 42px;
+    line-height: 55px;
+    margin-bottom: 20px;
+}
+.associatedd-list ul li {
+    font-size: 20px;
+    list-style: none;
+    margin-bottom: 14px;
+}
+.associatedd-text p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+.associatedd-text p b {
+    font-size: 23px;
+    font-weight: 700;
+    font-style: italic;
+}
+.associatedd-list ul li:before {
+    display: inline-block;
+    margin-left: -33px;
+    color: rgb(215, 18, 133);
+    font-size: 23px;
+    float: left;
+    font-family: FontAwesome;
+    margin-top: -2px;
+    content: "\f058";
+}
+.associatedd-list {
+    margin-bottom: 20px;
+}
+.associatedd.clearfix {
+    padding-bottom: 20px;
+    padding-top: 40px;
+}
+
+/* ==================================================
+ section33
+================================================== */
+.section33 {
+    padding-top: 90px;
+    padding-bottom: 90px;
+    outline: none;
+    background-color: rgb(241, 241, 241);
+}
+.canactually-head h2 {
+    text-align: center;
+    font-size: 52px;
+}
+.canactually-list {
+    border-bottom: 2px solid rgb(102, 102, 102);
+    width: 32%;
+    margin: 0 auto;
+    margin-bottom: 15px;
+}
+.canactually-text p {
+    font-size: 22px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+     margin-bottom: 30px;
+}
+.canactually-text1 p {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.canactually.clearfix {
+    padding: 30px 40px 10px;
+    margin: 0px auto;
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(129, 129, 129, 0.7);
+    outline: none;
+    width: 85%;
+    max-width: 100%;
+    border-width: 3px;
+    border-style: dashed;
+    border-radius: 5px;
+}
+span.and-today {
+    font-style: italic;
+    font-weight: 700;
+}
+
+/* ==================================================
+ section34
+================================================== */
+
+.hero11 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/e1/05bc752d4d4414a88880819b0d61a0/question-mark-1872665_1920.jpg);
+    width: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed !important;
+}
+.suffering-from.clearfix {
+    padding: 50px 60px 25px;
+    margin: 0px auto;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.91);
+    width: 90%;
+    max-width: 100%;
+}
+.suffering-head p {
+    font-size: 36px;
+    line-height: 47px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+}
+.suffering-list ul li {
+    margin-bottom: 20px;
+    font-size: 23px;
+    font-family: 'PT Sans', sans-serif;
+    list-style: none;
+}
+.suffering1 p {
+    margin-bottom: 20px;
+    font-size: 23px;
+    line-height: 28px;
+}
+.suffering-text p {
+    font-size: 24px;
+    line-height: 31px;
+    font-family: 'Roboto Slab', serif;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+.suffering-head1 p {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+span.hilight11 {
+    color: rgb(215, 18, 133);
+    font-weight: 600;
+}
+.suffering-line {
+    border-bottom: 2px solid rgb(102, 102, 102);
+    width: 35%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+.suffering-list ul li:before {
+    display: inline-block;
+    margin-left: -42px;
+    content: "\f059";
+    font-size: 25px;
+    float: left;
+    font-family: FontAwesome;
+    margin-top: 1px;
+    color: rgb(215, 18, 133);
+}
+
+
+/* ==================================================
+ section35
+================================================== */
+
+.hero12 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/5e/97c0cf065d4171bdb6d468e316680c/69895.jpg);
+    width: 100%;
+    background-repeat: no-repeat;
+}
+.cortisol1-lowers h2 {
+    font-weight: 600;
+    color: rgb(215, 18, 133);
+    font-family: "Dancing Script", Helvetica, sans-serif !important;
+    font-size: 72px;
+    margin-bottom: 5px;
+}
+.cortisol1-line {
+    border-bottom: 1px solid #333;
+    width: 31%;
+    margin-bottom: 25px;
+}
+.cortisol1-texts p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+.cortisol-lowers {
+    padding-top: 42px;
+    padding-bottom: 40px;
+    padding-right: 20px;
+}
+
+/* ==================================================
+ section36
+================================================== */
+
+.section36 {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    outline: none;
+    background-color: rgb(239, 237, 237);
+}
+.not-commonhed h2 {
+    color: #000000;
+    font-size: 52px;
+    line-height: 68px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.but-left p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 30px;
+}
+
+.but-right img {
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+    width: 100%;
+}
+
+.can-bee.clearfix h2 {
+    text-align: center;
+    font-size: 46px;
+    line-height: 60px;
+    margin-bottom: 20px;
+}
+
+.canbee-text p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.letmee-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+
+.let-mee1 p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 30px;
+}
+
+.letmee-down p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 30px;
+}
+.ability p {
+    font-size: 22px;
+    line-height: 31px;
+}
+p.startingsy {
+    font-style: italic;
+    font-weight: 700;
+}
+.letmee.clearfix {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+.letmee.clearfix {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+.letmee-down {
+    width: 85%;
+    margin: 0 auto;
+}
+.ability {
+    width: 85%;
+    margin: 0 auto;
+}
+.but-even.clearfix {
+    margin: 0 auto;
+    width: 97%;
+}
+.let-mee p {
+    font-size: 36px;
+    line-height: 47px;
+    font-family: 'Roboto Slab', serif;
+}
+.but-lines.clearfix {
+    border-bottom: 2px solid rgb(163, 163, 163);
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 31px;
+    margin-bottom: 15px;
+}
+.canbee-text {
+    width: 84%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+/* ==================================================
+ section37
+================================================== */
+.hero13 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/e5/f9053d252547dcb0a7514066124881/9595.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    padding-top: 70px;
+    padding-bottom: 40px;
+    background-size: cover;
+}
+.same-head h2 {
+    text-align: center;
+    font-size: 50px;
+    line-height: 65px;
+    margin-bottom: 20px;
+}
+
+.same-text p {
+    font-size: 22px;
+    line-height: 31px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.altogether-inner {
+    padding: 20px 59px 0px;
+    margin: 0px auto;
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(129, 129, 129, 0.7);
+    outline: none;
+    width: 85%;
+    max-width: 100%;
+    border-width: 3px;
+    border-style: dashed;
+    border-radius: 6px;
+    margin-bottom: 65px;
+    box-shadow: 0 2px 5px 2px rgba(0,0,0,0.3);
+}
+/* ==================================================
+ section38
+================================================== */
+.section38 {
+    background-color: #f6f6f6;
+}
+.food-seed p {
+    text-align: center;
+    font-size: 36px;
+    line-height: 47px;
+    color: #000000;
+    background-color: rgb(255, 248, 34);
+    font-family: 'Roboto Slab', serif;
+}
+.sunflower .col-sm-7 {
+    padding-left: 0;
+}
+.food-number {
+    margin-bottom: 40px;
+}
+.sunflower .col-sm-5 {
+    padding-right: 0;
+}
+.sunflower {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 22px;
+}
+.sunflower1 {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 22px;
+    margin-top: 70px;
+}
+.sunflower1.clearfix .col-sm-5 {
+    padding-left: 0;
+}
+
+.sunflower1.clearfix .col-sm-7 {
+    padding-right: 0px;
+}
+p.redy-ok {
+    font-weight: 700;
+    color: #d71285;
+}
+.thirfd {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+.sunflowering img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+
+.sunflower-text p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 30px;
+}
+.sun-italics {
+    width: 85%;
+    margin: 0 auto;
+}
+.sun-italics p {
+    font-size: 24px;
+    line-height: 34px;
+    font-style: italic;
+    text-align: center;
+}
+.disrupt-text p {
+    font-size: 24px;
+    line-height: 34px;
+    margin-bottom: 30px;
+}
+
+.disrupt-text {
+    width: 85%;
+    margin: 0 auto;
+    margin-top: 26px;
+}
+
+/* ==================================================
+ section39
+================================================== */
+.enough-inner {
+    padding: 30px 38px 7px;
+    margin: 35px auto 0px;
+    outline: none;
+    border-color: rgb(215, 18, 133);
+    width: 80%;
+    max-width: 100%;
+    border-width: 2px;
+    border-style: dashed;
+}
+.same-text1 p {
+    font-size: 22px;
+    line-height: 31px;
+    text-align: left;
+    margin-bottom: 25px;
+}
+.section39 {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+/* ==================================================
+ section40
+================================================== */
+.section40 {
+    padding-top: 50px;
+    padding-bottom: 20px;
+    outline: none;
+    background-color: rgb(239, 239, 239);
+}
+
+.unleashing-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+
+.unleashing-head p {
+    font-size: 38px;
+    line-height: 49px;
+    text-align: center;
+}
+
+.unleashing-right ul li {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 16px;
+    font-family: 'PT Sans', sans-serif;
+    list-style: none;
+}
+
+.starting-txt1 p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 25px;
+}
+
+.starting-txt p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 16px;
+}
+span.imd {
+    margin-right: 10px;
+}
+
+.unleashing.clearfix {
+    margin: 0 auto;
+    width: 85%;
+}
+.unleashing-head {
+    width: 83%;
+    margin: 0 auto;
+}
+.unleashing-inner.clearfix {
+    margin: 35px 0px 24px;
+}
+.starting-litesd p {
+    font-size: 26px;
+    line-height: 36px;
+    margin-bottom: 16px;
+    font-style: italic;
+}
+.starting-litesd {
+    background-color: rgb(255, 248, 34);
+}
+/* ==================================================
+ section41
+================================================== */
+
+.lifeback-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+.lifeback-text p {
+    margin-bottom: 25px;
+    font-size: 22px;
+    line-height: 31px;
+}
+
+.lifeback.clearfix {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.section41 {
+    padding-top: 100px;
+    padding-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+}
+.lifeback-head h2 {
+    font-size: 50px;
+    line-height: 65px;
+}
+
+/* ==================================================
+ section42
+================================================== */
+
+.hero14 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/53/ac0f6e2a1d4f01a31e2fb498fdfb9f/45.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    padding-top: 55px;
+    background-attachment: fixed !important;
+    padding-bottom: 55px;
+    background-size: cover;
+}
+.tribulus-head p {
+    font-size: 50px;
+    line-height: 65px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+    text-decoration: underline;
+}
+.tribulus-head1 p {
+    font-size: 44px;
+    line-height: 57px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+    color: #ffff;
+}
+.tribulus-head1 {
+    background-color: rgb(215, 18, 133);
+    width: 88%;
+    margin: 0 auto;
+    margin-bottom: 41px;
+    margin-top: 25px;
+}
+
+.tribulus-left p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 25px;
+}
+
+.tribulus-right img {
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+    width: 100%;
+}
+
+.tribulus.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+.tribulus-section .col-sm-8 {
+    padding-left: 0;
+}
+
+.tribulus-section .col-sm-4 {
+    padding-right: 0;
+}
+
+/* ==================================================
+ section43
+================================================== */
+
+.double-blind.clearfix {
+    width: 87%;
+    margin: 0 auto;
+}
+.section43 {
+    padding-top: 40px;
+    padding-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+}
+.double-blind.-inner .same-head {
+    margin-bottom: 35px;
+}
+p.new-lis {
+    font-style: italic;
+    color: #000000;
+    font-weight: 700;
+}
+.same-head11 h2 {
+    font-size: 50px;
+    line-height: 65px;
+    margin-bottom: 20px;
+}
+.same-text11 p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 25px;
+}
+/* ==================================================
+ section44
+================================================== */
+
+.hero15 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/c2/c88e4b723a4ef0a814435a2cb16300/3w4ew.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    padding-top: 40px;
+    padding-bottom: 20px;
+    background-size: cover;
+}
+.nutrient.clearfix {
+    padding: 35px 40px 0px;
+    margin: 35px auto 0px;
+    width: 90%;
+    max-width: 100%;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(114, 114, 114, 0.7);
+    border-width: 2px;
+    border-style: dashed;
+}
+
+.nutrient-head p {
+    text-align: center;
+    color: #d71285;
+    font-size: 46px;
+    font-weight: 700;
+    font-family: 'Roboto Slab', serif;
+}
+
+.nutrient-line {
+    border-bottom: 2px solid rgb(163, 163, 163);
+    width: 70%;
+    margin: 0 auto;
+}
+
+.nutrient-text p {
+    margin-bottom: 25px;
+    font-size: 22px;
+    line-height: 31px;
+}
+
+.nutrient-section {
+    margin-top: 60px;
+}
+/* ==================================================
+ section45
+================================================== */
+.hero16 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/20/ace054211644519ac48815735998f8/11215.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    padding-top: 40px;
+    padding-bottom: 50px;
+    background-size: cover;
+}
+
+/* ==================================================
+ section46
+================================================== */
+.flavanol-head p {
+    font-size: 44px;
+    font-family: 'Roboto Slab', serif;
+}
+
+
+.flavanol-list ul li {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 15px;
+    font-family: 'PT Sans', sans-serif;
+    list-style: none;
+}
+
+.flavanol-list ul li:before {
+    display: inline-block;
+    margin-left: -38px;
+    content: "\f00c";
+    float: left;
+    font-family: FontAwesome;
+    color: rgb(215, 18, 133);
+}
+
+.flavanol-line {
+    border-bottom: 2px solid rgb(163, 163, 163);
+    width: 27%;
+    margin-bottom: 40px;
+}
+
+.flavanol.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.section46 {
+    padding-bottom: 40px;
+    padding-top: 50px;
+}
+/* ==================================================
+ section47
+================================================== */
+
+.hero17 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/e6/e794ed90744bccba227f420ea1df48/52659.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    padding-top: 40px;
+    padding-bottom: 50px;
+    background-size: cover;
+}
+.exilent-head p {
+    font-size: 42px;
+    line-height: 55px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+    color: #000000;
+}
+.tribulusdd-section .tribulus-left {
+    margin-top: 50px;
+}
+.tribulusdd-section {
+    margin-top: 60px;
+}
+/* ==================================================
+ section48
+================================================== */
+
+.hero18 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/af/043fa3e92e43b8b1ed438653ccd2f2/32262.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    padding-top: 40px;
+    padding-bottom: 50px;
+    background-size: cover;
+}
+.longifolia-head p {
+    font-size: 50px;
+    line-height: 65px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+}
+.longifolia-section {
+    margin-top: 60px;
+}
+
+.longifolia-section .tribulus-left {
+    margin-top: 20px;
+}
+.regimen-head p {
+    font-size: 38px;
+    font-family: 'Roboto Slab', serif;
+}
+
+span.hilight-lines {
+    color: rgb(215, 18, 133);
+    font-weight: 600;
+    font-family: 'Roboto Slab', serif;
+}
+
+.regimen-section1 p {
+    font-size: 22px;
+    margin-bottom: 25px;
+    line-height: 31px;
+}
+.regimen.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+.section49 {
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+/* ==================================================
+ section50
+================================================== */
+.palmetto-box img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+
+.palmetto.-head p {
+    font-size: 50px;
+    text-align: center;
+}
+
+.palmetto-line {
+    border-bottom: 2px solid rgb(163, 163, 163);
+    width: 30%;
+    margin: 0 auto;
+}
+
+.palmetto-section.clearfix {
+    width: 85%;
+    margin-top: 50px !important;
+    margin-bottom: 50px !important;
+    margin: 0 auto;
+}
+
+.palmetto-txt p {
+    font-size: 22px;
+    line-height: 33px;
+    text-align: center;
+}
+
+.palmetto-narmal p {
+    margin-bottom: 30px;
+    font-size: 22px;
+    line-height: 31px;
+    text-align: center;
+}
+
+.palmetto-light {
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    font-style: italic;
+}
+b.itlic-two {
+    font-style: italic;
+}
+.minimizes-text p {
+    font-size: 24px;
+    line-height: 34px;
+    margin-bottom: 30px;
+}
+
+.minimizes-headings p {
+    font-size: 28px;
+    line-height: 39px;
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 40px;
+}
+
+.especially-headings p {
+    font-size: 44px;
+    line-height: 62px;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 40px;
+}
+
+.section50 {
+    padding-top: 45px;
+    background-color: rgb(239, 243, 247);
+}
+
+.minimizes-box.clearfix {
+    padding: 50px 32px 10px;
+    margin: 0px auto;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    border-color: rgb(215, 18, 133);
+    width: 85%;
+    max-width: 100%;
+    border-width: 2px;
+    border-style: dashed;
+    margin-bottom: 60px;
+}
+
+.palmetto-part.clearfix {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+.palmetto-light {
+    background-color: rgb(255, 248, 34);
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+/* ==================================================
+ section51
+================================================== */
+
+.hero19 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/4b/883d5839c74934a3df63994f76f916/545451.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.nutrients-head p {
+    font-size: 50px;
+    line-height: 70px;
+    font-family: 'Roboto Slab', serif;
+}
+
+.nutrients-text p {
+    font-size: 22px;
+    line-height: 31px;
+}
+
+.nutrients-italics p {
+    font-size: 26px;
+    line-height: 36px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.nutrients1-text p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 30px;
+}
+.nutrients-line {
+    border-bottom: 2px solid #000;
+    width: 40%;
+    margin-bottom: 30px;
+}
+
+.nutrients.clearfix .col-sm-7 {
+    padding: 61px 20px 5px;
+}
+/* ==================================================
+ section52
+================================================== */
+
+.section52 {
+    padding-top: 36px;
+    padding-bottom: 26px;
+    background-color: rgb(215, 18, 133);
+}
+
+.specifics-head h2 {
+    color: #fff;
+    font-size: 50px;
+    text-align: center;
+    line-height: 65px;
+    margin-bottom: 35px;
+}
+
+.specifics-text p {
+    font-size: 24px;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.specifics-text1 p {
+    font-size: 24px;
+    text-align: center;
+    color: #fff;
+}
+.specifics-line {
+    border-bottom: 1px solid #fff;
+    margin: 0 auto;
+    width: 82%;
+}
+.specifics.clearfix {
+    width: 90%;
+    margin: 0 auto;
+}
+.specifics-text1 {
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+
+.specifics-text {
+    margin-top: 25px;
+}
+
+/* ==================================================
+ section53
+================================================== */
+.clients-right img {
+    width: 100%;
+}
+
+.clients-head h2 {
+    font-size: 44px;
+    line-height: 57px;
+    text-align: center;
+}
+
+.clients-seeing p {
+    font-size: 20px;
+    line-height: 31px;
+    font-weight: 700;
+}
+.dosages-head1 p {
+    font-size: 22px;
+    line-height: 31px;
+    margin-bottom: 30px;
+}
+.dosager-line {
+    border-bottom: 1px solid #000;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+.section53 {
+    padding-top: 35px;
+    padding-bottom: 30px;
+    background-color: rgb(235, 234, 234);
+    outline: none;
+}
+
+.clients-section.clearfix {
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+.dosages-head {
+    width: 90%;
+}
+.clients.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+.clients-lose p {
+    font-size: 20px;
+    line-height: 29px;
+    margin-bottom: 30px;
+}
+
+.dosages-head p {
+    font-size: 30px;
+    line-height: 39px;
+}
+/* ==================================================
+ section54
+================================================== */
+.turneds h2 {
+    font-size: 40px;
+    text-align: center;
+    line-height: 52px;
+}
+
+.turneds-right p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 30px;
+}
+
+.awareness.clearfix p {
+    font-size: 22px;
+    line-height: 31px;
+}
+
+.turneds-left img {
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+    width: 100%;
+}
+
+.turneds-section.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.awareness.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.section54 {
+    padding-top: 40px;
+    padding-bottom: 20px;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+}
+
+.turneds {
+    margin-bottom: 42px;
+}
+/* ==================================================
+ section55
+================================================== */
+
+.females-right img {
+    width: 100%;
+}
+
+.section55 {
+    padding-top: 40px;
+    padding-bottom: 20px;
+    outline: none;
+    background-color: rgb(242, 242, 242);
+}
+
+.females-head h2 {
+    font-size: 50px;
+    text-align: center;
+}
+
+span.hilightf {
+    color: rgb(215, 18, 133);
+    font-weight: 600;
+    font-family: 'Roboto Slab', serif;
+    text-decoration: underline;
+}
+
+.females-lower p {
+    font-size: 26px;
+    line-height: 36px;
+    font-family: 'Roboto Slab', serif;
+    text-align: center;
+}
+
+.females-left p {
+    font-size: 24px;
+    line-height: 34px;
+}
+
+.femaless-list.clearfix ul li {
+    font-size: 24px;
+    line-height: 34px;
+    margin-bottom: 23px;
+    list-style: none;
+}
+.femaless-list.clearfix ul li:before {
+    content: '';
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    background-image: url(https://www.liferenu.co/hosted/images/b2/77b38d3e714ddc868704afc23735df/6.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: -9px;
+    margin-left: -55px;
+}
+
+.female-factor.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.femalessr-section.clearfix {
+    margin-top: 45px;
+    margin-bottom: 45px;
+}
+
+/* ==================================================
+ section56
+================================================== */
+.women-try-head h2 {
+    font-size: 50px;
+    line-height: 68px;
+    text-align: center;
+}
+.section56 {
+    padding-top: 30px;
+    padding-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+}
+.attacking-text p {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.look-full ul li {
+    font-size: 22px;
+    margin-bottom: 15px;
+    line-height: 31px;
+    list-style: none;
+}
+
+.spark-text.clearfix p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.trouble-spots p {
+    font-size: 24px;
+    font-style: italic;
+}
+
+.women-try.clearfix {
+    width: 90%;
+    margin: 0 auto;
+}
+.women-try-section.clearfix .col-sm-8 {
+    margin-left: 50px;
+    width: 61%;
+}
+.look-full ul li:before {
+    display: inline-block;
+    margin-left: -29px;
+    content: "\f101";
+    color: rgb(215, 18, 133);
+    float: left;
+    font-family: FontAwesome;
+    margin-top: 0px;
+    font-size: 28px;
+}
+
+.women-try-section.clearfix {
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.look-full {
+    margin-top: -12px;
+}
+
+/* ==================================================
+ section57
+================================================== */
+
+.hero20 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/21/1e6858f93f427d87c41e0672eb5521/pattern-2.png);
+    width: 100%;
+   padding-top: 60px;
+    padding-bottom: 60px;
+    
+}
+.finally-hear.clearfix {
+    padding: 30px 40px 15px;
+    margin: 0px auto;
+    background-color: rgb(255, 255, 255);
+    border-color: rgba(129, 129, 129, 0.7);
+    outline: none;
+    width: 85%;
+    max-width: 100%;
+    border-width: 3px;
+    border-style: dashed;
+}
+
+.finally-hear-text p {
+    font-size: 22px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.finally-hear-italics p {
+    font-size: 26px;
+    margin-bottom: 25px;
+    font-style: italic;
+    text-align: center;
+}
+
+.finally-hear1-text p {
+    font-size: 22px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.finally-hear-italics {
+    background-color: rgb(255, 248, 34);
+}
+
+.finally-hear-italics {
+    width: 70%;
+    margin: 0 auto;
+}
+
+/* ==================================================
+ section58
+================================================== */
+.hero21 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/6c/f55f4bf8fe49faac3dd5ce87d72a36/645585.png);
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 35px;
+    padding-bottom: 30px;
+}
+.toneup-head h2 {
+    font-size: 44px;
+    text-align: center;
+    line-height: 57px;
+}
+
+.toneup-text p {
+    font-size: 24px;
+    line-height: 36px;
+}
+
+.toneup-text1 p {
+    font-size: 22px;
+    line-height: 26px;
+    margin-bottom: 25px;
+}
+
+.toneup.clearfix {
+    width: 88%;
+    margin: 0 auto;
+}
+
+.toneup.clearfix .col-sm-8 {
+    width: 61%;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+
+.toneup-head {
+    margin-bottom: 50px;
+}
+
+/* ==================================================
+ section59
+================================================== */
+
+.hero22 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/3a/ac9eb803e7467ca1dcaae760657868/4555.png);
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 35px;
+    padding-bottom: 30px;
+}
+.mentioned-right img {
+    width: 100%;
+}
+
+.mentioned-top p {
+    font-size: 28px;
+    text-align: center;
+    line-height: 36px;
+}
+
+.mentioned-head p {
+    font-size: 50px;
+    text-align: center;
+    line-height: 65px;
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 0;
+    margin-top: 0px;
+}
+
+.mentioned-small p {
+    font-size: 40px;
+    text-align: center;
+    line-height: 52px;
+    font-family: 'Roboto Slab', serif;
+}
+.mentioned-box.clearfix {
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 55px;
+}
+.mentioned-left ul li {
+    font-size: 26px;
+    line-height: 36px;
+    margin-bottom: 20px;
+    list-style: none;
+    font-family: 'PT Sans', sans-serif;
+}
+
+/* ==================================================
+ section60
+================================================== */
+
+.nowlisten-top p {
+    font-size: 62px;
+    line-height: 81px;
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 0;
+}
+
+.nowlisten-head p {
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 3px;
+}
+
+.nowlisten-small p {
+    font-size: 44px;
+    line-height: 57px;
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 30px;
+}
+
+.nowlisten-text p {
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 30px;
+}
+
+.nowlisten-italic p {
+    font-size: 24px;
+    line-height: 34px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.nowlisten-line {
+    border-color: rgb(132, 132, 132);
+    border-top-width: 2px;
+    border-top-style: dashed;
+    width: 90%;
+    margin-bottom: 35px;
+}
+
+.nowlisten.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.section60 {
+    padding-top: 50px;
+    padding-bottom: 20px;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+}
+
+/* ==================================================
+ section61
+================================================== */
+
+.section61 {
+    padding-top: 55px;
+    padding-bottom: 20px;
+    outline: none;
+    background-color: rgb(242, 242, 242);
+    box-shadow: 0 2px 5px 2px rgba(0,0,0,0.4);
+}
+
+.getworse-top p {
+    font-size: 52px;
+    line-height: 68px;
+    font-family: 'Roboto Slab', serif;
+}
+
+.getworse-line {
+    border-top-width: 2px;
+    border-top-style: dashed;
+    width: 77%;
+    margin-bottom: 25px !important;
+    margin: 0 auto;
+    border-color: rgb(198, 197, 197);
+}
+
+.getworse-text p {
+    margin-bottom: 30px;
+    font-size: 20px;
+    line-height: 26px;
+}
+
+.getworse.clearfix {
+    width: 88%;
+    margin: 0 auto;
+}
+
+/* ==================================================
+ section62
+================================================== */
+
+.hero23 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/33/e7f376365746c6a2c0f6e7ca69c599/3555488.png);
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.rapidly-head p {
+    font-size: 34px;
+    line-height: 44px;
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 15px;
+}
+
+.rapidly-text p {
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 25px;
+}
+
+.rapidly-text p b {
+    text-decoration: underline;
+}
+
+.rapidly.clearfix {
+    padding-top: 47px;
+    padding-bottom: 20px;
+}
+
+/* ==================================================
+ section63
+================================================== */
+
+.factoronly-head p {
+    font-size: 52px;
+    line-height: 68px;
+    font-family: 'Roboto Slab', serif;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.factoronly-small p {
+    font-size: 18px;
+    line-height: 23px;
+    text-align: center;
+}
+.factoronly-left p {
+    margin-bottom: 25px;
+    font-size: 20px;
+    line-height: 26px;
+}
+.factoronly-right img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+.botm-img img {
+    width: 100%;
+}
+.factoronly.clearfix {
+    width: 90%;
+    margin: 0 auto;
+}
+.factoronly .col-sm-8 {
+    padding-right: 35px;
+    padding-left: 0;
+}
+.section63 {
+    padding-top: 50px;
+    padding-bottom: 60px;
+    outline: none;
+    background-color: rgb(239, 236, 236);
+}
+.factoronly-small {
+    width: 75%;
+    margin: 0 auto;
+    margin-bottom: 40px;
+}
+/* ==================================================
+ section64
+================================================== */
+
+.hero24 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/a4/f21e547be0443eadd85a999d45ae0c/gvhwe0mu5dck.jpg);
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.allwalks.clearfix {
+    padding: 55px 35px 27px;
+    margin: 0px auto;
+    outline: none;
+    width: 85%;
+    max-width: 100%;
+    color: rgb(0, 0, 0);
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.allwalks-head p {
+    text-align: center;
+    font-size: 50px;
+    line-height: 65px;
+    font-family: 'Roboto Slab', serif;
+}
+
+.allwalks-text p {
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 25px;
+}
+
+.allwalks-italic p {
+    font-size: 20px;
+    line-height: 26px;
+}
+
+.allwalks-text p b {
+    text-decoration: underline;
+}
+
+/* ==================================================
+ section65
+================================================== */
+.hero25 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/26/153e7b69e747e9b7cae00042f4d457/2366.png);
+    width: 100%;
+    padding-top: 50px;
+    padding-bottom: 15px;
+}
+.butbefore-right img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+
+
+.butbefore-head p {
+    font-size: 50px;
+    line-height: 65px;
+    font-family: 'Roboto Slab', serif;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.butbefore-small p {
+    font-size: 20px;
+    line-height: 26px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.butbefore-text p {
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.butbefore-italic p {
+    font-size: 24px;
+    line-height: 31px;
+    text-align: center;
+}
+
+.butbefore-italic p b {
+    font-style: italic;
+}
+
+.butbefore-left p {
+    font-size: 22px;
+    line-height: 29px;
+    border-bottom: 1px solid rgb(190, 190, 190);
+    padding-bottom: 18px;
+}
+
+.butbefore-left p:last-child {
+    border: none;
+}
+
+.butbefore-italic {
+    margin-bottom: 35px !important;
+    background-color: rgb(255, 248, 34);
+    width: 73%;
+    margin: 0 auto;
+}
+
+.butbefore.clearfix {
+    width: 88%;
+    margin: 0 auto;
+}
+
+.butbefore-text {
+    margin-bottom: 45px !important;
+    margin: 0 auto;
+    width: 87%;
+}
+/* ==================================================
+ section66
+================================================== */
+
+.hero26 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/d7/22d07b46b0422fb93225aa06e44b77/887.png);
+    width: 100%;
+    padding-top: 35px;
+    padding-bottom: 15px;
+}
+.recommend-img img {
+    width: 65%;
+    margin-bottom: 25px;
+    margin-top: 35px;
+}
+
+.recommend-img {
+    text-align: center;
+}
+
+.recommend-small p {
+    font-size: 24px;
+    line-height: 31px;
+    text-align: center;
+    font-style: italic;
+}
+
+.recommend-text p {
+    font-size: 20px;
+    line-height: 26px;
+    margin-bottom: 25px;
+}
+
+span.trust-me {
+    font-style: italic;
+}
+
+.recommend.clearfix {
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* ==================================================
+ section67
+================================================== */
+.runout-head p {
+    font-size: 52px;
+    line-height: 68px;
+    font-family: 'Roboto Slab', serif;
+}
+
+.runout-small p {
+    font-size: 24px;
+    line-height: 31px;
+}
+
+.runout-right p {
+    font-size: 24px;
+    line-height: 31px;
+    margin-bottom: 35px;
+}
+
+b.unline {
+    text-decoration: underline;
+}
+
+.runout-left {
+    width: 5%;
+    float: left;
+}
+span.pree {
+    font-style: italic;
+}
+.runout-right {
+    width: 95%;
+    float: left;
+    margin-top: 8px;
+}
+
+.runout.clearfix {
+    width: 92%;
+    margin: 0 auto;
+}
+
+.runout-small {
+    margin-bottom: 50px;
+}
+
+.section67 {
+    padding-top: 50px;
+    padding-bottom: 5px;
+    background-color: rgb(255, 255, 255);
+}
+/* ==================================================
+ section68
+================================================== */
+
+.section68 {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(241, 241, 241);
+}
+
+.choosefml-right img {
+    width: 100%;
+}
+
+.choosefml-small1 p {
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 25px;
+}
+
+.choosefml-small p {
+    font-size: 22px;
+    line-height: 29px;
+    text-align: center;
+}
+
+.choosefml-left p {
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 25px;
+}
+
+.choosefml-section.clearfix {
+    width: 95%;
+    margin: 0 auto;
+    margin-bottom: 45px;
+}
+
+.choosefml-section1.clearfix {
+    width: 95%;
+    margin: 0 auto;
+}
+.choosefml-line.clearfix {
+    border-color: rgb(163, 163, 163);
+    border-top-width: 2px;
+    border-top-style: dashed !important;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 40px;
+}
+.choosefml-small1 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.choosefml-small {
+    width: 81%;
+    margin: 0 auto;
+    margin-top: 30px !important;
+}
+
+/* ==================================================
+ section69
+================================================== */
+.specifically-img img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+
+.specifically-head p {
+    font-size: 28px;
+    line-height: 36px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.specifically-small p {
+    font-size: 48px;
+    line-height: 62px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.specifically-section.clearfix {
+    width: 52%;
+    margin: 0 auto;
+}
+
+.specifically-head {
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+
+.section69 {
+    padding-top: 50px;
+    padding-bottom: 33px;
+    background-color: rgb(255, 255, 255);
+}
+/* ==================================================
+ section70
+================================================== */
+.somesort-left img {
+    width: 100%;
+    border: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    background: #fff;
+}
+.somesort-left1 img {
+    width: 100%;
+}
+
+.somesort-right p {
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 25px;
+}
+
+.somesort-box.clearfix p {
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 25px;
+}
+
+.somesort-text1 p {
+    font-size: 24px;
+    line-height: 31px;
+    font-style: italic;
+}
+.somesort-box.clearfix {
+    padding: 30px 40px 5px;
+    margin: 35px auto 0px;
+    outline: none;
+    width: 90%;
+    max-width: 100%;
+    border-color: rgba(150, 150, 150, 0.7);
+    border-width: 2px;
+    border-style: dashed;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.somesort-box.clearfix b {
+    color: #d71285;
+}
+
+.somesort-section1.clearfix p b {
+    color: #d71285;
+}
+
+.somesort-section.clearfix p b {
+    color: #d71285;
+}
+.somesort-section.clearfix {
+    margin-top: 45px !important;
+    margin-bottom: 50px !important;
+    margin: 0 auto;
+    width: 95%;
+}
+.somesort-text1 {
+    background-color: rgb(255, 248, 34);
+}
+
+span.unders {
+    text-decoration: underline;
+    color: #d71285;
+}
+.somesort-section1.clearfix {
+    margin: 0 auto;
+    width: 95%;
+}
+.somesort-left1 {
+    margin-top: 60px;
+}
+span.unlibl {
+    text-decoration: underline;
+}
+
+.section70 {
+    padding-top: 35px;
+    padding-bottom: 40px;
+    background-color: rgb(239, 239, 239);
+    outline: none;
+}
+/* ==================================================
+ section71
+================================================== */
+
+.bottlesof-left img {
+    width: 100%;
+}
+.bottlesof-section.clearfix {
+    margin-top: 50px !important;
+    width: 95%;
+    margin: 0 auto;
+}
+.section71 {
+    padding-top: 35px;
+    padding-bottom: 15px;
+    background-color: rgb(255, 255, 255);
+}
+.bottlesof-right p {
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 25px;
+}
+
+.onlybtl p {
+    font-size: 22px;
+    line-height: 29px;
+    font-style: italic;
+    font-weight: 600;
+    color: #d71285;
+    margin-bottom: 0px;
+}
+/* ==================================================
+ section72
+================================================== */
+.forget-right img {
+    width: 100%;
+}
+
+.forget-small p {
+    text-align: center;
+    font-size: 22px;
+    line-height: 29px;
+}
+
+.forget-left p {
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 30px;
+}
+
+.forget-bottm.clearfix p {
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 30px;
+}
+
+.forget-left p b {
+    font-style: italic;
+}
+.forget-section.clearfix .col-sm-9 {
+    padding-left: 0;
+}
+
+.section72 {
+    padding-top: 35px;
+    padding-bottom: 5px;
+    background-color: rgb(241, 241, 241);
+}
+
+.forget-section.clearfix {
+    width: 94%;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+.forget-bottm.clearfix {
+    width: 94%;
+    margin: 0 auto;
+}
+/* ==================================================
+ section73
+================================================== */
+.nicediscount.clearfix {
+    padding: 22px 25px 5px;
+    margin: 30px auto 0px;
+    outline: none;
+    background-color: rgb(235, 235, 235);
+    width: 90%;
+    max-width: 100%;
+    border-width: 2px;
+    border-style: dashed;
+}
+.nicediscount-head p {
+    text-align: center;
+    font-size: 47px;
+    line-height: 62px;
+    font-family: 'Roboto Slab', serif;
+}
+.nicediscount-text p {
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 30px;
+}
+
+.section73 {
+    padding-top: 40px;
+    padding-bottom: 60px;
+    background-color: rgb(255, 255, 255);
+}
+/* ==================================================
+ section74
+================================================== */
+.easypart-small p {
+    font-size: 24px;
+    line-height: 31px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.easypart-bg p {
+    font-size: 24px;
+    line-height: 31px;
+    font-style: italic;
+    font-weight: 600;
+    text-align: center;
+}
+
+.easypart-text p {
+    font-size: 24px;
+    line-height: 31px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.easypart-bg {
+    background-color: rgb(255, 248, 34);
+    width: 75%;
+    margin: 0 auto;
+    margin-top: 35px;
+    margin-bottom: 25px;
+}
+
+.easypart-small p b {
+    text-decoration: underline;
+}
+
+.easypart-bg p b {
+    text-decoration: underline;
+}
+
+span.monys {
+    font-style: italic;
+}
+
+.section74 {
+    padding-top: 30px;
+    padding-bottom: 5px;
+    background-color: rgb(241, 241, 241);
+}
+
+.easypart.clearfix {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* ==================================================
+ section75
+================================================== */
+
+.hero27 {
+    display: table;
+    position: relative;
+    background-image: url(https://www.liferenu.co/hosted/images/fc/213365c4a949ea81bae57a9c00315e/484.png);
+    width: 100%;
+    padding-top: 35px;
+    padding-bottom: 60px;
+}
+.factorright-img img {
+    width: 25%;
+}
+
+.factorright-inner {
+    text-align: center;
+    padding: 37px 22px 28px;
+    background-color: rgb(255, 255, 255);
+    height: 221px;
+}
+
+.factorright-text p {
+    font-size: 18px;
+    line-height: 23px;
+}
+
+.factorright-img {
+    margin-bottom: 20px;
+}
+
+.factorright-section.clearfix {
+    margin-bottom: 40px;
+    margin-top: 80px;
+}
+
+.factorright-inner:hover {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border: dashed 2px #424242;
+    background-color: white;
+}
+
+/* ==================================================
+ section76
+================================================== */
+.confidents-section .same-head h2 {
+    text-align: left !important;
+}
+.confidents.clearfix {
+    margin: 0 auto;
+    width: 95%;
+}
+.confidents-right {
+    margin-top: 100px;
+}
+.confidents-section .col-sm-8 {
+    margin-top: 55px;
+}
+
+.confidents-right img {
+    width: 100%;
+}
+
+.confidents-left p {
+    font-size: 24px;
+    line-height: 31px;
+    margin-bottom: 30px;
+}
+
+.confidents-left p b {
+    font-style: italic;
+}
+/* ==================================================
+ section77
+================================================== */
+.section77 {
+    padding-top: 75px;
+    padding-bottom: 35px;
+    background-color: rgb(239, 239, 239);
+}
+
+.frustrating-left img {
+    width: 60%;
+}
+.frustrating-left {
+    text-align: center;
+    margin-top: 8px;
+}
+.frustrating-section2.clearfix {
+    width: 95%;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+.frustrating-section3.clearfix {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.frustrating-section4.clearfix {
+    width: 95%;
+    margin: 0 auto;
+    margin-top: 25px;
+}
+
+.frustrating-bottom p {
+    font-size: 22px;
+    line-height: 24px;
+    margin-bottom: 25px;
+}
+
+.frustrating-section5.clearfix {
+    margin: 0 auto;
+    width: 95%;
+}
+.frustrating-read p {
+    font-size: 34px;
+    line-height: 52px;
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 0;
+}
+
+.frustrating-left1 p {
+    font-size: 22px;
+    line-height: 24px;
+    margin-bottom: 25px;
+}
+
+.frustrating-list ul li {
+    font-size: 22px;
+    line-height: 24px;
+    margin-bottom: 25px;
+    list-style: none;
+}
+
+.frustrating-left2 p {
+    font-size: 22px;
+    line-height: 24px;
+    margin-bottom: 25px;
+}
+
+.confidents-right1 img {
+    width: 100%;
+    border: 1px solid rgba(0,0,0,0.15);
+    border-bottom: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.confidents-right2 img {
+    width: 100%;
+    border: 1px solid rgba(0,0,0,0.15);
+    border-bottom: 2px solid rgba(0,0,0,0.15);
+    padding: 5px !important;
+    border-radius: 5px;
+    background: #fff;
+}
+.think-just p {
+    font-size: 34px;
+    line-height: 44px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.frustrating-list ul li:before {
+    display: inline-block;
+    margin-left: -40px;
+    content: "\f059";
+    font-size: 25px;
+    float: left;
+    font-family: FontAwesome;
+    margin-top: 1px;
+    color: rgb(215, 18, 133);
+}
+
+.frustrating-section.clearfix {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: 0px auto;
+    width: 90%;
+    max-width: 100%;
+    outline: none;
+    border-color: rgba(23, 23, 23, 0.7);
+    border-width: 2px;
+    border-style: solid;
+}
+
+/* ==================================================
+ section78
+================================================== */
+
+.rightnowimg img {
+    width: 100%;
+}
+
+.rightnow-head h2 {
+    font-size: 44px;
+    line-height: 57px;
+    margin-bottom: 25px;
+}
+
+.rightnow-right p {
+    font-size: 22px;
+    line-height: 29px;
+    margin-bottom: 25px;
+}
+
+.rightnow-txt p {
+    font-size: 35px;
+    line-height: 49px;
+    font-family: 'Roboto Slab', serif;
+    text-align: center;
+}
+
+.rightnow-section.clearfix {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.section78 {
+    padding-top: 55px;
+    padding-bottom: 36px;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+}
+
+.rightnow-inner {
+    margin-top: 50px !important;
+    margin: 0 auto;
+    width: 87%;
+}
+
+/* ==================================================
+ section79
+================================================== */
+
+.payments-img img {
+    width: 100%;
+}
+
+.card-icons img {
+    width: 50%;
+}
+.card-icons {
+    text-align: center;
+    margin-top: 40px;
+}
+.payments-day img {
+    width: 100%;
+}
+.payments-list {
+    margin-left: 15px;
+    margin-bottom: 40px;
+}
+.section79 {
+    padding-top: 60px;
+    padding-bottom: 50px;
+    outline: none;
+    background-color: rgba(7, 7, 7, 0.87);
+}
+.payments-box {
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 2px 5px 2px rgba(0,0,0,0.4);
+    padding-bottom: 61px;
+}
+.payments-btns a {
+    color: rgb(255, 255, 255);
+    background-color: rgb(215, 18, 133);
+    font-size: 25px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
+    border-radius: 4px;
+    border: 1px solid rgba(0,0,0,0.1);
+    padding: 13px 35px;
+    text-decoration: none;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+}
+.payments-btns {
+    text-align: center;
+}
+
+.payments-name {
+    background-color: rgb(7, 7, 7);
+    padding: 4px 0px;
+}
+.payments-btns a i {
+    margin-right: 13px;
+}
+.payments-name p {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 0;
+    font-size: 30px;
+    font-weight: 700;
+    font-family: 'Oswald', sans-serif;
+}
+.centered {
+    position: absolute;
+    top: 24%;
+    font-size: 27px;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    font-family: 'Roboto Slab', serif;
+    width: 100%;
+}
+.payments-day {
+    position: relative;
+}
+.payments-value p {
+    color: #d71285;
+    font-weight: 700;
+    font-size: 57px;
+    font-family: 'Lato', sans-serif;
+}
+
+.payments-each p {
+    color: #d71285;
+    font-size: 20px;
+    margin: 0px;
+     font-family: 'Lato', sans-serif;
+}
+p.line-btm {
+    border-bottom: 1px solid #d71285;
+    width: 48%;
+    margin: 0 auto;
+}
+.payments-value {
+    width: 50%;
+    float: left;
+}
+.best-name {
+    background-color: rgb(215 18 133);
+    padding: 4px 0px;
+}
+
+.best-name p {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 0;
+    font-size: 30px;
+    font-weight: 700;
+    font-family: 'Oswald', sans-serif;
+}
+.payments-each {
+    width: 50%;
+    float: left;
+    text-align: center;
+    margin-top: 13px;
+}
+.payments-list ul li {
+    font-size: 15px;
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-family: 'Lato', sans-serif;
+}
+.payments-list ul li:before {
+    display: inline-block;
+    margin-left: -27px;
+    color: rgb(39 39 39);
+    font-size: 19px;
+    float: left;
+    font-family: FontAwesome;
+    margin-top: -3px;
+    content: "\f058";
+}
+.payments-number {
+    width: 45%;
+    margin: 0 auto !important;
+}
+.payments-img1 img {width: 45%;margin-bottom: 39px;}
+
+.payments-img2 img {
+    width: 95%;
+    margin-bottom: 52px;
+}
+
+.payments-img3 img {
+    width: 70%;
+    margin-bottom: 52px;
+}
+.payments-box:hover {
+    border: 1px solid #cd124e !important;
+    transition: all .3s !important;
+    transform: scale(1.04) !important;
+}
+.payments-img1 {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.payments-img2 {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.payments-img3 {
+    text-align: center;
+    margin-top: 55px;
+}
+
+
+
+
+
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+    
+ .jenny-head h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    line-height: 38px;
+}
+.but {
+    width: 100%;
+    text-align: center;
+}
+.left-ring p {
+    font-size: 20px;
+    text-align: center;
+}
+.jenny-head {
+    width: 80%;
+    margin: 0 auto;
+}
+.hero {
+    background-image: unset;
+}
+.keto-text p {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+.moody p {
+    font-size: 21px;
+}
+.dotted {
+    width: 58%;
+    margin-top: 14px;
+}
+.old-mother p {
+    line-height: 37px;
+    font-size: 26px;
+}
+.old-mother {
+    width: 100%;
+}
+.keto-left p {
+    font-size: 20px;
+    line-height: 32px;
+}
+.keto-left {
+    width: 100%;
+}
+.agin h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.keto-list ul li {
+    font-size: 22px;
+    line-height: 38px;
+}
+.keto-list ul li:before {
+    margin-left: -35px;
+    font-size: 25px;
+    margin-top: 0px;
+}
+.section3 {
+    padding-top: 50px;
+}
+.she-cries-inner {
+    margin-top: 40px;
+}
+.she-cries-inner h2 {
+    font-size: 35px;
+}
+.section4 {
+    padding-top: 17px;
+    background-color: rgb(255, 242, 242) !important;
+}
+.sarah-section {
+    width: 97%;
+}
+.driv p {
+    font-size: 25px;
+    line-height: 36px;
+}
+.motivation {
+    width: 91%;
+}
+.section5 {
+    padding: 36px 0px;
+}
+.driv {
+    margin-bottom: 30px;
+}
+.eay-text {
+    margin-top: 30px;
+}
+.pleas p {
+    font-size: 22px;
+}
+.eay-text p {
+    font-size: 20px;
+
+}
+.movtion-section.clearfix {
+    margin-bottom: 4px;
+}
+.red-part p {
+    font-size: 22px;
+}
+.walk-awy p {
+    font-size: 22px;
+}
+.red-part {
+    margin-bottom: 20px;
+}
+.hero1 {
+    background-image: unset;
+    padding-top: 1px;
+}
+
+.truth-section {
+    padding: 20px 18px;
+    width: 96%;
+}
+.finlay p {
+    font-size: 30px;
+}
+.diets p {
+    font-size: 20px;
+   line-height: 30px;
+}
+.revels p {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.section7 {
+    padding-top: 0px;
+    padding-bottom: 42px;
+}
+.plus-head p {
+    font-size: 25px;
+    line-height: 40px;
+}
+.plus-head {
+    width: 97%;
+    margin: 0 auto;
+}
+.food-img1 {
+    margin-bottom: 33px;
+}
+.food-section.clearfix {
+    width: 98%;
+    margin-bottom: 0px;
+}
+.food-section1.clearfix {
+    width: 100%;
+}
+.lack p {
+    font-size: 20px;
+}
+.lack p:before {
+    margin-left: -40px;
+    font-size: 27px;
+    margin-top: 0px;
+}
+.hads p {
+    font-size: 25px;
+    line-height: 35px;
+}
+.truth-section1 {
+    padding: 19px 15px 10px;
+    width: 95%;
+}
+ .sarah-heading h2 {
+    font-size: 40px;
+}   
+.finlays p {
+    font-size: 30px;
+    line-height: 40px;
+}
+.section9 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+   
+ .talking p {
+    font-size: 26px;
+    line-height: 38px;
+}
+.hero3 {
+    padding-bottom: 20px;
+}
+.healthy-section.clearfix {
+    width: 100%;
+}
+.chrg-img img {
+    width: 24%;
+}
+.healthy-inner {
+    height: auto;
+    margin-bottom: 30px;
+    background-color: unset;
+}
+.hero4 {
+    padding-top: 55px;
+    padding-bottom: 50px;
+}
+.however-section {
+    padding-top: 28px;
+    width: 95%;
+}
+.however-text p {
+    font-size: 27px;
+    line-height: 36px;
+}
+.however-text1 p {
+    font-size: 20px;
+}
+.hormones p {
+    font-size: 20px;
+}
+.faults p {
+    font-size: 23px;
+    margin-bottom: 30px;
+}
+.section12 {
+    padding-top: 36px;
+}
+.diets-text p {
+    font-size: 23px;
+    line-height: 37px;
+    margin-bottom: 30px;
+}
+.diets-text {
+    width: 95%;
+    margin: 0 auto;
+}
+.diets-text p br {
+    display: none;
+}
+.said-about {
+    width: 90%;
+}
+.said-about p {
+    font-size: 20px;
+}
+
+.fact-list {
+    width: 95%;
+}
+.fact-list ul {
+    padding-left: 2px;
+}
+.fact-list ul li {
+    font-size: 20px;
+}
+.blame p {
+    font-size: 27px;
+    line-height: 40px;
+}
+.good-chance.clearfix {
+    width: 94%;
+    margin: 0 auto;
+}
+.blame p br {
+    display: none;
+}
+.unresponsive p {
+    font-size: 20px;
+}
+.unresponsive1 p {
+    font-size: 20px;
+}
+.unresponsive3 p {
+    font-size: 20px;
+}
+.unresponsive4 p {
+    font-size: 20px;
+}
+.hero5 {
+    padding-top: 38px;
+
+}
+.bounce1 img {
+    width: 8%;
+}
+.feel-text p {
+    font-size: 26px;
+    line-height: 43px;
+    margin-bottom: 10px;
+}
+.look-feel p {
+    font-size: 20px;
+}
+.hero6 {
+    background-image: unset;
+}
+.for-too p {
+    font-size: 26px;
+    line-height: 59px;
+}
+.section15 {
+    padding-top: 25px;
+}
+
+.many-womens.clearfix {
+    width: 95%;
+}
+.unaware-too p {
+    font-size: 22px;
+}
+.unaware-too1 p {
+    font-size: 20px;
+}
+.leval-line {
+    margin-bottom: 20px;
+}
+.likely p {
+    font-size: 20px;
+}
+.likely1 p {
+    font-size: 20px;
+}
+.nears p {
+    font-size: 21px;
+}
+.common-heading p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.commons.clearfix {
+    width: 95%;
+}
+.particular p {
+    font-size: 22px;
+}
+.ertainly-text p {
+    font-size: 20px;
+}
+.certainly-section {
+    margin-bottom: 10px;
+}
+.destroying-text p {
+    font-size: 20px;
+    line-height: 29px;
+}
+
+.circulating p {
+    font-size: 20px;
+    line-height: 31px;
+    margin-top: 17px;
+}
+
+.section16 {
+    padding-bottom: 20px;
+}
+
+.hormons-head p {
+    font-size: 34px;
+    line-height: 41px;
+}
+.hormons-box {
+    padding-top: 0px;
+    margin: 0px auto 0px;
+    background-color: unset;
+    width: 95%;
+}
+.hormons-box p {
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+.hormons-line {
+    margin-bottom: 25px;
+}
+
+.section17 {
+    padding-bottom: 8px;
+}
+.sarah-fawcett.clearfix {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.sarah-fawcett-head p {
+    font-size: 34px;
+    line-height: 42px;
+}
+.fitness-text p {
+    font-size: 20px;
+}
+.just-rently p {
+    font-size: 20px;
+}
+.blast.clearfix {
+    padding: 18px 14px 20px;
+
+}
+.blast-heading p {
+    font-size: 33px;
+    line-height: 50px;
+}
+
+.blast-text p {
+    font-size: 20px;
+    margin-bottom: 17px;
+}
+.section20 {
+    padding-top: 50px;
+}
+.section20 .container {
+    width: 100%;
+}
+.much-bigger p {
+    font-size: 20px;
+}
+.listen-section.clearfix {
+    width: 93%;
+    margin: 0 auto;
+}
+.listen-section p {
+    font-size: 20px;
+}
+.armed-heading p {
+    font-size: 26px;
+    line-height: 38px;
+}
+.armed-text p {
+    font-size: 20px;
+    line-height: 29px;
+}
+.armed-text {
+    width: 95%;
+    margin: 0 auto;
+}
+.can-lights img {
+    width: 93%;
+}
+.can-lights {
+    margin-top: 25px;
+}
+.can-arow img {
+    width: 8%;
+}
+.greatly {
+    padding: 17px 2px 16px;
+}
+.fatloss p {
+    font-size: 22px;
+    line-height: 29px;
+}
+.greatly-img img {
+    margin-bottom: 10px;
+}
+.diminish p {
+    font-size: 31px;
+    line-height: 40px;
+}
+.levels-rise p {
+    font-size: 26px;
+    line-height: 37px;
+}
+.level-hips p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.satisfied.clearfix {
+    width: 95%;
+}
+.satisfied.clearfix .col-sm-8 {
+    margin-top: 25px;
+}
+.extra-process {
+    width: 93%;
+}
+
+.extra-processing p {
+    font-size: 24px;
+}
+.food-cravings {
+    margin-bottom: 0px;
+}
+.effict-head p {
+    font-size: 27px;
+    line-height: 48px;
+}
+.effct-text1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.tellings p {
+    font-size: 20px;
+}
+.cortisol p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.tellings {
+    margin-bottom: 20px;
+}
+.sketetal-img img {
+    width: 80%;
+}
+.sketetal-img {
+    text-align: center;
+}
+.snapshot-head p {
+    font-size: 26px;
+    line-height: 37px;
+}
+.snapshot-head p br {
+    display: none;
+}
+.cortisal-img {
+    width: 90%;
+}
+.cortisal-text br {
+    display: none;
+}
+.cortisal-text {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.cortisal-text1 {
+    width: 95%;
+    margin: 0 auto;
+}
+.cortisal-text3 {
+    width: 91%;
+}
+.cortisal-text2 {
+    width: 95%;
+    margin: 0 auto;
+}
+.cortisal-text3 p {
+    font-size: 20px;
+}
+.cortisal-text4 {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.cortisal-text5 {
+    width: 95%;
+    margin: 0 auto;
+}
+.cortisal-text p {
+    font-size: 24px;
+    line-height: 35px;
+}
+.section24 {
+    padding: 25px 0px;
+}
+.nature-head p {
+    font-size: 27px;
+    line-height: 40px;
+}
+.for-it p {
+    font-size: 25px;
+    line-height: 30px;
+}
+
+.carbohydrates-box {
+    padding: 29px 20px 35px;
+    height: auto;
+    margin-bottom: 20px;
+}
+.carbohydrates-img img {
+    width: 29%;
+}
+.carbohydrates-section {
+    margin-bottom: 0;
+}
+.boosts-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.boosts-text1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.boosts-text {
+    margin: 0 auto;
+    width: 93%;
+}
+.boosts-text1 {
+    margin: 0 auto;
+    width: 93%;
+}
+.boosts-arow img {
+    width: 7%;
+}
+.caveman-box p {
+    font-size: 20px;
+    line-height: 31px;
+}
+.caveman-box {
+    padding: 20px 18px 12px;
+}
+.running-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.running-text {
+    width: 90%;
+    margin: 0 auto;
+}
+.section25 {
+    padding-top: 32px;
+    padding-bottom: 9px;
+}
+.researchers-box {
+    padding: 15px 18px 30px;
+}
+.university-head p {
+    font-size: 22px;
+    line-height: 34px;
+}
+.university-head {
+    width: 95%;
+}
+.researchers-left ul li {
+    font-size: 18px;
+    line-height: 28px;
+}
+.producing-head p {
+    font-size: 27px;
+    line-height: 38px;
+}
+
+.producing-box {
+    padding: 28px 7px 7px;
+    width: 95%;
+}
+.producing-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.tremendous.clearfix {
+    width: 95%;
+    margin-bottom: 0px;
+}
+.less-line {
+    border-bottom: 1px solid rgb(0 0 0) !important;
+    margin-bottom: 29px;
+}
+.in-fact.clearfix {
+    width: 95%;
+}
+.blood p {
+    font-size: 20px;
+    line-height: 29px;
+}
+
+.blood {
+    margin-top: 40px;
+}
+
+.muscle-mass {
+    width: 95%;
+    margin-bottom: 30px;
+}
+.musclemass-head p {
+    font-size: 28px;
+    line-height: 41px;
+    margin-bottom: 25px;
+    
+}
+.musclemass-list ul li {
+    font-size: 20px;
+    line-height: 28px;
+}
+.for-pre p {
+    font-size: 22px;
+    line-height: 35px;
+}
+.hormonest-right {
+    margin-top: 40px;
+}
+.for-pre1 {
+    margin-top: 20px;
+}
+.section29 {
+    padding-top: 28px;
+}
+.crazy-head p {
+    font-size: 27px;
+    line-height: 44px;
+    margin-bottom: 24px;
+}
+.left-preety {
+    display: none;
+}
+.right-preety ul li {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 20px;
+    font-family: 'PT Sans', sans-serif;
+}
+
+.database-heading p {
+    font-size: 22px;
+    line-height: 36px;
+    margin-bottom: 25px;
+}
+
+.database.clearfix .col-sm-7 {
+    padding: 0;
+}
+.database-left p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.database.clearfix .col-sm-5 {
+    padding: 0;
+}
+.database1.clearfix {
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+.database1.clearfix p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.havoc p {
+    font-size: 25px;
+    line-height: 31px;
+
+}
+.havoc {
+    width: 90%;
+}
+.havoc1 p {
+    font-size: 20px;
+    line-height: 29px;
+}
+.section30 {
+    padding-bottom: 0px;
+}
+.havoc1 {
+    width: 95%;
+    margin: 0 auto;
+}
+.just-heads p {
+    font-size: 30px;
+    line-height: 50px;
+}
+.havoc2 p {
+    font-size: 20px;
+    line-height: 31px;
+}
+.havoc2 {
+    width: 95%;
+    margin: 0 auto;
+}
+.hero9 {
+    background-image: unset;
+    padding-top: 20px;
+    padding-bottom: 0px;
+}
+.especially.clearfix {
+    width: 95%;
+}
+.specially-head p {
+    font-size: 27px;
+    line-height: 40px;
+}
+.specially-text p {
+    font-size: 20px;
+    line-height: 30px;
+}
+.especially-left {
+    margin-bottom: 23px;
+}
+.hero10 {
+    background-image: unset;
+}
+.associatedd-head h2 {
+    font-size: 28px;
+    line-height: 38px;
+}
+.associatedd-list ul li {
+    font-family: 'PT Sans', sans-serif;
+}
+.associatedd.clearfix {
+    padding-top: 0px;
+}
+.associatedd-text p b {
+    font-size: 20px;
+}
+.associatedd-text p {
+    font-size: 20px;
+}
+.section33 {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+.canactually.clearfix {
+    padding: 18px 10px 10px;
+    width: 95%;
+}
+.canactually-head h2 {
+    font-size: 31px;
+    line-height: 41px;
+}
+.canactually-text p {
+    font-size: 19px;
+}
+.canactually-text1 p {
+    font-size: 20px;
+}
+.suffering-from.clearfix {
+    padding: 30px 22px 25px;
+    width: 100%;
+}
+.suffering-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.suffering-head1 p {
+    font-size: 23px;
+}
+.suffering-list ul li {
+    font-size: 20px;
+}
+.suffering-text p {
+    font-size: 22px;
+}
+.suffering1 p {
+    font-size: 20px;
+}
+.hero12 {
+    background-image: unset;
+}
+.cortisol1-lowers h2 {
+    font-size: 52px;
+}
+.cortisol-lowers {
+    padding-top: 10px;
+    padding-right: 0px;
+}
+.cortisol1-texts p {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+.cortisol-lowers {
+    padding-bottom: 20px;
+}
+.not-commonhed h2 {
+    font-size: 31px;
+    line-height: 42px;
+}
+
+.but-left p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 23px;
+}
+.can-bee.clearfix h2 {
+    font-size: 28px;
+    line-height: 40px;
+}
+.canbee-text {
+    width: 90%;
+}
+.canbee-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.letmee.clearfix {
+    width: 97%;
+    margin-bottom: 0px;
+}
+.let-mee p {
+    font-size: 25px;
+    line-height: 33px;
+}
+.let-mee1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.letmee-text {
+    margin-top: 30px;
+}
+.letmee-down p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.altogether-inner {
+    padding: 20px 15px 0px;
+    width: 92%;
+}
+.same-head h2 {
+    font-size: 28px;
+    line-height: 41px;
+}
+.same-head h2 br {
+    display: none;
+}
+.same-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.hero13 {
+    padding-top: 48px;
+    padding-bottom: 0px;
+}
+
+.food-seed p {
+    font-size: 21px;
+    line-height: 29px;
+}
+.food-number {
+    margin-bottom: 22px;
+}
+.sunflower .col-sm-5 {
+    padding-right: unset;
+    padding-left: 0;
+}
+.sun-italics p {
+    font-size: 20px;
+    line-height: 27px;
+    text-align: left;
+}
+.sunflower1 {
+    width: 90%;
+    margin-top: 34px;
+    margin-bottom: 0px;
+}
+.sunflower {
+    width: 90%;
+}
+.sunflower1.clearfix .col-sm-7 {
+    padding-left: 0;
+    margin-top: 30px;
+}
+.thirfd {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+.same-head h2 {
+    font-size: 28px;
+    line-height: 40px;
+}
+.disrupt-text {
+    width: 90%;
+    margin-top: 20px;
+}
+.disrupt-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section38 {
+    background-color: #ffffff;
+    padding-top: 40px;
+}
+.section39 {
+    padding-top: 0px;
+    padding-bottom: 42px;
+}
+.enough-inner {
+    padding: 22px 12px 7px;
+    width: 93%;
+}
+.same-text1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.unleashing-head {
+    width: 100%;
+}
+
+.unleashing.clearfix {
+    width: 95%;
+}
+.unleashing-head p {
+    font-size: 28px;
+    line-height: 38px;
+}
+.unleashing-right {
+    margin-top: 39px;
+}
+.unleashing-right ul {
+    padding-left: 0px;
+}
+.unleashing-right ul li {
+    font-size: 20px;
+    line-height: 31px;
+  
+}
+.starting-txt p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.starting-litesd p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.starting-txt1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section41 {
+    padding-top: 40px;
+}
+.lifeback.clearfix {
+    width: 95%;
+}
+.lifeback-head h2 {
+    font-size: 28px;
+    line-height: 40px;
+}
+.lifeback-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.tribulus-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.tribulus.clearfix {
+    width: 100%;
+}
+.tribulus-head1 p {
+    font-size: 23px;
+    line-height: 34px;
+}
+.tribulus-section {
+    width: 90%;
+    margin: 0 auto;
+}
+.tribulus-left p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.tribulus-section .col-sm-4 {
+    padding-right: 0;
+    padding-left: 0;
+}
+.tribulus-section .col-sm-8 {
+    padding-left: 0;
+    padding-right: 0;
+}
+.hero14 {
+    padding-top: 39px;
+    padding-bottom: 50px;
+}
+.same-head11 h2 {
+    font-size: 28px;
+    line-height: 40px;
+}
+.same-text11 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section43 {
+    padding-top: 20px;
+    padding-bottom: 6px;
+}
+.nutrient.clearfix {
+    padding: 35px 15px 0px;
+    width: 95%;
+}
+.nutrient-head p {
+    font-size: 27px;
+}
+.nutrient-section {
+    margin-top: 25px;
+}
+.nutrient-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.hero15 {
+    padding-top: 0px;
+    padding-bottom: 20px;
+}
+.tribulus-section1 .tribulus-right {
+    margin-bottom: 30px;
+}
+.hero16 {
+    padding-bottom: 14px;
+}
+.flavanol-head p {
+    font-size: 28px;
+}
+.flavanol.clearfix {
+    width: 90%;
+}
+.flavanol-list ul li {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section46 {
+    padding-bottom: 20px;
+    padding-top: 36px;
+}
+.exilent-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.longifolia-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.hero18 {
+    padding-bottom: 10px;
+}
+.regimen-head p {
+    font-size: 28px;
+}
+.regimen-section1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.palmetto.-head p {
+    font-size: 28px;
+}
+.palmetto-section.clearfix {
+    width: 95%;
+    margin-bottom: 12px !important;
+}
+.palmetto-box {
+    margin-bottom: 20px;
+}
+.palmetto-txt p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.palmetto-part.clearfix {
+    width: 95%;
+}
+.palmetto-narmal p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.minimizes-box.clearfix {
+    padding: 24px 20px 2px;
+    width: 93%;
+}
+.minimizes-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.especially-headings p {
+    font-size: 28px;
+    line-height: 40px;
+    margin-bottom: 17px;
+}
+
+.hero19 {
+    background-image: unset;
+}
+.nutrients-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.nutrients.clearfix .col-sm-7 {
+    padding: 35px 20px 5px;
+}
+.nutrients-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.nutrients-italics p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.nutrients1-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.specifics-head h2 {
+    font-size: 28px;
+    line-height: 40px;
+    margin-bottom: 15px;
+}
+.specifics-text p {
+    font-size: 20px;
+}
+.specifics-text1 p {
+    font-size: 20px;
+}
+.section52 {
+    padding-top: 20px;
+    padding-bottom: 5px;
+}
+.clients-head h2 {
+    font-size: 28px;
+    line-height: 40px;
+}
+.clients.clearfix {
+    width: 95%;
+}
+.clients-seeing p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.clients-section.clearfix {
+    margin-top: 15px;
+}
+.dosages-head p {
+    font-size: 26px;
+    line-height: 34px;
+}
+.dosager-line {
+    margin: unset;
+
+}
+.dosages-head1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.section53 {
+    padding-bottom: 11px;
+}
+.turneds h2 br {
+    display: none;
+}
+.turneds h2 {
+    font-size: 28px;
+    line-height: 40px;
+}
+.turneds-section.clearfix {
+    width: 95%;
+}
+.turneds-right {
+    margin-top: 27px;
+}
+.awareness.clearfix {
+    width: 90%;
+}
+.awareness.clearfix p {
+    font-size: 20px;
+    line-height: 30px;
+}
+.turneds {
+    margin-bottom: 5px;
+}
+.section54 {
+    padding-top: 16px;
+}
+.females-head h2 {
+    font-size: 28px;
+}
+.femalessr-section.clearfix {
+    margin-top: 26px;
+}
+.female-factor.clearfix {
+    width: 95%;
+}
+.females-left p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.femaless-list.clearfix ul li {
+    font-size: 20px;
+    line-height: 28px;
+}
+.femaless-list.clearfix {
+    margin-left: 20px;
+}
+.section55 {
+    padding-top: 16px;
+}
+
+.women-try-head h2 {
+    font-size: 28px;
+    line-height: 40px;
+}
+.section56 {
+    padding-top: 12px;
+}
+.women-try-section.clearfix .col-sm-8 {
+    margin-left: 0px;
+    width: 100%;
+    margin-top: 30px;
+}
+.attacking-text p {
+    font-size: 20px;
+}
+.look-full ul li {
+    font-size: 20px;
+    line-height: 28px;
+    font-family: 'PT Sans', sans-serif;
+}
+.trouble-spots p {
+    font-size: 20px;
+}
+.spark-text.clearfix p {
+    font-size: 20px;
+}
+.finally-hear.clearfix {
+    padding: 10px 10px 0px;
+    width: 95%;
+}
+.finally-hear-text p {
+    font-size: 20px;
+}
+.finally-hear1-text p {
+    font-size: 20px;
+}
+.finally-hear-italics {
+    width: 100%;
+}
+.finally-hear-italics p {
+    font-size: 20px;
+}
+.hero20 {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.toneup-head h2 {
+    font-size: 28px;
+    line-height: 40px;
+}
+.toneup-head h2 br {
+    display: none;
+}
+.toneup-head {
+    margin-bottom: 30px;
+}
+.toneup.clearfix {
+    width: 100%;
+}
+.toneup.clearfix .col-sm-8 {
+    width: 100%;
+    margin-left: 0px;
+}
+.toneup-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.toneup-text1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.mentioned-top p {
+    font-size: 22px;
+    line-height: 30px;
+}
+.mentioned-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.mentioned-small p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.mentioned-head {
+    margin-top: 20px;
+    margin-bottom: 18px;
+}
+.mentioned-box.clearfix {
+    width: 100%;
+    margin-top: 27px;
+}
+.mentioned-left ul {
+    padding-left: 0px;
+}
+.mentioned.clearfix {
+    width: 95%;
+    margin: 0 auto;
+}
+.mentioned-left ul li {
+    font-size: 20px;
+    line-height: 28px;
+}
+.nowlisten-top p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.nowlisten-head p {
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0px;
+}
+.nowlisten-line {
+    margin-bottom: 22px;
+}
+.nowlisten-small p {
+    font-size: 28px;
+    line-height: 40px;
+}
+
+.nowlisten-italic p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.getworse-top p {
+    font-size: 28px;
+    line-height: 40px;
+    text-align: center;
+}
+.getworse-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section61 {
+    padding-bottom: 0px;
+    box-shadow: unset;
+}
+.hero23 {
+    background-image: unset;
+}
+.rapidly-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.rapidly-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.factoronly-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.factoronly-small {
+    width: 100%;
+    margin-bottom: 25px;
+}
+.factoronly-small p {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: left;
+}
+.factoronly-left p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.factoronly.clearfix .col-sm-4 {
+    padding: 0;
+}
+.botm-img {
+    display: none;
+}
+.section63 {
+    padding-top: 40px;
+    padding-bottom: 50px;
+}
+
+.allwalks.clearfix {
+    padding: 31px 10px 27px;
+    width: 100%;
+}
+.allwalks-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.allwalks-head p br {
+    display: none;
+}
+.allwalks-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.allwalks-text {
+    margin-top: 20px;
+    width: 95%;
+    margin: 0 auto;
+}
+.allwalks-italic p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.butbefore-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.butbefore-head p br {
+    display: none;
+}
+.butbefore-small p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 26px;
+}
+.butbefore-italic {
+    width: 100%;
+}
+.butbefore-italic p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.butbefore-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.butbefore-text {
+    width: 100%;
+}
+.butbefore-section.clearfix .col-sm-7 {
+    padding: 0;
+}
+.butbefore-left p {
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.butbefore-section.clearfix .col-sm-5 {
+    padding: 0;
+}
+.hero25 {
+    padding-bottom: 43px;
+}
+
+.hero26 {
+    background-image: unset;
+}
+.same-head h2 br {
+    display: none;
+}
+section.hero26 .same-head {
+    width: 95%;
+    margin: 0 auto;
+}
+.recommend-small p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.recommend-img img {
+    width: 100%;
+}
+
+.recommend-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+section.hero26 {
+    background-color: rgb(250, 248, 234);
+}
+.runout-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.runout-small p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.runout-left {
+    display: none;
+}
+.runout-right p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.runout-small {
+    margin-bottom: 15px;
+}
+.section67 {
+    padding-top: 30px;
+}
+.choosefml-small p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.choosefml-small1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.choosefml-small {
+    width: 100%;
+}
+.choosefml.clearfix {
+    width: 95%;
+    margin: 0 auto;
+}
+.choosefml-left p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.choosefml-section.clearfix .col-sm-8 {
+    padding: 0;
+}
+.choosefml-right img {
+    width: 70%;
+}
+.choosefml-right {
+    text-align: center;
+}
+.choosefml-section1.clearfix .col-sm-8 {
+    padding: 0;
+    margin-top: 30px;
+    display: table-header-group;
+}
+.choosefml-section1.clearfix .col-sm-4 {
+    display: table-footer-group;
+}
+.specifically-head {
+    width: 95%;
+}
+.specifically-head p {
+    font-size: 22px;
+    line-height: 33px;
+}
+.section69 {
+    padding-top: 40px;
+}
+.specifically-small p {
+    font-size: 28px;
+    line-height: 40px;
+    margin-bottom: 24px;
+}
+.specifically-section.clearfix {
+    width: 90%;
+}
+.section70 {
+    padding-top: 12px;
+}
+.somesort-right p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.somesort-section.clearfix .somesort-right {
+    margin-top: 37px;
+}
+.somesort-section.clearfix {
+    margin-bottom: 28px !important;
+}
+.somesort-text1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.somesort-box.clearfix {
+    padding: 24px 20px 5px;
+    width: 95%;
+}
+.somesort-box.clearfix p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.somesort-section1.clearfix .col-sm-8 {
+    padding: 0;
+}
+
+.bottlesof.clearfix {
+    width: 95%;
+    margin: 0 auto;
+}
+.bottlesof-left {
+    margin-bottom: 30px;
+}
+.bottlesof-right p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section72 {
+    padding-top: 12px;
+}
+
+.forget-small p {
+    text-align: center;
+    font-size: 20px;
+    line-height: 28px;
+}
+.forget-left p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.forget.clearfix {
+    width: 95%;
+    margin: 0 auto;
+}
+.forget-right img {
+    width: 50%;
+}
+.forget-right {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.forget-bottm.clearfix p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section73 {
+    padding-top: 20px;
+}
+
+.nicediscount-head p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.nicediscount-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.easypart-small p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.easypart-bg {
+    width: 100%;
+}
+.easypart-bg p {
+    font-size: 19px;
+    line-height: 28px;
+}
+.easypart-bg p br {
+    display: none;
+}
+.easypart-text p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section74 {
+    padding-top: 15px;
+}
+.factorright-inner {
+    height: auto;
+    margin-bottom: 20px;
+}
+.factorright-img img {
+    width: 30%;
+}
+.factorright-section.clearfix {
+    margin-bottom: 0px;
+    margin-top: 40px;
+}
+.hero27 {
+    padding-top: 20px;
+    padding-bottom: 35px;
+}
+.confidents-left p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.confidents-right {
+    margin-top: 20px;
+}
+.frustrating-left img {
+    width: 20%;
+}
+.frustrating-read p br {
+    display: none;
+}
+.frustrating-read p {
+    font-size: 28px;
+    line-height: 40px;
+    text-align: center;
+    margin-top: 20px;
+}
+.frustrating-section2.clearfix {
+    margin-top: 35px;
+}
+.frustrating-left1 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.think-just p {
+    font-size: 28px;
+    line-height: 40px;
+}
+.frustrating-section3.clearfix {
+    width: 90%;
+    margin-top: 30px;
+    }
+
+.frustrating-list ul li {
+    font-size: 20px;
+    line-height: 28px;
+    font-family: 'PT Sans', sans-serif;
+}
+.frustrating-list ul li:before {
+    margin-left: -36px;
+    font-size: 22px;
+    margin-top: 3px;
+}
+.frustrating-left2 p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.frustrating-left2 {
+    margin-top: 30px;
+}
+.frustrating-bottom p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.frustrating-bottom {
+    width: 93%;
+    margin: 0 auto;
+}
+.rightnow-head h2 {
+    font-size: 28px;
+    line-height: 40px;
+}
+.rightnow-right p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.rightnowimg img {
+    width: 60%;
+}
+.rightnowimg {
+    text-align: center;
+}
+.rightnow-inner {
+    width: 95%;
+    margin-top: 0px !important;
+}
+.rightnow-txt p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.payments-box {
+    margin-bottom: 40px;
+}
+
+
+   
+}
+
+
+
+/* ==================================================
+oder page
+================================================== */
+
+.header {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    background-color: rgb(27, 30, 36);
+    outline: none;
+}
+
+p.call-us {
+    color: #fff;
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: 700;
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 0;
+}
+p.help-number {
+    color: #fff;
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: 700;
+    font-family: 'Ubuntu', sans-serif;
+}
+p.call-us span {
+    color: #5cae27;
+    font-weight: 700;
+}
+.emails {
+    text-align: right;
+    margin-top: 10px;
+}
+.order-page {
+    background-color: #f0f0f0;
+}
+.oder-inners {
+    margin: 0px auto;
+    padding-top: 25px;
+    width: 85%;
+    max-width: 100%;
+    background-color: rgb(255, 255, 255);
+    margin-top: 30px;
+    padding-left: 25px;
+    padding-right: 25px;
+    margin-bottom: 30px;
+    padding-bottom: 35px;
+}
+.finish-order {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    margin: 0px auto;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    border-color: rgb(92, 174, 39);
+    width: 85%;
+    max-width: 100%;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 100px;
+    margin-bottom: 45px;
+}
+.col-sm-6.oderdd {
+    background: #5CAE27;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    position: relative;
+}
+
+.col-sm-6.oderdd:after {
+    content: '';
+    width: 0;
+    height: 0;
+    border-top: 23px solid transparent;
+    border-bottom: 20px solid transparent;
+    border-left: 20px solid #5CAE27;
+    position: absolute;
+    right: -20px;
+    top: -1px;
+    z-index: 2;
+}
+.order-finsh h1 {
+    text-align: center;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 32px;
+    line-height: 42px;
+    color: #ffff;
+    font-weight: 500;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.summery h1 {
+    text-align: center;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 32px;
+    line-height: 42px;
+    color: #2f2f2f;
+    font-weight: 500;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.ord {
+    border: 1px solid #5CAE27;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 28px;
+}
+.ord p {
+    float: left;
+    padding: 8px 0px 0 10%;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 28px;
+}
+div#clockdiv {
+    display: inline;
+}
+div#clockdiv {
+    color: #5cae27;
+    font-size: 40px;
+    font-family: 'Ubuntu', sans-serif;
+}
+div#clockdiv {
+    margin-left: -20px;
+}
+.availabilty_col {
+    width: 100%;
+    background: rgba(74, 148, 27, 0.26);
+    border: 1px solid #bbbbbb;
+    margin-top: 10px;
+}
+.availabilty_col p {
+    vertical-align: middle;
+    margin: 0 5px 0 0;
+    font-size: 18px;
+    display: inline;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 500;
+}
+.meter_col {
+    vertical-align: middle;
+    width: 90px;
+    height: 24px;
+    padding: 0 2px;
+    border: 2px solid #004888;
+    position: relative;
+    display: inline-block;
+}
+.meter_col .low {
+    width: 16%;
+    height: 16px;
+    margin: 2px 0;
+    background: red;
+}
+.availabilty_col .meter_text {
+    vertical-align: middle;
+    margin: 0 0 0 6px;
+    color: red;
+    font-size: 20px;
+    font-weight: 600;
+}
+.timers {
+    margin-bottom: 35px;
+}
+.select-pckg p {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 18px;
+    font-family: 'Open Sans', sans-serif;
+    margin-bottom: 0;
+}
+.select-pckg {
+    background-color: rgb(92, 174, 39);
+    margin-top: 20px;
+    padding: 5px;
+}
+.rush-oders {
+    background: linear-gradient(to bottom, #5cae27 0%,#3b7218 100%);
+    padding: 20px 11px;
+    margin-top: 30px;
+}
+
+p.rushd {
+    font-size: 32px;
+    line-height: 42px;
+    color: #fff;
+    text-align: center;
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 0;
+    font-weight: 700;
+}
+
+p.limitd {
+    font-size: 32px;
+    line-height: 42px;
+    color: #fff;
+    text-align: center;
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+.includes-day {
+    background-color: rgba(92, 174, 39, 0.22);
+    padding: 30px 0px;
+    margin-top: 30px;
+    border-bottom: 4px solid #5cae27;
+}
+
+p.includ-day {
+    color: #5cae27;
+    font-size: 28px;
+    font-weight: 600;
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 0;
+}
+p.back-grantees {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+p.gurantee-text {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 14px;
+}
+.money-logo img {
+    width: 90%;
+    margin-top: 30px;
+}
+.money-logo {
+    text-align: center;
+}
+.gurantee-save img {
+    width: 100%;
+}
+.gurantee-save {
+    margin-top: 30px;
+}
+
+.tab-section .tab {
+    width: 100%;
+    overflow: hidden;
+}
+
+.tab button {
+    display: block;
+    color: black;
+    padding: 9px 16px;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    margin-bottom: 20px;
+    background-color: rgba(239, 239, 239, 0.88);
+    border-color: rgba(234, 234, 234, 0.85);
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 5px;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 12px;
+}
+.added-section .col-sm-5 {
+    padding-bottom: 20px;
+}
+.main-courss {
+    margin: 0px;
+    outline: none;
+    background-color: rgba(92, 174, 39, 0.26);
+    margin-bottom: 20px;
+}
+.added-section .payments-value p {
+    color: rgb(92, 174, 39);
+    font-weight: 700;
+    font-size: 57px;
+    font-family: 'Open Sans', sans-serif;
+}
+.added-section .payments-each {
+    width: 50%;
+    float: left;
+    text-align: center;
+    margin-top: 13px;
+}
+.added-section p.line-btm {
+    border-bottom: 1px solid rgb(92, 174, 39);
+    width: 34% !IMPORTANT;
+    margin: 0 auto !important;
+}
+.payments-layouts{
+    width: 49%;
+    margin: 0 auto;
+}
+.added-section p.line-btm {
+    border-bottom: 1px solid color: rgb(92, 174, 39);
+    width: 48%;
+    margin: 0 auto;
+}
+.added-section .payments-each p {
+    color: rgb(92, 174, 39);
+    font-size: 20px;
+    margin: 0px;
+    font-family: 'Open Sans', sans-serif;
+}
+.bottle-imgs {
+    text-align: center;
+}
+.bottle-imgs img {
+    width: 65%;
+}
+
+.free-list.clearfix {
+    width: 100%;
+    float: left;
+}
+.free-list.clearfix ul li {
+    list-style: none;
+}
+.free-list ul li {
+    margin-bottom: 7px;
+    list-style: none;
+    font-style: italic;
+    font-family: 'Open Sans', sans-serif;
+}
+.price-back {
+    margin-top: 35px;
+}
+.tab-section {
+    margin-top: 30px;
+}
+.bottle-imgs2 img {
+    width: 100%;
+}
+
+.bottle-imgs2 {
+    text-align: center;
+}
+
+.bottle-imgs3 img {
+    width: 100%;
+}
+
+.bottle-imgs3 {
+    text-align: center;
+}
+.final-step {
+    border: 1px solid #5CAE27;
+    border-radius: 6px;
+}
+
+.step-payments {
+    background: linear-gradient(to bottom, #448b16 0%,#5CAE27 100%);
+    padding: 10px 0px;
+}
+
+p.stp-pay {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 20px;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+p.stp-pay1 {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 20px;
+    color: #fff;
+    text-align: center;
+     margin-bottom: 0;
+}
+.reserved-forms {
+    width: 89%;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.reserved-forms form input {
+    border-radius: unset;
+    background-color: #dbedd2;
+    height: 45px;
+}
+
+.reserved-forms form input::placeholder {
+    font-size: 15px;
+    color: #000;
+}
+
+.reserved-forms form select {
+    background-color: #dbedd2;
+    height: 45px;
+    width: 100%;
+    border: 1px solid #ccc;
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+}
+.order-summarys {
+    background-color: rgba(208, 208, 208, 0.95);
+    padding: 5px 10px;
+    margin-bottom: 30px;
+}
+.order-summarys p {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 18px;
+    margin-bottom: 0;
+}
+.expiry .form-group label {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 12px;
+    color: #000;
+}
+.left-card {
+    width: 62%;
+    float: left;
+    margin-right: 8%;
+}
+
+.right-card {
+    width: 30%;
+    float: left;
+}
+.expiry-right {
+    width: 40%;
+    float: left;
+}
+.expiry select {
+    background-color: #dbedd2;
+    height: 45px;
+    width: 100%;
+    border: 1px solid #ccc;
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+}
+.visa-icons img {
+    width: 100%;
+}
+.complete-checkout a:hover {
+    box-shadow: inset 0 0px 0px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
+}
+.complete-checkout a {
+    color: rgb(255, 255, 255);
+    background: rgb(92, 174, 39);
+    font-size: 19px;
+    text-decoration: none;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.7);
+    border-radius: 60px;
+    padding: 12px 20px;
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.complete-checkout {
+    margin-top: 10px !important;
+    margin-bottom: 16px !important;
+    margin: 0 auto;
+    width: 89%;
+}
+
+.visa-icons {
+    margin: 0 auto;
+    width: 89%;
+    margin-bottom: 20px;
+}
+.expiry {
+    margin: 0 auto;
+    width: 89%;
+}
+.expiry-left {
+    width: 45%;
+    float: left;
+    margin-right: 8%;
+}
+.card-numbers input {
+    border-radius: unset;
+    background-color: #dbedd2;
+    height: 45px;
+}
+
+.card-numbers {
+    width: 89%;
+    margin: 0 auto;
+}
+
+.fotter {
+    padding-top: 45px;
+    padding-bottom: 40px;
+    outline: none;
+    background-color: rgb(27, 30, 36);
+}
+
+.liferenu-logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.copyright p {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.42);
+    font-size: 16px;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.termslist ul li {
+    list-style: none;
+    display: inline-block;
+}
+
+.termslist {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin-top: 13px;
+}
+
+.termslist ul li a {
+    color: rgb(255, 255, 255);
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 13px;
+}
+
+.termslist ul li a:hover {
+    text-decoration: underline;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+  .logo {
+    text-align: center;
+}
+.logo img {
+    width: 65%;
+}
+p.call-us {
+    font-size: 15px;
+    font-weight: 400;
+}
+p.help-number {
+    font-size: 16px;
+    font-weight: 400;
+}
+.oder-inners {
+    margin: 0px auto;
+    width: 100%;
+    margin-top: 0px;
+    padding-left: 15px;
+    padding-right: 15px;
+}   
+ .finish-order {
+    width: 100%;
+}   
+ .col-sm-6.summry {
+    width: 50%;
+    float: left;
+}
+ .col-sm-6.oderdd {
+    width: 50%;
+    float: left;
+}   
+ .order-finsh h1 {
+    font-size: 20px;
+}   
+.summery h1 {
+    font-size: 20px;
+}    
+.reserved-section .col-sm-8 {
+    padding: 0;
+}    
+ .ord {
+    border-radius: 0;
+    font-size: 20px;
+    padding: 10px 0px;
+}   
+.ord p {
+    float: unset;
+    padding: 0px 0px 0 0%;
+    margin-bottom: 0;
+    font-size: 20px;
+}  
+div#clockdiv {
+    font-size: 33px;
+}    
+ .availabilty_col {
+    padding: 10px 0px;
+}   
+ .price-back {
+    margin-top: 0;
+}
+.added-section .col-sm-7 {
+    padding-bottom: 20px;
+}
+p.rushd {
+    font-size: 25px;
+    line-height: unset;
+}
+p.rushd b { 
+        font-weight: 500;
+    }
+p.limitd {
+    font-size: 18px;
+   line-height: unset;
+}
+.money-logo img {
+    width: 40%;
+    margin-top: 0px;
+}
+p.includ-day {
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 20px;
+}    
+p.back-grantees {
+    font-size: 19px;
+    font-weight: 500;
+    text-align: center;
+}    
+p.gurantee-text {
+    text-align: center;
+}    
+ .gurantee-save {
+    margin-bottom: 30px;
+}   
+    
+ .fotter {
+    padding-left: 20px;
+    padding-right: 20px;
+}  
+}
+/* ==================================================
+    oto1 page
+================================================== */    
+  .header-oto {
+    background-color: rgb(0, 0, 0);
+    padding-top: 30px;
+    padding-bottom: 25px;
+}
+.stop-text p b {
+    color: rgb(237, 56, 51);
+}
+.oto-icons {
+    text-align: center;
+    margin-bottom: 40px;
+} 
+ .stop-text p {
+   font-family: 'Oswald', sans-serif;
+    font-size: 50px;
+    color: #fff;
+    text-align: center;
+     margin-bottom: 0;
+}   
+.stop-text p i {
+    color: rgb(237, 56, 51);
+}
+.back-button p {
+    font-size: 30px;
+    color: #fff;
+    text-align: center;
+}
+
+.section-oto {
+    padding-top: 40px;
+    padding-bottom: 80px;
+    outline: none;
+    background-color: rgb(244, 244, 244);
+}
+
+.vedio-watch {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: 0px;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+}
+
+.click-play p {
+    font-size: 32px;
+    color: #484848;
+    text-align: center;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 600;
+}
+
+.up-on p {
+    font-size: 17px;
+    color: #484848;
+    text-align: center;
+    font-family: 'Ubuntu', sans-serif;
+    font-style: italic;
+    font-weight: 300;
+}
+.specail-time {
+    border: 10px solid #5cae2799;
+    background-color: #fff;
+    padding: 20px;
+}
+.specail-off {
+    width: 80%;
+    background-color: rgb(92, 174, 39);
+    margin: 0 auto;
+    padding: 3px 0px;
+}
+
+.specail-off p {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.bottle-for {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.you-save {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.you-save img {
+    width: 75%;
+}
+
+.my-carts a {
+    font-weight: 600;
+    background-color: rgb(12, 135, 14);
+    font-size: 28px;
+    text-align: center;
+    display: block;
+    color: rgb(255, 255, 255);
+    border: 1px solid rgba(0,0,0,0.2);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
+    padding: 10px 0px;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.my-carts {
+    width: 70%;
+    margin: 0 auto;
+}
+
+.my-carts a:hover {
+    box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
+    transform: translateY(-10px);
+}
+
+.three-get p {
+    color: rgb(92, 174, 39);
+    font-size: 32px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.three-get1 p {
+    text-align: center;
+    font-size: 24px;
+    color: rgba(47, 47, 47, 0.88);
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+}
+.timelines {
+    border-color: rgb(191, 191, 191);
+    border-top-width: 1px;
+    border-top-style: solid;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.retail-price p {
+    text-align: center;
+    font-size: 18px;
+    font-style: italic;
+    font-family: 'Roboto', sans-serif;
+    margin-top: 5px;
+}
+
+.regulard p {
+    text-align: center;
+    font-size: 36px;
+    font-family: 'Oswald', sans-serif;
+    color: #6d6d6d;
+    text-decoration: line-through;
+    margin-bottom: 0;
+}
+
+.today-only p {
+    text-align: center;
+    font-size: 46px;
+    font-family: 'Oswald', sans-serif;
+    color: rgb(228, 59, 44);
+    font-weight: 700;
+}
+
+.will-naver p {
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    font-style: italic;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.leav-whens p {
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    font-style: italic;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.ask-moneys p {
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    font-style: italic;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.choice-so p {
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.man-video img {
+    width: 100%;
+}
+.donts-need a {
+    color: rgb(54,108,204);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 18px;
+}
+.viedo-offer {
+    margin-top: 50px;
+}
+.donts-need {
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+.header-oto {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.stop-text p {
+    font-size: 26px;
+    }
+  .back-button p {
+    font-size: 15px;
+    margin-top: 10px;
+}  
+.click-play p {
+    font-size: 19px;
+    padding-left: 15px;
+    padding-right: 15px;
+}    
+.click-play p br{
+   display: none;
+}     
+ .up-on p {
+    font-weight: 400;
+    padding-left: 15px;
+    padding-right: 15px;
+}   
+.viedo-offer {
+    margin-top: 30px;
+}
+ .man-video {
+    margin-bottom: 40px;
+}   
+.specail-off {
+    width: 100%;
+}    
+ .specail-off p {
+    font-size: 25px;
+}   
+.bottle-for img {
+    width: 100%;
+}
+.you-save img {
+    width: 100%;
+}    
+.my-carts {
+    width: 100%;
+}    
+.my-carts a {
+    font-size: 16px;
+}    
+ .three-get1 p {
+    font-size: 21px;
+    font-weight: 700;
+    margin-top: 10px;
+}   
+.three-get p {
+    font-size: 35px;
+    font-weight: 700;
+}    
+ .retail-price p {
+    font-size: 16px;
+}   
+.regulard p {
+    font-size: 16px;
+}    
+.today-only p {
+    font-size: 39px;
+}    
+ .will-naver p {
+    font-size: 14px;
+}   
+.will-naver p br{
+   display: none;
+}
+.ask-moneys p {
+    font-size: 15px;
+}    
+    
+    
+}
