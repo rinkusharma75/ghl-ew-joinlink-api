@@ -11,7 +11,7 @@
     }
     .product-info {
         border-bottom: 2px solid #bbb;
-        padding: 30px 15px;
+        padding: 30px 6px;
     }
     .product-info:nth-child(even) {
         background: #eee;
