@@ -294,7 +294,7 @@ header {
 <body>
     <header>
         <div class="logo">
-            <img src="img/footerlogo">
+            <img src="images/footerlogo">
         </div>
     </header>
 
@@ -324,7 +324,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                                 <h3>SAMPLER PACKAGE</h3>
                             </div>
                             <div class="boder-img">
-                                <img src="img/Arrow-box-1.svg" style="width:100%;">
+                                <img src="images/Arrow-box-1.svg" style="width:100%;">
                                 <div class="centered">
                                     <p>1 Bottle</p>
                                     <h3>30 DAY SUPPLY</h3>
@@ -332,9 +332,9 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             </div>
 
                             <div class="bottle-img">
-                                <img src="img/Single%20Bottle_thyrozine%202.png">
+                                <img src="images/Single%20Bottle_thyrozine%202.png">
                                 <div class="top-left">
-                                    <img src="img/discount-box-1.svg">
+                                    <img src="images/discount-box-1.svg">
                                 </div>
                             </div>
                             <div class="price-cut">
@@ -349,7 +349,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <div class="free-shop clearfix">
                                 <div class="left-free">
                                     <div class="freeimg">
-                                        <img src="img/icon-box-1.svg">
+                                        <img src="images/icon-box-1.svg">
                                     </div>
                                     <div class="free-text">
                                         <p>FREE Shipping (USA Only)</p>
@@ -358,7 +358,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
                                 <div class="right-day">
                                     <div class="freeimg">
-                                        <img src="img/Gurtantee.svg">
+                                        <img src="images/Gurtantee.svg">
                                     </div>
                                     <div class="free-text">
                                         <p>60 Day Money Back Guarantee</p>
@@ -370,7 +370,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                                 <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                             </div>
                             <div class="card-icons">
-                                <img src="img/cc-box-1.svg">
+                                <img src="images/cc-box-1.svg">
                             </div>
                         </div>
                     </div>
@@ -382,7 +382,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                                 <h3>BEST SELLER</h3>
                             </div>
                             <div class="boder-img">
-                                <img src="img/arrow-box-2.svg" style="width:100%;">
+                                <img src="images/arrow-box-2.svg" style="width:100%;">
                                 <div class="centered">
                                     <p>6 Bottle</p>
                                     <h3>6 MONTH SUPPLY</h3>
@@ -390,9 +390,9 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             </div>
 
                             <div class="bottle-img">
-                                <img src="img/Single%20Bottle_thyrozine%202.png">
+                                <img src="images/Single%20Bottle_thyrozine%202.png">
                                 <div class="top-left">
-                                    <img src="img/discount-box-2.svg">
+                                    <img src="images/discount-box-2.svg">
                                 </div>
                             </div>
                             <div class="price-cut">
@@ -407,7 +407,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <div class="free-shop clearfix">
                                 <div class="left-free">
                                     <div class="freeimg">
-                                        <img src="img/icon-box-1.svg">
+                                        <img src="images/icon-box-1.svg">
                                     </div>
                                     <div class="free-text">
                                         <p>FREE Shipping (USA Only)</p>
@@ -428,7 +428,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                                 <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                             </div>
                             <div class="card-icons">
-                                <img src="img/cc-box-1.svg">
+                                <img src="images/cc-box-1.svg">
                             </div>
                         </div>
                     </div>
