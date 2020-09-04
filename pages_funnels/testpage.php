@@ -21,7 +21,7 @@
             </div>
         </div>
     </div>
-</div>helo
+</div>
 <script>
     // 10 minutes from now
     var time_in_minutes = 05;
