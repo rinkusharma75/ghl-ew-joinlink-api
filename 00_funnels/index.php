@@ -35,8 +35,8 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
 
 
     <?php
-    echo '<div class="container white">';
-    echo '<div class="salescopy">';
+    echo '<div class="container1 white1">';
+    echo '<div class="salescopy1">';
     require_once(ROOT."/pages_funnels/".$File.".php");
     echo '</div><!-- /.salescopy -->';
     echo '</div><!-- /.container -->';
