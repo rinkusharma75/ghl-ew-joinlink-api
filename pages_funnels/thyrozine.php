@@ -426,7 +426,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             </div>
 
                             <div class="bottle-img">
-                                <img src="/images/Single%20Bottle_thyrozine%202.png">
+                                <img src="/images/SingleBottle_thyrozine2.png">
                                 <div class="top-left">
                                     <img src="/images/discount-box-1.svg">
                                 </div>
@@ -610,7 +610,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             </div>
 
                             <div class="bottle-img">
-                                <img src="/images/Single%20Bottle_thyrozine%202.png">
+                                <img src="/images/SingleBottle_thyrozine2.png">
                                 <div class="top-left">
                                     <img src="img/discount-box-2.svg">
                                 </div>
@@ -668,7 +668,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             </div>
 
                             <div class="bottle-img">
-                                <img src="img/Single%20Bottle_thyrozine%202.png">
+                                <img src="img/SingleBottle_thyrozine2.png">
                                 <div class="top-left">
                                     <img src="/images/discount-box-3.svg">
                                 </div>
@@ -725,7 +725,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             </div>
 
                             <div class="bottle-img">
-                                <img src="img/Single%20Bottle_thyrozine%202.png">
+                                <img src="img/SingleBottle_thyrozine2.png">
                                 <div class="top-left">
                                     <img src="/images/discount-box-1.svg">
                                 </div>
