@@ -19,7 +19,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     $Body = 'funnel vsl';
 
     require_once(ROOT.'/themes/'.THEME.'/head.php');
-    require_once(ROOT.'/themes/'.THEME.'/header.php');
+    /*require_once(ROOT.'/themes/'.THEME.'/header.php');*/
     ?>
 
 
