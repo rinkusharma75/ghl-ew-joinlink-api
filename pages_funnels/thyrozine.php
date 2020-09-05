@@ -302,18 +302,18 @@ $headingText = 'Month Supply';
 $Sku = '10XProduct';
 $ProdName = '10XProduct';
 $ProdType = 'bottle';
-$QtyBest = 4;
-$QtyGood = 2;
+$QtyBest = 6;
+$QtyGood = 3;
 $QtyReg = 1;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/10x-btl1.png';
-$PriceASBest = '44.96';
-$PriceASGood = '53.96';
-$PriceASReg = '62.96';
-$PriceBest = '49.95';
-$PriceGood = '59.95';
-$PriceReg = '69.95';
+$PriceASBest = '29.00';
+$PriceASGood = '39.00';
+$PriceASReg = '49.00';
+$PriceBest = '29.00';
+$PriceGood = '39.00';
+$PriceReg = '49.00';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -384,6 +384,7 @@ $override=array(1);
 
 require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
 ?>
+
 <body>
     <header>
         <div class="logo">
