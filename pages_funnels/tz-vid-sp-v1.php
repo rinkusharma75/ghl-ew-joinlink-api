@@ -327,92 +327,31 @@
 	unset($_SESSION['cart']);
 	unset($_SESSION['cartcount']);
 
-	### OFFER DETAILS ###
-	$OfferType = 'front';
-	$skipEmailModal = 1;
-	$headingText = 'Month Supply';
-	$Sku = '10XProduct';
-	$ProdName = '10XProduct';
-	$ProdType = 'bottle';
-	$QtyBest = 6;
-	$QtyGood = 3;
-	$QtyReg = 1;
-	$ProdImgBest = CDN . '/images/10x-btl4.png';
-	$ProdImgGood = CDN . '/images/10x-btl2.png';
-	$ProdImgReg = CDN . '/images/10x-btl1.png';
-	$PriceASBest = '29.00';
-	$PriceASGood = '39.00';
-	$PriceASReg = '49.00';
-	$PriceBest = '29.00';
-	$PriceGood = '39.00';
-	$PriceReg = '49.00';
-	$SaveASBest = 36;
-	$SaveASGood = 23;
-	$SaveASReg = 10;
-	$SaveBest = 29;
-	$SaveGood = 14;
-	$SaveReg = 0;
-	$SubBest = 30;
-	$SubGood = 29;
-	$SubReg = 28;
-	$Shipping = 1;
-	$ShippingAS = 0;
 
-	//4-Count AS
-	$productnamesAS4=array($ProdName . ' (' . $QtyBest . '-' . $ProdType . 's, Autoship)');
-	$skuAS4=array($Sku);
-	$priceAS4=array($PriceBest);
-	$qtyAS4=array($QtyBest);
-	$shippingAS4=array($ShippingAS);
-	$subscriptionAS4=array($SubBest);
-	$monthlyAS4=array($PriceASBest);
+	$productnames3=array('THYROZINE');
+$sku3=array('THYROZINE-3');
+$price3=array(117);
+$qty3=array(1);
+$shipping3=array(0);
+$subscription3=array(0);
+$monthly3=array(117);
 
-	//2-Count AS
-	$productnamesAS2=array($ProdName . ' (' . $QtyGood . '-' . $ProdType . 's, Autoship)');
-	$skuAS2=array($Sku);
-	$priceAS2=array($PriceASGood);
-	$qtyAS2=array($QtyGood);
-	$shippingAS2=array($ShippingAS);
-	$subscriptionAS2=array($SubGood);
-	$monthlyAS2=array($PriceASGood);
+	$productnames6=array('THYROZINE');
+$sku6=array('THYROZINE-6');
+$price6=array(174);
+$qty6=array(1);
+$shipping6=array(0);
+$subscription6=array(0);
+$monthly6=array(117);
 
-	//1-Count AS
-	$productnamesAS1=array($ProdName . ' (' . $QtyReg . '-' . $ProdType . ', Autoship)');
-	$skuAS1=array($Sku);
-	$priceAS1=array($PriceASReg);
-	$qtyAS1=array($QtyReg);
-	$shippingAS1=array($ShippingAS);
-	$subscriptionAS1=array($SubReg);
-	$monthlyAS1=array($PriceASReg);
+$productnames1=array('THYROZINE');
+$sku1=array('THYROZINE-1');
+$price1=array(49);
+$qty1=array(1);
+$shipping1=array(0);
+$subscription1=array(0);
+$monthly1=array(49);
 
-	//4-Count
-	$productnames4=array($ProdName . ' (' . $QtyBest . '-' . $ProdType . 's)');
-	$sku4=array($Sku);
-	$price4=array($PriceBest);
-	$qty4=array($QtyBest);
-	$shipping4=array($Shipping);
-	$subscription4=array(0);
-	$monthly4=array(0);
-
-	//2-Count AS
-	$productnames2=array($ProdName . ' (' . $QtyGood . '-' . $ProdType . 's)');
-	$sku2=array($Sku);
-	$price2=array($PriceGood);
-	$qty2=array($QtyGood);
-	$shipping2=array($Shipping);
-	$subscription2=array(0);
-	$monthly2=array(0);
-
-	//1-Count AS
-	$productnames1=array($ProdName . ' (' . $QtyReg . '-' . $ProdType . ')');
-	$sku1=array($Sku);
-	$price1=array($PriceReg);
-	$qty1=array($QtyReg);
-	$shipping1=array($Shipping);
-	$subscription1=array(0);
-	$monthly1=array(0);
-
-	$override=array(1);
 
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
 	?>
@@ -502,6 +441,7 @@
 										</div>
 									</div>
 								</div>
+								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
 
 								<div class="add-btns clearfix">
 									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
@@ -560,6 +500,8 @@
 										</div>
 									</div>
 								</div>
+		<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
+
 
 								<div class="add-btns clearfix">
 									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
@@ -618,11 +560,12 @@
 										</div>
 									</div>
 								</div>
+								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
 
 								<div class="add-btns clearfix">
 									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
 								</div>
-								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 0); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
+								
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
 								</div>
@@ -687,6 +630,7 @@
 										</div>
 									</div>
 								</div>
+								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
 
 								<div class="add-btns clearfix">
 									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
@@ -745,6 +689,7 @@
 										</div>
 									</div>
 								</div>
+								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
 
 								<div class="add-btns clearfix">
 									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
@@ -802,6 +747,7 @@
 										</div>
 									</div>
 								</div>
+								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
 
 								<div class="add-btns clearfix">
 									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
