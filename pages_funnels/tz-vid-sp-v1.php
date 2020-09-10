@@ -390,7 +390,7 @@ $monthly1=array(49);
 	</div>
 
 
-		<div id="offer-div" style="display:none" class="desktop-tables">
+		<div id="offer-div" style="display:none" class="desktop-tables new">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
