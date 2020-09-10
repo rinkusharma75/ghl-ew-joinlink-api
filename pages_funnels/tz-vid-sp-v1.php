@@ -625,6 +625,7 @@
 								<div class="add-btns clearfix">
 									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
 								</div>
+								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 0); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
 								</div>
