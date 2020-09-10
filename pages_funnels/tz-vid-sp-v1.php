@@ -1,7 +1,4 @@
-	<!DOCTYPE html>
-	<html lang="en">
-
-	<head>
+<head>
 		<title>Thyrozine - A Thyroid Resistance Formula To Help You Reboot Your</title>
 		<meta charset="utf-8">
 		   <meta name="description" content="Thyrozine - A Thyroid Resistance Formula To Help You Reboot Your Metabolism">
@@ -872,8 +869,4 @@
 	 
 	 
 	  </script>
-		</body>
-
-	  
-	  
-	</html>
+		
