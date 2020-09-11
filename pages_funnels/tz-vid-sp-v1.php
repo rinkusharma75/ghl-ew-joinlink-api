@@ -335,6 +335,7 @@ $qty3=array(1);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
+$ProdImg3 = CDN . '/images/10x-btl4.png';
 
 	$productnames6=array('THYROZINE');
 $sku6=array('THYROZINE-6');
