@@ -442,10 +442,10 @@ $monthly1=array(49);
 										</div>
 									</div>
 								</div>
-								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
-
+								
 								<div class="add-btns clearfix">
-									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+							
+										<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -501,11 +501,12 @@ $monthly1=array(49);
 										</div>
 									</div>
 								</div>
-		<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
+
 
 
 								<div class="add-btns clearfix">
-									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"
+										><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -561,11 +562,12 @@ $monthly1=array(49);
 										</div>
 									</div>
 								</div>
-								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
+								
 
 								<div class="add-btns clearfix">
 									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
 								</div>
+									<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -690,10 +692,10 @@ $monthly1=array(49);
 										</div>
 									</div>
 								</div>
-								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
+								
 
 								<div class="add-btns clearfix">
-									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+										<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -751,7 +753,7 @@ $monthly1=array(49);
 								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php'")"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
 								</div>
 								<div class="card-icons">
@@ -817,7 +819,3 @@ $monthly1=array(49);
 	 
 	 
 	  </script>
-		
-		
-
-		
