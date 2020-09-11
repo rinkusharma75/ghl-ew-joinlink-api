@@ -18,7 +18,7 @@
     <?php } ?>
 
     <title><?=$Title?></title>
-    <link rel="shortcut icon" href="/favicon.ico">
+<link rel="icon" href="/images/favicon.png" type="image/gif" sizes="16x16"> 
 
     <script src="<?=CDN10X?>/global/js/jquery.js"></script>
     <link href="<?=CDN10X?>/global/css/bootstrap.min.css" rel="stylesheet">
