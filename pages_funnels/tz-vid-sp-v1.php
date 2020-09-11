@@ -335,7 +335,7 @@ $qty3=array(1);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 = CDN . '/images/10x-btl4.png';
+$ProdImg3 = CDN . '/images/3-Bottles.png';
 
 	$productnames6=array('THYROZINE');
 $sku6=array('THYROZINE-6');
@@ -344,6 +344,7 @@ $qty6=array(1);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(117);
+$ProdImg6 = CDN . '/images/6-Bottles.png';
 
 $productnames1=array('THYROZINE');
 $sku1=array('THYROZINE-1');
@@ -352,6 +353,7 @@ $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
+$ProdImg6 = CDN . '/images/1-Bottle.png';
 
 
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
@@ -505,8 +507,7 @@ $monthly1=array(49);
 
 
 								<div class="add-btns clearfix">
-										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"
-										><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -565,9 +566,9 @@ $monthly1=array(49);
 								
 
 								<div class="add-btns clearfix">
-									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
-									<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+									
 								
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -633,10 +634,9 @@ $monthly1=array(49);
 										</div>
 									</div>
 								</div>
-								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
-
+								
 								<div class="add-btns clearfix">
-									<a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -695,7 +695,7 @@ $monthly1=array(49);
 								
 
 								<div class="add-btns clearfix">
-										<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+										<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -819,3 +819,5 @@ $monthly1=array(49);
 	 
 	 
 	  </script>
+		
+		
