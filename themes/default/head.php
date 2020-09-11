@@ -17,7 +17,8 @@
         <meta name="robots" content="noindex,nofollow">
     <?php } ?>
 
-    <title><?=$Title?></title>
+    <!--title><?=$Title?></title-->
+    <title>Thyrozine - A Thyroid Resistance Formula To Help You Reboot Your</title>
 <link rel="icon" href="/images/favicon.png" type="image/gif" sizes="16x16"> 
 
     <script src="<?=CDN10X?>/global/js/jquery.js"></script>
