@@ -748,7 +748,7 @@ $monthly1=array(49);
 										</div>
 									</div>
 								</div>
-								<img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png">
+								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
 
 								<div class="add-btns clearfix">
 								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
