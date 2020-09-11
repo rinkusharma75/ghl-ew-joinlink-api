@@ -1506,8 +1506,15 @@ span.tsl-leval {
 
 .stress-excess {
     margin-bottom: 30px;
+	width:100%;
 }
-
+.unfortunatly {
+    width: 100%;
+}
+.householed {
+    margin-bottom: 25px;
+    width: 100%;
+}
 .stress-too {
     margin-bottom: 30px;
 }
@@ -9377,6 +9384,4 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             </div>
         </div>
     </footer>
-</body>
 
-</html>
