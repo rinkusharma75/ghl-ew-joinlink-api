@@ -2791,7 +2791,7 @@ p.butfildf {
   section34 Styling
 ================================================== */
 .hero14 {
-    background-image: url(/images/woodbanner);
+    background-image: url(/images/woodbanner.png);
     background-size: cover;
     padding: 35px 0 30px;
     color: #fff;
@@ -3067,7 +3067,7 @@ span.smilyicons img {
   section39 Styling
 ================================================== */
 .hero10 {
-    background-image: url(/images/doctorclinet);
+    background-image: url(/images/doctorclinet.png);
     background-size: cover;
     padding: 50px 0 49px;
     color: #fff;
@@ -5091,7 +5091,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             <div class="row">
                 <div class="col-sm-6">
                     <div class="logo">
-                        <img src="/images/logo">
+                        <img src="/images/logo.png">
                     </div>
                 </div>
                 <div class="col-sm-6">
@@ -6760,7 +6760,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                         <h6>Which can be a big problem.</h6>
                     </div>
                     <div class="becarfull-stillimg">
-                        <img src="/images/plants">
+                        <img src="/images/plants.png">
                     </div>
                     <div class="becarfull-stillben">
                         <div class="tsl-textc">
@@ -6779,7 +6779,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="ksm-section clearfix">
                     <div class="col-sm-4">
                         <div class="ksmimgd">
-                            <img src="/images/Rectanglegray">
+                            <img src="/images/Rectanglegray.png">
                         </div>
                     </div>
                     <div class="col-sm-8">
@@ -9363,7 +9363,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
         <div class="container">
             <div class="row">
                 <div class="footer-logo">
-                    <img src="/images/footerlogo">
+                    <img src="/images/footerlogo.png">
                 </div>
                 <div class="copyright">
                     <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
