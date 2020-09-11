@@ -321,7 +321,7 @@ header {
 .hero {
     display: table;
     position: relative;
-    background-image: url(../tsl//images/bg1.svg);
+    background-image: url(/images/bg1.svg);
     background-size: cover;
     padding: 30px 0 0;
     color: #fff;
@@ -422,7 +422,7 @@ span.bgtext {
 .hero1 {
     display: table;
     position: relative;
-    background-image: url(../tsl//images/BG-IMG.png);
+    background-image: url(/images/BG-IMG.png);
     background-size: cover;
     padding: 30px 0 0;
     color: #fff;
@@ -614,7 +614,7 @@ sapn.crass {
 .hero2 {
     display: table;
     position: relative;
-    background-image: url(../tsl//images/BG-Pink.svg);
+    background-image: url(/images/BG-Pink.svg);
     background-size: cover;
     padding: 30px 0 15px;
     color: #fff;
@@ -763,7 +763,7 @@ span.love img {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(../tsl//images/Group%20105.svg);
+    background-image: url(/images/Group%20105.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -876,7 +876,7 @@ span.love img {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(../tsl//images/icon_tick.svg);
+    background-image: url(/images/icon_tick.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -1082,7 +1082,7 @@ p.try-glone {
 .hero3 {
     display: table;
     position: relative;
-    background-image: url(../tsl//images/Bg2.svg);
+    background-image: url(/images/Bg2.svg);
     background-size: cover;
     padding: 30px 0 15px;
     color: #fff;
@@ -1271,7 +1271,7 @@ span.tsl-leval {
 .hero4 {
     display: table;
     position: relative;
-    background-image: url(../tsl//images/Group%20149.png);
+    background-image: url(/images/Group%20149.png);
     background-size: cover;
     padding: 64px 0 30px;
     color: #fff;
@@ -1458,7 +1458,7 @@ span.tsl-leval {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(../tsl//images/bullet.svg);
+    background-image: url(/images/bullet.svg);
     background-size: cover;
     background-position: center;
     margin-left: -29px;
@@ -1551,7 +1551,7 @@ span.chbg {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(../tsl//images/bullet.svg);
+    background-image: url(/images/bullet.svg);
     background-size: cover;
     background-position: center;
     margin-left: -29px;
@@ -1804,7 +1804,7 @@ span.cutd img {
 .hero5 {
     display: table;
     position: relative;
-    background-image: url(../tsl//images/leadypink.png);
+    background-image: url(/images/leadypink.png);
     background-size: cover;
     padding: 25px 0 8px;
     color: #fff;
@@ -2149,7 +2149,7 @@ p.pinkbld {
     width: 26px;
     height: 26px;
     position: absolute;
-    background-image: url(../tsl//images/icon_tick.svg);
+    background-image: url(/images/icon_tick.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -2224,7 +2224,7 @@ p.pinkbld {
     background-size: cover;
     background-position: center;
     margin-left: -36px;
-    background-image: url(../tsl//images/pluspink.svg);
+    background-image: url(/images/pluspink.svg);
     margin-top: 5px;
 }
 
@@ -2235,7 +2235,7 @@ p.pinkbld {
 .hero6 {
     display: table;
     position: relative;
-    background-image: url(../tsl//images/leavesbackground.png);
+    background-image: url(/images/leavesbackground.png);
     background-size: cover;
     padding: 45px 0 40px;
     color: #fff;
@@ -2269,7 +2269,7 @@ p.pinkbld {
     background-size: cover;
     background-position: center;
     margin-left: -36px;
-    background-image: url(../tsl//images/pluspink.svg);
+    background-image: url(/images/pluspink.svg);
     margin-top: 5px;
 }
 
@@ -2332,7 +2332,7 @@ p.when-means {
     width: 22px;
     height: 22px;
     position: absolute;
-    background-image: url(../tsl//images/icon_tick.svg);
+    background-image: url(/images/icon_tick.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -2380,7 +2380,7 @@ p.somni-tsd {
   section28 Styling
 ================================================== */
 .hero7 {
-    background-image: url(../tsl//images/cutomeri.png);
+    background-image: url(/images/cutomeri.png);
     background-size: cover;
     padding: 35px 0 30px;
     color: #fff;
@@ -2717,7 +2717,7 @@ p.butfildf {
   section33 Styling
 ================================================== */
 .hero8 {
-    background-image: url(../tsl//images/pinkbgplans.png);
+    background-image: url(/images/pinkbgplans.png);
     background-size: cover;
     padding: 50px 0 30px;
     color: #fff;
@@ -2775,7 +2775,7 @@ p.butfildf {
     background-size: cover;
     background-position: center;
     margin-left: -36px;
-    background-image: url(../tsl//images/pluspink.svg);
+    background-image: url(/images/pluspink.svg);
     margin-top: 5px;
 }
 
@@ -2791,7 +2791,7 @@ p.butfildf {
   section34 Styling
 ================================================== */
 .hero14 {
-    background-image: url(../tsl//images/woodbanner);
+    background-image: url(/images/woodbanner);
     background-size: cover;
     padding: 35px 0 30px;
     color: #fff;
@@ -2839,7 +2839,7 @@ p.butfildf {
     width: 27px;
     height: 27px;
     position: absolute;
-    background-image: url(../tsl//images/Group%20105.svg);
+    background-image: url(/images/Group%20105.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -2868,7 +2868,7 @@ span.lightson {
   section35 Styling
 ================================================== */
 .hero9 {
-    background-image: url(../tsl//images/menlifes.png);
+    background-image: url(/images/menlifes.png);
     background-size: cover;
     padding: 50px 0 30px;
     color: #fff;
@@ -2960,7 +2960,7 @@ p.finldid {
     width: 22px;
     height: 22px;
     position: absolute;
-    background-image: url(../tsl//images/icon_tick.svg);
+    background-image: url(/images/icon_tick.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -3067,7 +3067,7 @@ span.smilyicons img {
   section39 Styling
 ================================================== */
 .hero10 {
-    background-image: url(../tsl//images/doctorclinet);
+    background-image: url(/images/doctorclinet);
     background-size: cover;
     padding: 50px 0 49px;
     color: #fff;
@@ -3188,7 +3188,7 @@ span.demondpink {
     width: 26px;
     height: 26px;
     position: absolute;
-    background-image: url(../tsl//images/Group%20105.svg);
+    background-image: url(/images/Group%20105.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -3218,7 +3218,7 @@ span.demondpink {
   section41 Styling
 ================================================== */
 .hero11 {
-    background-image: url(../tsl//images/bottletransparentbg);
+    background-image: url(/images/bottletransparentbg.png);
     background-size: cover;
     padding: 30px 0 25px;
     color: #fff;
@@ -3354,7 +3354,7 @@ p.whileyous {
   section45 Styling
 ================================================== */
 .hero12 {
-    background-image: url(../tsl//images/ladyfly.png);
+    background-image: url(/images/ladyfly.png);
     background-size: cover;
     padding: 70px 0 40px;
     color: #fff;
@@ -3458,7 +3458,7 @@ span.whitebg {
     width: 23px;
     height: 23px;
     position: absolute;
-    background-image: url(../tsl//images/iconcross.svg);
+    background-image: url(/images/iconcross.svg);
     background-size: 91%;
     background-position: center top;
     margin-left: -35px;
@@ -3539,7 +3539,7 @@ span.whitebg {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(../tsl//images/Group%20105.svg);
+    background-image: url(/images/Group%20105.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -3708,7 +3708,7 @@ p.butboth {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(../tsl//images/vector.svg);
+    background-image: url(/images/vector.svg);
     background-size: contain;
     background-position: center;
     margin-left: -28px;
@@ -3809,7 +3809,7 @@ span.clickons {
   section55 Styling
 ================================================== */
 .hero13 {
-    background-image: url(../tsl//images/handbanner.png);
+    background-image: url(/images/handbanner.png);
     background-size: cover;
     padding: 35px 0 30px;
     color: #fff;
@@ -3821,7 +3821,7 @@ span.clickons {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(../tsl//images/bullet.svg);
+    background-image: url(/images/bullet.svg);
     background-size: cover;
     background-position: center;
     margin-left: -30px;
