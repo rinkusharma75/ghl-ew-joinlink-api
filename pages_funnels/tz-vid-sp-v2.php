@@ -9,7 +9,7 @@
 		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
 		<link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
 		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-		 <link rel="icon" href="/images/favicon.png" type="image/gif" sizes="16x16"> 
+			 <link rel="icon" href="/images/favicon.png" type="image/gif" sizes="16x16"> 
 		<style>
 		
 		h1,
@@ -451,7 +451,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								</div>
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php'")"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
 								</div>
 								<div class="card-icons">
@@ -510,7 +510,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								</div>
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php'")"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php'")""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
 								</div>
 								<div class="card-icons">
@@ -569,7 +569,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								</div>
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php'")"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
 								</div>
 								<div class="card-icons">
@@ -638,7 +638,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								</div>
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php'")"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
 								</div>
 								<div class="card-icons">
@@ -697,7 +697,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								</div>
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php'")"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
 								</div>
 								<div class="card-icons">
@@ -755,7 +755,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								</div>
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php'")"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
 								</div>
 								<div class="card-icons">
