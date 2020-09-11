@@ -374,7 +374,7 @@ span.bgblack {
 .tsl-heading h5 {
     color: #292929;
     text-align: left;
-    font-size: 28px;
+    font-size: 26px;
     font-weight: 600;
     line-height: 40px;
 }
@@ -492,7 +492,7 @@ sapn.crass {
 
 .probaly-section {
     margin: 0 auto;
-    width: 50%;
+    width: 54%;
     margin-bottom: 40px;
 }
 
@@ -547,7 +547,8 @@ sapn.crass {
 }
 
 .section4 .container {
-    width: 100%;
+    width: 100% !important;
+    max-width: 100% !important;
     padding-left: 0;
 }
 
@@ -564,7 +565,7 @@ sapn.crass {
 }
 
 .section4 .container .col-sm-7 {
-    padding-right: 115px;
+    padding-right: 90px !important;
     margin-top: 50px;
 }
 
@@ -669,7 +670,7 @@ p.you-can {
     margin: 0 auto;
     position: absolute;
     bottom: -9%;
-    left: 51%;
+    left: 46.1%;
     transform: translate(-50%, -50%);
 }
 
@@ -691,7 +692,7 @@ p.you-can {
 }
 
 .unwanted-part {
-    width: 80%;
+    width: 85%;
     margin: 0 auto;
 }
 
@@ -716,7 +717,7 @@ p.you-can {
     box-shadow: 0 0 15px #bbb7b7;
     background-color: #fff;
     border-radius: 10px;
-    width: 75%;
+    width: 80%;
     margin: 0 auto;
     margin-top: 15px;
 }
@@ -982,7 +983,7 @@ p.try-glone {
     font-size: 20px;
     font-weight: 600;
     text-transform: capitalize;
-    width: 75%;
+    width: 76%;
     line-height: 28px;
 }
 
@@ -1022,7 +1023,9 @@ p.try-glone {
 .metabolism-section {
     margin-top: 35px;
 }
-
+.talkig-heading {
+    width: 100%;
+}
 /* ==================================================
   section10 Styling
 ================================================== */
@@ -1049,7 +1052,7 @@ p.try-glone {
 }
 
 .fix-your {
-    width: 60%;
+    width: 65%;
     margin: 0 auto;
     margin-bottom: 35px;
 }
@@ -1120,9 +1123,13 @@ p.try-glone {
 span.sundimg img {
     width: 32px;
 }
-
+.sound-good {
+    width: 100%;
+}
 .restore-text {
-    margin: 43px 0 30px;
+    margin: 43px 0 10px;
+    display: block;
+    width: 100%;
 }
 
 .restores-section {
@@ -1138,7 +1145,9 @@ span.sundimg img {
     background-color: #fff;
     margin-bottom: 55px;
 }
-
+.great-now {
+    width: 100%;
+}
 .dysfunctional-pink h5 {
     background-color: #d94885;
     color: #fff;
@@ -1416,7 +1425,7 @@ span.tsl-leval {
 }
 
 .adrenalglhad {
-    width: 32%;
+    width: 37%;
     margin: 0 auto;
     margin-bottom: 22px;
 }
@@ -1498,9 +1507,14 @@ span.tsl-leval {
     line-height: 35px;
     text-transform: capitalize;
 }
-
+.thinking-sarsh {
+    width: 100%;
+}
+.unlessyou {
+    width: 100%;
+}
 .not-all {
-    width: 38%;
+    width: 40%;
     margin: 0 auto;
 }
 
@@ -1840,12 +1854,13 @@ span.cutd img {
     margin-top: 0;
     text-transform: uppercase;
     line-height: 38px;
-    width: 75%;
+    width: 80%;
     margin: 0 auto;
 }
 
 .householed-ineer {
     text-align: center;
+    width: 100%;
 }
 
 .householed-ineer p {
@@ -2574,11 +2589,13 @@ p.evnbligt {
     text-align: center;
     margin-top: 0;
     text-transform: capitalize;
-    width: 39%;
+    width: 50%;
     margin: 0 auto;
     margin-bottom: 25px;
 }
-
+.becarfull-still {
+    width: 100%;
+}
 .becarfull-stilltext p {
     font-size: 20px;
     color: #292929;
@@ -2669,10 +2686,18 @@ p.butfildf {
     text-align: center;
     margin-top: 0;
     text-transform: capitalize;
-    width: 68%;
+    width: 71%;
     margin: 0 auto;
 }
-
+.evalatedprob.clearfix {
+    width: 100%;
+}
+  .supplement-section {
+    width: 100%;
+}
+ .thyrozin-bottles {
+    width: 100%;
+}   
 .evalatedbeenhad1 h5 {
     background-color: #d94885;
     color: #fff;
@@ -2741,7 +2766,9 @@ p.butfildf {
     font-weight: 700;
     list-style: none;
 }
-
+.sharingver {
+    width: 100%;
+}
 .bioavailablehonest p {
     font-size: 22px;
     color: #292929;
@@ -2773,7 +2800,12 @@ p.butfildf {
     margin-bottom: 20px;
     text-decoration: underline;
 }
-
+.beingsaid-section {
+    width: 100%;
+}
+.lawyer-section {
+    width: 100%;
+}
 .bioavailablel-list ul li:before {
     content: '';
     width: 20px;
@@ -2813,7 +2845,16 @@ p.butfildf {
     margin: 0 auto;
     margin-top: 15px;
 }
-
+.belivecould-section.clearfix {
+    width: 100%;
+}
+ .reasons {
+    width: 100%;
+}
+footer {
+    margin-top: 0px;
+    border: none;
+}  
 .supplement-heading h5 {
     color: #ffffff;
     text-align: center;
@@ -5442,7 +5483,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
     <div class="section8">
         <div class="container">
             <div class="row">
-                <div class="talkig-heading">
+                <div class="talkig-heading talikhupyr">
                     <h3>Now, here’s what we’ll be<br> talking about today,</h3>
                 </div>
             </div>
@@ -9384,4 +9425,3 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             </div>
         </div>
     </footer>
-
