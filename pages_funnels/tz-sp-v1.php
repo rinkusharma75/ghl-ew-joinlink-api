@@ -3964,9 +3964,80 @@ b.chnfghj {
     border: none;
 }
 
+@media only screen and (min-width: 501px) and (max-width: 940px) {
+.container {
+    max-width: 100% !important;
+}
+.section1 .col-sm-8 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
 
+.section1 .col-sm-4 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
 
+.col-sm-8 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
 
+.section2 .col-sm-6 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-4 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-5 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-7 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.adrenalgl-left img {
+    width: 100%;
+}
+
+.col-sm-2 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-10 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-6 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.lastofer-parts {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}    
+}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .desktop-tables {
         display: none !important;
@@ -9438,4 +9509,3 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             </div>
         </div>
     </footer>
-
