@@ -328,7 +328,7 @@
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('THYROZINE');
+	$productnames3=array('THYROZINE 3 Bottles ');
 $sku3=array('THYROZINE-3');
 $price3=array(117);
 $qty3=array(1);
@@ -337,7 +337,7 @@ $subscription3=array(0);
 $monthly3=array(117);
 $ProdImg3 = CDN . '/images/3-Bottles.png';
 
-	$productnames6=array('THYROZINE');
+	$productnames6=array('THYROZINE 6 Bottles');
 $sku6=array('THYROZINE-6');
 $price6=array(174);
 $qty6=array(1);
@@ -346,7 +346,7 @@ $subscription6=array(0);
 $monthly6=array(117);
 $ProdImg6 = CDN . '/images/6-Bottles.png';
 
-$productnames1=array('THYROZINE');
+$productnames1=array('THYROZINE 1 Bottles');
 $sku1=array('THYROZINE-1');
 $price1=array(49);
 $qty1=array(1);
