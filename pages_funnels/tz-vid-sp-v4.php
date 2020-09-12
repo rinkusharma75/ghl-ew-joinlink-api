@@ -381,7 +381,6 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 
 		</div>
 		<div class="video-setion-mobile">
-	<div id="vidalytics_embed_xW_85OGaqgJ4VepK" style="width: 100%; position:relative; padding-top: 175%;"></div>
 	<div id="vidalytics_embed_I5f4Chd8gkwAxrDK" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
