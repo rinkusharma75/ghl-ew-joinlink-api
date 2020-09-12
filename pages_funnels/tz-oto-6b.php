@@ -471,7 +471,7 @@ div#manframs {
             </div>
           
             
-            <div class="col-sm-6 downsell rght">
+            <div class="col-sm-6 downsell" id="rght">
                     <div class="specail-time clearfix">
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
