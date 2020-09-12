@@ -5,11 +5,11 @@ unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
 $Sku = 'THYROZINE-DS';
-$ProdName = 'THYROZINE 3 Bottle';
+$ProdName = 'THYROZINE 6 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
-$QtyReg = 3;
+$QtyReg = 1;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/3-Bottles.png';
@@ -91,11 +91,11 @@ $ShippingAS = 0;
 }
 
 .vedio-watch {
-    padding-top: 20px;
-    padding-bottom: 20px;
+    padding: 34px;
     margin: 0px;
     outline: none;
     background-color: rgb(255, 255, 255);
+    width: 100%;
 }
 
 .click-play p {
@@ -106,6 +106,23 @@ $ShippingAS = 0;
     font-weight: 600;
 }
 
+footer {
+    background-color: #000000;
+    padding: 35px 18px 30px;
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+    width: 100%;
+}
+.copyright {
+    font-size: 92%;
+    width: 100%;
+}
+.terms-list {
+    text-align: center;
+    width: 100%;
+}
 .up-on p {
     font-size: 17px;
     color: #484848;
@@ -115,13 +132,13 @@ $ShippingAS = 0;
     font-weight: 300;
 }
 .specail-time {
-    border: 10px solid #5cae2799;
+    border: 10px solid #E6118E;
     background-color: #fff;
     padding: 20px;
 }
 .specail-off {
     width: 80%;
-    background-color: rgb(92, 174, 39);
+    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
     margin: 0 auto;
     padding: 3px 0px;
 }
@@ -152,8 +169,8 @@ $ShippingAS = 0;
 
 .my-carts a {
     font-weight: 600;
-    background-color: rgb(12, 135, 14);
-    font-size: 28px;
+    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    font-size: 24px;
     text-align: center;
     display: block;
     color: rgb(255, 255, 255);
@@ -165,6 +182,9 @@ $ShippingAS = 0;
     border-radius: 6px;
 }
 
+.bottle-for img {
+    width: 100%;
+}
 .my-carts {
     width: 70%;
     margin: 0 auto;
@@ -176,7 +196,7 @@ $ShippingAS = 0;
 }
 
 .three-get p {
-    color: rgb(92, 174, 39);
+    color: #E6118E;
     font-size: 32px;
     font-family: 'Oswald', sans-serif;
     font-weight: 500;
@@ -249,6 +269,23 @@ $ShippingAS = 0;
     margin-bottom: 15px;
 }
 
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: #ffff;
+}
+.terms-list {
+    text-align: center;
+    width: 100%;
+}
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
 .choice-so p {
     font-family: 'Roboto', sans-serif;
     text-align: center;
@@ -281,6 +318,7 @@ $ShippingAS = 0;
 div#manframs {
     margin-bottom: 30px;
 }
+#rght{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
   .expand {
     width: 100%;
@@ -384,7 +422,7 @@ div#manframs {
 
 <?php require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') ?>
 
-    <div class="header-oto">
+    <!--div class="header-oto">
         <div class="container">
             <div class="row">
                     <div class="oto-icons">
@@ -400,7 +438,7 @@ div#manframs {
               
             </div>
         </div>
-    </div>
+    </div-->
 
 <div class="section-oto clearfix">
 <div class="container">
@@ -416,12 +454,24 @@ div#manframs {
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
-                    <img src="image/SPECIAL-OFFER-.png">
+                   <div id="vidalytics_embed_i4lsncWF3vsLktbo" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<script type="text/javascript">
+(function (v, i, d, a, l, y, t, c, s) {
+    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+    if (!vsl){vsl=function(u,cb){
+        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+        i.getElementsByTagName("head")[0].appendChild(s);
+    };}
+    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+})(window, document, 'Vidalytics', 'vidalytics_embed_i4lsncWF3vsLktbo', 'https://quick.vidalytics.com/embeds/t4218U2g/i4lsncWF3vsLktbo/');
+</script>
+
                 </div>
             </div>
           
             
-            <div class="col-sm-6 downsell">
+            <div class="col-sm-6 downsell" id="rght">
                     <div class="specail-time clearfix">
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
@@ -430,10 +480,10 @@ div#manframs {
                         <img src="https://www.liferenu.co/hosted/images/72/d3dbe308f34476b63b80e36b684bd4/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-                        <img src="https://www.liferenu.co/hosted/images/85/5468abe8b446339da9cf1394c81d1e/6-bottle-OTO-MF.png">
+                        <img src="/images/6-Bottles.png">
                     </div>
                     <div class="my-carts">
-                        <a href="#"> Yes, Add To My Cart Now </a>
+										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES FREE</p>
@@ -468,7 +518,7 @@ div#manframs {
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
                     </div>
                     <div class="donts-need">
-                        <a href="#">No I don't Need this!</a>
+                        <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
                     </div>
                 </div>
             </div>
@@ -477,28 +527,34 @@ div#manframs {
     </div>
 </div>
 </div>
-    
-    <div class="fotter clearfix">
-       <div class="liferenu-logo">
-           <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
-       </div> 
-       <div class="copyright">
-           <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
-       </div>
-       <div class="termslist">
-           <ul>
-               <li><a href="#">Terms and conditions</a></li> |
-               <li><a href="#">Privacy Policy</a></li>
-           </ul>
-       </div>
-    </div>
+<footer>
+			<div class="container">
+				<div class="row">
+					<div class="footer-logo">
+						<img src="https://funnels.liferenu.com/images/footerlogo.png">
+					</div>
+					<div class="copyright">
+						<p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+					</div>
+					<div class="terms-list">
+						<ul>
+							<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</footer>
 <script>
   $(document).ready(function(){
 
 setTimeout(function(){
  $('#manframs').addClass('expand');
-  },8000); 
+  },30000); 
  
+  setTimeout(function(){
+	  document.getElementById("rght").style.display = "block"; 
+	 }, 30000); 
 });
   </script>
   
