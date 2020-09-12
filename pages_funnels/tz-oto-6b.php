@@ -106,6 +106,23 @@ $ShippingAS = 0;
     font-weight: 600;
 }
 
+footer {
+    background-color: #000000;
+    padding: 35px 18px 30px;
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+    width: 100%;
+}
+.copyright {
+    font-size: 92%;
+    width: 100%;
+}
+.terms-list {
+    text-align: center;
+    width: 100%;
+}
 .up-on p {
     font-size: 17px;
     color: #484848;
@@ -115,13 +132,13 @@ $ShippingAS = 0;
     font-weight: 300;
 }
 .specail-time {
-    border: 10px solid #5cae2799;
+    border: 10px solid #E6118E;
     background-color: #fff;
     padding: 20px;
 }
 .specail-off {
     width: 80%;
-    background-color: rgb(92, 174, 39);
+    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
     margin: 0 auto;
     padding: 3px 0px;
 }
@@ -152,8 +169,8 @@ $ShippingAS = 0;
 
 .my-carts a {
     font-weight: 600;
-    background-color: rgb(12, 135, 14);
-    font-size: 28px;
+    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    font-size: 24px;
     text-align: center;
     display: block;
     color: rgb(255, 255, 255);
@@ -165,6 +182,9 @@ $ShippingAS = 0;
     border-radius: 6px;
 }
 
+.bottle-for img {
+    width: 100%;
+}
 .my-carts {
     width: 70%;
     margin: 0 auto;
@@ -176,7 +196,7 @@ $ShippingAS = 0;
 }
 
 .three-get p {
-    color: rgb(92, 174, 39);
+    color: #E6118E;
     font-size: 32px;
     font-family: 'Oswald', sans-serif;
     font-weight: 500;
@@ -384,7 +404,7 @@ div#manframs {
 
 <?php require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') ?>
 
-    <div class="header-oto">
+    <!--div class="header-oto">
         <div class="container">
             <div class="row">
                     <div class="oto-icons">
@@ -400,7 +420,7 @@ div#manframs {
               
             </div>
         </div>
-    </div>
+    </div-->
 
 <div class="section-oto clearfix">
 <div class="container">
@@ -416,7 +436,19 @@ div#manframs {
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
-                    <img src="image/SPECIAL-OFFER-.png">
+                   <div id="vidalytics_embed_i4lsncWF3vsLktbo" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<script type="text/javascript">
+(function (v, i, d, a, l, y, t, c, s) {
+    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+    if (!vsl){vsl=function(u,cb){
+        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+        i.getElementsByTagName("head")[0].appendChild(s);
+    };}
+    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+})(window, document, 'Vidalytics', 'vidalytics_embed_i4lsncWF3vsLktbo', 'https://quick.vidalytics.com/embeds/t4218U2g/i4lsncWF3vsLktbo/');
+</script>
+
                 </div>
             </div>
           
