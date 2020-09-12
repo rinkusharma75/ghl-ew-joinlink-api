@@ -12,8 +12,8 @@ if(!isset($_SESSION['funnelFlow'])){
 	# Add more funnel flows
 	
 	# Funnel 9999 + Description
-	if($FunnelId == 9999){
-		$funnelFlow = array('path','path','thankyou');
+	if($FunnelId == 547){
+		$funnelFlow = array('tz-oto-6b','tz-ds1','thankyou');
 	}
 		
 	# End funnel flows
