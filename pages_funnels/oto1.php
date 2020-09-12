@@ -451,8 +451,8 @@ div#manframs {
                         <p>So the choice is yours...</p>
                     </div>
                     <div class="my-carts">
-                        <a href="#"> Yes, Add To My Cart Now </a>
-						                <img class="widget-product-cart" src="<?=$subButton?>" onclick="buySubscribe(<?=$QtyReg?>)">
+                       
+										<a href="javascript:;" onclick="buySubscribe(1)"> Yes, Add To My Cart Now </a>
                     </div>
                     <div class="donts-need">
                         <a href="#">No I don't Need this!</a>
