@@ -1618,6 +1618,19 @@ span.clouds img {
     padding-bottom: 30px;
 }
 
+.footer-logo {
+width: 100%;
+}
+
+
+.copyright {
+width: 100%;
+}
+
+
+.terms-list {
+width: 100%;
+}
 /* ==================================================
   section17 Styling
 ================================================== */
@@ -5966,7 +5979,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="stress-too clearfix">
                     <div class="col-sm-5">
                         <div class="stress-tooleft">
-                            <img src="/images/Group50.png">
+                            <img src="/images/Group150.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -9425,3 +9438,4 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             </div>
         </div>
     </footer>
+
