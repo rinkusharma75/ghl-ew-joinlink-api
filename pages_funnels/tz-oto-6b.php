@@ -91,11 +91,11 @@ $ShippingAS = 0;
 }
 
 .vedio-watch {
-    padding-top: 20px;
-    padding-bottom: 20px;
+    padding: 34px;
     margin: 0px;
     outline: none;
     background-color: rgb(255, 255, 255);
+    width: 100%;
 }
 
 .click-play p {
@@ -483,7 +483,7 @@ div#manframs {
                         <img src="/images/6-Bottles.png">
                     </div>
                     <div class="my-carts">
-                        <a href="#"> Yes, Add To My Cart Now </a>
+										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES FREE</p>
