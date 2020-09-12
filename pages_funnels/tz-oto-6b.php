@@ -318,6 +318,7 @@ footer {
 div#manframs {
     margin-bottom: 30px;
 }
+#rght{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
   .expand {
     width: 100%;
@@ -470,7 +471,7 @@ div#manframs {
             </div>
           
             
-            <div class="col-sm-6 downsell">
+            <div class="col-sm-6 downsell rght">
                     <div class="specail-time clearfix">
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
@@ -517,7 +518,7 @@ div#manframs {
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
                     </div>
                     <div class="donts-need">
-                        <a href="#">No I don't Need this!</a>
+                        <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
                     </div>
                 </div>
             </div>
@@ -549,8 +550,11 @@ div#manframs {
 
 setTimeout(function(){
  $('#manframs').addClass('expand');
-  },8000); 
+  },30000); 
  
+  setTimeout(function(){
+	  document.getElementById("rght").style.display = "block"; 
+	 }, 30000); 
 });
   </script>
   
