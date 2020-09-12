@@ -269,6 +269,23 @@ footer {
     margin-bottom: 15px;
 }
 
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: #ffff;
+}
+.terms-list {
+    text-align: center;
+    width: 100%;
+}
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
 .choice-so p {
     font-family: 'Roboto', sans-serif;
     text-align: center;
