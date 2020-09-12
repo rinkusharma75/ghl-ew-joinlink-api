@@ -3,22 +3,35 @@
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
-### OFFER DETAILS ###
 $headingText = 'Month Supply';
-$Sku = 'THYROZINE-3';
-$ProdName = 'THYROZINE';
+$Sku = 'THYROZINE-6';
+$ProdName = 'THYROZINE ^ Bottle';
 $ProdType = 'bottle';
+$QtyBest = 4;
+$QtyGood = 2;
 $QtyReg = 1;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/10x-btl1.png';
-$PriceReg = '69.95';
+$PriceASBest = '44.96';
+$PriceASGood = '53.96';
+$PriceASReg = '62.96';
+$PriceBest = '49.95';
+$PriceGood = '59.95';
+$PriceReg = '147.00';
+$SaveASBest = 36;
+$SaveASGood = 23;
 $SaveASReg = 10;
+$SaveBest = 29;
+$SaveGood = 14;
 $SaveReg = 0;
+$SubBest = 30;
+$SubGood = 29;
 $SubReg = 28;
 $Shipping = 1;
 $ShippingAS = 0;
 ?>
+
 
 <!DOCTYPE html>
 <html lang="en">
@@ -452,7 +465,7 @@ div#manframs {
                     </div>
                     <div class="my-carts">
                        
-										<a href="javascript:;" onclick="buySubscribe(1)"> Yes, Add To My Cart Now </a>
+										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
                     </div>
                     <div class="donts-need">
                         <a href="#">No I don't Need this!</a>
