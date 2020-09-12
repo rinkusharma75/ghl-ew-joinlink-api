@@ -462,7 +462,7 @@ div#manframs {
                         <img src="https://www.liferenu.co/hosted/images/72/d3dbe308f34476b63b80e36b684bd4/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-                        <img src="https://www.liferenu.co/hosted/images/85/5468abe8b446339da9cf1394c81d1e/6-bottle-OTO-MF.png">
+                        <img src="/images/6-Bottles.png">
                     </div>
                     <div class="my-carts">
                         <a href="#"> Yes, Add To My Cart Now </a>
@@ -509,21 +509,24 @@ div#manframs {
     </div>
 </div>
 </div>
-    
-    <div class="fotter clearfix">
-       <div class="liferenu-logo">
-           <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
-       </div> 
-       <div class="copyright">
-           <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
-       </div>
-       <div class="termslist">
-           <ul>
-               <li><a href="#">Terms and conditions</a></li> |
-               <li><a href="#">Privacy Policy</a></li>
-           </ul>
-       </div>
-    </div>
+<footer>
+			<div class="container">
+				<div class="row">
+					<div class="footer-logo">
+						<img src="https://funnels.liferenu.com/images/footerlogo.png">
+					</div>
+					<div class="copyright">
+						<p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+					</div>
+					<div class="terms-list">
+						<ul>
+							<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</footer>
 <script>
   $(document).ready(function(){
 
