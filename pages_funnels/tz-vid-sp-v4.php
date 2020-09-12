@@ -381,7 +381,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 
 		</div>
 		<div class="video-setion-mobile">
-	<div id="vidalytics_embed_I5f4Chd8gkwAxrDK" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="vidalytics_embed_I5f4Chd8gkwAxrDK" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
@@ -389,6 +389,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
     })(window, document, 'Vidalytics', 'vidalytics_embed_I5f4Chd8gkwAxrDK', 'https://quick.vidalytics.com/embeds/t4218U2g/I5f4Chd8gkwAxrDK/player.settings.json');
 </script>
+
 
 
 	</div>
