@@ -476,30 +476,27 @@ div#manframs {
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
-                    <div class="bottle-for">
+                    <!--div class="bottle-for">
                         <img src="https://www.liferenu.co/hosted/images/72/d3dbe308f34476b63b80e36b684bd4/OTO1-CTA-b.svg">
-                    </div>
+                    </div-->
                     <div class="you-save">
-                        <img src="/images/6-Bottles.png">
+                        <img src="/images/3-Bottles.png">
                     </div>
                     <div class="my-carts">
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
                     </div>
                     <div class="three-get">
-                        <p>GET 3 BOTTLES FREE</p>
+                        <p>GET 3 BOTTLES OF Thyrozine<br>
+FACTOR FOR 50% OFF </p>
                     </div>
-                    <div class="three-get1">
-                        <p>Buy 3, Get 3 Free Special One Time Offer</p>
-                    </div>
+                    
                     <div class="timelines"></div>
-                    <div class="retail-price">
-                        <p>(72% Off the Retail Price of $89 Each!)</p>
-                    </div>
+                    
                     <div class="regulard">
-                        <p>Regularly: $534.00</p>
+                        <p>Regularly: $267.00</p>
                     </div>
                     <div class="today-only">
-                        <p>TODAY ONLY: $147</p>
+                        <p>TODAY ONLY: $73.50</p>
                     </div>
                     <div class="will-naver">
                         <p>You Will Never See This Offer Anywhere Other<br> Than This Page, Right Now!</p>
