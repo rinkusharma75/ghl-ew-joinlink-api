@@ -764,7 +764,7 @@ span.love img {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(/images/Group%20105.svg);
+    background-image: url(/images/Group20105.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -1280,7 +1280,7 @@ span.tsl-leval {
 .hero4 {
     display: table;
     position: relative;
-    background-image: url(/images/Group%20149.png);
+    background-image: url(/images/Group149.png);
     background-size: cover;
     padding: 64px 0 30px;
     color: #fff;
@@ -2887,7 +2887,7 @@ footer {
     width: 27px;
     height: 27px;
     position: absolute;
-    background-image: url(/images/Group%20105.svg);
+    background-image: url(/images/Group105.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -3236,7 +3236,7 @@ span.demondpink {
     width: 26px;
     height: 26px;
     position: absolute;
-    background-image: url(/images/Group%20105.svg);
+    background-image: url(/images/Group105.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -3587,7 +3587,7 @@ span.whitebg {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(/images/Group%20105.svg);
+    background-image: url(/images/Group105.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -5201,7 +5201,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             <div class="row">
                 <div class="col-sm-4">
                     <div class="lady-brsh">
-                        <img src="/images/Group%2083.png">
+                        <img src="/images/Group83.png">
                     </div>
                 </div>
                 <div class="col-sm-8">
@@ -5403,13 +5403,13 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                     <div class="col-sm-5">
                         <div class="all-img">
                             <div class="rebooting-img">
-                                <img src="/images/Group%2095.png">
+                                <img src="/images/Group95.png">
                             </div>
                             <div class="rebooting-img">
-                                <img src="/images/Group%2094.png">
+                                <img src="/images/Group94.png">
                             </div>
                             <div class="rebooting-img">
-                                <img src="/images/Group%2093.png">
+                                <img src="/images/Group93.png">
                             </div>
 
                         </div>
@@ -5633,7 +5633,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                         </div>
                         <div class="col-sm-4">
                             <div class="eatfavorite-right">
-                                <img src="/images/thyroid-problems%201.png">
+                                <img src="/images/thyroid-problems1.png">
                             </div>
                         </div>
                     </div>
@@ -5931,7 +5931,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                     </div>
                     <div class="col-sm-5">
                         <div class="adrenalgl-left">
-                            <img src="/images/Group%20148.png">
+                            <img src="/images/Group148.png">
                         </div>
                     </div>
                 </div>
@@ -5966,7 +5966,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="stress-too clearfix">
                     <div class="col-sm-5">
                         <div class="stress-tooleft">
-                            <img src="/images/Group%20150.png">
+                            <img src="/images/Group50.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -6039,7 +6039,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 
                     <div class="col-sm-4">
                         <div class="inflammatory-right">
-                            <img src="/images/Group%20154.png">
+                            <img src="/images/Group154.png">
                         </div>
                     </div>
                 </div>
@@ -6079,7 +6079,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                         <div class="col-sm-4">
                             <div class="stress-boxd">
                                 <div class="stressimg">
-                                    <img src="/images/Hard-vs%201.png">
+                                    <img src="/images/Hard-vs1.png">
                                 </div>
                                 <div class="stresstextd">
                                     <p>But it can also come from hidden sources too. I’m talking about <b>stress related to toxins.</b> And these toxins can come from <b>the air we breathe, the water we drink and even the food we eat</b>
@@ -6091,7 +6091,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                         <div class="col-sm-4">
                             <div class="stress-boxd">
                                 <div class="stressimg">
-                                    <img src="/images/iron_in_water%201.png">
+                                    <img src="/images/iron_in_water1.png">
                                 </div>
                                 <div class="stresstextd">
                                     <p>They can also come from <b>regular, everyday products found around our home.</b>
