@@ -44,16 +44,9 @@ $ShippingAS = 0;
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=PT+Sans&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@500&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital@1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald&display=swap" rel="stylesheet">
 	<style>
 	  .header-oto {
     background-color: rgb(0, 0, 0);
@@ -63,10 +56,26 @@ $ShippingAS = 0;
 .stop-text p b {
     color: rgb(237, 56, 51);
 }
+p {
+    font-family: 'Lato', sans-serif;
+}
 .oto-icons {
     text-align: center;
     margin-bottom: 40px;
 } 
+.oto-icons {
+    text-align: center;
+    margin-bottom: 40px;
+} 
+.oto-icons {
+    width: 100%;
+}
+.stop-text{
+    width: 100%;
+}
+.back-button {
+    width: 100%;
+}
  .stop-text p {
    font-family: 'Oswald', sans-serif;
     font-size: 50px;
@@ -177,7 +186,7 @@ footer {
     border: 1px solid rgba(0,0,0,0.2);
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
     padding: 10px 0px;
-    font-family: 'Roboto', sans-serif;
+    font-family:  'Lato', sans-serif;
     text-decoration: none;
     border-radius: 6px;
 }
@@ -208,7 +217,7 @@ footer {
     text-align: center;
     font-size: 24px;
     color: rgba(47, 47, 47, 0.88);
-    font-family: 'Roboto', sans-serif;
+    font-family:  'Lato', sans-serif;
     font-weight: 600;
 }
 .timelines {
@@ -223,7 +232,7 @@ footer {
     text-align: center;
     font-size: 18px;
     font-style: italic;
-    font-family: 'Roboto', sans-serif;
+    font-family:  'Lato', sans-serif;
     margin-top: 5px;
 }
 
@@ -245,7 +254,7 @@ footer {
 }
 
 .will-naver p {
-    font-family: 'Roboto', sans-serif;
+    font-family:  'Lato', sans-serif;
     text-align: center;
     font-style: italic;
     font-size: 22px;
@@ -253,7 +262,7 @@ footer {
 }
 
 .leav-whens p {
-    font-family: 'Roboto', sans-serif;
+    font-family:  'Lato', sans-serif;
     text-align: center;
     font-style: italic;
     font-size: 16px;
@@ -261,7 +270,7 @@ footer {
 }
 
 .ask-moneys p {
-    font-family: 'Roboto', sans-serif;
+    font-family:  'Lato', sans-serif;
     text-align: center;
     font-style: italic;
     font-size: 17px;
@@ -287,7 +296,7 @@ footer {
     font-size: 15px;
 }
 .choice-so p {
-    font-family: 'Roboto', sans-serif;
+    font-family:  'Lato', sans-serif;
     text-align: center;
     font-size: 24px;
     font-weight: 700;
@@ -420,9 +429,9 @@ div#manframs {
     }
 </style>
 
-<?php require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') ?>
+<?php /*require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') */?>
 
-    <!--div class="header-oto">
+    <div class="header-oto">
         <div class="container">
             <div class="row">
                     <div class="oto-icons">
@@ -438,7 +447,7 @@ div#manframs {
               
             </div>
         </div>
-    </div-->
+    </div>
 
 <div class="section-oto clearfix">
 <div class="container">
