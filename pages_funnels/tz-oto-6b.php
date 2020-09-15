@@ -62,6 +62,15 @@ $ShippingAS = 0;
     text-align: center;
     margin-bottom: 40px;
 } 
+.oto-icons {
+    width: 100%;
+}
+.stop-text {
+    width: 100%;
+}
+.back-button {
+    width: 100%;
+}
 p {
     font-family: 'Lato', sans-serif;
 }
@@ -357,15 +366,7 @@ div#manframs {
  .specail-off p {
     font-size: 25px;
 }   
-.oto-icons {
-    width: 100%;
-}
-.stop-text {
-    width: 100%;
-}
-.back-button {
-    width: 100%;
-}
+
 .bottle-for img {
     width: 100%;
 }
