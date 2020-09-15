@@ -215,7 +215,7 @@ footer {
     text-align: center;
     font-size: 24px;
     color: rgba(47, 47, 47, 0.88);
-    font-family:  'Lato', sans-serif;
+    font-family:  'Lato', sans-serif !important;
     font-weight: 600;
 }
 .timelines {
