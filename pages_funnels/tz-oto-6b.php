@@ -422,7 +422,7 @@ div#manframs {
 
 <?php require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') ?>
 
-    <!--div class="header-oto">
+    <div class="header-oto">
         <div class="container">
             <div class="row">
                     <div class="oto-icons">
@@ -438,7 +438,7 @@ div#manframs {
               
             </div>
         </div>
-    </div-->
+    </div>
 
 <div class="section-oto clearfix">
 <div class="container">
