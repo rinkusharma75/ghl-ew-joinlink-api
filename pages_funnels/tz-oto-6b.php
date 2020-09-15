@@ -65,7 +65,7 @@ $ShippingAS = 0;
 .oto-icons {
     width: 100%;
 }
-.stop-text {
+.stop-text{
     width: 100%;
 }
 .back-button {
