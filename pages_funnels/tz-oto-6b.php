@@ -427,7 +427,7 @@ div#manframs {
     }
 </style>
 
-<?php require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') ?>
+<?php /*require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') */?>
 
     <div class="header-oto">
         <div class="container">
