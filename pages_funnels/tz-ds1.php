@@ -57,7 +57,7 @@ $ShippingAS = 0;
     color: rgb(237, 56, 51);
 }
 p {
-    font-family: 'Lato', sans-serif;
+    font-family: 'Lato', sans-serif !important;
 }
 .oto-icons {
     text-align: center;
@@ -186,7 +186,7 @@ footer {
     border: 1px solid rgba(0,0,0,0.2);
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
     padding: 10px 0px;
-    font-family:  'Lato', sans-serif;
+    font-family:  'Lato', sans-serif !important;
     text-decoration: none;
     border-radius: 6px;
 }
@@ -217,7 +217,7 @@ footer {
     text-align: center;
     font-size: 24px;
     color: rgba(47, 47, 47, 0.88);
-    font-family:  'Lato', sans-serif;
+    font-family:  'Lato', sans-serif !important;
     font-weight: 600;
 }
 .timelines {
@@ -232,7 +232,7 @@ footer {
     text-align: center;
     font-size: 18px;
     font-style: italic;
-    font-family:  'Lato', sans-serif;
+    font-family:  'Lato', sans-serif !important;
     margin-top: 5px;
 }
 
@@ -254,7 +254,7 @@ footer {
 }
 
 .will-naver p {
-    font-family:  'Lato', sans-serif;
+    font-family:  'Lato', sans-serif !important;
     text-align: center;
     font-style: italic;
     font-size: 22px;
@@ -262,7 +262,7 @@ footer {
 }
 
 .leav-whens p {
-    font-family:  'Lato', sans-serif;
+    font-family:  'Lato', sans-serif !important;
     text-align: center;
     font-style: italic;
     font-size: 16px;
@@ -270,7 +270,7 @@ footer {
 }
 
 .ask-moneys p {
-    font-family:  'Lato', sans-serif;
+    font-family:  'Lato', sans-serif !important;
     text-align: center;
     font-style: italic;
     font-size: 17px;
@@ -296,7 +296,7 @@ footer {
     font-size: 15px;
 }
 .choice-so p {
-    font-family:  'Lato', sans-serif;
+    font-family:  'Lato', sans-serif !important;
     text-align: center;
     font-size: 24px;
     font-weight: 700;
