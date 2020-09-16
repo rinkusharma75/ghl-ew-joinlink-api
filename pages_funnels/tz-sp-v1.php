@@ -432,7 +432,7 @@ span.bgtext {
 .hero1 {
     display: table;
     position: relative;
-    background-image: url(/images/BG-IMG.png);
+    background-image: url(/images/secondbanner.png);
     background-size: cover;
     padding: 30px 0 0;
     color: #fff;
@@ -1649,7 +1649,15 @@ width: 100%;
     padding-top: 50px;
     padding-bottom: 42px;
 }
-
+.stress-boxd {
+    box-shadow: 0px 4px 6px #bbb7b7;
+    background-color: #fff;
+    padding: 15px;
+    height: 475px;
+}
+ .great-qust1 {
+    margin-bottom: 20px;
+}   
 .meditate-or h5 {
     background-color: #d94885;
     color: #fff;
@@ -1662,8 +1670,6 @@ width: 100%;
 }
 
 .someting-rel {
-    background-color: #fff;
-    border: 2px solid #d94885;
     width: 80%;
     margin: 0 auto;
 }
@@ -1701,7 +1707,7 @@ width: 100%;
 }
 
 .answe-number {
-    width: 80%;
+    width: 90%;
     margin: 0 auto;
 }
 
@@ -5497,13 +5503,13 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                     <div class="col-sm-5">
                         <div class="all-img">
                             <div class="rebooting-img">
-                                <img src="/images/Group95.png">
+                                <img src="/images/ladyfat.png">
                             </div>
                             <div class="rebooting-img">
-                                <img src="/images/Group94.png">
+                                <img src="/images/ladyfot.png">
                             </div>
                             <div class="rebooting-img">
-                                <img src="/images/Group93.png">
+                                <img src="/images/ladyarm.png">
                             </div>
 
                         </div>
@@ -5596,7 +5602,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="col-sm-4">
                     <div class="talking-box">
                         <div class="talking-img">
-                            <img src="/images/toxins.svg">
+                            <img src="/images/hazards.svg">
                         </div>
                         <div class="talking-text">
                             <p>And in a second, I'm also going to let you in on those three additional thyroid killing items and show you how they're exposing you to toxins without you even knowing it...</p>
@@ -5634,7 +5640,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                     <div class="talking-box">
                         <div class="talking-img">
 
-                            <img src="/images/toxins.svg">
+                            <img src="/images/calories.svg">
                         </div>
                         <div class="talking-text">
                             <p>And finally, I'll share why severe calorie restriction and strict dieting can actually be the worst thing for your thyroid.</p>
@@ -5764,7 +5770,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                         </div>
                         <div class="col-sm-5">
                             <div class="metabolism-right">
-                                <img src="/images/image.png">
+                                <img src="/images/runniglady.png">
                             </div>
                         </div>
                     </div>
@@ -6060,7 +6066,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="stress-too clearfix">
                     <div class="col-sm-5">
                         <div class="stress-tooleft">
-                            <img src="/images/Group150.png">
+                            <img src="/images/woman_stressed.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -6133,7 +6139,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 
                     <div class="col-sm-4">
                         <div class="inflammatory-right">
-                            <img src="/images/Group154.png">
+                            <img src="/images/woman_strained_expression.png">
                         </div>
                     </div>
                 </div>
@@ -6176,7 +6182,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                     <img src="/images/Hard-vs1.png">
                                 </div>
                                 <div class="stresstextd">
-                                    <p>But it can also come from hidden sources too. I’m talking about <b>stress related to toxins.</b> And these toxins can come from <b>the air we breathe, the water we drink and even the food we eat</b>
+                                    <p>it can also come from  <b>stress related to toxins.</b> And these toxins can come from <b>the air we breathe, the water we drink and even the food we eat</b>
                                     </p>
                                 </div>
                             </div>
@@ -6921,7 +6927,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="ksm-section clearfix">
                     <div class="col-sm-4">
                         <div class="ksmimgd">
-                            <img src="/images/Rectanglegray.png">
+                            <img src="/images/ashwagandha.png">
                         </div>
                     </div>
                     <div class="col-sm-8">
