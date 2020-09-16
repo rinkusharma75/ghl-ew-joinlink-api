@@ -3364,11 +3364,12 @@ p.whileyous {
 }
 
 .discover-text p {
-    font-size: 18px;
+    font-size: 17px;
     color: #292929;
     text-align: center;
-    line-height: 28px;
+    line-height: 24px;
     font-weight: 700;
+    text-transform: uppercase;
 }
 
 .discoverwithn {
@@ -7490,7 +7491,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                         <div class="col-sm-4">
                             <div class="discoverbox">
                                 <div class="discoverimg">
-                                    <img src="/images/runlady.svg">
+                                    <img src="/images/yoga.svg">
                                 </div>
                                 <div class="discover-text">
                                     <p>That your energy is <br>increasing <br>dramatically…</p>
@@ -7500,7 +7501,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                         <div class="col-sm-4">
                             <div class="discoverbox">
                                 <div class="discoverimg">
-                                    <img src="/images/bedclock.svg">
+                                    <img src="/images/computerlady.svg">
                                 </div>
                                 <div class="discover-text">
                                     <p>You’re sleeping<br> better…</p>
@@ -7510,7 +7511,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                         <div class="col-sm-4">
                             <div class="discoverbox">
                                 <div class="discoverimg">
-                                    <img src="/images/severclints.svg">
+                                    <img src="/images/clouds.svg">
                                 </div>
                                 <div class="discover-text">
                                     <p>And that your brain <br>fog is lifting.</p>
