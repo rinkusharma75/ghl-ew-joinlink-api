@@ -386,6 +386,7 @@ span.bgtext {
     border-radius: 4px;
     font-size: 28px;
     font-weight: 600;
+    text-transform: uppercase;
 }
 
 .tsl-text p {
@@ -414,8 +415,9 @@ span.bgtext {
 
 .section1 .tsl-heading h4 {
     line-height: 50px;
+    text-transform: capitalize;
+    font-size: 28px;
 }
-
 /* ==================================================
   section2 Styling
 ================================================== */
@@ -5291,12 +5293,12 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="col-sm-8">
                     <div class="guess-part">
                         <div class="tsl-heading">
-                            <h4>Can you guess which one of these seven <br><span class="bgtext"> household items is wreaking havoc </span> <br>on your thyroid? </h4>
+                            <h4>Can you guess which one of these  <br><span class="bgtext">seven  household items is wreaking havoc </span> <br>on your thyroid? </h4>
                         </div>
                         <div class="tsl-text">
                             <p>Is it your <b>toothbrush, shampoo, body wash, cooking spray, cell phone, perfume or your couch</b>...which one? </p>
 
-                            <p>I'll give you the answer in just a few minutes and it WILL shock you.</p>
+                            <p>The answer WILL shock you. <span class="shock"><img src="/images/dissatisfied.svg"></span></p>
 
                             <p>Plus, I'll also be revealing three additional thyroid killing household items.</p>
 
