@@ -1454,7 +1454,7 @@ span.tsl-leval {
     list-style: none;
 }
 
-.adrenalgl-left {
+.adrenalgl-section .col-sm-7 .adrenalgl-left {
     padding-left: 30px;
 }
 
@@ -1477,7 +1477,7 @@ span.tsl-leval {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(/images/bullet.svg);
+    background-image: url(/images/pluspink.svg);
     background-size: cover;
     background-position: center;
     margin-left: -29px;
@@ -1911,14 +1911,24 @@ p.lit {
 .householed {
     margin-bottom: 25px;
 }
-
+.rebooting-img {
+    margin-bottom: 34px;
+}
+.rebooting-img img {
+    width: 100%;
+}
 /* ==================================================
   section23 Styling
 ================================================== */
 .wondering-pfasig img {
     width: 100%;
 }
-
+.stress-tooleft img {
+    width: 100%;
+}
+.stress-too .col-sm-7 {
+    margin-top: 25px;
+}
 .wondering-pfashd h5 {
     color: #ffffff;
     text-align: center;
@@ -2684,7 +2694,7 @@ p.butfildf {
 }
 
 .becarfull-stilksm {
-    margin: 40px 0px 40px;
+    margin: 40px 0px 25px;
 }
 
 .ksmimgd img {
@@ -2696,7 +2706,7 @@ p.butfildf {
     text-align: center;
     font-size: 18px;
     line-height: 27px;
-    margin-top: 40px;
+    margin-top: 10px;
 }
 
 /* ==================================================
@@ -4864,7 +4874,7 @@ p.butfildf {
 
 }
 .ksmtext {
-    margin-top: 40px;
+    margin-top: 20px;
 }
 .ksm-result h6 {
     margin-top: 10px;
@@ -6031,7 +6041,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                     </div>
                     <div class="col-sm-5">
                         <div class="adrenalgl-left">
-                            <img src="/images/Group148.png">
+                            <img src="/images/thyroid_brain.png">
                         </div>
                     </div>
                 </div>
