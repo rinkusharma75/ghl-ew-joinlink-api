@@ -386,7 +386,6 @@ span.bgtext {
     border-radius: 4px;
     font-size: 28px;
     font-weight: 600;
-    text-transform: uppercase;
 }
 
 .tsl-text p {
