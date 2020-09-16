@@ -414,10 +414,19 @@ span.bgtext {
 }
 
 .section1 .tsl-heading h4 {
-    line-height: 50px;
     text-transform: capitalize;
     font-size: 28px;
+    line-height: 42px;
 }
+ span.bgtextz {
+    background-color: #d94885;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 27px;
+    font-weight: 600;
+    text-transform: uppercase;
+}   
 /* ==================================================
   section2 Styling
 ================================================== */
@@ -5287,13 +5296,13 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             <div class="row">
                 <div class="col-sm-4">
                     <div class="lady-brsh">
-                        <img src="/images/Group83.png">
+                        <img src="/images/thyroidimg.png">
                     </div>
                 </div>
                 <div class="col-sm-8">
                     <div class="guess-part">
                         <div class="tsl-heading">
-                            <h4>Can you guess which one of these  <br><span class="bgtext">seven  household items is wreaking havoc </span> <br>on your thyroid? </h4>
+                            <h4>Can you guess which one of these  <br><span class="bgtextz">seven  household items is wreaking havoc </span> <br>on your thyroid? </h4>
                         </div>
                         <div class="tsl-text">
                             <p>Is it your <b>toothbrush, shampoo, body wash, cooking spray, cell phone, perfume or your couch</b>...which one? </p>
