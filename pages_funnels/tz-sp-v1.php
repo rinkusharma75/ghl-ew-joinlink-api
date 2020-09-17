@@ -5036,6 +5036,9 @@ p.butfildf {
 .moments-section {
     padding: 0px 20px;
 }
+.moments-section {
+    width: 100%;
+}    
 .section43 {
     padding-top: 25px;
 }
