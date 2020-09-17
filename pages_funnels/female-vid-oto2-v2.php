@@ -405,7 +405,8 @@ span.undervideo {
                              <h3>$39.99</h3>
                          </div>
                         <div class="yes-add">
-                           <a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+						                            <button type="button" onclick="buySubscribe(<?=$QtyReg?>)"> YES ADD THIS! </button>
+
                         </div>
                         <div class="need-this">
                             <a href="#">No I don't Need this!</a>
@@ -435,7 +436,7 @@ span.undervideo {
                              <h3>$179.94</h3>
                          </div>
                         <div class="yes-add">
-                         <a href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)"> Yes, Add To My Cart Now </a>
+				<button type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
                                 <a href="#">No I don't Need this!</a>
@@ -461,7 +462,7 @@ span.undervideo {
                              <h3>104.97</h3>
                          </div>
                         <div class="yes-add">
-                      <a href="javascript:;" onclick="buySubscribe(<?=$QtyGood?>)"> Yes, Add To My Cart Now </a>
+										<button type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
                                 <a href="#">No I don't Need this!</a>
