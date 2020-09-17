@@ -3311,7 +3311,9 @@ span.demondpink {
     width: 100%;
     background-position: center top;
 }
-
+.optentext p {
+    text-align: center !important;
+}
 .sharingver h5 {
     background-color: #d94885;
     color: #fff;
@@ -7458,10 +7460,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 
                             <p>That part is pretty straightforward…</p>
 
-                            <p><b>Each bottle of Thyrozine comes with sixty easy-to-swallow capsules… And you just take two capsules per day for at least 30 days.</b></p>
+                            <p><b>Each bottle of Thyrozine comes with sixty easy-to-swallow capsules <br> and you just take two capsules per day for at least 30 days.</b></p>
 
 
-                            <p>Now the reason it’s important to take Thyrozine for at least 30 days… Is because your thyroid and adrenal glands have probably<br> undergone decades of wear-and-tear...</p>
+                            <p>Now the reason it’s important to take Thyrozine for at least 30 days… <br>Is because your thyroid and adrenal glands have probably undergone decades of wear-and-tear...</p>
                             <p>And undoing all of that isn’t going to happen overnight.</p>
 
                         </div>
