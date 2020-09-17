@@ -54,6 +54,271 @@ $ShippingAS = 0;
     <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@500&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;500;700&display=swap" rel="stylesheet">
+	<style>
+	  .header-oto {
+    background-color: rgb(0, 0, 0);
+    padding-top: 30px;
+    padding-bottom: 25px;
+}
+.stop-text {
+    margin-bottom: 10px;
+}
+.stop-text p b {
+    color: rgb(237, 56, 51);
+}
+.oto-icons {
+    text-align: center;
+    margin-bottom: 40px;
+} 
+.stop-text p {
+    font-family: 'Oswald', sans-serif;
+    font-size: 62px;
+    line-height: 81px;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 0;
+}   
+.stop-text p i {
+    color: rgb(237, 56, 51);
+}
+.back-button p {
+    font-size: 30px;
+    color: #fff;
+    text-align: center;
+}
+
+.section-oto {
+    padding-top: 40px;
+    padding-bottom: 80px;
+    outline: none;
+    background-color: rgb(244, 244, 244);
+}
+
+.vedio-watch {
+    margin: 0px;
+    outline: none;
+}
+.click-play p {
+    font-size: 32px;
+    color: #2f2f2f;
+    text-align: center;
+    font-weight: 600;
+}
+span.undervideo {
+    font-weight: 100;
+}
+.up-on p {
+    font-size: 24px;
+    color: #2f2f2f;
+    text-align: center;
+}
+.specail-time {
+    border: 10px solid #5cae2799;
+    background-color: #fff;
+    padding: 20px;
+}
+
+.fotter {
+    padding-top: 45px;
+    padding-bottom: 40px;
+    outline: none;
+    background-color: rgb(27, 30, 36);
+}
+
+.liferenu-logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.copyright p {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.42);
+    font-size: 16px;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.termslist ul li {
+    list-style: none;
+    display: inline-block;
+}
+
+.termslist {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin-top: 13px;
+}
+
+.termslist ul li a {
+    color: rgb(255, 255, 255);
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 13px;
+}
+
+.termslist ul li a:hover {
+    text-decoration: underline;
+}
+
+
+/****/
+.parallax {
+    background-attachment: fixed;
+    background-repeat: repeat-y;
+    background-position: center center;
+}
+.bg-image-2 {
+    background: url(https://images.clickfunnels.com/32/60f3450c4b4240b7365e823099ea8d/32.png) no-repeat center fixed;
+    -webkit-background-size: 100% auto;
+    -moz-background-size: 100% auto;
+    -o-background-size: 100% auto;
+    background-size: 100% auto;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+}
+.sections {
+    position: relative;
+    padding: 40px 0 67px 0;
+    display: block;
+}
+
+
+/****/
+.bottle-img img {
+    width: 100%;
+}
+.price-red h3 {
+    color: #e43b2c;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 5px;
+    line-height: 49px;
+    margin-top: 12px;
+}
+.table-box {
+    box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
+    padding: 20px;
+}
+.firstbottle {
+    margin-top: 30px;
+}
+.most-poplar h3 {
+    font-size: 30px;
+    line-height: 39px;
+    background-color: rgb(97, 151, 67);
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    color: #fff;
+    padding: 4px 0px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.ignite-heading h3 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 5px;
+    color: #619743;
+    line-height: 42px;
+}
+
+.ignite-text p {
+    color: #363636;
+    font-size: 30px;
+    font-family: Oxygen, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.price h3 {
+    color: #619743;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 5px;
+    line-height: 49px;
+}
+
+.yes-add button {
+    color: rgb(255, 255, 255);
+    background-color: rgb(97, 151, 67);
+    font-size: 25px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
+    border-radius: 4px;
+    border: 1px solid rgba(0,0,0,0.1);
+    padding: 10px 35px;
+    font-weight: 600;
+}
+
+.need-this a {
+    color: rgb(66, 100, 130);
+    font-size: 22px;
+}
+
+.need-this {
+    text-align: center;
+}
+.bottle1-img img {
+    width: 76%;
+}
+
+.bottle3-img img {
+    width: 85%;
+}
+
+.bottle3-img {
+    text-align: center;
+}
+.table-box:hover {
+    border: 1px solid #619743;
+    transition: all .3s;
+    transform: scale(1.04);
+}
+.table-boxs:hover {
+    border: 1px solid #619743;
+    transition: all .3s;
+    transform: scale(1.04);
+}
+.table-boxs {
+    box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
+    padding-bottom: 20px;
+}
+.bottle-img {
+    padding: 0px 20px;
+}
+.bottle1-img {
+    text-align: center;
+}
+.yes-add {
+    text-align: center;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+.twored {
+    margin-bottom: 95px;
+}
+.yes-add button:hover {
+    background-color: #4f7b36;
+}
+.thired {
+    margin-bottom: 59px;
+}
+
+.oneprices {
+    margin-bottom: 40px;
+}
+.table-section {
+    background-color: #fff;
+    padding-top: 40px;
+    padding-bottom: 75px;
+}
+</style>
+	
+	
 </head>
 
 <body>
