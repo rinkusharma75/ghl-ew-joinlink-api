@@ -2231,10 +2231,9 @@ p.pinkbld {
     margin-bottom: 30px;
 }
 
-.eatinghead-inner {
-    margin-bottom: 40px;
+.eatinghead-left {
+    margin-top: 36px;
 }
-
 .eatinghead-inner .col-sm-7 {
     margin-top: 12px;
 }
