@@ -3304,7 +3304,7 @@ span.demondpink {
   section41 Styling
 ================================================== */
 .hero11 {
-    background-image: url(/images/bottletransparentbg.png);
+    background-image: url(/images/oppbg.png);
     background-size: cover;
     padding: 30px 0 25px;
     color: #fff;
@@ -7438,7 +7438,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             </div>
         </div>
     </div>
-    <div class="section42 hero11 ">
+    <div class="section42 hero11">
 
         <div class="container">
             <div class="row">
