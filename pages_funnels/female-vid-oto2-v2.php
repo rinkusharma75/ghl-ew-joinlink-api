@@ -70,6 +70,18 @@ $ShippingAS = 0;
     text-align: center;
     margin-bottom: 40px;
 } 
+.oto-icons {
+    width: 100%;
+}
+.stop-text {
+    width: 100%;
+}
+.back-button {
+    width: 100%;
+}
+.vedio-watch {
+    width: 100%;
+}
 .stop-text p {
     font-family: 'Oswald', sans-serif;
     font-size: 62px;
@@ -374,7 +386,7 @@ span.undervideo {
 
 
    
-    <section class="table-section">
+    <section class="table-section" id="tbl" style="display:none;">
         <div class="container">
             <div class="row">
                 <div class="table-inner">
@@ -470,10 +482,10 @@ span.undervideo {
             <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
         </div>
         <div class="termslist">
-            <ul>
-                <li><a href="#">Terms and conditions</a></li> |
-                <li><a href="#">Privacy Policy</a></li>
-            </ul>
+           <ul>
+							<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+						</ul>
         </div>
     </div>
     <script>
@@ -482,7 +494,9 @@ span.undervideo {
             setTimeout(function() {
                 $('#manframs').addClass('expand');
             }, 8000);
-
+  setTimeout(function(){
+	  document.getElementById("tbl").style.display = "block"; 
+	 }, 30000); 
         });
 
     </script>
