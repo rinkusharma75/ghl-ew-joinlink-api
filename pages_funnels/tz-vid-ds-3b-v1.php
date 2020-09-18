@@ -411,7 +411,7 @@ div#manframs {
 .ask-moneys p {
     font-size: 15px;
 }    
-    
+    .vedio-watch{padding:0;}
     
 }
 </style>
