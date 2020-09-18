@@ -548,7 +548,7 @@ div#manframs {
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
                     </div>
                     <div class="donts-need">
-                        <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/547/tz-vid-ds-3b-v1">No I don't Need this!</a>
                     </div>
                 </div>
             </div>
