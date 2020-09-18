@@ -192,9 +192,7 @@ footer {
     border-radius: 6px;
 }
 
-.bottle-for img {
-    width: 100%;
-}
+
 .my-carts {
     width: 70%;
     margin: 0 auto;
@@ -375,9 +373,7 @@ div#manframs {
     font-size: 25px;
 }   
 
-.bottle-for img {
-    width: 100%;
-}
+
 .you-save img {
     width: 100%;
 }    
