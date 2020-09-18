@@ -4858,6 +4858,48 @@ span.overcortsal {
 .eatingheadfod h5 br {
     display: none;
 }
+.eatingheadfod span.pinkbg {
+    padding: 2px 10px;
+    font-size: 22px;
+    line-height: 30px;
+    text-transform: unset;
+    background-color: transparent;
+    color: #d94885;
+}
+.knew-heading span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+    font-weight: 800;
+}
+ .powerful-heading span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+   font-weight: 800;
+}
+ .discover-head span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+     font-weight: 800;
+    
+}
+ .backed-moeny span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+     font-weight: 800;
+    
+} 
 span.pinkbg {
     padding: 2px 10px;
     font-size: 22px;
@@ -9668,3 +9710,1000 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             </div>
         </div>
     </footer>
+function.</b></p>
+
+
+                        </div>
+                    </div>
+
+                    <div class="redommendd clearfix">
+                        <div class="recoment-get">
+                            <p> That’s why I recommend you get at least 3 bottles of Thyrozine at a time…</p>
+
+                            <p>And 6 bottles if you want to get the absolute maximum benefits…</p>
+
+                            <p>Then take it for at least 90 days. </p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section44">
+        <div class="container">
+            <div class="row">
+                <div class="beingsaid-section">
+                    <div class="powerful-heading">
+                        <h5>And with that being said, let me go ahead and tell you <br> <span class="pinkbg">how you can get your hands on Thyrozine today…</span></h5>
+                    </div>
+                    <div class="beingsaid-texts">
+                        <p>During this limited window of time where we are guaranteed to have bottles in stock.</p>
+                    </div>
+                    <div class="beingsaid-head">
+                        <h6>Please note that Thyrozine is only available on this website…</h6>
+                    </div>
+                    <div class="beingsaidimg">
+                        <img src="/images/singlebottles.png">
+                    </div>
+                    <div class="beingsaid-head">
+                        <div class="tsl-textc">
+                            <p>And only while there are supplies in stock, and we’re able to keep offering Thyrozine to the public. </p>
+
+                            <p>Now as you can probably guess...</p>
+
+                        </div>
+                    </div>
+                    <div class="dwon-arwo">
+                        <img src="/images/downarrow.svg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section45 hero12">
+        <div class="container">
+            <div class="row">
+                <div class="lawyer-section">
+                    <div class="tsl-textc">
+                        <p>The lawyers and executives at many of the nation’s top pharmaceutical companies HATE Thyrozine.</p>
+
+                        <p>They’re furious because they know that if you take this breakthrough supplement…</p>
+
+                        <p><b>And boost both your thyroid, heal your adrenal glands and rev up your metabolism for good…</b></p>
+
+                        <p><b>It means you’ll stop spending thousands of dollars each year on their synthetic products. </b></p>
+
+                        <p>As a result of this, there is mounting legal pressure to stop offering Thyrozine to the public…</p>
+
+                        <p>And while we’re fighting a never-ending battle for our Freedom of Speech to share this with others…</p>
+
+
+
+                    </div>
+                    <div class="putshoul">
+                        <h6>You should not put off this chance to get Thyrozine for yourself and your loved ones right away.</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section46">
+        <div class="container">
+            <div class="row">
+                <div class="belivecould-section clearfix">
+                    <div class="powerful-heading">
+                        <h5>I truly believe <span class="pinkbg">Thyrozine</span> could be <br> the <span class="pinkbg">life-changer </span>you’ve been praying for…</h5>
+                    </div>
+                </div>
+                <div class="supporthunder clearfix">
+                    <div class="col-sm-8">
+                        <div class="supp-product">
+                            <div class="tsl-text">
+                                <p> Because while there are hundreds of thyroid support products out there…</p>
+
+                                <p><b>I simply don’t believe that any of those come close to Thyrozine...</b></p>
+
+                                <p>For example, you could continue <b>trying every new “fad” diet</b> that comes along…</p>
+
+                                <p><b>Starving yourself, cutting out carbs, and avoiding all the foods you love…</b></p>
+
+                                <p class="butsbo">But we both know <b>that doesn’t work...not long term</b> anyway.</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="crosss-bottle">
+                            <img src="/images/crassbottles.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section47">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="reasons">
+                    <h5>I mean there’s a reason <br> the <span class="whitebg">average American fails 96%</span> of the time <br> when it comes to <span class="whitebg">weight loss.</span></h5>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section48">
+        <div class="container">
+            <div class="row">
+                <div class="enougt-section">
+                    <div class="col-sm-6">
+                        <div class="enougtleft">
+                            <div class="enouht-list">
+                                <ul>
+                                    <li>It’s NOT because you’re not working out hard enough.</li>
+                                    <li>It’s NOT because you don’t really want to lose weight.</li>
+                                    <li>And it’s NOT because you lack the willpower to stick it out….</li>
+                                </ul>
+                            </div>
+                            <div class="until-heading">
+                                <h6>It’s because until you reverse thyroid resistance…</h6>
+                            </div>
+                            <div class="simplydoes">
+                                <div class="tsl-text">
+                                    <p>It simply doesn’t matter how much you diet…or even if you spend countless hours on the treadmill at the gym…</p>
+
+                                    <p>The weight you lose will always come back.</p>
+
+                                    <p>And let’s face it...<b>weight loss is just ONE of the issues.</b></p>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="enougtright">
+                            <img src="/images/TrainingIntensity.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section49">
+        <div class="container">
+            <div class="row">
+                <div class="swings-section">
+                    <div class="col-sm-6">
+                        <div class="swings-left">
+                            <img src="/images/Sleepy.png">
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="swings-right">
+                            <div class="swings-text">
+                                <div class="swingsabout">
+                                    <h6>What about the mood swings…the energy crashes…the brain fog…and the poor sleep?</h6>
+                                </div>
+                                <div class="tsl-textc">
+                                    <p>All of those things are being <b>caused by your dysfunctional thyroid</b> too…</p>
+
+                                    <p>And no salad…personal trainer…<br>or hours on an exercise bike is going to fix that.</p>
+
+                                </div>
+                                <div class="swingspinks">
+                                    <h6>What you need is a total thyroid and metabolism <br>solution. </h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section50">
+        <div class="container">
+            <div class="row">
+                <div class="glands-section">
+                    <div class="glandstext">
+                        <div class="tsl-textc">
+                            <p><b>Something that rejuvenates both your thyroid AND your adrenal glands…</b></p>
+
+                            <p><b>And then supports healthy function for both on an ongoing basis. </b></p>
+
+                        </div>
+                        <div class="glandsrember">
+                            <p>Remember: when you have a healthy thyroid and your adrenals are working properly…</p>
+                        </div>
+                        <div class="glands-list">
+                            <ul>
+                                <li>Your metabolism burns fat and calories the way it was intended to…</li>
+                                <li>Your brain gets the energy it needs to be sharp…</li>
+                                <li>You sleep like a BABY because your hormones are in balance…</li>
+                                <li>And your life becomes so much better.</li>
+                                <li>And considering that Thyrozine is the only supplement on the market that truly does support both your thyroid AND your adrenal health…</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section51">
+        <div class="container">
+            <div class="row">
+                <div class="undertands-section">
+                    <div class="undertandtext">
+                        <div class="tsl-textc">
+                            <p class="listper"><b> You can understand why we originally planned on offering it for <span class="perbtls">$149 per bottle.</span></b></p>
+
+                            <p>In fact, I STILL think that’s extremely reasonable…</p>
+
+                            <p> when I first began to experience the effects of thyroid resistance... I would have paid 10x that amount just to feel normal again…</p>
+
+                            <p>And that’s in addition to <b>the fact that once your thyroid, adrenals, and metabolism are restored… And you’re losing weight and reclaiming your health…</b></p>
+
+                            <p>There’s a good chance you’ll end up saving THOUSANDS of dollars a year on related health care costs.</p>
+
+                            <p>And that’s not even taking into consideration the benefits to your quality of life...</p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mirror-section">
+                    <div class="col-sm-5">
+                        <div class="mirro-lefts">
+                            <img src="/images/girlsfly.png">
+                        </div>
+                    </div>
+                    <div class="col-sm-7">
+                        <div class="mirro-rights">
+                            <div class="tsl-text">
+                                <p>Including <b>being able to look in a mirror and feeling delighted that your midsection looks flatter and toner than it has in years…</b></p>
+
+                                <p><b>Or sitting down to a healthy meal with your family and realizing that you feel sharp, relaxed and completely present in the moment…</b></p>
+
+                                <p><b>And that you can’t remember the last time you had a “down-day” ...</b></p>
+
+                                <p>In many respects, both your thyroid AND your adrenal glands really do hold the keys to feeling more like your old self…</p>
+
+                                <p>And yes, <b>I do think that feeling of turning back the clock 10, 15, or even 20 years is worth $149.</b> </p>
+
+                                <p>But with that being said…</p>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section52">
+        <div class="container">
+            <div class="row">
+
+                <div class="goingsomrting-section clearfix">
+                    <div class="goingsomrting-heading">
+                        <h5>I’m going to do something a little different<br> today and give you an exclusive <br><span class="pinkbg">discount on Thyrozine.</span></h5>
+                    </div>
+                    <div class="goingsomrting-text">
+                        <div class="tsl-text">
+                            <p>This is going to save you a TON of money… And the only reason this is possible…</p>
+
+                            <p>Is because I want to offer you the biggest discount ever on Thyrozine right now…</p>
+
+                            <p>Over the years, we’ve had numerous requests to come up with a natural way to help women overcome thyroid resistance.</p>
+
+                            <p>Well, now we have. And I want to get Thyrozine into the hands of as many women as possible.</p>
+
+                            <p>So here’s how your discount works… Right now, when you decide to invest in Thyrozine …</p>
+
+                            <p class="wonnetd"><b>You won’t need to pay $149…or even $99.</b></p>
+
+                            <p>Instead, when you select your package of Thyrozine from down below…</p>
+
+                            <p>You’ll have your bottles shipped to your door for just <b class="perbo">$49 per bottle.</b></p>
+
+                        </div>
+                    </div>
+
+                    <div class="tabless-sections clearfix">
+                        <div id="offer-div" class="desktop-tables">
+                            <div class="table-section">
+                                <div class="col-sm-4 fistbottle">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>SAMPLER PACKAGE</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/Arrow-box-1.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>1 Bottle</p>
+                                                <h3>30 DAY SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/1-Bottle.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-1.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$89</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$49</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$49.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+                                          <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-sm-4 bestsller">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>BEST SELLER</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/arrow-box-2.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>6 Bottle</p>
+                                                <h3>6 MONTH SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/6-Bottles.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-2.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$534</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$174</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$29.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-sm-4 fistbottle">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>MOST POPULAR</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/arrow-box-3.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>3 Bottle</p>
+                                                <h3>90 DAY SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/3-Bottles.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-3.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$267</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$117</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$39.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                        <div id="offer-div2" class="mobile-tables">
+                            <div class="table-section">
+
+                                <div class="col-sm-4 bestsller">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>BEST SELLER</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/arrow-box-2.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>6 Bottle</p>
+                                                <h3>6 MONTH SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/6-Bottles.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-2.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$534</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$174</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$29.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-sm-4 fistbottle">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>MOST POPULAR</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/arrow-box-3.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>3 Bottle</p>
+                                                <h3>90 DAY SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/3-Bottles.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-3.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$267</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$117</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$39.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-sm-4 fistbottle">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>SAMPLER PACKAGE</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/Arrow-box-1.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>1 Bottle</p>
+                                                <h3>30 DAY SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/1-Bottle.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-1.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$89</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$49</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$49.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="metabolism-start clearfix">
+                        <div class="tsl-textc">
+                            <p> And that’s just the start. </p>
+
+                            <p>You see: I understand that fixing thyroid, your adrenal glands, and your metabolism…</p>
+
+                            <p>Along with burning away body fat and increasing energy… Is something that’s not just important to you… <br>It’s vital to you living your best life.
+                            </p>
+                            <p>And because there are long stretches of time where Thyrozine isn’t available...I’ve gone ahead and created a <br> <span class="spcl">special discounted package plan…</span></p>
+
+                            <p>Where you can get <b>6 bottles of Thyrozine…</b></p>
+
+                            <p>For only <b>$29 per bottle…</b></p>
+
+                            <p>Which is an immediate savings of $100 per bottle…</p>
+
+                            <p>And a total savings of $600. </p>
+
+
+
+                        </div>
+                        <div class="metabolism-starthead">
+                            <h6>This special discounted package is only being offered to you through<br> this website however…</h6>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section53">
+        <div class="container">
+            <div class="row">
+                <div class="nation-part">
+                    <div class="nation-truth">
+                        <h5>As part of our national Truth About Metabolism Initiative…</h5>
+                    </div>
+                    <div class="nation-inters">
+                        <div class="tsl-textc">
+                            <p> And only while supplies last.</p>
+
+                            <p>Plus,<b> when you choose one of our multi-bottle packages you’ll also get free shipping today, which is another $9.99 value…</b></p>
+
+                            <p class="butboth">But both this special multi-bottle discount and the free shipping are limited.</p>
+
+                            <p>The next time we run out of bottles of Thyrozine, it could take up to three months before there’s another batch available…</p>
+
+                            <p><b>So choose your discounted package of Thyrozine from below right now…</b></p>
+                            <p>And get started with your order.</p>
+
+                        </div>
+                    </div>
+
+                    <div class="tabless-sections clearfix">
+                        <div id="offer-div" class="desktop-tables">
+                            <div class="table-section">
+                                <div class="col-sm-4 fistbottle">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>SAMPLER PACKAGE</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/Arrow-box-1.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>1 Bottle</p>
+                                                <h3>30 DAY SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/1-Bottle.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-1.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$89</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$49</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$49.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-sm-4 bestsller">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>BEST SELLER</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/arrow-box-2.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>6 Bottle</p>
+                                                <h3>6 MONTH SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/6-Bottles.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-2.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$534</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$174</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$29.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-sm-4 fistbottle">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>MOST POPULAR</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/arrow-box-3.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>3 Bottle</p>
+                                                <h3>90 DAY SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/3-Bottles.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-3.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$267</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$117</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$39.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                        <div id="offer-div2" class="mobile-tables">
+                            <div class="table-section">
+
+                                <div class="col-sm-4 bestsller">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>BEST SELLER</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/arrow-box-2.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>6 Bottle</p>
+                                                <h3>6 MONTH SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/6-Bottles.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-2.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$534</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$174</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$29.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                                        <div class="card-icons">
+                                            <img src="/images/cc-box-1.svg">
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="col-sm-4 fistbottle">
+                                    <div class="price-box">
+                                        <div class="tb-name">
+                                            <h3>MOST POPULAR</h3>
+                                        </div>
+                                        <div class="boder-img">
+                                            <img src="/images/arrow-box-3.svg" style="width:100%;">
+                                            <div class="centered">
+                                                <p>3 Bottle</p>
+                                                <h3>90 DAY SUPPLY</h3>
+                                            </div>
+                                        </div>
+
+                                        <div class="bottle-img">
+                                            <img src="/images/3-Bottles.png">
+                                            <div class="top-left">
+                                                <img src="/images/discount-box-3.svg">
+                                            </div>
+                                        </div>
+                                        <div class="price-cut">
+                                            <h4>Regular Price:$267</h4>
+                                            <div class="cut-line"></div>
+                                            <h3>Sale Price:$117</h3>
+                                        </div>
+                                        <div class="price-each">
+                                            <h3>$39.00 PER BOTTLE</h3>
+                                        </div>
+
+                                        <div class="free-shop clearfix">
+                                            <div class="left-free">
+                                                <div class="freeimg">
+                                                    <img src="/images/icon-box-1.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>FREE Shipping (USA Only)</p>
+                                                </div>
+                                            </div>
+
+                                            <div class="right-day">
+                                                <div class="freeimg">
+                                                    <img src="/images/Gurtantee.svg">
+                                                </div>
+                                                <div class="free-text">
+                                                    <p>60 Day Money Back Guarantee</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+                      
