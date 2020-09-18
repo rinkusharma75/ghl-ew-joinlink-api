@@ -411,7 +411,9 @@ div#manframs {
 .ask-moneys p {
     font-size: 15px;
 }    
-    
+    .vedio-watch {
+    padding: 0;
+}
     
 }
 </style>
@@ -454,8 +456,8 @@ div#manframs {
     </div>
 
 <div class="section-oto clearfix">
-<div class="container">
-    <div class="row">
+<div class="container1">
+    <div class="row1">
             <div class="vedio-watch">
         <div class="click-play">
             <p>Click Play To Watch Video Then Follow <br>the Instructions On The Right Side of the Video</p>
