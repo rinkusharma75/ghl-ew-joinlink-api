@@ -11,15 +11,15 @@ $ProdType = 'bottle';
 $QtyBest = 6;
 $QtyGood = 3;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/10x-btl4.png';
-$ProdImgGood = CDN . '/images/10x-btl2.png';
-$ProdImgReg = CDN . '/images/10x-btl1.png';
-$PriceASBest = '44.96';
+$ProdImgBest = CDN . '/images/gl6.png';
+$ProdImgGood = CDN . '/images/gl3.png';
+$ProdImgReg = CDN . '/images/gl1.png';
+$PriceASBest = '29.99';
 $PriceASGood = '34.99';
-$PriceASReg = '29.99';
+$PriceASReg = '49.99';
 $PriceBest = '29.99';
 $PriceGood = '34.99';
-$PriceReg = '39.99';
+$PriceReg = '49.99';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -483,7 +483,7 @@ width:100%;
 				<button type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                                <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
@@ -509,7 +509,7 @@ width:100%;
 										<button type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                                <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                                <a  href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
@@ -541,7 +541,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                            <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
@@ -571,7 +571,7 @@ width:100%;
 				<button type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                                <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
@@ -597,7 +597,7 @@ width:100%;
 										<button type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                                <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
