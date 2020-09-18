@@ -4099,9 +4099,17 @@ b.chnfghj {
     font-weight: 600;
 } 
     
+ .sarch-faw span.bgblack {
+    background-color: transparent;
+    color: #292929;
+    padding: 0px !important;
+    border-radius: 0px;
+    font-weight: 600;
+}   
     
-    
-    
+.adrenalgl-left img {
+    width: 100%;
+}   
     
     .desktop-tables {
         display: none !important;
@@ -4172,7 +4180,7 @@ span.bgtext {
     font-size: 20px;
 }
 span.bgblack {
-    padding: 5px 10px;
+    padding: 0px; 
 }
 span.bgtext {
     font-size: 20px;
@@ -4655,10 +4663,16 @@ span.chbg {
     display: none;
 }
 span.thybg1 {
-    padding: 3px 10px;
+    padding: 0;
     font-size: 22px;
     line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+    font-weight: 800;
 }
+ .thyroid-chacedhead h5 br {
+    display: none;
+}   
 .dreadedd {
     padding: 0px 20px;
 }
@@ -4667,9 +4681,11 @@ p.dilygha {
 
 }
 span.modern {
-    padding: 3px 10px;
+    padding: 0;
     font-size: 22px;
     line-height: 28px;
+    background-color: transparent;
+    color: #d94885;
 }
 .unfortunatly-head h5 {
     font-size: 22px;
@@ -4712,10 +4728,14 @@ span.modern {
 .look-fellbt-head h5 {
     font-size: 22px;
     line-height: 30px;
+    font-weight: 600 !important;
 }
 span.pikbg {
-    padding: 4px 10px;
+    padding: 0;
     font-size: 22px;
+    background-color: transparent;
+    color: #d94885;
+    font-weight: 600;
 }
 .look-fellbt-head h5 br {
     display: none;
@@ -4769,9 +4789,20 @@ span.pikbg {
     display: none;
 }
 span.pinkbg {
-    padding: 4px 10px;
+    padding: 0px;
     font-size: 22px;
 }
+.factsomnifera-head span.pinkbg {
+    background-color: transparent;
+    color: #d94885;
+    padding: 0;
+    border-radius: 0;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: unset;
+}    
 .detoxifying-erb {
     padding: 0 15px;
 }
@@ -4780,7 +4811,10 @@ span.pinkbg {
     line-height: 30px;
 }
 span.overcortsal {
-    padding: 3px 10px;
+    background-color: transparent;
+    color: #292929;
+    padding: 0;
+    border-radius: 0;
 }
 .section24 {
     padding-bottom: 45px;
@@ -4868,7 +4902,11 @@ span.pinkbg {
 .factsomnifera-head h5 {
     font-size: 22px;
     line-height: 30px;
+    font-weight: 600 !important;
 }
+.factsomnifera-head h5 br {
+    display: none;
+}    
 .factsomnifera-section {
     width: 92% !important;
     margin: 0 auto;
@@ -5049,6 +5087,7 @@ p.butfildf {
 }
 .ingradients-box {
     margin-bottom: 40px;
+    height: auto;
 }
 .ingradients-boxs {
     margin-bottom: 0px;
@@ -5105,6 +5144,15 @@ p.butfildf {
 .discover-head h5 br {
     display: none;
 }
+span.tsl-leval {
+    background-color: transparent;
+    color: #292929;
+    padding: 0;
+    border-radius: 0;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+}    
 .discover-text p br {
     display: none;
 }
