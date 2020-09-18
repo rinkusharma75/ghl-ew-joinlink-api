@@ -1587,14 +1587,15 @@ span.chbg {
 
 .alter-list ul li:before {
     content: '';
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
     position: absolute;
-    background-image: url(/images/bullet.svg);
-    background-size: cover;
+    background-image: url(/images/iconcross.svg);
+    background-size: contain;
     background-position: center;
-    margin-left: -29px;
-    margin-top: 3px;
+    margin-left: -34px;
+    margin-top: 5px;
+    background-repeat: no-repeat;
 }
 
 .stres-exss p {
@@ -1618,7 +1619,7 @@ span.chbg {
 
 .alter-list {
     padding-left: 30px;
-    width: 78%;
+    width: 86%;
     margin: 0 auto;
 }
 
@@ -1661,7 +1662,7 @@ width: 100%;
     box-shadow: 0px 4px 6px #bbb7b7;
     background-color: #fff;
     padding: 15px;
-    height: 475px;
+    height: 430px;
 }
  .great-qust1 {
     margin-bottom: 20px;
@@ -1683,10 +1684,10 @@ width: 100%;
 }
 
 .stresstextd p {
-    font-size: 20px;
+    font-size: 18px;
     color: #292929;
-    text-align: left;
-    line-height: 28px;
+    text-align: center;
+    line-height: 26px;
     margin-bottom: 20px;
 }
 
@@ -1715,12 +1716,12 @@ width: 100%;
 }
 
 .answe-number {
-    width: 90%;
+    width: 97%;
     margin: 0 auto;
 }
 
 .great-qust {
-    margin: 25px 0px 23px;
+    margin: 15px 0px 23px;
 }
 
 .unlessyou p {
@@ -1728,7 +1729,7 @@ width: 100%;
     color: #d94a87;
     font-weight: 600;
     font-size: 20px;
-    margin-top: 22px;
+    margin-top: 40px;
 }
 
 /* ==================================================
@@ -3812,7 +3813,7 @@ p.butboth {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(/images/vector.svg);
+    background-image: url(/images/vectorarwos.svg);
     background-size: contain;
     background-position: center;
     margin-left: -28px;
@@ -3999,7 +4000,7 @@ b.chnfghj {
   section57 Styling
 ================================================== */
 .lastoffer-section {
-    background-color: #d94885;
+    background-color: #fbecf3;
     padding: 30px 0px 70px;
 }
 
