@@ -378,7 +378,15 @@ span.bgblack {
     font-weight: 600;
     line-height: 40px;
 }
-
+.first-came span.bgtext {
+    background-color: #d94885;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
 span.bgtext {
     background-color: #d94885;
     color: #fff;
@@ -467,11 +475,11 @@ sapn.crass {
 }
 
 .fitnss p {
-    color: #ca437c;
-    font-size: 17px;
-    margin-bottom: 25px;
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 25px;
 }
-
 .fitnes-list ul li {
     margin-bottom: 18px;
     font-size: 16px;
@@ -2106,7 +2114,7 @@ span.dzi-txg {
 }
 
 .dozens-section {
-    width: 73%;
+    width: 75%;
     margin: 0 auto;
 }
 
@@ -2724,7 +2732,7 @@ p.butfildf {
     text-align: center;
     margin-top: 0;
     text-transform: capitalize;
-    width: 71%;
+    width: 80%;
     margin: 0 auto;
 }
 .evalatedprob.clearfix {
@@ -2749,16 +2757,21 @@ p.butfildf {
     margin: 0 auto;
     margin-bottom: 25px;
 }
-
+.evalatedbeenhad {
+    margin-bottom: 45px;
+}
 .evalatedbeen-section {
-    width: 85%;
+    width: 70%;
     margin: 0 auto;
 }
 
 .evalatedimg img {
     width: 100%;
 }
-
+.evalatedbeentext {
+    width: 80%;
+    margin: 0 auto;
+}
 .evalatedbeen-section .col-sm-4 {
     padding: 0;
 }
@@ -5345,10 +5358,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
     <div class="section2 hero1">
         <div class="container">
             <div class="row">
-                <div class="col-sm-6">
+                <div class="col-sm-7">
                     <div class="first-came">
                         <div class="tsl-heading1">
-                            <h3>When I first came across these <br>thyroid killers...<br> <span class="bgtext"> I was shocked to say the least.</span> </h3>
+                            <h3>When I first came across these <br>thyroid killers...<br> <span class="bgtext"> I was shocked to say the least</span> </h3>
                         </div>
                         <div class="fitnss">
                             <p>As a fitness expert, trainer, and physique competitor, even I was blown away by this news. </p>
@@ -6975,11 +6988,9 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             <div class="row">
                 <div class="evalatedbeen clearfix">
                     <div class="evalatedbeenhad">
-                        <h5>In fact, KSM-66 has been evaluated in 22 human clinical</h5>
+                        <h5>In fact, KSM-66 has been evaluated in 22 human clinical trials.</h5>
                     </div>
-                    <div class="evalatedbeenhad1">
-                        <h5>trials.</h5>
-                    </div>
+        
                     <div class="evalatedbeentext">
                         <div class="tsl-text">
                             <p> All with major academic and research institutes. And every clinical study was what’s known as a randomized, double-blind and placebo-controlled.</p>
