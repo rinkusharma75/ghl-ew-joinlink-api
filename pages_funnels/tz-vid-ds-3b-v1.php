@@ -328,10 +328,14 @@ div#manframs {
     margin-bottom: 30px;
 }
 #rght{display:none;}
+.man-video{display:block;}
+.mob{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
   .expand {
     width: 100%;
 }  
+.man-video{display:none;}
+.mob{display:block;}
 .header-oto {
     padding-left: 15px;
     padding-right: 15px;
@@ -477,6 +481,21 @@ div#manframs {
 </script>
 
                 </div>
+				
+				<div class="mob">
+				<div id="vidalytics_embed_Ca964cbwVYi8U9yq" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'vidalytics_embed_Ca964cbwVYi8U9yq', 'https://quick.vidalytics.com/embeds/t4218U2g/Ca964cbwVYi8U9yq/player.settings.json');
+</script>
+
+</div>
+				
+				
+				
             </div>
           
             
@@ -524,7 +543,7 @@ FACTOR FOR 50% OFF </p>
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
                     </div>
                     <div class="donts-need">
-                        <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/547/glucozine-vid-oto2-v1">No I don't Need this!</a>
                     </div>
                 </div>
             </div>
