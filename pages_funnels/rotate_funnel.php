@@ -13,7 +13,7 @@ if(!isset($_SESSION['funnelFlow'])){
 	
 	# Funnel 9999 + Description
 	if($FunnelId == 547){
-		$funnelFlow = array('tz-oto-6b','tz-ds1','thankyou');
+		$funnelFlow = array('tz-vid-oto1-6b-v1','glucozine-vid-oto2-v1','tz-vid-oc-v1');
 	}
 		
 	# End funnel flows
