@@ -3153,7 +3153,7 @@ span.smilyicons img {
   section39 Styling
 ================================================== */
 .hero10 {
-    background-image: url(/images/doctorclinet.png);
+    background-image: url(/images/doctorsdlence.png);
     background-size: cover;
     padding: 50px 0 49px;
     color: #fff;
@@ -3201,7 +3201,7 @@ span.smilyicons img {
     box-shadow: 0 0 15px #bbb7b7;
     background-color: #fff;
     border-radius: 10px;
-    width: 90%;
+    width: 93%;
     margin: 0 auto;
     margin-top: 15px;
     position: relative;
@@ -3336,7 +3336,9 @@ p.shoilsh {
 p.whileyous {
     font-size: 22px;
 }
-
+.moments-section {
+    width: 100% !important;
+}
 /* ==================================================
   section43 Styling
 ================================================== */
@@ -7398,7 +7400,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                         </div>
                         <div class="along-iner">
                             <div class="tsl-textc">
-                                <p> To be completely frank, it can be very difficult for most women to get their hands on Thyrozine.<br> The reason why is that the <b>star ingredient KSM - 66… Is in extremely high demand.</b> Which means, it can take several <br> months to make each batch of Thyrozine.</p>
+                                <p> To be completely frank, it can be very difficult for most women to get their hands on Thyrozine.<br> The reason why is that the <b>star ingredient KSM - 66… Is in extremely high demand.</b> Which means, it can take several months to make each batch of Thyrozine.</p>
 
                                 <p>Plus that’s not even mentioning the fact that <b>many health experts across the U.S. are now ordering Thyrozine in bulk…</b></p>
 
@@ -7427,7 +7429,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                             </div>
                         </div>
                         <div class="formulationshading">
-                            <h6>And when I hear their stories it reminds me of just how important it is to get Thyrozine into the hands of every woman who needs it.</h6>
+                            <h6>And when I hear their stories it reminds me of just how important it is to get <br> Thyrozine into the hands of every woman who needs it.</h6>
                         </div>
                     </div>
                 </div>
