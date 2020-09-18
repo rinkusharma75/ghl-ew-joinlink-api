@@ -323,7 +323,7 @@ header {
     position: relative;
     background-image: url(/images/leads1bg.png);
     background-size: cover;
-    padding: 30px 0 0;
+    padding: 30px 0 30px;
     color: #fff;
     width: 100%;
 
@@ -3117,7 +3117,12 @@ span.smilyicons img {
 .ingradients-imgs img {
     width: 100%;
 }
-
+.ingradients-box {
+    box-shadow: 0 0 7px #d6cecee3;
+    background-color: #fff;
+    padding: 20px;
+    height: 423px;
+}
 .ingradients-headinds h5 {
     color: #292929;
     font-size: 30px;
