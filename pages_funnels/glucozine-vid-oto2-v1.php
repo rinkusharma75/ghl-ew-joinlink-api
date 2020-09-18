@@ -82,6 +82,10 @@ $ShippingAS = 0;
 .vedio-watch {
     width: 100%;
 }
+.bottle1-img img {
+    width: 65%;
+}
+
 .stop-text p {
     font-family: 'Oswald', sans-serif;
     font-size: 62px;
@@ -273,9 +277,6 @@ span.undervideo {
 
 .need-this {
     text-align: center;
-}
-.bottle1-img img {
-    width: 76%;
 }
 
 .bottle3-img img {
