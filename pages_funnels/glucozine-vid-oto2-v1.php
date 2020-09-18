@@ -337,10 +337,29 @@ span.undervideo {
 .vedio-section{
 	display:none;
 }
-.mob{display:block;
-width:100%;}
+.mob{
+	display:block;
+width:100%;
+}
+.stop-text p {
+    font-size: 30px;
+    line-height: 40px;
+}
+.back-button p {
+    font-size: 18px;
+}
+.click-play p {
+    font-size: 21px;
+}
+.up-on p {
+    font-size: 17px;
+}
+.sections {
+    padding: 20px 0 20px 0;
+}
 
 }
+
 
 
 
@@ -425,31 +444,10 @@ width:100%;}
     <section class="table-section" id="tbl" style="display:none;">
         <div class="container">
             <div class="row">
-                <div class="table-inner">
-                 <div class="col-sm-4 firstbottle">
-                     <div class="table-box">
-                         <div class="ignite-heading">
-                             <h3>GLUCOZINE</h3>
-                         </div>
-                         <div class="ignite-text">
-                             <p>1 Bottle</p>
-                         </div>
-                         <div class="bottle1-img">
-                             <img src="/images/gl1.png">
-                         </div>
-                         <div class="price oneprices">
-                             <h3>$49.99</h3>
-                         </div>
-                        <div class="yes-add">
-						                            <button type="button" onclick="buySubscribe(<?=$QtyReg?>)"> YES ADD THIS! </button>
-
-                        </div>
-                        <div class="need-this">
-                            <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
-                        </div>
-                     </div>
-                 </div>
-                 
+			
+			<div class="mobs">
+			
+			                 
                        <div class="col-sm-4">
                        
                      <div class="table-boxs">
@@ -505,6 +503,95 @@ width:100%;}
                         </div>
                      </div>
                  </div>
+			
+			
+			
+			
+			
+			</div>
+			
+			
+                <div class="table-inner">
+                 <div class="col-sm-4 firstbottle">
+                     <div class="table-box">
+                         <div class="ignite-heading">
+                             <h3>GLUCOZINE</h3>
+                         </div>
+                         <div class="ignite-text">
+                             <p>1 Bottle</p>
+                         </div>
+                         <div class="bottle1-img">
+                             <img src="/images/gl1.png">
+                         </div>
+                         <div class="price oneprices">
+                             <h3>$49.99</h3>
+                         </div>
+                        <div class="yes-add">
+						                            <button type="button" onclick="buySubscribe(<?=$QtyReg?>)"> YES ADD THIS! </button>
+
+                        </div>
+                        <div class="need-this">
+                            <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                        </div>
+                     </div>
+                 </div>
+                 <div class="desk">
+                       <div class="col-sm-4">
+                       
+                     <div class="table-boxs">
+                        <div class="most-poplar">
+                            <h3>MOST POPULAR</h3>
+                        </div>
+                         <div class="ignite-heading">
+                             <h3>GLUCOZINE</h3>
+                         </div>
+                         <div class="ignite-text">
+                             <p>6 Bottle</p>
+                         </div>
+                         <div class="bottle-img">
+                             <img src="/images/gl6.png">
+                         </div>
+                         <div class="price">
+                             <h3>$29.99/Each</h3>
+                         </div>
+                          <div class="price-red twored">
+                             <h3>$179.94</h3>
+                         </div>
+                        <div class="yes-add">
+				<button type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
+                        </div>
+                        <div class="need-this">
+                                <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                        </div>
+                     </div>
+                 </div>
+                 
+                       <div class="col-sm-4 firstbottle">
+                     <div class="table-box">
+                         <div class="ignite-heading">
+                              <h3>GLUCOZINE</h3>
+                         </div>
+                         <div class="ignite-text">
+                              <p>3 Bottle</p>
+                         </div>
+                         <div class="bottle3-img">
+                             <img src="/images/gl3.png">
+                         </div>
+                         <div class="price">
+                             <h3>$34.99/Each</h3>
+                         </div>
+                           <div class="price-red thired">
+                             <h3>104.97</h3>
+                         </div>
+                        <div class="yes-add">
+										<button type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
+                        </div>
+                        <div class="need-this">
+                                <a id="NoThanks" href="rotate_funnel">No I don't Need this!</a>
+                        </div>
+                     </div>
+                 </div>
+				 </div>
                 </div>
             </div>
         </div>
