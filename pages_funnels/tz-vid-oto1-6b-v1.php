@@ -141,10 +141,13 @@ footer {
 .specail-time {
     border: 10px solid #E6118E;
     background-color: #fff;
-    padding: 20px;
+    padding: 0 0 4% 0;
+}
+.bottle-for img {
+    width: 80%;
 }
 .specail-off {
-    width: 80%;
+    width: 100%;
     background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
     margin: 0 auto;
     padding: 3px 0px;
