@@ -399,10 +399,10 @@ span.undervideo {
                              <p>1 Bottle</p>
                          </div>
                          <div class="bottle1-img">
-                             <img src="https://images.clickfunnels.com/96/2df03fb25144ebb3c59f084a26be9f/654.png">
+                             <img src="/images/gl1.png">
                          </div>
                          <div class="price oneprices">
-                             <h3>$39.99</h3>
+                             <h3>$49.99</h3>
                          </div>
                         <div class="yes-add">
 						                            <button type="button" onclick="buySubscribe(<?=$QtyReg?>)"> YES ADD THIS! </button>
@@ -427,7 +427,7 @@ span.undervideo {
                              <p>6 Bottle</p>
                          </div>
                          <div class="bottle-img">
-                             <img src="https://images.clickfunnels.com/f5/9d0040cbe0475d969a0455a2414ef3/512.png">
+                             <img src="/images/gl6.png">
                          </div>
                          <div class="price">
                              <h3>$29.99/Each</h3>
@@ -453,7 +453,7 @@ span.undervideo {
                               <p>3 Bottle</p>
                          </div>
                          <div class="bottle3-img">
-                             <img src="https://images.clickfunnels.com/27/194c2d19dc43969751f749a46ced5a/659.png">
+                             <img src="/images/gl3.png">
                          </div>
                          <div class="price">
                              <h3>$34.99/Each</h3>
