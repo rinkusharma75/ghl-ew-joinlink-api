@@ -329,11 +329,16 @@ span.undervideo {
     padding-bottom: 75px;
 }
 .mob{display:none;}
+.vedio-section{
+	display:block;
+	width:100%;
+}
 @media only screen and (max-width: 600px) {
 .vedio-section{
 	display:none;
 }
-.mob{display:block;}
+.mob{display:block;
+width:100%;}
 
 }
 
@@ -374,7 +379,10 @@ span.undervideo {
                     <div class="up-on">
                         <p>(Instructions Will Pop Up Under Video When Complete)</p>
                     </div>
-
+    </div>
+	    </div>
+		    </div>
+			</section>
                
                <div class="vedio-section">
              <div id="vidalytics_embed_r53EBdb5bLcfI6iu" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
@@ -409,10 +417,8 @@ span.undervideo {
 			   </div>
 			   
 			   
-                </div>
-            </div>
-        </div>
-    </section>
+            
+            
 
 
    
