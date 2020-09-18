@@ -5,8 +5,8 @@ unset($_SESSION['cartcount']);
 
 ### OFFER DETAILS ###
 $headingText = 'Month Supply';
-$Sku = '10XProduct';
-$ProdName = '10XProduct';
+$Sku = ' GLUCOZINE';
+$ProdName = ' GLUCOZINE';
 $ProdType = 'bottle';
 $QtyBest = 6;
 $QtyGood = 3;
