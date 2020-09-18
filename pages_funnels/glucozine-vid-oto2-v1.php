@@ -333,9 +333,15 @@ span.undervideo {
 	display:block;
 	width:100%;
 }
+.mobs {
+    display: none;
+}
 @media only screen and (max-width: 600px) {
 .vedio-section{
 	display:none;
+}
+.desk {
+    display: none;
 }
 .mob{
 	display:block;
