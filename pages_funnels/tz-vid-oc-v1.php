@@ -176,7 +176,7 @@
 		max-width: 100%;
 		margin-left: auto;
 		margin-right: auto;
-		border-color: rgb(236, 62, 117);
+		border-color: #E6118E;
 		border-width: 5px;
 		border-style: solid;
 		box-shadow: 0 1px 5px rgba(0,0,0,0.2);
