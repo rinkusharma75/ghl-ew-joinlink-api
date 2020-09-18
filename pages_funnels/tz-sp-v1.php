@@ -4792,6 +4792,32 @@ span.pinkbg {
     padding: 0px;
     font-size: 22px;
 }
+ .detoxifying-nver span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 800;
+    background-color: transparent;
+    color: #d94885;
+} 
+ .powerful-heading h5 br {
+    display: none;
+}
+ .powerful-heading {
+    padding: 0px 10px;
+}
+.backed-section {
+    padding: 21px 20px 30px;
+}
+ .backed-moeny h5 br {
+    display: none;
+}
+ span.demondpink {
+    text-decoration: unset;
+} 
+ .chroni-head {
+    padding: 0px 15px;
+}   
 .factsomnifera-head span.pinkbg {
     background-color: transparent;
     color: #d94885;
