@@ -5,13 +5,13 @@ unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
 $Sku = 'THYROZINE-DS';
-$ProdName = 'THYROZINE 6 Bottle';
+$ProdName = 'THYROZINE 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/10x-btl4.png';
-$ProdImgGood = CDN . '/images/10x-btl2.png';
+$ProdImgBest = CDN . '/images/13-Bottles.png';
+$ProdImgGood = CDN . '/images/3-Bottles.png';
 $ProdImgReg = CDN . '/images/3-Bottles.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
