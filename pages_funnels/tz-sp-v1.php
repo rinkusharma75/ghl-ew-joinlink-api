@@ -4014,6 +4014,9 @@ b.chnfghj {
 }
 
 @media only screen and (min-width: 501px) and (max-width: 940px) {
+   
+    
+    
 .container {
     max-width: 100% !important;
 }
@@ -4088,6 +4091,18 @@ b.chnfghj {
 }    
 }
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+    .amanda-left span.bgtext {
+    background-color: transparent;
+    color: #292929 !important;
+    padding: 0px 0px !important;
+    border-radius: 0px;
+    font-weight: 600;
+} 
+    
+    
+    
+    
+    
     .desktop-tables {
         display: none !important;
     }
@@ -4172,8 +4187,28 @@ span.bgtext {
     width: 100% !important;
 }
 .tsl-heading h4 {
-    font-size: 20px;
+    font-size: 21px !important;
 }
+ span.bgtextz {
+    background-color: transparent;
+    color: #292929;
+    padding: 0px;
+    border-radius: 0px;
+    font-size: 21px;
+    font-weight: 800;
+    text-transform: unset;
+} 
+ .first-came span.bgtext {
+    background-color: transparent;
+    color: #ffffff !important;
+    padding: 0px 0px !important;
+    border-radius: 0px;
+    font-weight: 600;
+    text-transform: unset;
+}
+ .section2 .tsl-heading1 h3 br {
+    display: none;
+}   
 .section1 .tsl-heading h4 {
     line-height: 32px;
 }
