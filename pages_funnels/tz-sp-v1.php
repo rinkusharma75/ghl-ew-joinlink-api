@@ -321,7 +321,7 @@ header {
 .hero {
     display: table;
     position: relative;
-    background-image: url(/images/bg1.svg);
+    background-image: url(/images/leads1bg.png);
     background-size: cover;
     padding: 30px 0 0;
     color: #fff;
@@ -442,7 +442,7 @@ span.bgtext {
     position: relative;
     background-image: url(/images/secondbanner.png);
     background-size: cover;
-    padding: 30px 0 0;
+    padding: 30px 0 20px;
     color: #fff;
     width: 100%;
  
@@ -457,8 +457,8 @@ span.bgtext {
 
 .section2 .tsl-heading1 h3 {
     line-height: 50px;
+    margin-top: 0;
 }
-
 sapn.crass img {
     width: 4%;
 }
@@ -3926,7 +3926,7 @@ span.clickons {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(/images/bullet.svg);
+    background-image: url(/images/pluspink.svg);
     background-size: cover;
     background-position: center;
     margin-left: -30px;
@@ -7219,7 +7219,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="/images/ingredients1.png">
+                            <img src="/images/Laminaria.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -7233,7 +7233,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="/images/ingredients2.png">
+                            <img src="/images/Laminaria2.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -7247,7 +7247,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="/images/ingredients3.png">
+                            <img src="/images/Laminaria3.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -7263,7 +7263,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="/images/ingredients4.png">
+                            <img src="/images/Laminaria4.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -7277,7 +7277,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="/images/ingredients5.png">
+                            <img src="/images/Laminaria5.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -7291,7 +7291,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="/images/ingredients6.png">
+                            <img src="/images/Laminaria6.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -7307,7 +7307,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="/images/ingredients7.png">
+                            <img src="/images/Laminaria7.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -7321,7 +7321,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="/images/ingredients8.png">
+                            <img src="/images/Laminaria8.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -7335,7 +7335,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="/images/ingredients9.png">
+                            <img src="/images/Laminaria9.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
