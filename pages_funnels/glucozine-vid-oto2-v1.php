@@ -219,7 +219,7 @@ span.undervideo {
 .most-poplar h3 {
     font-size: 30px;
     line-height: 39px;
-    background-color: rgb(97, 151, 67);
+    background-color: #609740;
     font-family: 'Oswald', sans-serif;
     font-weight: 600;
     text-align: center;
@@ -234,7 +234,7 @@ span.undervideo {
     text-align: center;
     font-size: 32px;
     margin-bottom: 5px;
-    color: #619743;
+    color: #609740;
     line-height: 42px;
 }
 
@@ -246,7 +246,7 @@ span.undervideo {
 }
 
 .price h3 {
-    color: #619743;
+    color: #609740;
     font-family: 'Oswald', sans-serif;
     font-weight: 600;
     text-align: center;
@@ -286,12 +286,12 @@ span.undervideo {
     text-align: center;
 }
 .table-box:hover {
-    border: 1px solid #619743;
+    border: 1px solid #609740;
     transition: all .3s;
     transform: scale(1.04);
 }
 .table-boxs:hover {
-    border: 1px solid #619743;
+    border: 1px solid #609740;
     transition: all .3s;
     transform: scale(1.04);
 }
@@ -366,7 +366,7 @@ span.undervideo {
 
                
                <div class="vedio-section">
-                              <div id="vidalytics_embed_i4lsncWF3vsLktbo" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+             <div id="vidalytics_embed_r53EBdb5bLcfI6iu" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -376,8 +376,9 @@ span.undervideo {
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_i4lsncWF3vsLktbo', 'https://quick.vidalytics.com/embeds/t4218U2g/i4lsncWF3vsLktbo/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_r53EBdb5bLcfI6iu', 'https://quick.vidalytics.com/embeds/t4218U2g/r53EBdb5bLcfI6iu/');
 </script>
+
                </div>
                 </div>
             </div>
