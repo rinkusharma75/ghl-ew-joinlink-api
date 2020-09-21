@@ -517,7 +517,7 @@ div#manframs {
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES OF Thyrozine<br>
-FACTOR FOR 50% OFF </p>
+FOR 72% OFF </p>
                     </div>
                     
                     <div class="timelines"></div>
