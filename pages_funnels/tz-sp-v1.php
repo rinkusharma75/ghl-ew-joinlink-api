@@ -8100,7 +8100,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                             <h3>Sale Price:$174</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.00 PER BOTTLE</h3>
+                                            <h3>$29.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8154,10 +8154,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$117</h3>
+                                            <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.00 PER BOTTLE</h3>
+                                            <h3>$39.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8220,7 +8220,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                             <h3>Sale Price:$174</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.00 PER BOTTLE</h3>
+                                            <h3>$29.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8274,10 +8274,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$117</h3>
+                                            <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.00 PER BOTTLE</h3>
+                                            <h3>$39.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8505,10 +8505,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$174</h3>
+                                            <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.00 PER BOTTLE</h3>
+                                            <h3>$29.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8562,10 +8562,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$117</h3>
+                                            <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.00 PER BOTTLE</h3>
+                                            <h3>$39.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8625,10 +8625,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$174</h3>
+                                            <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.00 PER BOTTLE</h3>
+                                            <h3>$29.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8682,10 +8682,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$117</h3>
+                                            <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.00 PER BOTTLE</h3>
+                                            <h3>$39.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8886,10 +8886,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$174</h3>
+                                            <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.00 PER BOTTLE</h3>
+                                            <h3>$29.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8943,10 +8943,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$117</h3>
+                                            <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.00 PER BOTTLE</h3>
+                                            <h3>$39.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9006,10 +9006,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$174</h3>
+                                            <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.00 PER BOTTLE</h3>
+                                            <h3>$29.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9063,10 +9063,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$117</h3>
+                                            <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.00 PER BOTTLE</h3>
+                                            <h3>$39.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9432,10 +9432,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$174</h3>
+                                            <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.00 PER BOTTLE</h3>
+                                            <h3>$29.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9489,10 +9489,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$117</h3>
+                                            <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.00 PER BOTTLE</h3>
+                                            <h3>$39.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9552,10 +9552,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$174</h3>
+                                            <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.00 PER BOTTLE</h3>
+                                            <h3>$29.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9609,10 +9609,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$117</h3>
+                                            <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.00 PER BOTTLE</h3>
+                                            <h3>$39.99 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
