@@ -315,7 +315,7 @@
 					echo '<div class="col-md-8">';
 					echo '<h3>' . $productTitle . '</h3>';
 					echo '<p>' . $productText . '</p>';
-					if ($productPdf != '') {
+					/*if ($productPdf != '') {
 						echo '<p><strong>Your Downloads:</strong></p>';
 						$Names = explode(',', $productPdf);
 						foreach($Names as $Name){
@@ -328,7 +328,7 @@
 							echo '<a class="ty-dl-link" target="_blank" href="https://' . CDN . '/secure_downloads/?file='.$File.'&pass='.$Pass.'&sku='.$downloadSku.'" >DOWNLOAD ('.$thisName.')</a><br/>';
 						}
 						echo '<a class="how-to-dl" onclick="openModal(\'footer/how_to_dl.php\')"><i class="material-icons dl-info">info</i>How do I download?</a><br />';
-					}
+					}*/
 
 					echo '</div>';
 					echo '</div>';
