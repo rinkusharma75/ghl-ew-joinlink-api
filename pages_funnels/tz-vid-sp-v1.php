@@ -46,6 +46,11 @@
 		transform: rotate(-4deg);
 		text-align: center;
 	}
+	
+	.video-setion {
+    width: 86%;
+    margin: 0 auto;
+}
 	.price-cut {
 		position: relative;
 	}
