@@ -207,7 +207,7 @@ footer {
     text-align: center;
 }
 .donts-need img {
-    width: 39%;
+    width: 28%;
     margin-top: 15px;
 }
 .donts-need {
@@ -585,7 +585,7 @@ FOR 72% OFF </p>
                     <div class="my-carts">
                        
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										<img src="https://funnels.liferenu.com/images/grnt.png">
+										
                     </div>
                     <div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/547/glucozine-vid-oto2-v1">No I don't Need this!</a>
