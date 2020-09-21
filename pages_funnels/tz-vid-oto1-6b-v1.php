@@ -334,6 +334,13 @@ div#manframs {
     width: 39%;
     margin-top: 15px;
 }
+.my-carts img {
+    width: 39%;
+    margin-top: 15px;
+}
+.my-carts {
+    text-align: center;
+}
 .donts-need {
     text-align: center;
 }
