@@ -1080,11 +1080,11 @@ p.try-glone {
 }
 
 .fix-right {
-    margin-top: 30px;
+    margin-top: 7px;
 }
 
 .about-rapidly {
-    margin-bottom: 30px;
+    margin-bottom: 15px;
 }
 
 .about-rapidly .col-sm-5 {
