@@ -331,7 +331,7 @@ div#manframs {
     margin-top: 15px;
 }
 .donts-need img {
-    width: 39%;
+    width: 28%;
     margin-top: 15px;
 }
 .my-carts img {
