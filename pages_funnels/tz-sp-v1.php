@@ -7958,7 +7958,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
                 <div class="mirror-section">
                     <div class="col-sm-5">
                         <div class="mirro-lefts">
-                            <img src="/images/girlsfly.png">
+                            <img src="/images/Happys_womans.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
