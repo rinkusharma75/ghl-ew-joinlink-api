@@ -199,6 +199,13 @@ footer {
     margin: 0 auto;
 }
 
+.my-carts img {
+    width: 39%;
+    margin-top: 15px;
+}
+.my-carts {
+    text-align: center;
+}
 .my-carts a:hover {
     box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
     transform: translateY(-10px);
@@ -342,6 +349,9 @@ display:none;
 }
 .mobss{
 display:block;
+}
+.my-carts {
+    width: 93%;
 }
   .expand {
     width: 100%;
@@ -538,6 +548,7 @@ display:block;
                     </div>
                     <div class="my-carts">
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES OF Thyrozine<br>
@@ -567,6 +578,7 @@ FOR 72% OFF </p>
                     <div class="my-carts">
                        
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/547/glucozine-vid-oto2-v1">No I don't Need this!</a>
