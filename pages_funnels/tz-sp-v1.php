@@ -1080,7 +1080,7 @@ p.try-glone {
 }
 
 .fix-right {
-    margin-top: 7px;
+    margin-top: 0px;
 }
 
 .about-rapidly {
@@ -2698,7 +2698,7 @@ p.butfildf {
 }
 
 .ksmtext {
-    margin-top: 58px;
+    margin-top: 24px;
 }
 
 .becarfull-stilksm {
@@ -3695,7 +3695,7 @@ p.listper {
 }
 
 .mirro-rights {
-    margin-top: 20px;
+    margin-top: 0px;
 }
 
 /* ==================================================
@@ -4000,7 +4000,9 @@ b.chnfghj {
     margin-bottom: 20px;
     color: #292929;
 }
-
+.shoots-texts .tsl-text p {
+    text-align: center;
+}
 /* ==================================================
   section57 Styling
 ================================================== */
@@ -5051,7 +5053,7 @@ p.butfildf {
 
 }
 .ksmtext {
-    margin-top: 20px;
+    margin-top: 12px;
 }
 .ksm-result h6 {
     margin-top: 10px;
@@ -6440,7 +6442,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
             <div class="row">
                 <div class="unfortunatly clearfix">
                     <div class="unfortunatly-head">
-                        <h5>Unfortunately, <span class="modern">modern-day homes often</span> <br><span class="modern"> contain a wide range of toxins…</span></h5>
+                        <h5>Unfortunately, <span class="modern">modern-day homes </span>often <br><span class="modern"> contain a wide range of toxins…</span></h5>
                     </div>
                     <div class="unfortunatly-text">
                         <p>Some of which have a significant impact on the thyroid.</p>
