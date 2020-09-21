@@ -4098,7 +4098,20 @@ b.chnfghj {
     border-radius: 0px;
     font-weight: 600;
 } 
-    
+  .goingsomrting-heading span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+}
+.reasons span.whitebg {
+    padding: 0;
+    font-size: 22px;
+    background-color: transparent;
+    color: #292929;
+    font-weight: 800;
+}    
  .sarch-faw span.bgblack {
     background-color: transparent;
     color: #292929;
