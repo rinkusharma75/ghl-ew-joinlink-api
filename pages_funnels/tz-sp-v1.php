@@ -3683,7 +3683,7 @@ span.perbtls {
 }
 
 .undertandtext {
-    padding-bottom: 30px;
+    padding-bottom: 10px;
 }
 
 .mirro-lefts img {
@@ -3695,7 +3695,7 @@ p.listper {
 }
 
 .mirro-rights {
-    margin-top: 0px;
+    margin-top: 8px;
 }
 
 /* ==================================================
