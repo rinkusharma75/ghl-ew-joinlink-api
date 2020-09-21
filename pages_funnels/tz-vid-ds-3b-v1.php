@@ -206,6 +206,13 @@ footer {
 .my-carts {
     text-align: center;
 }
+.donts-need img {
+    width: 39%;
+    margin-top: 15px;
+}
+.donts-need {
+    text-align: center;
+}
 .my-carts a:hover {
     box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
     transform: translateY(-10px);
@@ -582,6 +589,8 @@ FOR 72% OFF </p>
                     </div>
                     <div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/547/glucozine-vid-oto2-v1">No I don't Need this!</a>
+						
+						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                 </div>
             </div>
