@@ -326,6 +326,17 @@ footer {
 div#manframs {
     margin-bottom: 30px;
 }
+.my-carts img {
+    width: 39%;
+    margin-top: 15px;
+}
+.donts-need img {
+    width: 39%;
+    margin-top: 15px;
+}
+.donts-need {
+    text-align: center;
+}
 #rght{display:none;}
 
 .man-video{display:block;}
@@ -390,7 +401,7 @@ display:block;
     width: 100%;
 }    
 .my-carts {
-    width: 100%;
+    width: 90%;
 }    
 .my-carts a {
     font-size: 16px;
@@ -538,6 +549,7 @@ display:block;
                     </div>
                     <div class="my-carts">
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+											<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES FREE</p>
@@ -570,9 +582,11 @@ display:block;
                     <div class="my-carts">
                        
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+											
                     </div>
                     <div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/547/tz-vid-ds-3b-v1">No I don't Need this!</a>
+						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                 </div>
             </div>
