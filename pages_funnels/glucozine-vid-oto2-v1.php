@@ -337,7 +337,19 @@ span.undervideo {
 .mobs {
     display: none;
 }
+.deskt{
+display:block;
+}
+.mobss{
+display:none;
+}
 @media only screen and (max-width: 600px) {
+	.deskt{
+display:none;
+}
+.mobss{
+display:block;
+}
 .vedio-section{
 	display:none;
 }
@@ -399,12 +411,22 @@ width:100%;
         <div class="container">
             <div class="row">
                 <div class="vedio-watch">
-                    <div class="click-play">
-                        <p>Click Play To Watch Video <br> <span class="undervideo">Then Follow the Instructions Under Video</span></p>
-                    </div>
-                    <div class="up-on">
-                        <p>(Instructions Will Pop Up Under Video When Complete)</p>
-                    </div>
+                  	<div class="deskt">
+        <div class="click-play">
+            <p>Click Play To Watch Video Then Follow <br>the Instructions On The Right Side of the Video</p>
+        </div>
+        <div class="up-on">
+            <p>(Instructions Will Pop Up On the Right Side of the Video When Complete)</p>
+        </div>
+		</div>
+		<div class="mobss">
+        <div class="click-play">
+            <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
+        </div>
+        <div class="up-on">
+            <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
+        </div>
+		</div>
     </div>
 	    </div>
 		    </div>
