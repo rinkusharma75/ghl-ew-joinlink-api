@@ -4,7 +4,7 @@
 define('DOMAIN', $_SERVER['SERVER_NAME']);
 define('PARENT', 'liferenu.com');
 define('PARENTSTAGE', 'stage.liferenu.com');
-define('SECURE', 'https://secure.' . PARENT . '/tz-vid-co-v1.php');
+define('SECURE', 'https://secure.' . PARENT . '/tz-vid-co-v1');
 define('STAGESECURE', 'https://stagesecure.' . PARENT);
 define('FULLDOMAIN', 'funnels.liferenu.com');
 define('BRAND', 'LifeRenu');
