@@ -114,7 +114,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
                             var n = msg.includes("success");
                             console.log("function() ajaxPost : " + status);
                             if (redirect == true) {
-                                jQuery(location).attr('href', '<?=$_SESSION['secureUrl']?>');
+                                jQuery(location).attr('href', '<?=$_SESSION['secureUrl']?>').attr('target','_blank');
                             }
                         },
                         error: function (XMLHttpRequest, textStatus, errorThrown) {
