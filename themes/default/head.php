@@ -25,6 +25,11 @@
     <link href="<?=CDN10X?>/global/css/bootstrap.min.css" rel="stylesheet">
     <link href="<?=CDN10X?>/global/css/default.css" rel="stylesheet">
     <link href="/themes/<?=THEME?>/css/site.css" rel="stylesheet">
+    		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		 <link rel="icon" href="/images/favicon.png" type="image/gif" sizes="16x16"> 
 
     <script src="<?=CDN10X?>/global/js/10x-crm-global.js"></script>
 
