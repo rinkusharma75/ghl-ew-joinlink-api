@@ -35,9 +35,9 @@ define('TAGDEFAULT', 1);
 //The default email list for this domain, can be reset on individual pages using $_SESSION['listId']
 define('LISTDEFAULT', 1);
 //Active campaign endpoint url
-define('ACTIVECAMPAIGNURL', '');
+define('ACTIVECAMPAIGNURL', 'https://liferenuemail1.api-us1.com');
 //Active campaign api key
-define('ACTIVECAMPAIGNKEY', '');
+define('ACTIVECAMPAIGNKEY', '8f61e06e80507c35ad3b1ccc8414cd74a936dd392a8c59b542041606e2d13a6de61a4925');
 #Set a default them and define it as a variable if it hasnt been over ridden
 define('THEME', 'default');
 
