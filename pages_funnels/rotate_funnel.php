@@ -15,6 +15,11 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 547){
 		$funnelFlow = array('tz-vid-oto1-6b-v1','glucozine-vid-oto2-v1','tz-vid-oc-v1');
 	}
+	if($FunnelId == 552){
+		$funnelFlow = array('tz-oto1-6b-v1','glucozine-oto2-v1','tz-oc-v1');
+	}
+	
+	
 		
 	# End funnel flows
 	########################
