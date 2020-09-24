@@ -568,7 +568,7 @@ display:block;
                     </div>
                     <div class="my-carts">
                        
-										<a id="tmp_button-6632" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 											
                     </div>
                     <div class="donts-need">
