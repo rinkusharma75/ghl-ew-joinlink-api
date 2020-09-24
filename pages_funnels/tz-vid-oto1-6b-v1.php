@@ -605,7 +605,7 @@ display:block;
 <script>
     localStorage.removeItem('otodown');
 var x = document.cookie; 
-  var amount = localStorage.getItem("tzprice")
+  var amount = sessionStorage.getItem("tzprice")
   //alert(x);
 //var amount = Cookies.get('my_order_value3');
 //var amount1 = parseFloat(amount)
