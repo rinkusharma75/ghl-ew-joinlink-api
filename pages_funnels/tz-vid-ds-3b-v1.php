@@ -538,7 +538,7 @@ display:block;
                         <img src="/images/3-Bottles.png">
                     </div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 										<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
@@ -568,7 +568,7 @@ FOR 72% OFF </p>
                     </div>
                     <div class="my-carts">
                        
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 										
                     </div>
                     <div class="donts-need">
@@ -612,6 +612,18 @@ setTimeout(function(){
 	  document.getElementById("rght").style.display = "block"; 
 	 }, 30000); 
 });
+  </script>
+
+<script>
+  localStorage.removeItem('tzoto1');
+  $('#tmp_button-66320-161').click(function(){
+localStorage.setItem('tzotodown' , "73.50" );
+});
+  
+    $('#button-77279').click(function(){
+localStorage.setItem('tzotodown' , "73.50" );
+});
+
   </script>
   
 <?php
