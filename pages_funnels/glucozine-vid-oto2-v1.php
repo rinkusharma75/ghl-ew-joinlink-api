@@ -656,7 +656,50 @@ width:100%;
         });
 
     </script>
-	
+	<script>
+  $('#button-18449-101').click(function(){
+localStorage.setItem('maleoto2' , "49.00" );
+});
+   
+  </script>
+
+<script>
+  $('#button-61375-139').click(function(){
+localStorage.setItem('maleoto2' , "179.94" );
+});
+   
+  
+  </script>
+<script>
+  $('#button-96581-171').click(function(){
+localStorage.setItem('maleoto2' , "49.00" );
+});
+   
+  </script>
+
+<script>
+
+var getoto1 = localStorage.getItem("tzoto1")
+console.log(getoto1);
+  if(getoto1 != null){
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'TZOTO1',
+ 'otoprice': getoto1
+ });
+  }
+  
+  
+var getotodown = localStorage.getItem("maleotodown")
+console.log(getotodown);
+  if(getotodown != null){
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'MALEOTODOWN',
+ 'downprice': getotodown
+ });  
+  }
+  </script>
 	
 	  
 <?php
