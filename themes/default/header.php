@@ -2,6 +2,10 @@
 </head>
 <body class="<?=$Body?>" role="document">
 
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NCX3H4L"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <div class="modal fade" id="myModal" tabindex="-1" role="dialog"></div>
 
 <div class="helpfull shadow rounded" style="display: none">
