@@ -502,7 +502,7 @@ width:100%;
                              <h3>$179.94</h3>
                          </div>
                         <div class="yes-add">
-				<button type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
+				<button id="button-61375-139" type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
                                 <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
@@ -528,7 +528,7 @@ width:100%;
                              <h3>104.97</h3>
                          </div>
                         <div class="yes-add">
-										<button type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
+										<button id="button-96581-171" type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
                                 <a  href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
@@ -559,7 +559,7 @@ width:100%;
                              <h3>$49.99</h3>
                          </div>
                         <div class="yes-add">
-						                            <button type="button" onclick="buySubscribe(<?=$QtyReg?>)"> YES ADD THIS! </button>
+						                            <button id="button-18449-101" type="button" onclick="buySubscribe(<?=$QtyReg?>)"> YES ADD THIS! </button>
 
                         </div>
                         <div class="need-this">
@@ -590,7 +590,7 @@ width:100%;
                              <h3>$179.94</h3>
                          </div>
                         <div class="yes-add">
-				<button type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
+				<button id="button-61375-1391" type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
                                 <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
@@ -616,7 +616,7 @@ width:100%;
                              <h3>104.97</h3>
                          </div>
                         <div class="yes-add">
-										<button type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
+										<button id="button-96581-1721" type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
                                 <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
@@ -656,27 +656,39 @@ width:100%;
         });
 
     </script>
-	<script>
+<script>
   $('#button-18449-101').click(function(){
-localStorage.setItem('maleoto2' , "49.00" );
+localStorage.setItem('tzoto2' , "49.00" );
 });
    
   </script>
 
 <script>
   $('#button-61375-139').click(function(){
-localStorage.setItem('maleoto2' , "179.94" );
+localStorage.setItem('tzoto2' , "179.94" );
+});
+   
+  
+  </script>
+  <script>
+  $('#button-61375-1391').click(function(){
+localStorage.setItem('tzoto2' , "179.94" );
 });
    
   
   </script>
 <script>
   $('#button-96581-171').click(function(){
-localStorage.setItem('maleoto2' , "49.00" );
+localStorage.setItem('tzoto2' , "104.97" );
 });
    
   </script>
-
+<script>
+  $('#button-96581-1721').click(function(){
+localStorage.setItem('tzoto2' , "104.97" );
+});
+   
+  </script>
 <script>
 
 var getoto1 = localStorage.getItem("tzoto1")
@@ -690,12 +702,12 @@ console.log(getoto1);
   }
   
   
-var getotodown = localStorage.getItem("maleotodown")
+var getotodown = localStorage.getItem("tzotodown")
 console.log(getotodown);
   if(getotodown != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'MALEOTODOWN',
+ 'event': 'TZOTODOWN',
  'downprice': getotodown
  });  
   }
