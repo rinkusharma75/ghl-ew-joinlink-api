@@ -25,5 +25,5 @@ activeCampaignAdd($Email);
 if($FunnelId=='547'){
 activeCampaignAdd($Email, '50');
 }
-
+?>
 </div>
