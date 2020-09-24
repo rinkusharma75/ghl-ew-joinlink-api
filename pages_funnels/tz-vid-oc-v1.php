@@ -410,6 +410,23 @@
 			</div>
 		</div>
 	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
+		
+<script>
+
+var getvalue = localStorage.getItem("tzoto2")
+
+
+  console.log(getvalue);
+
+</script>
+
+<script>
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'TZOTO2',
+ 'price': getvalue
+ });
+  </script>
 	<script>
 		// dynamically change the page title.
 		jQuery(document).prop('title', 'Thank You');
