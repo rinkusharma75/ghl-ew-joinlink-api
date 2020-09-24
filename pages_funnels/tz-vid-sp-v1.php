@@ -345,7 +345,7 @@ $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = CDN . '/images/1-Bottle.png';
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 
 
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
