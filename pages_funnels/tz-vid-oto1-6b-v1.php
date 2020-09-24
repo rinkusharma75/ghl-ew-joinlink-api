@@ -535,7 +535,7 @@ display:block;
                         <img src="/images/6-Bottles.png">
                     </div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 											<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
@@ -568,7 +568,7 @@ display:block;
                     </div>
                     <div class="my-carts">
                        
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<a id="tmp_button-6632" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 											
                     </div>
                     <div class="donts-need">
