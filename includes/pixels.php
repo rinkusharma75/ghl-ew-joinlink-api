@@ -17,11 +17,13 @@
         $Email = $response['Order'][$OrderId]['Email'];
 
         if($FunnelId == 547) {
-            activeCampaignAdd($Email, 50);
+            $data=activeCampaignAdd($Email, 50);
         }
         else {
-            activeCampaignAdd($Email);
+            $data=activeCampaignAdd($Email);
         }
+        echo 'active campaign';
+        print_r($data);
         ?>
 
         <!-- END DOMAIN SPECIFIC PIXELS -->
