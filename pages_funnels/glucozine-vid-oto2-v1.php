@@ -32,28 +32,7 @@ $SubReg = 28;
 $Shipping = 1;
 $ShippingAS = 0;
 ?>
-<!DOCTYPE html>
-<html lang="en">
 
-<head>
-    <title>liferenu</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=PT+Sans&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@500&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;500;700&display=swap" rel="stylesheet">
 	<style>
 	  .header-oto {
     background-color: rgb(0, 0, 0);
@@ -385,9 +364,7 @@ width:100%;
 </style>
 	
 	
-</head>
 
-<body>
     <div class="header-oto">
         <div class="container">
             <div class="row">
@@ -433,7 +410,7 @@ width:100%;
 			</section>
                
                <div class="vedio-section">
-        <div id="vidalytics_embed_r53EBdb5bLcfI6iu" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+      <div id="vidalytics_embed_r53EBdb5bLcfI6iu" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -445,6 +422,7 @@ width:100%;
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
 })(window, document, 'Vidalytics', 'vidalytics_embed_r53EBdb5bLcfI6iu', 'https://quick.vidalytics.com/embeds/t4218U2g/r53EBdb5bLcfI6iu/');
 </script>
+
 
 
                </div>
@@ -644,18 +622,64 @@ width:100%;
 						</ul>
         </div>
     </div>
-    <script>
-        $(document).ready(function() {
+  <script>
+			var TIME_TO_SHOW_THINGS = 1095; // in seconds
+			var HIDDEN_CONTENT_ID = 'tbl';
+					var EMBED_CODE_ID = 'vidalytics_embed_r53EBdb5bLcfI6iu';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
-            setTimeout(function() {
-                $('#manframs').addClass('expand');
-            }, 8000);
-  setTimeout(function(){
-	  document.getElementById("tbl").style.display = "block"; 
-	 }, 30000); 
-        });
+			function checkVideoTime() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID]) {
+					var player = embeds[EMBED_CODE_ID].player || {};
+					if (player.getCurrentVideoTime) {
+						var currentTime = player.getCurrentVideoTime();
+						if (currentTime >= TIME_TO_SHOW_THINGS) {
+							showHiddenItem();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime, 1000);
+			}
+			checkVideoTime();
 
-    </script>
+			function showHiddenItem() {
+					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+                           $('#manframs').addClass('expand');
+			}
+		</script>
+
+
+ <script>
+			var TIME_TO_SHOW_THINGS1 = 1095; // in seconds
+          var HIDDEN_CONTENT_ID1 = 'tbl';
+		  	var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
+			var EMBED_CODE_ID1 = 'vidalytics_embed_DDHbhYXBMXct5koM';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
+
+			function checkVideoTime1() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID1]) {
+					var player1 = embeds[EMBED_CODE_ID1].player || {};
+					if (player1.getCurrentVideoTime) {
+						var currentTime1 = player1.getCurrentVideoTime();
+						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+							showHiddenItem1();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime1, 1000);
+			}
+			checkVideoTime1();
+
+			function showHiddenItem1() {
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+						 $('#manframs').addClass('expand');
+			}
+		</script>
 <script>
   $('#button-18449-101').click(function(){
 localStorage.setItem('tzoto2' , "49.00" );
@@ -876,8 +900,3 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
         }
     }
 </script>
-
-
-</body>
-
-</html>
