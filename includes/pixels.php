@@ -22,8 +22,6 @@
         else {
             $data=activeCampaignAdd($Email);
         }
-        echo 'active campaign';
-        print_r($data);
         ?>
 
         <!-- END DOMAIN SPECIFIC PIXELS -->
