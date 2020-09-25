@@ -794,22 +794,62 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 				</div>
 			</div>
 		</footer>
-	<script>
-	setTimeout(function(){
-	  document.getElementById("offer-div").style.display = "block"; 
-	 }, 30000);
-		
-	   setTimeout(function(){
-	  document.getElementById("offer-div2").style.display = "block"; 
-	 }, 30000); 
-		setTimeout(function(){
-	  document.getElementById("headeer").style.display = "block"; 
-	 }, 30000); 
-		 setTimeout(function(){
-	  document.getElementById("mny").style.display = "block"; 
-	 }, 30000); 
-	 
-	 
-	  </script>
+	
+
+ <script>
+			var TIME_TO_SHOW_THINGS = 40; // in seconds
+			var HIDDEN_CONTENT_ID = 'offer-div';
+			var EMBED_CODE_ID = 'vidalytics_embed_i4lsncWF3vsLktbo';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
+
+			function checkVideoTime() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID]) {
+					var player = embeds[EMBED_CODE_ID].player || {};
+					if (player.getCurrentVideoTime) {
+						var currentTime = player.getCurrentVideoTime();
+						if (currentTime >= TIME_TO_SHOW_THINGS) {
+							showHiddenItem();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime, 1000);
+			}
+			checkVideoTime();
+
+			function showHiddenItem() {
+					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+			}
+		</script>
+
+
+ <script>
+			var TIME_TO_SHOW_THINGS1 = 40; // in seconds
+          var HIDDEN_CONTENT_ID1 = 'offer-div2';
+			var EMBED_CODE_ID1 = 'vidalytics_embed_xW_85OGaqgJ4VepK';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
+
+			function checkVideoTime1() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID1]) {
+					var player1 = embeds[EMBED_CODE_ID1].player || {};
+					if (player1.getCurrentVideoTime) {
+						var currentTime1 = player1.getCurrentVideoTime();
+						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+							showHiddenItem1();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime1, 1000);
+			}
+			checkVideoTime1();
+
+			function showHiddenItem1() {
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+			}
+		</script>
 		
 		
