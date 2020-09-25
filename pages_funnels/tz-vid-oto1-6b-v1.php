@@ -445,7 +445,7 @@ display:block;
 </style>
 
 <?php /*require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') */?>
-<?php echo $bb = $_SESSION['Total'];?>
+
     <div class="header-oto">
         <div class="container">
             <div class="row">
@@ -606,7 +606,7 @@ display:block;
     localStorage.removeItem('otodown');
 var x = document.cookie; 
 	 
-  var amount = sessionStorage.getItem("tzprice")
+  var amount = <?php $_SESSION['Total'];?>;
   //alert(x);
 //var amount = Cookies.get('my_order_value3');
 //var amount1 = parseFloat(amount)
