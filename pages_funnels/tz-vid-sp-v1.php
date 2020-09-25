@@ -799,6 +799,8 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
  <script>
 			var TIME_TO_SHOW_THINGS = 40; // in seconds
 			var HIDDEN_CONTENT_ID = 'offer-div';
+			var HIDDEN_CONTENT_ID2 = 'headeer';
+			var HIDDEN_CONTENT_ID3 = 'mny';
 			var EMBED_CODE_ID = 'vidalytics_embed_i4lsncWF3vsLktbo';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
@@ -820,7 +822,8 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
+							 document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
 			}
 		</script>
 
@@ -828,6 +831,8 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
  <script>
 			var TIME_TO_SHOW_THINGS1 = 40; // in seconds
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
+		  	var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
 			var EMBED_CODE_ID1 = 'vidalytics_embed_xW_85OGaqgJ4VepK';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
@@ -849,7 +854,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+							 document.getElementById(HIDDEN_CONTENT_ID4).style.display = 'block';
+							  document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
 			}
 		</script>
-		
-		
