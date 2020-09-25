@@ -12,15 +12,20 @@
 
         <!-- END DOMAIN SPECIFIC PIXELS -->
   <?php  
-    $OrderId = $_SESSION['OrderId'];
+
+
+
+    <?php } ?>
+    
+    <?php    $OrderId = $_SESSION['OrderId'];
 $response = orderGet($OrderId, $_SESSION['ContactId']);
 $response = json_decode($response, true);
 $Email = $response['Order'][$OrderId]['Email'];
 activeCampaignAdd($Email);
 
-
+if($FunnelId=='547'){ 
 activeCampaignAdd($Email, '50');
+}
+    ?>
 
-
-    <?php } ?>
 </div>
