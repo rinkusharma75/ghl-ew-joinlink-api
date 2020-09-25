@@ -311,7 +311,8 @@ span.undervideo {
 .mob{display:none;}
 .vedio-section{
 	display:block;
-	width:100%;
+	width:85%;
+	margin:0 auto;
 }
 .mobs {
     display: none;
