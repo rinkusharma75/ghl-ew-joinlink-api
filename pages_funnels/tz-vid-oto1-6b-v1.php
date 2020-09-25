@@ -157,7 +157,7 @@ footer {
 }
 
 .you-save img {
-    width: 100%;
+    width: 92%;
 }
 
 .my-carts a {
