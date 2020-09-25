@@ -127,11 +127,11 @@ footer {
     padding: 0 0 4% 0;
 }
 .bottle-for img {
-    width: 80%;
+    width: 96%;
 }
 .specail-off {
     width: 100%;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    background:#E6118E;
     margin: 0 auto;
     padding: 3px 0px;
 }
@@ -157,7 +157,7 @@ footer {
 }
 
 .you-save img {
-    width: 75%;
+    width: 92%;
 }
 
 .my-carts a {
@@ -529,10 +529,10 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                     <div class="bottle-for">
-                        <img src="https://www.liferenu.co/hosted/images/72/d3dbe308f34476b63b80e36b684bd4/OTO1-CTA-b.svg">
+                        <img src="/images/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-                        <img src="/images/6-Bottles.png">
+                        <img src="/images/6-Bottles2.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
