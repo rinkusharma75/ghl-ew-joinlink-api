@@ -157,7 +157,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     <iframe src="<?= $url ?>" style="width:0;height:0;border:0;border:none;position:absolute;"></iframe>
 
     <?php
-   /* require_once(ROOT.'/themes/'.THEME.'/footer.php');*/
+  require_once(ROOT.'/themes/'.THEME.'/footer.php');
 
 }//close rotate_funnel check
 else {
