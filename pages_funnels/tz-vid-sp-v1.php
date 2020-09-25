@@ -327,7 +327,7 @@ $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/1-Bottle.png';
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
 	$productnames6=array('THYROZINE 6 Bottles');
 $sku6=array('THYROZINE');
@@ -336,7 +336,7 @@ $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(117);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
 
 $productnames1=array('THYROZINE 1 Bottles');
 $sku1=array('THYROZINE');
