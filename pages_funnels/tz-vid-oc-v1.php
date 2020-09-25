@@ -264,7 +264,7 @@
 			$Password = $response['Order'][$OrderId]['Password'];
 			$Now = date('U');
 
-			echo '<h1 class="text-center">Thank you for your order!</h1>';
+			
 			echo '<p>Congratulations on taking charge of your health! Below you&apos;ll find details of your order, product shipments and access to subscriptions and memberships. You&apos;ll also find links to all bonus reports and digital products. To download your bonus reports or digital products, click on the &ldquo;DOWNLOAD&rdquo; link(s) to access each item.</p>';
 
 			echo '<p><strong>Please Note:</strong> All physical products will be shipped to the address you provided and should arrive in 5 to 7 business days if you are in the US (international orders may take up to 3 weeks).</p>';
