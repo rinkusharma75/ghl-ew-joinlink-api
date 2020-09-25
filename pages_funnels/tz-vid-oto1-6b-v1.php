@@ -606,7 +606,7 @@ display:block;
     localStorage.removeItem('otodown');
 var x = document.cookie; 
 	 
-  var amount = <?php $_SESSION['Total'];?>;
+  var amount = <?php echo $_SESSION['Total'];?>;
   //alert(x);
 //var amount = Cookies.get('my_order_value3');
 //var amount1 = parseFloat(amount)
