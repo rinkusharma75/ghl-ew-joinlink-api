@@ -1,21 +1,21 @@
 <!-- footer -->
-<footer class="hideit">
+<!--footer class="hideit">
     <div class="container text-center">
 
-        <!-- use css to turn pages off .terms { display:none} -->
+      use css to turn pages off .terms { display:none} 
         <div class="footerNav">
             <a class="home" href="/">Home</a>
             <a class="terms" onclick="openModal('footer/terms.php')">Terms &amp; Conditions</a>
             <a class="policy" onclick="openModal('footer/privacy.php')">Privacy Policy</a>
             <a class="shipping" onclick="openModal('footer/about.php')">About Us</a>
-            <!-- <a class="shipping" onclick="openModal('footer/shipping.php')">Shipping</a> -->
-            <!-- <a class="contact" onclick="openModal('footer/contact.php')">Contact Us</a> -->
+           <a class="shipping" onclick="openModal('footer/shipping.php')">Shipping</a> 
+          <a class="contact" onclick="openModal('footer/contact.php')">Contact Us</a>
         </div>
 
         <div class="copyright text-center">All Content &copy; <?php echo date('Y'); ?> <?php echo COMPANY ?> - All Rights Reserved</div>
         <div class="copyright text-center"><address><?php echo COMPANY ?> &bull; <?php echo ADDRESS ?></address></div>
 
-        <!-- by default medical disclamer is turned off .medicalDisclamer { display:block}	 -->
+        by default medical disclamer is turned off .medicalDisclamer { display:block}	 
         <div class="medicalDisclamer">
             <p>These statements have not been evaluated by the Food and Drug Administration.
                 These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
@@ -23,7 +23,7 @@
         </div>
 
     </div>
-</footer>
+</footer-->
 
 
 
