@@ -529,7 +529,7 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                     <div class="bottle-for">
-                        <img src="https://www.liferenu.co/hosted/images/72/d3dbe308f34476b63b80e36b684bd4/OTO1-CTA-b.svg">
+                        <img src="/images/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
                         <img src="/images/6-Bottles2.png">
