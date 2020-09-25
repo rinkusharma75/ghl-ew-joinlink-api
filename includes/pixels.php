@@ -18,9 +18,9 @@ $response = json_decode($response, true);
 $Email = $response['Order'][$OrderId]['Email'];
 activeCampaignAdd($Email);
 
-if($FunnelId=='547'){
+
 activeCampaignAdd($Email, '50');
-}
+
 
     <?php } ?>
 </div>
