@@ -413,7 +413,7 @@ width:100%;
                 <div class="vedio-watch">
                   	<div class="deskt">
         <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions under of the Video</p>
+            <p>Click Play To Watch Video Then Follow <br>the Instructions Below of the Video</p>
         </div>
         <div class="up-on">
             <p>(Instructions Will Pop Up below of the Video When Complete)</p>
