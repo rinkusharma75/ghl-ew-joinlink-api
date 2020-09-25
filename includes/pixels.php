@@ -10,22 +10,23 @@
 
         <!-- BEGIN DOMAIN SPECIFIC PIXELS -->
 
-        <!-- END DOMAIN SPECIFIC PIXELS -->
-  <?php  
+        <?php
+        $OrderId = $_SESSION['OrderId'];
+        $response = orderGet($OrderId, $_SESSION['ContactId']);
+        $response = json_decode($response, true);
+        $Email = $response['Order'][$OrderId]['Email'];
 
+        if($FunnelId == 547) {
+            activeCampaignAdd($Email, 50);
+        }
+        else {
+            activeCampaignAdd($Email);
+        }
+        ?>
+
+        <!-- END DOMAIN SPECIFIC PIXELS -->
 
 
     <?php } ?>
-    
-    <?php    $OrderId = $_SESSION['OrderId'];
-$response = orderGet($OrderId, $_SESSION['ContactId']);
-$response = json_decode($response, true);
-$Email = $response['Order'][$OrderId]['Email'];
-activeCampaignAdd($Email);
-
-if($FunnelId=='547'){ 
-activeCampaignAdd($Email, '50');
-}
-    ?>
 
 </div>

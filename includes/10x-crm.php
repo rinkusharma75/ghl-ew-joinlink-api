@@ -776,7 +776,7 @@ function maropostAddRemoveTag($Email, $Tag, $Type='add'){
 ###	  ACTIVE CAMPAIGN   ###
 ###########################
 
-function activeCampaignAdd($email, $listId='50', $firstName='', $lastName='') {
+function activeCampaignAdd($email, $listId='', $firstName='', $lastName='') {
     //Endpoint url
     $url = ACTIVECAMPAIGNURL . '/admin/api.php';
     //Data being sent
