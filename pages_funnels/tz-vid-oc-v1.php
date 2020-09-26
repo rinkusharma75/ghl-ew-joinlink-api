@@ -1,4 +1,8 @@
-		<style>
+<?php if(isset($_SESSION['cart'])) {
+echo $numberBottles = $_SESSION['cart'][0]['qty'];
+}
+?>
+<style>
 	 .funnel .salescopy {
 			padding: 15px 5%;
 		}
