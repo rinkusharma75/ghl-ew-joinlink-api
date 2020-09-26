@@ -210,10 +210,6 @@
 
 	</style>
 
-<?php if(isset($_SESSION['cart'])) {
-echo $numberBottles = $_SESSION['cart'][0]['qty'];
-}
-?>
 	<?php
 	$orderFunnel = $_SESSION['FunnelId'];
 	$orderFunnelFlow = $_SESSION['funnelFlow'];
