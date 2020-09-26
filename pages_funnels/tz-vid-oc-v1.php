@@ -1,7 +1,3 @@
-<?php if(isset($_SESSION['cart'])) {
-echo $numberBottles = $_SESSION['cart'][0]['qty'];
-}
-?>
 <style>
 	 .funnel .salescopy {
 			padding: 15px 5%;
@@ -214,9 +210,10 @@ echo $numberBottles = $_SESSION['cart'][0]['qty'];
 
 	</style>
 
-	</head>
-
-	<body>
+<?php if(isset($_SESSION['cart'])) {
+echo $numberBottles = $_SESSION['cart'][0]['qty'];
+}
+?>
 	<?php
 	$orderFunnel = $_SESSION['FunnelId'];
 	$orderFunnelFlow = $_SESSION['funnelFlow'];
@@ -413,6 +410,4 @@ var getvalue = localStorage.getItem("tzoto2")
 		// dynamically change the page title.
 		jQuery(document).prop('title', 'Thank You');
 	</script>
-	</body>
-
-	</html>
+	
