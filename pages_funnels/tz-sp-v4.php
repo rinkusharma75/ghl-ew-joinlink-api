@@ -458,11 +458,12 @@ span.toxins {
 }
 
 .found-indide h6 {
-    font-size: 18px;
+    font-size: 17px;
     color: #292929;
     line-height: 28px;
     margin-bottom: 21px;
     text-transform: uppercase;
+    font-weight: 800 !important;
 }
 
 .makes-me {
