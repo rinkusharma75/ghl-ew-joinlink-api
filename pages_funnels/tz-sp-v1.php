@@ -660,7 +660,7 @@ span.loss-white {
 
 .rebooting-text p {
     font-size: 20px;
-    color: #292929;
+    color: #fff;
     text-align: left;
     line-height: 28px;
     margin-bottom: 20px;
@@ -1902,7 +1902,7 @@ span.cutd img {
 }
 
 .householed-ineer p {
-    font-size: 16px;
+    font-size: 20px;
     margin-bottom: 20px;
     color: #fff;
 }
