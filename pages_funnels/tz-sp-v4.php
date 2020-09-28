@@ -305,6 +305,94 @@ header {
 }
 
 /* ==================================================
+  Hero Styling
+================================================== */
+.hero {
+    display: table;
+    position: relative;
+    background-image: url(/images/leads1bg.png);
+    background-size: cover;
+    padding: 30px 0 30px;
+    color: #fff;
+    width: 100%;
+
+}
+
+section.hero .col-sm-8 {
+    width: 69%;
+}
+
+section.hero .col-sm-4 {
+    width: 31%;
+}
+
+hero:after {
+    content: '';
+    z-index: 0;
+    position: absolute;
+    background: rgba(0, 0, 0, 0.65);
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.amanda-right {
+    margin-top: 85px;
+}
+
+span.bgblack {
+    background-color: #292929;
+    color: #fff;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.amanda-right img {
+    width: 100%;
+}
+
+.tsl-heading h4 {
+    color: #292929;
+    text-align: left;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 40px;
+}
+
+.tsl-heading h5 {
+    color: #292929;
+    text-align: left;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 40px;
+}
+.first-came span.bgtext {
+    background-color: #d94885;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+span.bgtext {
+    background-color: #d94885;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.tsl-text p {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+/* ==================================================
   lead4
 ================================================== */
 .lead4 {
@@ -370,15 +458,6 @@ span.toxins {
 
 .makes-me {
     margin-bottom: 35px;
-}
-
-
-.tsl-text p {
-    font-size: 20px;
-    color: #292929;
-    text-align: left;
-    line-height: 28px;
-    margin-bottom: 20px;
 }
 
 /* ==================================================
