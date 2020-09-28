@@ -33,10 +33,10 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 556){
 		$funnelFlow = array('tz-oto1-6b-v2','glucozine-oto2-v2','tz-oc-v2');
 	}
-	if($FunnelId == 556){
+	if($FunnelId == 557){
 		$funnelFlow = array('tz-oto1-6b-v3','glucozine-oto2-v3','tz-oc-v3');
 	}
-	if($FunnelId == 556){
+	if($FunnelId == 558){
 		$funnelFlow = array('tz-oto1-6b-v4','glucozine-oto2-v4','tz-oc-v4');
 	}
 	
