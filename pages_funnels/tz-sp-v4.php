@@ -5471,26 +5471,26 @@ span.whitebg {
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('THYROZINE');
-$sku3=array('THYROZINE-3');
-$price3=array(117);
-$qty3=array(1);
+	$productnames3=array('THYROZINE 3 Bottles ');
+$sku3=array('THYROZINE');
+$price3=array(39.99);
+$qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 = 'https://funnels.liferenu.com/images/3-Bottles.png';
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
-	$productnames6=array('THYROZINE');
-$sku6=array('THYROZINE-6');
-$price6=array(174);
-$qty6=array(1);
+	$productnames6=array('THYROZINE 6 Bottles');
+$sku6=array('THYROZINE');
+$price6=array(29.99);
+$qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(117);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
 
-$productnames1=array('THYROZINE');
-$sku1=array('THYROZINE-1');
+$productnames1=array('THYROZINE 1 Bottles');
+$sku1=array('THYROZINE');
 $price1=array(49);
 $qty1=array(1);
 $shipping1=array(0);
@@ -5501,6 +5501,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
 	?>
+
 
     <header>
         <div class="container">
