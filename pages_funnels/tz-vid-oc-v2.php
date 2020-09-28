@@ -1,4 +1,4 @@
-		<style>
+<style>
 	 .funnel .salescopy {
 			padding: 15px 5%;
 		}
@@ -162,6 +162,7 @@
 		border-right: none;
 		padding-bottom: 15px;
 		padding: 15px;
+		background:#fff;
 	}
 
 	.thank-heading h1 {
@@ -209,9 +210,6 @@
 
 	</style>
 
-	</head>
-
-	<body>
 	<?php
 	$orderFunnel = $_SESSION['FunnelId'];
 	$orderFunnelFlow = $_SESSION['funnelFlow'];
@@ -263,7 +261,7 @@
 			$Password = $response['Order'][$OrderId]['Password'];
 			$Now = date('U');
 
-			echo '<h1 class="text-center">Thank you for your order!</h1>';
+			
 			echo '<p>Congratulations on taking charge of your health! Below you&apos;ll find details of your order, product shipments and access to subscriptions and memberships. You&apos;ll also find links to all bonus reports and digital products. To download your bonus reports or digital products, click on the &ldquo;DOWNLOAD&rdquo; link(s) to access each item.</p>';
 
 			echo '<p><strong>Please Note:</strong> All physical products will be shipped to the address you provided and should arrive in 5 to 7 business days if you are in the US (international orders may take up to 3 weeks).</p>';
@@ -387,10 +385,25 @@
 			</div>
 		</div>
 	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
+		
+<script>
+
+var getvalue = localStorage.getItem("tzoto2")
+
+
+  console.log(getvalue);
+
+</script>
+
+<script>
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'TZOTO2',
+ 'price': getvalue
+ });
+  </script>
 	<script>
 		// dynamically change the page title.
 		jQuery(document).prop('title', 'Thank You');
 	</script>
-	</body>
-
-	</html>
+	
