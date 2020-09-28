@@ -5481,7 +5481,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                         </div>
                         <div class="col-sm-5">
                             <div class="leadrights">
-                                <img src="img/lead_img.png">
+                                <img src="/images/lead_img.png">
                             </div>
                         </div>
                     </div>
