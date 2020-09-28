@@ -424,60 +424,55 @@ span.bgtext {
     text-transform: uppercase;
 }   
 /* ==================================================
-  section2 Styling
+  lead2
 ================================================== */
-.hero1 {
-    display: table;
+.heros {
     position: relative;
-    background-image: url(/images/secondbanner.png);
+    background-image: url(/images/leadbanner.png);
     background-size: cover;
-    padding: 30px 0 20px;
-    color: #fff;
+    padding: 20px 0 30px;
     width: 100%;
- 
+
+}
+.leadpinkus {
+    background-color: #d94885;
+    color: #fff;
+    padding: 50px 30px;
+}
+span.manydo {
+    text-transform: uppercase;
+}
+.leadtwo-head h3 {
+    font-size: 24px;
+    line-height: 35px;
+    margin: 0;
 }
 
-.tsl-heading1 h3 {
+hero:after {
+    content: '';
+    z-index: 0;
+    position: absolute;
+    background: rgba(0, 0, 0, 0.65);
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.leadrights {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: 187px;
+}
+.tsl-text p {
+    font-size: 20px;
+    color: #292929;
     text-align: left;
-    font-size: 30px;
-    font-weight: 800;
-    line-height: 40px;
-}
-
-.section2 .tsl-heading1 h3 {
-    line-height: 50px;
-    margin-top: 0;
-}
-sapn.crass img {
-    width: 4%;
-}
-
-sapn.crass {
-    margin-right: 5px;
-}
-
-.tsl-text1 p {
-    color: #fff;
-    font-size: 16px;
+    line-height: 28px;
     margin-bottom: 20px;
-    line-height: 25px;
 }
 
-.fitnss p {
-    color: #fff;
-    font-size: 16px;
-    margin-bottom: 20px;
-    line-height: 25px;
-}
-.fitnes-list ul li {
-    margin-bottom: 18px;
-    font-size: 16px;
-    list-style: none;
-}
-
-.first-came .tsl-heading1 {
-    margin-bottom: 27px;
-}
 
 /* ==================================================
   section3 Styling
@@ -5445,39 +5440,37 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 
     <!-- Hero -->
 
-    <section class="hero">
+    <section class="heros">
         <div class="container">
             <div class="row">
-                <div class="col-sm-8">
-                    <div class="amanda-left">
-                        <div class="tsl-heading">
-                            <h5>When Amanda went through the <span class="bgtext"> CHANGE OF LIFE </span> she wasn’t surprised</h5>
+                <div class="leadtwo-section">
+
+                    <div class="leads-inner">
+                        <div class="col-sm-7">
+                            <div class="leadlefts">
+                                <div class="tsl-text">
+                                    <p> You probably never gave it much thought. And you probably don't think about the chemicals in these substances… Or consider that they have a drug-like effect on health. </p>
+
+                                    <p><span class="manydo">But many do.</span></p>
+
+                                    <p>They can make metabolisms slow down, zap your body of energy, accelerate the aging process, and mess with your mind.</p>
+
+                                    <p>They’re called "endocrine disruptors," and they're around us all the time.
+                                        These chemicals change how our bodies work by shifting the way hormones operate…</p>
+
+                                    <p>And of all the hormones in your body, thyroid hormones are probably MOST affected.</p>
+
+                                    <p><b>So let me ask you…</b></p>
+
+
+                                </div>
+                            </div>
                         </div>
-                        <div class="tsl-text tsl-hero">
-                            <p>After all, her mom had gone through early menopause in her late 30’s and Amanda was 42…</p>
-
-                            <p>She expected the <b>mood swings, the trouble sleeping and the brain fog…</b><br> And that’s exactly what she got. But that wasn’t all… You see, Amanda also <b>quickly gained 27 pounds…</b>And she DIDN’T see that coming.</p>
-
-                            <p>Sure, she thought she might see a little weight gain…5, 10 maybe 12 pounds...</p>
-
-
-
-                            <p><span class="bgblack">But 27 pounds in 6 months?</span> That was way too much.</p>
-
-
-
-                            <p>And when Amanda went to her doctor…Her hormones were fine...it wasn’t menopause<br> after all.You see, what millions of women all across the country including Amanda don’t know…</p>
-
-                            <p><span class="bgtext">Is that their body is constantly under attack.</span></p>
-
-
-
+                        <div class="col-sm-5">
+                            <div class="leadrights">
+                                <img src="img/lead_img.png">
+                            </div>
                         </div>
-                    </div>
-                </div>
-                <div class="col-sm-4">
-                    <div class="amanda-right">
-                        <img src="/images/Amandas_pic.png">
                     </div>
                 </div>
             </div>
