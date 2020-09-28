@@ -15,7 +15,7 @@
         $response = orderGet($OrderId, $_SESSION['ContactId']);
         $response = json_decode($response, true);
         $Email = $response['Order'][$OrderId]['Email'];
-
+$_SESSION['contactEmail'] = $Email;
         if($FunnelId == 547) {
             $data=activeCampaignAdd($Email, 50);
         }
