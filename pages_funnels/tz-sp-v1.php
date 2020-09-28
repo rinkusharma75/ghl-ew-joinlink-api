@@ -8039,7 +8039,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$89</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$49</h3>
+                                            <h3>Sale Price:$49.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$49.00 PER BOTTLE</h3>
@@ -8097,7 +8097,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$174</h3>
+                                            <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.99 PER BOTTLE</h3>
@@ -8217,7 +8217,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$174</h3>
+                                            <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.99 PER BOTTLE</h3>
@@ -8330,7 +8330,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$89</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$49</h3>
+                                            <h3>Sale Price:$49.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$49.00 PER BOTTLE</h3>
@@ -8448,7 +8448,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$89</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$49</h3>
+                                            <h3>Sale Price:$49.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$49.00 PER BOTTLE</h3>
@@ -8738,7 +8738,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$89</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$49</h3>
+                                            <h3>Sale Price:$49.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$49.00 PER BOTTLE</h3>
@@ -8829,7 +8829,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$89</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$49</h3>
+                                            <h3>Sale Price:$49.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$49.00 PER BOTTLE</h3>
@@ -9119,7 +9119,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$89</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$49</h3>
+                                            <h3>Sale Price:$49.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$49.00 PER BOTTLE</h3>
@@ -9375,7 +9375,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$89</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$49</h3>
+                                            <h3>Sale Price:$49.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$49.00 PER BOTTLE</h3>
@@ -9665,7 +9665,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$89</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$49</h3>
+                                            <h3>Sale Price:$49.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$49.00 PER BOTTLE</h3>
