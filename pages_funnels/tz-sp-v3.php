@@ -305,92 +305,49 @@ header {
 }
 
 /* ==================================================
-  Hero Styling
+  lead3
 ================================================== */
-.hero {
-    display: table;
+
+.lead3 {
     position: relative;
-    background-image: url(/images/leads1bg.png);
+    background-image: url(/images/lead3_bg.png);
     background-size: cover;
-    padding: 30px 0 30px;
-    color: #fff;
+    padding: 50px 0 50px;
     width: 100%;
 
 }
-
-section.hero .col-sm-8 {
-    width: 69%;
-}
-
-section.hero .col-sm-4 {
-    width: 31%;
-}
-
-hero:after {
-    content: '';
-    z-index: 0;
+.leadthr-left {
     position: absolute;
-    background: rgba(0, 0, 0, 0.65);
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
+    top: 40px;
+    left: -120px;
 }
-
-.amanda-right {
-    margin-top: 85px;
+.leadthr-rights {
+    padding-left: 35px;
 }
-
-span.bgblack {
-    background-color: #292929;
-    color: #fff;
-    padding: 10px;
-    border-radius: 4px;
-}
-
-.amanda-right img {
-    width: 100%;
-}
-
-.tsl-heading h4 {
-    color: #292929;
-    text-align: left;
-    font-size: 30px;
-    font-weight: 800;
-    line-height: 40px;
-}
-
-.tsl-heading h5 {
-    color: #292929;
-    text-align: left;
-    font-size: 26px;
-    font-weight: 600;
-    line-height: 40px;
-}
-.first-came span.bgtext {
+span.pikbg {
     background-color: #d94885;
     color: #fff;
-    padding: 4px 10px;
+    padding: 10px 10px;
     border-radius: 4px;
-    font-size: 28px;
+    font-size: 20px;
     font-weight: 600;
     text-transform: uppercase;
 }
-span.bgtext {
-    background-color: #d94885;
-    color: #fff;
-    padding: 4px 10px;
-    border-radius: 4px;
-    font-size: 28px;
-    font-weight: 600;
+.leadthree-section {
+    background-color: #fff;
+    width: 85%;
+    margin: 0 auto;
+    position: relative;
+    padding: 20px;
 }
-
-.tsl-text p {
-    font-size: 20px;
+.makes-me h4 {
     color: #292929;
     text-align: left;
-    line-height: 28px;
-    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 35px;
+    margin-top: 0;
+    margin-bottom: 15px;
 }
 
 /* ==================================================
@@ -5444,40 +5401,42 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
     </header>
 
     <!-- Hero -->
-
-    <section class="hero">
+    <section class="lead3">
         <div class="container">
             <div class="row">
-                <div class="col-sm-8">
-                    <div class="amanda-left">
-                        <div class="tsl-heading">
-                            <h5>When Amanda went through the <span class="bgtext"> CHANGE OF LIFE </span> she wasn’t surprised</h5>
+                <div class="leadthree-section clearfix">
+
+                    <div class="leadthr-inner clearfix">
+                        <div class="col-sm-3">
+                            <div class="leadthr-left">
+                                <img src="/images/box.png">
+                            </div>
                         </div>
-                        <div class="tsl-text tsl-hero">
-                            <p>After all, her mom had gone through early menopause in her late 30’s and Amanda was 42…</p>
+                        <div class="col-sm-9">
+                            <div class="leadthr-rights">
+                                <div class="makes-me">
+                                    <h4>Just thinking about it makes me cringe.</h4>
 
-                            <p>She expected the <b>mood swings, the trouble sleeping and the brain fog…</b><br> And that’s exactly what she got. But that wasn’t all… You see, Amanda also <b>quickly gained 27 pounds…</b>And she DIDN’T see that coming.</p>
+                                </div>
+                                <div class="tsl-text">
+                                    <p>Back when I was just a kid, the walls and windowsills were covered in lead paint, cars ran on lead based gasoline, the ceiling tiles were lined with asbestos. The lawns were drenched in pesticides and weed killers…</p>
 
-                            <p>Sure, she thought she might see a little weight gain…5, 10 maybe 12 pounds...</p>
+                                    <p>And in many places, it was perfectly acceptable to smoke.</p>
 
+                                    <p>Nowadays we wouldn’t think of exposing ourselves to toxins like these...
+                                        Yet everyday...we do.</p>
 
+                                    <p>In fact, we’re all exposed to hundreds of toxins each and every day.</p>
 
-                            <p><span class="bgblack">But 27 pounds in 6 months?</span> That was way too much.</p>
+                                    <p>Toxins that damage our health, destroy our immune system, Disrupt our hormones and destroy our metabolisms.</p>
 
+                                    <p>And there’s one gland in the body that seems to be more affected than others.</p>
 
+                                    <p><span class="pikbg">I’m talking about your thyroid gland.</span></p>
 
-                            <p>And when Amanda went to her doctor…Her hormones were fine...it wasn’t menopause<br> after all.You see, what millions of women all across the country including Amanda don’t know…</p>
-
-                            <p><span class="bgtext">Is that their body is constantly under attack.</span></p>
-
-
-
+                                </div>
+                            </div>
                         </div>
-                    </div>
-                </div>
-                <div class="col-sm-4">
-                    <div class="amanda-right">
-                        <img src="/images/Amandas_pic.png">
                     </div>
                 </div>
             </div>
@@ -5485,6 +5444,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 
     </section>
     <!-- /Hero -->
+
 
 
     <div class="section1">
