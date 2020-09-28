@@ -1,0 +1,396 @@
+		<style>
+	 .funnel .salescopy {
+			padding: 15px 5%;
+		}
+		#order-wrapper {
+			font-size: 100%;
+		}
+		h2 {
+			margin: 30px auto;
+		}
+		.product-info {
+			border-bottom: 2px solid #bbb;
+			padding: 30px 6px;
+		}
+		.product-info:nth-child(even) {
+			background: #eee;
+		}
+		.product-info:last-of-type {
+			border: none;
+		}
+		.product-info img {
+			width: 100%;
+			max-width: 300px;
+		}
+		.ty-dl-link {
+			margin-bottom: 4px;
+			display: inline-block;
+		}
+		.how-to-dl {
+			font-size: 90%;
+			cursor: pointer;
+		}
+		.dl-info {
+			position: relative;
+			top: 5px;
+			margin: 0 2px 12px 0;
+			font-size: 22px;
+			opacity: 0.9;
+		}
+		.ty-order-summary {
+			border-collapse:collapse;
+			font-size: 90%;
+			width: 100%;
+			background: #eee;
+		}
+		.ty-summary-thead {
+			background: #000;
+			color: #fff;
+			text-align: left;
+		}
+		ty-summary-tbody {
+			color: #555;
+		}
+		.ty-summary-tr {
+			border-bottom: 1px solid #edecdc;
+		}   
+	  .header-oto {
+		background-color: rgb(0, 0, 0);
+		padding-top: 30px;
+		padding-bottom: 25px;
+	}
+	.needhelps p {
+		color: #fff;
+		font-size: 20px;
+		line-height: 26px;
+		font-family: 'Montserrat', sans-serif;
+		margin-bottom: 0;
+	}
+	.needcom p {
+		color: #fff;
+		font-size: 20px;
+		line-height: 26px;
+		font-family: 'Montserrat', sans-serif;
+	}
+
+	span.nedhelp {
+		color: #ec3e75;
+		font-weight: 600;
+	}
+
+	.rightsidetext {
+		text-align: right;
+	}
+
+	.fotter {
+		padding-top: 45px;
+		padding-bottom: 40px;
+		outline: none;
+		background-color: rgb(27, 30, 36);
+	}
+
+	.liferenu-logo {
+		text-align: center;
+		margin-bottom: 20px;
+	}
+
+	.copyright p {
+		text-align: center;
+		color: rgba(255, 255, 255, 0.42);
+		font-size: 16px;
+		font-family: 'Ubuntu', sans-serif;
+	}
+
+	.termslist ul li {
+		list-style: none;
+		display: inline-block;
+	}
+
+	.termslist {
+		text-align: center;
+		color: rgb(255, 255, 255);
+		margin-top: 13px;
+	}
+
+	.termslist ul li a {
+		color: rgb(255, 255, 255);
+		font-family: 'Ubuntu', sans-serif;
+		font-size: 13px;
+	}
+
+	.termslist ul li a:hover {
+		text-decoration: underline;
+	}
+
+
+	/****/
+	.parallax {
+		background-attachment: fixed;
+		background-repeat: repeat-y;
+		background-position: center center;
+	}
+	.bg-image-2 {
+		background: url(https://images.clickfunnels.com/32/60f3450c4b4240b7365e823099ea8d/32.png) no-repeat center fixed;
+		-webkit-background-size: 100% auto;
+		-moz-background-size: 100% auto;
+		-o-background-size: 100% auto;
+		background-size: 100% auto;
+		-webkit-background-size: cover;
+		-moz-background-size: cover;
+		-o-background-size: cover;
+		background-size: cover;
+	}
+	.sections {
+		position: relative;
+		padding: 70px 0 267px 0;
+		display: block;
+	}
+
+	.thanku-section {
+		outline: none;
+		margin-bottom: 0px;
+		width: 85%;
+		max-width: 100%;
+		margin-left: auto;
+		margin-right: auto;
+		border-color: #E6118E;
+		border-width: 5px;
+		border-style: solid;
+		box-shadow: 0 1px 5px rgba(0,0,0,0.2);
+		border-bottom: none;
+		border-left: none;
+		border-right: none;
+		padding-bottom: 15px;
+		padding: 15px;
+	}
+
+	.thank-heading h1 {
+		text-align: center;
+		font-size: 72px;
+		color: rgb(27, 30, 36);
+		font-family: 'Montserrat', sans-serif;
+		font-weight: 700;
+	}
+
+	.thank-text p {
+		color: #2f2f2f;
+		font-size: 16px;
+		text-align: center;
+		font-family: 'Montserrat', sans-serif;
+	}
+
+	.product-name p {
+		font-family: 'Montserrat', sans-serif;
+		font-size: 20px;
+		line-height: 29px;
+		color: #2f2f2f;
+		font-weight: 700;
+	}
+
+	.price-name p {
+		font-family: 'Montserrat', sans-serif;
+		font-size: 20px;
+		line-height: 29px;
+		color: #2f2f2f;
+		font-weight: 700;
+	}
+
+	.price-name {
+		text-align: right;
+	}
+
+	.product-list {
+		border-bottom: 1px solid #DDD;
+		padding-bottom: 5px;
+		margin-bottom: 5px;
+		padding: 5px;
+		margin-top: 40px;
+	}
+
+	</style>
+
+	</head>
+
+	<body>
+	<?php
+	$orderFunnel = $_SESSION['FunnelId'];
+	$orderFunnelFlow = $_SESSION['funnelFlow'];
+	$OrderId = $_SESSION['OrderId'];
+	$response = orderGet($_SESSION['OrderId'], $_SESSION['ContactId']);
+	$response = json_decode($response, true);
+
+	?>
+
+	<?php /*include(ROOT . '/includes/page_template_parts/upsell-progress.php'); */?>
+
+		<div class="header-oto">
+			<div class="container">
+				<div class="row">
+	<div class="col-sm-6">
+		<div class="logo-header">
+			<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
+		</div>
+	</div>
+			<div class="col-sm-6">
+		<div class="rightsidetext">
+			<div class="needhelps"> <p><span class="nedhelp"><i class="fa_prepended fa fa-support" style="color: rgb(236, 62, 117);" contenteditable="false"></i>  Need Help?</span> Call or Email Now</p> </div>
+			<div class="needcom"> <p>help@LIFERENU.com.  (813) 413-7577</p> </div>
+		</div>
+	</div>   
+				</div>
+			</div>
+		</div>
+
+
+		<section class="section-padding parallax bg-image-2 sections">
+			<div class="container">
+				<div class="row">
+					<div class="thanku-section">
+			  <div class="thank-heading">
+				  <h1>Thank You!</h1>
+			  </div>
+				 
+				   
+				   <div class="product-list clearfix">
+				   <div id="order-wrapper">
+		<?php
+		if($response['success']){
+
+			$OrderDate = $response['Order'][$OrderId]['DateCreated'];
+			$OrderItems = $response['Order'][$OrderId]['OrderItems'];
+			$ContactId = $response['Order'][$OrderId]['ContactId'];
+			$Email = $response['Order'][$OrderId]['Email'];
+			$Password = $response['Order'][$OrderId]['Password'];
+			$Now = date('U');
+
+			echo '<h1 class="text-center">Thank you for your order!</h1>';
+			echo '<p>Congratulations on taking charge of your health! Below you&apos;ll find details of your order, product shipments and access to subscriptions and memberships. You&apos;ll also find links to all bonus reports and digital products. To download your bonus reports or digital products, click on the &ldquo;DOWNLOAD&rdquo; link(s) to access each item.</p>';
+
+			echo '<p><strong>Please Note:</strong> All physical products will be shipped to the address you provided and should arrive in 5 to 7 business days if you are in the US (international orders may take up to 3 weeks).</p>';
+
+			echo '<p>A receipt has been sent to the email you provided at purchase.</p>';
+
+			echo '<h2 class="text-center">Your Products:</h2>';
+
+			# make download links for all the products.
+			foreach($OrderItems as $item){
+
+				$productTitle = html_entity_decode($item['ItemTitle']);
+				$productImage = $item['ProductImage'];
+				$productText = $item['thankyou_text'] != '' ? html_entity_decode($item['thankyou_text']) : html_entity_decode($item['ProductDesc']);
+				$productPdf = $item['PdfName'];
+				$productSku = $item['Sku'];
+
+				# we are pulling out shipping and tax and nhc(shown above)
+				if($item['ProductId'] != 0){
+					echo '<div class="row product-info">';
+
+					echo '<div class="col-md-4">';
+					echo '<img src="' . $productImage . '" class="responsive" />';
+					echo '</div>';
+
+					echo '<div class="col-md-8">';
+					echo '<h3>' . $productTitle . '</h3>';
+					echo '<p>' . $productText . '</p>';
+					/*if ($productPdf != '') {
+						echo '<p><strong>Your Downloads:</strong></p>';
+						$Names = explode(',', $productPdf);
+						foreach($Names as $Name){
+							$File = base64_encode($Name);
+							$thisName = str_replace('_.pdf', '', $Name);
+							$thisName = str_replace('.pdf', '', $thisName);
+							$thisName = str_replace('_', ' ', $thisName);
+							$Pass = base64_encode($ContactId.$Now);
+							$downloadSku = base64_encode($productSku);
+							echo '<a class="ty-dl-link" target="_blank" href="https://' . CDN . '/secure_downloads/?file='.$File.'&pass='.$Pass.'&sku='.$downloadSku.'" >DOWNLOAD ('.$thisName.')</a><br/>';
+						}
+						echo '<a class="how-to-dl" onclick="openModal(\'footer/how_to_dl.php\')"><i class="material-icons dl-info">info</i>How do I download?</a><br />';
+					}*/
+
+					echo '</div>';
+					echo '</div>';
+				}
+
+			}
+
+			echo '<h2 class="text-center">Order Summary:</h2>';
+			echo "<table class='table ty-order-summary' border='0'>";
+			echo "<thead class='ty-summary-thead'>";
+			echo '<tr>';
+			echo '<td> Description</td>';
+			echo '<td>Price / Unit</td>';
+			echo '<td>Amount</td>';
+			echo '</tr>';
+
+			echo '</thead>';
+
+			echo '<tbody class="ty-summary-tbody">';
+			foreach($OrderItems as $item){
+				$itemAmount = $item['Amount'];
+				$itemQty = $item['Qty'];
+				echo "<tr class='ty-summary-tr'>";
+				echo '<td>'.$item['ItemTitle'].'</td>';
+				echo '<td>$'.number_format(($itemAmount.' x '. $itemQty),2).'</td>';
+				echo '<td>$'.number_format(($itemAmount * $itemQty),2).'</td>';
+				echo '</tr>';
+
+				$Total = $Total + $itemAmount * $itemQty;
+			}
+			echo '<tr>';
+			echo '<td colspan="2"><strong>Order Total</strong></td>';
+			echo '<td><strong>$'.number_format($Total, 2).'</strong></td>';
+			echo '</tr>';
+
+			echo '</tbody>';
+			echo '</table>';
+
+			echo '<p>As always, if you have any questions about your order, please contact us at  ' . SUPPORT_EMAIL . ', or call us at ' . PHONE . ' ' . SUPPORT_HOURS . '.';
+
+
+		} else {
+			echo'<h1 class="featured">We weren&apos;t able to find your order details</h1>';
+			echo'<p><strong>If you just placed your order</strong> please try refreshing this page; it&apos;s possible we were still building your order when the page loaded.</p>';
+			echo'<p><strong>If your order was placed more than 2 hours ago</strong> your confirmation page has expired for your security. You should have received an email containing your order details (if you don&apos;t see it make sure to check your junk/spam folder).</p> ';
+			echo'<p>If you need any further assistance please call our customer support team at ' . PHONE . ' or you can email us using the email address you used to place your order at ' . SUPPORT_EMAIL . '</p>';
+
+		}
+
+		?>
+		<p>All the best,</p>
+		<p>The <?=COMPANY?> Team</p>
+
+	</div><!--close #order-wrapper-->
+
+				   </div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+	   
+
+
+
+		<div class="fotter clearfix">
+			<div class="liferenu-logo">
+				<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
+			</div>
+			<div class="copyright">
+				<p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+			</div>
+			<div class="termslist">
+				<ul>
+				   <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+								<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+				</ul>
+			</div>
+		</div>
+	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
+	<script>
+		// dynamically change the page title.
+		jQuery(document).prop('title', 'Thank You');
+	</script>
+	</body>
+
+	</html>
