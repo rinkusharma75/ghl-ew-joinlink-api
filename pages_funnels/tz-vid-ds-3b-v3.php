@@ -531,9 +531,9 @@ display:block;
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
-                    <!--div class="bottle-for">
-                        <img src="h/images/OTO1-CTA-b.svg">
-                    </div-->
+                  <div class="bottle-for">
+                        <img src="/images/OTO1-CTA-b.svg">
+                    </div>
                     <div class="you-save">
                         <img src="/images/3-Bottles2.png">
                     </div>
