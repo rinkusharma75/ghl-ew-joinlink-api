@@ -349,7 +349,13 @@ span.pikbg {
     margin-top: 0;
     margin-bottom: 15px;
 }
-
+.tsl-text p {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
 /* ==================================================
   section1 Styling
 ================================================== */
