@@ -305,85 +305,73 @@ header {
 }
 
 /* ==================================================
-  Hero Styling
+  lead4
 ================================================== */
-.hero {
-    display: table;
+.lead4 {
     position: relative;
-    background-image: url(/images/leads1bg.png);
+    background-image: url(/images/lead4_bg.png);
     background-size: cover;
-    padding: 30px 0 30px;
-    color: #fff;
+    padding: 0px 0 100px;
     width: 100%;
 
 }
-
-section.hero .col-sm-8 {
-    width: 69%;
+.leadfourr-left img {
+    width: 100%;
+    position: relative;
 }
-
-section.hero .col-sm-4 {
-    width: 31%;
+.leadfour-rights {
+    margin-top: 40px;
 }
-
-hero:after {
-    content: '';
-    z-index: 0;
+.textsections {
     position: absolute;
-    background: rgba(0, 0, 0, 0.65);
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
+    top: 78%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 82%;
+    background-color: #e179abc2;
+    padding: 20px;
 }
 
-.amanda-right {
-    margin-top: 85px;
-}
-
-span.bgblack {
-    background-color: #292929;
-    color: #fff;
-    padding: 10px;
-    border-radius: 4px;
-}
-
-.amanda-right img {
-    width: 100%;
-}
-
-.tsl-heading h4 {
-    color: #292929;
-    text-align: left;
-    font-size: 30px;
-    font-weight: 800;
-    line-height: 40px;
-}
-
-.tsl-heading h5 {
-    color: #292929;
-    text-align: left;
-    font-size: 26px;
-    font-weight: 600;
-    line-height: 40px;
-}
-.first-came span.bgtext {
+span.toxins {
     background-color: #d94885;
     color: #fff;
     padding: 4px 10px;
     border-radius: 4px;
     font-size: 28px;
-    font-weight: 600;
+}
+
+.textbuildf p {
+    font-size: 18px;
+    color: #ffffffd9;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+.moodgain p {
+    background-color: #ffffff;
+    color: #d94885;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 23px;
+    margin-top: 0;
+    line-height: 38px;
+    font-weight: 700;
+}
+
+.found-indide h6 {
+    font-size: 18px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 21px;
     text-transform: uppercase;
 }
-span.bgtext {
-    background-color: #d94885;
-    color: #fff;
-    padding: 4px 10px;
-    border-radius: 4px;
-    font-size: 28px;
-    font-weight: 600;
+
+.makes-me {
+    margin-bottom: 35px;
 }
+
 
 .tsl-text p {
     font-size: 20px;
@@ -5444,40 +5432,59 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
     </header>
 
     <!-- Hero -->
-
-    <section class="hero">
+    <section class="lead4">
         <div class="container">
             <div class="row">
-                <div class="col-sm-8">
-                    <div class="amanda-left">
-                        <div class="tsl-heading">
-                            <h5>When Amanda went through the <span class="bgtext"> CHANGE OF LIFE </span> she wasn’t surprised</h5>
+                <div class="leadfour-section clearfix">
+
+                    <div class="leadfour-inner clearfix">
+                        <div class="col-sm-4">
+                            <div class="leadfourr-left">
+                                <img src="/images/lead4_image.png">
+                                <div class="textsections">
+                                    <div class="textbuildf">
+                                        <p>Over time, high concentrations of these chemicals build up in our systems and can lead to a wide variety of problems including things like…</p>
+                                    </div>
+                                    <div class="moodgain">
+
+                                        <p>Weight gain…</p>
+                                        <p> Mood swings…</p>
+                                        <p>Joint aches and pains…</p>
+                                        <p>And trouble sleeping.</p>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-                        <div class="tsl-text tsl-hero">
-                            <p>After all, her mom had gone through early menopause in her late 30’s and Amanda was 42…</p>
-
-                            <p>She expected the <b>mood swings, the trouble sleeping and the brain fog…</b><br> And that’s exactly what she got. But that wasn’t all… You see, Amanda also <b>quickly gained 27 pounds…</b>And she DIDN’T see that coming.</p>
-
-                            <p>Sure, she thought she might see a little weight gain…5, 10 maybe 12 pounds...</p>
+                        <div class="col-sm-8">
+                            <div class="leadfour-rights">
+                                <div class="makes-me">
+                                    <h4>Let’s face it, we’re exposed to an alarming amount of <span class="toxins">toxins on a daily basis.</span>
 
 
+                                    </h4>
 
-                            <p><span class="bgblack">But 27 pounds in 6 months?</span> That was way too much.</p>
+                                </div>
+                                <div class="tsl-text">
+                                    <p>From the air we breathe to the water we drink...</p>
+
+                                    <p>Our bodies are constantly absorbing an outrageous amount of chemicals.</p>
+
+                                    <p>And while many of us try to live as pure a life as possible, sneaky sources of dangerous metals, toxins and chemicals are everywhere…</p>
 
 
+                                    <p>They do this by disrupting our hormones as well as the glands that produce them and while every gland is at risk from these toxins...</p>
 
-                            <p>And when Amanda went to her doctor…Her hormones were fine...it wasn’t menopause<br> after all.You see, what millions of women all across the country including Amanda don’t know…</p>
+                                    <p>Your thyroid gland and your thyroid hormones are probably MOST affected.</p>
 
-                            <p><span class="bgtext">Is that their body is constantly under attack.</span></p>
+                                    <p>Try as you may, there’s just no getting around the obscene amounts of toxins your thyroid gland is exposed to daily and to make matters worse…</p>
 
 
-
+                                </div>
+                                <div class="found-indide">
+                                    <h6>These chemicals can be found in many items inside our own homes…</h6>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-                </div>
-                <div class="col-sm-4">
-                    <div class="amanda-right">
-                        <img src="/images/Amandas_pic.png">
                     </div>
                 </div>
             </div>
