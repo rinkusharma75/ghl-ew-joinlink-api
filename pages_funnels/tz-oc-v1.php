@@ -391,6 +391,3 @@
 		// dynamically change the page title.
 		jQuery(document).prop('title', 'Thank You');
 	</script>
-	</body>
-
-	</html>
