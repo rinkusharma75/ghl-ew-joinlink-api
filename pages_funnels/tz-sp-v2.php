@@ -5439,6 +5439,19 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
     </header>
 
     <!-- Hero -->
+        <!-- Hero -->
+    <section class="leadpinkus">
+        <div class="container">
+            <div class="row">
+                <div class="leadtop-part">
+                    <div class="leadtwo-head">
+                        <h3>Did you know that through the course of a single day, your hands,<br> mouth, and body come in contact with countless pieces of paper, plastic,<br> fabric, and furniture?
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <section class="heros">
         <div class="container">
