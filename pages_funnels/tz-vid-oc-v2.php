@@ -244,9 +244,9 @@
 			<div class="container">
 				<div class="row">
 					<div class="thanku-section">
-			  <div class="thank-heading">
+			  <!--div class="thank-heading">
 				  <h1>Thank You!</h1>
-			  </div>
+			  </div-->
 				 
 				   
 				   <div class="product-list clearfix">
