@@ -1,409 +1,869 @@
-<style>
-	 .funnel .salescopy {
-			padding: 15px 5%;
-		}
-		#order-wrapper {
-			font-size: 100%;
-		}
-		h2 {
-			margin: 30px auto;
-		}
-		.product-info {
-			border-bottom: 2px solid #bbb;
-			padding: 30px 6px;
-		}
-		.product-info:nth-child(even) {
-			background: #eee;
-		}
-		.product-info:last-of-type {
-			border: none;
-		}
-		.product-info img {
-			width: 100%;
-			max-width: 300px;
-		}
-		.ty-dl-link {
-			margin-bottom: 4px;
-			display: inline-block;
-		}
-		.how-to-dl {
-			font-size: 90%;
-			cursor: pointer;
-		}
-		.dl-info {
-			position: relative;
-			top: 5px;
-			margin: 0 2px 12px 0;
-			font-size: 22px;
-			opacity: 0.9;
-		}
-		.ty-order-summary {
-			border-collapse:collapse;
-			font-size: 90%;
-			width: 100%;
-			background: #eee;
-		}
-		.ty-summary-thead {
-			background: #000;
-			color: #fff;
-			text-align: left;
-		}
-		ty-summary-tbody {
-			color: #555;
-		}
-		.ty-summary-tr {
-			border-bottom: 1px solid #edecdc;
-		}   
+<?php
+/*Clear Cart*/
+unset($_SESSION['cart']);
+unset($_SESSION['cartcount']);
+
+$headingText = 'Month Supply';
+$Sku = 'THYROZINE';
+$ProdName = 'THYROZINE 6 Bottle';
+$ProdType = 'bottle';
+$QtyBest = 4;
+$QtyGood = 2;
+$QtyReg = 6;
+$ProdImgBest = CDN . '/images/10x-btl4.png';
+$ProdImgGood = CDN . '/images/10x-btl2.png';
+$ProdImgReg = CDN . '/images/6-Bottles.png';
+$PriceASBest = '44.96';
+$PriceASGood = '53.96';
+$PriceASReg = '24.50';
+$PriceBest = '49.95';
+$PriceGood = '59.95';
+$PriceReg = '24.50';
+$SaveASBest = 36;
+$SaveASGood = 23;
+$SaveASReg = 10;
+$SaveBest = 29;
+$SaveGood = 14;
+$SaveReg = 0;
+$SubBest = 30;
+$SubGood = 29;
+$SubReg = 28;
+$Shipping = 1;
+$ShippingAS = 0;
+?>
+
+	<style>
 	  .header-oto {
-		background-color: rgb(0, 0, 0);
-		padding-top: 30px;
-		padding-bottom: 25px;
-	}
-	.needhelps p {
-		color: #fff;
-		font-size: 20px;
-		line-height: 26px;
-		font-family: 'Montserrat', sans-serif;
-		margin-bottom: 0;
-	}
-	.needcom p {
-		color: #fff;
-		font-size: 20px;
-		line-height: 26px;
-		font-family: 'Montserrat', sans-serif;
-	}
+    background-color: rgb(0, 0, 0);
+    padding-top: 30px;
+    padding-bottom: 25px;
+}
+.stop-text p b {
+    color: rgb(237, 56, 51);
+}
+.oto-icons {
+    text-align: center;
+    margin-bottom: 40px;
+} 
+.oto-icons {
+    width: 100%;
+}
+.stop-text{
+    width: 100%;
+}
+.back-button {
+    width: 100%;
+}
+p {
+    font-family: 'Lato', sans-serif;
+}
+ .stop-text p {
+   font-family: 'Oswald', sans-serif;
+    font-size: 50px;
+    color: #fff;
+    text-align: center;
+     margin-bottom: 0;
+}   
+.stop-text p i {
+    color: rgb(237, 56, 51);
+}
+.back-button p {
+    font-size: 30px;
+    color: #fff;
+    text-align: center;
+}
 
-	span.nedhelp {
-		color: #ec3e75;
-		font-weight: 600;
-	}
+.section-oto {
+    padding-top: 40px;
+    padding-bottom: 80px;
+    outline: none;
+    background-color: rgb(244, 244, 244);
+}
 
-	.rightsidetext {
-		text-align: right;
-	}
+.vedio-watch {
+    padding: 34px;
+    margin: 0px;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+}
 
-	.fotter {
-		padding-top: 45px;
-		padding-bottom: 40px;
-		outline: none;
-		background-color: rgb(27, 30, 36);
-	}
+.click-play p {
+    font-size: 32px;
+    color: #484848;
+    text-align: center;
+    font-family:  'Lato', sans-serif;
+    font-weight: 600;
+}
 
-	.liferenu-logo {
-		text-align: center;
-		margin-bottom: 20px;
-	}
+footer {
+    background-color: #000000;
+    padding: 35px 18px 30px;
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+    width: 100%;
+}
+.copyright {
+    font-size: 92%;
+    width: 100%;
+}
+.terms-list {
+    text-align: center;
+    width: 100%;
+}
+.up-on p {
+    font-size: 17px;
+    color: #484848;
+    text-align: center;
+    font-family:  'Lato', sans-serif;
+    font-style: italic;
+    font-weight: 300;
+}
+.specail-time {
+    border: 10px solid #E6118E;
+    background-color: #fff;
+    padding: 0 0 4% 0;
+}
+.bottle-for img {
+    width: 96%;
+}
+.specail-off {
+    width: 100%;
+    background:#E6118E;
+    margin: 0 auto;
+    padding: 3px 0px;
+}
 
-	.copyright p {
-		text-align: center;
-		color: rgba(255, 255, 255, 0.42);
-		font-size: 16px;
-		font-family: 'Ubuntu', sans-serif;
-	}
+.specail-off p {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    margin-bottom: 0;
+}
 
-	.termslist ul li {
-		list-style: none;
-		display: inline-block;
-	}
+.bottle-for {
+    text-align: center;
+    margin-top: 30px;
+}
 
-	.termslist {
-		text-align: center;
-		color: rgb(255, 255, 255);
-		margin-top: 13px;
-	}
+.you-save {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
 
-	.termslist ul li a {
-		color: rgb(255, 255, 255);
-		font-family: 'Ubuntu', sans-serif;
-		font-size: 13px;
-	}
+.you-save img {
+    width: 92%;
+}
 
-	.termslist ul li a:hover {
-		text-decoration: underline;
-	}
+.my-carts a {
+    font-weight: 600;
+    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    font-size: 24px;
+    text-align: center;
+    display: block;
+    color: rgb(255, 255, 255);
+    border: 1px solid rgba(0,0,0,0.2);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
+    padding: 10px 0px;
+    font-family:  'Lato', sans-serif;
+    text-decoration: none;
+    border-radius: 6px;
+}
 
 
-	/****/
-	.parallax {
-		background-attachment: fixed;
-		background-repeat: repeat-y;
-		background-position: center center;
-	}
-	.bg-image-2 {
-		background: url(https://images.clickfunnels.com/32/60f3450c4b4240b7365e823099ea8d/32.png) no-repeat center fixed;
-		-webkit-background-size: 100% auto;
-		-moz-background-size: 100% auto;
-		-o-background-size: 100% auto;
-		background-size: 100% auto;
-		-webkit-background-size: cover;
-		-moz-background-size: cover;
-		-o-background-size: cover;
-		background-size: cover;
-	}
-	.sections {
-		position: relative;
-		padding: 70px 0 267px 0;
-		display: block;
-	}
+.my-carts {
+    width: 70%;
+    margin: 0 auto;
+}
 
-	.thanku-section {
-		outline: none;
-		margin-bottom: 0px;
-		width: 85%;
-		max-width: 100%;
-		margin-left: auto;
-		margin-right: auto;
-		border-color: #E6118E;
-		border-width: 5px;
-		border-style: solid;
-		box-shadow: 0 1px 5px rgba(0,0,0,0.2);
-		border-bottom: none;
-		border-left: none;
-		border-right: none;
-		padding-bottom: 15px;
-		padding: 15px;
-		background:#fff;
-	}
+.my-carts a:hover {
+    box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
+    transform: translateY(-10px);
+}
 
-	.thank-heading h1 {
-		text-align: center;
-		font-size: 72px;
-		color: rgb(27, 30, 36);
-		font-family: 'Montserrat', sans-serif;
-		font-weight: 700;
-	}
+.three-get p {
+    color: #E6118E;
+    font-size: 32px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.three-get1 p {
+    text-align: center;
+    font-size: 24px;
+    color: rgba(47, 47, 47, 0.88);
+    font-family:  'Lato', sans-serif !important;
+    font-weight: 600;
+}
+.timelines {
+    border-color: rgb(191, 191, 191);
+    border-top-width: 1px;
+    border-top-style: solid;
+    width: 90%;
+    margin: 0 auto;
+}
 
-	.thank-text p {
-		color: #2f2f2f;
-		font-size: 16px;
-		text-align: center;
-		font-family: 'Montserrat', sans-serif;
-	}
+.retail-price p {
+    text-align: center;
+    font-size: 18px;
+    font-style: italic;
+    font-family: 'Lato', sans-serif;
+    margin-top: 5px;
+}
 
-	.product-name p {
-		font-family: 'Montserrat', sans-serif;
-		font-size: 20px;
-		line-height: 29px;
-		color: #2f2f2f;
-		font-weight: 700;
-	}
+.regulard p {
+    text-align: center;
+    font-size: 36px;
+    font-family: 'Oswald', sans-serif;
+    color: #6d6d6d;
+    text-decoration: line-through;
+    margin-bottom: 0;
+}
 
-	.price-name p {
-		font-family: 'Montserrat', sans-serif;
-		font-size: 20px;
-		line-height: 29px;
-		color: #2f2f2f;
-		font-weight: 700;
-	}
+.today-only p {
+    text-align: center;
+    font-size: 46px;
+    font-family: 'Oswald', sans-serif;
+    color: rgb(228, 59, 44);
+    font-weight: 700;
+}
 
-	.price-name {
-		text-align: right;
-	}
+.will-naver p {
+    font-family:  'Lato', sans-serif;
+    text-align: center;
+    font-style: italic;
+    font-size: 22px;
+    font-weight: 400;
+}
 
-	.product-list {
-		border-bottom: 1px solid #DDD;
-		padding-bottom: 5px;
-		margin-bottom: 5px;
-		padding: 5px;
-		margin-top: 40px;
-	}
+.leav-whens p {
+    font-family:  'Lato', sans-serif;
+    text-align: center;
+    font-style: italic;
+    font-size: 16px;
+    font-weight: 400;
+}
 
-	</style>
+.ask-moneys p {
+    font-family:  'Lato', sans-serif;
+    text-align: center;
+    font-style: italic;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
 
-	<?php
-	$orderFunnel = $_SESSION['FunnelId'];
-	$orderFunnelFlow = $_SESSION['funnelFlow'];
-	$OrderId = $_SESSION['OrderId'];
-	$response = orderGet($_SESSION['OrderId'], $_SESSION['ContactId']);
-	$response = json_decode($response, true);
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: #ffff;
+}
+.terms-list {
+    text-align: center;
+    width: 100%;
+}
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
+.choice-so p {
+    font-family:  'Lato', sans-serif;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.man-video img {
+    width: 100%;
+}
+.donts-need a {
+    color: rgb(54,108,204);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 18px;
+}
+.viedo-offer {
+    margin-top: 50px;
+}
+.donts-need {
+    text-align: center;
+    margin-top: 15px;
+}
+.col-sm-6.downsell {
+    float: right;
+}
+.expand {
+    width: 50%;
+    transition: all 0.5s ease;
+}
+div#manframs {
+    margin-bottom: 30px;
+}
+.my-carts img {
+    width: 39%;
+    margin-top: 15px;
+}
+.donts-need img {
+    width: 28%;
+    margin-top: 15px;
+}
+.my-carts img {
+    width: 39%;
+    margin-top: 15px;
+}
+.my-carts {
+    text-align: center;
+}
+.donts-need {
+    text-align: center;
+}
+#rght{display:none;}
 
-	?>
+.man-video{display:block;}
+.mob{display:none;}
+.deskt{
+display:block;
+}
+.mobss{
+display:none;
+}
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+.deskt{
+display:none;
+}
+.mobss{
+display:block;
+}
+  .expand {
+    width: 100%;
+}  
+.man-video{display:none;}
+.mob{display:block;}
+.header-oto {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.stop-text p {
+    font-size: 26px;
+    }
+  .back-button p {
+    font-size: 15px;
+    margin-top: 10px;
+}  
+.click-play p {
+    font-size: 19px;
+    padding-left: 15px;
+    padding-right: 15px;
+}    
+.click-play p br{
+   display: none;
+}     
+ .up-on p {
+    font-weight: 400;
+    padding-left: 15px;
+    padding-right: 15px;
+}   
+.viedo-offer {
+    margin-top: 30px;
+}
+ .man-video {
+    margin-bottom: 40px;
+}   
+.specail-off {
+    width: 100%;
+}    
+ .specail-off p {
+    font-size: 25px;
+}   
 
-	<?php /*include(ROOT . '/includes/page_template_parts/upsell-progress.php'); */?>
 
-		<div class="header-oto">
+.you-save img {
+    width: 100%;
+}    
+.my-carts {
+    width: 90%;
+}    
+.my-carts a {
+    font-size: 16px;
+}    
+ .three-get1 p {
+    font-size: 21px;
+    font-weight: 700;
+    margin-top: 10px;
+}   
+.three-get p {
+    font-size: 35px;
+    font-weight: 700;
+}    
+ .retail-price p {
+    font-size: 16px;
+}   
+.regulard p {
+    font-size: 16px;
+}    
+.today-only p {
+    font-size: 39px;
+}    
+ .will-naver p {
+    font-size: 14px;
+}   
+.will-naver p br{
+   display: none;
+}
+.ask-moneys p {
+    font-size: 15px;
+}    
+    .vedio-watch {
+    padding: 0;
+}
+    
+}
+</style>
+<?php if(!isset($_GET['nofade'])) { ?>
+    <style>
+        .salescopy .hideit		{ display:none}
+    </style>
+<?php } ?>
+
+<style>
+    .widget-product-image-reg {
+        width: 88px;
+    }
+    .widget-product-image-good {
+        width: 177px;
+    }
+</style>
+
+<?php /*require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') */?>
+
+    <div class="header-oto">
+        <div class="container">
+            <div class="row">
+                    <div class="oto-icons">
+                        <img src="https://www.liferenu.co/hosted/images/83/235ec981c04aacb61ba1ceb821cd77/step2.png">
+                    </div>
+             
+                    <div class="stop-text">
+                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>STOP!</b> YOUR ORDER IS NOT COMPLETE !</p>
+                    </div>
+                    <div class="back-button">
+                        <p>**Do Not Hit the Back Button Or Exit This Page or<br>You Could Be Double Charged**</p>
+                    </div>
+              
+            </div>
+        </div>
+    </div>
+
+<div class="section-oto clearfix">
+<div class="container">
+    <div class="row">
+            <div class="vedio-watch">
+       			<div class="deskt">
+        <div class="click-play">
+            <p>Click Play To Watch Video Then Follow <br>the Instructions On The Right Side of the Video</p>
+        </div>
+        <div class="up-on">
+            <p>(Instructions Will Pop Up On the Right Side of the Video When Complete)</p>
+        </div>
+		</div>
+		<div class="mobss">
+        <div class="click-play">
+            <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
+        </div>
+        <div class="up-on">
+            <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
+        </div>
+		</div>
+        
+        <div class="viedo-offer clearfix">
+            <div class="col-sm-12" id="manframs">
+                <div class="man-video clearfix">
+  <div id="vidalytics_embed_yNCdqJ5uUG87p7Rc" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<script type="text/javascript">
+(function (v, i, d, a, l, y, t, c, s) {
+    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+    if (!vsl){vsl=function(u,cb){
+        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+        i.getElementsByTagName("head")[0].appendChild(s);
+    };}
+    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+})(window, document, 'Vidalytics', 'vidalytics_embed_yNCdqJ5uUG87p7Rc', 'https://quick.vidalytics.com/embeds/t4218U2g/yNCdqJ5uUG87p7Rc/');
+</script>
+
+
+                </div>
+				
+				
+				<div class="mob">
+
+<div id="vidalytics_embed_C9vsao7GYTILBUxQ" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'vidalytics_embed_C9vsao7GYTILBUxQ', 'https://quick.vidalytics.com/embeds/t4218U2g/C9vsao7GYTILBUxQ/player.settings.json');
+</script>
+
+
+
+
+</div>				
+            </div>
+          
+            
+            <div class="col-sm-6 downsell" id="rght">
+                    <div class="specail-time clearfix">
+                    <div class="specail-off">
+                        <p>SPECIAL ONE TIME OFFER</p>
+                    </div>
+                    <div class="bottle-for">
+                        <img src="/images/OTO1-CTA-b.svg">
+                    </div>
+                    <div class="you-save">
+                        <img src="/images/6-Bottles2.png">
+                    </div>
+                    <div class="my-carts">
+										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+											<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>
+                    <div class="three-get">
+                        <p>GET 3 BOTTLES FREE</p>
+                    </div>
+                    <div class="three-get1">
+                        <p>Buy 3, Get 3 Free Special One Time Offer</p>
+                    </div>
+                    <div class="timelines"></div>
+                    <div class="retail-price">
+                        <p>(72% Off the Retail Price of $89 Each!)</p>
+                    </div>
+                    <div class="regulard">
+                        <p>Regularly: $534.00</p>
+                    </div>
+                    <div class="today-only">
+                        <p>TODAY ONLY: $147</p>
+                    </div>
+                    <div class="will-naver">
+                        <p>You Will Never See This Offer Anywhere Other<br> Than This Page, Right Now!</p>
+                    </div>
+                    <div class="leav-whens">
+                        <p>When You Leave This Page, <br>This Deal is Expired! </p>
+                    </div>
+                    <div class="ask-moneys">
+                        <p>This Offer Is Covered by Our 60 Day No Questions Asked Money Back Guarantee. If It’s Not For You For Any Reason, Simply <br>Email or Call Us for a Full Refund</p>
+                    </div>
+                    <div class="choice-so">
+                        <p>So the choice is yours...</p>
+                    </div>
+                    <div class="my-carts">
+                       
+										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+											
+                    </div>
+                    <div class="donts-need">
+                        <a href="https://funnels.liferenu.com/news/555/tz-vid-ds-3b-v4">No I don't Need this!</a>
+						<br/>
+						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</div>
+</div>
+<footer>
 			<div class="container">
 				<div class="row">
-	<div class="col-sm-6">
-		<div class="logo-header">
-			<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
-		</div>
-	</div>
-			<div class="col-sm-6">
-		<div class="rightsidetext">
-			<div class="needhelps"> <p><span class="nedhelp"><i class="fa_prepended fa fa-support" style="color: rgb(236, 62, 117);" contenteditable="false"></i>  Need Help?</span> Call or Email Now</p> </div>
-			<div class="needcom"> <p>help@LIFERENU.com.  (813) 413-7577</p> </div>
-		</div>
-	</div>   
-				</div>
-			</div>
-		</div>
-
-
-		<section class="section-padding parallax bg-image-2 sections">
-			<div class="container">
-				<div class="row">
-					<div class="thanku-section">
-			  <!--div class="thank-heading">
-				  <h1>Thank You!</h1>
-			  </div-->
-				 
-				   
-				   <div class="product-list clearfix">
-				   <div id="order-wrapper">
-		<?php
-		if($response['success']){
-
-			$OrderDate = $response['Order'][$OrderId]['DateCreated'];
-			$OrderItems = $response['Order'][$OrderId]['OrderItems'];
-			$ContactId = $response['Order'][$OrderId]['ContactId'];
-			$Email = $response['Order'][$OrderId]['Email'];
-			$Password = $response['Order'][$OrderId]['Password'];
-			$Now = date('U');
-
-			
-			echo '<p>Congratulations on taking charge of your health! Below you&apos;ll find details of your order, product shipments and access to subscriptions and memberships. You&apos;ll also find links to all bonus reports and digital products. To download your bonus reports or digital products, click on the &ldquo;DOWNLOAD&rdquo; link(s) to access each item.</p>';
-
-			echo '<p><strong>Please Note:</strong> All physical products will be shipped to the address you provided and should arrive in 5 to 7 business days if you are in the US (international orders may take up to 3 weeks).</p>';
-
-			echo '<p>A receipt has been sent to the email you provided at purchase.</p>';
-
-			echo '<h2 class="text-center">Your Products:</h2>';
-
-			# make download links for all the products.
-			foreach($OrderItems as $item){
-
-				$productTitle = html_entity_decode($item['ItemTitle']);
-				$productImage = $item['ProductImage'];
-				$productText = $item['thankyou_text'] != '' ? html_entity_decode($item['thankyou_text']) : html_entity_decode($item['ProductDesc']);
-				$productPdf = $item['PdfName'];
-				$productSku = $item['Sku'];
-
-				# we are pulling out shipping and tax and nhc(shown above)
-				if($item['ProductId'] != 0){
-					echo '<div class="row product-info">';
-
-					echo '<div class="col-md-4">';
-					echo '<img src="' . $productImage . '" class="responsive" />';
-					echo '</div>';
-
-					echo '<div class="col-md-8">';
-					echo '<h3>' . $productTitle . '</h3>';
-					echo '<p>' . $productText . '</p>';
-					/*if ($productPdf != '') {
-						echo '<p><strong>Your Downloads:</strong></p>';
-						$Names = explode(',', $productPdf);
-						foreach($Names as $Name){
-							$File = base64_encode($Name);
-							$thisName = str_replace('_.pdf', '', $Name);
-							$thisName = str_replace('.pdf', '', $thisName);
-							$thisName = str_replace('_', ' ', $thisName);
-							$Pass = base64_encode($ContactId.$Now);
-							$downloadSku = base64_encode($productSku);
-							echo '<a class="ty-dl-link" target="_blank" href="https://' . CDN . '/secure_downloads/?file='.$File.'&pass='.$Pass.'&sku='.$downloadSku.'" >DOWNLOAD ('.$thisName.')</a><br/>';
-						}
-						echo '<a class="how-to-dl" onclick="openModal(\'footer/how_to_dl.php\')"><i class="material-icons dl-info">info</i>How do I download?</a><br />';
-					}*/
-
-					echo '</div>';
-					echo '</div>';
-				}
-
-			}
-
-			echo '<h2 class="text-center">Order Summary:</h2>';
-			echo "<table class='table ty-order-summary' border='0'>";
-			echo "<thead class='ty-summary-thead'>";
-			echo '<tr>';
-			echo '<td> Description</td>';
-			echo '<td>Price / Unit</td>';
-			echo '<td>Amount</td>';
-			echo '</tr>';
-
-			echo '</thead>';
-
-			echo '<tbody class="ty-summary-tbody">';
-			foreach($OrderItems as $item){
-				$itemAmount = $item['Amount'];
-				$itemQty = $item['Qty'];
-				echo "<tr class='ty-summary-tr'>";
-				echo '<td>'.$item['ItemTitle'].'</td>';
-				echo '<td>$'.number_format(($itemAmount.' x '. $itemQty),2).'</td>';
-				echo '<td>$'.number_format(($itemAmount * $itemQty),2).'</td>';
-				echo '</tr>';
-
-				$Total = $Total + $itemAmount * $itemQty;
-			}
-			echo '<tr>';
-			echo '<td colspan="2"><strong>Order Total</strong></td>';
-			echo '<td><strong>$'.number_format($Total, 2).'</strong></td>';
-			echo '</tr>';
-
-			echo '</tbody>';
-			echo '</table>';
-
-			echo '<p>As always, if you have any questions about your order, please contact us at  ' . SUPPORT_EMAIL . ', or call us at ' . PHONE . ' ' . SUPPORT_HOURS . '.';
-
-
-		} else {
-			echo'<h1 class="featured">We weren&apos;t able to find your order details</h1>';
-			echo'<p><strong>If you just placed your order</strong> please try refreshing this page; it&apos;s possible we were still building your order when the page loaded.</p>';
-			echo'<p><strong>If your order was placed more than 2 hours ago</strong> your confirmation page has expired for your security. You should have received an email containing your order details (if you don&apos;t see it make sure to check your junk/spam folder).</p> ';
-			echo'<p>If you need any further assistance please call our customer support team at ' . PHONE . ' or you can email us using the email address you used to place your order at ' . SUPPORT_EMAIL . '</p>';
-
-		}
-
-		?>
-		<p>All the best,</p>
-		<p>The <?=COMPANY?> Team</p>
-
-	</div><!--close #order-wrapper-->
-
-				   </div>
+					<div class="footer-logo">
+						<img src="https://funnels.liferenu.com/images/footerlogo.png">
+					</div>
+					<div class="copyright">
+						<p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+					</div>
+					<div class="terms-list">
+						<ul>
+							<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+						</ul>
 					</div>
 				</div>
 			</div>
-		</section>
+		</footer>
 
-
-	   
-
-
-
-		<div class="fotter clearfix">
-			<div class="liferenu-logo">
-				<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
-			</div>
-			<div class="copyright">
-				<p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
-			</div>
-			<div class="termslist">
-				<ul>
-				   <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
-								<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
-				</ul>
-			</div>
-		</div>
-	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
-		
 <script>
+    localStorage.removeItem('otodown');
+var x = document.cookie; 
+	 
+  var amount = <?php echo $_SESSION['Total'];?>;
+  //alert(x);
+//var amount = Cookies.get('my_order_value3');
+//var amount1 = parseFloat(amount)
+//amount = amount.replace("$","");
+//alert(amount);
+   //var g = getCookie("my_order_value2"); 
+   //var amount = d.substring(4, 7);
 
-var getvalue = localStorage.getItem("tzoto2")
+  //$('input[name=custom_type]').val(amount1);
+  console.log(amount);
+ //console.log(sto);
+</script>
 
-
-  console.log(getvalue);
+<script>
 
 </script>
 
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'TZOTO2',
- 'price': getvalue
- });
+ 'event': 'TZORDERFORM',
+ 'firstorder': amount
+ });  
+ </script>
+
+<script>
+  $('#tmp_button-66320').click(function(){
+localStorage.setItem('tzoto1' , "147.00" );
+});
   </script>
-	<script>
-		// dynamically change the page title.
-		jQuery(document).prop('title', 'Thank You');
-	</script>
-	
+
+<script>
+  $('#button-92757').click(function(){
+localStorage.setItem('tzoto1' , "147.00" );
+});
+  </script>
+
+
+
+ <script>
+			var TIME_TO_SHOW_THINGS = 420; // in seconds
+			var HIDDEN_CONTENT_ID = 'rght';
+					var EMBED_CODE_ID = 'vidalytics_embed_yNCdqJ5uUG87p7Rc';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
+
+			function checkVideoTime() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID]) {
+					var player = embeds[EMBED_CODE_ID].player || {};
+					if (player.getCurrentVideoTime) {
+						var currentTime = player.getCurrentVideoTime();
+						if (currentTime >= TIME_TO_SHOW_THINGS) {
+							showHiddenItem();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime, 1000);
+			}
+			checkVideoTime();
+
+			function showHiddenItem() {
+					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+                           $('#manframs').addClass('expand');
+			}
+		</script>
+
+
+ <script>
+			var TIME_TO_SHOW_THINGS1 = 420; // in seconds
+          var HIDDEN_CONTENT_ID1 = 'rght';
+		  	var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
+			var EMBED_CODE_ID1 = 'vidalytics_embed_C9vsao7GYTILBUxQ';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
+
+			function checkVideoTime1() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID1]) {
+					var player1 = embeds[EMBED_CODE_ID1].player || {};
+					if (player1.getCurrentVideoTime) {
+						var currentTime1 = player1.getCurrentVideoTime();
+						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+							showHiddenItem1();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime1, 1000);
+			}
+			checkVideoTime1();
+
+			function showHiddenItem1() {
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+						 $('#manframs').addClass('expand');
+			}
+		</script>
+  
+<?php
+# Just add this php code to create the buy button
+# Shipping and everything after is not required, unless you want to change default values
+# ButtonUpsale(NextUrl, ProductName, Sku, Price, Shipping, $Qty, $Subscription, $Monthly);
+ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, 1, 1, 0, 0);
+?>
+
+<script type="text/javascript">
+    //show and hide pricing grid options
+    jQuery('.widget-product-radio-standard').click(function(){
+        jQuery(this).addClass('widget-product-radio-selected');
+        jQuery(this).parent().prev('.widget-product-radio-wrapper').children('.widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
+        jQuery(this).parent().siblings('.widget-product-radio-wrapper .widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
+        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').hide();
+        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').show();
+        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'hidden');
+    });
+    jQuery('.widget-product-radio-autorefill').click(function(){
+        jQuery(this).addClass('widget-product-radio-selected');
+        jQuery(this).parent().next('.widget-product-radio-wrapper').children('.widget-product-radio-standard').removeClass('widget-product-radio-selected');
+        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').hide();
+        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').show();
+        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'visible');
+    });
+
+    //mobile options
+    jQuery('#mobile-offer-autoship').click(function() {
+        jQuery('.mobile-order-option-standard, .mobile-offer-stdsave, .buy-standard').hide();
+        jQuery('.mobile-order-option-autoship, .buy-autoship').show();
+        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
+        //reposition the qty 1 radio option because we have no third line
+        jQuery('#mobile-one-container').addClass('mobile-qty-option-save-totals');
+        <?php } ?>
+    });
+    jQuery('#mobile-offer-standard').click(function() {
+        jQuery('.mobile-order-option-autoship, .buy-autoship').hide();
+        jQuery('.mobile-order-option-standard, .buy-standard').show();
+        jQuery('.mobile-offer-stdsave').css('display', 'inline-block');
+        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
+        //reposition the qty 1 radio option because we have no third line
+        jQuery('#mobile-one-container').removeClass('mobile-qty-option-save-totals');
+        <?php } ?>
+    });
+    jQuery('.mobile-qty-option, .mobile-qty-option-total-price').change(function() {
+        jQuery('.mobile-order-option-qty').removeClass('mobile-option-active');
+        jQuery(this).parent().addClass('mobile-option-active');
+    });
+    jQuery('.mobile-offer-ship-option').change(function() {
+        jQuery('.mobile-order-option-ship').removeClass('mobile-option-active');
+        jQuery(this).parent().addClass('mobile-option-active');
+    });
+    jQuery('.buymobile').click(function() {
+        let orderQty = jQuery('input[name="mobile-quantity"]:checked').val();
+        orderQty = parseInt(orderQty);
+        let orderShip = jQuery('input[name="mobile-shipping"]:checked').val();
+        if (orderShip == 1) {
+            buySubscribe(orderQty);
+        }
+        else {
+            buyStandard(orderQty);
+        }
+    });
+
+    function buyStandard(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyReg?>:
+                // Regular count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceReg?>, <?=$Shipping?>, <?=$QtyReg?>, 0, 0);
+                }
+
+                break;
+            case <?=$QtyGood?>:
+                // Good count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceGood?>, <?=$Shipping?>, <?=$QtyGood?>, 0, 0);
+                }
+                break;
+            case <?=$QtyBest?>:
+                // Best count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyBest?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceBest?>, <?=$Shipping?>, <?=$QtyBest?>, 0, 0);
+                }
+                break;
+        }
+    }
+
+    function buySubscribe(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyReg?>:
+                // Regular count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                }
+                break;
+            case <?=$QtyGood?>:
+                // Good count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
+                }
+                break;
+            case <?=$QtyBest?>:
+                // Best count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
+                }
+                break;
+        }
+    }
+</script>
