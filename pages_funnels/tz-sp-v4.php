@@ -403,6 +403,15 @@ span.bgtext {
     width: 100%;
 
 }
+.makes-me h4 {
+    color: #292929;
+    text-align: left;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 35px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
 .leadfourr-left img {
     width: 100%;
     position: relative;
