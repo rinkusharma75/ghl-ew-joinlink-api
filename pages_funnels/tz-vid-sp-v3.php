@@ -34,6 +34,11 @@
 		transform: rotate(-4deg);
 		text-align: center;
 	}
+	
+	.video-setion {
+    width: 86%;
+    margin: 0 auto;
+}
 	.price-cut {
 		position: relative;
 	}
@@ -309,38 +314,38 @@
 
 	</style>
 
-<?php
+	<?php
 	/*Clear Cart*/
 	unset($_SESSION['cart']);
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('THYROZINE');
-$sku3=array('THYROZINE-3');
-$price3=array(117);
-$qty3=array(1);
+	$productnames3=array('THYROZINE 3 Bottles ');
+$sku3=array('THYROZINE');
+$price3=array(39.99);
+$qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 = CDN . '/images/3-Bottles.png';
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
-	$productnames6=array('THYROZINE');
-$sku6=array('THYROZINE-6');
-$price6=array(174);
-$qty6=array(1);
+	$productnames6=array('THYROZINE 6 Bottles');
+$sku6=array('THYROZINE');
+$price6=array(29.99);
+$qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(117);
-$ProdImg6 = CDN . '/images/6-Bottles.png';
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
 
-$productnames1=array('THYROZINE');
-$sku1=array('THYROZINE-1');
+$productnames1=array('THYROZINE 1 Bottles');
+$sku1=array('THYROZINE');
 $price1=array(49);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = CDN . '/images/1-Bottle.png';
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 
 
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
@@ -352,7 +357,6 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
 			</div>
 		</header>
-
 
 		<div class="video-setion">
 <div id="vidalytics_embed_HsAjdlH5nIgbg7hd" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
@@ -368,26 +372,23 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 })(window, document, 'Vidalytics', 'vidalytics_embed_HsAjdlH5nIgbg7hd', 'https://quick.vidalytics.com/embeds/t4218U2g/HsAjdlH5nIgbg7hd/');
 </script>
 
+
 		</div>
 		<div class="video-setion-mobile">
 	<div id="vidalytics_embed_SJrmhdMvLT9Th9Pr" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_SJrmhdMvLT9Th9Pr', 'https://quick.vidalytics.com/embeds/t4218U2g/SJrmhdMvLT9Th9Pr/');
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'vidalytics_embed_SJrmhdMvLT9Th9Pr', 'https://quick.vidalytics.com/embeds/t4218U2g/SJrmhdMvLT9Th9Pr/player.settings.json');
 </script>
 
 
 	</div>
 
 
-		<div id="offer-div" style="display:none" class="desktop-tables">
+		<div id="offer-div" style="display:none" class="desktop-tables new">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
@@ -413,7 +414,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								<div class="price-cut">
 									<h4>Regular Price:$89</h4>
 									<div class="cut-line"></div>
-									<h3>Sale Price:$49</h3>
+									<h3>Sale Price:$49.00</h3>
 								</div>
 								<div class="price-each">
 									<h3>$49.00 PER BOTTLE</h3>
@@ -438,10 +439,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 										</div>
 									</div>
 								</div>
-
+								
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-
+							
+										<a href="javascript:;"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -472,10 +473,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								<div class="price-cut">
 									<h4>Regular Price:$534</h4>
 									<div class="cut-line"></div>
-									<h3>Sale Price:$174</h3>
+									<h3>Sale Price:$179.94</h3>
 								</div>
 								<div class="price-each">
-									<h3>$29.00 PER BOTTLE</h3>
+									<h3>$29.99 PER BOTTLE</h3>
 								</div>
 
 								<div class="free-shop clearfix">
@@ -498,9 +499,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 									</div>
 								</div>
 
-								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
+
+								<div class="add-btns clearfix">
+<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -531,10 +533,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								<div class="price-cut">
 									<h4>Regular Price:$267</h4>
 									<div class="cut-line"></div>
-									<h3>Sale Price:$117</h3>
+									<h3>Sale Price:$119.97</h3>
 								</div>
 								<div class="price-each">
-									<h3>$39.00 PER BOTTLE</h3>
+									<h3>$39.99 PER BOTTLE</h3>
 								</div>
 
 								<div class="free-shop clearfix">
@@ -556,11 +558,13 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 										</div>
 									</div>
 								</div>
+								
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-
+<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
+									
+								
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
 								</div>
@@ -600,10 +604,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								<div class="price-cut">
 									<h4>Regular Price:$534</h4>
 									<div class="cut-line"></div>
-									<h3>Sale Price:$174</h3>
+									<h3>Sale Price:$179.94</h3>
 								</div>
 								<div class="price-each">
-									<h3>$29.00 PER BOTTLE</h3>
+									<h3>$29.99 PER BOTTLE</h3>
 								</div>
 
 								<div class="free-shop clearfix">
@@ -625,10 +629,9 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 										</div>
 									</div>
 								</div>
-
+								
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-
+										<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -659,10 +662,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								<div class="price-cut">
 									<h4>Regular Price:$267</h4>
 									<div class="cut-line"></div>
-									<h3>Sale Price:$117</h3>
+									<h3>Sale Price:$119.97</h3>
 								</div>
 								<div class="price-each">
-									<h3>$39.00 PER BOTTLE</h3>
+									<h3>$39.99 PER BOTTLE</h3>
 								</div>
 
 								<div class="free-shop clearfix">
@@ -684,10 +687,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 										</div>
 									</div>
 								</div>
+								
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-
+										<a href="javascript:;"  onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -717,7 +720,7 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 								<div class="price-cut">
 									<h4>Regular Price:$89</h4>
 									<div class="cut-line"></div>
-									<h3>Sale Price:$49</h3>
+									<h3>Sale Price:$49.00</h3>
 								</div>
 								<div class="price-each">
 									<h3>$49.00 PER BOTTLE</h3>
@@ -742,9 +745,10 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 										</div>
 									</div>
 								</div>
+								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php'")"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
 								</div>
 								<div class="card-icons">
@@ -787,26 +791,73 @@ $ProdImg6 = CDN . '/images/1-Bottle.png';
 					<div class="terms-list">
 						<ul>
 							<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
-							<li><a href="https://store.liferenu.com/pages/privacy-policy ">Privacy Policy</a></li>
+							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
 						</ul>
 					</div>
 				</div>
 			</div>
 		</footer>
-	<script>
-	setTimeout(function(){
-	  document.getElementById("offer-div").style.display = "block"; 
-	 }, 30000);
-		
-	   setTimeout(function(){
-	  document.getElementById("offer-div2").style.display = "block"; 
-	 }, 30000); 
-		setTimeout(function(){
-	  document.getElementById("headeer").style.display = "block"; 
-	 }, 30000); 
-		 setTimeout(function(){
-	  document.getElementById("mny").style.display = "block"; 
-	 }, 30000); 
-	 
-	 
-	  </script>
+	
+
+ <script>
+			var TIME_TO_SHOW_THINGS = 3240; // in seconds
+			var HIDDEN_CONTENT_ID = 'offer-div';
+			var HIDDEN_CONTENT_ID2 = 'headeer';
+			var HIDDEN_CONTENT_ID3 = 'mny';
+			var EMBED_CODE_ID = 'vidalytics_embed_HsAjdlH5nIgbg7hd';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
+
+			function checkVideoTime() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID]) {
+					var player = embeds[EMBED_CODE_ID].player || {};
+					if (player.getCurrentVideoTime) {
+						var currentTime = player.getCurrentVideoTime();
+						if (currentTime >= TIME_TO_SHOW_THINGS) {
+							showHiddenItem();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime, 1000);
+			}
+			checkVideoTime();
+
+			function showHiddenItem() {
+					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
+							 document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
+			}
+		</script>
+
+
+ <script>
+			var TIME_TO_SHOW_THINGS1 = 3240; // in seconds
+          var HIDDEN_CONTENT_ID1 = 'offer-div2';
+		  	var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
+			var EMBED_CODE_ID1 = 'vidalytics_embed_SJrmhdMvLT9Th9Pr';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
+
+			function checkVideoTime1() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID1]) {
+					var player1 = embeds[EMBED_CODE_ID1].player || {};
+					if (player1.getCurrentVideoTime) {
+						var currentTime1 = player1.getCurrentVideoTime();
+						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+							showHiddenItem1();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime1, 1000);
+			}
+			checkVideoTime1();
+
+			function showHiddenItem1() {
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+							 document.getElementById(HIDDEN_CONTENT_ID4).style.display = 'block';
+							  document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
+			}
+		</script>
