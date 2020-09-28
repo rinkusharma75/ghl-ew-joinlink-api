@@ -1,3 +1,4 @@
 <?php
-//Add custom rules for upsell conversions here
-
+if($upsellSku == 'GLUCOZINE') {
+activeCampaignAdd($_SESSION['contactEmail'], 52);
+}
