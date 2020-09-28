@@ -1,14 +1,3 @@
-<head>
-    <title>Thyrozine - A Thyroid Resistance Formula To Help You Reboot Your</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 <style>
 h1,
 h2,
@@ -5398,33 +5387,33 @@ span.whitebg {
 
 
 </style>
-</head>
+
 <?php
 	/*Clear Cart*/
 	unset($_SESSION['cart']);
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('THYROZINE');
-$sku3=array('THYROZINE-3');
-$price3=array(117);
-$qty3=array(1);
+	$productnames3=array('THYROZINE 3 Bottles ');
+$sku3=array('THYROZINE');
+$price3=array(39.99);
+$qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 = 'https://funnels.liferenu.com/images/3-Bottles.png';
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
-	$productnames6=array('THYROZINE');
-$sku6=array('THYROZINE-6');
-$price6=array(174);
-$qty6=array(1);
+	$productnames6=array('THYROZINE 6 Bottles');
+$sku6=array('THYROZINE');
+$price6=array(29.99);
+$qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(117);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
 
-$productnames1=array('THYROZINE');
-$sku1=array('THYROZINE-1');
+$productnames1=array('THYROZINE 1 Bottles');
+$sku1=array('THYROZINE');
 $price1=array(49);
 $qty1=array(1);
 $shipping1=array(0);
@@ -5435,7 +5424,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
 	?>
-<body>
+
     <header>
         <div class="container">
             <div class="row">
