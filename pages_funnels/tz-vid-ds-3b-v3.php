@@ -9,16 +9,16 @@ $ProdName = 'THYROZINE 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
-$QtyReg = 1;
+$QtyReg = 3;
 $ProdImgBest = CDN . '/images/13-Bottles.png';
 $ProdImgGood = CDN . '/images/3-Bottles.png';
 $ProdImgReg = CDN . '/images/3-Bottles.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
-$PriceASReg = '73.00';
+$PriceASReg = '24.33';
 $PriceBest = '49.95';
 $PriceGood = '59.95';
-$PriceReg = '73.00';
+$PriceReg = '24.33';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -133,7 +133,7 @@ footer {
 }
 .specail-off {
     width: 100%;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    background:#E6118E;
     margin: 0 auto;
     padding: 3px 0px;
 }
@@ -159,7 +159,7 @@ footer {
 }
 
 .you-save img {
-    width: 75%;
+    width: 92%;
 }
 
 .my-carts a {
@@ -532,13 +532,13 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                     <!--div class="bottle-for">
-                        <img src="https://www.liferenu.co/hosted/images/72/d3dbe308f34476b63b80e36b684bd4/OTO1-CTA-b.svg">
+                        <img src="h/images/OTO1-CTA-b.svg">
                     </div-->
                     <div class="you-save">
-                        <img src="/images/3-Bottles.png">
+                        <img src="/images/3-Bottles2.png">
                     </div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 										<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
@@ -568,11 +568,11 @@ FOR 72% OFF </p>
                     </div>
                     <div class="my-carts">
                        
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/552/glucozine-oto2-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/547/glucozine-vid-oto2-v3">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -601,17 +601,75 @@ FOR 72% OFF </p>
 				</div>
 			</div>
 		</footer>
-<script>
-  $(document).ready(function(){
+ <script>
+			var TIME_TO_SHOW_THINGS = 189; // in seconds
+			var HIDDEN_CONTENT_ID = 'rght';
+					var EMBED_CODE_ID = 'vidalytics_embed_yKQpuS9j2yaYDj03';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
-setTimeout(function(){
- $('#manframs').addClass('expand');
-  },30000); 
- 
-  setTimeout(function(){
-	  document.getElementById("rght").style.display = "block"; 
-	 }, 30000); 
+			function checkVideoTime() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID]) {
+					var player = embeds[EMBED_CODE_ID].player || {};
+					if (player.getCurrentVideoTime) {
+						var currentTime = player.getCurrentVideoTime();
+						if (currentTime >= TIME_TO_SHOW_THINGS) {
+							showHiddenItem();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime, 1000);
+			}
+			checkVideoTime();
+
+			function showHiddenItem() {
+					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+                           $('#manframs').addClass('expand');
+			}
+		</script>
+
+
+ <script>
+			var TIME_TO_SHOW_THINGS1 = 189; // in seconds
+          var HIDDEN_CONTENT_ID1 = 'rght';
+		  	var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
+			var EMBED_CODE_ID1 = 'vidalytics_embed_Ca964cbwVYi8U9yq';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
+
+			function checkVideoTime1() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID1]) {
+					var player1 = embeds[EMBED_CODE_ID1].player || {};
+					if (player1.getCurrentVideoTime) {
+						var currentTime1 = player1.getCurrentVideoTime();
+						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+							showHiddenItem1();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime1, 1000);
+			}
+			checkVideoTime1();
+
+			function showHiddenItem1() {
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+						 $('#manframs').addClass('expand');
+			}
+		</script>
+
+<script>
+  localStorage.removeItem('tzoto1');
+  $('#tmp_button-66320-161').click(function(){
+localStorage.setItem('tzotodown' , "73.50" );
 });
+  
+    $('#button-77279').click(function(){
+localStorage.setItem('tzotodown' , "73.50" );
+});
+
   </script>
   
 <?php
@@ -742,7 +800,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>, Autoship)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
                 }
                 break;
             case <?=$QtyGood?>:
@@ -756,7 +814,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s, Autoship)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
                 }
                 break;
             case <?=$QtyBest?>:
@@ -770,7 +828,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s, Autoship)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
                 }
                 break;
         }
