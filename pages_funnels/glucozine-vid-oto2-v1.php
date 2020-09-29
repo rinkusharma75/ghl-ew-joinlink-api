@@ -29,7 +29,7 @@ $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
 $SubReg = 28;
-$Shipping = 1;
+$Shipping = 0;
 $ShippingAS = 0;
 ?>
 
