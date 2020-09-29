@@ -29,7 +29,7 @@ $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
 $SubReg = 28;
-$Shipping = 1;
+$Shipping = 0;
 $ShippingAS = 0;
 ?>
 
@@ -481,10 +481,10 @@ width:100%;
                              <h3>$179.94</h3>
                          </div>
                         <div class="yes-add">
-				<button id="button-61375-139" type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
+				<button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/552/tz-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/552/tz-oc-v1">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
@@ -507,10 +507,10 @@ width:100%;
                              <h3>104.97</h3>
                          </div>
                         <div class="yes-add">
-										<button id="button-96581-171" type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
+										<button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/552/tz-oc-v1">No I don't Need this!</a>
+                                <a  href="https://funnels.liferenu.com/news/552/tz-oc-v1">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
@@ -538,7 +538,7 @@ width:100%;
                              <h3>$49.99</h3>
                          </div>
                         <div class="yes-add">
-						                            <button id="button-18449-101" type="button" onclick="buySubscribe(<?=$QtyReg?>)"> YES ADD THIS! </button>
+						                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
 
                         </div>
                         <div class="need-this">
@@ -569,10 +569,10 @@ width:100%;
                              <h3>$179.94</h3>
                          </div>
                         <div class="yes-add">
-				<button id="button-61375-1391" type="button" onclick="buySubscribe(<?=$QtyBest?>)"> YES ADD THIS! </button>
+				<button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/552/tz-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/552/tz-oc-v1">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
@@ -595,10 +595,10 @@ width:100%;
                              <h3>104.97</h3>
                          </div>
                         <div class="yes-add">
-										<button id="button-96581-1721" type="button" onclick="buySubscribe(<?=$QtyGood?>)"> YES ADD THIS! </button>
+										<button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/552/tz-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/552/tz-oc-v1">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
