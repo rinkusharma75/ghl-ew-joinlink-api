@@ -17,6 +17,15 @@ $ProdImgReg = CDN . '/images/gl1.png';
 $PriceBest = '29.99';
 $PriceGood = '34.99';
 $PriceReg = '49.99';
+$SaveASBest = 36;
+$SaveASGood = 23;
+$SaveASReg = 10;
+$SaveBest = 29;
+$SaveGood = 14;
+$SaveReg = 0;
+$SubBest = 30;
+$SubGood = 29;
+$SubReg = 28;
 $Shipping = 1;
 $ShippingAS = 0;
 ?>
