@@ -521,7 +521,9 @@ sapn.crass {
     margin-bottom: 0;
     text-transform: capitalize;
 }
-
+.thyrozin-bottles {
+    width: 100%;
+}
 
 
 .serch-fawcett img {
@@ -3310,9 +3312,11 @@ span.demondpink {
     border-radius: 4px;
     font-size: 20px;
     line-height: 28px;
-    width: 39%;
+    width: 40%;
 }
-
+.sharingver {
+    width: 100%;
+}
 .formulations-list ul li {
     font-size: 20px;
     color: #292929;
@@ -3339,7 +3343,9 @@ span.demondpink {
 .yourself-inner {
     padding: 30px 36px 0px;
 }
-
+.moments-section {
+    width: 100%;
+}
 .formulations-list ul li:before {
     content: '';
     width: 26px;
@@ -3382,7 +3388,9 @@ span.demondpink {
     width: 100%;
     background-position: center top;
 }
-
+.beingsaid-section {
+    width: 100%;
+}
 .sharingver h5 {
     background-color: #d94885;
     color: #fff;
@@ -3428,7 +3436,9 @@ p.whileyous {
 .discoverimg img {
     width: 80%;
 }
-
+.lawyer-section {
+    width: 100%;
+}
 .discoverimg {
     text-align: center;
     margin-bottom: 15px;
@@ -3482,7 +3492,9 @@ p.whileyous {
     line-height: 28px;
     margin-bottom: 20px;
 }
-
+.belivecould-section.clearfix {
+    width: 100%;
+}
 .beingsaid-head h6 {
     font-size: 22px;
     color: #292929;
@@ -3581,6 +3593,7 @@ p.butsbo {
 .resandhhhh {
     background-color: #d94885;
     padding: 9px 0px 30px;
+    width: 100%;
 }
 .ressonsdd h5 {
     font-size: 25px;
