@@ -2498,7 +2498,7 @@
         <div class="container">
             <div class="row">
                 <div class="enougt-section">
-                    <div class="col-sm-6">
+                    <div class="col-sm-8">
                         <div class="enougtleft">
                             <div class="enouht-list">
                                 <ul>
