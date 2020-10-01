@@ -8,7 +8,7 @@
             <div class="row">
                 <div class="col-sm-6">
                     <div class="logo">
-                        <img src="image/logo.png">
+                        <img src="/css/logo.png">
                     </div>
                 </div>
                 <div class="col-sm-6">
@@ -30,7 +30,7 @@
                 <div class="puttingsection clearfix">
                     <div class="col-sm-3">
                         <div class="amanda-left">
-                            <img src="image/Obese_male_tired.png">
+                            <img src="/css/Obese_male_tired.png">
                         </div>
                     </div>
                     <div class="col-sm-9">
@@ -93,12 +93,12 @@
                         <h3>Can you guess which one of these seven household items is wreaking havoc on your thyroid? </h3>
                     </div>
                     <div class="guessimg">
-                        <img src="image/box_house.png">
+                        <img src="/css/box_house.png">
                     </div>
                     <div class="tsl-text">
                         <p>Is it your toothbrush, shampoo, body wash, cooking spray, cell phone, aftershave or your couch...which one?</p>
 
-                        <p>I'll give you the answer in just a few minutes and it WILL shock you. <span class="emoji"><img src="image/emojismils.svg"></span></p>
+                        <p>I'll give you the answer in just a few minutes and it WILL shock you. <span class="emoji"><img src="/css/emojismils.svg"></span></p>
 
                         <p>Plus, I'll also be revealing three additional thyroid killing household items.</p>
 
@@ -135,22 +135,22 @@
                         <div class="fitnes-list">
                             <ul>
                                 <li>
-                                    <sapn class="crass"><img src="image/iconcross.svg"></sapn> Extra pounds that just won’t budge…
+                                    <sapn class="crass"><img src="/css/iconcross.svg"></sapn> Extra pounds that just won’t budge…
                                 </li>
                                 <li>
-                                    <sapn class="crass"><img src="image/iconcross.svg"></sapn> OLike weight gain…
+                                    <sapn class="crass"><img src="/css/iconcross.svg"></sapn> OLike weight gain…
                                 </li>
                                 <li>
-                                    <sapn class="crass"><img src="image/iconcross.svg"></sapn> Or if you have aches in your body, your joints and your muscles
+                                    <sapn class="crass"><img src="/css/iconcross.svg"></sapn> Or if you have aches in your body, your joints and your muscles
                                 </li>
                                 <li>
-                                    <sapn class="crass"><img src="image/iconcross.svg"></sapn> If you feel run down and don’t know why…
+                                    <sapn class="crass"><img src="/css/iconcross.svg"></sapn> If you feel run down and don’t know why…
                                 </li>
                                 <li>
-                                    <sapn class="crass"><img src="image/iconcross.svg"></sapn> If your energy levels sag and drag…
+                                    <sapn class="crass"><img src="/css/iconcross.svg"></sapn> If your energy levels sag and drag…
                                 </li>
                                 <li>
-                                    <sapn class="crass"><img src="image/iconcross.svg"></sapn> And your sex drive is on life-support.
+                                    <sapn class="crass"><img src="/css/iconcross.svg"></sapn> And your sex drive is on life-support.
                                 </li>
                             </ul>
                         </div>
@@ -185,7 +185,7 @@
 
                     <div class="col-sm-4">
                         <div class="probly-img">
-                            <img src="image/common_thyroid.png">
+                            <img src="/css/common_thyroid.png">
                             <div class="nobady">
                                 <p>Nobady should have to suffer<br> through this..</p>
                             </div>
@@ -205,7 +205,7 @@
 
                 <div class="col-sm-5">
                     <div class="serch-fawcett">
-                        <img src="image/dc_labs.png">
+                        <img src="/css/dc_labs.png">
                     </div>
 
                 </div>
@@ -337,7 +337,7 @@
 
                         <div class="col-sm-5">
                             <div class="boylady">
-                                <img src="image/body_weight.png">
+                                <img src="/css/body_weight.png">
                                 <div class="bodylady-text">
                                     <p>...imagine the life <br>changing difference.</p>
                                 </div>
@@ -367,7 +367,7 @@
                         </ul>
                     </div>
                     <div class="sound-great">
-                        <h4>Sounds great right? <span class="love"><img src="image/love.svg"></span></h4>
+                        <h4>Sounds great right? <span class="love"><img src="/css/love.svg"></span></h4>
                     </div>
                 </div>
             </div>
@@ -384,7 +384,7 @@
                 <div class="col-sm-4">
                     <div class="talking-box">
                         <div class="talking-img">
-                            <img src="image/bottlebooks.svg">
+                            <img src="/css/bottlebooks.svg">
                         </div>
                         <div class="talking-text">
                             <p>For starters, I’ll reveal the surprisingly sneaky household item with the hidden toxic thyroid destroyer that I mentioned earlier.</p>
@@ -395,7 +395,7 @@
                 <div class="col-sm-4">
                     <div class="talking-box">
                         <div class="talking-img">
-                            <img src="image/hazards.svg">
+                            <img src="/css/hazards.svg">
                         </div>
                         <div class="talking-text">
                             <p>And in a second, I'm also going to let you in on those three additional thyroid killing items and show you how they're exposing you to toxins without you even knowing it...</p>
@@ -406,7 +406,7 @@
                 <div class="col-sm-4">
                     <div class="talking-box">
                         <div class="talking-img">
-                            <img src="image/wyetade.svg">
+                            <img src="/css/wyetade.svg">
                         </div>
                         <div class="talking-text">
                             <p>Third, you're going to discover another key gland, that along with your thyroid controls your entire metabolism.</p>
@@ -421,7 +421,7 @@
                 <div class="col-sm-4 col-sm-offset-2">
                     <div class="talking-box">
                         <div class="talking-img">
-                            <img src="image/toxins.svg">
+                            <img src="/css/toxins.svg">
                         </div>
                         <div class="talking-text">
                             <p>Plus, you’ll discover how these toxins are destroying both of these glands and your metabolism...setting you up for fat loss failure.</p>
@@ -433,7 +433,7 @@
                     <div class="talking-box">
                         <div class="talking-img">
 
-                            <img src="image/calories.svg">
+                            <img src="/css/calories.svg">
                         </div>
                         <div class="talking-text">
                             <p>And finally, I'll share why severe calorie restriction and strict dieting can actually be the worst thing for your thyroid.</p>
@@ -470,7 +470,7 @@
                     <div class="women-aff">
                         <div class="col-sm-4">
                             <div class="lady-down">
-                                <img src="image/fatmens.png">
+                                <img src="/css/fatmens.png">
                             </div>
                         </div>
                         <div class="col-sm-8">
@@ -503,7 +503,7 @@
                     <div class="eatfavorite clearfix">
                         <div class="col-sm-4">
                             <div class="eatfavorite-right">
-                                <img src="image/thyroid_gland.png">
+                                <img src="/css/thyroid_gland.png">
                             </div>
                         </div>
 
@@ -575,7 +575,7 @@
                         </div>
                         <div class="col-sm-5">
                             <div class="metabolism-right">
-                                <img src="image/mensfits.png">
+                                <img src="/css/mensfits.png">
                             </div>
                         </div>
                     </div>
@@ -641,7 +641,7 @@
                     <div class="takenactually-inner clearfix">
                         <div class="col-sm-5">
                             <div class="takenactually-img">
-                                <img src="image/man_moisturizing.png">
+                                <img src="/css/man_moisturizing.png">
                             </div>
 
                         </div>
@@ -692,7 +692,7 @@
 
                 </div>
                 <div class="sound-good">
-                    <h6> Sound good? <span class="sundimg"><img src="image/icon_smiley.svg"></span></h6>
+                    <h6> Sound good? <span class="sundimg"><img src="/css/icon_smiley.svg"></span></h6>
                 </div>
             </div>
         </div>
@@ -753,7 +753,7 @@
                 </div>
                 <div class="col-sm-5">
                     <div class="produced-right">
-                        <img src="image/thyroid_hormones.png">
+                        <img src="/css/thyroid_hormones.png">
                     </div>
                 </div>
             </div>
@@ -761,7 +761,7 @@
             <div class="resistance-box clearfix">
                 <div class="col-sm-4">
                     <div class="resistance-left">
-                        <img src="image/Intersects.png">
+                        <img src="/css/Intersects.png">
                     </div>
                 </div>
                 <div class="col-sm-8">
@@ -884,7 +884,7 @@
                     </div>
                     <div class="col-sm-5">
                         <div class="adrenalgl-rigtss">
-                            <img src="image/thyroid_brains.png">
+                            <img src="/css/thyroid_brains.png">
                         </div>
                     </div>
                 </div>
@@ -919,7 +919,7 @@
                 <div class="stress-too clearfix">
                     <div class="col-sm-5">
                         <div class="stress-tooleft">
-                            <img src="image/stress.png">
+                            <img src="/css/stress.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -1004,7 +1004,7 @@
                 </div>
 
                 <div class="thinking-sarsh clearfix">
-                    <h6>Now, you may be thinking, DC…<span class="clouds"><img src="image/whh_thinking.svg"></span></h6>
+                    <h6>Now, you may be thinking, DC…<span class="clouds"><img src="/css/whh_thinking.svg"></span></h6>
                 </div>
             </div>
         </div>
@@ -1027,7 +1027,7 @@
                         <div class="col-sm-4">
                             <div class="stress-boxd">
                                 <div class="stressimg">
-                                    <img src="image/mengril_relationsh.png">
+                                    <img src="/css/mengril_relationsh.png">
                                 </div>
                                 <div class="stresstextd">
                                     <p><b>Stress can be related to work, home, finances, relationships and thousands of other things that pop up during the day…</b></p>
@@ -1038,7 +1038,7 @@
                         <div class="col-sm-4">
                             <div class="stress-boxd">
                                 <div class="stressimg">
-                                    <img src="image/waterglass.png">
+                                    <img src="/css/waterglass.png">
                                 </div>
                                 <div class="stresstextd">
                                     <p>But it can also come from hidden sources too. I’m talking about <b>stress related to toxins.</b> And these toxins can come from <b>the air we breathe, the water we drink and even the food we eat</b>
@@ -1050,7 +1050,7 @@
                         <div class="col-sm-4">
                             <div class="stress-boxd">
                                 <div class="stressimg">
-                                    <img src="image/platetea.png">
+                                    <img src="/css/platetea.png">
                                 </div>
                                 <div class="stresstextd">
                                     <p>They can also come from <b>regular, everyday products found around our home.</b>
@@ -1110,7 +1110,7 @@
                     <div class="col-sm-7">
                         <div class="plastic-left">
                             <div class="plastic-hed">
-                                <h6>1. plastic <span class="cutd"><img src="image/iconcross.svg"></span></h6>
+                                <h6>1. plastic <span class="cutd"><img src="/css/iconcross.svg"></span></h6>
                             </div>
                             <div class="plastic-water">
                                 <div class="tsl-text">
@@ -1130,7 +1130,7 @@
 
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="image/bottles.png">
+                            <img src="/css/bottles.png">
                         </div>
                     </div>
                 </div>
@@ -1155,14 +1155,14 @@
                 <div class="plastic-section clearfix">
                     <div class="col-sm-5">
                         <div class="plastic-img">
-                            <img src="image/handwash.png">
+                            <img src="/css/handwash.png">
                         </div>
                     </div>
 
                     <div class="col-sm-7">
                         <div class="plastic-left">
                             <div class="plastic-hed">
-                                <h6>2. antibacterial liquid hand soap <span class="cutd"><img src="image/iconcross.svg"></span></h6>
+                                <h6>2. antibacterial liquid hand soap <span class="cutd"><img src="/css/iconcross.svg"></span></h6>
                             </div>
                             <div class="plastic-water">
                                 <div class="tsl-text">
@@ -1191,7 +1191,7 @@
                     <div class="col-sm-7">
                         <div class="plastic-left">
                             <div class="plastic-hed">
-                                <h6>3. TV screen <span class="cutd"><img src="image/iconcross.svg"></span></h6>
+                                <h6>3. TV screen <span class="cutd"><img src="/css/iconcross.svg"></span></h6>
                             </div>
                             <div class="plastic-water">
                                 <div class="tsl-text">
@@ -1214,7 +1214,7 @@
 
                     <div class="col-sm-5">
                         <div class="plastic-img tvimg">
-                            <img src="image/tvwatch.png">
+                            <img src="/css/tvwatch.png">
                         </div>
                     </div>
                 </div>
@@ -1316,7 +1316,7 @@
                         </div>
                     </div>
                     <div class="dwon-arwo clearfix">
-                        <img src="image/downarrow.svg">
+                        <img src="/css/downarrow.svg">
                     </div>
                 </div>
 
@@ -1331,9 +1331,9 @@
                     </div>
 
                     <div class="dozen-img">
-                        <img src="image/portraitwomenspoint.png">
+                        <img src="/css/portraitwomenspoint.png">
                         <div class="dozen-crass">
-                            <p><span class="dzicondim"><img src="image/iconcross.svg"></span> <span class="dzi-txg">All these products <br> stores toxins too...</span></p>
+                            <p><span class="dzicondim"><img src="/css/iconcross.svg"></span> <span class="dzi-txg">All these products <br> stores toxins too...</span></p>
                         </div>
                     </div>
 
@@ -1406,7 +1406,7 @@
                         </div>
                         <div class="col-sm-4">
                             <div class="doctors-rights">
-                                <img src="image/UsedPituitaryd.png">
+                                <img src="/css/UsedPituitaryd.png">
                             </div>
                         </div>
                     </div>
@@ -1426,7 +1426,7 @@
                     <div class="eatinghead-inner clearfix">
                         <div class="col-sm-5">
                             <div class="eatinghead-left">
-                                <img src="image/planttype.png">
+                                <img src="/css/planttype.png">
                             </div>
                         </div>
                         <div class="col-sm-7">
@@ -1516,7 +1516,7 @@
                         </div>
                         <div class="col-sm-4">
                             <div class="therapeutic-right">
-                                <img src="image/woods.png">
+                                <img src="/css/woods.png">
                             </div>
                         </div>
                     </div>
@@ -1567,7 +1567,7 @@
                     <div class="factsomnifera-box clearfix">
                         <div class="col-sm-2">
                             <div class="factsomnifera-left1">
-                                <img src="image/bottlebooks.svg">
+                                <img src="/css/bottlebooks.svg">
                             </div>
                         </div>
                         <div class="col-sm-10">
@@ -1589,7 +1589,7 @@
                     <div class="factsomnifera-box clearfix">
                         <div class="col-sm-2">
                             <div class="factsomnifera-left2">
-                                <img src="image/menbreain.svg">
+                                <img src="/css/menbreain.svg">
                             </div>
                         </div>
                         <div class="col-sm-10">
@@ -1610,7 +1610,7 @@
                     <div class="factsomnifera-box clearfix">
                         <div class="col-sm-2">
                             <div class="factsomnifera-left3">
-                                <img src="image/wyetade.svg">
+                                <img src="/css/wyetade.svg">
                             </div>
                         </div>
                         <div class="col-sm-10">
@@ -1632,7 +1632,7 @@
                     <div class="factsomnifera-box clearfix">
                         <div class="col-sm-2">
                             <div class="factsomnifera-left4">
-                                <img src="image/dumbole.svg">
+                                <img src="/css/dumbole.svg">
                             </div>
                         </div>
                         <div class="col-sm-10">
@@ -1655,7 +1655,7 @@
                     <div class="factsomnifera-box clearfix">
                         <div class="col-sm-2">
                             <div class="factsomnifera-left5">
-                                <img src="image/tadymouth.svg">
+                                <img src="/css/tadymouth.svg">
                             </div>
                         </div>
                         <div class="col-sm-10">
@@ -1683,7 +1683,7 @@
                 </div>
 
                 <div class="qustionmark">
-                    <img src="image/questionmark.svg">
+                    <img src="/css/questionmark.svg">
                 </div>
             </div>
         </div>
@@ -1732,12 +1732,12 @@
                         </div>
                         <div class="col-sm-3">
                             <div class="therapeuticimg">
-                                <img src="image/botalspun.svg">
+                                <img src="/css/botalspun.svg">
                             </div>
                         </div>
                     </div>
                     <div class="qustionmark1">
-                        <img src="image/downarrow.svg">
+                        <img src="/css/downarrow.svg">
                     </div>
                 </div>
             </div>
@@ -1760,7 +1760,7 @@
                         <h6>Which can be a big problem!</h6>
                     </div>
                     <div class="becarfull-stillimg">
-                        <img src="image/plants.png">
+                        <img src="/css/plants.png">
                     </div>
                     <div class="becarfull-stillben">
                         <div class="tsl-textc">
@@ -1779,7 +1779,7 @@
                 <div class="ksm-section clearfix">
                     <div class="col-sm-4">
                         <div class="ksmimgd">
-                            <img src="image/ashwagandha.png">
+                            <img src="/css/ashwagandha.png">
                         </div>
                     </div>
                     <div class="col-sm-8">
@@ -1830,7 +1830,7 @@
                     <div class="col-sm-4">
                         <div class="evalatedbox">
                             <div class="evalatedimg">
-                                <img src="image/menrun.png">
+                                <img src="/css/menrun.png">
                             </div>
                             <div class="evalatedsup">
                                 <p>
@@ -1842,7 +1842,7 @@
                     <div class="col-sm-4">
                         <div class="evalatedbox">
                             <div class="evalatedimg">
-                                <img src="image/mengyms.png">
+                                <img src="/css/mengyms.png">
                             </div>
                             <div class="evalatedsup">
                                 <p><b>Improve muscle mass and <br>strength. </b></p>
@@ -1852,7 +1852,7 @@
                     <div class="col-sm-4">
                         <div class="evalatedbox">
                             <div class="evalatedimg">
-                                <img src="image/looks_mens.png">
+                                <img src="/css/looks_mens.png">
                             </div>
                             <div class="evalatedsup">
                                 <p><b>And it has anti-aging benefits.</b></p>
@@ -1987,7 +1987,7 @@
                             <h4>And we call it Thyrozine…</h4>
                         </div>
                         <div class="thyrozinimg">
-                            <img src="image/sixbottle.png">
+                            <img src="/css/sixbottle.png">
                         </div>
                         <div class="thyrozintxt">
                             <div class="tsl-textc">
@@ -2016,7 +2016,7 @@
                         <div class="thyrozinwight">
                             <p>And while weight loss goals, fitness and health goals do vary…</p>
 
-                            <p>What we’ve seen so far in terms of <b>results have been absolutely incredible.</b> <span class="smilyicons"> <img src="image/love.svg"></span></p>
+                            <p>What we’ve seen so far in terms of <b>results have been absolutely incredible.</b> <span class="smilyicons"> <img src="/css/love.svg"></span></p>
 
                             <p>And because we wanted to make Thyrozine the absolute best natural thyroid supplement on the market…</p>
                         </div>
@@ -2042,7 +2042,7 @@
                 <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="image/Laminaria.png">
+                            <img src="/css/Laminaria.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -2056,7 +2056,7 @@
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="image/Laminaria2.png">
+                            <img src="/css/Laminaria2.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -2070,7 +2070,7 @@
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="image/Laminaria3.png">
+                            <img src="/css/Laminaria3.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -2086,7 +2086,7 @@
                 <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="image/Laminaria4.png">
+                            <img src="/css/Laminaria4.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -2100,7 +2100,7 @@
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="image/Laminaria5.png">
+                            <img src="/css/Laminaria5.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -2114,7 +2114,7 @@
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="image/Laminaria6.png">
+                            <img src="/css/Laminaria6.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -2130,7 +2130,7 @@
                 <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="image/Laminaria7.png">
+                            <img src="/css/Laminaria7.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -2144,7 +2144,7 @@
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="image/Laminaria8.png">
+                            <img src="/css/Laminaria8.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -2158,7 +2158,7 @@
                   <div class="col-sm-4">
                     <div class="ingradients-box">
                         <div class="ingradients-imgs">
-                            <img src="image/Laminaria9.png">
+                            <img src="/css/Laminaria9.png">
                         </div>
                         <div class="ingradients-texts">
                             <div class="ingradients-head">
@@ -2215,7 +2215,7 @@
                         </div>
                     </div>
                     <div class="qustionmarks">
-                        <img src="image/questionmark.svg">
+                        <img src="/css/questionmark.svg">
                     </div>
                 </div>
             </div>
@@ -2332,7 +2332,7 @@
                         <div class="col-sm-4">
                             <div class="discoverbox">
                                 <div class="discoverimg">
-                                    <img src="image/yogamen.svg">
+                                    <img src="/css/yogamen.svg">
                                 </div>
                                 <div class="discover-text">
                                     <p> your energy is <br>increasing <br>dramatically…</p>
@@ -2342,7 +2342,7 @@
                         <div class="col-sm-4">
                             <div class="discoverbox">
                                 <div class="discoverimg">
-                                    <img src="image/menhead.svg">
+                                    <img src="/css/menhead.svg">
                                 </div>
                                 <div class="discover-text">
                                     <p>You’re sleeping<br> better…</p>
@@ -2352,7 +2352,7 @@
                         <div class="col-sm-4">
                             <div class="discoverbox">
                                 <div class="discoverimg">
-                                    <img src="image/clouds.svg">
+                                    <img src="/css/clouds.svg">
                                 </div>
                                 <div class="discover-text">
                                     <p>And that your brain <br>fog is lifting.</p>
@@ -2400,7 +2400,7 @@
                         <h6>Please note that Thyrozine is only available on this website…</h6>
                     </div>
                     <div class="beingsaidimg">
-                        <img src="image/singlebottles.png">
+                        <img src="/css/singlebottles.png">
                     </div>
                     <div class="beingsaid-head">
                         <div class="tsl-textc">
@@ -2411,7 +2411,7 @@
                         </div>
                     </div>
                     <div class="dwon-arwo">
-                        <img src="image/downarrow.svg">
+                        <img src="/css/downarrow.svg">
                     </div>
                 </div>
             </div>
@@ -2472,7 +2472,7 @@
                     </div>
                     <div class="col-sm-4">
                         <div class="crosss-bottle">
-                            <img src="image/crassbottles.png">
+                            <img src="/css/crassbottles.png">
                         </div>
                     </div>
                 </div>
@@ -2534,7 +2534,7 @@
                 <div class="swings-section">
                     <div class="col-sm-6">
                         <div class="swings-left">
-                            <img src="image/head_downs.png">
+                            <img src="/css/head_downs.png">
                         </div>
                     </div>
                     <div class="col-sm-6">
@@ -2633,7 +2633,7 @@
                     </div>
                      <div class="col-sm-5">
                         <div class="mirro-lefts">
-                            <img src="image/happy_man.png">
+                            <img src="/css/happy_man.png">
                         </div>
                     </div>
                 </div>
@@ -2679,7 +2679,7 @@
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrow.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrow.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -2687,9 +2687,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/1_Bottle.png">
+                                            <img src="/css/1_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save1.svg">
+                                                <img src="/css/you_save1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -2704,7 +2704,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -2713,7 +2713,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -2725,7 +2725,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -2737,7 +2737,7 @@
                                             <h3>BEST SELLER</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrows.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrows.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>6 Bottle</p>
                                                 <h3>6 MONTH SUPPLY</h3>
@@ -2745,9 +2745,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/6_Bottle.png">
+                                            <img src="/css/6_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save6.svg">
+                                                <img src="/css/you_save6.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -2762,7 +2762,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -2771,7 +2771,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -2783,7 +2783,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -2795,7 +2795,7 @@
                                             <h3>MOST POPULAR</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrowss.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrowss.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>3 Bottle</p>
                                                 <h3>90 DAY SUPPLY</h3>
@@ -2803,9 +2803,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/3_Bottles.png">
+                                            <img src="/css/3_Bottles.png">
                                             <div class="top-left">
-                                               <img src="image/you_save3.svg">
+                                               <img src="/css/you_save3.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -2820,7 +2820,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -2829,7 +2829,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -2841,7 +2841,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -2859,7 +2859,7 @@
                                             <h3>BEST SELLER</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrows.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrows.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>6 Bottle</p>
                                                 <h3>6 MONTH SUPPLY</h3>
@@ -2867,9 +2867,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/6_Bottle.png">
+                                            <img src="/css/6_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save6.svg">
+                                                <img src="/css/you_save6.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -2884,7 +2884,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -2893,7 +2893,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -2905,7 +2905,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -2917,7 +2917,7 @@
                                             <h3>MOST POPULAR</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrowss.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrowss.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>3 Bottle</p>
                                                 <h3>90 DAY SUPPLY</h3>
@@ -2925,9 +2925,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/3_Bottles.png">
+                                            <img src="/css/3_Bottles.png">
                                             <div class="top-left">
-                                                <img src="image/you_save3.svg">
+                                                <img src="/css/you_save3.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -2942,7 +2942,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -2951,7 +2951,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -2963,7 +2963,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -2974,7 +2974,7 @@
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrow.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrow.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -2982,9 +2982,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/1_Bottle.png">
+                                            <img src="/css/1_Bottle.png">
                                             <div class="top-left">
-                                               <img src="image/you_save1.svg">
+                                               <img src="/css/you_save1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -2999,7 +2999,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3008,7 +3008,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3020,7 +3020,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3093,7 +3093,7 @@
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrow.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrow.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -3101,9 +3101,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/1_Bottle.png">
+                                            <img src="/css/1_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save1.svg">
+                                                <img src="/css/you_save1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3118,7 +3118,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3127,7 +3127,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3139,7 +3139,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3151,7 +3151,7 @@
                                             <h3>BEST SELLER</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrows.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrows.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>6 Bottle</p>
                                                 <h3>6 MONTH SUPPLY</h3>
@@ -3159,9 +3159,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/6_Bottle.png">
+                                            <img src="/css/6_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save6.svg">
+                                                <img src="/css/you_save6.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3176,7 +3176,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3185,7 +3185,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3197,7 +3197,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3209,7 +3209,7 @@
                                             <h3>MOST POPULAR</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrowss.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrowss.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>3 Bottle</p>
                                                 <h3>90 DAY SUPPLY</h3>
@@ -3217,9 +3217,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/3_Bottles.png">
+                                            <img src="/css/3_Bottles.png">
                                             <div class="top-left">
-                                               <img src="image/you_save3.svg">
+                                               <img src="/css/you_save3.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3234,7 +3234,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3243,7 +3243,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3255,7 +3255,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3273,7 +3273,7 @@
                                             <h3>BEST SELLER</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrows.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrows.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>6 Bottle</p>
                                                 <h3>6 MONTH SUPPLY</h3>
@@ -3281,9 +3281,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/6_Bottle.png">
+                                            <img src="/css/6_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save6.svg">
+                                                <img src="/css/you_save6.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3298,7 +3298,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3307,7 +3307,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3319,7 +3319,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3331,7 +3331,7 @@
                                             <h3>MOST POPULAR</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrowss.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrowss.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>3 Bottle</p>
                                                 <h3>90 DAY SUPPLY</h3>
@@ -3339,9 +3339,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/3_Bottles.png">
+                                            <img src="/css/3_Bottles.png">
                                             <div class="top-left">
-                                                <img src="image/you_save3.svg">
+                                                <img src="/css/you_save3.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3356,7 +3356,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3365,7 +3365,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3377,7 +3377,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3388,7 +3388,7 @@
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrow.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrow.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -3396,9 +3396,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/1_Bottle.png">
+                                            <img src="/css/1_Bottle.png">
                                             <div class="top-left">
-                                               <img src="image/you_save1.svg">
+                                               <img src="/css/you_save1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3413,7 +3413,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3422,7 +3422,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3434,7 +3434,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3482,7 +3482,7 @@
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrow.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrow.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -3490,9 +3490,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/1_Bottle.png">
+                                            <img src="/css/1_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save1.svg">
+                                                <img src="/css/you_save1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3507,7 +3507,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3516,7 +3516,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3528,7 +3528,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3540,7 +3540,7 @@
                                             <h3>BEST SELLER</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrows.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrows.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>6 Bottle</p>
                                                 <h3>6 MONTH SUPPLY</h3>
@@ -3548,9 +3548,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/6_Bottle.png">
+                                            <img src="/css/6_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save6.svg">
+                                                <img src="/css/you_save6.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3565,7 +3565,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3574,7 +3574,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3586,7 +3586,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3598,7 +3598,7 @@
                                             <h3>MOST POPULAR</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrowss.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrowss.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>3 Bottle</p>
                                                 <h3>90 DAY SUPPLY</h3>
@@ -3606,9 +3606,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/3_Bottles.png">
+                                            <img src="/css/3_Bottles.png">
                                             <div class="top-left">
-                                               <img src="image/you_save3.svg">
+                                               <img src="/css/you_save3.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3623,7 +3623,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3632,7 +3632,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3644,7 +3644,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3662,7 +3662,7 @@
                                             <h3>BEST SELLER</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrows.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrows.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>6 Bottle</p>
                                                 <h3>6 MONTH SUPPLY</h3>
@@ -3670,9 +3670,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/6_Bottle.png">
+                                            <img src="/css/6_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save6.svg">
+                                                <img src="/css/you_save6.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3687,7 +3687,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3696,7 +3696,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3708,7 +3708,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3720,7 +3720,7 @@
                                             <h3>MOST POPULAR</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrowss.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrowss.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>3 Bottle</p>
                                                 <h3>90 DAY SUPPLY</h3>
@@ -3728,9 +3728,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/3_Bottles.png">
+                                            <img src="/css/3_Bottles.png">
                                             <div class="top-left">
-                                                <img src="image/you_save3.svg">
+                                                <img src="/css/you_save3.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3745,7 +3745,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3754,7 +3754,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3766,7 +3766,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3777,7 +3777,7 @@
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrow.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrow.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -3785,9 +3785,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/1_Bottle.png">
+                                            <img src="/css/1_Bottle.png">
                                             <div class="top-left">
-                                               <img src="image/you_save1.svg">
+                                               <img src="/css/you_save1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -3802,7 +3802,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -3811,7 +3811,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -3823,7 +3823,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -3893,7 +3893,7 @@
                                 </div>
                                 <div class="col-sm-4">
                                     <div class="emailadres-rights">
-                                        <img src="image/moneyback.png">
+                                        <img src="/css/moneyback.png">
                                     </div>
                                 </div>
                             </div>
@@ -4038,7 +4038,7 @@
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrow.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrow.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -4046,9 +4046,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/1_Bottle.png">
+                                            <img src="/css/1_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save1.svg">
+                                                <img src="/css/you_save1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -4063,7 +4063,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -4072,7 +4072,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -4084,7 +4084,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -4096,7 +4096,7 @@
                                             <h3>BEST SELLER</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrows.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrows.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>6 Bottle</p>
                                                 <h3>6 MONTH SUPPLY</h3>
@@ -4104,9 +4104,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/6_Bottle.png">
+                                            <img src="/css/6_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save6.svg">
+                                                <img src="/css/you_save6.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -4121,7 +4121,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -4130,7 +4130,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -4142,7 +4142,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -4154,7 +4154,7 @@
                                             <h3>MOST POPULAR</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrowss.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrowss.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>3 Bottle</p>
                                                 <h3>90 DAY SUPPLY</h3>
@@ -4162,9 +4162,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/3_Bottles.png">
+                                            <img src="/css/3_Bottles.png">
                                             <div class="top-left">
-                                               <img src="image/you_save3.svg">
+                                               <img src="/css/you_save3.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -4179,7 +4179,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -4188,7 +4188,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -4200,7 +4200,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -4218,7 +4218,7 @@
                                             <h3>BEST SELLER</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrows.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrows.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>6 Bottle</p>
                                                 <h3>6 MONTH SUPPLY</h3>
@@ -4226,9 +4226,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/6_Bottle.png">
+                                            <img src="/css/6_Bottle.png">
                                             <div class="top-left">
-                                                <img src="image/you_save6.svg">
+                                                <img src="/css/you_save6.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -4243,7 +4243,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -4252,7 +4252,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -4264,7 +4264,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -4276,7 +4276,7 @@
                                             <h3>MOST POPULAR</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrowss.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrowss.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>3 Bottle</p>
                                                 <h3>90 DAY SUPPLY</h3>
@@ -4284,9 +4284,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/3_Bottles.png">
+                                            <img src="/css/3_Bottles.png">
                                             <div class="top-left">
-                                                <img src="image/you_save3.svg">
+                                                <img src="/css/you_save3.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -4301,7 +4301,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -4310,7 +4310,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -4322,7 +4322,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -4333,7 +4333,7 @@
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img src="image/bottle_arrow.svg" style="width:100%;">
+                                            <img src="/css/bottle_arrow.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -4341,9 +4341,9 @@
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img src="image/1_Bottle.png">
+                                            <img src="/css/1_Bottle.png">
                                             <div class="top-left">
-                                               <img src="image/you_save1.svg">
+                                               <img src="/css/you_save1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -4358,7 +4358,7 @@
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img src="image/iconfrees.svg">
+                                                    <img src="/css/iconfrees.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -4367,7 +4367,7 @@
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img src="image/savgurtantee.svg">
+                                                    <img src="/css/savgurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -4379,7 +4379,7 @@
                                             <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
-                                            <img src="image/carddetals.svg">
+                                            <img src="/css/carddetals.svg">
                                         </div>
                                     </div>
                                 </div>
@@ -4397,7 +4397,7 @@
         <div class="container">
             <div class="row">
                 <div class="footer-logo">
-                    <img src="image/footerlogo.png">
+                    <img src="/css/footerlogo.png">
                 </div>
                 <div class="copyright">
                     <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
