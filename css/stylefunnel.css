@@ -432,6 +432,7 @@ sapn.crass {
     font-size: 16px;
     margin-bottom: 20px;
     line-height: 25px;
+    font-weight: 100 !important;
 }
 
 .fitnss p {
@@ -445,8 +446,8 @@ sapn.crass {
     margin-bottom: 18px;
     font-size: 16px;
     list-style: none;
+    font-weight: 100 !important;
 }
-
 
 /* ==================================================
   section3 Styling
@@ -555,6 +556,7 @@ sapn.crass {
     text-align: center;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 
 .so-life h5 {
@@ -615,14 +617,13 @@ span.loss-white {
     color: #fff;
 }
 
-
-
 .rebooting-text p {
     font-size: 20px;
     color: #292929;
     text-align: left;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 
 p.you-can {
@@ -723,6 +724,7 @@ p.you-can {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
+    font-weight: 100 !important;
 }
 
 .sound-great {
@@ -782,8 +784,8 @@ span.love img {
     color: #292929;
     font-size: 18px;
     line-height: 25px;
+    font-weight: 100 !important;
 }
-
 .talking-section1 {
     margin-bottom: 55px;
 }
@@ -846,6 +848,7 @@ span.love img {
     text-align: left;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 
 .handfull-small h5 {
@@ -861,6 +864,7 @@ span.love img {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
+    font-weight: 100 !important;
 }
 
 .allow-list ul li:before {
@@ -967,6 +971,7 @@ span.love img {
 .why-text p {
     color: #292929;
     font-size: 22px;
+    font-weight: 100 !important;
 }
 
 p.try-glone {
@@ -1422,6 +1427,7 @@ span.tsl-leval {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
+    font-weight: 100 !important;
 }
 
 .solud-famil p {
@@ -1637,6 +1643,7 @@ span.chbg {
     list-style: none;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 
 .alter-list ul li:before {
@@ -1739,6 +1746,7 @@ span.clouds img {
     text-align: center;
     line-height: 25px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 .great-qust1 {
     margin-bottom: 25px;
@@ -1756,6 +1764,7 @@ span.clouds img {
     line-height: 28px;
     color: #292929;
     text-align: center;
+    font-weight: 100 !important;
 }
 
 .great-qust1 p {
@@ -1814,10 +1823,9 @@ span.thybg1 {
     margin-top: 0;
     text-transform: capitalize;
 }
-
 p.dilygha {
     text-transform: uppercase;
-    font-weight: 600;
+    font-weight: 500 !important;
     font-size: 20px;
     line-height: 28px;
     margin-bottom: 20px;
@@ -1949,11 +1957,11 @@ span.cutd img {
 }
 
 .householed-ineer p {
-    font-size: 16px;
+    font-size: 20px;
     margin-bottom: 20px;
     color: #fff;
+    font-weight: 100 !important;
 }
-
 span.whn {
     text-transform: uppercase;
     font-size: 20px;
@@ -1962,7 +1970,7 @@ span.whn {
 
 p.lit {
     color: #ffffffbf;
-    font-size: 18px;
+    font-size: 20px;
 }
 
 .householed {
@@ -1984,7 +1992,7 @@ p.lit {
     width: 100%;
 }
 p.evrt {
-    font-weight: 700;
+    font-weight: 600 !important;
     font-size: 21px;
     margin-bottom: 4px;
 }
@@ -2265,7 +2273,7 @@ p.pinkbld {
     text-align: left;
     line-height: 28px;
     margin-bottom: 20px;
-    font-weight: 600;
+    font-weight: 500 !important;
     list-style: none;
 }
 
@@ -2321,7 +2329,7 @@ p.pinkbld {
     text-align: left;
     line-height: 28px;
     margin-bottom: 20px;
-    font-weight: 600;
+    font-weight: 500;
     list-style: none;
 }
 
@@ -2393,6 +2401,7 @@ p.pinkbld {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
+    font-weight: 100 !important;
 }
 
 .recent-randomizedlist ul li:before {
@@ -2452,7 +2461,7 @@ span.pinkbgs {
     text-align: left;
     line-height: 28px;
     margin-bottom: 20px;
-    font-weight: 600;
+    font-weight: 500 !important;
     list-style: none;
 }
 
@@ -2521,8 +2530,8 @@ p.somni-tsd {
 
 .justtarget-head p {
     font-size: 20px;
+    font-weight: 100 !important;
 }
-
 /* ==================================================
   section28 Styling
 ================================================== */
@@ -2564,6 +2573,7 @@ p.somni-tsd {
     color: #292929;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 
 .powerfulltext3 p {
@@ -2667,13 +2677,13 @@ p.evnbligt {
 .therapeuticimg img {
     width: 100%;
 }
-
 .therapeutic-dostxt p {
     font-size: 20px;
     color: #ffffff;
     text-align: left;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 
 .therapeutic-dostxt {
@@ -2719,13 +2729,13 @@ p.evnbligt {
     margin: 0 auto;
     margin-bottom: 25px;
 }
-
 .becarfull-stilltext p {
     font-size: 20px;
     color: #292929;
     text-align: center;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 
 .becarfull-stillb p {
@@ -2881,8 +2891,8 @@ p.butfildf {
     text-align: left;
     line-height: 28px;
     margin-bottom: 20px;
-    font-weight: 700;
     list-style: none;
+    font-weight: 500 !important;
 }
 
 .bioavailablehonest p {
@@ -2977,7 +2987,7 @@ p.butfildf {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
-    font-weight: 600;
+    font-weight: 500 !important;
 }
 
 .supplement-inner {
@@ -3098,6 +3108,7 @@ p.finldid {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
+    font-weight: 100 !important;
 }
 
 .thyrozinlist {
@@ -3136,6 +3147,7 @@ p.finldid {
     font-size: 20px;
     line-height: 28px;
     margin-bottom: 10px;
+    font-weight: 100 !important;
 }
 
 .section36 {
@@ -3187,6 +3199,7 @@ span.smilyicons img {
     font-size: 20px;
     text-align: center;
     line-height: 28px;
+    font-weight: 100 !important;
 }
 
 .ingradients-headinds {
@@ -3205,6 +3218,7 @@ span.smilyicons img {
     font-size: 20px;
     text-align: center;
     line-height: 28px;
+    font-weight: 100 !IMPORTANT;
 }
 
 .ingradients-texts {
@@ -3451,7 +3465,7 @@ p.whileyous {
     color: #292929;
     text-align: center;
     line-height: 25px;
-    font-weight: 700;
+    font-weight: 500;
     text-transform: uppercase;
 }
 .discoverwithn {
@@ -3493,6 +3507,7 @@ p.whileyous {
     text-align: center;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 .belivecould-section.clearfix {
     width: 100%;
@@ -3628,6 +3643,7 @@ p.butsbo {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
+    font-weight: 100 !important;
 }
 
 .until-heading h6 {
@@ -3717,6 +3733,7 @@ p.butsbo {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
+    font-weight: 100 !important;
 }
 
 .glandsrember p {
@@ -3725,6 +3742,7 @@ p.butsbo {
     line-height: 28px;
     margin-bottom: 20px;
     padding-left: 36px;
+    font-weight: 100 !important;
 }
 
 .glands-section {
@@ -3897,6 +3915,7 @@ p.butboth {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
+    font-weight: 100 !important;
 }
 
 .emailadres-rights img {
@@ -3994,6 +4013,7 @@ span.clickons {
     text-align: center;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;
 }
 
 .shoots-texts {
@@ -4036,6 +4056,7 @@ span.clickons {
     line-height: 28px;
     margin-bottom: 20px;
     list-style: none;
+    font-weight: 100 !important;
 }
 span.waitindg {
     text-transform: uppercase;
@@ -4109,7 +4130,9 @@ b.chnfghj {
 .adrenalgl-rigtss img {
     width: 100%;
 }
-
+footer {
+    margin-top: 0px;
+}
 @media only screen and (min-width: 320px) and (max-width: 500px) {
 sapn.crass img {
     width: 7% !important;
