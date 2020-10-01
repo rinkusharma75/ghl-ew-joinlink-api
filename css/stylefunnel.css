@@ -8,9 +8,7 @@ h6 {
      font-weight: 600 !important;
 }
 
-p{
- font-weight: 100 !important;   
-}
+
  b{
      font-weight: 600 !important;
 }
@@ -374,6 +372,7 @@ header {
     text-align: left;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;   
 }
 
 /* ==================================================
@@ -1242,6 +1241,7 @@ span.sundimg img {
     text-align: center;
     line-height: 28px;
     margin-bottom: 20px;
+    font-weight: 100 !important;   
 }
 
 .great-now h6 {
