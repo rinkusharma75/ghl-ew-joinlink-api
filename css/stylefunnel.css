@@ -317,7 +317,7 @@ header {
 ================================================== */
 .hero {
     position: relative;
-    background-image: url(../dc_tsl/image/lead_bg.svg);
+    background-image: url(/css/lead_bg.svg);
     background-size: cover;
     padding: 50px 0 50px;
     color: #fff;
@@ -397,7 +397,7 @@ header {
 ================================================== */
 .hero1 {
     position: relative;
-    background-image: url(../dc_tsl/image/section3dc_bg.png);
+    background-image: url(/css/section3dc_bg.png);
     background-size: cover;
     padding: 30px 0 30px;
     color: #fff;
@@ -582,7 +582,7 @@ sapn.crass {
 ================================================== */
 .hero2 {
     position: relative;
-    background-image: url(../dc_tsl/image/man_squat.png);
+    background-image: url(/css/man_squat.png);
     background-size: cover;
     padding: 45px 0 45px;
     width: 100%;
@@ -743,7 +743,7 @@ span.love img {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(../dc_tsl/image/ticks.svg);
+    background-image: url(/css/ticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -863,7 +863,7 @@ span.love img {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(../dc_tsl/image/pinkticks.svg);
+    background-image: url(/css/pinkticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -1095,7 +1095,7 @@ span.meta-slim {
 }
 .herosd{
     position: relative;
-    background-image: url(../dc_tsl/image/thyroids_bg.png);
+    background-image: url(/css/thyroids_bg.png);
     background-size: cover;
     padding: 55px 0 15px;
 
@@ -1144,7 +1144,7 @@ span.meta-slim {
 ================================================== */
 .hero3 {
     position: relative;
-    background-image: url(../dc_tsl/image/dc_bg.svg);
+    background-image: url(/css/dc_bg.svg);
     background-size: cover;
     padding: 30px 0 15px;
     color: #fff;
@@ -1334,7 +1334,7 @@ span.tsl-leval {
 ================================================== */
 .hero4 {
     position: relative;
-    background-image: url(../dc_tsl/image/cloud_bg.png);
+    background-image: url(/css/cloud_bg.png);
     background-size: cover;
     padding: 64px 0 30px;
     color: #fff;
@@ -1356,7 +1356,7 @@ span.tsl-leval {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(../dc_tsl/image/questionsicons.svg);
+    background-image: url(/css/questionsicons.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -1526,7 +1526,7 @@ b.ohglnd {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(../dc_tsl/image/pluspinks.svg);
+    background-image: url(/css/pluspinks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -29px;
@@ -1618,7 +1618,7 @@ span.chbg {
     width: 25px;
     height: 25px;
     position: absolute;
-    background-image: url(../dc_tsl/image/iconcross.svg);
+    background-image: url(/css/iconcross.svg);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -1670,7 +1670,7 @@ span.clouds img {
 }
 .heropart {
     position: relative;
-    background-image: url(../dc_tsl/image/stress_bg.png);
+    background-image: url(/css/stress_bg.png);
     background-size: cover;
     padding: 45px 0 25px;
     background-repeat: no-repeat;
@@ -1885,7 +1885,7 @@ span.cutd img {
 ================================================== */
 .hero5 {
     position: relative;
-    background-image: url(../dc_tsl/image/Dcpink_bg.png);
+    background-image: url(/css/Dcpink_bg.png);
     background-size: cover;
     padding: 25px 0 8px;
     color: #fff;
@@ -1948,7 +1948,7 @@ p.lit {
 ================================================== */
 .wondering-pfas{
    
-    background-image: url(../dc_tsl/image/ekaterina_bolovtsova.png);
+    background-image: url(/css/ekaterina_bolovtsova.png);
     background-size: cover;
     padding: 0px 0 8px;
  
@@ -2248,7 +2248,7 @@ p.pinkbld {
     width: 26px;
     height: 26px;
     position: absolute;
-    background-image: url(../dc_tsl/image/pinkticks.svg);
+    background-image: url(/css/pinkticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -2325,7 +2325,7 @@ p.pinkbld {
     background-size: cover;
     background-position: center;
     margin-left: -36px;
-    background-image: url(../dc_tsl/image/pluspinks.svg);
+    background-image: url(/css/pluspinks.svg);
     margin-top: 5px;
 }
 
@@ -2335,7 +2335,7 @@ p.pinkbld {
 
 .hero6 {
     position: relative;
-    background-image: url(../dc_tsl/image/leavesbackground.png);
+    background-image: url(/css/leavesbackground.png);
     background-size: cover;
     padding: 45px 0 40px;
     color: #fff;
@@ -2369,7 +2369,7 @@ p.pinkbld {
     background-size: cover;
     background-position: center;
     margin-left: -36px;
-    background-image: url(../dc_tsl/image/pluspinks.svg);
+    background-image: url(/css/pluspinks.svg);
     margin-top: 5px;
 }
 
@@ -2444,7 +2444,7 @@ p.butnotsd {
     width: 22px;
     height: 22px;
     position: absolute;
-    background-image: url(../dc_tsl/image/greenticks.svg);
+    background-image: url(/css/greenticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -2494,7 +2494,7 @@ p.somni-tsd {
 ================================================== */
 .hero7 {
     position: relative;
-    background-image: url(../dc_tsl/image/cutomeri.png);
+    background-image: url(/css/cutomeri.png);
     background-size: cover;
     padding: 35px 0 30px;
     color: #fff;
@@ -2833,7 +2833,7 @@ p.butfildf {
   section33 Styling
 ================================================== */
 .hero8 {
-    background-image: url(../dc_tsl/image/pinkbgplans.png);
+    background-image: url(/css/pinkbgplans.png);
     background-size: cover;
     padding: 50px 0 30px;
     color: #fff;
@@ -2891,7 +2891,7 @@ p.butfildf {
     background-size: cover;
     background-position: center;
     margin-left: -36px;
-    background-image: url(../dc_tsl/image/pluspinks.svg);
+    background-image: url(/css/pluspinks.svg);
     margin-top: 5px;
 }
 
@@ -2907,7 +2907,7 @@ p.butfildf {
   section34 Styling
 ================================================== */
 .hero14 {
-    background-image: url(../dc_tsl/image/woodbanner.png);
+    background-image: url(/css/woodbanner.png);
     background-size: cover;
     padding: 35px 0 30px;
     color: #fff;
@@ -2955,7 +2955,7 @@ p.butfildf {
     width: 27px;
     height: 27px;
     position: absolute;
-    background-image: url(../dc_tsl/image/greenticks.svg);
+    background-image: url(/css/greenticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -2984,7 +2984,7 @@ span.lightson {
   section35 Styling
 ================================================== */
 .hero9 {
-    background-image: url(../dc_tsl/image/menlifes.png);
+    background-image: url(/css/menlifes.png);
     background-size: cover;
     padding: 50px 0 30px;
     color: #fff;
@@ -3076,7 +3076,7 @@ p.finldid {
     width: 22px;
     height: 22px;
     position: absolute;
-    background-image: url(../dc_tsl/image/pinkticks.svg);
+    background-image: url(/css/pinkticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -3188,7 +3188,7 @@ span.smilyicons img {
   section39 Styling
 ================================================== */
 .hero10 {
-    background-image: url(../dc_tsl/image/doctorsdlence.png);
+    background-image: url(/css/doctorsdlence.png);
     background-size: cover;
     padding: 50px 0 49px;
     color: #fff;
@@ -3315,7 +3315,7 @@ span.demondpink {
     width: 26px;
     height: 26px;
     position: absolute;
-    background-image: url(../dc_tsl/image/greenticks.svg);
+    background-image: url(/css/greenticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -3345,7 +3345,7 @@ span.demondpink {
   section41 Styling
 ================================================== */
 .hero11 {
-    background-image: url(../dc_tsl/image/oppbg.png);
+    background-image: url(/css/oppbg.png);
     background-size: cover;
     padding: 30px 0 25px;
     color: #fff;
@@ -3482,7 +3482,7 @@ p.whileyous {
   section45 Styling
 ================================================== */
 .hero12 {
-    background-image: url(../dc_tsl/image/ladyfly.png);
+    background-image: url(/css/ladyfly.png);
     background-size: cover;
     padding: 70px 0 40px;
     color: #fff;
@@ -3601,7 +3601,7 @@ p.butsbo {
     width: 25px;
     height: 25px;
     position: absolute;
-    background-image: url(../dc_tsl/image/iconcross.svg);
+    background-image: url(/css/iconcross.svg);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -3627,7 +3627,7 @@ p.butsbo {
   section49 Styling
 ================================================== */
 .herosd {
-    background-image: url(../dc_tsl/image/mantiredexercising.png);
+    background-image: url(/css/mantiredexercising.png);
     background-size: cover;
     padding: 20px 0 30px;
     color: #fff;
@@ -3692,7 +3692,7 @@ p.butsbo {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(../dc_tsl/image/greenticks.svg);
+    background-image: url(/css/greenticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -3863,7 +3863,7 @@ p.butboth {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(../dc_tsl/image/vectors.svg);
+    background-image: url(/css/vectors.svg);
     background-size: contain;
     background-position: center;
     margin-left: -28px;
@@ -3966,7 +3966,7 @@ span.clickons {
   section55 Styling
 ================================================== */
 .hero13 {
-    background-image: url(../dc_tsl/image/handbanner.png);
+    background-image: url(/css/handbanner.png);
     background-size: cover;
     padding: 35px 0 30px;
     color: #fff;
@@ -3978,7 +3978,7 @@ span.clickons {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(../dc_tsl/image/pluspinks.svg);
+    background-image: url(/css/pluspinks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -30px;
