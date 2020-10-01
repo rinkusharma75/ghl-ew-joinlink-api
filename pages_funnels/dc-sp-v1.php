@@ -1,5 +1,5 @@
 
-    <link rel="stylesheet" type="text/css" href="stylefunnel.css">
+    <link rel="stylesheet" type="text/css" href="/css/stylefunnel.css">
 
 
 
