@@ -1,0 +1,5617 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h5 {
+    font-weight: 800 !important;
+}
+
+p,
+a,
+b,
+li {
+    font-family: 'Lato', sans-serif;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.price-box {
+    background: linear-gradient(90.64deg, rgba(244, 244, 244, 0.99) 0.3%, rgba(223, 223, 223, 0.82) 53.3%, #E8E8E8 103.09%);
+    border: 1px solid #E0E0E0;
+    box-sizing: border-box;
+    padding-bottom: 30px;
+}
+
+.bottle-img img {
+    width: 100%;
+}
+
+.cut-line {
+    position: absolute;
+    top: 19%;
+    left: 20%;
+    border: 2px solid #db5999;
+    width: 61%;
+    transform: rotate(-4deg);
+    text-align: center;
+}
+
+.price-cut {
+    position: relative;
+}
+
+.bottle-img {
+    text-align: center;
+    position: relative;
+    margin-top: 6px;
+}
+
+.bestsller .bottle-img {
+    margin-top: 30px;
+}
+
+.boder-img {
+    position: relative;
+}
+
+.top-left {
+    position: absolute;
+    top: -20px;
+    right: 37px;
+}
+
+.top-left img {
+    width: 80%;
+}
+
+.centered {
+    position: absolute;
+    top: 33%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+}
+
+.centered h3 {
+    margin-top: 0;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.tb-name h3 {
+    text-align: center;
+}
+
+.centered p {
+    margin-bottom: 6px;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.tb-name {
+    background-color: #292929;
+    padding: 13px 0px;
+}
+
+.tb-name h3 {
+    margin: 0;
+    font-size: 24px;
+    color: #fff;
+    font-weight: 800;
+}
+
+.price-each {
+    background: linear-gradient(74.29deg, #D83D89 5.84%, rgba(216, 61, 137, 0.82) 53.81%, rgba(216, 61, 137, 0.85) 95.96%);
+    padding: 12px 0px;
+}
+
+.price-each h3 {
+    text-align: center;
+    color: #fff;
+    font-weight: 800;
+    margin: 0;
+}
+
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+}
+
+.price-cut h3 {
+    color: #DE5C9C;
+    text-align: center;
+    font-weight: 800;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.price-cut h4 {
+    color: #929292;
+    text-align: center;
+    font-weight: 800;
+    font-size: 20px;
+    margin-bottom: 0;
+
+}
+
+.price-cut {
+    margin-bottom: 15px;
+}
+
+.left-free {
+    width: 50%;
+    float: left;
+    text-align: center;
+}
+
+.right-day {
+    width: 50%;
+    float: left;
+    text-align: center;
+}
+
+.free-shop {
+    margin-top: 20px !important;
+    width: 76%;
+    margin: 0 auto;
+}
+
+.free-text p {
+    font-weight: 600;
+}
+
+.free-text {
+    width: 75%;
+    margin: 0 auto;
+    margin-top: 11px;
+}
+
+.fistbottle {
+    margin-top: 25px;
+}
+
+.card-icons {
+    text-align: center;
+}
+
+.card-icons img {
+    width: 75%;
+}
+
+.add-btns a {
+    background-color: #76D139;
+    color: #fff;
+    padding: 9px 32px;
+    border-radius: 3px;
+    font-size: 21px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.add-btns a span {
+    margin-right: 10px;
+}
+
+.bestsller .tb-name {
+    background: linear-gradient(74.29deg, #D83D89 5.84%, rgba(216, 61, 137, 0.82) 53.81%, rgba(216, 61, 137, 0.85) 95.96%);
+}
+
+.add-btns {
+    text-align: center;
+    margin: 18px 0px 30px;
+}
+
+.money-section {
+    background-color: #DE5C9C;
+    padding: 30px 0px;
+}
+
+.grantee-text p {
+    font-size: 16px;
+    color: #fff;
+    line-height: 27px;
+}
+
+.moneyleft img {
+    width: 67%;
+}
+
+.table-section {
+    margin-bottom: 25px;
+}
+
+.moneyleft {
+    text-align: right;
+}
+
+.grantee-text {
+    margin-top: 6px;
+}
+
+.money-section .col-sm-9 {
+    width: 63%;
+}
+
+footer {
+    background-color: #292929;
+    padding: 35px 18px 30px;
+}
+
+
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: #ffff;
+}
+
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+
+.terms-list {
+    text-align: center;
+}
+
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
+
+
+
+
+
+@media only screen and (min-width: 941px) and (max-width: 2940px) {
+    .mobile-tables {
+        display: none !important;
+    }
+
+}
+
+
+
+
+/* ==================================================
+  header Styling
+================================================== */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.need-help {
+    text-align: right;
+}
+
+.need-help p {
+    font-size: 25px;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+.need-help h3 {
+    font-weight: 800;
+    font-style: italic;
+    margin: 0;
+}
+
+header {
+    background-color: #eeeeee;
+    padding: 20px 0px 20px;
+}
+
+/* ==================================================
+  Hero Styling
+================================================== */
+.hero {
+    position: relative;
+    background-image: url(../dc_tsl/image/lead_bg.svg);
+    background-size: cover;
+    padding: 50px 0 50px;
+    color: #fff;
+    width: 100%;
+}
+.mikestart h1 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    text-align: left;
+    width: 84%;
+}
+
+.mikestart h2 {
+    color: #d94885;
+    text-align: center;
+    font-size: 25px;
+    margin-top: 7px;
+    width: 84%;
+}
+.amanda-left img {
+    width: 100%;
+}
+.butproud h4 {
+    color: #292929;
+    font-size: 22px;
+    line-height: 30px;
+}
+
+.disruptin h4 {
+    color: #292929;
+    font-size: 22px;
+    line-height: 30px;
+}
+
+.metahor-text p {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+}
+
+.butproud {
+    margin-bottom: 13px;
+}
+.tsl-text p {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+/* ==================================================
+  section1 Styling
+================================================== */
+.section1 {
+    background-color: #fbfbfb;
+    padding: 22px 0px 30px;
+}
+.dch-black h3 {
+    color: #292929;
+    text-align: left;
+    font-size: 28px;
+    line-height: 40px;
+}
+.guessimg img {
+    width: 100%;
+}
+.guessimg {
+    margin: 30px 0px 30px;
+}
+
+/* ==================================================
+  section2 Styling
+================================================== */
+.hero1 {
+    position: relative;
+    background-image: url(../dc_tsl/image/section3dc_bg.png);
+    background-size: cover;
+    padding: 30px 0 30px;
+    color: #fff;
+    width: 100%;
+}
+
+.tsl-heading1 h4 {
+    font-size: 28px;
+    line-height: 40px;
+    color: #fffffff0;
+    text-transform: capitalize;
+}
+.tsl-headingss h4 {
+    font-size: 28px;
+    line-height: 40px;
+    color: #fffffff0;
+    text-transform: uppercase;
+}
+sapn.crass img {
+    width: 4%;
+}
+
+sapn.crass {
+    margin-right: 5px;
+}
+
+.tsl-text1 p {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 25px;
+}
+
+.fitnss p {
+    color: #fff;
+    font-size: 17px;
+    margin-bottom: 20px;
+    line-height: 27px;
+    font-weight: 600;
+}
+.fitnes-list ul li {
+    margin-bottom: 18px;
+    font-size: 16px;
+    list-style: none;
+}
+
+
+/* ==================================================
+  section3 Styling
+================================================== */
+.probly-img img {
+    width: 100%;
+}
+
+.probaly-section h3 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 15px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    margin-top: 0;
+    text-transform: uppercase;
+}
+
+.probaly-section {
+    margin: 0 auto;
+    width: 62%;
+    margin-bottom: 40px;
+}
+
+.probaly-section h4 {
+    color: #292929;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.nobady p {
+    background-color: #de5c9c;
+    font-size: 17px;
+    font-style: italic;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0px;
+    border-radius: 4px;
+}
+
+.section3 {
+    padding-top: 70px;
+    padding-bottom: 50px;
+}
+
+.nobady {
+    width: 74%;
+    margin: 0 auto;
+    position: absolute;
+    bottom: -13%;
+    left: 49%;
+    transform: translate(-50%, -50%);
+}
+
+.probly-img {
+    position: relative;
+}
+
+/* ==================================================
+  section4 Styling
+================================================== */
+
+.tell-you h3 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 20px 10px;
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 0;
+    text-transform: capitalize;
+}
+
+
+
+.serch-fawcett img {
+    width: 100%;
+}
+.sarch-faw h5 {
+    color: #292929;
+    text-align: left;
+    font-size: 25px;
+    line-height: 32px;
+    font-weight: 600 !important;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+.section4 .container {
+    padding: 52px 0px 40px;
+}
+.section4 {
+    background-color: #f5f5f5;
+}
+
+/* ==================================================
+  section5 Styling
+================================================== */
+.tsl-center p {
+    font-size: 20px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.so-life h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 12px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+}
+
+.stared-life {
+    width: 74%;
+    margin: 0 auto;
+}
+.so-life {
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+
+.section5 {
+    padding: 45px 0px 30px;
+}
+
+/* ==================================================
+  section6 Styling
+================================================== */
+.hero2 {
+    position: relative;
+    background-image: url(../dc_tsl/image/man_squat.png);
+    background-size: cover;
+    padding: 45px 0 45px;
+    width: 100%;
+}
+.rebooting {
+    background-color: #ffffffdb;
+    border-radius: 6px 6px 0px 0px;
+    width: 90%;
+    margin: 0 auto;
+}
+.losing-head h5 {
+    color: #fff;
+    text-align: center;
+    font-size: 28px;
+    line-height: 40px;
+    background-color: #d94885;
+    padding: 10px 10px;
+    margin-top: 0;
+    border-radius: 6px 6px 0px 0px;
+}
+.rebooting-text {
+    padding: 15px 30px 20px;
+}
+span.loss-white {
+    color: #fff;
+}
+
+
+
+.rebooting-text p {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+p.you-can {
+    color: #fff;
+}
+
+/* ==================================================
+  section7 Styling
+================================================== */
+.bodylady-text p {
+    background-color: #de5c9c;
+    font-size: 17px;
+    font-style: italic;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0px;
+    border-radius: 4px;
+}
+.boylady img {
+    width: 100%;
+}
+.bodylady-text {
+    width: 74%;
+    margin: 0 auto;
+    position: absolute;
+    bottom: -9%;
+    left: 46%;
+    transform: translate(-50%, -50%);
+}
+
+.what-can h6 {
+    color: #292929;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.ability-head h4 {
+    background-color: #292929;
+    color: #fff;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 28px;
+    text-align: center;
+    font-weight: 800;
+}
+
+.unwanted-part {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.talking-img img {
+    width: 18%;
+}
+
+.talking-img {
+    margin-bottom: 15px;
+}
+
+.greatly-botom {
+    margin-top: 40px;
+}
+
+.section7 {
+    padding-top: 35px;
+    padding-bottom: 35px;
+    background-color: #f7f7f7;
+}
+
+.many-class {
+    box-shadow: 0 0 15px #bbb7b7;
+    background-color: #fff;
+    border-radius: 10px;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 15px;
+}
+
+.many-header h4 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 24px;
+    line-height: 40px;
+    background-color: #75a25e;
+    margin: 0;
+    padding: 25px 79px;
+    border-radius: 10px 10px 0px 0px;
+    text-transform: capitalize;
+}
+
+.many-list ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.sound-great {
+    text-align: center;
+}
+.sectionss7 {
+    padding-top: 65px;
+    padding-bottom: 80px;
+}
+.sound-great h4 {
+    color: #d94a86;
+    font-size: 26px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+span.love img {
+    width: 7%;
+}
+
+.many-list ul li:before {
+    content: '';
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/ticks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -45px;
+}
+
+.many-list {
+    padding: 40px 20px 0px 95px;
+}
+
+.sound-great {
+    padding-bottom: 20px;
+}
+
+/* ==================================================
+  section8 Styling
+================================================== */
+.talking-box {
+    box-shadow: 0px 4px 9px #06040447;
+    background-color: #fff;
+    padding: 20px;
+    height: 240px;
+    border-radius: 7px;
+}
+
+.talking-section {
+    margin-bottom: 60px;
+}
+
+.talking-text p {
+    text-align: center;
+    color: #292929;
+    font-size: 18px;
+    line-height: 25px;
+}
+
+.talking-section1 {
+    margin-bottom: 55px;
+}
+
+.talking-img {
+    text-align: center;
+}
+
+.talkig-heading h3 {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+    line-height: 45px;
+    text-transform: capitalize;
+}
+
+.talkin-block p {
+    font-size: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.talkig-heading {
+    margin-bottom: 56px;
+}
+
+.section8 {
+    background-color: #d94885;
+    padding-top: 15px;
+    padding-bottom: 25px;
+}
+
+/* ==================================================
+  section9 Styling
+================================================== */
+.handful p b {
+    color: #ffff;
+}
+.howegood h4 {
+    color: #292929;
+    font-size: 25px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+.handful p {
+    background-color: #d94885;
+    color: #ffffffe0;
+    font-size: 25px;
+    padding: 20px 3px 10px;
+    text-align: center;
+    border-radius: 5px;
+    margin-bottom: 35px;
+}
+
+.handfull-text p {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.handfull-small h5 {
+    color: #292929;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.allow-list ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.allow-list ul li:before {
+    content: '';
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/pinkticks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -45px;
+    margin-top: 5px;
+}
+
+.allow-women h6 {
+    color: #dc5990;
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 35px;
+}
+
+.handfull-one .col-sm-8 .allow-women {
+    padding-left: 32px;
+}
+
+.handfull-one .col-sm-8 .allow-list {
+    padding-left: 75px;
+}
+
+.lady-down img {
+    width: 100%;
+}
+
+.allow-women {
+    margin-bottom: 25px;
+}
+
+.handfull-small {
+    margin-bottom: 30px;
+}
+
+.why {
+    margin: 0px 0px 20px;
+}
+.eatfavorite-right {
+    margin-top: 10px;
+}
+.bestthink-section {
+    background-color: #f7f7f7;
+    border: 2px solid #de6498;
+    padding: 25px 15px 25px 35px;
+}
+
+.eatfavorite .col-sm-8 {
+    padding-left: 0;
+}
+
+.eatfavorite-right img {
+    width: 100%;
+}
+
+.eat-all h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.women-whos p {
+    color: #292929;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.eat-all {
+    width: 70%;
+    margin: 0 auto;
+}
+
+.section9 {
+    padding-top: 65px;
+    padding-bottom: 55px;
+}
+
+.handfull-one {
+    margin-bottom: 50px;
+}
+
+.best-thing h5 {
+    color: #292929;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 7px;
+    line-height: 40px;
+    text-transform: capitalize;
+}
+
+.why-text p {
+    color: #292929;
+    font-size: 22px;
+}
+
+p.try-glone {
+    background-color: #d94885;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: capitalize;
+    width: 75%;
+    line-height: 28px;
+}
+.why p {
+    color: #dc578f;
+    font-size: 25px;
+    font-weight: 700;
+}
+.eatfavorite .col-sm-4 {
+    padding-left: 0;
+}
+.and-this p {
+    color: #da4f89;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.why-text {
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+.metabolism-text h5 {
+    color: #d94a86;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    text-transform: capitalize;
+    text-decoration: underline;
+}
+
+.metabolism-text {
+    margin-bottom: 40px;
+}
+
+.metabolism-right img {
+    width: 70%;
+}
+
+.metabolism-section {
+    margin-top: 35px;
+}
+.metabolism-right {
+    text-align: center;
+}
+/* ==================================================
+  section10 Styling
+================================================== */
+.fix-your h6 {
+    color: #292929;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 7px;
+    line-height: 40px;
+    text-transform: capitalize;
+}
+.letexprt h6 {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin: 16px 0px 16px;
+}
+
+.glandrels p {
+    text-align: center;
+    font-size: 21px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+.fix-your h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    line-height: 40px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: uppercase;
+}
+span.meta-slim {
+    color: #d94a86;
+    font-weight: 600;
+}
+.fix-your {
+    width: 66%;
+    margin: 0 auto;
+    margin-bottom: 30px;
+}
+
+.fix-left img {
+    width: 100%;
+}
+
+.about-rapidly {
+    margin-bottom: 30px;
+}
+
+.about-rapidly .col-sm-5 {
+    padding-left: 0;
+}
+
+.whybtoms {
+    position: absolute;
+    bottom: -10%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.whybtoms p {
+    font-weight: 700;
+    background-color: #fff;
+    font-size: 25px;
+    line-height: 32px;
+    padding: 8px 31px;
+    border: 2px solid #292929;
+    border-radius: 5px;
+}
+.herosd{
+    position: relative;
+    background-image: url(../dc_tsl/image/thyroids_bg.png);
+    background-size: cover;
+    padding: 55px 0 15px;
+
+}
+
+/* ==================================================
+  section70 Styling
+================================================== */
+.takenactuallyhd h4 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    line-height: 40px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: uppercase;
+}
+.section70 {
+    background-color: #fff;
+    padding-top: 65px;
+    padding-bottom: 30px;
+}
+.takenactually-rights {
+    margin-top: 25px;
+}
+.takenactuallyhd h5 {
+    color: #292929;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 3px;
+    line-height: 40px;
+    text-transform: capitalize;
+}
+.takenactually-img img {
+    width: 100%;
+}
+.takenactuallyhd {
+    width: 70%;
+    margin: 0 auto;
+}
+/* ==================================================
+  section11 Styling
+================================================== */
+.hero3 {
+    position: relative;
+    background-image: url(../dc_tsl/image/dc_bg.svg);
+    background-size: cover;
+    padding: 30px 0 15px;
+    color: #fff;
+    width: 100%;
+}
+
+.restores-section h5 {
+    background-color: #ffffff;
+    color: #d94885;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.restore-text p {
+    font-size: 20px;
+    color: #fff;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+.sound-good h6 {
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: uppercase;
+}
+
+span.sundimg img {
+    width: 32px;
+}
+
+.restore-text {
+    margin: 43px 0 30px;
+}
+
+.restores-section {
+    width: 87%;
+    margin: 0 auto;
+}
+
+/* ==================================================
+  section12 Styling
+================================================== */
+.dysfunctional-box {
+    box-shadow: 0px 4px 6px #bbb7b7;
+    background-color: #fff;
+    margin-bottom: 55px;
+}
+
+.dysfunctional-pink h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 20px 10px;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.dysfunctional-heading h5 {
+    background-color: #f7f7f7;
+    color: #d94885;
+    padding: 20px 10px;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    margin: 0;
+    line-height: 40px;
+    border: 2px solid #d94885;
+}
+
+.tsl-textc p {
+    font-size: 20px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.great-now h6 {
+    color: #292929;
+    padding: 16px 10px;
+    font-size: 25px;
+    text-align: center;
+}
+
+.dysfunction p {
+    font-size: 20px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.dysfunctional-text {
+    padding: 20px 33px 7px;
+}
+
+.produced-pittext h5 {
+    color: #d94a86;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+span.tsl-leval {
+    background-color: #d94885;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 500;
+}
+
+.produced-pit {
+    margin-bottom: 25px;
+}
+
+.produced-right img {
+    width: 100%;
+}
+
+.resistance-left img {
+    width: 100%;
+}
+
+.resistance-right {
+    margin-top: 85px;
+}
+
+.produced-pittext {
+    margin-bottom: 50px;
+}
+
+.resistance-box {
+    background-color: rgba(255, 255, 255, 0.94);
+    border-color: rgb(217 72 133);
+    border-width: 2px;
+    border-style: dashed;
+    padding: 12px 0px;
+}
+.resistance-thy h6 {
+    width: 70%;
+    margin: 0 auto;
+}
+.resistance-thy h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    font-weight: 600 !important;
+    text-align: left;
+    margin: 0;
+    text-transform: uppercase;
+    width: 68%;
+}
+
+.resistance-thy h6 {
+    color: #292929;
+    text-align: left;
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 40px;
+    text-transform: capitalize;
+    margin-top: 0;
+}
+
+.section12 {
+    padding-top: 10px;
+    margin-bottom: 65px;
+}
+
+/* ==================================================
+  section13 Styling
+================================================== */
+.hero4 {
+    position: relative;
+    background-image: url(../dc_tsl/image/cloud_bg.png);
+    background-size: cover;
+    padding: 64px 0 30px;
+    color: #fff;
+    width: 100%;
+}
+
+.justtake-heading h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 20px 10px;
+    font-size: 28px;
+    text-align: center;
+    margin-top: 0;
+    border-radius: 5px;
+    text-transform: capitalize;
+}
+.expercing-list ul li:before {
+    content: '';
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/questionsicons.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -45px;
+    margin-top: 5px;
+}
+.justtake-black p {
+    font-size: 20px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.justtake-ready h6 {
+    font-size: 22px;
+    color: #d94885;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.expering-box {
+    background-color: #ffff;
+    border: 1px solid #292929;
+    padding: 30px 40px 30px;
+    width: 93%;
+    margin: 0 auto;
+}
+
+.expercing-head h6 {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    margin-bottom: 30px;
+    font-weight: 700;
+    line-height: 35px;
+    text-transform: uppercase;
+}
+
+.expercing-list ul li {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.solud-famil p {
+    font-size: 20px;
+    color: #d94885;
+    text-align: center;
+    font-weight: 600;
+    line-height: 35px;
+}
+
+.expercing-list {
+    padding-left: 41px;
+}
+
+.justtake-section {
+    width: 75%;
+    margin: 0 auto;
+}
+
+.justtake-heading {
+    margin-bottom: 20px;
+}
+
+b.ohglnd {
+    text-transform: uppercase;
+}
+
+.justtake-black {
+    margin-bottom: 25px;
+}
+
+.othergland h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.whenprob p {
+    font-size: 22px;
+    color: #292929;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    line-height: 35px;
+}
+
+.othergland {
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 27px;
+}
+
+.every-cell {
+    width: 75%;
+    margin: 0 auto;
+    margin-top: 45px;
+}
+
+/* ==================================================
+  section14 Styling
+================================================== */
+.adrenalglhad h6 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    
+}
+.adrenalgl-left img {
+    width: 100%;
+}
+.adrenalglhad {
+    width: 32%;
+    margin: 0 auto;
+    margin-bottom: 22px;
+}
+
+.section14 {
+    padding-top: 55px;
+    padding-bottom: 25px;
+}
+
+.adrenalgl-left ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.adrenalgl-left {
+    padding-left: 30px;
+}
+
+.about-toda h6 {
+    font-size: 16px;
+    color: #292929;
+    text-align: left;
+    line-height: 25px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.adrenalgl-section {
+    margin-bottom: 20px;
+}
+
+.adrenalgl-left ul li:before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/pluspinks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -29px;
+    margin-top: 6px;
+}
+
+.adrenalgl-section .col-sm-7 {
+    padding-left: 0;
+}
+
+/* ==================================================
+  section15 Styling
+================================================== */
+.not-all h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.section15 {
+    background-color: #f7f7f7;
+    padding: 32px 0px 12px;
+}
+
+.not-all h6 {
+    font-size: 25px;
+    color: #292929;
+    text-align: center;
+    margin-bottom: 4px;
+    font-weight: 700;
+    line-height: 35px;
+    text-transform: capitalize;
+}
+
+.not-all {
+    width: 38%;
+    margin: 0 auto;
+}
+
+.stress-too .col-sm-7 {
+    margin-top: 35px;
+}
+
+
+/* ==================================================
+  section16 Styling
+================================================== */
+.stress-tooleft img {
+    width: 100%;
+}
+.chroni-head h5 {
+    font-size: 28px;
+    color: #292929;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 900;
+    line-height: 47px;
+    text-transform: capitalize;
+}
+
+span.chbg {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.alter-list ul li {
+    font-size: 20px;
+    color: #292929;
+    list-style: none;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.alter-list ul li:before {
+    content: '';
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/iconcross.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-left: -35px;
+    margin-top: 2px;
+}
+
+.stres-exss p {
+    color: #da508a;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.inflammatory-section .col-sm-8 {
+    padding-left: 0;
+}
+
+.thinking-sarsh h6 {
+    color: #da4d89;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.alter-list {
+    padding-left: 35px;
+    width: 83%;
+    margin: 0 auto;
+}
+.excess-prod h6 {
+    font-size: 14px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+span.clouds img {
+    width: 38px;
+}
+
+
+.section16 {
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+.heropart {
+    position: relative;
+    background-image: url(../dc_tsl/image/stress_bg.png);
+    background-size: cover;
+    padding: 45px 0 25px;
+    background-repeat: no-repeat;
+    width: 100%;
+    background-position: bottom right;
+}
+/* ==================================================
+  section17 Styling
+================================================== */
+.section17 {
+    background-color: #f7f7f7;
+    padding-top: 50px;
+    padding-bottom: 42px;
+}
+
+.meditate-or h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 7px 10px;
+    font-size: 28px;
+    line-height: 40px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.someting-rel {
+    width: 85%;
+    margin: 0 auto;
+}
+.stress-boxd {
+    box-shadow: 0 0 15px #bbb7b7;
+    background-color: #fff;
+    padding: 20px;
+    height: 490px;
+}
+.stresstextd p {
+    font-size: 19px;
+    color: #292929;
+    text-align: center;
+    line-height: 25px;
+    margin-bottom: 20px;
+}
+.great-qust1 {
+    margin-bottom: 25px;
+}
+.stressimg img {
+    width: 100%;
+}
+
+.stressimg {
+    margin-bottom: 20px;
+}
+
+.great-qust p {
+    font-size: 20px;
+    line-height: 28px;
+    color: #292929;
+    text-align: center;
+}
+
+.great-qust1 p {
+    font-size: 20px;
+    line-height: 28px;
+    color: #d94885;
+    text-align: center;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.answe-number {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.great-qust {
+    margin: 25px 0px 23px;
+}
+
+.unlessyou p {
+    text-align: center;
+    color: #d94a87;
+    font-weight: 600;
+    font-size: 20px;
+    margin-top: 45px;
+}
+
+/* ==================================================
+  section18 Styling
+================================================== */
+.section18 {
+    background-color: #f7dae7;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.thyroid-chacedhead h5 {
+    font-size: 28px;
+    color: #d94a86;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 900;
+    line-height: 44px;
+    text-transform: capitalize;
+}
+
+span.thybg1 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    line-height: 40px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+p.dilygha {
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+/* ==================================================
+  section19 Styling
+================================================== */
+.section19 {
+    background-color: #f7f7f7;
+    padding-bottom: 20px;
+}
+.unfortunatly-head h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 20px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    line-height: 44px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+.unfortunatly-text {
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+.unfortunatly-text p {
+    font-size: 23px;
+    color: #292929;
+    text-align: center;
+}
+.plastic-img1 {
+    margin-top: 40px;
+}
+.plastic-hed h6 {
+    font-weight: 900;
+    color: #f00;
+    font-size: 21px;
+    text-transform: uppercase;
+}
+.tvimg {
+    margin-top: 40px;
+}
+span.cutd img {
+    width: 20px;
+    margin-top: -4px;
+}
+.plastic-img1 img {
+    width: 100%;
+}
+.plastic-img img {
+    width: 100%;
+}
+
+.plastic-hed {
+    margin-bottom: 20px;
+}
+
+/* ==================================================
+  section20 Styling
+================================================== */
+.section20 {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.section20 .plastic-section .col-sm-5 {
+    padding-left: 0;
+}
+
+.section20 .plastic-left {
+    margin-top: 100px;
+}
+
+/* ==================================================
+  section21 Styling
+================================================== */
+.section21 {
+    background-color: #f7f7f7;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+.plastic-section .col-sm-7 {
+    padding-left: 0;
+}
+
+/* ==================================================
+  section22 Styling
+================================================== */
+.hero5 {
+    position: relative;
+    background-image: url(../dc_tsl/image/Dcpink_bg.png);
+    background-size: cover;
+    padding: 25px 0 8px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+}
+
+.householed h5 {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+.householed h3 {
+    background-color: #ffffff;
+    color: #d94885;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 27px;
+    font-weight: 800;
+    text-align: center;
+    margin-top: 0;
+    text-transform: uppercase;
+    line-height: 38px;
+    width: 75%;
+    margin: 0 auto;
+}
+
+.householed-ineer {
+    text-align: center;
+}
+
+.householed-ineer p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+span.whn {
+    text-transform: uppercase;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+p.lit {
+    color: #ffffffbf;
+    font-size: 18px;
+}
+
+.householed {
+    margin-bottom: 25px;
+}
+
+/* ==================================================
+  section23 Styling
+================================================== */
+.wondering-pfas{
+   
+    background-image: url(../dc_tsl/image/ekaterina_bolovtsova.png);
+    background-size: cover;
+    padding: 0px 0 8px;
+ 
+    background-position: center top;
+}
+.wondering-pfasig img {
+    width: 100%;
+}
+p.evrt {
+    font-weight: 700;
+    font-size: 21px;
+    margin-bottom: 4px;
+}
+.wondering-pfashd h5 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    line-height: 40px;
+    background-color: #d94885;
+    margin: 0;
+    padding: 25px 79px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.wondering-pfas {
+    box-shadow: 0 0 15px #bbb7b7;
+    background-color: #fff;
+    border-radius: 10px;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 15px;
+    position: relative;
+    padding-bottom: 43px;
+    margin-bottom: 65px;
+}
+
+.majortiy-sectiond {
+    width: 93%;
+    margin: 0 auto;
+}
+
+.chemicals-pink h6 {
+    font-size: 25px;
+    color: #d94885;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    line-height: 42px;
+    text-transform: capitalize;
+}
+
+.couchyu p {
+    font-size: 20px;
+    color: #292929;
+    margin-bottom: 0;
+    margin-left: 20px;
+    text-align: center;
+}
+
+span.couchbld {
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+p.pinktext {
+    color: #d94885;
+    font-weight: 600;
+}
+
+.wondering-pfassection {
+    padding: 25px 25px 20px;
+}
+
+.look-fellbt-head h5 {
+    font-size: 28px;
+    color: #d94885;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 900;
+    line-height: 43px;
+    text-transform: capitalize;
+}
+
+span.pikbg {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.section23 {
+    padding-top: 57px;
+    padding-bottom: 40px;
+}
+
+.look-fellbtr {
+    margin-bottom: 30px;
+}
+
+.dwon-arwo {
+    position: absolute;
+    bottom: -66px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.majortiy-sectiond.clearfix {
+    position: relative;
+}
+
+.dwon-arwo img {
+    width: 84%;
+}
+
+.wondering-pfasright {
+    margin-top: 10px;
+}
+
+.dozen-head h6 {
+    background-color: #292929;
+    color: #fff;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.rhing-like p {
+    font-size: 20px;
+}
+
+.dozen-img {
+    text-align: center;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.dozen-img img {
+    width: 100%;
+}
+
+.dozen-crass p {
+    background-color: #de5c9c;
+    font-size: 17px;
+    color: #fff;
+    text-align: center;
+    padding: 6px 0px;
+    border-radius: 4px;
+}
+
+.dozen-crass {
+    position: absolute;
+    bottom: -18%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 25%;
+}
+
+.imagin-textd h6 {
+    color: #da4b87;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 35px;
+    text-align: center;
+}
+
+span.dzicondim img {
+    width: 30px;
+    margin-left: 10px;
+    margin-top: 6px;
+}
+
+span.dzicondim {
+    width: 10%;
+    float: left;
+}
+
+span.dzi-txg {
+    width: 90%;
+}
+
+.dozens-section {
+    width: 73%;
+    margin: 0 auto;
+}
+
+.rhing-like {
+    margin-bottom: 20px;
+}
+
+/* ==================================================
+  section24 Styling
+================================================== */
+.section24 {
+    background-color: #f7f7f7;
+    padding-top: 32px;
+    padding-bottom: 70px;
+}
+
+.detoxifying-nver h5 {
+    font-size: 28px;
+    color: #d94885;
+    text-align: center;
+    font-weight: 900;
+    line-height: 42px;
+    text-transform: capitalize;
+}
+
+.detoxifying-nver {
+    margin-bottom: 35px;
+}
+span.eayyy {
+    text-transform: uppercase;
+    font-weight: 700;
+}
+span.pinkbg {
+    background-color: #d94885;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.doctors-helth {
+    box-shadow: 0 0 15px #bbb7b7;
+    background-color: #fff;
+    margin: 0 auto;
+    padding-top: 16px;
+    padding-bottom: 20px;
+    margin-top: 30px;
+}
+
+.doctors-head h6 {
+    font-size: 25px;
+    color: #d94885;
+    text-align: center;
+    line-height: 42px;
+    text-transform: uppercase;
+    text-decoration: underline;
+    margin-bottom: 35px;
+}
+
+span.overcortsal {
+    background-color: #d94885;
+    color: #fff;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.doctors-rights img {
+    width: 100%;
+}
+
+p.pinkbld {
+    color: #d94885;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ==================================================
+  section25 Styling
+================================================== */
+.eatingheadfod h5 {
+    font-size: 25px;
+    color: #d94885;
+    text-align: left;
+    line-height: 42px;
+    text-decoration: underline;
+}
+
+.someniera-list ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    list-style: none;
+}
+
+.someniera-list ul li:before {
+    content: '';
+    width: 26px;
+    height: 26px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/pinkticks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -40px;
+}
+
+.eatinghead-left img {
+    width: 100%;
+}
+
+.it-call p {
+    background-color: #d94885;
+    color: #fff;
+    padding: 7px 10px;
+    border-radius: 4px;
+    width: 45%;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.eatinghead-inner {
+    margin-bottom: 40px;
+}
+
+.eatinghead-inner .col-sm-7 {
+    margin-top: 12px;
+}
+
+.someniera-list {
+    padding-left: 40px;
+}
+
+.eatingheadfod {
+    margin-bottom: 40px;
+}
+
+.under-listd ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    list-style: none;
+}
+
+.allit-can h6 {
+    color: #da4d88;
+    font-size: 23px;
+    line-height: 30px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.under-listd {
+    margin-bottom: 30px;
+    padding-left: 36px;
+}
+
+.eatinghead-inner .col-sm-5 {
+    padding-left: 0;
+}
+
+.section25 {
+    background-color: #fff;
+    padding: 55px 0px 45px;
+}
+
+.under-listd ul li:before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    margin-left: -36px;
+    background-image: url(../dc_tsl/image/pluspinks.svg);
+    margin-top: 5px;
+}
+
+/* ==================================================
+  section26 Styling
+================================================== */
+
+.hero6 {
+    position: relative;
+    background-image: url(../dc_tsl/image/leavesbackground.png);
+    background-size: cover;
+    padding: 45px 0 40px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+}
+
+.recent-randomizedhead h5 {
+    font-size: 25px;
+    color: #d94885;
+    text-align: center;
+    line-height: 40px;
+    text-decoration: underline;
+    margin-bottom: 35px;
+}
+
+.recent-randomizedlist ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.recent-randomizedlist ul li:before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    margin-left: -36px;
+    background-image: url(../dc_tsl/image/pluspinks.svg);
+    margin-top: 5px;
+}
+
+.recent-randomizedlist {
+    padding-left: 36px;
+}
+
+.therapeutic-right {
+    margin-top: 60px;
+}
+
+p.studioes {
+    text-decoration: underline;
+}
+span.pinkbgs {
+    background-color: #d94885;
+    color: #fff;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 0;
+}
+/* ==================================================
+  section27 Styling
+================================================== */
+.therapeutic-heads h6 {
+    background-color: #75a25e;
+    color: #fff;
+    padding: 12px 10px;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 0;
+    line-height: 35px;
+}
+.therapeutic-section {
+    border: 2px solid #75a25e;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.therapeutic-left ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    list-style: none;
+}
+
+.therapeutic-inner {
+    padding: 17px 0px 0px 45px;
+}
+
+p.when-means {
+    font-weight: 600;
+}
+
+.therapeutic-bottoms {
+    padding-bottom: 15px;
+}
+p.butnotsd {
+    color: #d94885;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 33px;
+}
+.therapeutic-left ul li:before {
+    content: '';
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/greenticks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -40px;
+    margin-top: 5px;
+}
+
+p.somni-tsd {
+    color: #da4d88;
+}
+
+.therapeutic-right img {
+    width: 100%;
+}
+
+.justtarget-head h6 {
+    font-size: 20px;
+    margin-bottom: 0px;
+}
+
+.section27 {
+    padding-top: 60px;
+    padding-bottom: 30px;
+}
+
+.justtarget-section {
+    margin-top: 50px;
+}
+
+.justtarget-head {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.justtarget-head h5 {
+    color: #da4b87;
+    font-size: 20px;
+    margin-bottom: 0;
+    margin-top: 5px;
+}
+
+.justtarget-head p {
+    font-size: 20px;
+}
+
+/* ==================================================
+  section28 Styling
+================================================== */
+.hero7 {
+    position: relative;
+    background-image: url(../dc_tsl/image/cutomeri.png);
+    background-size: cover;
+    padding: 35px 0 30px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+}
+
+.factsomnifera-head h5 {
+    font-size: 25px;
+    color: #d94885;
+    text-align: center;
+    line-height: 40px;
+    margin-bottom: 40px;
+}
+
+.factsomnifera-box {
+    box-shadow: 0 0 15px #bbb7b7;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 14px 0px 12px;
+    margin-bottom: 30px;
+}
+
+.powerfulltext1 p {
+    color: #da4b87;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.powerfulltext2 p {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.powerfulltext3 p {
+    font-size: 20px;
+    color: #000000;
+    line-height: 28px;
+}
+
+.factsomnifera-left1 {
+    text-align: center;
+    margin-top: 43px;
+}
+
+.factsomnifera-left2 {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.factsomnifera-left3 {
+    text-align: center;
+    margin-top: 27px;
+}
+
+.factsomnifera-left4 {
+    text-align: center;
+    margin-top: 27px;
+}
+
+.factsomnifera-left5 {
+    margin-top: 50px;
+    text-align: center;
+}
+
+p.pinalso {
+    color: #da4b87;
+}
+.qustionmark {
+    position: absolute;
+    bottom: -10%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* ==================================================
+  section29 Styling
+================================================== */
+.realyeatinghead h5 {
+    font-size: 25px;
+    color: #d94885;
+    text-align: center;
+    line-height: 40px;
+    margin-bottom: 22px;
+}
+
+.section29 {
+    background-color: #fff;
+    padding-top: 55px;
+}
+.realyeating-section {
+    padding-bottom: 40px;
+}
+
+p.hardpurc {
+    text-decoration: underline;
+}
+
+spna.norally {
+    font-weight: 700;
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+/* ==================================================
+  section30 Styling
+================================================== */
+p.evnbld {
+    font-size: 23px;
+    line-height: 30px;
+    font-weight: 600;
+}
+
+p.evnbligt {
+    color: #ffffffd9;
+}
+
+.therapeutic-dosh h5 {
+    background-color: #ffffff;
+    color: #d94885;
+    padding: 18px 10px;
+    border-radius: 4px;
+    font-size: 27px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+    line-height: 38px;
+    width: 97%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+
+.therapeuticimg img {
+    width: 100%;
+}
+
+.therapeutic-dostxt p {
+    font-size: 20px;
+    color: #ffffff;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.therapeutic-dostxt {
+    margin-top: 15px;
+}
+.powerfulltextdd p {
+    color: #da4b87;
+    font-size: 20px;
+   
+    margin-bottom: 20px;
+}
+.section30 {
+    background-color: #d94885;
+    padding-top: 40px;
+    padding-bottom: 35px;
+    position: relative;
+}
+
+.qustionmark1 {
+    position: absolute;
+    bottom: -15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.qustionmark1 img {
+    width: 85%;
+}
+
+/* ==================================================
+  section31 Styling
+================================================== */
+.becarfull-stillh h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+    width: 39%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+
+.becarfull-stilltext p {
+    font-size: 20px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.becarfull-stillb p {
+    font-size: 20px;
+    color: #292929;
+    text-align: center;
+    line-height: 20px;
+}
+
+.becarfull-stillbig h6 {
+    font-size: 24px;
+    color: #292929;
+    text-align: center;
+}
+
+.becarfull-stillimg {
+    text-align: center;
+}
+
+.section31 {
+    background-color: #fff;
+    padding-top: 65px;
+    padding-bottom: 40px;
+}
+
+.becarfull-stillimg img {
+    width: 40%;
+}
+
+.becarfull-stillimg {
+    margin: 25px 0;
+}
+
+p.butfildf {
+    color: #d94885;
+    font-size: 24px;
+}
+
+.becarfull-stilksm h6 {
+    font-size: 24px;
+    text-align: center;
+    color: #292929;
+    border: 4px solid #d94885;
+    padding: 16px 0px;
+    width: 24%;
+    margin: 0 auto;
+}
+
+.ksmtext {
+    margin-top: 10px;
+}
+
+.becarfull-stilksm {
+    margin: 40px 0px 40px;
+}
+
+.ksmimgd img {
+    width: 100%;
+}
+
+.ksm-result h6 {
+    color: #292929;
+    text-align: center;
+    font-size: 18px;
+    line-height: 27px;
+    margin-top: 12px;
+}
+
+/* ==================================================
+  section32 Styling
+================================================== */
+.section32 {
+    background-color: #f7f7f7;
+}
+
+.evalatedbeenhad h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 10px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+    width: 80%;
+    margin: 0 auto;
+}
+.evalatedbeenhad {
+    margin-bottom: 40px;
+}
+.evalatedbeenhad1 h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 1px 10px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+    width: 10%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+
+.evalatedbeen-section {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.evalatedimg img {
+    width: 100%;
+}
+
+.evalatedbeen-section .col-sm-4 {
+    padding: 0;
+}
+
+.evalatedprob p {
+    font-size: 20px;
+    text-align: center;
+    color: #292929;
+    margin-top: 10px;
+}
+
+.evalatedsup p {
+    color: #d94885;
+    font-size: 20px;
+    text-align: center;
+    line-height: 28px;
+}
+
+.section32 {
+    background-color: #f7f7f7;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+
+/* ==================================================
+  section33 Styling
+================================================== */
+.hero8 {
+    background-image: url(../dc_tsl/image/pinkbgplans.png);
+    background-size: cover;
+    padding: 50px 0 30px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+}
+
+.bioavailablel-list ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    list-style: none;
+}
+
+.bioavailablehonest p {
+    font-size: 22px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 25px;
+}
+
+.bioavailableprob h6 {
+    font-size: 22px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 21px;
+}
+
+.bioavailableksm p {
+    font-size: 20px;
+    color: #292929;
+    text-align: center;
+    line-height: 20px;
+}
+
+.bioavailabledoes h6 {
+    font-size: 22px;
+    color: #d94885;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+.bioavailablel-list ul li:before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    margin-left: -36px;
+    background-image: url(../dc_tsl/image/pluspinks.svg);
+    margin-top: 5px;
+}
+
+.bioavailablel-list {
+    padding-left: 36px;
+}
+
+.bioavailablel-list {
+    padding-bottom: 15px;
+}
+
+/* ==================================================
+  section34 Styling
+================================================== */
+.hero14 {
+    background-image: url(../dc_tsl/image/woodbanner.png);
+    background-size: cover;
+    padding: 35px 0 30px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+}
+.supplement-box {
+    box-shadow: 0px 4px 5px #bbb7b7;
+    background-color: #fff;
+    border-radius: 5px 5px 0px 0px;
+    width: 75%;
+    margin: 0 auto;
+    margin-top: 15px;
+}
+
+.supplement-heading h5 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 24px;
+    line-height: 40px;
+    background-color: #75a25e;
+    margin: 0;
+    padding: 20px 23px;
+    border-radius: 5px 5px 0px 0px;
+}
+
+.supplement-list ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+    font-weight: 600;
+}
+
+.supplement-inner {
+    padding: 35px 30px 16px;
+}
+
+.supplement-list ul li:before {
+    content: '';
+    width: 27px;
+    height: 27px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/greenticks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -45px;
+}
+
+.supplement-list {
+    padding-left: 104px;
+}
+
+span.lightson {
+    color: #d94885;
+    font-weight: 600;
+}
+
+.section34 {
+    padding-top: 50px;
+    padding-bottom: 65px;
+    background-color: #fff;
+}
+
+.supplement-inner .tsl-textc {
+    padding-bottom: 20px;
+}
+
+/* ==================================================
+  section35 Styling
+================================================== */
+.hero9 {
+    background-image: url(../dc_tsl/image/menlifes.png);
+    background-size: cover;
+    padding: 50px 0 30px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+}
+
+.knew-heading h5 {
+    font-size: 28px;
+    color: #292929;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 42px;
+    text-transform: capitalize;
+}
+
+.knew-heading {
+    margin-bottom: 40px;
+}
+
+p.someproud {
+    color: #d94885;
+    font-size: 22px;
+}
+
+p.finldid {
+    font-size: 22px;
+}
+
+/* ==================================================
+  section36 Styling
+================================================== */
+.thyrozin-bottles {
+    background-color: #d94885;
+    padding-top: 80px;
+    padding-bottom: 30px;
+}
+
+.thyrozin-bottlesinner {
+    background-color: #f7f7f7;
+    width: 80%;
+    margin: 0 auto;
+    box-shadow: 0px 0px 12px #bbb7b7;
+    border-radius: 5px 5px 0px 0px;
+    padding-bottom: 18px;
+}
+
+.thyrozincall h4 {
+    background-color: #ffffff;
+    color: #292929;
+    padding: 20px 10px 8px;
+    border-radius: 4px;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+
+.thyrozinimg {
+    text-align: center;
+    padding-top: 60px;
+}
+
+.thyrozinshort {
+    padding-bottom: 16px;
+}
+
+.thyrozinimg img {
+    width: 70%;
+}
+
+.thyrozinlist ul li {
+    font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.thyrozinlist {
+    width: 70%;
+    margin: 0 auto;
+}
+
+.thyrozinlist ul li:before {
+    content: '';
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/pinkticks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -40px;
+}
+
+.thyrozinlist {
+    padding-left: 135px;
+}
+
+.thyrozinshort h5 {
+    text-align: center;
+    color: #fff;
+    font-size: 24px;
+    line-height: 33px;
+}
+
+.thyrozinwight {
+    text-align: center;
+}
+
+.thyrozinwight p {
+    color: #fff;
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 10px;
+}
+
+.section36 {
+    padding-top: 64px;
+    padding-bottom: 55px;
+    background-color: #fff;
+}
+
+span.smilyicons img {
+    width: 60px;
+}
+
+.thyrozintimes {
+    padding-top: 45px;
+}
+
+.thyrozinwighthead h6 {
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    line-height: 30px;
+    margin-top: 30px;
+}
+
+/* ==================================================
+  section37 Styling
+================================================== */
+
+.ingradients-imgs img {
+    width: 100%;
+}
+.ingradients-box {
+    box-shadow: 0 0 7px #d6cecee3;
+    background-color: #fff;
+    padding: 20px;
+    height: 423px;
+}
+.ingradients-headinds h5 {
+    color: #292929;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.ingradients-headinds p {
+    color: #292929;
+    font-size: 20px;
+    text-align: center;
+    line-height: 28px;
+}
+
+.ingradients-headinds {
+    padding-bottom: 35px;
+}
+.ingradients-head h6 {
+    color: #292929;
+    font-size: 18px;
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 2px;
+}
+
+.ingradients-head p {
+    color: #292929;
+    font-size: 20px;
+    text-align: center;
+    line-height: 28px;
+}
+
+.ingradients-texts {
+    padding-top: 10px;
+}
+.ingradients-boxs {
+    margin-bottom: 55px;
+}
+/* ==================================================
+  section38 Styling
+================================================== */
+
+
+/* ==================================================
+  section39 Styling
+================================================== */
+.hero10 {
+    background-image: url(../dc_tsl/image/doctorsdlence.png);
+    background-size: cover;
+    padding: 50px 0 49px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+    position: relative;
+}
+.qustionmarks {
+    position: absolute;
+    bottom: -60px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.qustionmarks img {
+    width: 80%;
+}
+.powerful-heading h5 {
+    font-size: 28px;
+    color: #292929;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 42px;
+    text-transform: capitalize;
+}
+
+.wondering h6 {
+    font-size: 22px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 36px;
+}
+
+.qustionmark img {
+    width: 80%;
+}
+.qustionmark {
+    position: absolute;
+    bottom: -60px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.powerfultexs .tsl-textc {
+    padding-bottom: 20px;
+}
+
+/* ==================================================
+  section40 Styling
+================================================== */
+.yourself-sections {
+    box-shadow: 0 0 15px #bbb7b7;
+    background-color: #fff;
+    border-radius: 10px;
+    width: 91%;
+    margin: 0 auto;
+    margin-top: 15px;
+    position: relative;
+    padding-bottom: 30px;
+}
+
+.get-thyox h5 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 24px;
+    line-height: 40px;
+    background-color: #d94885;
+    margin: 0;
+    padding: 15px 79px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.alongtx h6 {
+    color: #db518b;
+    text-align: center;
+    font-size: 20px;
+}
+
+span.demondpink {
+    color: #db518b;
+    font-weight: 700;
+}
+
+.formulationstext p {
+    background-color: #d94885;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 20px;
+    line-height: 28px;
+    width: 39%;
+}
+
+.formulations-list ul li {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.formulations-botm p {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.formulationshading h6 {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.yourself-inner {
+    padding: 30px 36px 0px;
+}
+
+.formulations-list ul li:before {
+    content: '';
+    width: 26px;
+    height: 26px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/greenticks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -40px;
+    margin-top: 4px;
+}
+
+.formulations-list {
+    padding-left: 40px;
+    margin-top: 20px;
+}
+
+.section40 {
+    background-color: #fff;
+    padding-top: 70px;
+    padding-bottom: 60px;
+}
+
+.formulations-botm {
+    margin-bottom: 40px;
+}
+
+.along-iner {
+    padding-bottom: 40px;
+}
+
+/* ==================================================
+  section41 Styling
+================================================== */
+.hero11 {
+    background-image: url(../dc_tsl/image/oppbg.png);
+    background-size: cover;
+    padding: 30px 0 25px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+}
+
+.sharingver h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 30px 10px;
+    font-size: 28px;
+    text-align: center;
+    margin-top: 0;
+    line-height: 40px;
+    margin-bottom: 0px;
+    text-transform: uppercase;
+}
+
+p.shoilsh {
+    font-size: 22px;
+}
+
+.momenttxt {
+    padding-bottom: 10px;
+}
+
+p.whileyous {
+    font-size: 22px;
+}
+
+/* ==================================================
+  section43 Styling
+================================================== */
+.discover-head h5 {
+    font-size: 25px;
+    color: #292929;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 42px;
+    text-transform: capitalize;
+}
+
+.discover-parts {
+    width: 72%;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
+.discoverimg img {
+    width: 80%;
+}
+
+.discoverimg {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.discover-text p {
+    font-size: 18px;
+    color: #292929;
+    text-align: center;
+    line-height: 25px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.discoverwithn {
+    padding-top: 23px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.redommendd {
+    background-color: #d94885;
+    box-shadow: 0 0 15px #bbb7b7;
+    padding: 20px 15px 0px;
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.recoment-get p {
+    font-size: 20px;
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+    line-height: 28px;
+}
+
+.section43 {
+    background-color: #fff;
+    padding-top: 50px;
+    padding-bottom: 65px;
+}
+
+/* ==================================================
+  section44 Styling
+================================================== */
+.beingsaid-texts p {
+    font-size: 20px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.beingsaid-head h6 {
+    font-size: 22px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+.beingsaidimg {
+    text-align: center;
+    margin: 30px 0px 25px;
+}
+
+.beingsaidimg img {
+    width: 40%;
+}
+
+.section44 {
+    background-color: #f7f7f7;
+    padding-top: 30px;
+    position: relative;
+    padding-bottom: 40px;
+}
+
+/* ==================================================
+  section45 Styling
+================================================== */
+.hero12 {
+    background-image: url(../dc_tsl/image/ladyfly.png);
+    background-size: cover;
+    padding: 70px 0 40px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+}
+p.butsbo {
+    color: #d94885;
+}
+.putshoul h6 {
+    font-size: 20px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+    padding-top: 10px;
+}
+
+/* ==================================================
+  section46 Styling
+================================================== */
+.supporthunder {
+    border: 3px solid #ff0606;
+    width: 80%;
+    margin: 0 auto;
+    padding: 25px 5px 10px;
+    margin-top: 20px;
+}
+
+.supporthunder .col-sm-8 {
+    width: 75%;
+}
+
+.section46 {
+    padding-bottom: 55px;
+    background-color: #fff;
+    padding-top: 55px;
+}
+
+.supporthunder .col-sm-4 {
+    width: 25%;
+}
+
+.crosss-bottle {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.crosss-bottle img {
+    width: 100%;
+}
+
+/* ==================================================
+  section47 Styling
+================================================== */
+.reasons h5 {
+    font-size: 25px;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 42px;
+    text-transform: capitalize;
+    padding: 0;
+    margin-top: 0;
+}
+.resandhhhh {
+    background-color: #d94885;
+    padding: 9px 0px 30px;
+}
+.ressonsdd h5 {
+    font-size: 25px;
+    color: #fff;
+    text-align: center;
+    line-height: 42px;
+    text-transform: capitalize;
+    margin-bottom: 0;
+}
+
+.reasons h5 {
+    background-color: #ffffff;
+    color: #d94885;
+    width: 50%;
+    margin: 0 auto;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    line-height: 35px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+}
+/* ==================================================
+  section48 Styling
+================================================== */
+.enouht-list ul li {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.until-heading h6 {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.enougtright img {
+    width: 100%;
+}
+
+.enouht-list ul li:before {
+    content: '';
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/iconcross.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-left: -35px;
+    margin-top: 2px;
+}
+
+.enouht-list {
+    padding-left: 35px;
+    padding-bottom: 5px;
+}
+
+.section48 {
+    background-color: #fff;
+    padding: 15px 0px 40px;
+}
+
+.enougtleft {
+    margin-top: 33px;
+}
+
+/* ==================================================
+  section49 Styling
+================================================== */
+.herosd {
+    background-image: url(../dc_tsl/image/mantiredexercising.png);
+    background-size: cover;
+    padding: 20px 0 30px;
+    color: #fff;
+    background-repeat: no-repeat;
+    width: 100%;
+    background-position: bottom right;
+}
+
+.section49 {
+    background-color: #f7f7f7;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.swingsabout h6 {
+    font-size: 22px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.swingspinks h6 {
+    font-size: 21px;
+    color: #d94885;
+    line-height: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.swings-text {
+    margin-top: 57px;
+}
+
+/* ==================================================
+  section50 Styling
+================================================== */
+.glands-list ul li {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.glandsrember p {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+    padding-left: 36px;
+}
+
+.glands-section {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.glands-list ul li:before {
+    content: '';
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/greenticks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -45px;
+    margin-top: 4px;
+}
+
+.glands-list {
+    padding-left: 45px;
+}
+
+.glandstext .tsl-textc {
+    margin-bottom: 30px;
+}
+
+.section50 {
+    background-color: #fff;
+    padding: 40px 0px 25px;
+}
+
+/* ==================================================
+  section51 Styling
+================================================== */
+.section51 {
+    padding-top: 40px;
+    background: #f7f7f7;
+    padding-bottom: 55px;
+}
+
+span.perbtls {
+    color: #d94a86;
+    font-size: 22px;
+}
+
+.undertandtext {
+    padding-bottom: 12px;
+}
+
+.mirro-lefts img {
+    width: 100%;
+}
+
+h6.listper {
+    font-size: 22px;
+    color: #292929;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+
+/* ==================================================
+  section52 Styling
+================================================== */
+.goingsomrting-section {
+    background-color: rgba(255, 255, 255, 0.94);
+    border-color: rgb(217 72 133);
+    border-width: 3px;
+    border-style: dashed;
+    padding: 12px 10px 35px;
+}
+
+.section52 {
+    padding: 60px 0px 60px;
+    background-color: #fff;
+}
+
+.goingsomrting-heading h5 {
+    font-size: 25px;
+    color: #292929;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 40px;
+    text-transform: capitalize;
+}
+
+b.perbo {
+    font-size: 25px;
+}
+
+.goingsomrting-text {
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
+.metabolism-starthead h6 {
+    text-align: center;
+    font-size: 24px;
+    color: #da4c88;
+    line-height: 35px;
+    text-decoration: underline;
+    text-transform: capitalize;
+}
+
+.metabolism-start {
+    margin-top: 35px;
+}
+
+span.spcl {
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* ==================================================
+  section53 Styling
+================================================== */
+.nation-truth h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 24px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 30px;
+}
+
+p.butboth {
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.section53 {
+    background-color: #f7f7f7;
+    padding: 60px 0px 50px;
+}
+
+/* ==================================================
+  section54 Styling
+================================================== */
+.section54 {
+    background-color: #fff;
+    padding: 50px 0px 50px;
+}
+
+.packagetext {
+    padding-top: 32px;
+    margin-bottom: 30px;
+}
+
+.backed-section {
+    background-color: #f7f7f7;
+    border-color: rgb(217 72 133);
+    border-width: 2px;
+    border-style: dashed;
+    padding: 40px 35px 30px;
+    margin: 0 auto;
+    margin-bottom: 70px;
+}
+
+.backed-list ul li {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+
+.emailadres-rights img {
+    width: 90%;
+}
+
+.backed-list ul li:before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/vectors.svg);
+    background-size: contain;
+    background-position: center;
+    margin-left: -28px;
+    background-repeat: no-repeat;
+    margin-top: 5px;
+}
+
+.emailadres-rights {
+    text-align: center;
+}
+
+.backed-moeny h5 {
+    font-size: 25px;
+    color: #292929;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 40px;
+    text-transform: capitalize;
+}
+
+.doesend-heading h5 {
+    background-color: #d94885;
+    color: #fff;
+    padding: 20px 10px;
+    border-radius: 4px;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: capitalize;
+    margin: 0 auto;
+    margin-bottom: 35px;
+    line-height: 35px;
+}
+
+span.simlyd {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.backed-list {
+    padding-left: 28px;
+}
+
+span.clickons {
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.emailadress-section .col-sm-8 {
+    padding-left: 0;
+}
+
+.major-section {
+    background-color: #d94885;
+    color: #fff;
+    padding: 20px 10px 3px;
+    border-radius: 4px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.major-headins h6 {
+    background-color: #ffffff;
+    color: #d94885;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 0;
+    text-transform: uppercase;
+    line-height: 38px;
+    width: 94%;
+    margin: 0 auto;
+    margin-bottom: 25px;
+    text-decoration: underline;
+}
+
+.mejore-texts p {
+    font-size: 20px;
+    color: #ffffffde;
+    text-align: center;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+.shoots-texts {
+    margin-bottom: 45px;
+}
+
+.mejore-texts p b {
+    color: #fff;
+    font-size: 19px;
+}
+.wgyttt {
+    color: #d94885;
+}
+/* ==================================================
+  section55 Styling
+================================================== */
+.hero13 {
+    background-image: url(../dc_tsl/image/handbanner.png);
+    background-size: cover;
+    padding: 35px 0 30px;
+    color: #fff;
+    width: 100%;
+    background-position: center top;
+}
+.americant-list ul li:before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    background-image: url(../dc_tsl/image/pluspinks.svg);
+    background-size: cover;
+    background-position: center;
+    margin-left: -30px;
+    margin-top: 7px;
+}
+
+.americant-list ul li {
+    font-size: 20px;
+    color: #292929;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+span.waitindg {
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.american-section h6 {
+    font-size: 23px;
+    color: #d94b87;
+    line-height: 28px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.americant-list {
+    padding-left: 30px;
+    padding-bottom: 10px;
+}
+
+p.supamirca {
+    text-decoration: underline;
+}
+
+/* ==================================================
+  section56 Styling
+================================================== */
+.section56 {
+    background-color: #fff;
+    padding: 20px 0px 20px;
+}
+span.goinpinkd {
+    background-color: #d94885;
+    color: #fff;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 0;
+}
+b.chnfghj {
+    color: #d94885;
+}
+.tsl-textc h6 {
+    font-size: 18px;
+    color: #292929;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 35px;
+}
+.stuck h6 {
+    margin-top: 23px;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #292929;
+}
+.amanda-left {
+    margin-top: 132px;
+}
+/* ==================================================
+  section57 Styling
+================================================== */
+.lastoffer-section {
+    background: #fbecf3;
+    padding: 30px 0px 70px;
+}
+
+.lastoffer-section .price-box {
+    border: none;
+}
+.adrenalgl-rigtss img {
+    width: 100%;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 500px) {
+sapn.crass img {
+    width: 7% !important;
+}
+}
+@media only screen and (min-width: 501px) and (max-width: 940px) {
+   
+    
+    
+.container {
+    max-width: 100% !important;
+}
+.section1 .col-sm-8 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.section1 .col-sm-4 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-8 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.section2 .col-sm-6 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-4 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-5 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-7 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.adrenalgl-left img {
+    width: 100%;
+}
+
+.col-sm-2 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-10 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.col-sm-6 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}
+
+.lastofer-parts {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+}    
+}
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+ .lastoffer-section {
+    padding: 30px 0px 15px;
+}
+.amanda-left {
+    margin-top: 0px;
+}
+.mikestart h2 {
+    text-align: left;
+    font-size: 22px;
+    line-height: 32px;
+    width: 100% !important;
+}
+.hero {
+    background-image: unset;
+    background-color: #fff;
+    padding: 18px 0 30px;
+}
+.mikestart h1 {
+
+    border-radius: 4px;
+    font-size: 23px;
+    line-height: 32px;
+    width: 100% !important;
+}
+.amanda-left {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.metahorms {
+    padding: 0px 15px;
+}
+.butproud h4 {
+    font-size: 18px;
+    line-height: 26px;
+}
+.disruptin h4 {
+    font-size: 18px;
+    line-height: 26px;
+}
+.guess-section {
+    padding: 0px 15px;
+}
+.dch-black h3 {
+    font-size: 23px;
+    line-height: 32px;
+}
+.tsl-heading1 h4 {
+    font-size: 23px;
+    line-height: 32px;
+}
+.tsl-heading1 h4 br {
+    display: none;
+}
+.tsl-headingss h4 {
+    font-size: 23px;
+    line-height: 32px;
+}
+.section3 {
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+.section4 .container {
+    padding: 15px 15px 12px;
+}
+.rebooting {
+    background-color: #eaeaea !important;
+    width: 92% !important;
+}
+
+.section7 {
+    padding-bottom: 50px;
+}
+.sectionss7 {
+    padding-top: 25px;
+    padding-bottom: 60px;
+}
+.howegood h4 {
+    font-size: 22px;
+    line-height: 32px;
+}
+.section9 {
+    padding-top: 40px;
+    padding-bottom: 55px;
+}
+.why {
+    margin: 25px 0px 20px;
+}
+.metabolism-right {
+    margin-top: 40px;
+}
+.whybtoms {
+    bottom: -7%;
+}
+.takenactuallyhd h5 {
+    font-size: 23px;
+    line-height: 32px;
+}
+.takenactuallyhd {
+    width: 90% !important;
+}
+.takenactuallyhd h4 {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.takenactually-img {
+    margin-top: 20px;
+}
+.takenactuallybtoms {
+    padding: 0 15px;
+}
+.dysfunctional-heading h5 br {
+    display: none;
+}
+.heropart {
+    background-image: unset;
+    background-color: #fff;
+}
+.thinking-sarsh h6 {
+    font-size: 22px;
+    line-height: 32px;
+}
+.stress-boxd {
+    height: auto !important;
+    margin-bottom: 40px;
+}
+
+.unlessyou p {
+    margin-top: 0px;
+}
+.section17 {
+    padding-bottom: 30px;
+}
+.section23 {
+    padding-top: 30px;
+}
+.couchyu p {
+    margin-left: 0px;
+    
+}
+
+.eatingheadfod span.pinkbgs {
+    background-color: transparent;
+    color: #d94885;
+}
+.hero10 {
+    padding: 30px 0 49px;
+}
+.sharingver h5 br {
+    display: none;
+}
+.swings-text {
+    margin-top: 25px;
+}
+.section52 {
+    padding: 45px 0px 60px;
+}
+.free-shop {
+    width: 83% !important;
+}
+
+
+.amanda-left span.bgtext {
+    background-color: transparent;
+    color: #292929 !important;
+    padding: 0px 0px !important;
+    border-radius: 0px;
+    font-weight: 600;
+} 
+  .goingsomrting-heading span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+}
+.reasons span.whitebg {
+    padding: 0;
+    font-size: 22px;
+    background-color: transparent;
+    color: #292929;
+    font-weight: 800;
+}    
+ .sarch-faw span.bgblack {
+    background-color: transparent;
+    color: #292929;
+    padding: 0px !important;
+    border-radius: 0px;
+    font-weight: 600;
+}   
+    
+.adrenalgl-left img {
+    width: 100%;
+}   
+    
+    .desktop-tables {
+        display: none !important;
+    }
+
+    .moneyleft {
+        text-align: center;
+    }
+
+    .moneyleft img {
+        width: 40%;
+    }
+
+    .money-section .col-sm-9 {
+        width: 100% !important;
+        padding: 0px 30px;
+    }
+
+    .grantee-text p {
+        text-align: center;
+    }
+
+    .copyright p {
+        font-size: 15px;
+
+    }
+
+    .mobile-tables .table-section .col-sm-4 {
+        padding-left: 0px;
+        padding-right: 0;
+    }
+    
+    .logo {
+    text-align: center;
+}
+
+.logo img {
+    width: 50% !important;
+}
+
+.need-help {
+    text-align: center;
+}
+
+.need-help h3 {
+    font-size: 20px;
+}
+
+.need-help p {
+    font-size: 20px;
+}
+
+.need-help {
+    margin-top: 30px;
+}
+section.hero .col-sm-8 {
+    width: 100% !important;
+}
+section.hero .col-sm-4 {
+    width: 100% !important;
+}
+.tsl-heading h5 {
+    font-size: 20px;
+    line-height: 32px;
+}
+span.bgtext {
+    padding: 7px 10px;
+    font-size: 20px;
+}
+span.bgblack {
+    padding: 0px; 
+}
+span.bgtext {
+    font-size: 20px;
+}
+.tsl-text p br {
+    display: none;
+}
+.amanda-right {
+    margin-top: 15px;
+}
+.lady-brsh img {
+    width: 100% !important;
+}
+.tsl-heading h4 {
+    font-size: 21px !important;
+}
+ span.bgtextz {
+    background-color: transparent;
+    color: #292929;
+    padding: 0px;
+    border-radius: 0px;
+    font-size: 21px;
+    font-weight: 800;
+    text-transform: unset;
+} 
+ .first-came span.bgtext {
+    background-color: transparent;
+    color: #ffffff !important;
+    padding: 0px 0px !important;
+    border-radius: 0px;
+    font-weight: 600;
+    text-transform: unset;
+}
+ .section2 .tsl-heading1 h3 br {
+    display: none;
+}   
+.section1 .tsl-heading h4 {
+    line-height: 32px;
+}
+.tsl-heading h4 br {
+    display: none;
+}
+.section1 .tsl-heading h4 span.bgtext {
+    font-size: 20px;
+}
+.tsl-heading1 h3 {
+    font-size: 25px;
+}
+.section2 .tsl-heading1 h3 {
+    line-height: 35px;
+}
+.tsl-heading1 h3 br {
+    display: none;
+}
+
+.fitnss p {
+    font-weight: 600;
+}
+
+.probaly-section {
+    width: 95% !important;
+    margin-bottom: 30px;
+}
+.probaly-section h3 {
+    font-size: 20px;
+    line-height: 30px;
+}
+.tell-you h3 {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section4 .container {
+    padding-left: 15px !important;
+}
+.serch-fawcett {
+    margin-top: 30px;
+}
+.section4 .container .col-sm-7 {
+    padding-right: 15px !important;
+    margin-top: 30px;
+}
+.sarch-faw h5 {
+    font-size: 25px !important;
+    margin-bottom: 18px !important;
+}
+.section4 {
+    padding-bottom: 15px;
+}
+.stared-life {
+    width: 95% !important;
+}
+.so-life {
+    width: 95% !important;
+}
+.so-life h5 {
+    font-size: 20px;
+
+}
+.tsl-center p br {
+    display: none;
+}
+.losing-head {
+    width: 100% !important;
+
+}
+.rebooting-img img {
+    width: 100% !important;
+}
+.boylady img {
+    width: 100% !important;
+}
+.stress-tooleft img {
+    width: 100% !important;
+}
+.swings-left img {
+    width: 100% !important;
+}
+ .losing-head h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.unwanted-part {
+    width: 90% !important;
+}
+.what-can h6 {
+    font-size: 22px;
+    margin-bottom: 30px;
+    line-height: 27px;
+}
+.ability-head h4 {
+    font-size: 19px;
+    line-height: 28px;
+}
+.greatly-botom {
+    margin-top: 30px;
+}
+.bodylady-text {
+    bottom: -12% !important;
+    left: 45.5% !important;
+
+}
+.many-class {
+    width: 90% !important;
+    margin-top: 38px;
+}
+.many-header h4 {
+    padding: 25px 19px;
+}
+.many-header h4 {
+   font-size: 20px;
+    line-height: 28px;
+
+}
+.many-list {
+    padding: 40px 20px 0px 60px;
+}
+.many-list ul li:before {
+    width: 25px !important;
+    height: 25px !important;
+    margin-top: 7px !important;
+}
+.sound-great h4 {
+    font-size: 20px;
+}
+.talkig-heading h3 br {
+    display: none;
+}
+
+.talkig-heading h3 {
+    font-size: 24px;
+    line-height: 35px;
+
+}
+.talking-box {
+    height: auto !important;
+    margin-bottom: 40px !important;
+}
+.talking-section {
+    margin-bottom: 0px !important;
+}
+.talking-section1 {
+    margin-bottom: 0px !important;
+}
+   
+.handful {
+    width: 90% !important;
+    margin: 0 auto;
+}
+.handful p {
+    font-size: 20px !important;
+    padding: 20px 10px 10px !important;
+    line-height: 28px !important;
+}
+.handfull-text {
+    margin: 0 auto;
+    width: 88% !important;
+}
+.handfull-small {
+    width: 90% !important;
+    margin: 0 auto;
+}
+.handfull-small h5 {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 30px !important;
+}
+.handfull-one .col-sm-8 .allow-women {
+    padding-left: 0px;
+}
+.allow-women h6 {
+    font-size: 22px;
+    line-height: 28px;
+}
+.handfull-one .col-sm-8 .allow-list {
+    padding-left: 36px;
+}
+.allow-list ul li:before {
+    width: 25px;
+    height: 25px;
+    margin-left: -36px;
+    margin-top: 6px;
+}
+.bestthink-section {
+    padding: 20px 15px 14px 15px !important;
+    width: 90% !important;
+    margin: 0 auto;
+}
+.handfull-one {
+    margin-bottom: 20px;
+}
+.best-thing h5 {
+    font-size: 22px;
+    line-height: 28px;
+ 
+}
+.eat-all {
+    width: 100% !important;
+}
+    
+ .eat-all h5 {
+    font-size: 20px;
+    line-height: 28px;
+}   
+.why-text p br {
+    display: none;
+}
+p.try-glone {
+    width: 100% !important;
+}
+.metabolism-text h5 {
+    font-size: 22px;
+    line-height: 30px;
+    padding: 0px 15px;
+}
+
+.metabolism-text {
+    margin-bottom: 30px;
+}
+
+.metabolism-right img {
+    width: 100% !important;
+}
+
+.fix-your {
+    width: 90% !important;
+}
+
+.fix-your h6 {
+    font-size: 20px;
+    line-height: 28px;
+}
+.fix-your h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.about-rapidly .col-sm-5 {
+    padding-left: 15px !important;
+}
+.vibrant-text {
+    width: 90% !important;
+    margin: 0 auto;
+}
+.about-rapidly {
+    margin-bottom: 0px;
+}
+.restores-section h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.restore-text {
+    margin: 43px 20px 30px !important;
+}
+.great-now h6 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.dysfunctional-heading h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+
+.dysfunctional-heading h5 br {
+    display: none;
+}
+.dysfunctional-pink h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.dysfunctional-text {
+    padding: 20px 10px 7px;
+}
+.tsl-textc p br {
+    display: none;
+}
+.dysfunction p br {
+    display: none;
+}
+
+.produced-pittext h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+
+.dysfunctional-box {
+    margin-bottom: 30px;
+}
+
+.resistance-right {
+    margin-top: 25px;
+}
+
+.resistance-thy h5 {
+    font-size: 17px;
+    line-height: 28px;
+    width: 100% !important;
+}
+
+.resistance-thy h6 {
+    font-size: 20px;
+    line-height: 28px;
+    margin-top: 10px !important;
+    width: 100% !important;
+    margin-bottom: 10px;
+}
+.excess-prod {
+    padding: 0px 15px;
+}
+.justtake-section {
+    width: 90% !important;
+}
+
+.justtake-heading h5 {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.expering-box {
+    padding: 20px 15px 20px;
+    width: 100% !important;
+
+}
+
+.expercing-head h6 {
+    font-size: 20px;
+    line-height: 28px;
+}
+.expercing-list ul li:before {
+    font-size: 27px;
+    margin-top: 5px;
+}
+.solud-famil p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.every-cell {
+    width: 100% !important;
+}
+.othergland h5 {
+    font-size: 20px;
+    line-height: 28px;
+}
+.adrenalglhad {
+    width: 95% !important;
+}
+.adrenalglhad h6 {
+    font-size: 20px;
+   line-height: 28px;
+}
+.adrenalgl {
+    width: 90% !important;
+    margin: 0 auto;
+}
+.adrenalgl-section .col-sm-5 .adrenalgl-left {
+    padding-left: 0;
+}
+.adrenalgl-section .col-sm-7 {
+    padding-left: 15px;
+}
+.rember-earlier {
+    margin: 0 auto;
+    width: 90%;
+}
+.not-all {
+    width: 90% !important;
+}
+
+.not-all h6 {
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.not-all h5 {
+    font-size: 19px;
+    line-height: 27px;
+}
+
+.resltingin {
+    margin: 0 auto;
+    width: 92% !important;
+}
+
+.stress-too {
+    margin-bottom: 0px !important;
+}
+
+.chroni-head h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+
+.chroni-head h5 br {
+    display: none;
+}
+
+span.chbg {
+    padding: 3px 10px;
+    font-size: 22px;
+    line-height: 28px;
+}
+.alter-list {
+    width: 90% !important;
+}
+.alter-list ul li:before {
+    margin-top: 9px;
+}
+.stres-exss p {
+    padding: 0px 20px;
+}
+.inflammatory-section .col-sm-8 {
+    padding-left: 15px;
+}
+.inflammatory-right img {
+    width: 100%;
+}
+.thinking-sarsh h6 {
+    padding: 0px 20px;
+}
+.someting-rel {
+    width: 90% !important;
+}
+.meditate-or h5 {
+    font-size: 22px;
+    line-height: 28px;
+}
+
+.great-qust1 p {
+    font-size: 18px;
+    line-height: 26px;
+    padding: 0px 20px;
+}
+.answe-number {
+    width: 100% !important;
+}
+.unlessyou {
+    padding: 0 20px;
+}
+.thyroid-chacedhead h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.thyroid-chacedhead h5 br {
+    display: none;
+}
+span.thybg1 {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+    font-weight: 800;
+}
+ .thyroid-chacedhead h5 br {
+    display: none;
+}   
+.dreadedd {
+    padding: 0px 20px;
+}
+p.dilygha {
+    font-size: 19px;
+
+}
+span.modern {
+    padding: 0;
+    font-size: 22px;
+    line-height: 28px;
+    background-color: transparent;
+    color: #fff;
+}
+.unfortunatly-head h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.unfortunatly-head h5 br {
+    display: none;
+}
+.plastic-section .col-sm-7 {
+    padding-left: 15px;
+}
+.plastic-btomd {
+    padding: 20px 15px 0px;
+}
+.section20 .plastic-left {
+    margin-top: 30px;
+}
+.plastic-hed h6 {
+    line-height: 26px;
+    font-size: 18px;
+}
+
+.householed h5 {
+    font-size: 22px;
+    line-height: 30px;
+    margin-bottom: 15px;
+}
+.householed h3 {
+    font-size: 22px;
+    line-height: 30px;
+    width: 90% !important;
+}
+
+.householed h3 br {
+    display: none;
+}
+.householed-ineer {
+    padding: 0px 20px;
+}
+.look-fellbt-head h5 {
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 600 !important;
+}
+span.pikbg {
+    padding: 0;
+    font-size: 22px;
+    background-color: transparent;
+    color: #d94885;
+    font-weight: 600;
+}
+.look-fellbt-head h5 br {
+    display: none;
+}
+.look-fellbtr {
+    padding: 0px 15px;
+}
+.wondering-pfashd h5 {
+    font-size: 22px;
+    padding: 25px 9px;
+    border-radius: 10px 10px 0px 0px;
+}
+.wondering-pfasright {
+    margin-top: 30px;
+}
+.chemicals-pink h6 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.dozens-section {
+    width: 92% !important;
+}
+.dozen-head h6 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.dozen-crass {
+    top: 57px !IMPORTANT;
+    width: 60% !IMPORTANT;
+    bottom: 80px !IMPORTANT;
+}
+.dozenparticy {
+    margin-top: 40px;
+}
+.imagin-textd h6 {
+    font-size: 20px;
+    line-height: 28px;
+}
+.imagin-textd h6 br {
+    display: none;
+}
+.section23 {
+    padding-bottom: 29px;
+}
+.detoxifying-nver h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.detoxifying-nver h5 br {
+    display: none;
+}
+span.pinkbg {
+    padding: 0px;
+    font-size: 22px;
+}
+ .detoxifying-nver span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 800;
+    background-color: transparent;
+    color: #d94885;
+} 
+ .powerful-heading h5 br {
+    display: none;
+}
+ .powerful-heading {
+    padding: 0px 10px;
+}
+.backed-section {
+    padding: 21px 20px 30px;
+}
+ .backed-moeny h5 br {
+    display: none;
+}
+ span.demondpink {
+    text-decoration: unset;
+} 
+ .chroni-head {
+    padding: 0px 15px;
+}   
+.factsomnifera-head span.pinkbg {
+    background-color: transparent;
+    color: #d94885;
+    padding: 0;
+    border-radius: 0;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 0;
+    text-transform: unset;
+}    
+.detoxifying-erb {
+    padding: 0 15px;
+}
+.doctors-head h6 {
+    font-size: 22px;
+    line-height: 30px;
+}
+span.overcortsal {
+    background-color: transparent;
+    color: #292929;
+    padding: 0;
+    border-radius: 0;
+}
+.section24 {
+    padding-bottom: 45px;
+}
+.eatinghead-inner .col-sm-5 {
+    padding-left: 15px;
+}
+.eatingheadfod {
+    padding: 0 15px;
+}
+.eatingheadfod h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.eatingheadfod h5 br {
+    display: none;
+}
+.eatingheadfod span.pinkbg {
+    padding: 2px 10px;
+    font-size: 22px;
+    line-height: 30px;
+    text-transform: unset;
+    background-color: transparent;
+    color: #d94885;
+}
+.knew-heading span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+    font-weight: 800;
+}
+ .powerful-heading span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+   font-weight: 800;
+}
+ .discover-head span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+     font-weight: 800;
+    
+}
+ .backed-moeny span.pinkbg {
+    padding: 0;
+    font-size: 22px;
+    line-height: 30px;
+    background-color: transparent;
+    color: #d94885;
+     font-weight: 800;
+    
+} 
+span.pinkbg {
+    padding: 2px 10px;
+    font-size: 22px;
+    line-height: 30px;
+}
+.it-call p {
+    font-size: 20px;
+    line-height: 30px;
+    width: 100% !important;
+}
+
+.someniera-list ul li:before {
+    margin-top: 5px;
+}
+.moment-sec {
+    padding: 0 15px;
+}
+.eatinghead-inner {
+    margin-bottom: 10px;
+}
+.under-listd ul li:before {
+    margin-top: 6px;
+}
+.allit-can h6 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.hero6 {
+    padding: 0px 0 10px;
+
+}
+.recent-randomizedhead h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.recent-randomizedhead h5 br {
+    display: none;
+}
+.recent-randomized {
+    padding: 0 15px;
+}
+.section27 {
+    padding-top: 30px;
+}
+.therapeutic-section {
+    width: 92% !important;
+}
+.therapeutic-heads h6 {
+    font-size: 22px;
+    line-height: 30px;
+}
+
+.therapeutic-heads h6 br {
+    display: none;
+}
+.therapeutic-inner {
+    padding: 17px 0px 0px 0px;
+}
+.therapeutic-left {
+    padding-left: 45px;
+}
+.therapeutic-left ul li:before {
+    margin-top: 5px;
+}
+.justtarget-section {
+    padding: 0 15px;
+}
+.factsomnifera-head h5 {
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 600 !important;
+}
+.factsomnifera-head h5 br {
+    display: none;
+}    
+.factsomnifera-section {
+    width: 92% !important;
+    margin: 0 auto;
+}
+.factsomnifera-box .col-sm-2 {
+    padding-bottom: 30px;
+}
+.factsomnifera-box .col-sm-10 {
+    text-align: center;
+}
+.hero7 {
+    background-image: unset !important;
+    background-color: #f7f7f7;
+}
+.qustionmark {
+    bottom: -2.5%;
+}
+.realyeatinghead h5 {
+    font-size: 23px;
+    line-height: 30px;
+}
+.realyeating-section {
+    padding: 10px 15px 30px;
+}
+.therapeutic-dosh h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.qustionmark1 {
+    bottom: -73px;
+}
+.becarfull-stillh h5 {
+    font-size: 22px;
+    line-height: 30px;
+    width: 100% !important;
+
+}
+.becarfull-stillbig h6 {
+    font-size: 20px;
+    line-height: 28px;
+}
+.becarfull-still {
+    padding: 0 15px;
+}
+
+.becarfull-stillb p {
+    font-size: 20px;
+    line-height: 28px;
+}
+.becarfull-stillb {
+    margin-bottom: 30px;
+}
+.becarfull-stillimg img {
+    width: 100% !important;
+}
+p.butfildf {
+    line-height: 32px;
+}
+.becarfull-stilksm h6 {
+    width: 90%;
+
+}
+.ksmtext {
+    margin-top: 12px;
+}
+.ksm-result h6 {
+    margin-top: 10px;
+}
+.ksm-result {
+    padding: 0 15px;
+}
+.ksm-result h6 br {
+    display: none;
+}
+.evalatedbeenhad h5 {
+    font-size: 20px;
+    line-height: 28px;
+    width: 100% !important;
+}
+.evalatedbeen {
+    padding: 0px 15px;
+}
+.evalatedbeenhad1 h5 {
+    font-size: 20px;
+    line-height: 28px;
+    width: 42% !important;
+
+}
+.evalatedbeen-section {
+    width: 100% !important;
+}
+.bioavailable-section {
+    padding: 0px 20px;
+}
+.bioavailablel-list ul li:before {
+    margin-top: 6px;
+}
+.supplement-box {
+    width: 92% !important;
+}
+.supplement-heading h5 {
+    font-size: 22px;
+    line-height: 30px;
+    padding: 20px 11px;
+
+}
+.supplement-list {
+    padding-left: 40px;
+}
+.supplement-list ul li:before {
+    margin-top: 6px;
+}
+.hero9 {
+    padding: 22px 0 30px;
+}
+.section34 {
+    padding-top: 30px;
+    padding-bottom: 44px;
+
+}
+.knew-section {
+    padding: 0 20px;
+}
+.knew-heading h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+
+.knew-heading h5 br {
+    display: none;
+}
+
+.section36 {
+    padding-top: 33px;
+}
+.thyrozin-bottles {
+    padding-top: 50px;
+
+}
+.thyrozin-bottlesinner {
+    width: 90% !important;
+}
+.thyrozincall h4 {
+    font-size: 23px;
+    line-height: 31px;
+  }
+.thyrozinimg img {
+    width: 100% !important;
+}
+.thyrozintxt {
+    padding: 0px 20px;
+}
+.thyrozinlist {
+    width: 100% !important;
+}
+.thyrozinlist {
+    padding-left: 53px;
+}
+.thyrozinlist ul li:before {
+    margin-top: 8px;
+}
+.thyrozinshort h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.thyrozinshort h5 br {
+    display: none;
+}
+.thyrozintimes {
+    padding: 29px 15px 0px;
+}
+.ingradients-headinds h5 {
+    font-size: 25px;
+    line-height: 32px;
+}
+.ingradients-sections {
+    padding: 0 20px;
+}
+.ingradients-box {
+    margin-bottom: 40px;
+    height: auto;
+}
+.ingradients-boxs {
+    margin-bottom: 0px;
+}
+.powerful-heading h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.powerful-heading h5 br {
+    display: none;
+}
+.wondering h6 {
+    font-size: 20px;
+
+}
+.powerful-sections {
+    padding: 0 20px;
+}
+.get-thyox h5 {
+    font-size: 22px;
+    line-height: 30px;
+    padding: 15px 10px;
+}
+.yourself-inner {
+    padding: 30px 20px 0px;
+}
+.alongtx h6 {
+    font-size: 20px;
+    line-height: 28px;
+}
+.formulationstext p {
+    width: 100% !important;
+}
+.formulations-list ul li:before {
+    margin-top: 6px;
+}
+.sharingver h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.moments-section {
+    padding: 0px 20px;
+}
+.moments-section {
+    width: 100%;
+}    
+.section43 {
+    padding-top: 25px;
+}
+.discover-head h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.discover-head h5 br {
+    display: none;
+}
+span.tsl-leval {
+    background-color: transparent;
+    color: #292929;
+    padding: 0;
+    border-radius: 0;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+}    
+.discover-text p br {
+    display: none;
+}
+.discover-parts {
+    width: 100% !important;
+    margin-top: 60px;
+}
+.discover-haviing {
+    padding: 0 20px;
+}
+.discoverimg img {
+    width: 55% !important;
+}
+.discoverbox {
+    margin-bottom: 55px;
+}
+.discoverwithn {
+    padding-top: 0px;
+    width: 100% !important;
+}
+
+.redommendd {
+    width: 100% !important;
+}
+.beingsaid-section {
+    padding: 0 20px;
+}
+.beingsaidimg img {
+    width: 100% !important;
+}
+.lawyer-section {
+    padding: 0 20px;
+}
+.section46 {
+    padding-top: 40px;
+}
+.supporthunder .col-sm-8 {
+    width: 100% !important;
+}
+.supporthunder .col-sm-4 {
+    width: 100% !important;
+}
+.supporthunder {
+    width: 90% !important;
+}
+
+.reasons h5 {
+    font-size: 22px;
+    line-height: 30px;
+    width: 93% !important;
+}
+.reasons h5 br {
+    display: none;
+}
+span.whitebg {
+    padding: 4px 10px;
+    line-height: 30px;
+    font-size: 22px;
+}
+.enougtleft {
+    margin-top: 0px;
+}
+.section49 {
+    padding-bottom: 20px;
+}
+.glands-section {
+    width: 100% !important;
+}
+.glands-section {
+    padding: 0 20px;
+}
+.glands-list ul li:before {
+    width: 25px;
+    height: 25px;
+    margin-top: 8px;
+}
+.undertands-section {
+    padding: 0px 20px;
+}
+.mirro-rights {
+    margin-top: 34px !important;
+}
+.section51 {
+    padding-bottom: 20px;
+}
+.goingsomrting-section {
+    margin: 0 20px;
+}
+.goingsomrting-heading h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.goingsomrting-heading h5 br {
+    display: none;
+}
+.goingsomrting-text {
+    width: 95% !important;
+    margin-bottom: 50px;
+}
+.metabolism-starthead h6 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.nation-truth h5 {
+    border-radius: 4px;
+    font-size: 22px;
+    line-height: 30px;
+    width: 100% !important;
+}
+
+.nation-part {
+    padding: 0px 20px;
+}
+.wellbeing-section {
+    padding: 0px 20px;
+}
+.wellbeing-texts {
+    margin-bottom: 30px;
+}
+.backed-moeny h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.backed-moeny h5 br {
+    display: none;
+}
+.emailadres-rights img {
+    width: 100% !important;
+}
+.doesend-heading h5 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.doesend-heading h5 br {
+    display: none;
+}
+.major-section {
+    width: 100% !important;
+}
+.major-headins h6 {
+    font-size: 18px;
+    line-height: 27px;
+}
+.american-section {
+    padding: 0px 20px;
+}
+.ask-somtings {
+    padding: 0 20px;
+}
+  
+}
+
+
+
+@media only screen and (min-width: 941px) and (max-width: 2940px) {
+    .mobile-tables {
+        display: none !important;
+    }
+
+}
