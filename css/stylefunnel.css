@@ -10,6 +10,7 @@ h6 {
 
 h5 {
     font-weight: 800 !important;
+    font-weight: 500 !important;
 }
 
 p,
@@ -973,7 +974,7 @@ p.try-glone {
     font-size: 20px;
     font-weight: 600;
     text-transform: capitalize;
-    width: 75%;
+    width: 80%;
     line-height: 28px;
 }
 .why p {
@@ -1184,14 +1185,19 @@ span.sundimg img {
 }
 
 .restore-text {
-    margin: 43px 0 30px;
+    margin: 30px 0 10px;
+    width: 100%;
 }
-
+.sound-good {
+    width: 100%;
+}
 .restores-section {
     width: 87%;
     margin: 0 auto;
 }
-
+.great-now {
+    width: 100%;
+}
 /* ==================================================
   section12 Styling
 ================================================== */
@@ -1211,7 +1217,9 @@ span.sundimg img {
     margin-top: 0;
     text-transform: capitalize;
 }
-
+.stress-excess {
+    width: 100%;
+}
 .dysfunctional-heading h5 {
     background-color: #f7f7f7;
     color: #d94885;
@@ -1329,7 +1337,12 @@ span.tsl-leval {
     padding-top: 10px;
     margin-bottom: 65px;
 }
-
+.talkig-heading {
+    width: 100%;
+}
+.thinking-sarsh.clearfix {
+    width: 100%;
+}
 /* ==================================================
   section13 Styling
 ================================================== */
@@ -1341,7 +1354,9 @@ span.tsl-leval {
     color: #fff;
     width: 100%;
 }
-
+.unlessyou.clearfix {
+    width: 100%;
+}
 .justtake-heading h5 {
     background-color: #d94885;
     color: #fff;
@@ -1466,7 +1481,9 @@ b.ohglnd {
     margin: 0 auto;
     margin-top: 45px;
 }
-
+.unfortunatly.clearfix {
+    width: 100%;
+}
 /* ==================================================
   section14 Styling
 ================================================== */
@@ -1503,11 +1520,15 @@ b.ohglnd {
     margin-bottom: 20px;
     list-style: none;
 }
-
+.householed {
+    width: 100%;
+}
 .adrenalgl-left {
     padding-left: 30px;
 }
-
+.householed-ineer {
+    width: 100%;
+}
 .about-toda h6 {
     font-size: 16px;
     color: #292929;
@@ -2264,12 +2285,14 @@ p.pinkbld {
     color: #fff;
     padding: 7px 10px;
     border-radius: 4px;
-    width: 45%;
+    width: 48%;
     font-size: 20px;
     font-weight: 700;
     margin-bottom: 30px;
 }
-
+.becarfull-still.clearfix {
+    width: 100%;
+}
 .eatinghead-inner {
     margin-bottom: 40px;
 }
@@ -2281,7 +2304,9 @@ p.pinkbld {
 .someniera-list {
     padding-left: 40px;
 }
-
+.ksm-result.clearfix {
+    width: 100%;
+}
 .eatingheadfod {
     margin-bottom: 40px;
 }
@@ -2312,12 +2337,16 @@ p.pinkbld {
 .eatinghead-inner .col-sm-5 {
     padding-left: 0;
 }
-
+.supplement-section {
+    width: 100%;
+}
 .section25 {
     background-color: #fff;
     padding: 55px 0px 45px;
 }
-
+.evalatedprob.clearfix {
+    width: 100%;
+}
 .under-listd ul li:before {
     content: '';
     width: 20px;
