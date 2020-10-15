@@ -1527,7 +1527,7 @@ span.tsl-leval {
 
 .stress-excess {
     margin-bottom: 30px;
-	width:100%;
+    width:100%;
 }
 .unfortunatly {
     width: 100%;
@@ -5389,12 +5389,12 @@ span.whitebg {
 </style>
 
 <?php
-	/*Clear Cart*/
-	unset($_SESSION['cart']);
-	unset($_SESSION['cartcount']);
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('THYROZINE 3 Bottles ');
+    $productnames3=array('THYROZINE 3 Bottles ');
 $sku3=array('THYROZINE');
 $price3=array(39.00);
 $qty3=array(3);
@@ -5403,7 +5403,7 @@ $subscription3=array(0);
 $monthly3=array(117);
 $ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
-	$productnames6=array('THYROZINE 6 Bottles');
+    $productnames6=array('THYROZINE 6 Bottles');
 $sku6=array('THYROZINE');
 $price6=array(29.00);
 $qty6=array(6);
@@ -5422,8 +5422,8 @@ $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 
 
-	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
-	?>
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
 
     <header>
         <div class="container">
@@ -8086,10 +8086,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8143,10 +8143,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8206,10 +8206,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8263,10 +8263,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8494,10 +8494,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8551,10 +8551,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8614,10 +8614,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8671,10 +8671,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8875,10 +8875,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8932,10 +8932,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -8995,10 +8995,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9052,10 +9052,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9421,10 +9421,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9478,10 +9478,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9541,10 +9541,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9598,10 +9598,10 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -9708,7 +9708,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                 <div class="terms-list">
                     <ul>
 <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
-							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+                            <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
                     </ul>
                 </div>
             </div>
