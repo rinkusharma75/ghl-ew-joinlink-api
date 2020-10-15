@@ -5396,7 +5396,7 @@ span.whitebg {
 
 	$productnames3=array('THYROZINE 3 Bottles ');
 $sku3=array('THYROZINE');
-$price3=array(39.99);
+$price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
@@ -5405,7 +5405,7 @@ $ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
 	$productnames6=array('THYROZINE 6 Bottles');
 $sku6=array('THYROZINE');
-$price6=array(29.99);
+$price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
