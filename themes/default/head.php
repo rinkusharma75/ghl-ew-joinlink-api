@@ -20,7 +20,6 @@
     <!--title><?=$Title?></title-->
     <title>Thyrozine - A Thyroid Resistance Formula To Help You Reboot Your</title>
 <link rel="icon" href="/images/favicon.png" type="image/gif" sizes="16x16"> 
-<!--PROOF PIXEL--><script src="https://cdn.useproof.com/proof.js?acc=wT14FxTde8ZsIHNjG1yP5FkCk2P2" async></script><!--END PROOF PIXEL-->
     <script src="<?=CDN10X?>/global/js/jquery.js"></script>
     <link href="<?=CDN10X?>/global/css/bootstrap.min.css" rel="stylesheet">
     <link href="<?=CDN10X?>/global/css/default.css" rel="stylesheet">
