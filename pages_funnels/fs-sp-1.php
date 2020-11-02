@@ -439,7 +439,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                     <div class="col-sm-4">
                         <div class="product-box">
                             <div class="product-img">
-                                <img src="/images/green_card_bg.svg">
+                                <img src="/images/fitgreen_card_bg.svg">
                             </div>
                             <div class="textcenterd">
                                 <h4>New Meal Plan Every Month For Better health </h4>
@@ -460,7 +460,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                     <div class="col-sm-4">
                         <div class="product-box">
                             <div class="product-img">
-                                <img src="/images/black_card_bg.svg">
+                                <img src="/images/fitblack_card_bg.svg">
                             </div>
                             <div class="textcenterd">
                                 <h4>Access to FITSQUAD ELITE PRIVATE facebook Group </h4>
