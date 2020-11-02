@@ -385,7 +385,7 @@ $ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/i
                             </div>
 
                             <div class="lernmore">
-<a href="javascript:;" onclick="buySubscribe('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                              <img class="widget-product-cart" src="<?=$subButton?>" onclick="buySubscribe(<?=$QtyReg?>)">
+<a href="javascript:;" onclick="buySubscribe('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                              <img class="widget-product-cart" src="/images/subscribe-now-gold-1.png" onclick="buySubscribe(1)">
 
                                 <button>GET STARTED TODAY</button>
                             </div>
