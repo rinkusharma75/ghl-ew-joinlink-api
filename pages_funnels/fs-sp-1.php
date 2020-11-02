@@ -385,16 +385,7 @@ $ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/i
                             </div>
 
                             <div class="lernmore">
-<a href="javascript:;" onclick="addItem('jsondataAS1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                              <img class="widget-product-cart" src="/images/subscribe-now-gold-1.png" onclick="buySubscribe(1)">
- <?php
-                    addItem('jsondataAS1', 1);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-           
-				?>
-<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
-                                <button>GET STARTED TODAY</button>
+<a href="javascript:;" onclick="addItem('jsondataAS1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                             <button>GET STARTED TODAY</button>
                             </div>
                         </div>
                     </div>
