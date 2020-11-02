@@ -353,33 +353,14 @@ sales page
     unset($_SESSION['cart']);
     unset($_SESSION['cartcount']);
 
-
-    $productnames3=array('THYROZINE 3 Bottles ');
-$sku3=array('THYROZINE');
-$price3=array(39.00);
-$qty3=array(3);
-$shipping3=array(0);
-$subscription3=array(0);
-$monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
-
-    $productnames6=array('THYROZINE 6 Bottles');
-$sku6=array('THYROZINE');
-$price6=array(29.00);
-$qty6=array(6);
-$shipping6=array(0);
-$subscription6=array(0);
-$monthly6=array(117);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
-
-$productnames1=array('THYROZINE 1 Bottles');
-$sku1=array('THYROZINE');
-$price1=array(49);
+$productnames1=array('Fitsquad 1 Bottles');
+$sku1=array('fitsquad');
+$price1=array(97);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
-$monthly1=array(49);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
+$monthly1=array(97);
+$ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
 
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
@@ -404,6 +385,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                             </div>
 
                             <div class="lernmore">
+<a href="javascript:;" onclick="buySubscribe('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                              
                                 <button>GET STARTED TODAY</button>
                             </div>
                         </div>
