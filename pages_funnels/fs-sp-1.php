@@ -294,6 +294,10 @@ footer {
 .footer-logo {
     text-align: center;
     margin-bottom: 23px;
+	width:100%;
+}
+.copyright{
+width:100%;
 }
 .copyright p {
     font-size: 17px;
@@ -302,6 +306,7 @@ footer {
 }
 .terms-list {
     text-align: center;
+	width:100%;
 }
 .terms-list ul li {
     display: inline-block;
