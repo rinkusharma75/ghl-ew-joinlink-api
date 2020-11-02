@@ -419,7 +419,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                     <div class="col-sm-4">
                         <div class="product-box">
                             <div class="product-img">
-                                <img src="img/black_card_bg.svg">
+                                <img src="imges/fitblack_card_bg.svg">
                             </div>
                             <div class="textcenterd">
                                 <h4>New Workout Plan Every Month For BETTER RESULTS </h4>
