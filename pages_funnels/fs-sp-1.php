@@ -378,24 +378,30 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
     ?>
 
  
-   <div class="banner1">
+    <div class="banner">
         <div class="bg-color">
             <div class="container">
                 <div class="row">
-                    <div class="col-sm-12">
-                        <div class="banner-textsdd">
-                            <div class="fitsslif">
-                                <p>FITSQUAD ELITE</p>
+                    <div class="col-sm-8">
+                        <div class="banner-text">
+                            <div class="herbals">
+                                <p>GET YOUR PERSONAL TRAINING COACH WITH</p>
+                            </div>
+                            <div class="herbal">
+                                <h1>FITSQUAD ELITE</h1>
                             </div>
 
-
-                            <div class="detox-vedios">
-                                <iframe width="1100" height="619" src="https://www.youtube.com/embed/tf88GFLtj18" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <div class="detox-text">
+                                <p>Start training and join us...</p>
                             </div>
 
+                            <div class="lernmore">
+                                <button>GET STARTED TODAY</button>
+                            </div>
                         </div>
                     </div>
-
+                    <div class="col-sm-4">
+                    </div>
                 </div>
             </div>
         </div>
@@ -537,3 +543,4 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
             </div>
         </div>
     </footer>
+    <!--/ Footer-->
