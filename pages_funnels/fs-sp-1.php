@@ -38,7 +38,7 @@ li {
     margin-top: 20px;
 }
 .banner {
-    background: url(..//images/bg_hero.png) no-repeat center top;
+    background: url(../images/fitbg_hero.png) no-repeat center top;
     background-size: cover;
     min-height: 600px;
     position: relative;
@@ -298,6 +298,9 @@ footer {
 }
 .copyright{
 width:100%;
+}
+.choose {
+    width: 100%;
 }
 .copyright p {
     font-size: 17px;
