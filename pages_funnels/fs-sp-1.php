@@ -353,13 +353,14 @@ sales page
     unset($_SESSION['cart']);
     unset($_SESSION['cartcount']);
 
-$productnames1=array('Fitsquad 1 Bottles');
-$sku1=array('Fitsquad');
+$productnames1=array('FITSQUAD 1 Bottles');
+$sku1=array('FITSQUAD');
 $price1=array(97);
 $qty1=array(1);
 $shipping1=array(0);
-$subscription1=array(1);
+$subscription1=array(97);
 $monthly1=array(97);
+$override=array(1);
 $ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
 
 
@@ -385,7 +386,7 @@ $ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/i
                             </div>
 
                             <div class="lernmore">
-<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                             <button>GET STARTED TODAY</button>
+<a href="javascript:;" onclick="addItem('jsondata1', 0); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                             <button>GET STARTED TODAY</button>
                             </div>
                         </div>
                     </div>
