@@ -431,7 +431,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                 </div>
                             </div>
                             <div class="product-bottom">
-                                <img src="img/s1.png">
+                                <img src="images/fits1.png">
                             </div>
 
                         </div>
@@ -452,7 +452,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                 </div>
                             </div>
                             <div class="product-bottom">
-                                <img src="img/s2.png">
+                                <img src="images/fits2.png">
                             </div>
 
                         </div>
@@ -472,7 +472,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                 </div>
                             </div>
                             <div class="product-bottom">
-                                <img src="img/s3.png">
+                                <img src="images/fits3.png">
                             </div>
 
                         </div>
