@@ -385,8 +385,15 @@ $ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/i
                             </div>
 
                             <div class="lernmore">
-<a href="javascript:;" onclick="buySubscribe('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                              <img class="widget-product-cart" src="/images/subscribe-now-gold-1.png" onclick="buySubscribe(1)">
-
+<a href="javascript:;" onclick="addItem('jsondataAS1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                              <img class="widget-product-cart" src="/images/subscribe-now-gold-1.png" onclick="buySubscribe(1)">
+ <?php
+                    addItem('jsondataAS1', 1);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+           
+				?>
+<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                 <button>GET STARTED TODAY</button>
                             </div>
                         </div>
@@ -534,166 +541,3 @@ $ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/i
             </div>
         </div>
     </footer>
-
-<?php
-# Just add this php code to create the buy button
-# Shipping and everything after is not required, unless you want to change default values
-# ButtonUpsale(NextUrl, ProductName, Sku, Price, Shipping, $Qty, $Subscription, $Monthly);
-ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, 1, 1, 0, 0);
-?>
-
-<script type="text/javascript">
-    //show and hide pricing grid options
-    jQuery('.widget-product-radio-standard').click(function(){
-        jQuery(this).addClass('widget-product-radio-selected');
-        jQuery(this).parent().prev('.widget-product-radio-wrapper').children('.widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
-        jQuery(this).parent().siblings('.widget-product-radio-wrapper .widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
-        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').hide();
-        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').show();
-        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'hidden');
-    });
-    jQuery('.widget-product-radio-autorefill').click(function(){
-        jQuery(this).addClass('widget-product-radio-selected');
-        jQuery(this).parent().next('.widget-product-radio-wrapper').children('.widget-product-radio-standard').removeClass('widget-product-radio-selected');
-        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').hide();
-        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').show();
-        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'visible');
-    });
-
-    //mobile options
-    jQuery('#mobile-offer-autoship').click(function() {
-        jQuery('.mobile-order-option-standard, .mobile-offer-stdsave, .buy-standard').hide();
-        jQuery('.mobile-order-option-autoship, .buy-autoship').show();
-        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
-        //reposition the qty 1 radio option because we have no third line
-        jQuery('#mobile-one-container').addClass('mobile-qty-option-save-totals');
-        <?php } ?>
-    });
-    jQuery('#mobile-offer-standard').click(function() {
-        jQuery('.mobile-order-option-autoship, .buy-autoship').hide();
-        jQuery('.mobile-order-option-standard, .buy-standard').show();
-        jQuery('.mobile-offer-stdsave').css('display', 'inline-block');
-        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
-        //reposition the qty 1 radio option because we have no third line
-        jQuery('#mobile-one-container').removeClass('mobile-qty-option-save-totals');
-        <?php } ?>
-    });
-    jQuery('.mobile-qty-option, .mobile-qty-option-total-price').change(function() {
-        jQuery('.mobile-order-option-qty').removeClass('mobile-option-active');
-        jQuery(this).parent().addClass('mobile-option-active');
-    });
-    jQuery('.mobile-offer-ship-option').change(function() {
-        jQuery('.mobile-order-option-ship').removeClass('mobile-option-active');
-        jQuery(this).parent().addClass('mobile-option-active');
-    });
-    jQuery('.buymobile').click(function() {
-        let orderQty = jQuery('input[name="mobile-quantity"]:checked').val();
-        orderQty = parseInt(orderQty);
-        let orderShip = jQuery('input[name="mobile-shipping"]:checked').val();
-        if (orderShip == 1) {
-            buySubscribe(orderQty);
-        }
-        else {
-            buyStandard(orderQty);
-        }
-    });
-
-    function buyStandard(amount) {
-        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
-        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
-        switch(amount) {
-            case <?=$QtyReg?>:
-                // Regular count
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondata<?=$QtyReg?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceReg?>, <?=$Shipping?>, <?=$QtyReg?>, 0, 0);
-                }
-
-                break;
-            case <?=$QtyGood?>:
-                // Good count
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondata<?=$QtyGood?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceGood?>, <?=$Shipping?>, <?=$QtyGood?>, 0, 0);
-                }
-                break;
-            case <?=$QtyBest?>:
-                // Best count
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondata<?=$QtyBest?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceBest?>, <?=$Shipping?>, <?=$QtyBest?>, 0, 0);
-                }
-                break;
-        }
-    }
-
-    function buySubscribe(amount) {
-        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
-        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
-        switch(amount) {
-            case <?=$QtyReg?>:
-                // Regular count, subscription
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>, Autoship)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
-                }
-                break;
-            case <?=$QtyGood?>:
-                // Good count, subscription
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondataAS<?=$QtyGood?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s, Autoship)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
-                }
-                break;
-            case <?=$QtyBest?>:
-                // Best count, subscription
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s, Autoship)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
-                }
-                break;
-        }
-    }
-</script>
