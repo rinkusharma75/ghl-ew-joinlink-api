@@ -38,7 +38,7 @@ li {
     margin-top: 20px;
 }
 .banner {
-    background: url(../img/bg_hero.png) no-repeat center top;
+    background: url(..//images/bg_hero.png) no-repeat center top;
     background-size: cover;
     min-height: 600px;
     position: relative;
@@ -419,7 +419,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                     <div class="col-sm-4">
                         <div class="product-box">
                             <div class="product-img">
-                                <img src="imges/fitblack_card_bg.svg">
+                                <img src="/images/fitblack_card_bg.svg">
                             </div>
                             <div class="textcenterd">
                                 <h4>New Workout Plan Every Month For BETTER RESULTS </h4>
@@ -431,7 +431,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                 </div>
                             </div>
                             <div class="product-bottom">
-                                <img src="images/fits1.png">
+                                <img src="/images/fits1.png">
                             </div>
 
                         </div>
@@ -439,7 +439,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                     <div class="col-sm-4">
                         <div class="product-box">
                             <div class="product-img">
-                                <img src="img/green_card_bg.svg">
+                                <img src="/images/green_card_bg.svg">
                             </div>
                             <div class="textcenterd">
                                 <h4>New Meal Plan Every Month For Better health </h4>
@@ -452,7 +452,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                 </div>
                             </div>
                             <div class="product-bottom">
-                                <img src="images/fits2.png">
+                                <img src="/images/fits2.png">
                             </div>
 
                         </div>
@@ -460,7 +460,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                     <div class="col-sm-4">
                         <div class="product-box">
                             <div class="product-img">
-                                <img src="img/black_card_bg.svg">
+                                <img src="/images/black_card_bg.svg">
                             </div>
                             <div class="textcenterd">
                                 <h4>Access to FITSQUAD ELITE PRIVATE facebook Group </h4>
@@ -472,7 +472,7 @@ $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
                                 </div>
                             </div>
                             <div class="product-bottom">
-                                <img src="images/fits3.png">
+                                <img src="/images/fits3.png">
                             </div>
 
                         </div>
