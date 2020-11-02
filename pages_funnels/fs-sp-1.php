@@ -354,11 +354,11 @@ sales page
     unset($_SESSION['cartcount']);
 
 $productnames1=array('Fitsquad 1 Bottles');
-$sku1=array('fitsquad');
+$sku1=array('Fitsquad');
 $price1=array(97);
 $qty1=array(1);
 $shipping1=array(0);
-$subscription1=array(0);
+$subscription1=array(1);
 $monthly1=array(97);
 $ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
 
