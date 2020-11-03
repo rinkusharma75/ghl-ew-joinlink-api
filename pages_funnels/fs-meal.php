@@ -4,21 +4,21 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'THYROZINE-OTO1';
-$ProdName = 'THYROZINE 6 Bottle';
-$ProdType = 'bottle';
+$Sku = 'CUSTOM-MEAL';
+$ProdName = 'Custom Meal Plan';
+$ProdType = 'meal';
 $QtyBest = 4;
 $QtyGood = 2;
 $QtyReg = 1;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
-$ProdImgReg = CDN . '/images/6-Bottles.png';
+$ProdImgReg = 'https://www.liferenu.co/hosted/images/83/235ec981c04aacb61ba1ceb821cd77/step2.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
 $PriceASReg = '147.00';
 $PriceBest = '49.95';
 $PriceGood = '59.95';
-$PriceReg = '147.00';
+$PriceReg = '97.00';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -28,7 +28,7 @@ $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
 $SubReg = 28;
-$Shipping = 1;
+$Shipping = 13;
 $ShippingAS = 0;
 ?>
 	<link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet'>
