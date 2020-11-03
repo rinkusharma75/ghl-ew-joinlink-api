@@ -102,6 +102,7 @@ p {
     font-family: Oswald;
     font-weight: 700;
     margin-bottom: 25px;
+	margin-top:20px;
 }
 .you-save img {
     width: 54%;
@@ -215,7 +216,7 @@ footer {
 }
 
 .you-save img {
-    width: 75%;
+    width: 54%;
 }
 
 .my-carts a {
@@ -566,23 +567,7 @@ display:block;
 <div class="container">
     <div class="row">
             <div class="vedio-watch">
-       			<div class="deskt">
-        <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions On The Right Side of the Video</p>
-        </div>
-        <div class="up-on">
-            <p>(Instructions Will Pop Up On the Right Side of the Video When Complete)</p>
-        </div>
-		</div>
-		<div class="mobss">
-        <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
-        </div>
-        <div class="up-on">
-            <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
-        </div>
-		</div>
-        
+       		        
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
