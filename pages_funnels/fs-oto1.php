@@ -82,7 +82,47 @@ p {
     outline: none;
     background-color: rgb(244, 244, 244);
 }
-
+.ignite {
+    color: #6cc654;
+    font-size: 28px;
+    font-family: Oswald;
+    font-weight: 700;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+.when-you {
+    color: #4c4c4b;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+.get-dis {
+    color: rgb(215, 19, 138);
+    font-size: 40px;
+    font-family: Oswald;
+    font-weight: 700;
+}
+.regularly {
+    text-align: center;
+    font-size: 36px;
+    color: rgb(109, 109, 109);
+    font-family: Oswald;
+    font-weight: 700;
+    text-decoration: line-through;
+}
+.today {
+    text-align: center;
+    font-size: 46px;
+    color: rgb(228, 59, 44);
+    font-family: Oswald;
+    font-weight: 700;
+}
+.get-days {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 0 0 25px;
+}
 .vedio-watch {
    
     margin: 0px;
@@ -332,7 +372,47 @@ div#manframs {
     text-align: center;
 }
 #rght{display:none;}
-
+.ignite {
+    color: #6cc654;
+    font-size: 28px;
+    font-family: Oswald;
+    font-weight: 700;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+.when-you {
+    color: #4c4c4b;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+.get-dis {
+    color: rgb(215, 19, 138);
+    font-size: 40px;
+    font-family: Oswald;
+    font-weight: 700;
+}
+.regularly {
+    text-align: center;
+    font-size: 36px;
+    color: rgb(109, 109, 109);
+    font-family: Oswald;
+    font-weight: 700;
+    text-decoration: line-through;
+}
+.today {
+    text-align: center;
+    font-size: 46px;
+    color: rgb(228, 59, 44);
+    font-family: Oswald;
+    font-weight: 700;
+}
+.get-days {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 0 0 25px;
+}
 .man-video{display:block;}
 .mob{display:none;}
 .deskt{
@@ -532,49 +612,21 @@ display:block;
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
-                    <div class="bottle-for">
-                        <img src="https://www.liferenu.co/hosted/images/72/d3dbe308f34476b63b80e36b684bd4/OTO1-CTA-b.svg">
+					<div class="weight">WEIGHT LOSS STACK </div>
+          <div class="you-save">
+                        <img src="https://images.clickfunnels.com/a6/c9011a8f4a4778bb73053cfa42b76e/IGNITE-PM-BOTTLE-.png">
                     </div>
-                    <div class="you-save">
-                        <img src="/images/6-Bottles.png">
-                    </div>
+					<div class="ignite">IGNITE and IGNITE PM</div>
+					<div class="when-you">When you enroll in our monthly convenience program </div>
+					<div class="get-dis">GET 50 % Discount</div>
+					<div class="regularly">Regularly: $138.00</div>
+					<div class="today">TODAY ONLY: $69/mo</div>
+					<div class="get-days">Get your monthly supply of weight loss stack in every 30 days </div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
 											<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
-                    <div class="three-get">
-                        <p>GET 3 BOTTLES FREE</p>
-                    </div>
-                    <div class="three-get1">
-                        <p>Buy 3, Get 3 Free Special One Time Offer</p>
-                    </div>
-                    <div class="timelines"></div>
-                    <div class="retail-price">
-                        <p>(72% Off the Retail Price of $89 Each!)</p>
-                    </div>
-                    <div class="regulard">
-                        <p>Regularly: $534.00</p>
-                    </div>
-                    <div class="today-only">
-                        <p>TODAY ONLY: $147</p>
-                    </div>
-                    <div class="will-naver">
-                        <p>You Will Never See This Offer Anywhere Other<br> Than This Page, Right Now!</p>
-                    </div>
-                    <div class="leav-whens">
-                        <p>When You Leave This Page, <br>This Deal is Expired! </p>
-                    </div>
-                    <div class="ask-moneys">
-                        <p>This Offer Is Covered by Our 60 Day No Questions Asked Money Back Guarantee. If It’s Not For You For Any Reason, Simply <br>Email or Call Us for a Full Refund</p>
-                    </div>
-                    <div class="choice-so">
-                        <p>So the choice is yours...</p>
-                    </div>
-                    <div class="my-carts">
-                       
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-											
-                    </div>
+                  
                     <div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/552/tz-ds-3b-v1">No I don't Need this!</a>
 						<br/>
