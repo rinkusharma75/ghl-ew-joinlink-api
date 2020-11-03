@@ -51,6 +51,7 @@ li {
     background: linear-gradient(to right, #61b22d 0%,#7eca4c 52%,#61b22d 100%) !important;
     border-radius: 60px;
     font-weight: 500 !important;
+text-decoration:none;
 }
 .lernmore {
     margin-top: 80px;
