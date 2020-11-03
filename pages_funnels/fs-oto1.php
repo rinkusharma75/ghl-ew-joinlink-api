@@ -606,7 +606,7 @@ display:block;
             </div>
           
             
-            <div class="col-sm-6 downsell" id="rght">
+            <div class="col-sm-5 downsell" id="rght">
                     <div class="specail-time clearfix">
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
