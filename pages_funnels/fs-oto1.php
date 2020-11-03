@@ -220,7 +220,7 @@ footer {
 
 .my-carts a {
     font-weight: 600;
-    background:linear-gradient(74.29deg, #5cae2799 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    background:rgb(92, 174, 39);
     font-size: 24px;
     text-align: center;
     display: block;
@@ -235,7 +235,7 @@ footer {
 
 
 .my-carts {
-    width: 70%;
+    width: 90%;
     margin: 0 auto;
 }
 
@@ -638,7 +638,7 @@ display:block;
 					<div class="get-days">Get your monthly supply of weight loss stack in every 30 days </div>
                     <div class="my-carts">
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
-											<img src="https://funnels.liferenu.com/images/grnt.png">
+											
                     </div>
                   
                     <div class="donts-need">
