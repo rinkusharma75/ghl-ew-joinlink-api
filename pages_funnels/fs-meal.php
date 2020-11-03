@@ -608,7 +608,7 @@ display:block;
             </div>
           
             
-            <div class="col-sm-6 downsell" id="rght">
+            <div class="col-sm-5 downsell" id="rght">
                     <div class="specail-time clearfix">
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
@@ -624,7 +624,7 @@ display:block;
 					<div class="get-dis">(60% Off the Retail Price)</div>
 					<div class="get-days">So the choice is yours...</div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
+										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">   YES! Add to My order for $97   </a>
 											
                     </div>
                   
