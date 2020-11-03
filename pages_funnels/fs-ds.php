@@ -236,7 +236,7 @@ footer {
 
 
 .my-carts {
-    width: 90%;
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -403,7 +403,7 @@ div#manframs {
 }
 .get-dis {
     color: rgb(215, 19, 138);
-    font-size: 40px;
+    font-size: 35px;
     font-family: Oswald;
     font-weight: 700;
 }
@@ -416,15 +416,15 @@ div#manframs {
     text-decoration: line-through;
 }
 .today {
-    text-align: center;
-    font-size: 46px;
-    color: rgb(228, 59, 44);
-    font-family: Oswald;
-    font-weight: 700;
+text-align: center;
+font-size: 37px;
+color: #000;
+font-family: Oswald;
+font-weight: 700;
 }
 .get-days {
     text-align: center;
-    font-size: 22px;
+    font-size: 16px;
     font-weight: 600;
     padding: 0 0 25px;
 }
@@ -605,7 +605,7 @@ display:block;
             </div>
           
             
-            <div class="col-sm-6 downsell" id="rght">
+            <div class="col-sm-5 downsell" id="rght">
                     <div class="specail-time clearfix">
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
@@ -620,7 +620,7 @@ display:block;
 					<div class="today">$69/Month after 30 days</div>
 					<div class="get-days">Get your monthly supply of FAT LOSS STACK </div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
+										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">   YES! Add to My order for $9.95    </a>
 											
                     </div>
                   
