@@ -31,7 +31,7 @@ $SubReg = 28;
 $Shipping = 1;
 $ShippingAS = 0;
 ?>
-
+	<link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet'>
 	<style>
 	  .header-oto {
     background-color: rgb(0, 0, 0);
@@ -95,6 +95,20 @@ p {
     font-size: 20px;
     font-weight: 700;
     margin-bottom: 18px;
+}
+.weight {
+    color: rgb(215, 19, 138);
+    font-size: 36px;
+    font-family: Oswald;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.you-save img {
+    width: 54%;
+}
+.specail-time.clearfix {
+    text-align: center;
+    padding: 24px;
 }
 .get-dis {
     color: rgb(215, 19, 138);
