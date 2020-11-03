@@ -610,16 +610,15 @@ display:block;
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
-					<div class="weight">WEIGHT LOSS STACK </div>
+					<div class="weight">FAT LOSS STACK </div>
           <div class="you-save">
                         <img src="https://images.clickfunnels.com/a6/c9011a8f4a4778bb73053cfa42b76e/IGNITE-PM-BOTTLE-.png">
                     </div>
 					<div class="ignite">IGNITE and IGNITE PM</div>
-					<div class="when-you">When you enroll in our monthly convenience program </div>
-					<div class="get-dis">GET 50 % Discount</div>
-					<div class="regularly">Regularly: $138.00</div>
-					<div class="today">TODAY ONLY: $69/mo</div>
-					<div class="get-days">Get your monthly supply of weight loss stack in every 30 days </div>
+					<div class="when-you">YOUR FIRST MONTH IS ON US.</div>
+					<div class="get-dis">Simply pay $9.95 for S&H</div>
+					<div class="today">$69/Month after 30 days</div>
+					<div class="get-days">Get your monthly supply of FAT LOSS STACK </div>
                     <div class="my-carts">
 										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
 											
