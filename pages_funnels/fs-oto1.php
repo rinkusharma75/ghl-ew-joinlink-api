@@ -101,6 +101,8 @@ p {
 footer {
     background-color: #000000;
     padding: 35px 18px 30px;
+	margin:0;
+	border:0;
 }
 .footer-logo {
     text-align: center;
