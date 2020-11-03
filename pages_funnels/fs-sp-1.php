@@ -387,7 +387,7 @@ $ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/i
                             </div>
 
                             <div class="lernmore"> 
-<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>GET STARTED TODAY</a>                            
+<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
 
                             </div>
                         </div>
