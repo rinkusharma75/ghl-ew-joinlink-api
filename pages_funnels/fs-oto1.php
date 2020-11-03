@@ -126,7 +126,7 @@ footer {
     font-weight: 300;
 }
 .specail-time {
-    border: 10px solid #E6118E;
+    border: 10px solid #5cae2799;
     background-color: #fff;
     padding: 0 0 4% 0;
 }
@@ -135,7 +135,7 @@ footer {
 }
 .specail-off {
     width: 100%;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    background:rgb(92, 174, 39);
     margin: 0 auto;
     padding: 3px 0px;
 }
@@ -166,7 +166,7 @@ footer {
 
 .my-carts a {
     font-weight: 600;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    background:linear-gradient(74.29deg, #5cae2799 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
     font-size: 24px;
     text-align: center;
     display: block;
@@ -191,7 +191,7 @@ footer {
 }
 
 .three-get p {
-    color: #E6118E;
+    color: #5cae2799;
     font-size: 32px;
     font-family: 'Oswald', sans-serif;
     font-weight: 500;
