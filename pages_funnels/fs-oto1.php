@@ -54,6 +54,9 @@ $ShippingAS = 0;
 .back-button {
     width: 100%;
 }
+		.section-oto {
+    background: url(https://images.clickfunnels.com/a8/3a816816d246b9872df568c6efc8e1/video_bg.png);
+}
 p {
     font-family: 'Lato', sans-serif;
 }
@@ -74,23 +77,22 @@ p {
 }
 
 .section-oto {
-    padding-top: 40px;
+ 
     padding-bottom: 80px;
     outline: none;
     background-color: rgb(244, 244, 244);
 }
 
 .vedio-watch {
-    padding: 34px;
+   
     margin: 0px;
     outline: none;
-    background-color: rgb(255, 255, 255);
     width: 100%;
 }
 
 .click-play p {
     font-size: 32px;
-    color: #484848;
+    color: #fff;
     text-align: center;
     font-family:  'Lato', sans-serif;
     font-weight: 600;
@@ -115,7 +117,7 @@ footer {
 }
 .up-on p {
     font-size: 17px;
-    color: #484848;
+    color: #fff;
     text-align: center;
     font-family:  'Lato', sans-serif;
     font-style: italic;
