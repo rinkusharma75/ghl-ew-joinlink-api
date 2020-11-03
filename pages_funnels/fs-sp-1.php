@@ -363,7 +363,7 @@ $shipping=array(0);
 $subscription=array(1);
 $monthly=array(97);
 $override=array(1);
-$ProdImg6 = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
+$ProdImg = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
 
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
