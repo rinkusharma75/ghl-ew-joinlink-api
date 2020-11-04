@@ -1,16 +1,19 @@
 <?php
 /*Clear Cart*/
-$productnames1=array('Month Supply');
-$sku=array('FATLOSSSTACK');
-$price=array(69);
-$qty=array(1);
-$shipping=array(0);
-$subscription=array(2);
-$monthly=array(97);
-$override=array(1);
-$ProdImg = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
-
-
+$headingText = 'Month Supply';
+$Sku = 'FATLOSSSTACK';
+$ProdName = 'FATLOSSSTACK';
+$ProdType = 'bottle';
+$QtyReg = 1;
+$ProdImgReg = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
+$PriceASReg = '62.96';
+$PriceBest = '49.95';
+$PriceGood = '59.95';
+$PriceReg = '69.95';
+$SaveASReg = 10;
+$SubReg = 2;
+$Shipping = 1;
+$ShippingAS = 0;
 ?>
 	<link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet'>
 	<style>
