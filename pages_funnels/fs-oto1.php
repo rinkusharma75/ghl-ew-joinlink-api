@@ -1,35 +1,16 @@
 <?php
 /*Clear Cart*/
-unset($_SESSION['cart']);
-unset($_SESSION['cartcount']);
+$productnames1=array('Month Supply');
+$sku=array('FATLOSSSTACK');
+$price=array(69);
+$qty=array(1);
+$shipping=array(0);
+$subscription=array(2);
+$monthly=array(97);
+$override=array(1);
+$ProdImg = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
 
-$headingText = 'Month Supply';
-$Sku = 'FATLOSSSTACK';
-$ProdName = 'FAT LOSS STACK';
-$ProdType = 'bottle';
-$QtyBest = 4;
-$QtyGood = 2;
-$QtyReg = 1;
-$ProdImgBest = CDN . '/images/10x-btl4.png';
-$ProdImgGood = CDN . '/images/10x-btl2.png';
-$ProdImgReg = 'https://images.clickfunnels.com/a6/c9011a8f4a4778bb73053cfa42b76e/IGNITE-PM-BOTTLE-.png';
-$PriceASBest = '44.96';
-$PriceASGood = '53.96';
-$PriceASReg = '147.00';
-$PriceBest = '49.95';
-$PriceGood = '59.95';
-$PriceReg = '67.00';
-$SaveASBest = 36;
-$SaveASGood = 23;
-$SaveASReg = 10;
-$SaveBest = 29;
-$SaveGood = 14;
-$SaveReg = 0;
-$SubBest = 30;
-$SubGood = 29;
-$SubReg = 28;
-$Shipping = 1;
-$ShippingAS = 0;
+
 ?>
 	<link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet'>
 	<style>
@@ -622,7 +603,7 @@ display:block;
 					<div class="today">TODAY ONLY: $69/mo</div>
 					<div class="get-days">Get your monthly supply of weight loss stack in every 30 days </div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
+										<a href="javascript:;" onclick="buySubscribe(1)">  YES! add to My order for $69/mo  </a>
 											
                     </div>
                   
