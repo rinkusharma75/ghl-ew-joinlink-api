@@ -606,7 +606,7 @@ display:block;
 					<div class="today">TODAY ONLY: $69/mo</div>
 					<div class="get-days">Get your monthly supply of weight loss stack in every 30 days </div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(1)">  YES! add to My order for $69/mo  </a>
+										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
 											
                     </div>
                   
