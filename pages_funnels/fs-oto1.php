@@ -1,5 +1,4 @@
 <?php
-
 $headingText = 'Month Supply';
 $Sku = 'FATLOSSSTACK';
 $ProdName = 'FATLOSSSTACK';
