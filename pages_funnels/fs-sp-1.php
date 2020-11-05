@@ -347,6 +347,52 @@ sales page
 .fitsslif {
     margin-bottom: 30px;
 }
+	
+.weightlist ul li {
+    list-style: none;
+}
+/***********************************
+responsive
+************************************/	
+	
+ @media only screen and (min-width: 320px) and (max-width: 940px) {  
+.herbal h1 {
+    font-size: 42px;
+}
+.herbals p {
+    font-size: 17px;
+}
+.banner-text {
+    margin-top: 80px;
+}
+.banner {
+    min-height: auto;
+    padding-bottom: 105px;
+}
+section#product {
+    padding-top: 0px;
+}
+.choose h3 {
+    font-size: 34px;
+    line-height: 43px;
+}
+.specialbouns {
+    width: 100%;
+}
+.liferightimg img {
+    width: 100%;
+}
+.liferenu-contest1.clearfix .col-sm-7 {
+    padding-left: 112px;
+}
+.liferenu-contest .col-sm-7 {
+    padding-left: 112px;
+}
+.product-part1.clearfix .col-sm-4 {
+    padding: 15px;
+}
+}	
+	
 </style>
 
 <?php
