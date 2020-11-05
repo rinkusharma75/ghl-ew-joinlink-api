@@ -1,19 +1,43 @@
 <?php
 /*Clear Cart*/
+
+$OfferType = 'front';
+$skipEmailModal = 1;
 $headingText = 'Month Supply';
 $Sku = 'FATLOSSSTACK';
 $ProdName = 'FATLOSSSTACK';
 $ProdType = 'bottle';
+$QtyBest = 4;
+$QtyGood = 2;
 $QtyReg = 1;
+$ProdImgBest = CDN . '/images/10x-btl4.png';
+$ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
+$PriceASBest = '44.96';
+$PriceASGood = '53.96';
 $PriceASReg = '62.96';
 $PriceBest = '49.95';
 $PriceGood = '59.95';
-$PriceReg = '69.95';
+$PriceReg = '67.00';
+$SaveASBest = 36;
+$SaveASGood = 23;
 $SaveASReg = 10;
+$SaveBest = 29;
+$SaveGood = 14;
+$SaveReg = 0;
+$SubBest = 30;
+$SubGood = 29;
 $SubReg = 2;
-$Shipping = 1;
+$Shipping = 0;
 $ShippingAS = 0;
+
+$productnamesAS1=array($ProdName . ' (' . $QtyReg . '-' . $ProdType . ', Autoship)');
+$skuAS1=array($Sku);
+$priceAS1=array($PriceASReg);
+$qtyAS1=array($QtyReg);
+$shippingAS1=array($ShippingAS);
+$subscriptionAS1=array($SubReg);
+$monthlyAS1=array($PriceASReg);
 ?>
 	<link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet'>
 	<style>
