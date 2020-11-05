@@ -355,7 +355,7 @@ sales page
     unset($_SESSION['cartcount']);
 
 
-$productnames1=array('FITSQUAD 1 Bottles');
+$productnames=array('FITSQUAD 1 Bottles');
 $sku=array('FITSQUAD');
 $price=array(97);
 $qty=array(1);
