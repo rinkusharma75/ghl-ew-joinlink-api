@@ -373,9 +373,12 @@ section#product {
     padding-top: 0px;
 }
 .choose h3 {
-    font-size: 34px;
-    line-height: 43px;
+    font-size: 27px;
+    line-height: 35px;
 }
+.listboder {
+    margin-bottom: 24px;
+}	 
 .specialbouns {
     width: 100%;
 }
@@ -383,18 +386,32 @@ section#product {
     width: 100%;
 }
 .liferenu-contest1.clearfix .col-sm-7 {
-    padding-left: 112px;
+    padding-left: 85px;
 }
 .liferenu-contest .col-sm-7 {
-    padding-left: 112px;
+    padding-left: 85px;
 }
 .product-part1.clearfix .col-sm-4 {
     padding: 15px;
 }
 .product-bottom img {
     width: 65%;
-}	 
-}	
+}
+.renu-texd h3:before {
+    width: 50px;
+    height: 50px;
+    margin-left: -70px;
+    margin-top: 2px;
+}
+.textcenterd h4 {
+    font-size: 18px;
+}
+.liferenu-contest1 .renu-texd h3:before {
+    width: 50px;
+    height: 50px;
+    margin-left: -70px;
+}       	 
+}
 	
 </style>
 
