@@ -437,6 +437,12 @@ display:none;
 .deskt{
 display:none;
 }
+.get-dis {
+    font-size: 30px;
+}
+.today {
+    font-size: 34px;
+}	
 .mobss{
 display:block;
 }
