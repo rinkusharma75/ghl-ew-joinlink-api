@@ -1,5 +1,4 @@
 <?php
-/*Clear Cart*/
 
 $OfferType = 'front';
 $skipEmailModal = 1;
@@ -7,26 +6,12 @@ $headingText = 'Month Supply';
 $Sku = 'FATLOSSSTACK';
 $ProdName = 'FATLOSSSTACK';
 $ProdType = 'bottle';
-$QtyBest = 4;
-$QtyGood = 2;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/10x-btl4.png';
-$ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
-$PriceASBest = '44.96';
-$PriceASGood = '53.96';
-$PriceASReg = '62.96';
-$PriceBest = '49.95';
-$PriceGood = '59.95';
+$PriceASReg = '67.00';
 $PriceReg = '67.00';
-$SaveASBest = 36;
-$SaveASGood = 23;
 $SaveASReg = 10;
-$SaveBest = 29;
-$SaveGood = 14;
 $SaveReg = 0;
-$SubBest = 30;
-$SubGood = 29;
 $SubReg = 2;
 $Shipping = 0;
 $ShippingAS = 0;
@@ -681,5 +666,6 @@ setTimeout(function(){
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
 # ButtonUpsale(NextUrl, ProductName, Sku, Price, Shipping, $Qty, $Subscription, $Monthly);
-ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, 1, 1, 0, 0);
+ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg,$Subscription, 1, 1, 0, 0,2);
+
 ?>
