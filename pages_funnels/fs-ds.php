@@ -1,11 +1,8 @@
 <?php
-/*Clear Cart*/
-unset($_SESSION['cart']);
-unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'THYROZINE-OTO1';
-$ProdName = 'THYROZINE 6 Bottle';
+$Sku = 'FATLOSS-DS';
+$ProdName = 'FAT LOSS STACK FREE TRIAL';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
@@ -15,10 +12,10 @@ $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
-$PriceASReg = '147.00';
+$PriceASReg = '1.00';
 $PriceBest = '49.95';
 $PriceGood = '59.95';
-$PriceReg = '147.00';
+$PriceReg = '1.00';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -27,7 +24,7 @@ $SaveGood = 14;
 $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
-$SubReg = 28;
+$SubReg = 3;
 $Shipping = 1;
 $ShippingAS = 0;
 ?>
