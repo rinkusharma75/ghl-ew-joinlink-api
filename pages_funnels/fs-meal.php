@@ -1,7 +1,4 @@
 <?php
-/*Clear Cart*/
-unset($_SESSION['cart']);
-unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
 $Sku = 'CUSTOM-MEAL';
@@ -27,7 +24,7 @@ $SaveGood = 14;
 $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
-$SubReg = 28;
+$SubReg = 5;
 $Shipping = 13;
 $ShippingAS = 0;
 ?>
