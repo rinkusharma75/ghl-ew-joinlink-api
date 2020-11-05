@@ -27,7 +27,7 @@ li {
 .herbal h1 {
     text-shadow: -2px 2px 3px #64b530, 2px 2px 3px #64b530, 2px -2px 3px #64b530, -2px -2px 3px #64b530;
     color: rgb(255, 255, 255);
-    font-size: 93px;
+    font-size: 68px;
     border-color: rgb(100, 181, 48);
     font-style: italic;
     font-weight: 800 !important;
