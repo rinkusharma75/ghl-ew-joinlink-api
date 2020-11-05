@@ -433,6 +433,9 @@ display:block;
 display:none;
 }
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+.today {
+ font-size: 35px;
+}	
 .deskt{
 display:none;
 }
