@@ -391,6 +391,9 @@ section#product {
 .product-part1.clearfix .col-sm-4 {
     padding: 15px;
 }
+.product-bottom img {
+    width: 65%;
+}	 
 }	
 	
 </style>
