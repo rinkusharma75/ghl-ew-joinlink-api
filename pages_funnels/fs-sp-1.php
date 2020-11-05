@@ -410,6 +410,7 @@ section#product {
     width: 50px;
     height: 50px;
     margin-left: -70px;
+	margin-top: 0;
 }       	 
 }
 	
