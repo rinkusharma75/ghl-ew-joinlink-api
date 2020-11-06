@@ -1,0 +1,601 @@
+<style>
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h5 {
+    font-weight: 800 !important;
+}
+
+p,
+a,
+b,
+li {
+    font-family: 'Lato', sans-serif;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.herbal h1 {
+    text-shadow: -2px 2px 3px #64b530, 2px 2px 3px #64b530, 2px -2px 3px #64b530, -2px -2px 3px #64b530;
+    color: rgb(255, 255, 255);
+    font-size: 68px;
+    border-color: rgb(100, 181, 48);
+    font-style: italic;
+    font-weight: 800 !important;
+    font-family: 'Oswald', sans-serif !important;
+    margin-top: 0;
+}
+.detox-text {
+    margin-top: 20px;
+}
+.banner {
+    background: url(/images/fitbg_hero.png) no-repeat center top;
+    background-size: cover;
+    min-height: 600px;
+    position: relative;
+}
+.lernmore a {
+    border: none;
+    color: #fff;
+    padding: 10px 60px;
+    font-size: 20px;
+    background: linear-gradient(to right, #61b22d 0%,#7eca4c 52%,#61b22d 100%) !important;
+    border-radius: 60px;
+    font-weight: 500 !important;
+text-decoration:none;
+}
+.lernmore {
+    margin-top: 80px;
+}
+.banner-text {
+    margin-top: 158px;
+}
+.herbals p {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 400 !important;
+}
+.detox-text p {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 400 !important;
+}
+section#product {
+    padding-top: 75px;
+}
+/***********************************
+section2
+************************************/
+
+.product-box {
+    position: relative;
+}
+.textcenterd {
+    position: absolute;
+    top: 35px;
+    left: 32px;
+    width: 90%;
+}
+.choose h3 {
+    text-align: center;
+    font-size: 55px;
+    line-height: 63px;
+}
+.product-bottom {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    text-align: center;
+    left: 15px;
+}
+.textcenterd h4 {
+    text-align: left;
+    font-size: 22px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 40px;
+    line-height: 30px;
+}
+
+.weightlist ul li {
+    text-align: left;
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 26px;
+}
+li.inded:before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    background-image: url(https://images.clickfunnels.com/3f/6340fc3cbd414c9c6bd53b6abb7a78/i1.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: -49px;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+li.inded1:before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    background-image: url(https://images.clickfunnels.com/65/083f0189354784905a5804a9351da1/i2.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: -49px;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+li.inded3:before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    background-image: url(https://images.clickfunnels.com/a1/7326e918e1488c850099da7136573e/i3.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: -49px;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+li.inded4:before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    background-image: url(https://images.clickfunnels.com/07/156fa7093b4019a53ad07014992244/i4.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: -49px;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+li.inded5:before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    background-image: url(https://images.clickfunnels.com/e2/aa35e1119342e19dc04b4208ab5256/i5.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: -49px;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+li.inded6:before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    background-image: url(https://images.clickfunnels.com/9a/36e6ea83904b38bbe655b93bc821fe/i6.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: -49px;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+li.inded7:before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    background-image: url(https://images.clickfunnels.com/af/ee28d2e4ae4a619d7fd802943707ac/i7.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: -49px;
+    background-repeat: no-repeat;
+    margin-top: 4px;
+}
+.listboder {
+    border-bottom: 3px solid #2f2f2f;
+    width: 25%;
+    margin: 0 auto;
+    margin-bottom: 55px;
+}
+
+.specalbou h3 {
+    font-size: 30px;
+    color: #2f2f2f;
+    line-height: 38px;
+    text-align: center;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.joinnow p {
+    font-size: 18px;
+    color: #2f2f2f;
+    line-height: 26px;
+    text-align: center;
+}
+h5.botlsd {
+    font-size: 19px;
+    color: #735f5f;
+    line-height: 28px;
+    font-weight: 600;
+    margin-top: 25px;
+}
+.liferenu-contest.clearfix .col-sm-7 {
+    margin-top: 40px;
+}
+
+.listboder1 {
+    border-bottom: 3px solid #2f2f2f;
+    width: 10%;
+    margin: 0 auto;
+}
+p.botlsd {
+    margin-top: 25px;
+}
+.renu-texd h3 {
+    font-size: 24px;
+    color: #2f2f2f;
+    line-height: 28px;
+    margin-bottom: 25px;
+}
+
+.renu-texd p {
+    font-size: 20px;
+    color: #2f2f2f;
+    line-height: 28px;
+}
+
+.liferenu-contest.clearfix {
+    margin-top: 40px;
+}
+.renu-texd h3:before {
+    content: '';
+    width: 65px;
+    height: 65px;
+    position: absolute;
+    background-image: url(https://images.clickfunnels.com/7d/f554a8a922419db5c7905471a3b06a/b1.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: -86px;
+    background-repeat: no-repeat;
+    margin-top: -18px;
+}
+.liferenu-contest1 .renu-texd h3:before {
+    content: '';
+    width: 65px;
+    height: 65px;
+    position: absolute;
+    background-image: url(https://images.clickfunnels.com/9d/12c5cc885742098ba568c74138d3b1/b2.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: -86px;
+    background-repeat: no-repeat;
+    margin-top: -18px;
+}
+.liferenu-contest1.clearfix .col-sm-7 {
+    padding-left: 75px;
+    padding-top: 25px;
+}
+.specialbouns.clearfix {
+    padding-top: 50px;
+}
+.liferenu-contest1.clearfix {
+    margin-top: 55px;
+    padding-bottom: 50px;
+}
+
+footer {
+    background-color: #292929;
+    padding: 20px 18px 15px;
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+	width:100%;
+}
+.copyright{
+width:100%;
+}
+.choose {
+    width: 100%;
+}
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.42);
+}
+.terms-list {
+    text-align: center;
+	width:100%;
+}
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
+.product-img img {
+    width: 100%;
+}
+.product-part1.clearfix .col-sm-4 {
+    padding: 0;
+}
+
+/***********************************
+sales page
+************************************/
+
+.banner1 {
+    background: url(https://images.clickfunnels.com/0e/3dfb91d0844e589d26ee3b7f6c9210/bgfs.png) no-repeat center top;
+    background-size: cover;
+    position: relative;
+    padding-top: 50px;
+    padding-bottom: 65px;
+}
+.fitsslif p {
+    text-align: center;
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    font-weight: 400 !important;
+}
+.fitsslif {
+    margin-bottom: 30px;
+}
+	
+.weightlist ul li {
+    list-style: none;
+}
+/***********************************
+responsive
+************************************/	
+	
+ @media only screen and (min-width: 320px) and (max-width: 940px) {  
+.herbal h1 {
+    font-size: 42px;
+}
+.herbals p {
+    font-size: 17px;
+}
+.banner-text {
+    margin-top: 80px;
+}
+.banner {
+    min-height: auto;
+    padding-bottom: 105px;
+}
+section#product {
+    padding-top: 0px;
+}
+.choose h3 {
+    font-size: 27px;
+    line-height: 35px;
+}
+.listboder {
+    margin-bottom: 24px;
+}	 
+.specialbouns {
+    width: 100%;
+}
+.liferightimg img {
+    width: 100%;
+}
+.liferenu-contest1.clearfix .col-sm-7 {
+    padding-left: 85px;
+}
+.liferenu-contest .col-sm-7 {
+    padding-left: 85px;
+}
+.product-part1.clearfix .col-sm-4 {
+    padding: 15px;
+}
+.product-bottom img {
+    width: 65%;
+}
+.renu-texd h3:before {
+    width: 50px;
+    height: 50px;
+    margin-left: -70px;
+    margin-top: 2px;
+}
+.textcenterd h4 {
+    font-size: 18px;
+}
+.liferenu-contest1 .renu-texd h3:before {
+    width: 50px;
+    height: 50px;
+    margin-left: -70px;
+	margin-top: 0;
+}       	 
+}
+	
+</style>
+
+<?php
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
+
+
+$productnames=array('FITSQUAD 1 Bottles');
+$sku=array('FITSQUAD');
+$price=array(97);
+$qty=array(1);
+$shipping=array(0);
+$subscription=array(1);
+$monthly=array(97);
+$override=array(1);
+$ProdImg = CDN . '/images/us.png';
+
+
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
+
+ 
+    
+    <!--Banner-->
+    <div class="banner1">
+        <div class="bg-color">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="banner-textsdd">
+                            <div class="fitsslif">
+                                <p>FITSQUAD ELITE</p>
+                            </div>
+
+
+                            <div class="detox-vedios">
+                                <iframe width="1100" height="619" src="https://www.youtube.com/embed/tf88GFLtj18" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--/ Banner-->
+    <!--Feature-->
+    <section id="product" class="products">
+        <div class="container">
+            <div class="row">
+                <div class="choose">
+                    <h3>WHAT'S INCLUDED ?</h3>
+                </div>
+                <div class="listboder"></div>
+                <div class="product-part1 clearfix">
+                    <div class="col-sm-4">
+                        <div class="product-box">
+                            <div class="product-img">
+                                <img src="img/black_card_bg.svg">
+                            </div>
+                            <div class="textcenterd">
+                                <h4>New Workout Plan Every Month For BETTER RESULTS </h4>
+                                <div class="weightlist">
+                                    <ul>
+                                        <li class="inded">Includes and Weight Training and Cardio Workout Routines</li>
+                                        <li class="inded1">Includes Tutorials on How to Use Gym Equipment</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="product-bottom">
+                                <img src="img/s1.png">
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="product-box">
+                            <div class="product-img">
+                                <img src="img/green_card_bg.svg">
+                            </div>
+                            <div class="textcenterd">
+                                <h4>New Meal Plan Every Month For Better health </h4>
+                                <div class="weightlist">
+                                    <ul>
+                                        <li class="inded3">Includes Meal Plan, Shopping List and Recipes </li>
+                                        <li class="inded4">Includes a DONE FOR YOU Option to Get Meals Cooked and Delivered to Your Home (additional fee applies or course) </li>
+                                        <li class="inded5">New Restaurant/Eating Out Menu Selections Added Every Month </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="product-bottom">
+                                <img src="img/s2.png">
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="product-box">
+                            <div class="product-img">
+                                <img src="img/black_card_bg.svg">
+                            </div>
+                            <div class="textcenterd">
+                                <h4>Access to FITSQUAD ELITE PRIVATE facebook Group </h4>
+                                <div class="weightlist">
+                                    <ul>
+                                        <li class="inded6">We will answer your questions in this support group. </li>
+                                        <li class="inded7">New Tips and Tutorials are added here every week </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="product-bottom">
+                                <img src="img/s3.png">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="specialbouns clearfix">
+                    <div class="joinnow">
+                        <p>Join now & get</p>
+                    </div>
+                    <div class="specalbou">
+                        <h3>SPECIAL BONUSES</h3>
+                    </div>
+                    <div class="listboder1"></div>
+                    <div class="liferenu-contest clearfix">
+                        <div class="col-sm-7">
+                            <div class="renu-texd">
+                                <h3>LIFE RENU 6 Month Transformation Contest</h3>
+                                <p>Entrance into the LIFE RENU 6 Month Transformation Contest. Everyone's a Winner that Completes the Simple Contest Requirements which includes just a simple before and after picture with monthly progress pictures.</p>
+                                <h5 class="botlsd">You’ll Win 3 Free Bottles of Any Products of Your Choice, a $147 Value. </h5>
+                            </div>
+                        </div>
+                        <div class="col-sm-5">
+                            <div class="liferightimg">
+                                <img src="https://images.clickfunnels.com/e7/42f19c3f9d498f85ed9799cbd3e886/image-2.png">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="liferenu-contest1 clearfix">
+
+                        <div class="col-sm-5">
+                            <div class="liferightimg">
+                                <img src="https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png">
+                            </div>
+                        </div>
+                        <div class="col-sm-7">
+                            <div class="renu-texd">
+                                <h3>GUT HEALTH Stack - ($118.97 Value)</h3>
+                                <p>We’ll Send You Our GUT HEALTH STACK to give you a jumpstart to getting into the best version of yourself. </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!--/ feature-->
+
+
+
+    <!--Footer-->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="footer-logo">
+                    <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
+                </div>
+                <div class="copyright">
+                    <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+                </div>
+                <div class="terms-list">
+                    <ul>
+                        <li><a href="#">Terms and conditions</a></li>|
+                        <li><a href="#">Privacy Policys</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--/ Footer-->
