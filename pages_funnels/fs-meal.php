@@ -87,6 +87,9 @@ p {
     margin-bottom: 25px;
     margin-top: 25px;
 }
+		.man-video {
+    border: 2px solid #fff;
+}
 .when-you {
     color: #4c4c4b;
     font-size: 20px;
