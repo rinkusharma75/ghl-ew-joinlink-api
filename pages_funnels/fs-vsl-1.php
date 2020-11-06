@@ -591,7 +591,32 @@ $ProdImg = CDN . '/images/us.png';
     <!--/ feature-->
 
 
+       <script>
+			var TIME_TO_SHOW_THINGS = 60; // in seconds
+			var HIDDEN_CONTENT_ID = 'product';
+			var EMBED_CODE_ID = 'vidalytics_embed_dbhqexxfra4TqxNc';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
+			function checkVideoTime() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID]) {
+					var player = embeds[EMBED_CODE_ID].player || {};
+					if (player.getCurrentVideoTime) {
+						var currentTime = player.getCurrentVideoTime();
+						if (currentTime >= TIME_TO_SHOW_THINGS) {
+							showHiddenItem();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime, 1000);
+			}
+			checkVideoTime();
+
+			function showHiddenItem() {
+					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+			}
+		</script>
     <!--Footer-->
     <footer>
         <div class="container">
