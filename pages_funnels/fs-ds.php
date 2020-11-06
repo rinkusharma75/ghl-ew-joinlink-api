@@ -82,6 +82,10 @@ p {
     outline: none;
     background-color: rgb(244, 244, 244);
 }
+		.section-oto .container {
+    width: 85%;
+    max-width: 85%;
+}
 .ignite {
     color: #6cc654;
     font-size: 28px;
