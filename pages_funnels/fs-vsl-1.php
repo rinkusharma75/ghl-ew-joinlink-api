@@ -75,7 +75,10 @@ section#product {
 /***********************************
 section2
 ************************************/
-
+.bg-color .container {
+    width: 85% !important;
+    max-width: 85% !important;
+}
 .product-box {
     position: relative;
 }
@@ -446,7 +449,14 @@ $ProdImg = CDN . '/images/us.png';
                     <div class="col-sm-12">
                         <div class="banner-textsdd">
                             <div class="fitsslif">
-                                <p>FITSQUAD ELITE</p>
+                                <p>GET YOUR PERSONAL TRAINING COACH WITH</p>
+<div class="herbal">
+                                <h1>FITSQUAD ELITE</h1>
+                            </div>
+				    <div class="detox-text">
+                                <p>Start training and join us...</p>
+                            </div>
+
                             </div>
 
 
