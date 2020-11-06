@@ -88,6 +88,10 @@ p {
     margin-bottom: 25px;
     margin-top: 25px;
 }
+		.section-oto .container {
+    width: 85%;
+    max-width: 85%;
+}
 .when-you {
     color: #4c4c4b;
     font-size: 20px;
