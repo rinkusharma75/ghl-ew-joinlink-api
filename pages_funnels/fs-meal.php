@@ -591,6 +591,7 @@ display:block;
 </script>
 
 
+
                 </div>
 				
 				
@@ -604,7 +605,6 @@ display:block;
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
     })(window, document, 'Vidalytics', 'vidalytics_embed_Y2QtFO0icZC7x5Nr', 'https://quick.vidalytics.com/embeds/t4218U2g/Y2QtFO0icZC7x5Nr/player.settings.json');
 </script>
-
 
 </div>				
             </div>
