@@ -27,7 +27,7 @@ li {
 .herbal h1 {
     text-shadow: -2px 2px 3px #64b530, 2px 2px 3px #64b530, 2px -2px 3px #64b530, -2px -2px 3px #64b530;
     color: rgb(255, 255, 255);
-    font-size: 68px;
+    font-size: 50px;
     border-color: rgb(100, 181, 48);
     font-style: italic;
     font-weight: 800 !important;
@@ -343,9 +343,12 @@ sales page
 }
 .fitsslif p {
     text-align: center;
-    font-size: 40px;
+    font-size: 22px;
     color: rgb(255, 255, 255);
     font-weight: 400 !important;
+}
+.herbal {
+    text-align: center;
 }
 .fitsslif {
     margin-bottom: 30px;
@@ -476,7 +479,10 @@ $ProdImg = CDN . '/images/us.png';
 
 
 						  </div>
+<div class="lernmore"> 
+<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
 
+                            </div>
                         </div>
                     </div>
 
@@ -507,6 +513,7 @@ $ProdImg = CDN . '/images/us.png';
                                         <li class="inded1">Includes Tutorials on How to Use Gym Equipment</li>
                                     </ul>
                                 </div>
+								
                             </div>
                             <div class="product-bottom">
                                 <img src="/images/fits1.png">
@@ -572,6 +579,10 @@ $ProdImg = CDN . '/images/us.png';
                                 <p>Entrance into the LIFE RENU 6 Month Transformation Contest. Everyone's a Winner that Completes the Simple Contest Requirements which includes just a simple before and after picture with monthly progress pictures.</p>
                                 <h5 class="botlsd">You’ll Win 3 Free Bottles of Any Products of Your Choice, a $147 Value. </h5>
                             </div>
+							<div class="lernmore"> 
+<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
+
+                            </div>
                         </div>
                         <div class="col-sm-5">
                             <div class="liferightimg">
@@ -590,6 +601,10 @@ $ProdImg = CDN . '/images/us.png';
                             <div class="renu-texd">
                                 <h3>GUT HEALTH Stack - ($118.97 Value)</h3>
                                 <p>We’ll Send You Our GUT HEALTH STACK to give you a jumpstart to getting into the best version of yourself. </p>
+                            </div>
+							<div class="lernmore"> 
+<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
+
                             </div>
                         </div>
                     </div>
