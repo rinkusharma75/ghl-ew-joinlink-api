@@ -71,7 +71,9 @@ p {
     color: #fff;
     text-align: center;
 }
-
+.man-video {
+    border: 2px solid #fff;
+}
 .section-oto {
  
     padding-bottom: 80px;
