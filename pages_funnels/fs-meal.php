@@ -67,6 +67,10 @@ p {
 .stop-text p i {
     color: rgb(237, 56, 51);
 }
+		.section-oto .container {
+    width: 85%;
+    max-width: 85%;
+}
 .back-button p {
     font-size: 30px;
     color: #fff;
