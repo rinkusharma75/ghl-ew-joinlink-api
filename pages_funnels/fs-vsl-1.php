@@ -474,7 +474,7 @@ $ProdImg = CDN . '/images/us.png';
                     <div class="col-sm-4">
                         <div class="product-box">
                             <div class="product-img">
-                                <img src="img/black_card_bg.svg">
+                                <img src="/images/black_card_bg.svg">
                             </div>
                             <div class="textcenterd">
                                 <h4>New Workout Plan Every Month For BETTER RESULTS </h4>
@@ -486,7 +486,7 @@ $ProdImg = CDN . '/images/us.png';
                                 </div>
                             </div>
                             <div class="product-bottom">
-                                <img src="img/s1.png">
+                                <img src="/images/s1.png">
                             </div>
 
                         </div>
@@ -494,7 +494,7 @@ $ProdImg = CDN . '/images/us.png';
                     <div class="col-sm-4">
                         <div class="product-box">
                             <div class="product-img">
-                                <img src="img/green_card_bg.svg">
+                                <img src="/images/green_card_bg.svg">
                             </div>
                             <div class="textcenterd">
                                 <h4>New Meal Plan Every Month For Better health </h4>
@@ -507,7 +507,7 @@ $ProdImg = CDN . '/images/us.png';
                                 </div>
                             </div>
                             <div class="product-bottom">
-                                <img src="img/s2.png">
+                                <img src="/images/s2.png">
                             </div>
 
                         </div>
@@ -515,7 +515,7 @@ $ProdImg = CDN . '/images/us.png';
                     <div class="col-sm-4">
                         <div class="product-box">
                             <div class="product-img">
-                                <img src="img/black_card_bg.svg">
+                                <img src="/images/black_card_bg.svg">
                             </div>
                             <div class="textcenterd">
                                 <h4>Access to FITSQUAD ELITE PRIVATE facebook Group </h4>
@@ -527,7 +527,7 @@ $ProdImg = CDN . '/images/us.png';
                                 </div>
                             </div>
                             <div class="product-bottom">
-                                <img src="img/s3.png">
+                                <img src="/images/s3.png">
                             </div>
 
                         </div>
