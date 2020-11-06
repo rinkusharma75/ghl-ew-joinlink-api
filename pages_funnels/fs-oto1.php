@@ -72,7 +72,7 @@ p {
     text-align: center;
 }
 .man-video {
-    border: 2px solid #fff;
+    border: 3px solid #605e5e;
 }
 .section-oto {
  
