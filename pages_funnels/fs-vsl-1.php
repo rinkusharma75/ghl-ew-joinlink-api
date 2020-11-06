@@ -479,10 +479,10 @@ $ProdImg = CDN . '/images/us.png';
 
 
 						  </div>
-<div class="lernmore"> 
+<!--div class="lernmore"> 
 <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
 
-                            </div>
+                            </div-->
                         </div>
                     </div>
 
