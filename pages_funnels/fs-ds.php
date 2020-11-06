@@ -58,7 +58,7 @@ p {
     font-family: 'Lato', sans-serif;
 }
 		.man-video {
-    border: 2px solid #fff;
+    border: 3px solid #605e5e;
 }
  .stop-text p {
    font-family: 'Oswald', sans-serif;
