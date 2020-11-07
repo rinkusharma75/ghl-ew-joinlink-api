@@ -679,7 +679,36 @@ setTimeout(function(){
 	 }, 30000); 
 });
   </script>
+  <script>
+  $('#button-61375-1391').click(function(){
+localStorage.setItem('fsoto2' , "49.00" );
+});
+   
+  </script>
+
+<script>
+
+var getoto1 = localStorage.getItem("fsoto1")
+console.log(getoto1);
+  if(getoto1 != null){
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'FSOTO1',
+ 'otoprice': getoto1
+ });
+  }
   
+  
+var getotodown = localStorage.getItem("fsotodown")
+console.log(getotodown);
+  if(getotodown != null){
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'FSOTODOWN',
+ 'downprice': getotodown
+ });  
+  }
+  </script>
 <?php
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
