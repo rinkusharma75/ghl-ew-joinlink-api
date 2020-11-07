@@ -680,7 +680,7 @@ setTimeout(function(){
 <script>
   localStorage.removeItem('fsoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('fsotodown' , "73.50" );
+localStorage.setItem('fsotodown' , "69.00" );
 });
   
 
