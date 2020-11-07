@@ -677,7 +677,17 @@ setTimeout(function(){
 	 }, 30000); 
 });
   </script>
+<script>
+  localStorage.removeItem('fsoto1');
+  $('#tmp_button-66320-161').click(function(){
+localStorage.setItem('fsotodown' , "73.50" );
+});
   
+    $('#button-77279').click(function(){
+localStorage.setItem('fsotodown' , "73.50" );
+});
+
+  </script>  
 <?php
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
