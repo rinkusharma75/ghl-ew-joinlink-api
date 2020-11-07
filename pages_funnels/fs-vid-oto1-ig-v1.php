@@ -628,7 +628,7 @@ display:block;
 					<div class="today">TODAY ONLY: $69/mo</div>
 					<div class="get-days">Get your monthly supply of weight loss stack in every 30 days </div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
+										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
 											
                     </div>
                   
@@ -674,22 +674,11 @@ setTimeout(function(){
 	 }, 30000); 
 });
   </script>
-<script>
+  <script>
     localStorage.removeItem('fsotodown');
 var x = document.cookie; 
-	 
   var amount = <?php echo $_SESSION['Total'];?>;
-  //alert(x);
-//var amount = Cookies.get('my_order_value3');
-//var amount1 = parseFloat(amount)
-//amount = amount.replace("$","");
-//alert(amount);
-   //var g = getCookie("my_order_value2"); 
-   //var amount = d.substring(4, 7);
-
-  //$('input[name=custom_type]').val(amount1);
   console.log(amount);
- //console.log(sto);
 </script>
 
 <script>
@@ -706,16 +695,9 @@ var x = document.cookie;
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('fsoto1' , "147.00" );
+localStorage.setItem('fsoto1' , "69.00" );
 });
   </script>
-
-<script>
-  $('#button-92757').click(function(){
-localStorage.setItem('fsoto1' , "147.00" );
-});
-  </script>
-  
 <?php
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
