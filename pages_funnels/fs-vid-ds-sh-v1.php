@@ -631,7 +631,7 @@ display:block;
 					<div class="today">$69/Month after 30 days</div>
 					<div class="get-days">Get your monthly supply of FAT LOSS STACK </div>
                     <div class="my-carts">
-										<a href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">   YES! Add to My order for $9.95    </a>
+										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">   YES! Add to My order for $9.95    </a>
 											
                     </div>
                   
@@ -683,9 +683,6 @@ setTimeout(function(){
 localStorage.setItem('fsotodown' , "73.50" );
 });
   
-    $('#button-77279').click(function(){
-localStorage.setItem('fsotodown' , "73.50" );
-});
 
   </script>  
 <?php
