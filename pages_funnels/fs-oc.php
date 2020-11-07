@@ -388,7 +388,7 @@
 		
 <script>
 
-var getvalue = localStorage.getItem("tzoto2")
+var getvalue = localStorage.getItem("fsoto2")
 
 
   console.log(getvalue);
@@ -398,7 +398,7 @@ var getvalue = localStorage.getItem("tzoto2")
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'TZOTO2',
+ 'event': 'FSOTO2',
  'price': getvalue
  });
   </script>
