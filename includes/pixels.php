@@ -19,26 +19,29 @@ $_SESSION['contactEmail'] = $Email;
         if($FunnelId == 547) {
             $data=activeCampaignAdd($Email, 50);
         }
+		elseif($FunnelId == 553) {
+            $data=activeCampaignAdd($Email, 55);
+        }
 		elseif($FunnelId == 554) {
-            $data=activeCampaignAdd($Email, 50);
+            $data=activeCampaignAdd($Email, 56);
         }
 		elseif($FunnelId == 555) {
-            $data=activeCampaignAdd($Email, 50);
-        }
-		elseif($FunnelId == 556) {
-            $data=activeCampaignAdd($Email, 50);
+            $data=activeCampaignAdd($Email, 57);
         }
 		elseif($FunnelId == 557) {
-            $data=activeCampaignAdd($Email, 50);
+            $data=activeCampaignAdd($Email, 61);
         }
 		elseif($FunnelId == 558) {
-            $data=activeCampaignAdd($Email, 50);
+            $data=activeCampaignAdd($Email, 62);
+        }
+	elseif($FunnelId == 556) {
+            $data=activeCampaignAdd($Email, 60);
+        }
+		elseif($FunnelId == 552) {
+            $data=activeCampaignAdd($Email, 59);
         }
 		elseif($FunnelId == 559) {
-            $data=activeCampaignAdd($Email, 50);
-        }
-		elseif($FunnelId == 559) {
-            $data=activeCampaignAdd($Email, 50);
+            $data=activeCampaignAdd($Email, 58);
         }
         else {
             $data=activeCampaignAdd($Email);
