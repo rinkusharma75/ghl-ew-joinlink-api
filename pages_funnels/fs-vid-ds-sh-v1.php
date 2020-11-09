@@ -12,10 +12,10 @@ $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
-$PriceASReg = '1.00';
+$PriceASReg = '9.95';
 $PriceBest = '49.95';
 $PriceGood = '59.95';
-$PriceReg = '1.00';
+$PriceReg = '9.95';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -689,7 +689,7 @@ localStorage.setItem('fsotodown' , "69.00" );
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
 # ButtonUpsale(NextUrl, ProductName, Sku, Price, Shipping, $Qty, $Subscription, $Monthly);
-ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, 1, 1, 0, 0);
+ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, 1, 1, 9.95, 69);
 ?>
 
 <script type="text/javascript">
