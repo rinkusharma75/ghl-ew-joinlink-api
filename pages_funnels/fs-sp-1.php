@@ -48,13 +48,14 @@ li {
     color: #fff;
     padding: 10px 60px;
     font-size: 20px;
-    background: linear-gradient(to right, #61b22d 0%,#7eca4c 52%,#61b22d 100%) !important;
+    background: #E6118E !important;
     border-radius: 60px;
     font-weight: 500 !important;
 text-decoration:none;
 }
 .lernmore {
     margin-top: 80px;
+	text-align:center;
 }
 .banner-text {
     margin-top: 158px;
