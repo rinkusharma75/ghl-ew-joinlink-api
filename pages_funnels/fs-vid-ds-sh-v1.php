@@ -689,7 +689,7 @@ localStorage.setItem('fsotodown' , "69.00" );
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
 # ButtonUpsale(NextUrl, ProductName, Sku, Price, Shipping, $Qty, $Subscription, $Monthly);
-ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, 1, 1, 9.95, 69);
+ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, 1, 1, 0, 0);
 ?>
 
 <script type="text/javascript">
