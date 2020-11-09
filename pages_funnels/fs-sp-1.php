@@ -479,10 +479,10 @@ $ProdImg = CDN . '/images/us.png';
 
 
 						  </div>
-<!--div class="lernmore"> 
+<div class="lernmore"> 
 <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
 
-                            </div-->
+                            </div>
                         </div>
                     </div>
 
@@ -579,10 +579,7 @@ $ProdImg = CDN . '/images/us.png';
                                 <p>Entrance into the LIFE RENU 6 Month Transformation Contest. Everyone's a Winner that Completes the Simple Contest Requirements which includes just a simple before and after picture with monthly progress pictures.</p>
                                 <h5 class="botlsd">You’ll Win 3 Free Bottles of Any Products of Your Choice, a $147 Value. </h5>
                             </div>
-							<div class="lernmore"> 
-<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
-
-                            </div>
+				
                         </div>
                         <div class="col-sm-5">
                             <div class="liferightimg">
