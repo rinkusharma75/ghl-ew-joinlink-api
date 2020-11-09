@@ -335,7 +335,7 @@ sales page
 ************************************/
 
 .banner1 {
-    background: url(https://images.clickfunnels.com/0e/3dfb91d0844e589d26ee3b7f6c9210/bgfs.png) no-repeat center top;
+    background: url(/images/sar.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding-top: 50px;
