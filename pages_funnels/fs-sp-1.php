@@ -665,7 +665,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
 		</script>
 <script type="text/javascript">
 // dynamically change the page title.
-jQuery(document).prop('title', 'Fit Squad');
+jQuery(document).prop('title', 'FITSQUAD ELITE');
 </script>
     <!--Footer-->
     <footer>
