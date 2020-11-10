@@ -320,7 +320,9 @@ footer {
     font-weight: 700;
     margin-bottom: 15px;
 }
-
+.drt .col-md-3:last-child:before {
+    content: "=";
+}
 .copyright p {
     font-size: 17px;
     text-align: center;
