@@ -346,6 +346,8 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v1';
+
 
 
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
