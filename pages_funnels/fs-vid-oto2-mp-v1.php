@@ -57,6 +57,9 @@ $ShippingAS = 0;
 p {
     font-family: 'Lato', sans-serif;
 }
+		#btm {
+    padding: 50px;
+}
  .stop-text p {
    font-family: 'Oswald', sans-serif;
     font-size: 50px;
