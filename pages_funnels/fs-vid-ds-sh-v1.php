@@ -667,6 +667,10 @@ localStorage.setItem('fsotodown' , "69.00" );
   
 
   </script>  
+<script type="text/javascript">
+// dynamically change the page title.
+jQuery(document).prop('title', 'FITSQUAD ELITE');
+</script>
 <?php
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
