@@ -383,7 +383,7 @@ footer {
 .drt p {
     font-size: 20px;
 }
-.drt h2 {
+.drt1 h2 {
     text-align: center;
     color: #E6118E;
     font-weight: bold;
@@ -688,7 +688,7 @@ display:block;
     </div>
 </div>
 </div>
-<div class="row" id="btm">
+<div class="row">
 <div class="container">
 <div class="drt">
 <div class="col-md-3">
@@ -715,11 +715,17 @@ display:block;
 <p>$562.97</p>
 </div>
 </div>
+
+</div>
+<div class="row">
+<div class="container">
+<div class="drt1">
 <div class="col-md-12">
 <h2>Get Get Started Today for Only $97</h2>
 </div>
 </div>
-
+</div>
+</div>
 
 
 
