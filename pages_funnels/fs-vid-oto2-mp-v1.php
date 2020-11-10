@@ -622,11 +622,12 @@ display:block;
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
-					<div class="weight">This is a 30 Day Plan </div>
+					<div class="weight">30 Day Custom Meal Plan</div>
           <div class="you-save">
                         <img src="https://images.clickfunnels.com/32/63a564e11d42d0882afaf676f4eadc/cook-table-.png">
                     </div>
-					<p>We'll Design a Custom Meal Plan Just for you customized to your body type, weight loss goals, and your food preferences and food allergies.</p>
+					<p>We'll design a meal plan just for you customized to your body type, weight loss goals, your food preferences and food allergies.
+</p>
 					<div class="regularly">Regularly: $250.00</div>
 					
 					<div class="today">TODAY ONLY: $97/mo</div>
