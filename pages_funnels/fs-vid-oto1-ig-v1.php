@@ -11,10 +11,10 @@ $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
-$PriceASReg = '67.00';
+$PriceASReg = '69.00';
 $PriceBest = '49.95';
 $PriceGood = '59.95';
-$PriceReg = '67.00';
+$PriceReg = '69.00';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -617,7 +617,7 @@ display:block;
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
-					<div class="weight">WEIGHT LOSS STACK </div>
+					<div class="weight">FAT LOSS STACK</div>
           <div class="you-save">
                         <img src="https://images.clickfunnels.com/a6/c9011a8f4a4778bb73053cfa42b76e/IGNITE-PM-BOTTLE-.png">
                     </div>
@@ -626,9 +626,9 @@ display:block;
 					<div class="get-dis">GET 50 % Discount</div>
 					<div class="regularly">Regularly: $138.00</div>
 					<div class="today">TODAY ONLY: $69/mo</div>
-					<div class="get-days">Get your monthly supply of weight loss stack in every 30 days </div>
+					<div class="get-days">Get Your Monthly Supply of Fat Loss Stack to IGNITE Your Metabolism Every Day and Night</div>
                     <div class="my-carts">
-										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! add to My order for $69/mo  </a>
+										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! Add to My Order for Only $69/mo  </a>
 											
                     </div>
                   
