@@ -425,6 +425,7 @@ div#manframs {
     text-align: center;
 }
 #rght{display:none;}
+#btm{display:none;}
 .ignite {
     color: #6cc654;
     font-size: 28px;
