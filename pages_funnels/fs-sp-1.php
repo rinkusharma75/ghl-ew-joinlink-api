@@ -368,6 +368,11 @@ responsive
  @media only screen and (min-width: 320px) and (max-width: 940px) {  
 	 .mob{display:block;}
 	 .desktp{display:none;}
+	 .bg-color .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+}
 .herbal h1 {
     font-size: 42px;
 }
