@@ -532,8 +532,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
                                 <h4>New Workout Plan Every Month For BETTER RESULTS </h4>
                                 <div class="weightlist">
                                     <ul>
-                                        <li class="inded">Includes and Weight Training and Cardio Workout Routines</li>
-                                        <li class="inded1">Includes Tutorials on How to Use Gym Equipment</li>
+                                        <li class="inded">Includes Body Weight, Weight Training and Cardio Workout Routines</li>
+                                        <li class="inded1">Includes Tutorials for At-Home Workouts Without Equipment</li>
+					      <li class="inded1">Includes Tutorials on How to Use Gym Equipment</li>
                                     </ul>
                                 </div>
 								
@@ -588,11 +589,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
                 </div>
 
                 <div class="specialbouns clearfix">
-                    <div class="joinnow">
+                    <!--div class="joinnow">
                         <p>Join now & get</p>
-                    </div>
+                    </div-->
                     <div class="specalbou">
-                        <h3>SPECIAL BONUSES</h3>
+                        <h3>TODAY’S SPECIAL BONUSES</h3>
                     </div>
                     <div class="listboder1"></div>
                     <div class="liferenu-contest clearfix">
