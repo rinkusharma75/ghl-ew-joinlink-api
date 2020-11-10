@@ -688,7 +688,7 @@ display:block;
     </div>
 </div>
 </div>
-<div class="row">
+<div class="row" id="btm">
 <div class="container">
 <div class="drt">
 <div class="col-md-3">
