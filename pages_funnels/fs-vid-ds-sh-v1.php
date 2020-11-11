@@ -1,8 +1,8 @@
 <?php
 
 $Sku = 'FATLOSS-DS';
-$ProdName = 'FAT LOSS STACK FREE TRIAL';
-$ProdType = 'bottle';
+$ProdName = 'FAT LOSS STACK Monthly Package - IGNITE and IGNITE PM';
+$ProdType = 'Package';
 $QtyReg = 1;
 $ProdImgReg = CDN . '/images/6-Bottles.png';
 $PriceReg = '9.95';
