@@ -439,7 +439,7 @@ section#product {
     unset($_SESSION['cartcount']);
 
 
-$productnames=array('FITSQUAD 1 Bottles');
+$productnames=array('FITSQUAD ELITE Monthly Plan');
 $sku=array('FITSQUAD');
 $price=array(97);
 $qty=array(1);
