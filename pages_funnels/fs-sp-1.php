@@ -447,7 +447,7 @@ $shipping=array(0);
 $subscription=array(1);
 $monthly=array(97);
 $override=array(1);
-$ProdImg = CDN . '/images/us.png';
+$ProdImg = CDN . '/images/fts.png';
 $ProdImg1 = CDN . '/images/us.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
 
