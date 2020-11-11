@@ -448,7 +448,7 @@ $subscription=array(1);
 $monthly=array(97);
 $override=array(1);
 $ProdImg = CDN . '/images/fts.png';
-$ProdImg1 = CDN . '/images/us.png';
+$ProdImg1 = CDN . '/images/fts.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
