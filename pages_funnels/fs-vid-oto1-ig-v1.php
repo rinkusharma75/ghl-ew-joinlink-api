@@ -2,7 +2,7 @@
 $headingText = 'Month Supply';
 $Sku = 'FATLOSSSTACK';
 $ProdName = 'FAT LOSS STACK Monthly Package - IGNITE and IGNITE PM';
-$ProdType = 'bottle';
+$ProdType = 'Package';
 $QtyBest = 4;
 $QtyGood = 2;
 $QtyReg = 1;
