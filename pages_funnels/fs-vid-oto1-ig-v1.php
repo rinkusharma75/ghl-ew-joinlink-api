@@ -1,7 +1,7 @@
 <?php
 $headingText = 'Month Supply';
 $Sku = 'FATLOSSSTACK';
-$ProdName = 'FATLOSSSTACK';
+$ProdName = 'FAT LOSS STACK';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
