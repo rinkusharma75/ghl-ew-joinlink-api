@@ -464,7 +464,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
                     <div class="col-sm-12">
                         <div class="banner-textsdd">
                             <div class="fitsslif">
-                                <p>GET YOUR PERSONAL TRAINING COACH WITH</p>
+                                <p>Two Brain Chemicals Princeton University Says Can Help You Burn Up To 400% More Fat And A Simple Trick You Can Use To Effortlessly Turn Them On...</p>
 <div class="herbal">
                                 <h1>FITSQUAD ELITE</h1>
                             </div>
