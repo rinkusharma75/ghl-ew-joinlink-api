@@ -688,46 +688,7 @@ display:block;
     </div>
 </div>
 </div>
-<div class="row" id="btm">
-<div class="container">
-<div class="drt">
-<div class="col-md-3">
-<div class="inr">
-<h3>Fitsquad Elite</h3>
-<p>$297.00</p>
-</div>
-</div>
-<div class="col-md-3">
-<div class="inr">
-<h3>Bonus #1</h3>
-<p>$147.00</p>
-</div>
-</div>
-<div class="col-md-3">
-<div class="inr">
-<h3>Bonus #2</h3>
-<p>$118.97</p>
-</div>
-</div>
-<div class="col-md-3">
-<div class="inr">
-<h3>Total Value</h3>
-<p>$562.97</p>
-</div>
-</div>
 
-</div>
-
-<div class="drt1">
-<div class="col-md-12">
-<h2>Get Get Started Today for Only $97</h2>
-</div>
-</div>
-
-
-
-</div>
-</div>
 <footer>
 			<div class="container">
 				<div class="row">
