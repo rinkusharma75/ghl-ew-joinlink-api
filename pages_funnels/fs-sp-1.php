@@ -15,8 +15,10 @@ h6 {
     text-align: center;
     border: 6px solid #E6118E;
 }
-	.inr h3 {
+.inr h3 {
     font-weight: bold;
+    color: #7abd4f;
+    font-size: 25px;
 }
 .drt .col-md-3:first-child:before {
     visibility: hidden;
@@ -37,7 +39,7 @@ h6 {
 }
 .drt1 h2 {
     text-align: center;
-    color: #E6118E;
+    color: #7abd4f;
     font-weight: bold;
     margin-top: 34px;
     text-transform: uppercase;
