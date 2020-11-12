@@ -1,7 +1,4 @@
 <?php
-echo '<pre>';
-var_dump($_SESSION);
-echo '</pre>';
 $headingText = 'Month Supply';
 $Sku = 'FATLOSSSTACK';
 $ProdName = 'FAT LOSS STACK Monthly Package - IGNITE and IGNITE PM';
