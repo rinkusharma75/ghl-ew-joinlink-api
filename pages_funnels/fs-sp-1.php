@@ -8,12 +8,15 @@ h6 {
     font-family: 'Montserrat', sans-serif;
 }
  #btm{disply:none;}
-  .inr {
-    background: #000;
-    color: #fff;
+.inr {
+    background: #f5f5f5;
+    color: #000;
     padding: 10px 10px 6px;
     text-align: center;
-    border: 6px solid #5cae2799;
+    border: 6px solid #E6118E;
+}
+	.inr h3 {
+    font-weight: bold;
 }
 .drt .col-md-3:first-child:before {
     visibility: hidden;
