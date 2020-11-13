@@ -7,7 +7,9 @@ h5,
 h6 {
     font-family: 'Montserrat', sans-serif;
 }
+	
  #btm{display:none;}
+	#lrn{display:none;}
 	#product{display:none;}
 .inr {
     background: #f5f5f5;
@@ -545,7 +547,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
 </div>
 
 						  </div>
-<div class="lernmore"> 
+<div class="lernmore" id="lrn"> 
 <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
 
                             </div>
