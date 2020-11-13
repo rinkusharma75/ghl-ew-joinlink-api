@@ -724,10 +724,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
 </div>
 </div>
 
-      <script>
+ <script>
 			var TIME_TO_SHOW_THINGS = 120; // in seconds
 			var HIDDEN_CONTENT_ID = 'product';
-			var HIDDEN_CONTENT_ID = 'btm';
+			
 					var EMBED_CODE_ID = 'vidalytics_embed_dbhqexxfra4TqxNc';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
@@ -784,6 +784,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
 						 $('#manframs').addClass('expand');
 			}
 		</script>
+
 
 <script type="text/javascript">
 // dynamically change the page title.
