@@ -7,7 +7,10 @@ h5,
 h6 {
     font-family: 'Montserrat', sans-serif;
 }
-	
+footer {
+    border-top: none;
+    margin: 0;
+	}
  #btm{display:none;}
 	#lrn{display:none;}
 	#product{display:none;}
