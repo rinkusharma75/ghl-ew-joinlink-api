@@ -426,6 +426,14 @@ display:none;
 .deskt{
 display:none;
 }
+		.section-oto .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0;
+}
+	#rght {
+    padding: 0 26px !important;
+}
 .get-dis {
     font-size: 30px;
 }
