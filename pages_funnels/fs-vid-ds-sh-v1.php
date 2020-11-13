@@ -1,6 +1,6 @@
 <?php
 
-$Sku = 'FATLOSS-DS';
+$Sku = 'FATLOSSSTACK';
 $ProdName = 'FAT LOSS STACK Monthly Package - IGNITE and IGNITE PM';
 $ProdType = 'Package';
 $QtyReg = 1;
