@@ -386,7 +386,7 @@ sales page
 }
 .fitsslif p {
     text-align: center;
-    font-size: 22px;
+    font-size: 47px;
     color: rgb(255, 255, 255);
     font-weight: 400 !important;
 }
