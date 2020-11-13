@@ -603,7 +603,7 @@ display:block;
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
-					<div class="weight">FAT LOSS STACK </div>
+					<div class="weight">GET YOUR 1st MONTH FREE OF OUR FAT LOSS STACK </div>
           <div class="you-save">
                         <img src="https://images.clickfunnels.com/a6/c9011a8f4a4778bb73053cfa42b76e/IGNITE-PM-BOTTLE-.png">
                     </div>
