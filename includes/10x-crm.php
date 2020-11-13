@@ -791,7 +791,7 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
         'first_name' => $firstName,
         'last_name' => $lastName,
 	    'phone' => $phone,
-        'billing_zip' => $billingZip
+        'zip' => $billingZip
     );
     if($listId != '') {
         //add to list
