@@ -466,9 +466,11 @@ section#product {
 	margin-top: 0;
 }
 .lernmore a {
-    padding: 10px 34px;
+    padding: 10px 28px !Important;
 }
-       	 
+    .fitsslif p {
+    padding: 0 15px;
+}   	 
 }
 	
 </style>
