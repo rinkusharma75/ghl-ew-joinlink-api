@@ -127,7 +127,7 @@ section2
 }
 .textcenterd {
     position: absolute;
-    top: 35px;
+    top: 11px;
     left: 32px;
     width: 90%;
 }
