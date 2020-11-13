@@ -7,8 +7,8 @@ h5,
 h6 {
     font-family: 'Montserrat', sans-serif;
 }
- #btm{disply:none;}
-	#product{disply:none;}
+ #btm{display:none;}
+	#product{display:none;}
 .inr {
     background: #f5f5f5;
     color: #000;
