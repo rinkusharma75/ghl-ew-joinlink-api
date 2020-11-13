@@ -15,27 +15,42 @@
         $response = orderGet($OrderId, $_SESSION['ContactId']);
         $response = json_decode($response, true);
         $Email = $response['Order'][$OrderId]['Email'];
+					   
+$response = getProfile($_SESSION['ContactId']);
+$response = json_decode($response, true);
+$_SESSION['contactEmail'] = $response['value']['Email'];
+$_SESSION['contactFirstName'] = $response['value']['FirstName'];
+$_SESSION['contactLastName'] = $response['value']['LastName'];
+$_SESSION['contactPhone'] = $response['value']['Phone'];
+$_SESSION['contactBillingZip'] = $response['value']['BillingZip'];
+					   
 $_SESSION['contactEmail'] = $Email;
         if($FunnelId == 547) {
-            $data=activeCampaignAdd($Email, 50);
+$data=activeCampaignAdd($_SESSION['contactEmail'], 50, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+
         }
 		elseif($FunnelId == 553) {
-            $data=activeCampaignAdd($Email, 55);
+           
+			$data=activeCampaignAdd($_SESSION['contactEmail'], 55, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+
         }
 		elseif($FunnelId == 554) {
-            $data=activeCampaignAdd($Email, 56);
-        }
+			$data=activeCampaignAdd($_SESSION['contactEmail'], 56, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+
+     }
 		elseif($FunnelId == 555) {
-            $data=activeCampaignAdd($Email, 57);
+			$data=activeCampaignAdd($_SESSION['contactEmail'], 57, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
         }
 		elseif($FunnelId == 557) {
-            $data=activeCampaignAdd($Email, 61);
+        $data=activeCampaignAdd($_SESSION['contactEmail'], 61, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+
         }
 		elseif($FunnelId == 558) {
-            $data=activeCampaignAdd($Email, 62);
+			$data=activeCampaignAdd($_SESSION['contactEmail'], 62, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
         }
 	elseif($FunnelId == 556) {
-            $data=activeCampaignAdd($Email, 60);
+          $data=activeCampaignAdd($_SESSION['contactEmail'], 60, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+
         }
 		elseif($FunnelId == 552) {
             $data=activeCampaignAdd($Email, 59);
