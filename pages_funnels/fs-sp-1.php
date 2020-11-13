@@ -502,11 +502,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
                             <div class="fitsslif">
                                 <p>Two Brain Chemicals Princeton University Says Can Help You Burn Up To 400% More Fat And A Simple Trick You Can Use To Effortlessly Turn Them On...</p>
 <div class="herbal">
-                                <h1>FITSQUAD ELITE</h1>
+                                <!--h1>FITSQUAD ELITE</h1-->
                             </div>
-				    <div class="detox-text">
+				    <!--div class="detox-text">
                                 <p>Start training and join us...</p>
-                            </div>
+                            </div-->
 
                             </div>
 
