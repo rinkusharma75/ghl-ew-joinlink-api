@@ -464,7 +464,11 @@ section#product {
     height: 50px;
     margin-left: -70px;
 	margin-top: 0;
-}       	 
+}
+.lernmore a {
+    padding: 10px 34px;
+}
+       	 
 }
 	
 </style>
