@@ -751,6 +751,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
                            $('#manframs').addClass('expand');
 						   	  document.getElementById("btm").style.display = "block"; 
+							  document.getElementById("lrn").style.display = "block"; 
 			}
 		</script>
 
@@ -781,6 +782,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-1';
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
 								  document.getElementById("btm").style.display = "block"; 
+								  document.getElementById("lrn").style.display = "block"; 
 						 $('#manframs').addClass('expand');
 			}
 		</script>
