@@ -776,7 +776,7 @@ function maropostAddRemoveTag($Email, $Tag, $Type='add'){
 ###	  ACTIVE CAMPAIGN   ###
 ###########################
 
-function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $phone="", $billingZip="") {
+function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $phone="", $billingZip="", $billingAddress1="", $billingCountry="", $billingState="", $billingCity="") {
     //Endpoint url
     $url = ACTIVECAMPAIGNURL . '/admin/api.php';
     //Data being sent
@@ -790,17 +790,38 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
         'email' => $email,
         'first_name' => $firstName,
         'last_name' => $lastName,
-	    'phone' => $phone,
-        'zip' => $billingZip,
-	    'ember3225' => $billingZip,
-	     'Zip' => $billingZip
-	    
+	    'phone' => $phone
     );
+    if($firstName != '') {
+        $fields['first_name'] = $firstName;
+    }
+    if($lastName != '') {
+        $fields['last_name'] = $lastName;
+    }
+    if($phone != '') {
+        $fields['phone'] = $phone;
+    }
     if($listId != '') {
         //add to list
         $fields['p[' . $listId . ']'] = $listId;
         //set to subscribed on list
         $fields['status[' . $listId . ']'] = 1;
+    }
+    //Start custom fields
+    if($billingZip != '') {
+        $fields['field[%ZIP%,0]'] = $billingZip;
+    }
+    if($billingAddress1 != '') {
+        $fields['field[%STREET_ADDRESS%,0]'] = $billingAddress1;
+    }
+    if($billingCountry != '') {
+        $fields['field[%COUNTRY%,0]'] = $billingCountry;
+    }
+    if($billingState != '') {
+        $fields['field[%STATE%,0]'] = $billingState;
+    }
+    if($billingCity != '') {
+        $fields['field[%CITY%,0]'] = $billingCity;
     }
 
     return sendCurl($url, $fields);

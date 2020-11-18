@@ -15,41 +15,45 @@
         $response = orderGet($OrderId, $_SESSION['ContactId']);
         $response = json_decode($response, true);
         $Email = $response['Order'][$OrderId]['Email'];
-					   
-$response = getProfile($_SESSION['ContactId']);
-$response = json_decode($response, true);
-$_SESSION['contactEmail'] = $response['value']['Email'];
-$_SESSION['contactFirstName'] = $response['value']['FirstName'];
-$_SESSION['contactLastName'] = $response['value']['LastName'];
-$_SESSION['contactPhone'] = $response['value']['Phone'];
-$_SESSION['contactBillingZip'] = $response['value']['BillingZip'];
-					   
-$_SESSION['contactEmail'] = $Email;
+        $_SESSION['contactEmail'] = $Email;
+
+        $response = getProfile($_SESSION['ContactId']);
+        $response = json_decode($response, true);
+        $_SESSION['contactEmail'] = $response['value']['Email'];
+        $firstName = $response['value']['FirstName'];
+        $lastName = $response['value']['LastName'];
+        $phone = $response['value']['Phone'];
+        $billingZip = $response['value']['BillingZip'];
+        $billingAddress1 = $response['value']['BillingStreet1'];
+        $billingCountry = $response['value']['BillingCountry'];
+        $billingState = $response['value']['BillingState'];
+        $billingCity = $response['value']['BillingCity'];
+
         if($FunnelId == 547) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 50, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+            $data=activeCampaignAdd($_SESSION['contactEmail'], 50, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
 
         }
 		elseif($FunnelId == 553) {
            
-			$data=activeCampaignAdd($_SESSION['contactEmail'], 55, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+			$data=activeCampaignAdd($_SESSION['contactEmail'], 55, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
 
         }
 		elseif($FunnelId == 554) {
-			$data=activeCampaignAdd($_SESSION['contactEmail'], 56, $_SESSION['contactFirstName'], $_SESSION['contactLastName'], $_SESSION['contactPhone'], $_SESSION['contactBillingZip']);
+			$data=activeCampaignAdd($_SESSION['contactEmail'], 56, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
 
      }
 		elseif($FunnelId == 555) {
-			$data=activeCampaignAdd($_SESSION['contactEmail'], 57, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+			$data=activeCampaignAdd($_SESSION['contactEmail'], 57, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
         }
 		elseif($FunnelId == 557) {
-        $data=activeCampaignAdd($_SESSION['contactEmail'], 61, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+        $data=activeCampaignAdd($_SESSION['contactEmail'], 61, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
 
         }
 		elseif($FunnelId == 558) {
-			$data=activeCampaignAdd($_SESSION['contactEmail'], 62, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+			$data=activeCampaignAdd($_SESSION['contactEmail'], 62, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
         }
 	elseif($FunnelId == 556) {
-          $data=activeCampaignAdd($_SESSION['contactEmail'], 60, $_SESSION['contactFirstName'], $_SESSION['contactLastName'],$_SESSION['contactPhone'],$_SESSION['contactBillingZip']);
+          $data=activeCampaignAdd($_SESSION['contactEmail'], 60, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
 
         }
 		elseif($FunnelId == 552) {
