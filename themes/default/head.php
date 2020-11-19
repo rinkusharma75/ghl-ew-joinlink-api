@@ -18,7 +18,7 @@
     <?php } ?>
 
     <!--title><?=$Title?></title-->
-    <title>Thyrozine - A Thyroid Resistance Formula To Help You Reboot Your</title>
+    <title>LifeRenu Fitness & Health Nutritions</title>
 <link rel="icon" href="/images/favicon.png" type="image/gif" sizes="16x16"> 
     <script src="<?=CDN10X?>/global/js/jquery.js"></script>
     <link href="<?=CDN10X?>/global/css/bootstrap.min.css" rel="stylesheet">
