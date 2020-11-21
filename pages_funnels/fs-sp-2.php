@@ -525,7 +525,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-2';
 
                             <div class="detox-vedios">
 				    <div class="desktp">
-                                <div id="vidalytics_embed_dbhqexxfra4TqxNc" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_9VhcEXwG2EmPgPrb" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -535,18 +535,21 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-2';
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_dbhqexxfra4TqxNc', 'https://quick.vidalytics.com/embeds/t4218U2g/dbhqexxfra4TqxNc/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_9VhcEXwG2EmPgPrb', 'https://quick.vidalytics.com/embeds/t4218U2g/9VhcEXwG2EmPgPrb/');
 </script>
+
+
 					    </div>
 <div class="mob">				    
-<div id="vidalytics_embed_lxwRd7zdAxi1uVyY" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="kKvVSw8dokpls7L4" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'vidalytics_embed_lxwRd7zdAxi1uVyY', 'https://quick.vidalytics.com/embeds/t4218U2g/lxwRd7zdAxi1uVyY/player.settings.json');
+    })(window, document, 'Vidalytics', 'kKvVSw8dokpls7L4', 'https://quick.vidalytics.com/embeds/t4218U2g/kKvVSw8dokpls7L4/player.settings.json');
 </script>
+
 </div>
 
 						  </div>
@@ -728,7 +731,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-2';
 			var TIME_TO_SHOW_THINGS = 120; // in seconds
 			var HIDDEN_CONTENT_ID = 'product';
 			
-					var EMBED_CODE_ID = 'vidalytics_embed_dbhqexxfra4TqxNc';
+					var EMBED_CODE_ID = 'vidalytics_embed_9VhcEXwG2EmPgPrb';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -760,7 +763,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-2';
 			var TIME_TO_SHOW_THINGS1 = 120; // in seconds
           var HIDDEN_CONTENT_ID1 = 'product';
 		  	
-			var EMBED_CODE_ID1 = 'vidalytics_embed_lxwRd7zdAxi1uVyY';
+			var EMBED_CODE_ID1 = 'kKvVSw8dokpls7L4';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
