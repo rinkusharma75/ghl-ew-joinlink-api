@@ -637,7 +637,7 @@ display:block;
                     </div>
                   
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/559/fs-ml-vid-ds-sh-v3">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/566/fs-ml-vid-ds-sh-v3">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
