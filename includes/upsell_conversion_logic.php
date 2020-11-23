@@ -11,7 +11,7 @@ activeCampaignAdd($_SESSION['contactEmail'], 65);
 if($upsellSku == 'FATLOSSSTACK') {
 activeCampaignAdd($_SESSION['contactEmail'], 63);
 }
-if($upsellSku == 'CUSTOM-MEAL-Male') {
+if($upsellSku == 'CUSTOM-MEAL-MALE') {
 activeCampaignAdd($_SESSION['contactEmail'], 81);
 }
 if($upsellSku == 'FATLOSS-DS-MALE') {
