@@ -476,7 +476,19 @@ section#product {
 }
     .fitsslif p {
     padding: 0 15px;
-}   	 
+}   	
+.fitsslif p {
+font-size: 27px;
+}
+.drt .col-md-3:before {
+text-align: center;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+}
+.drt1 {
+margin-bottom: 35px;
+} 
 }
 	
 </style>
