@@ -474,9 +474,22 @@ section#product {
 .lernmore a {
     padding: 10px 28px !Important;
 }
+	  
+ 
+ 
+ body {
+overflow-x: hidden !important;
+}
     .fitsslif p {
     padding: 0 15px;
+	    font-size:23px;
 }   	 
+	 .thank-heading h1 {
+font-size: 50px;
+}
+div#order-wrapper h1 {
+font-size: 28px;
+}
 }
 	
 </style>
