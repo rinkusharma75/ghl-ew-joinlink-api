@@ -1,7 +1,7 @@
 <?php
 
 $headingText = 'Month Supply';
-$Sku = 'CUSTOM-MEAL';
+$Sku = 'CUSTOM-MEAL-MALE';
 $ProdName = 'Custom Meal Plan';
 $ProdType = 'meal';
 $QtyBest = 4;
