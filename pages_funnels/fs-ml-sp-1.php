@@ -476,6 +476,7 @@ section#product {
 }
     .fitsslif p {
     padding: 0 15px;
+	    font-size:23px;
 }   	 
 }
 	
