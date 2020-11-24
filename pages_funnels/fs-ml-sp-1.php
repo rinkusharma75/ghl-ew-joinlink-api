@@ -728,7 +728,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
 </div>
 
  <script>
-			var TIME_TO_SHOW_THINGS = 2544; // in seconds
+			var TIME_TO_SHOW_THINGS = 2560; // in seconds
 			var HIDDEN_CONTENT_ID = 'product';
 			
 					var EMBED_CODE_ID = 'vidalytics_embed_KQH06m3Vni0Mz7RA';
@@ -760,7 +760,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 2544; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 2560; // in seconds
           var HIDDEN_CONTENT_ID1 = 'product';
 		  	
 			var EMBED_CODE_ID1 = 'bSHk1OW0CaMv9Lj4';
