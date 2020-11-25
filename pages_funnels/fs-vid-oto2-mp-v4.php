@@ -778,7 +778,7 @@ display:block;
 
   <script>
   $('#button-61375-1391').click(function(){
-localStorage.setItem('fsoto2' , "97.00" );
+localStorage.setItem('fsoto2' , "97.25" );
 });
    
   </script>
