@@ -1049,6 +1049,22 @@ ul.steplsfs1 li {
     width: 100%;
     display: contents;
 }
+.twobrain-heading h3 {
+    font-size: 23px;
+    line-height: 28px;
+}
+.twobrain-heading h2 {
+    font-size: 28px;
+    line-height: 38px;
+}
+.twobrain-heading h3 {
+    font-size: 20px;
+    line-height: 26px;
+}
+.twobrain-section {
+    padding: 55px 15px 50px;
+}
+	
 }	
 </style>
 
