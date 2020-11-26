@@ -837,6 +837,219 @@ ul.steplsfs1 li {
     text-align: left;
     padding: 14px 20px;
 }
+	
+
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+.bounes-rights img {
+    width: 100%;
+}
+.time-sales h1 {
+    font-size: 22px;
+    line-height: 33px;
+}
+.time-sales h2 {
+    font-size: 28px;
+    line-height: 35px;
+}
+.limited-section {
+    padding: 25px 15px;
+}
+.getting-one h3 {
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    margin-left: 0;
+}
+.getting-two h3 {
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    margin-left: 0;
+}
+.getting-three h3 {
+   font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    margin-left: 0;
+}
+.getting-two {
+    margin-top: 0;
+}
+.getting-three {
+    margin-top: 0;
+}
+.getting-one {
+    margin-top: 0;
+}
+.hard-mosttext {
+    width: 100%;
+}
+.hard-mosttext {
+    width: 100%;
+    text-align: center;
+}
+.gettingheal-section {
+    padding: 52px 20px 10px;
+}
+.truth-section {
+    padding: 40px 20px 30px;
+}
+.truth-head h2 {
+    font-size: 24px;
+    line-height: 37px;
+}
+.truth-head h2 br {
+    display: none;
+}
+.truth-box {
+    height: auto;
+    margin-bottom: 30px;
+}
+.truth-icons img {
+    width: 15%;
+}
+
+.included-section {
+    padding: 40px 20px 12px;
+}
+
+.what-includes h3 {
+    font-size: 25px;
+    line-height: 36px;
+   
+}
+.what-includeshed h4 {
+    font-size: 22px;
+    line-height: 30px;
+}
+.brand-boxs {
+    margin-bottom: 40px;
+}
+.fitsquad-banner .col-sm-3 {
+    padding: 15px;
+}
+.rigtnow-section {
+    padding: 15px 20px 50px;
+}
+.rightnow-head h3 {
+    font-size: 26px;
+    line-height: 36px;
+}
+.yesjust-text h3 {
+    font-size: 28px;
+    line-height: 36px;
+}
+.yesjust-text h4 {
+    font-size: 22px;
+    line-height: 34px;
+}
+.alsorecive h3 {
+    font-size: 25px;
+    line-height: 33px;
+   }
+.my-cart button {
+    font-size: 20px;
+    padding: 10px 18px;
+}
+.specailbounses-section {
+    padding: 45px 20px 45px;
+}
+.joinnow-part h3 {
+    font-size: 28px;
+    line-height: 35px;
+}
+.specil-btm {
+    margin-bottom: 40px;
+}
+.bonuslife-text h4 {
+    font-size: 19px;
+}
+.said_section {
+    padding: 60px 15px 60px;
+}
+.saidcyber1 {
+    width: 100%;
+}
+
+.incridble-heading h4 {
+    font-size: 18px;
+    line-height: 25px;
+}
+.incridble-heading h2 {
+    font-size: 24px;
+    line-height: 40px;
+}
+.incredible-deal {
+    padding: 45px 15px 45px;
+}
+.incridble-heading h3 {
+    font-size: 25px;
+    line-height: 30px;
+
+}
+.incridble-heading {
+    margin-bottom: 40px;
+}
+.furthermor-box {
+    padding: 40px 15px 20px;
+}
+.furtemor-txt2 p {
+    margin-bottom: 15px;
+}
+.furtemor-txt p {
+    margin-bottom: 15px;
+}
+.furtemor-img img {
+    width: 65px;
+}
+.furtemor-heading h4 {
+    font-size: 22px;
+    line-height: 28px;
+
+}
+.riskyou-boxd {
+    margin-top: 60px;
+}
+.riskyou-head h3 {
+    font-size: 25px;
+    line-height: 35px;
+}
+
+.frqualy-head {
+    margin-top: 40px;
+}
+.frqualy-head h3 {
+    font-size: 24px;
+    line-height: 36px;
+}
+.section10 {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.faq-section {
+    width: 100%;
+}
+.panel-title {
+    font-size: 13px;
+    line-height: 18px;
+}
+.saidcyber-boxed {
+    position: unset;
+}
+
+.saidcyber1 p {
+    font-size: 18px;
+    line-height: 27px;
+}
+.saidcyber4 h4 {
+    font-size: 18px;
+    line-height: 26px;
+}
+.said-inner img {
+    width: 100%;
+    display: contents;
+}
+}	
 </style>
 
 <?php
