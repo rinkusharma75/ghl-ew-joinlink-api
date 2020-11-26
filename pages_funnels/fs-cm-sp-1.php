@@ -98,7 +98,6 @@ three section
 }
 .hard-mosttext {
     width: 50%;
-    margin-top: 60px;
 }
 .getting-one h3 {
     color: #ffffff;
@@ -127,13 +126,13 @@ three section
 }
 .gettingheat-inners {position: relative;width: 80%;margin: 0 auto;}
 .getting-one {
-    margin-top: 47px;
+    margin-top: 46px;
 }
 .getting-two {
-    margin-top: 37px;
+    margin-top: 32px;
 }
 .getting-three {
-    margin-top: 37px;
+    margin-top: 30px;
 }
 /***********************************
 four section
@@ -184,7 +183,15 @@ four section
 span.paymttt {
     font-weight: 600 !important;
 }
-
+.what-includes{
+    width: 100%;
+}
+.what-includeshed {
+    width: 100%;
+}
+.brand-boxs img {
+    width: 100%;
+}
 /***********************************
 fiveone section
 ************************************/
@@ -196,7 +203,7 @@ fiveone section
     padding: 0;
 }
 .brand-icons img {
-    width: 30%;
+    width: 30% !important;
 }
 .brand-boxs {
     position: relative;
@@ -691,7 +698,15 @@ section10 Styling
 .panel-default > .panel-heading + .panel-collapse > .panel-body {
   border-top-color: #EEEEEE;
 }
-
+.rightnow-inner {
+    width: 100%;
+}
+.specalbouns-inner {
+    width: 100%;
+}
+.frequntly-section {
+    width: 100%;
+}
 .textbg h2 {
     color: #fff;
     font-size: 20px;
@@ -700,10 +715,6 @@ section10 Styling
     font-family: 'Montserrat',sans-serif;
     font-weight: 600;
     margin: 0px;
-}
-.fitsquad-banner {
-    width: 99%;
-    margin: 0 auto;
 }
 .textbg {
     background-color: #3b86bd;
