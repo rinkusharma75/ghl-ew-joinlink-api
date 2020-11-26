@@ -871,7 +871,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                             <h3>And A Simple Trick You Can Use To Effortlessly Turn Them On...</h3>
                         </div>
                         <div class="vedio-parts">
-                            </images src="/images/vedio_bg.png">
+                            <img src="img/cyvedio_bg.png">
                         </div>
                         <div class="my-cart">
                             <button type="button"> YES! Add to My Cart for $1/mo</button>
@@ -920,7 +920,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                         <div class="col-sm-4">
                             <div class="truth-box">
                                 <div class="truth-icons">
-                                    </images src="/images/check_tick.svg">
+                                    <img src="/images/cycheck_tick.svg">
                                 </div>
                                 <div class="tructh-text">
                                     <p>This breakthrough in fitness program design helps to naturally stimulate key brain chemicals proven to help with motivation, drive, follow through and so much more.</p>
@@ -930,7 +930,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                         <div class="col-sm-4">
                             <div class="truth-box">
                                 <div class="truth-icons">
-                                    </images src="/images/check_tick.svg">
+                                    <img src="/images/cycheck_tick.svg">
                                 </div>
                                 <div class="tructh-text">
                                     <p>Plus, when levels of these brain chemicals are kept high, they keep fat forming and metabolism slowing hormones in check. </p>
@@ -940,7 +940,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                         <div class="col-sm-4">
                             <div class="truth-box">
                                 <div class="truth-icons">
-                                    </images src="/images/check_tick.svg">
+                                    <img src="/images/cycheck_tick.svg">
                                 </div>
                                 <div class="tructh-text">
                                     <p>Amplifying your results and getting you to your fitness goals so much faster. </p>
@@ -968,11 +968,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                 <div class="fitsquad-banner clearfix">
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           </images src="/images/first_/images.svg">
+                           <img src="/images/cyfirst_img.svg">
                             
                            <div class="brand-centerd">
                                <div class="brand-icons">
-                                </images src="/images/icon_1.svg">
+                                <img src="/images/cyicon_1.svg">
                             </div>
                                 <div class="brand-head">
                                 <h4>Brand-New WORKOUT PLANS </h4>
@@ -986,11 +986,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
 
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           </images src="/images/second_/images.svg">
+                           <img src="/images/cysecond_img.svg">
                             
                             <div class="brand-centerd">
                                <div class="brand-icons">
-                                </images src="/images/icon_2.svg">
+                                <img src="/images/cyicon_2.svg">
                             </div>
                                 <div class="brand-head">
                                 <h4>Brand New MEAL PLAN </h4>
@@ -1004,11 +1004,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
 
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           </images src="/images/third_/images.svg">
+                           <img src="/images/cythird_img.svg">
                             
                             <div class="brand-centerd">
                                <div class="brand-icons">
-                                </images src="/images/icon_3.svg">
+                                <img src="/images/cyicon_3.svg">
                             </div>
                                 <div class="brand-head">
                                 <h4>ACCESS to the Private Fit Squad Elite </h4>
@@ -1021,11 +1021,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                     </div>
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           </images src="/images/four_/images.svg">
+                           <img src="/images/cyfour_img.svg">
                             
                             <div class="brand-centerd">
                                <div class="brand-icons">
-                                </images src="/images/icon_4.svg">
+                                <img src="/images/cyicon_4.svg">
                             </div>
                                 <div class="brand-head">
                                 <h4>LINK to our mobile app</h4>
@@ -1080,8 +1080,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                 <div class="bonusentry clearfix">
                     <div class="col-sm-6">
                         <div class="bonusleft">
-                            <div class="bonus-/images">
-                                </images src="/images/dry-brush-stroke.png">
+                            <div class="bonus-img">
+                                <img src="/images/cydry-brush-stroke.png">
                                 <div class="brounszero">
                                     <h3>Bonus 01</h3>
                                 </div>
@@ -1103,7 +1103,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                     </div>
                     <div class="col-sm-6">
                         <div class="bounes-rights">
-                            </images src="/images/bonus_1.png">
+                            <img src="/images/cybonus_1.png">
                         </div>
                     </div>
                 </div>
@@ -1111,13 +1111,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                 <div class="bonusentry2 clearfix">
                     <div class="col-sm-6">
                         <div class="bounes-rights">
-                            </images src="/images/bonus_2.png">
+                            <img src="/images/cybonus_2.png">
                         </div>
                     </div>
                     <div class="col-sm-6">
                         <div class="bonusleft">
-                            <div class="bonus-/images">
-                                </images src="/images/dry-brush-stroke.png">
+                            <div class="bonus-img">
+                                <img src="/images/cydry-brush-stroke.png">
                                 <div class="brounszero">
                                 <h3>Bonus 02</h3>
                             </div>
@@ -1145,7 +1145,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
     <div class="container">
         <div class="row">
             <div class="said-inner">
-               </images src="/images/section7_bg.png">
+               <img src="/images/cysection7_bg.png">
                <div class="saidcyber-boxed">
                     <div class="saidcyber">
                     <p>That said, I’m only able to guarantee this special Cyber Monday Special Offer until </p>
@@ -1191,8 +1191,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                        <div class="furtemor-txt3">
                            <p>So, provided we still have memberships available, you’ll see a link below where you can join.</p>
                        </div>
-                       <div class="furtemor-/images">
-                          </images src="/images/icon_arrow2.png">
+                       <div class="furtemor-img">
+                          <img src="/images/cyicon_arrow2.png">
                        </div>
                        <div class="furtemor-heading">
                            <h4>Click the Add To Cart button to proceed to our 256 bit secure order page...</h4>
@@ -1205,8 +1205,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                    </div>
                    
                    <div class="riskyou-boxd clearfix">
-                       <div class="risk-/images">
-                           </images src="/images/risk_icons.svg">
+                       <div class="risk-img">
+                           <img src="/images/cyrisk_icons.svg">
                        </div>
                        <div class="riskyou-head">
                            <h3>There’s simply no risk to you.</h3>
@@ -1218,8 +1218,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                        </div>
                    </div>
                </div>
-               <div class="riskyou-btm/images">
-                   </images src="/images/icon_arrow2.png">
+               <div class="riskyou-btmimg">
+                   <img src="/images/cyicon_arrow2.png">
                </div>
            </div>
        </div>
@@ -1463,7 +1463,7 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
         <div class="container">
             <div class="row">
                 <div class="footer-logo">
-                    </images src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
+                    <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
                 </div>
                 <div class="copyright">
                     <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
