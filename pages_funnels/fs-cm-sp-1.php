@@ -871,7 +871,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
                             <h3>And A Simple Trick You Can Use To Effortlessly Turn Them On...</h3>
                         </div>
                         <div class="vedio-parts">
-                            <img src="img/cyvedio_bg.png">
+                            <img src="/images/cyvedio_bg.png">
                         </div>
                         <div class="my-cart">
                             <button type="button"> YES! Add to My Cart for $1/mo</button>
