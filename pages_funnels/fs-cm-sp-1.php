@@ -35,7 +35,7 @@ first section
 two section
 ************************************/
 .twobrain-section {
-    background: url(../img/hero_bg.png) no-repeat center top;
+    background: url(/images/cyhero_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 55px 0px 50px;
@@ -83,7 +83,7 @@ two section
 three section
 ************************************/
 .gettingheal-section {
-    background: url(../img/section_2bg.png) no-repeat center top;
+    background: url(/images/cysection_2bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 0px 0px 50px;
@@ -139,7 +139,7 @@ three section
 four section
 ************************************/
 .truth-section {
-    background: url(../img/section3_bg.png) no-repeat center top;
+    background: url(/images/cysection3_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 60px 0px 85px;
@@ -258,7 +258,7 @@ fiveone section
 five section
 ************************************/
 .rigtnow-section {
-    background: url(../img/section5_bg.png) no-repeat center top;
+    background: url(/images/cysection5_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 15px 0px 50px;
@@ -327,7 +327,7 @@ five section
 six section
 ************************************/
 .specailbounses-section {
-    background: url(../img/section6_bg.png) no-repeat center top;
+    background: url(/images/cysection6_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 45px 0px 45px;
@@ -373,7 +373,7 @@ span.thatsdd {
     width: 18px;
     height: 18px;
     position: absolute;
-    background-image: url(../img/check.svg);
+    background-image: url(/images/cycheck.svg);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -501,7 +501,7 @@ egite section
 ************************************/
 
 .incredible-deal{
-     background: url(../img/section8_bg.png) no-repeat center top;
+     background: url(/images/cysection8_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 45px 0px 45px;
