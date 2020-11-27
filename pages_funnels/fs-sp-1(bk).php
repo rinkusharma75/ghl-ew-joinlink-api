@@ -596,8 +596,8 @@ $ProdImg = CDN . '/images/us.png';
                 </div>
                 <div class="terms-list">
                     <ul>
-                        <li><a href="#">Terms and conditions</a></li>|
-                        <li><a href="#">Privacy Policys</a></li>
+                        <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+                        <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policys</a></li>
                     </ul>
                 </div>
             </div>
