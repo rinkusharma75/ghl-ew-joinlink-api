@@ -1187,7 +1187,7 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
 
                         </div>
                         <div class="my-cart" id="crtt">
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')> YES! Add to My Cart for $1/mo</button>
+                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1/mo</button>
 							
                         </div>
                     </div>
@@ -1373,7 +1373,7 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
                             <p>Both bonuses have been strategically included to help you get even better results and make your<br> whole body transformation process easier than ever.</p>
                         </div>
                         <div class="my-cart">
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')> YES! Add to My Cart for $1/mo</button>
+                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1/mo</button>
                         </div>
                     </div>
                 </div>
@@ -1545,7 +1545,7 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
                 <div class="frequntly-section">
                    
                    <div class="my-cart">
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')> YES! Add to My Cart for $1/mo</button>
+                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1/mo</button>
                         </div>
                     <div class="frqualy-head">
                         <h3>Frequently Asked Questions</h3>
