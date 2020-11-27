@@ -595,7 +595,7 @@ egite section
     margin-top: 0;
     margin-bottom: 0;
 }
-#product{display:none;}
+
 .incridble-heading h3 {
     color: #ffffff;
     font-size: 36px;
