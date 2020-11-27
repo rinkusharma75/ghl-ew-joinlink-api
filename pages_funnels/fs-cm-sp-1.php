@@ -102,7 +102,7 @@ two section
 three section
 ************************************/
 .gettingheal-section {
-    background: url(/images/cysection_2bg.png) no-repeat center top;
+    background: url(/images/dcsection2_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 0px 0px 50px;
@@ -193,7 +193,7 @@ footer {
 four section
 ************************************/
 .truth-section {
-    background: url(/images/cysection3_bg.png) no-repeat center top;
+    background: url(/images/dcsection3_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 60px 0px 85px;
@@ -1415,6 +1415,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                                     <h3>Bonus 01</h3>
                                 </div>
                             </div>
+				<div class="mobileimg">
+ <img src="/images/dcbonus1.png">
+</div>
                             <div class="bonuslife-text">
                                 <h4>Entry Into The 90 Day LIFE RENU Transformation Contest.</h4>
                             </div>
@@ -1432,7 +1435,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
                     <div class="col-sm-6">
                         <div class="bounes-rights">
-                            <img src="/images/cybonus_1.png">
+                            <img src="/images/dcbonus1.png">
                         </div>
                     </div>
                 </div>
@@ -1451,6 +1454,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                                 <h3>Bonus 02</h3>
                             </div>
                             </div>
+				<div class="mobileimg2">
+ <img src="/images/cybonus_2.png">
+</div>
                             <div class="bonuslife-text">
                                 <h4>Our Premiere GUT HEALTH Stack - Valued at $118.97.</h4>
                             </div>
