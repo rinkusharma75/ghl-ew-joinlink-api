@@ -37,7 +37,7 @@ first section
     width: 100%;
 }
 .vedio-parts {
-    width: 80%;
+    width: 100%;
     margin: 0 auto;
     margin-bottom: 40px !important;
 }	
