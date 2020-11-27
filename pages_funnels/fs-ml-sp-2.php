@@ -403,13 +403,9 @@ sales page
 /***********************************
 responsive
 ************************************/	
-	.mob{
-	display:none;
-	}
-	.desktp{display:block;}
+	
  @media only screen and (min-width: 320px) and (max-width: 940px) {  
-	 .mob{display:block;}
-	 .desktp{display:none;}
+	 
 	 .bg-color .container {
     width: 100% !important;
     max-width: 100% !important;
@@ -554,18 +550,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-2';
 
 
 					    </div>
-<div class="mob">				    
-<div id="1TUqzUsYVyUIvlR9" style="width: 100%; position:relative; padding-top: 175%;"></div>
-<script type="text/javascript">
-    (function (v, i, d, a, l, y, t, c, s) {
-        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', '1TUqzUsYVyUIvlR9', 'https://quick.vidalytics.com/embeds/t4218U2g/1TUqzUsYVyUIvlR9/player.settings.json');
-</script>
 
-
-</div>
 
 						  </div>
 <div class="lernmore" id="lrn"> 
