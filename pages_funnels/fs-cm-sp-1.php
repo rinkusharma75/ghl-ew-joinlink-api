@@ -1308,7 +1308,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                         <div class="brand-boxs">
                            <img src="/images/dmsecond.svg">
                             
-                            <div class="brand-centerd">
+                            <div class="brand-centerd twocnt">
                                <div class="brand-icons">
                                 <img src="/images/cyicon_2.svg">
                             </div>
@@ -1326,7 +1326,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                         <div class="brand-boxs">
                            <img src="/images/dmthrid.svg">
                             
-                            <div class="brand-centerd">
+                            <div class="brand-centerd twocnt1">
                                <div class="brand-icons">
                                 <img src="/images/cyicon_3.svg">
                             </div>
@@ -1343,7 +1343,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                         <div class="brand-boxs">
                            <img src="/images/dmfour.svg">
                             
-                            <div class="brand-centerd">
+                            <div class="brand-centerd twocnt2">
                                <div class="brand-icons">
                                 <img src="/images/cyicon_4.svg">
                             </div>
