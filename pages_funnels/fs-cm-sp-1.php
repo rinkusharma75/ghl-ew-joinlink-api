@@ -1288,7 +1288,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                 <div class="fitsquad-banner clearfix">
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           <img src="/images/cyfirst_img.svg">
+                           <img src="/images/dmfirst.svg">
                             
                            <div class="brand-centerd">
                                <div class="brand-icons">
@@ -1306,7 +1306,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           <img src="/images/cysecond_img.svg">
+                           <img src="/images/dmsecond.svg">
                             
                             <div class="brand-centerd">
                                <div class="brand-icons">
@@ -1324,7 +1324,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           <img src="/images/cythird_img.svg">
+                           <img src="/images/dmthrid.svg">
                             
                             <div class="brand-centerd">
                                <div class="brand-icons">
@@ -1341,7 +1341,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           <img src="/images/cyfour_img.svg">
+                           <img src="/images/dmfour.svg">
                             
                             <div class="brand-centerd">
                                <div class="brand-icons">
