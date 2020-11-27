@@ -13,6 +13,15 @@ p{
 /***********************************
 first section
 ************************************/
+.twocnt {
+    left: 18px !important;
+}
+.twocnt1 {
+    left: 18px !important;
+}
+.twocnt2 {
+    left: 18px !important;
+}	
 .limited-section {
     background: linear-gradient(74.29deg, #5CAE26 5.84%, #85CF54 50.9%, #5CAE26 95.96%);
     padding: 25px 0px;
@@ -37,7 +46,7 @@ first section
     width: 100%;
 }
 .vedio-parts {
-    width: 80%;
+    width: 100%;
     margin: 0 auto;
     margin-bottom: 40px !important;
 }	
@@ -93,7 +102,7 @@ two section
 three section
 ************************************/
 .gettingheal-section {
-    background: url(/images/cysection_2bg.png) no-repeat center top;
+    background: url(/images/dcsection2_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 0px 0px 50px;
@@ -184,7 +193,7 @@ footer {
 four section
 ************************************/
 .truth-section {
-    background: url(/images/cysection3_bg.png) no-repeat center top;
+    background: url(/images/dcsection3_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 60px 0px 85px;
@@ -791,7 +800,7 @@ div#faq4 {
 .panel-body p {
     font-family: 'Lato',sans-serif;
     font-size: 16px;
-    color: #000;
+    color: #707B88;
 }
 div#accordion .glyphicon {
     font-weight: 600 !important;
@@ -888,6 +897,11 @@ ul.steplsfs1 li {
 .bounes-rights img {
     width: 100%;
 }
+	.vedio-parts {
+    width: 105%;
+    margin: 0 0 0 -10px;
+    margin-bottom: 40px !important;
+}
 .time-sales h1 {
     font-size: 22px;
     line-height: 33px;
@@ -970,8 +984,8 @@ ul.steplsfs1 li {
 .brand-boxs {
     margin-bottom: 40px;
 }
-.fitsquad-banner .col-sm-3 {
-    padding: 15px;
+.brand-icons img {
+    width: 25% !important;
 }
 .rigtnow-section {
     padding: 15px 20px 50px;
@@ -1123,7 +1137,79 @@ ul.steplsfs1 li {
 }
 .twobrain-section {
     padding: 55px 15px 50px;
-}	
+}
+.bounes-rights {
+    display: none;
+}
+.mobileimg img {
+    width: 100%;
+}
+.bonus-img {
+    margin-bottom: 0px;
+}
+.mobileimg {
+    margin-bottom: 35px;
+}
+.mobileimg2 {
+    margin-bottom: 35px;
+}
+.mobileimg2 img {
+    width: 100%;
+}
+.brand-centerd {
+    position: relative !important;
+    top: 0px !important;
+    padding: 35px 20px 25px !important;
+}
+.brandf-rst {
+    background-color: #5cae26;
+}
+.brandf-rst1 {
+    background-color: #313131;
+}
+img.mobildpl {
+    display: none;
+}
+.twocnt {
+    left: 0px !important;
+}
+.twocnt1 {
+  left: 0px !important;
+}
+.twocnt2 {
+    left: 0px !important;
+}    
+.getting-one h3 {
+    background-color: #4a8b1f;
+    padding: 10px;
+}
+.getting-two h3 {
+    background-color: #4a8b1f;
+    padding: 10px;
+}
+.getting-three h3 {
+    background-color: #4a8b1f;
+    padding: 10px;
+}
+.gettingheat-inners {
+    width: 100%;
+}
+.gettingheal-section {
+    background-color: #5cae26 !important;
+    background-image: none !important;
+} 
+ .rightnow-head {
+    margin-top: 32px;
+}   
+}
+@media only screen and (min-width: 941px) and (max-width: 4000px) {
+.mobileimg {
+    display: none;
+}
+
+.mobileimg2 {
+    display: none;
+}
 }	
 </style>
 
@@ -1134,7 +1220,7 @@ ul.steplsfs1 li {
 
 
 $productnames=array('FITSQUAD ELITE Cyber Monday Offer Monthly Plan');
-$sku=array('FITSQUAD-ELITE-CYBER-MALE');
+$sku=array('FITSQUAD-ELITE-CYBER');
 $price=array(1);
 $qty=array(1);
 $shipping=array(0);
@@ -1143,7 +1229,7 @@ $monthly=array(97);
 $override=array(1);
 $ProdImg = CDN . '/images/g8.png';
 $ProdImg1 = CDN . '/images/g8.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
@@ -1282,8 +1368,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
 
                 <div class="fitsquad-banner clearfix">
                     <div class="col-sm-3">
-                        <div class="brand-boxs">
-                           <img src="/images/cyfirst_img.svg">
+                        <div class="brand-boxs brandf-rst">
+                           <img class="mobildpl" src="/images/dmfirst.svg">
                             
                            <div class="brand-centerd">
                                <div class="brand-icons">
@@ -1300,10 +1386,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                     </div>
 
                     <div class="col-sm-3">
-                        <div class="brand-boxs">
-                           <img src="/images/cysecond_img.svg">
+                        <div class="brand-boxs brandf-rst1">
+                           <img class="mobildpl" src="/images/dmsecond.svg">
                             
-                            <div class="brand-centerd">
+                            <div class="brand-centerd twocnt">
                                <div class="brand-icons">
                                 <img src="/images/cyicon_2.svg">
                             </div>
@@ -1318,10 +1404,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                     </div>
 
                     <div class="col-sm-3">
-                        <div class="brand-boxs">
-                           <img src="/images/cythird_img.svg">
+                        <div class="brand-boxs brandf-rst">
+                           <img class="mobildpl" src="/images/dmthrid.svg">
                             
-                            <div class="brand-centerd">
+                            <div class="brand-centerd twocnt1">
                                <div class="brand-icons">
                                 <img src="/images/cyicon_3.svg">
                             </div>
@@ -1335,10 +1421,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                         </div>
                     </div>
                     <div class="col-sm-3">
-                        <div class="brand-boxs">
-                           <img src="/images/cyfour_img.svg">
+                        <div class="brand-boxs brandf-rst1">
+                           <img class="mobildpl" src="/images/dmfour.svg">
                             
-                            <div class="brand-centerd">
+                            <div class="brand-centerd twocnt2">
                                <div class="brand-icons">
                                 <img src="/images/cyicon_4.svg">
                             </div>
@@ -1401,6 +1487,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                                     <h3>Bonus 01</h3>
                                 </div>
                             </div>
+				<div class="mobileimg">
+ <img src="/images/dcbonus1.png">
+</div>
                             <div class="bonuslife-text">
                                 <h4>Entry Into The 90 Day LIFE RENU Transformation Contest.</h4>
                             </div>
@@ -1418,7 +1507,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                     </div>
                     <div class="col-sm-6">
                         <div class="bounes-rights">
-                            <img src="/images/cybonus_1.png">
+                            <img src="/images/dcbonus1.png">
                         </div>
                     </div>
                 </div>
@@ -1437,6 +1526,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                                 <h3>Bonus 02</h3>
                             </div>
                             </div>
+				<div class="mobileimg2">
+ <img src="/images/cybonus_2.png">
+</div>
                             <div class="bonuslife-text">
                                 <h4>Our Premiere GUT HEALTH Stack - Valued at $118.97.</h4>
                             </div>
@@ -1710,7 +1802,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
 			var HIDDEN_CONTENT_ID = 'product';
 			var HIDDEN_CONTENT_ID2 = 'crtt';
 			
-					var EMBED_CODE_ID = 'vidalytics_embed_DWNbJI_FOBVTA2Wl';
+					var EMBED_CODE_ID = 'vidalytics_embed_ddU0skublMZS44ib';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
