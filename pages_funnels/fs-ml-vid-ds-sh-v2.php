@@ -1,31 +1,14 @@
 <?php
-$headingText = 'Month Supply';
-$Sku = 'FATLOSSSTACK-MALE';
+
+$Sku = 'FATLOSSSTACK';
 $ProdName = 'FAT LOSS STACK Monthly Package - IGNITE and IGNITE PM';
 $ProdType = 'Package';
-$QtyBest = 4;
-$QtyGood = 2;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/10x-btl4.png';
-$ProdImgGood = CDN . '/images/10x-btl2.png';
-$ProdImgReg = 'https://images.clickfunnels.com/b6/54628dd5944196a6308726f378dc69/image-1.png';
-$PriceASBest = '44.96';
-$PriceASGood = '53.96';
-$PriceASReg = '69.00';
-$PriceBest = '49.95';
-$PriceGood = '59.95';
-$PriceReg = '69.00';
-$SaveASBest = 36;
-$SaveASGood = 23;
-$SaveASReg = 10;
-$SaveBest = 29;
-$SaveGood = 14;
-$SaveReg = 0;
-$SubBest = 30;
-$SubGood = 29;
-$SubReg = 2;
+$ProdImgReg = CDN . '/images/6-Bottles.png';
+$PriceReg = '9.95';
+$MontylyReg = '67.00';
+$SubReg = 3;
 $Shipping = 1;
-$ShippingAS = 0;
 ?>
 	<link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet'>
 	<style>
@@ -56,6 +39,9 @@ $ShippingAS = 0;
 p {
     font-family: 'Lato', sans-serif;
 }
+		.man-video {
+    border: 3px solid #605e5e;
+}
  .stop-text p {
    font-family: 'Oswald', sans-serif;
     font-size: 50px;
@@ -71,14 +57,16 @@ p {
     color: #fff;
     text-align: center;
 }
-.man-video {
-    border: 3px solid #605e5e;
-}
+
 .section-oto {
  
     padding-bottom: 80px;
     outline: none;
     background-color: rgb(244, 244, 244);
+}
+		.section-oto .container {
+    width: 85%;
+    max-width: 85%;
 }
 .ignite {
     color: #6cc654;
@@ -87,10 +75,6 @@ p {
     font-weight: 700;
     margin-bottom: 25px;
     margin-top: 25px;
-}
-		.section-oto .container {
-    width: 85%;
-    max-width: 85%;
 }
 .when-you {
     color: #4c4c4b;
@@ -238,7 +222,7 @@ footer {
 
 
 .my-carts {
-    width: 90%;
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -405,7 +389,7 @@ div#manframs {
 }
 .get-dis {
     color: rgb(215, 19, 138);
-    font-size: 40px;
+    font-size: 35px;
     font-family: Oswald;
     font-weight: 700;
 }
@@ -418,15 +402,15 @@ div#manframs {
     text-decoration: line-through;
 }
 .today {
-    text-align: center;
-    font-size: 46px;
-    color: rgb(228, 59, 44);
-    font-family: Oswald;
-    font-weight: 700;
+text-align: center;
+font-size: 37px;
+color: #000;
+font-family: Oswald;
+font-weight: 700;
 }
 .get-days {
     text-align: center;
-    font-size: 22px;
+    font-size: 16px;
     font-weight: 600;
     padding: 0 0 25px;
 }
@@ -439,10 +423,10 @@ display:block;
 display:none;
 }
 @media only screen and (min-width: 320px) and (max-width: 940px) {
-.today {
- font-size: 35px;
-}	
-	.section-oto .container {
+.deskt{
+display:none;
+}
+		.section-oto .container {
     width: 100% !important;
     max-width: 100% !important;
     padding: 0;
@@ -450,9 +434,12 @@ display:none;
 	#rght {
     padding: 0 26px !important;
 }
-.deskt{
-display:none;
+.get-dis {
+    font-size: 30px;
 }
+.today {
+    font-size: 34px;
+}	
 .mobss{
 display:block;
 }
@@ -599,11 +586,11 @@ display:block;
 
 
 
+
                 </div>
 				
 				
 				<div class="mob">
-
 <div id="ZQLVnNThK1AL5Vkv" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
@@ -625,18 +612,17 @@ display:block;
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
-					<div class="weight">FAT LOSS STACK</div>
+					<div class="weight">GET YOUR 1st MONTH FREE OF OUR FAT LOSS STACK </div>
           <div class="you-save">
                         <img src="https://images.clickfunnels.com/a6/c9011a8f4a4778bb73053cfa42b76e/IGNITE-PM-BOTTLE-.png">
                     </div>
 					<div class="ignite">IGNITE and IGNITE PM</div>
-					<div class="when-you">When you enroll in our monthly convenience program </div>
-					<div class="get-dis">GET 50 % Discount</div>
-					<div class="regularly">Regularly: $138.00</div>
-					<div class="today">TODAY ONLY: $69/mo</div>
-					<div class="get-days">Get Your Monthly Supply of Fat Loss Stack to IGNITE Your Metabolism Every Day and Night</div>
+					<div class="when-you">YOUR FIRST MONTH IS ON US.</div>
+					<div class="get-dis">Simply pay $9.95 for S&H</div>
+					<div class="today">$69/Month after 30 days</div>
+					<div class="get-days">Get your monthly supply of FAT LOSS STACK </div>
                     <div class="my-carts">
-										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">  YES! Add to My Order for Only $69/mo  </a>
+										<a id="tmp_button-66320-161" href="javascript:;" onclick="orderProcessUpsale()">   YES! Add to My order for $9.95    </a>
 											
                     </div>
                   
@@ -731,193 +717,21 @@ display:block;
 			}
 		</script>
 
-  <script>
-    localStorage.removeItem('fsotodown');
-var x = document.cookie; 
-  var amount = <?php echo $_SESSION['Total'];?>;
-  console.log(amount);
-</script>
-
 <script>
-
-</script>
-
-<script>
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'FSORDERFORM',
- 'firstorder': amount
- });  
- </script>
-
-<script>
-  $('#tmp_button-66320').click(function(){
-localStorage.setItem('fsoto1' , "69.00" );
+  localStorage.removeItem('fsoto1');
+  $('#tmp_button-66320-161').click(function(){
+localStorage.setItem('fsotodown' , "69.00" );
 });
-  </script>
-<?php
-# Just add this php code to create the buy button
-# Shipping and everything after is not required, unless you want to change default values
-# ButtonUpsale(NextUrl, ProductName, Sku, Price, Shipping, $Qty, $Subscription, $Monthly);
-ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg,$Subscription, 1, 1, 0, 0,2);
+  
 
-?>
-<script type="text/javascript">
-    //show and hide pricing grid options
-    jQuery('.widget-product-radio-standard').click(function(){
-        jQuery(this).addClass('widget-product-radio-selected');
-        jQuery(this).parent().prev('.widget-product-radio-wrapper').children('.widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
-        jQuery(this).parent().siblings('.widget-product-radio-wrapper .widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
-        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').hide();
-        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').show();
-        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'hidden');
-    });
-    jQuery('.widget-product-radio-autorefill').click(function(){
-        jQuery(this).addClass('widget-product-radio-selected');
-        jQuery(this).parent().next('.widget-product-radio-wrapper').children('.widget-product-radio-standard').removeClass('widget-product-radio-selected');
-        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').hide();
-        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').show();
-        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'visible');
-    });
-
-    //mobile options
-    jQuery('#mobile-offer-autoship').click(function() {
-        jQuery('.mobile-order-option-standard, .mobile-offer-stdsave, .buy-standard').hide();
-        jQuery('.mobile-order-option-autoship, .buy-autoship').show();
-        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
-        //reposition the qty 1 radio option because we have no third line
-        jQuery('#mobile-one-container').addClass('mobile-qty-option-save-totals');
-        <?php } ?>
-    });
-    jQuery('#mobile-offer-standard').click(function() {
-        jQuery('.mobile-order-option-autoship, .buy-autoship').hide();
-        jQuery('.mobile-order-option-standard, .buy-standard').show();
-        jQuery('.mobile-offer-stdsave').css('display', 'inline-block');
-        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
-        //reposition the qty 1 radio option because we have no third line
-        jQuery('#mobile-one-container').removeClass('mobile-qty-option-save-totals');
-        <?php } ?>
-    });
-    jQuery('.mobile-qty-option, .mobile-qty-option-total-price').change(function() {
-        jQuery('.mobile-order-option-qty').removeClass('mobile-option-active');
-        jQuery(this).parent().addClass('mobile-option-active');
-    });
-    jQuery('.mobile-offer-ship-option').change(function() {
-        jQuery('.mobile-order-option-ship').removeClass('mobile-option-active');
-        jQuery(this).parent().addClass('mobile-option-active');
-    });
-    jQuery('.buymobile').click(function() {
-        let orderQty = jQuery('input[name="mobile-quantity"]:checked').val();
-        orderQty = parseInt(orderQty);
-        let orderShip = jQuery('input[name="mobile-shipping"]:checked').val();
-        if (orderShip == 1) {
-            buySubscribe(orderQty);
-        }
-        else {
-            buyStandard(orderQty);
-        }
-    });
-
-    function buyStandard(amount) {
-        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
-        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
-        switch(amount) {
-            case <?=$QtyReg?>:
-                // Regular count
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondata<?=$QtyReg?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceReg?>, <?=$Shipping?>, <?=$QtyReg?>, 0, 0);
-                }
-
-                break;
-            case <?=$QtyGood?>:
-                // Good count
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondata<?=$QtyGood?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceGood?>, <?=$Shipping?>, <?=$QtyGood?>, 0, 0);
-                }
-                break;
-            case <?=$QtyBest?>:
-                // Best count
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondata<?=$QtyBest?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceBest?>, <?=$Shipping?>, <?=$QtyBest?>, 0, 0);
-                }
-                break;
-        }
-    }
-
-    function buySubscribe(amount) {
-        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
-        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
-        switch(amount) {
-            case <?=$QtyReg?>:
-                // Regular count, subscription
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>, Autoship)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
-                }
-                break;
-            case <?=$QtyGood?>:
-                // Good count, subscription
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondataAS<?=$QtyGood?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s, Autoship)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
-                }
-                break;
-            case <?=$QtyBest?>:
-                // Best count, subscription
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s, Autoship)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
-                }
-                break;
-        }
-    }
-</script>
+  </script>  
 <script type="text/javascript">
 // dynamically change the page title.
 jQuery(document).prop('title', 'FITSQUAD ELITE');
 </script>
+<?php
+# Just add this php code to create the buy button
+# Shipping and everything after is not required, unless you want to change default values
+# ButtonUpsale(NextUrl, ProductName, Sku, Price, Shipping, $Qty, $Subscription, $Monthly);
+ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, $Shipping, $QtyReg, $SubReg, $MontylyReg);
+?>
