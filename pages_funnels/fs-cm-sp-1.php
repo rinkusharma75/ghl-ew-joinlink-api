@@ -762,6 +762,7 @@ section10 Styling
     font-weight: 600;
     margin: 0px;
 }
+#crtt{display:none;}
 .textbg {
     background-color: #3b86bd;
     padding: 15px 0px;
@@ -1185,7 +1186,7 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
 </script>
 
                         </div>
-                        <div class="my-cart">
+                        <div class="my-cart" id="crtt">
                             <button type="button"> YES! Add to My Cart for $1/mo</button>
                         </div>
                     </div>
@@ -1703,8 +1704,9 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
     </script>
 
  <script>
-			var TIME_TO_SHOW_THINGS = 2560; // in seconds
+			var TIME_TO_SHOW_THINGS = 60; // in seconds
 			var HIDDEN_CONTENT_ID = 'product';
+			var HIDDEN_CONTENT_ID2 = 'crtt';
 			
 					var EMBED_CODE_ID = 'vidalytics_embed_ddU0skublMZS44ib';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -1729,13 +1731,13 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
                            $('#manframs').addClass('expand');
 						   	  document.getElementById("btm").style.display = "block"; 
-							  document.getElementById("lrn").style.display = "block"; 
+							  document.getElementById("crtt").style.display = "block"; 
 			}
 		</script>
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 2560; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
           var HIDDEN_CONTENT_ID1 = 'product';
 		  	
 			var EMBED_CODE_ID1 = 'bSHk1OW0CaMv9Lj4';
