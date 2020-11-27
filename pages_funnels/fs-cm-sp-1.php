@@ -144,6 +144,42 @@ three section
 .getting-three {
     margin-top: 30px;
 }
+footer {
+    background-color: #292929;
+    padding: 20px 18px 15px;
+}
+footer {
+    border-top: none;
+    margin: 0;
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+    width: 100%;
+}
+.copyright {
+    width: 100%;
+}
+.copyright {
+    font-size: 92%;
+}
+.terms-list {
+    text-align: center;
+    width: 100%;
+}
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.42);
+}
 /***********************************
 four section
 ************************************/
@@ -1096,9 +1132,9 @@ ul.steplsfs1 li {
     unset($_SESSION['cartcount']);
 
 
-$productnames=array('FITSQUAD ELITE Monthly Plan');
-$sku=array('FITSQUAD');
-$price=array(97);
+$productnames=array('FITSQUAD ELITE Cyber Monday Offer Monthly Plan');
+$sku=array('FITSQUAD-ELITE-CYBER');
+$price=array(1);
 $qty=array(1);
 $shipping=array(0);
 $subscription=array(1);
@@ -1106,7 +1142,7 @@ $monthly=array(97);
 $override=array(1);
 $ProdImg = CDN . '/images/g8.png';
 $ProdImg1 = CDN . '/images/g8.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
+$_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
@@ -1158,7 +1194,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
         </div>
     </div>
     <!--/ Banner-->
-
+<div id="product">
     <div class="gettingheal-section">
         <div class="container">
             <div class="row">
@@ -1653,7 +1689,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
         </div>
     </div>
 
-
+</div>
     <script>
         function toggleIcon(e) {
             $(e.target)
