@@ -1171,13 +1171,13 @@ img.mobildpl {
     display: none;
 }
 .twocnt {
-    padding-left: 0px !important;
+    left: 0px !important;
 }
 .twocnt1 {
-    padding-left: 0px !important;
+  left: 0px !important;
 }
 .twocnt2 {
-    padding-left: 0px !important;
+    left: 0px !important;
 }    
 .getting-one h3 {
     background-color: #4a8b1f;
