@@ -1144,7 +1144,15 @@ ul.steplsfs1 li {
 .mobileimg img {
     width: 100%;
 }
-
+.bonus-img {
+    margin-bottom: 0px;
+}
+.mobileimg {
+    margin-bottom: 35px;
+}
+.mobileimg2 {
+    margin-bottom: 35px;
+}
 .mobileimg2 img {
     width: 100%;
 }	
@@ -1315,7 +1323,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
                 <div class="fitsquad-banner clearfix">
                     <div class="col-sm-3">
-                        <div class="brand-boxs">
+                        <div class="brand-boxs brandf-rst">
                            <img src="/images/dmfirst.svg">
                             
                            <div class="brand-centerd">
@@ -1333,7 +1341,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
 
                     <div class="col-sm-3">
-                        <div class="brand-boxs">
+                        <div class="brand-boxs brandf-rst1">
                            <img src="/images/dmsecond.svg">
                             
                             <div class="brand-centerd twocnt">
@@ -1351,7 +1359,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
 
                     <div class="col-sm-3">
-                        <div class="brand-boxs">
+                        <div class="brand-boxs brandf-rst">
                            <img src="/images/dmthrid.svg">
                             
                             <div class="brand-centerd twocnt1">
@@ -1368,7 +1376,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                         </div>
                     </div>
                     <div class="col-sm-3">
-                        <div class="brand-boxs">
+                        <div class="brand-boxs brandf-rst1">
                            <img src="/images/dmfour.svg">
                             
                             <div class="brand-centerd twocnt2">
