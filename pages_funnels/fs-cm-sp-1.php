@@ -14,7 +14,7 @@ p{
 first section
 ************************************/
 .limited-section {
-    background: linear-gradient(74.29deg, #5CAE26 5.84%, #85CF54 50.9%, #5CAE26 95.96%);
+    background: linear-gradient(74.29deg, #e6118e 5.84%, #e6118ea8 50.9%, #e6118e 95.96%);
     padding: 25px 0px;
 }
 .time-sales h1 {
@@ -206,7 +206,7 @@ four section
     font-weight: 700;
 }
 .truth-box {
-    background-color: #5cae2699;
+    background-color: #e6118ea8;
     padding: 30px 20px 30px;
     height: 250px;
 }
@@ -506,7 +506,7 @@ seven section
     font-size: 24px;
     line-height: 28px;
     font-weight: 600;
-    background-color: #5cae26;
+    background-color: #e6118ea8;
     padding: 5px 0px;
     border-radius: 5px;
     margin-bottom: 0;
