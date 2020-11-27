@@ -984,8 +984,8 @@ ul.steplsfs1 li {
 .brand-boxs {
     margin-bottom: 40px;
 }
-.fitsquad-banner .col-sm-3 {
-    padding: 15px;
+.brand-icons img {
+    width: 25% !important;
 }
 .rigtnow-section {
     padding: 15px 20px 50px;
@@ -1155,7 +1155,31 @@ ul.steplsfs1 li {
 }
 .mobileimg2 img {
     width: 100%;
-}	
+}
+.brand-centerd {
+    position: relative !important;
+    top: 0px !important;
+    padding: 35px 20px 25px !important;
+}
+.brandf-rst {
+    background-color: #5cae26;
+}
+.brandf-rst1 {
+    background-color: #313131;
+}
+img.mobildpl {
+    display: none;
+}
+.twocnt {
+    padding-left: 0px !important;
+}
+.twocnt1 {
+    padding-left: 0px !important;
+}
+.twocnt2 {
+    padding-left: 0px !important;
+}    
+    
 }
 @media only screen and (min-width: 941px) and (max-width: 4000px) {
 .mobileimg {
