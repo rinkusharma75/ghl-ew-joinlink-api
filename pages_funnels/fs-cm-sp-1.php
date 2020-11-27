@@ -762,7 +762,7 @@ section10 Styling
     font-weight: 600;
     margin: 0px;
 }
-#crtt{display:none;}
+
 .textbg {
     background-color: #3b86bd;
     padding: 15px 0px;
