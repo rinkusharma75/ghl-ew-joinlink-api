@@ -67,7 +67,7 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 568){
 		$funnelFlow = array('fs-cm-vid-oto1-ig-v1','fs-cm-vid-oto2-mp-v1','fs-cm-vid-oc-v1');
 	}
-	if($FunnelId == 568){
+	if($FunnelId == 569){
 		$funnelFlow = array('fs-cm-ml-vid-oto1-ig-v1','fs-cm-ml-vid-oto2-mp-v1','fs-cm-ml-vid-oc-v1');
 	}
 		
