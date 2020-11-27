@@ -1137,6 +1137,9 @@ ul.steplsfs1 li {
 }
 .twobrain-section {
     padding: 55px 15px 50px;
+}
+.bounes-rights {
+    display: none;
 }	
 }
 @media only screen and (min-width: 941px) and (max-width: 4000px) {
