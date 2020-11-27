@@ -1324,7 +1324,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                 <div class="fitsquad-banner clearfix">
                     <div class="col-sm-3">
                         <div class="brand-boxs brandf-rst">
-                           <img src="/images/dmfirst.svg">
+                           <img class="mobildpl" src="/images/dmfirst.svg">
                             
                            <div class="brand-centerd">
                                <div class="brand-icons">
@@ -1342,7 +1342,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
                     <div class="col-sm-3">
                         <div class="brand-boxs brandf-rst1">
-                           <img src="/images/dmsecond.svg">
+                           <img class="mobildpl" src="/images/dmsecond.svg">
                             
                             <div class="brand-centerd twocnt">
                                <div class="brand-icons">
@@ -1360,7 +1360,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
                     <div class="col-sm-3">
                         <div class="brand-boxs brandf-rst">
-                           <img src="/images/dmthrid.svg">
+                           <img class="mobildpl" src="/images/dmthrid.svg">
                             
                             <div class="brand-centerd twocnt1">
                                <div class="brand-icons">
@@ -1377,7 +1377,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
                     <div class="col-sm-3">
                         <div class="brand-boxs brandf-rst1">
-                           <img src="/images/dmfour.svg">
+                           <img class="mobildpl" src="/images/dmfour.svg">
                             
                             <div class="brand-centerd twocnt2">
                                <div class="brand-icons">
