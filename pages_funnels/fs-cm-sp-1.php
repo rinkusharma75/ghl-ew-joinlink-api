@@ -1138,6 +1138,15 @@ ul.steplsfs1 li {
 .twobrain-section {
     padding: 55px 15px 50px;
 }	
+}
+@media only screen and (min-width: 941px) and (max-width: 4000px) {
+.mobileimg {
+    display: none;
+}
+
+.mobileimg2 {
+    display: none;
+}
 }	
 </style>
 
