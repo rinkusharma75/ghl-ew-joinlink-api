@@ -1140,6 +1140,13 @@ ul.steplsfs1 li {
 }
 .bounes-rights {
     display: none;
+}
+.mobileimg img {
+    width: 100%;
+}
+
+.mobileimg2 img {
+    width: 100%;
 }	
 }
 @media only screen and (min-width: 941px) and (max-width: 4000px) {
