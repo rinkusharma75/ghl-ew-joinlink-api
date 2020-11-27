@@ -1179,7 +1179,28 @@ img.mobildpl {
 .twocnt2 {
     padding-left: 0px !important;
 }    
-    
+.getting-one h3 {
+    background-color: #4a8b1f;
+    padding: 10px;
+}
+.getting-two h3 {
+    background-color: #4a8b1f;
+    padding: 10px;
+}
+.getting-three h3 {
+    background-color: #4a8b1f;
+    padding: 10px;
+}
+.gettingheat-inners {
+    width: 100%;
+}
+.gettingheal-section {
+    background-color: #5cae26 !important;
+    background-image: none !important;
+} 
+ .rightnow-head {
+    margin-top: 32px;
+}   
 }
 @media only screen and (min-width: 941px) and (max-width: 4000px) {
 .mobileimg {
