@@ -33,6 +33,14 @@ first section
 .time-sales {
     width: 100%;
 }
+.twobrain-inner {
+    width: 100%;
+}
+.vedio-parts {
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 40px !important;
+}	
 /***********************************
 two section
 ************************************/
