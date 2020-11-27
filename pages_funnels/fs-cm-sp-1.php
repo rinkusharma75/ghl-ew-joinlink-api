@@ -791,7 +791,7 @@ div#faq4 {
 .panel-body p {
     font-family: 'Lato',sans-serif;
     font-size: 16px;
-    color: #000;
+    color: #707B88;
 }
 div#accordion .glyphicon {
     font-weight: 600 !important;
