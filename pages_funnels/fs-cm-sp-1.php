@@ -13,6 +13,17 @@ p{
 /***********************************
 first section
 ************************************/
+.twocnt {
+    left: 18px;
+}
+
+.twocnt1 {
+    left: 18px;
+}
+
+.twocnt2 {
+    left: 18px;
+}	
 .limited-section {
     background: linear-gradient(74.29deg, #5CAE26 5.84%, #85CF54 50.9%, #5CAE26 95.96%);
     padding: 25px 0px;
