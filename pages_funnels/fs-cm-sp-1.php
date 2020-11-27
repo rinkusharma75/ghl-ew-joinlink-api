@@ -1187,7 +1187,8 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
 
                         </div>
                         <div class="my-cart" id="crtt">
-                            <button type="button"> YES! Add to My Cart for $1/mo</button>
+                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')> YES! Add to My Cart for $1/mo</button>
+							
                         </div>
                     </div>
                 </div>
@@ -1372,7 +1373,7 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
                             <p>Both bonuses have been strategically included to help you get even better results and make your<br> whole body transformation process easier than ever.</p>
                         </div>
                         <div class="my-cart">
-                            <button type="button"> YES! Add to My Cart for $1/mo</button>
+                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')> YES! Add to My Cart for $1/mo</button>
                         </div>
                     </div>
                 </div>
@@ -1544,7 +1545,7 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
                 <div class="frequntly-section">
                    
                    <div class="my-cart">
-                            <button type="button"> YES! Add to My Cart for $1/mo</button>
+                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')> YES! Add to My Cart for $1/mo</button>
                         </div>
                     <div class="frqualy-head">
                         <h3>Frequently Asked Questions</h3>
@@ -1729,6 +1730,7 @@ $_SESSION['secureUrl'] = 'https://funnels.liferenu.com/news/559/fs-cm-co-1';
 
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+					document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
                            $('#manframs').addClass('expand');
 						   	  document.getElementById("btm").style.display = "block"; 
 							  document.getElementById("crtt").style.display = "block"; 
@@ -1784,8 +1786,8 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
                 </div>
                 <div class="terms-list">
                     <ul>
-                        <li><a href="#">Terms and conditions</a></li>|
-                        <li><a href="#">Privacy Policys</a></li>
+                        <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+                        <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policys</a></li>
                     </ul>
                 </div>
             </div>
