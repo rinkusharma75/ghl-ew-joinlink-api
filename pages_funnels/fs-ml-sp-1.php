@@ -12,8 +12,7 @@ footer {
     margin: 0;
 	}
  #btm{display:none;}
-	#lrn{display:none;}
-	#product{display:none;}
+	
 .inr {
     background: #f5f5f5;
     color: #000;
@@ -727,68 +726,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-ml-co-1';
 </div>
 </div>
 
- <script>
-			var TIME_TO_SHOW_THINGS = 2560; // in seconds
-			var HIDDEN_CONTENT_ID = 'product';
-			
-					var EMBED_CODE_ID = 'vidalytics_embed_KQH06m3Vni0Mz7RA';
-			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
-
-			function checkVideoTime() {
-				var embeds = (_vidalytics || {}).embeds || {};
-				if (embeds[EMBED_CODE_ID]) {
-					var player = embeds[EMBED_CODE_ID].player || {};
-					if (player.getCurrentVideoTime) {
-						var currentTime = player.getCurrentVideoTime();
-						if (currentTime >= TIME_TO_SHOW_THINGS) {
-							showHiddenItem();
-							return;
-						}
-					}
-				}
-				setTimeout(checkVideoTime, 1000);
-			}
-			checkVideoTime();
-
-			function showHiddenItem() {
-					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-                           $('#manframs').addClass('expand');
-						   	  document.getElementById("btm").style.display = "block"; 
-							  document.getElementById("lrn").style.display = "block"; 
-			}
-		</script>
-
-
- <script>
-			var TIME_TO_SHOW_THINGS1 = 2560; // in seconds
-          var HIDDEN_CONTENT_ID1 = 'product';
-		  	
-			var EMBED_CODE_ID1 = 'bSHk1OW0CaMv9Lj4';
-			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
-
-			function checkVideoTime1() {
-				var embeds = (_vidalytics || {}).embeds || {};
-				if (embeds[EMBED_CODE_ID1]) {
-					var player1 = embeds[EMBED_CODE_ID1].player || {};
-					if (player1.getCurrentVideoTime) {
-						var currentTime1 = player1.getCurrentVideoTime();
-						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
-							showHiddenItem1();
-							return;
-						}
-					}
-				}
-				setTimeout(checkVideoTime1, 1000);
-			}
-			checkVideoTime1();
-
-			function showHiddenItem1() {
-                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
-								  document.getElementById("btm").style.display = "block"; 
-								  document.getElementById("lrn").style.display = "block"; 
-						 $('#manframs').addClass('expand');
-			}
-		</script>
 
 
 <script type="text/javascript">
