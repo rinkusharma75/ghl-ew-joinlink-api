@@ -64,7 +64,11 @@ if(!isset($_SESSION['funnelFlow'])){
 		$funnelFlow = array('fs-ml-vid-oto1-ig-v4','fs-ml-vid-oto2-mp-v4','fs-ml-vid-oc-v4');
 	}
 	
+	if($FunnelId == 568){
+		$funnelFlow = array('fs-ml-vid-oto1-ig-v4','fs-cm-vid-oto2-mp-v1','fs-cm-vid-oc-v1');
+	}
 		
+	
 	# End funnel flows
 	########################
 	
