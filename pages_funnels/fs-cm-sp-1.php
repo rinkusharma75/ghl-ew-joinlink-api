@@ -13,15 +13,6 @@ p{
 /***********************************
 first section
 ************************************/
-.twocnt {
-    left: 18px !important;
-}
-.twocnt1 {
-    left: 18px !important;
-}
-.twocnt2 {
-    left: 18px !important;
-}	
 .limited-section {
     background: linear-gradient(74.29deg, #5CAE26 5.84%, #85CF54 50.9%, #5CAE26 95.96%);
     padding: 25px 0px;
@@ -46,7 +37,7 @@ first section
     width: 100%;
 }
 .vedio-parts {
-    width: 100%;
+    width: 80%;
     margin: 0 auto;
     margin-bottom: 40px !important;
 }	
@@ -102,7 +93,7 @@ two section
 three section
 ************************************/
 .gettingheal-section {
-    background: url(/images/dcsection2_bg.png) no-repeat center top;
+    background: url(/images/cysection_2bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 0px 0px 50px;
@@ -193,7 +184,7 @@ footer {
 four section
 ************************************/
 .truth-section {
-    background: url(/images/dcsection3_bg.png) no-repeat center top;
+    background: url(/images/cysection3_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 60px 0px 85px;
@@ -800,7 +791,7 @@ div#faq4 {
 .panel-body p {
     font-family: 'Lato',sans-serif;
     font-size: 16px;
-    color: #707B88;
+    color: #000;
 }
 div#accordion .glyphicon {
     font-weight: 600 !important;
@@ -897,11 +888,6 @@ ul.steplsfs1 li {
 .bounes-rights img {
     width: 100%;
 }
-	.vedio-parts {
-    width: 105%;
-    margin: 0 0 0 -10px;
-    margin-bottom: 40px !important;
-}
 .time-sales h1 {
     font-size: 22px;
     line-height: 33px;
@@ -984,8 +970,8 @@ ul.steplsfs1 li {
 .brand-boxs {
     margin-bottom: 40px;
 }
-.brand-icons img {
-    width: 25% !important;
+.fitsquad-banner .col-sm-3 {
+    padding: 15px;
 }
 .rigtnow-section {
     padding: 15px 20px 50px;
@@ -1137,79 +1123,7 @@ ul.steplsfs1 li {
 }
 .twobrain-section {
     padding: 55px 15px 50px;
-}
-.bounes-rights {
-    display: none;
-}
-.mobileimg img {
-    width: 100%;
-}
-.bonus-img {
-    margin-bottom: 0px;
-}
-.mobileimg {
-    margin-bottom: 35px;
-}
-.mobileimg2 {
-    margin-bottom: 35px;
-}
-.mobileimg2 img {
-    width: 100%;
-}
-.brand-centerd {
-    position: relative !important;
-    top: 0px !important;
-    padding: 35px 20px 25px !important;
-}
-.brandf-rst {
-    background-color: #5cae26;
-}
-.brandf-rst1 {
-    background-color: #313131;
-}
-img.mobildpl {
-    display: none;
-}
-.twocnt {
-    left: 0px !important;
-}
-.twocnt1 {
-  left: 0px !important;
-}
-.twocnt2 {
-    left: 0px !important;
-}    
-.getting-one h3 {
-    background-color: #4a8b1f;
-    padding: 10px;
-}
-.getting-two h3 {
-    background-color: #4a8b1f;
-    padding: 10px;
-}
-.getting-three h3 {
-    background-color: #4a8b1f;
-    padding: 10px;
-}
-.gettingheat-inners {
-    width: 100%;
-}
-.gettingheal-section {
-    background-color: #5cae26 !important;
-    background-image: none !important;
-} 
- .rightnow-head {
-    margin-top: 32px;
-}   
-}
-@media only screen and (min-width: 941px) and (max-width: 4000px) {
-.mobileimg {
-    display: none;
-}
-
-.mobileimg2 {
-    display: none;
-}
+}	
 }	
 </style>
 
@@ -1258,7 +1172,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                             <h3>And A Simple Trick You Can Use To Effortlessly Turn Them On...</h3>
                         </div>
                         <div class="vedio-parts">
-            <div id="vidalytics_embed_PyUXmCLSmdtZ5ykF" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+                           <div id="vidalytics_embed_ddU0skublMZS44ib" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -1268,9 +1182,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_PyUXmCLSmdtZ5ykF', 'https://quick.vidalytics.com/embeds/t4218U2g/PyUXmCLSmdtZ5ykF/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_ddU0skublMZS44ib', 'https://quick.vidalytics.com/embeds/t4218U2g/ddU0skublMZS44ib/');
 </script>
-
 
                         </div>
                         <div class="my-cart" id="crtt">
@@ -1368,8 +1281,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
                 <div class="fitsquad-banner clearfix">
                     <div class="col-sm-3">
-                        <div class="brand-boxs brandf-rst">
-                           <img class="mobildpl" src="/images/dmfirst.svg">
+                        <div class="brand-boxs">
+                           <img src="/images/cyfirst_img.svg">
                             
                            <div class="brand-centerd">
                                <div class="brand-icons">
@@ -1386,10 +1299,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
 
                     <div class="col-sm-3">
-                        <div class="brand-boxs brandf-rst1">
-                           <img class="mobildpl" src="/images/dmsecond.svg">
+                        <div class="brand-boxs">
+                           <img src="/images/cysecond_img.svg">
                             
-                            <div class="brand-centerd twocnt">
+                            <div class="brand-centerd">
                                <div class="brand-icons">
                                 <img src="/images/cyicon_2.svg">
                             </div>
@@ -1404,10 +1317,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
 
                     <div class="col-sm-3">
-                        <div class="brand-boxs brandf-rst">
-                           <img class="mobildpl" src="/images/dmthrid.svg">
+                        <div class="brand-boxs">
+                           <img src="/images/cythird_img.svg">
                             
-                            <div class="brand-centerd twocnt1">
+                            <div class="brand-centerd">
                                <div class="brand-icons">
                                 <img src="/images/cyicon_3.svg">
                             </div>
@@ -1421,10 +1334,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                         </div>
                     </div>
                     <div class="col-sm-3">
-                        <div class="brand-boxs brandf-rst1">
-                           <img class="mobildpl" src="/images/dmfour.svg">
+                        <div class="brand-boxs">
+                           <img src="/images/cyfour_img.svg">
                             
-                            <div class="brand-centerd twocnt2">
+                            <div class="brand-centerd">
                                <div class="brand-icons">
                                 <img src="/images/cyicon_4.svg">
                             </div>
@@ -1487,9 +1400,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                                     <h3>Bonus 01</h3>
                                 </div>
                             </div>
-				<div class="mobileimg">
- <img src="/images/dcbonus1.png">
-</div>
                             <div class="bonuslife-text">
                                 <h4>Entry Into The 90 Day LIFE RENU Transformation Contest.</h4>
                             </div>
@@ -1507,7 +1417,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
                     <div class="col-sm-6">
                         <div class="bounes-rights">
-                            <img src="/images/dcbonus1.png">
+                            <img src="/images/cybonus_1.png">
                         </div>
                     </div>
                 </div>
@@ -1526,9 +1436,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                                 <h3>Bonus 02</h3>
                             </div>
                             </div>
-				<div class="mobileimg2">
- <img src="/images/cybonus_2.png">
-</div>
                             <div class="bonuslife-text">
                                 <h4>Our Premiere GUT HEALTH Stack - Valued at $118.97.</h4>
                             </div>
@@ -1750,23 +1657,15 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                                 <div id="collapsesix" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingsix">
                                     <div class="panel-body">
                                         <p>Well like I just mentioned…</p>
-
                                         <p>All you need to do is place your order today.
                                         </p>
                                         <p>To do that, just move your mouse over one of the three packages see at the bottom of this page…</p>
-
                                         <p>Then click on whichever of the packages is best for you.</p>
-
                                         <p> Once you’ve done that…</p>
-
                                         <p> You’ll then be taken to our secure order page, where you’ll enter your order details…</p>
-
                                         <p> And as soon as you’ve entered your order, we’ll begin the process of shipping out Thyrozine.</p>
-
                                         <p> Shipping takes about 3-5 business days…</p>
-
                                         <p> And you’ll also get a receipt email containing your order summary as soon as your order is complete.</p>
-
                                     </div>
                                 </div>
                             </div>
@@ -1887,6 +1786,3 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
         </div>
     </footer>
     <!--/ Footer-->
-
-	
-	fs-cm-sp-1.php
