@@ -11,9 +11,7 @@ footer {
     border-top: none;
     margin: 0;
 	}
- #btm{display:none;}
-	#lrn{display:none;}
-	#product{display:none;}
+
 .inr {
     background: #f5f5f5;
     color: #000;
