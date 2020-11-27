@@ -888,6 +888,11 @@ ul.steplsfs1 li {
 .bounes-rights img {
     width: 100%;
 }
+	.vedio-parts {
+    width: 105%;
+    margin: 0 0 0 -10px;
+    margin-bottom: 40px !important;
+}
 .time-sales h1 {
     font-size: 22px;
     line-height: 33px;
