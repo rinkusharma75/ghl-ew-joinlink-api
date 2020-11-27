@@ -1134,7 +1134,7 @@ ul.steplsfs1 li {
 
 
 $productnames=array('FITSQUAD ELITE Cyber Monday Offer Monthly Plan');
-$sku=array('FITSQUAD-ELITE-CYBER');
+$sku=array('FITSQUAD-ELITE-CYBER-MALE');
 $price=array(1);
 $qty=array(1);
 $shipping=array(0);
