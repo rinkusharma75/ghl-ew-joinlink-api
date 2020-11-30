@@ -1,6 +1,6 @@
 <?php
 $headingText = 'Month Supply';
-$Sku = 'FATLOSSSTACK-MALE';
+$Sku = 'FATLOSSSTACK';
 $ProdName = 'FAT LOSS STACK Monthly Package - IGNITE and IGNITE PM';
 $ProdType = 'Package';
 $QtyBest = 4;
