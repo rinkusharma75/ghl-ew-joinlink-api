@@ -45,7 +45,7 @@ first section
 two section
 ************************************/
 .twobrain-section {
-    background: url(/images/cyhero_bg.png) no-repeat center top;
+    background: url(//images/scyhero_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 55px 0px 50px;
@@ -94,7 +94,7 @@ two section
 three section
 ************************************/
 .gettingheal-section {
-    background: url(/images/cysection_2bg.png) no-repeat center top;
+    background: url(//images/scysection_2bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 0px 0px 50px;
@@ -185,7 +185,7 @@ footer {
 four section
 ************************************/
 .truth-section {
-    background: url(/images/cysection3_bg.png) no-repeat center top;
+    background: url(//images/scysection3_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 60px 0px 85px;
@@ -312,7 +312,7 @@ fiveone section
 five section
 ************************************/
 .rigtnow-section {
-    background: url(/images/cysection5_bg.png) no-repeat center top;
+    background: url(//images/scysection5_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 15px 0px 50px;
@@ -381,7 +381,7 @@ five section
 six section
 ************************************/
 .specailbounses-section {
-    background: url(/images/cysection6_bg.png) no-repeat center top;
+    background: url(//images/scysection6_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 45px 0px 45px;
@@ -427,7 +427,7 @@ span.thatsdd {
     width: 18px;
     height: 18px;
     position: absolute;
-    background-image: url(/images/cycheck.svg);
+    background-image: url(//images/scycheck.svg);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -555,7 +555,7 @@ egite section
 ************************************/
 
 .incredible-deal{
-     background: url(/images/cysection8_bg.png) no-repeat center top;
+     background: url(//images/scysection8_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 45px 0px 45px;
@@ -1146,8 +1146,8 @@ $shipping=array(0);
 $subscription=array(1);
 $monthly=array(97);
 $override=array(1);
-$ProdImg = CDN . '/images/g8.png';
-$ProdImg1 = CDN . '/images/g8.png';
+$ProdImg = CDN . '//images/sg8.png';
+$ProdImg1 = CDN . '//images/sg8.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
@@ -1260,7 +1260,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                         <div class="col-sm-4">
                             <div class="truth-box">
                                 <div class="truth-icons">
-                                    <img src="/images/cycheck_tick.svg">
+                                    <img src="//images/scycheck_tick.svg">
                                 </div>
                                 <div class="tructh-text">
                                     <p>This breakthrough in fitness program design helps to naturally stimulate key brain chemicals proven to help with motivation, drive, follow through and so much more.</p>
@@ -1270,7 +1270,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                         <div class="col-sm-4">
                             <div class="truth-box">
                                 <div class="truth-icons">
-                                    <img src="/images/cycheck_tick.svg">
+                                    <img src="//images/scycheck_tick.svg">
                                 </div>
                                 <div class="tructh-text">
                                     <p>Plus, when levels of these brain chemicals are kept high, they keep fat forming and metabolism slowing hormones in check. </p>
@@ -1280,7 +1280,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                         <div class="col-sm-4">
                             <div class="truth-box">
                                 <div class="truth-icons">
-                                    <img src="/images/cycheck_tick.svg">
+                                    <img src="//images/scycheck_tick.svg">
                                 </div>
                                 <div class="tructh-text">
                                     <p>Amplifying your results and getting you to your fitness goals so much faster. </p>
@@ -1308,11 +1308,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                 <div class="fitsquad-banner clearfix">
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           <img src="/images/cyfirst_img.svg">
+                           <img src="//images/scyfirst_img.svg">
                             
                            <div class="brand-centerd">
                                <div class="brand-icons">
-                                <img src="/images/cyicon_1.svg">
+                                <img src="//images/scyicon_1.svg">
                             </div>
                                 <div class="brand-head">
                                 <h4>Brand-New WORKOUT PLANS </h4>
@@ -1326,11 +1326,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           <img src="/images/cysecond_img.svg">
+                           <img src="//images/scysecond_img.svg">
                             
                             <div class="brand-centerd">
                                <div class="brand-icons">
-                                <img src="/images/cyicon_2.svg">
+                                <img src="//images/scyicon_2.svg">
                             </div>
                                 <div class="brand-head">
                                 <h4>Brand New MEAL PLAN </h4>
@@ -1344,11 +1344,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           <img src="/images/cythird_img.svg">
+                           <img src="//images/scythird_img.svg">
                             
                             <div class="brand-centerd">
                                <div class="brand-icons">
-                                <img src="/images/cyicon_3.svg">
+                                <img src="//images/scyicon_3.svg">
                             </div>
                                 <div class="brand-head">
                                 <h4>ACCESS to the Private Fit Squad Elite </h4>
@@ -1361,11 +1361,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
                     <div class="col-sm-3">
                         <div class="brand-boxs">
-                           <img src="/images/cyfour_img.svg">
+                           <img src="//images/scyfour_img.svg">
                             
                             <div class="brand-centerd">
                                <div class="brand-icons">
-                                <img src="/images/cyicon_4.svg">
+                                <img src="//images/scyicon_4.svg">
                             </div>
                                 <div class="brand-head">
                                 <h4>LINK to our mobile app</h4>
@@ -1421,7 +1421,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     <div class="col-sm-6">
                         <div class="bonusleft">
                             <div class="bonus-img">
-                                <img src="/images/cydry-brush-stroke.png">
+                                <img src="//images/scydry-brush-stroke.png">
                                 <div class="brounszero">
                                     <h3>Bonus 01</h3>
                                 </div>
@@ -1443,7 +1443,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     </div>
                     <div class="col-sm-6">
                         <div class="bounes-rights">
-                            <img src="/images/cybonus_1.png">
+                            <img src="//images/scybonus_1.png">
                         </div>
                     </div>
                 </div>
@@ -1451,13 +1451,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                 <div class="bonusentry2 clearfix">
                     <div class="col-sm-6">
                         <div class="bounes-rights">
-                            <img src="/images/cybonus_2.png">
+                            <img src="//images/scybonus_2.png">
                         </div>
                     </div>
                     <div class="col-sm-6">
                         <div class="bonusleft">
                             <div class="bonus-img">
-                                <img src="/images/cydry-brush-stroke.png">
+                                <img src="//images/scydry-brush-stroke.png">
                                 <div class="brounszero">
                                 <h3>Bonus 02</h3>
                             </div>
@@ -1485,7 +1485,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
     <div class="container">
         <div class="row">
             <div class="said-inner">
-               <img src="/images/cysection7_bg.png">
+               <img src="//images/scysection7_bg.png">
                <div class="saidcyber-boxed">
                     <div class="saidcyber">
                     <p>That said, I’m only able to guarantee this special Cyber Monday Special Offer until </p>
@@ -1532,7 +1532,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                            <p>So, provided we still have memberships available, you’ll see a link below where you can join.</p>
                        </div>
                        <div class="furtemor-img">
-                          <img src="/images/cyicon_arrow2.png">
+                          <img src="//images/scyicon_arrow2.png">
                        </div>
                        <div class="furtemor-heading">
                            <h4>Click the Add To Cart button to proceed to our 256 bit secure order page...</h4>
@@ -1546,7 +1546,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                    
                    <div class="riskyou-boxd clearfix">
                        <div class="risk-img">
-                           <img src="/images/cyrisk_icons.svg">
+                           <img src="//images/scyrisk_icons.svg">
                        </div>
                        <div class="riskyou-head">
                            <h3>There’s simply no risk to you.</h3>
@@ -1559,7 +1559,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                    </div>
                </div>
                <div class="riskyou-btmimg">
-                   <img src="/images/cyicon_arrow2.png">
+                   <img src="//images/scyicon_arrow2.png">
                </div>
            </div>
        </div>
