@@ -754,7 +754,6 @@ section10 Styling
 .frequntly-section {
     width: 100%;
 }
-	#crtt{display:none;}
 .textbg h2 {
     color: #fff;
     font-size: 20px;
