@@ -1111,9 +1111,7 @@ ul.steplsfs1 li {
     font-size: 20px;
     line-height: 26px;
 }
-.twobrain-section {
-    padding: 55px 15px 50px;
-}
+
 .twobrain-heading h3 {
     font-size: 23px;
     line-height: 28px;
@@ -1126,9 +1124,7 @@ ul.steplsfs1 li {
     font-size: 20px;
     line-height: 26px;
 }
-.twobrain-section {
-    padding: 55px 15px 50px;
-}	
+
 }	
 </style>
 
