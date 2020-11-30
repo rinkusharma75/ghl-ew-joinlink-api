@@ -1727,7 +1727,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 			var HIDDEN_CONTENT_ID = 'product';
 			var HIDDEN_CONTENT_ID2 = 'crtt';
 			
-					var EMBED_CODE_ID = 'vidalytics_embed_ddU0skublMZS44ib';
+					var EMBED_CODE_ID = 'vidalytics_embed_PyUXmCLSmdtZ5ykF';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
