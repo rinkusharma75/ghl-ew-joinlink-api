@@ -1180,7 +1180,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                     <div class="twobrain-inner">
                         <div class="twobrain-heading">
                            				<h3>Can a Fitness Program Designed To Boost </h3>
-				<h2>TWO Brain Chemicals Really Help You Burn Up To 400% More Fat?</h2>
+				<h2>TWO Brain Chemicals Really Help You Burn<br> Up To 400% More Fat?</h2>
                                 <h3>Princeton University Says YES!</h3>
 				
                         </div>
