@@ -883,11 +883,14 @@ ul.steplsfs1 li {
     padding: 14px 20px;
 }
 	
-
+	#product{display:none;}
+	.vedio-parts{display:block;}
+	.mobo{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+	.mobo{display:block;}
 .bounes-rights img {
     width: 100%;
-}
+}.vedio-parts{display:none;}
 .time-sales h1 {
     font-size: 22px;
     line-height: 33px;
@@ -1188,8 +1191,19 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 				</script>               
 
 				</div>
-			    
-			    
+			    <div class="mobo">
+
+				    <div id="HNAwT7c1LIFTINAA" style="width: 100%; position:relative; padding-top: 220%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'HNAwT7c1LIFTINAA', 'https://quick.vidalytics.com/embeds/t4218U2g/HNAwT7c1LIFTINAA/player.settings.json');
+</script>
+</div>
+				    
+				    </div>
 			    
 			    
 			    
@@ -1707,7 +1721,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
     </script>
 
  <script>
-			var TIME_TO_SHOW_THINGS = 60; // in seconds
+			var TIME_TO_SHOW_THINGS = 1170; // in seconds
 			var HIDDEN_CONTENT_ID = 'product';
 			var HIDDEN_CONTENT_ID2 = 'crtt';
 			
@@ -1741,10 +1755,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 1170; // in seconds
           var HIDDEN_CONTENT_ID1 = 'product';
 		  	
-			var EMBED_CODE_ID1 = 'bSHk1OW0CaMv9Lj4';
+			var EMBED_CODE_ID1 = 'HNAwT7c1LIFTINAA';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
