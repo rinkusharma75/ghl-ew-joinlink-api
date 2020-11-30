@@ -79,7 +79,7 @@ two section
     margin-bottom: 50px;
 }
 .my-cart button {
-    background-color: #e6118ea8;
+    background-color: rgb(92, 174, 39);
     border: none;
     color: #fff;
     font-size: 25px;
