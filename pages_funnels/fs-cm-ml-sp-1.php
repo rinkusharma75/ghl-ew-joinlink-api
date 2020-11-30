@@ -153,6 +153,10 @@ three section
 .getting-three {
     margin-top: 30px;
 }
+	.container {
+    width: 85% !important;
+    max-width: 85%;
+}
 footer {
     background-color: #292929;
     padding: 20px 18px 15px;
@@ -1256,9 +1260,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                 <div class="row">
                     <div class="twobrain-inner">
                         <div class="twobrain-heading">
-                            <h3>TWO BRAIN CHEMICALS Princeton University Says </h3>
-                            <h2>Can Help You Burn Up To 400% More Fat </h2>
-                            <h3>And A Simple Trick You Can Use To Effortlessly Turn Them On...</h3>
+                            <h3>Can a Fitness Program Designed To Boost </h3>
+				<h2>TWO Brain Chemicals Really Help You Burn Up To 400% More Fat?</h2>
+                                <h3>Princeton University Says YES!</h3>
                         </div>
                         <div class="vedio-parts">
   <div id="vidalytics_embed_sw0fTww5lbkf2Gpg" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
