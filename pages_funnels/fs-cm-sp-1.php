@@ -652,7 +652,7 @@ egite section
 }
 
 .furtemor-txt1 p {
-    color: #5cae26;
+    color: #e6118ea8;
     font-size: 24px;
     line-height: 30px;
     font-family: 'Montserrat', sans-serif;
@@ -660,7 +660,7 @@ egite section
 }
 
 .furtemor-heading h4 {
-    color: #5cae26;
+    color: #e6118ea8;
     font-size: 26px;
     line-height: 33px;
     font-family: 'Montserrat', sans-serif;
@@ -841,7 +841,7 @@ ul.steplsfs1 li {
 }       
 .frqualy-head h3 {
     font-size: 35px;
-    color: #5cae26;
+    color: #e6118ea8;
     text-align: center;
     line-height: 45px;
 }
@@ -861,7 +861,7 @@ ul.steplsfs1 li {
     height: 27px;
     line-height: 27px;
     margin-top: -5px;
-    background: linear-gradient(74.29deg, #5CAE26 5.84%, #85CF54 50.9%, #5CAE26 95.96%);
+    background: #e6118ea8;
 }
 .frquntly-text p {
     font-size: 18px;
@@ -1790,7 +1790,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
 
 <script type="text/javascript">
-
+// dynamically change the page title.
 jQuery(document).prop('title', 'FITSQUAD ELITE');
 </script>
     <!--Footer-->
