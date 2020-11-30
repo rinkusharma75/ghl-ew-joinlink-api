@@ -6,6 +6,9 @@ h1, h2, h3, h4, h5, h6, button {
 p{
     font-family: 'Lato', sans-serif;
 }
+	#crtt {
+    margin-top: 23px;
+}
 *{
     padding: 0px;
     margin: 0px;
