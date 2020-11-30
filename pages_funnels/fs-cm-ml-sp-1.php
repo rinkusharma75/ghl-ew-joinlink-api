@@ -1236,7 +1236,7 @@ $monthly=array(97);
 $override=array(1);
 $ProdImg = CDN . '/images/g8.png';
 $ProdImg1 = CDN . '/images/g8.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
