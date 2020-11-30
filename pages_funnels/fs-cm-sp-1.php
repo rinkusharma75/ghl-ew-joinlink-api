@@ -88,6 +88,7 @@ two section
 }
 .my-cart {
     text-align: center;
+	width:100%;
 }
 /***********************************
 three section
@@ -1749,7 +1750,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 					document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
                            $('#manframs').addClass('expand');
 						   	  document.getElementById("btm").style.display = "block"; 
-							  document.getElementById("crtt").style.display = "block"; 
+							 
 			}
 		</script>
 
@@ -1757,7 +1758,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
  <script>
 			var TIME_TO_SHOW_THINGS1 = 1170; // in seconds
           var HIDDEN_CONTENT_ID1 = 'product';
-		  	
+		  	var HIDDEN_CONTENT_ID3 = 'crtt';
 			var EMBED_CODE_ID1 = 'HNAwT7c1LIFTINAA';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
@@ -1779,6 +1780,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+				document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
 								  document.getElementById("btm").style.display = "block"; 
 								  document.getElementById("lrn").style.display = "block"; 
 						 $('#manframs').addClass('expand');
