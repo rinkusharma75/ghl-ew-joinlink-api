@@ -487,7 +487,7 @@ span.thatsdd {
 .bonuslife-text {
     margin-bottom: 20px;
 }
-
+	#crtt{display:none;}
 /***********************************
 seven section
 ************************************/
@@ -892,8 +892,15 @@ ul.steplsfs1 li {
     padding: 14px 20px;
 }
 	
-
+#product{display:none;}
+	.vedio-parts{display:block;}
+	.mobo{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+	
+	.mobo{display:block;}
+.vedio-parts{display:none;}
+	
+	
 .bounes-rights img {
     width: 100%;
 }
@@ -1274,6 +1281,19 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
 
                         </div>
+			    
+			    <div class="mobo">
+				    <div id="ZJkrW3E6bKRnP1rG" style="width: 100%; position:relative; padding-top: 220%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'ZJkrW3E6bKRnP1rG', 'https://quick.vidalytics.com/embeds/t4218U2g/ZJkrW3E6bKRnP1rG/player.settings.json');
+</script>
+		    
+				    
+				    </div>
                         <div class="my-cart" id="crtt">
                             <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
 							
@@ -1803,7 +1823,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 			var HIDDEN_CONTENT_ID = 'product';
 			var HIDDEN_CONTENT_ID2 = 'crtt';
 			
-					var EMBED_CODE_ID = 'vidalytics_embed_ddU0skublMZS44ib';
+					var EMBED_CODE_ID = 'vidalytics_embed_DWNbJI_FOBVTA2Wl';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -1835,8 +1855,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
  <script>
 			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
           var HIDDEN_CONTENT_ID1 = 'product';
-		  	
-			var EMBED_CODE_ID1 = 'bSHk1OW0CaMv9Lj4';
+		  	var HIDDEN_CONTENT_ID3 = 'crtt';
+			var EMBED_CODE_ID1 = 'ZJkrW3E6bKRnP1rG';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
@@ -1857,6 +1877,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+				document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
 								  document.getElementById("btm").style.display = "block"; 
 								  document.getElementById("lrn").style.display = "block"; 
 						 $('#manframs').addClass('expand');
