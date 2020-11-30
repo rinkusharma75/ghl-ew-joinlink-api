@@ -6,6 +6,10 @@ h1, h2, h3, h4, h5, h6, button {
 p{
     font-family: 'Lato', sans-serif;
 }
+	.container {
+    width: 85% !important;
+    max-width: 85%;
+}
 *{
     padding: 0px;
     margin: 0px;
@@ -889,6 +893,10 @@ ul.steplsfs1 li {
 	.mobo{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
 	.mobo{display:block;}
+	.my-cart {
+   
+    margin-top: 32px;
+}
 .bounes-rights img {
     width: 100%;
 }.vedio-parts{display:none;}
