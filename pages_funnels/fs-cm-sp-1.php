@@ -897,6 +897,10 @@ ul.steplsfs1 li {
    
     margin-top: 32px;
 }
+	.bg-color .container {
+    width: 100% !important;
+    max-width: 100% !important;
+}
 .bounes-rights img {
     width: 100%;
 }.vedio-parts{display:none;}
