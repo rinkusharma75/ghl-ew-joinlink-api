@@ -1265,7 +1265,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                             <h3>And A Simple Trick You Can Use To Effortlessly Turn Them On...</h3>
                         </div>
                         <div class="vedio-parts">
-    <div id="vidalytics_embed_DWNbJI_FOBVTA2Wl" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+  <div id="vidalytics_embed_sw0fTww5lbkf2Gpg" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -1275,8 +1275,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_DWNbJI_FOBVTA2Wl', 'https://quick.vidalytics.com/embeds/t4218U2g/DWNbJI_FOBVTA2Wl/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_sw0fTww5lbkf2Gpg', 'https://quick.vidalytics.com/embeds/t4218U2g/sw0fTww5lbkf2Gpg/');
 </script>
+
 
 
 
@@ -1819,11 +1820,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
     </script>
 
  <script>
-			var TIME_TO_SHOW_THINGS = 60; // in seconds
+			var TIME_TO_SHOW_THINGS = 1170; // in seconds
 			var HIDDEN_CONTENT_ID = 'product';
 			var HIDDEN_CONTENT_ID2 = 'crtt';
 			
-					var EMBED_CODE_ID = 'vidalytics_embed_DWNbJI_FOBVTA2Wl';
+					var EMBED_CODE_ID = 'vidalytics_embed_sw0fTww5lbkf2Gpg';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -1853,7 +1854,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 1170; // in seconds
           var HIDDEN_CONTENT_ID1 = 'product';
 		  	var HIDDEN_CONTENT_ID3 = 'crtt';
 			var EMBED_CODE_ID1 = 'ZJkrW3E6bKRnP1rG';
