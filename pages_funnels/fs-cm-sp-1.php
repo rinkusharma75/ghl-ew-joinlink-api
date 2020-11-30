@@ -45,7 +45,7 @@ first section
 two section
 ************************************/
 .twobrain-section {
-    background: url(/images/scysection_2bg.png) no-repeat center top;
+    background: url(/images/scyhero_bg.png) no-repeat center top;
     background-size: cover;
     position: relative;
     padding: 55px 0px 50px;
