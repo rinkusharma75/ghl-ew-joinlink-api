@@ -79,7 +79,7 @@ two section
     margin-bottom: 50px;
 }
 .my-cart button {
-    background-color: #ff7900;
+    background-color: #e6118ea8;
     border: none;
     color: #fff;
     font-size: 25px;
@@ -440,7 +440,7 @@ span.thatsdd {
 .brounszero {position: absolute;top: 0;left: 30px;}
 
 .brounszero h3 {
-    color: #ff7900;
+    color: #e6118ea8;
     font-size: 34px;
     line-height: 40px;
     text-transform: uppercase;
@@ -588,7 +588,7 @@ egite section
     width: 100%;
 }
 .incridble-heading h2 {
-    color: #ff7900;
+    color: #e6118ea8;
     font-size: 50px;
     line-height: 62px;
     text-align: center;
@@ -1546,7 +1546,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                    
                    <div class="riskyou-boxd clearfix">
                        <div class="risk-img">
-                           <img src="/images/scyrisk_icons.svg">
+                           <img src="/images/cyrisk_icons.svg">
                        </div>
                        <div class="riskyou-head">
                            <h3>There’s simply no risk to you.</h3>
@@ -1790,7 +1790,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
 
 <script type="text/javascript">
-// dynamically change the page title.
+
 jQuery(document).prop('title', 'FITSQUAD ELITE');
 </script>
     <!--Footer-->
