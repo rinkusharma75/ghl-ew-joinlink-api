@@ -487,7 +487,7 @@ span.thatsdd {
 .bonuslife-text {
     margin-bottom: 20px;
 }
-	#crtt{display:none;}
+	
 /***********************************
 seven section
 ************************************/
