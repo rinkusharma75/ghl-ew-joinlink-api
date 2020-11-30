@@ -903,7 +903,10 @@ ul.steplsfs1 li {
 	.vedio-parts{display:block;}
 	.mobo{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
-	
+	.bg-color .container {
+    width: 100% !important;
+    max-width: 100% !important;
+}
 	.mobo{display:block;}
 .vedio-parts{display:none;}
 	
