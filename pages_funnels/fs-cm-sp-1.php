@@ -63,17 +63,12 @@ p#demo div {
 #demo span {
     color: #fff;
 }
-#demo .sp {
-    margin-bottom: 39px;
-    float: left;
-    padding: 0;
-    text-align: center;
-}
+
 #demo {
     text-align: center;
 }
 	#demo {
-    width: 50%;
+   
     float: left;
 }
 #demo .sp{
