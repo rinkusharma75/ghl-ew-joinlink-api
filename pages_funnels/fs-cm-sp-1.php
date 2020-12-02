@@ -64,7 +64,7 @@ first section
 }
 .time-sales h2 {
     color: #ffffff;
-    font-size: 40px;
+    font-size: 30px;
     text-align: center;
     margin-top: 0;
     margin-bottom: 0;
