@@ -121,13 +121,13 @@ first section
 }
 .time-sales h1 {
     color: #000000;
-    font-size: 32px;
+    font-size: 25px;
     text-align: center;
     margin-top: 0px;
 }
 .time-sales h2 {
     color: #ffffff;
-    font-size: 40px;
+    font-size: 25px;
     text-align: center;
     margin-top: 0;
     margin-bottom: 0;
