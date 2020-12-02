@@ -4,7 +4,11 @@ h1, h2, h3, h4, h5, h6, button {
     font-weight: 600;
 }
 
-
+#demo .sp{
+border:unset;
+width:100%;
+margin-bottom:20px;
+}
 #demo {
     margin: 0 auto;
     width: 28%;
@@ -51,7 +55,32 @@ p#demo .min p {
     font-size: 23px;
 	background: #fff;
 }
+p#demo div {
+    float: left;
+    margin-left: 15px;
+}
 
+#demo span {
+    color: #fff;
+}
+#demo .sp {
+    margin-bottom: 39px;
+    float: left;
+    padding: 0;
+    text-align: center;
+}
+#demo {
+    text-align: center;
+}
+	#demo {
+    width: 50%;
+    float: left;
+}
+#demo .sp{
+border:unset;
+width:100%;
+
+}
 	.time-sales {
     width: 50%;
     float: left;
