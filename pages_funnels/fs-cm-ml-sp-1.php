@@ -1018,7 +1018,7 @@ p#demo span {
     color: #fff;
 }
 #demo .sp {
-    margin-bottom: 39px;
+    margin-bottom: 18px;
 
 }
 
