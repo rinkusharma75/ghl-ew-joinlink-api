@@ -995,7 +995,7 @@ ul.steplsfs1 li {
     margin-left: 1px;
 }
 #demo .sp {
-    margin-bottom: 1px;
+   
     margin-top: 13px;
 }
 p#demo span {
@@ -1018,7 +1018,7 @@ p#demo span {
     color: #fff;
 }
 #demo .sp {
-    margin-bottom: 18px;
+    margin-bottom: 0px;
 
 }
 
