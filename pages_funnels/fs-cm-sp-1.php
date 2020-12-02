@@ -9,6 +9,10 @@ border:unset;
 width:100%;
 margin-bottom:20px;
 }
+#demo {
+    margin: 0 auto;
+    width: 28%;
+}
 .hrr {
     border: 4px solid #000;
     border-radius: 100%;
@@ -17,6 +21,7 @@ margin-bottom:20px;
     text-align: center;
     font-size: 23px;
 	padding-top: 16px;
+	background: #fff;
 }
 p#demo .hrr p {
     font-weight: bold;
@@ -38,6 +43,7 @@ p#demo .min p {
     width: 80px;
     text-align: center;
     font-size: 23px;
+	background: #fff;
 }
 .sc {
     border: 4px solid #000;
@@ -47,6 +53,7 @@ p#demo .min p {
     width: 80px;
     text-align: center;
     font-size: 23px;
+	background: #fff;
 }
 p#demo div {
     float: left;
