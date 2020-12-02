@@ -3,6 +3,52 @@ h1, h2, h3, h4, h5, h6, button {
     font-family: 'Montserrat', sans-serif;
     font-weight: 600;
 }
+
+#demo .sp{
+border:unset;
+width:100%;
+margin-bottom:20px;
+}
+.hrr {
+    border: 4px solid #000;
+    border-radius: 100%;
+    height: 80px;
+    width: 80px;
+    text-align: center;
+    font-size: 23px;
+}
+p#demo .hrr p {
+    font-weight: bold;
+    font-size: 26px;
+}
+p#demo .sc p {
+    font-weight: bold;
+    font-size: 26px;
+}
+p#demo .min p {
+    font-weight: bold;
+    font-size: 26px;
+}
+.min {
+    border: 4px solid #000;
+    border-radius: 100%;
+    height: 80px;
+    width: 80px;
+    text-align: center;
+    font-size: 23px;
+}
+.sc {
+    border: 4px solid #000;
+    border-radius: 100%;
+    height: 80px;
+    width: 80px;
+    text-align: center;
+    font-size: 23px;
+}
+p#demo div {
+    float: left;
+    margin-left: 15px;
+}
 p#demo span {
     border: 4px solid #000;
     border-radius: 100%;
@@ -1251,8 +1297,8 @@ var x = setInterval(function() {
   var seconds = Math.floor((distance % (1000 * 60)) / 1000);
     
   // Output the result in an element with id="demo"
-  document.getElementById("demo").innerHTML = "<span class='sp'>Hurry! Offer Ends In </span><br/><br/> <span>" + hours + "h </span><span>"
-  + minutes + "m</span><span> " + seconds + "s</span>";
+  document.getElementById("demo").innerHTML = "<div class='sp'>Offer End In </div><br/><br/> <div class='hrr'><p>" + hours + "h </p></div><div class='min'><p>"
+  + minutes + "m</p></div><div class='sc'><p> " + seconds + "s</p></div>";
     
   // If the count down is over, write some text 
   if (distance < 0) {
