@@ -1291,7 +1291,7 @@ var x = setInterval(function() {
   var seconds = Math.floor((distance % (1000 * 60)) / 1000);
     
   // Output the result in an element with id="demo"
-  document.getElementById("demo").innerHTML = "<div class='sp'>Offer End In </div><br/><br/> <div class="tmr"><div class='hrr'><p>" + hours + "h </p></div><div class='min'><p>"
+  document.getElementById("demo").innerHTML = "<div class='sp'>Offer End In </div><br/><br/> <div class='tmr'><div class='hrr'><p>" + hours + "h </p></div><div class='min'><p>"
   + minutes + "m</p></div><div class='sc'><p> " + seconds + "s</p></div></div>";
     
   // If the count down is over, write some text 
