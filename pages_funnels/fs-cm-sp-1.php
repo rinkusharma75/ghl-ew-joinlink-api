@@ -17,7 +17,7 @@ p#demo span {
     color: #fff;
 }
 #demo .sp {
-    margin-bottom: 26px;
+    margin-bottom: 39px;
     float: left;
     padding: 0;
     text-align: center;
@@ -925,6 +925,37 @@ ul.steplsfs1 li {
 	.vedio-parts{display:block;}
 	.mobo{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+
+
+p#demo span {
+    border: 4px solid #000;
+    border-radius: 100%;
+    padding: 27px 19px 23px 18px;
+    margin-left: 9px;
+    font-size: 25px;
+    font-weight: bold;
+    min-width: 200px;
+    min-width: 202px;
+}
+#demo span {
+    color: #fff;
+}
+#demo .sp {
+    margin-bottom: 39px;
+
+}
+
+	#demo {
+    width: 100%;
+    float: left;
+}
+
+	.time-sales {
+    width: 100%;
+    float: left;
+}
+
+
 	.mobo{display:block;}
 	.my-cart {
    
