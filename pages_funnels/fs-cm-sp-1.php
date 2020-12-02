@@ -49,16 +49,7 @@ p#demo div {
     float: left;
     margin-left: 15px;
 }
-p#demo span {
-    border: 4px solid #000;
-    border-radius: 100%;
-    padding: 10px 10px 10px 10px;
-    margin-left: 9px;
-    font-size: 25px;
-    font-weight: bold;
-    min-width: 200px;
-    min-width: 202px;
-}
+
 #demo span {
     color: #fff;
 }
