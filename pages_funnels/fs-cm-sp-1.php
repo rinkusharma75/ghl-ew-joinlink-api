@@ -67,6 +67,7 @@ p#demo .min p {
 #demo .sp {
     font-size: 22px;
     margin-bottom: 7px;
+	font-family:'Montserrat', sans-serif;
 }
 p#demo div {
     float: left;
