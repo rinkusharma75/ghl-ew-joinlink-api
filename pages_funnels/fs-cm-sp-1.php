@@ -1019,6 +1019,1028 @@ p#demo span {
 }
 
 	.time-sales {
+    
+    float: left;<style>
+h1, h2, h3, h4, h5, h6, button {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+}
+
+
+#demo .sp {
+    margin-top: -9px;
+    color: #000;
+    text-transform: uppercase;
+    
+    margin-left: 1px;
+    font-weight: bold;
+}
+#demo .sp{
+border:unset;
+width:100%;
+margin-bottom:20px;
+}
+#demo {
+    margin: 0 auto;
+    width: 28%;
+}
+.hrr {
+    border: 4px solid #000;
+    border-radius: 100%;
+    height: 80px;
+    width: 80px;
+    text-align: center;
+    font-size: 23px;
+	padding-top: 16px;
+	background: #fff;
+}
+p#demo .hrr p {
+    font-weight: bold;
+    font-size: 26px;
+}
+p#demo .sc p {
+    font-weight: bold;
+    font-size: 26px;
+}
+p#demo .min p {
+    font-weight: bold;
+    font-size: 26px;
+}
+.min {
+    border: 4px solid #000;
+	padding-top: 16px;
+    border-radius: 100%;
+    height: 80px;
+    width: 80px;
+    text-align: center;
+    font-size: 23px;
+	background: #fff;
+}
+.sc {
+    border: 4px solid #000;
+    border-radius: 100%;
+	padding-top: 16px;
+    height: 80px;
+    width: 80px;
+    text-align: center;
+    font-size: 23px;
+	background: #fff;
+}
+#demo .sp {
+    font-size: 22px;
+    margin-bottom: 7px;
+	font-family:'Montserrat', sans-serif !important;
+}
+p#demo div {
+    float: left;
+    margin-left: 15px;
+}
+
+#demo span {
+    color: #fff;
+}
+
+#demo {
+    text-align: center;
+}
+	#demo {
+   
+    float: left;
+}
+#demo .sp{
+border:unset;
+width:100%;
+
+}
+	.time-sales {
+    width: 50%;
+    float: left;
+}
+p{
+    font-family: 'Lato', sans-serif;
+}
+	.container {
+    width: 85% !important;
+    max-width: 85%;
+}
+*{
+    padding: 0px;
+    margin: 0px;
+}
+/***********************************
+first section
+************************************/
+.limited-section {
+    background: linear-gradient(74.29deg, #e6118e 5.84%, #e6118ea8 50.9%, #e6118e 95.96%);
+    padding: 25px 0px;
+}
+.time-sales h1 {
+    color: #000000;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 0px;
+}
+.time-sales h2 {
+    color: #ffffff;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.twobrain-inner {
+    width: 100%;
+}
+.vedio-parts {
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 40px !important;
+}	
+/***********************************
+two section
+************************************/
+.twobrain-section {
+    background: url(/images/cyhero_bg.png) no-repeat center top;
+    background-size: cover;
+    position: relative;
+    padding: 55px 0px 50px;
+    background-repeat: no-repeat;
+}
+.twobrain-heading h3 {
+    color: #000000;
+    font-size: 30px;
+    line-height: 36px;
+    text-align: center;
+    margin: 0;
+}
+.twobrain-heading h2 {
+    color: #e6118e;
+    font-size: 40px;
+    line-height: 46px;
+    font-weight: 800;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+.vedio-parts img {
+    width: 80%;
+}
+.vedio-parts {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.twobrain-heading {
+    margin-bottom: 50px;
+}
+.my-cart button {
+    background-color: rgb(92, 174, 39);
+    border: none;
+    color: #fff;
+    font-size: 25px;
+    padding: 10px 40px;
+    border-radius: 4px;
+}
+.my-cart {
+    text-align: center;
+	width:100%;
+}
+/***********************************
+three section
+************************************/
+.gettingheal-section {
+    background: url(/images/scysection_2bg.png) no-repeat center top;
+    background-size: cover;
+    position: relative;
+    padding: 0px 0px 50px;
+    background-repeat: no-repeat;
+}
+.hard-mosttext p {
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 25px;
+    color: #ffffffeb;
+}
+.hard-mosttext {
+    width: 50%;
+}
+.getting-one h3 {
+    color: #ffffff;
+    font-size: 26px;
+    line-height: 32px;
+    text-transform: uppercase;
+    text-align: left;
+    margin-left: 100px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.getting-two h3 {
+    color: #ffffff;
+    font-size: 26px;
+    line-height: 32px;
+    text-align: left;
+    text-transform: uppercase;
+    margin-left: 230px;
+}
+.getting-three h3 {
+    color: #ffffff;
+    font-size: 26px;
+    line-height: 32px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.gettingheat-inners {position: relative;width: 80%;margin: 0 auto;}
+.getting-one {
+    margin-top: 46px;
+}
+.getting-two {
+    margin-top: 32px;
+}
+.getting-three {
+    margin-top: 30px;
+}
+footer {
+    background-color: #292929;
+    padding: 20px 18px 15px;
+}
+footer {
+    border-top: none;
+    margin: 0;
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+    width: 100%;
+}
+.copyright {
+    width: 100%;
+}
+.copyright {
+    font-size: 92%;
+}
+.terms-list {
+    text-align: center;
+    width: 100%;
+}
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.42);
+}
+/***********************************
+four section
+************************************/
+.truth-section {
+    background: url(/images/cysection3_bg.png) no-repeat center top;
+    background-size: cover;
+    position: relative;
+    padding: 60px 0px 85px;
+    background-repeat: no-repeat;
+}
+.truth-head {
+    margin-bottom: 30px;
+}
+.truth-head h2 {
+    color: #ffffff;
+    font-size: 40px;
+    line-height: 56px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+.truth-head h2 span {
+    font-weight: 700;
+}
+.truth-box {
+    background-color: #e6118ea8;
+    padding: 30px 20px 30px;
+    height: 250px;
+}
+.truth-icons {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.truth-icons img {
+    width: 12%;
+}
+.truth-icons img {
+    z-index: 9999;
+}
+.tructh-text p {
+    color: #fff;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    line-height: 24px;
+}
+span.paymttt {
+    font-weight: 600 !important;
+}
+.what-includes{
+    width: 100%;
+}
+.what-includeshed {
+    width: 100%;
+}
+.brand-boxs img {
+    width: 100%;
+}
+/***********************************
+fiveone section
+************************************/
+.brand-icons {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.fitsquad-banner .col-sm-3 {
+    padding: 0;
+}
+.brand-icons img {
+    width: 30% !important;
+}
+.brand-boxs {
+    position: relative;
+}
+.brand-centerd {
+    position: absolute;
+    top: 85px;
+    left: 0;
+    width: 100%;
+    padding: 0px 30px 0px 20px;
+}
+.brand-head h4 {
+    color: #fff;
+    font-size: 20px;
+    line-height: 30px;
+}
+.brand-head p {
+    color: #fff;
+    font-size: 14px;
+    line-height: 22px;
+}
+.brand-text p {
+    color: #fff;
+    font-size: 14px;
+    line-height: 24px;
+}
+.brand-head {
+    margin-bottom: 20px;
+}
+.what-includes h3 {
+    color: #000000;
+    font-size: 35px;
+    line-height: 45px;
+    text-align: center;
+    margin: 0;
+}
+.what-includeshed h4 {
+    color: #000000;
+    font-size: 25px;
+    line-height: 35px;
+    font-weight: 500;
+    text-align: center;
+    margin: 0;
+}
+.what-includeslines {
+    border-bottom: 3px solid #000;
+    width: 13%;
+    margin: 0 auto;
+    margin-bottom: 10px;
+}
+.what-includeshed {
+    margin-bottom: 45px;
+}
+.included-section {
+    background-color: #fff;
+    padding: 80px 0px 80px;
+}
+/***********************************
+five section
+************************************/
+.rigtnow-section {
+    background: url(/images/scysection5_bg.png) no-repeat center top;
+    background-size: cover;
+    position: relative;
+    padding: 15px 0px 50px;
+    background-repeat: no-repeat;
+}
+.rightnow-head h3 {
+    color: #ffffff;
+    font-size: 36px;
+    line-height: 56px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.yesjust-text h3 {
+    color: #000000;
+    font-size: 36px;
+    line-height: 50px;
+    text-align: center;
+    margin-top: 0px;
+    text-transform: uppercase;
+    margin-bottom: 0px;
+}
+
+.yesjust-text p {
+    font-size: 20px;
+    line-height: 24px;
+    margin-bottom: 35px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.yesjust-text h4 {
+    font-size: 24px;
+    line-height: 24px;
+    margin-bottom: 10px;
+    color: #ffffff;
+    text-align: center;
+    font-weight: 500;
+}
+
+.alsorecive h3 {
+    color: #000000;
+    font-size: 30px;
+    line-height: 40px;
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    font-family: 'Lato', sans-serif;
+}
+
+.alsorecive p {
+    font-size: 20px;
+    line-height: 24px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.yesjust-parts {margin-top: 72px;}
+
+/***********************************
+six section
+************************************/
+.specailbounses-section {
+    background: url(/images/cysection6_bg.png) no-repeat center top;
+    background-size: cover;
+    position: relative;
+    padding: 45px 0px 45px;
+    background-repeat: no-repeat;
+}
+.joinnow-part {
+    text-align: center;
+}
+
+.joinnow-part p {
+    color: #555555;
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 0px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.joinnow-part h3 {
+    color: #000000;
+    font-size: 40px;
+    line-height: 50px;
+    text-align: center;
+    margin-top: 0px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.specil-btm {
+    border-bottom: 3px solid #000;
+    width: 13%;
+    margin: 0 auto;
+}
+span.thatsdd {
+    margin-top: 20px;
+    display: inline-block;
+}
+.bonus-img {
+    position: relative;
+    margin-bottom: 25px;
+}
+.bounes-list ul li:before {
+    content: '';
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    background-image: url(/images/scycheck.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-left: -40px;
+    margin-top: 5px;
+}
+.bounes-list ul {
+    margin-left: 40px;
+}
+.brounszero {position: absolute;top: 0;left: 30px;}
+
+.brounszero h3 {
+    color: #e6118ea8;
+    font-size: 34px;
+    line-height: 40px;
+    text-transform: uppercase;
+    margin-top: 0px;
+}
+
+.bonuslife-text h4 {
+    color: #000000;
+    font-size: 20px;
+    line-height: 26px;
+    text-align: left;
+    margin-top: 0px;
+}
+.bounes-list ul li {
+    color: #000000;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: left;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    font-family: 'Lato', sans-serif;
+    list-style: none;
+}
+.bonusentry2 .bounes-rights {
+    margin-top: 80px;
+}
+.bonustotal-text h4 {
+    color: #000000;
+    font-size: 18px;
+    line-height: 24px;
+    font-family: 'Lato', sans-serif;
+}
+.bonusentry {
+    margin-bottom: 30px;
+}
+.bonuslife-text {
+    margin-bottom: 20px;
+}
+
+/***********************************
+seven section
+************************************/
+.said-inner {
+    position: relative;
+}
+
+.saidcyber-boxed {
+    position: absolute;
+    top: 25px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.saidcyber p {
+    color: #000000;
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 5px;
+}
+
+.saidcyber1 p {
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 28px;
+    font-weight: 600;
+    background-color: #e6118ea8;
+    padding: 5px 0px;
+    border-radius: 5px;
+    margin-bottom: 0;
+}
+
+.saidcyber1 {
+    width: 56%;
+    margin: 0 auto;
+}
+
+.saidcyber2 p {
+    color: #000000;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.saidcyber3 p {
+    color: #000000;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.saidcyber4 h4 {
+    color: #000000;
+    font-size: 22px;
+    line-height: 28px;
+}
+
+.saidcyber2 {
+    margin-bottom: 30px;
+}
+.said-inner img {
+    width: 100%;
+}
+.said_section {
+    background-color: #fff;
+    padding: 60px 0px 60px;
+}
+
+
+
+
+/***********************************
+egite section
+************************************/
+
+.incredible-deal{
+     background: url(/images/scysection8_bg.png) no-repeat center top;
+    background-size: cover;
+    position: relative;
+    padding: 45px 0px 45px;
+    background-repeat: no-repeat;
+}
+.incridble-heading {
+    text-align: center;
+    margin-bottom: 140px;
+}
+.riskyou-boxd {
+    margin-top: 130px;
+}
+.incridble-heading h4 {
+    color: #ffffff;
+    font-size: 26px;
+    line-height: 32px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.riskyou-btmimg img {
+    width: 85px;
+}
+.riskyou-btmimg {
+    position: absolute;
+    bottom: -42px;
+    left: 0;
+    text-align: center;
+    width: 100%;
+}
+.incridble-heading h2 {
+    color: #e6118ea8;
+    font-size: 50px;
+    line-height: 62px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.incridble-heading h3 {
+    color: #ffffff;
+    font-size: 36px;
+    line-height: 32px;
+    font-weight: 500;
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 10px;
+}
+.riskyou-txt {
+    margin-bottom: 30px;
+}
+.furthermor-box {
+    background-color: #fffbf7cf;
+    padding: 40px 50px 20px;
+}
+
+.furtemor-txt p {
+    color: #000000;
+    font-size: 18px;
+    line-height: 25px;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 3px;
+}
+
+.furtemor-txt2 p {
+    color: #000000;
+    font-size: 18px;
+    line-height: 25px;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.furtemor-txt3 p {
+    color: #000000;
+    font-size: 18px;
+    line-height: 25px;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.furtemor-txt4 p {
+    color: #000000;
+    font-size: 18px;
+    line-height: 25px;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.furtemor-txt1 p {
+    color: #e6118ea8;
+    font-size: 24px;
+    line-height: 30px;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+}
+
+.furtemor-heading h4 {
+    color: #e6118ea8;
+    font-size: 26px;
+    line-height: 33px;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.riskyou-head h3 {
+    color: #ffffff;
+    font-size: 36px;
+    line-height: 42px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.riskyou-txt p {
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 28px;
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.risk-img {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.risk-img img {
+    width: 80px;
+}
+.furtemor-img {
+    text-align: center;
+    margin: 20px 0px;
+}
+
+.furtemor-img img {
+    width: 85px;
+}
+
+.furtemor-txt1 {
+    margin-bottom: 25px;
+}
+
+/* ==================================================
+section10 Styling
+================================================== */  
+        
+.panel-group .panel {
+  border-radius: 0;
+  box-shadow: none;
+  border-color: #EEEEEE;
+}
+.add-btns i {
+    color: #fff;
+    font-size: 20px;
+}
+.panel-default > .panel-heading {
+  padding: 0;
+  border-radius: 100px;
+  color: #212121;
+  background-color: #f1f1f1;
+}
+.panel-title {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+}
+.panel-title > a {
+  display: block;
+  padding: 15px;
+  text-decoration: none;
+}
+
+.more-less {
+  float: right;
+  color: #212121;
+}
+
+.panel-default > .panel-heading + .panel-collapse > .panel-body {
+  border-top-color: #EEEEEE;
+}
+.rightnow-inner {
+    width: 100%;
+}
+.specalbouns-inner {
+    width: 100%;
+}
+.frequntly-section {
+    width: 100%;
+}
+.textbg h2 {
+    color: #fff;
+    font-size: 20px;
+    padding-bottom: 0;
+    text-align: center;
+    font-family: 'Montserrat',sans-serif;
+    font-weight: 600;
+    margin: 0px;
+}
+
+.textbg {
+    background-color: #3b86bd;
+    padding: 15px 0px;
+    margin-bottom: 30px;
+}
+.frqualy-head {
+    margin-bottom: 30px;
+    margin-top: 75px;
+}
+.faq-list ul li a {
+    color: #006cb3;
+    font-size: 17px;
+    font-weight: 600;
+    font-family: 'Lato',sans-serif;
+    text-decoration: none;
+}
+div#faq2 {
+    margin-top: 50px;
+}
+div#faq3 {
+    margin-top: 50px;
+}
+div#faq4 {
+    margin-top: 50px;
+}
+.panel-body p {
+    font-family: 'Lato',sans-serif;
+    font-size: 16px;
+    color: #000;
+}
+div#accordion .glyphicon {
+    font-weight: 600 !important;
+    font-family: initial;
+    font-size: 23px;
+}
+div#accordion h4.panel-title {
+    padding-bottom: 0;
+}
+.faq-list ul li {
+    text-decoration: none;
+    list-style: none;
+}
+ .faq-section {
+    width: 75%;
+    margin: 0 auto;
+}       
+div#accordion h4 a {
+    line-height: 20px;
+    color: #000204;
+    font-weight: 600;
+    font-size: 16px;
+    font-family: 'Lato',sans-serif !important;
+    text-decoration: none;
+}
+.faq-list ul {
+    padding-left: 0px;
+}
+
+
+ul.steplsfs1 li {
+    font-size: 16px;
+    line-height: 25px;
+    margin-bottom: 6px;
+}
+.panel-group .panel {
+    border-radius: 0px !important;
+    margin-bottom: 30px !important;
+}  
+ .glyphicon-plus:before {
+    margin-left: 7px;
+} 
+ .glyphicon-minus:before {
+    margin-left: 7px;
+}       
+.frqualy-head h3 {
+    font-size: 35px;
+    color: #e6118ea8;
+    text-align: center;
+    line-height: 45px;
+}
+ .panel-group .panel {
+    border: none;
+}
+.panel-body {
+    border: none !important;
+}        
+.more-less {
+    float: right;
+    color: #ffffff;
+    border-radius: 50px;
+    position: relative;
+    display: inline-block;
+    width: 27px;
+    height: 27px;
+    line-height: 27px;
+    margin-top: -5px;
+    background: #e6118ea8;
+}
+.frquntly-text p {
+    font-size: 18px;
+    text-align: center;
+    color: #000000;
+    line-height: 25px;
+}
+.section10 {
+    padding-top: 70px;
+    padding-bottom: 50px;
+    background-color: #fff;
+}
+.frquntly-text {
+    margin-bottom: 25px;
+}
+.panel-default>.panel-heading button {
+    background: transparent;
+    border: none;
+    width: 100%;
+    text-align: left;
+    padding: 14px 20px;
+}
+	
+	
+	.vedio-parts{display:block;}
+	.mobo{display:none;}
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+
+#demo .hrr {
+    margin-left: 1px;
+}
+#demo .sp {
+    margin-bottom: 1px;
+    margin-top: 13px;
+}
+p#demo span {
+    border: 4px solid #000;
+    border-radius: 100%;
+    padding: 27px 19px 23px 18px;
+    margin-left: 9px;
+    font-size: 20px;
+    font-weight: bold;
+    min-width: 200px;
+    min-width: 202px;
+}
+#demo {
+    margin-bottom: 38px !important;
+}
+#demo .sp {
+    font-size: 20px !important;
+}
+#demo span {
+    color: #fff;
+}
+#demo .sp {
+    margin-bottom: 10px;
+
+}
+
+	#demo {
+    width: 100%;
+    float: left;
+}
+
+	.time-sales {
     width: 100%;
     float: left;
 }
