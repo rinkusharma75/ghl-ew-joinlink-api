@@ -16,6 +16,7 @@ margin-bottom:20px;
     width: 80px;
     text-align: center;
     font-size: 23px;
+	padding-top: 16px;
 }
 p#demo .hrr p {
     font-weight: bold;
@@ -31,6 +32,7 @@ p#demo .min p {
 }
 .min {
     border: 4px solid #000;
+	padding-top: 16px;
     border-radius: 100%;
     height: 80px;
     width: 80px;
@@ -40,6 +42,7 @@ p#demo .min p {
 .sc {
     border: 4px solid #000;
     border-radius: 100%;
+	padding-top: 16px;
     height: 80px;
     width: 80px;
     text-align: center;
