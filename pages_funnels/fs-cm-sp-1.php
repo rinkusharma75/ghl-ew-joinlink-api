@@ -1173,7 +1173,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 
 <script>
 // Set the date we're counting down to
-var countDownDate = new Date("Dec 2, 2020 23:59:25").getTime();
+var countDownDate = new Date("Dec 2, 2020 23:59:25 est").getTime();
 
 // Update the count down every 1 second
 var x = setInterval(function() {
