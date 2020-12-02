@@ -932,10 +932,16 @@ p#demo span {
     border-radius: 100%;
     padding: 27px 19px 23px 18px;
     margin-left: 9px;
-    font-size: 25px;
+    font-size: 20px;
     font-weight: bold;
     min-width: 200px;
     min-width: 202px;
+}
+#demo {
+    margin-bottom: 38px;
+}
+#demo .sp {
+    font-size: 27px !important;
 }
 #demo span {
     color: #fff;
