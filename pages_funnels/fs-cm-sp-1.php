@@ -13,10 +13,18 @@ p#demo span {
     min-width: 200px;
     min-width: 202px;
 }
+	#demo {
+    width: 50%;
+    float: left;
+}
 #demo .sp{
 border:unset;
 width:100%;
 margin-bottom:20px;
+}
+	.time-sales {
+    width: 50%;
+    float: left;
 }
 p{
     font-family: 'Lato', sans-serif;
