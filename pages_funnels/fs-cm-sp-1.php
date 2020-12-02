@@ -4,6 +4,15 @@ h1, h2, h3, h4, h5, h6, button {
     font-weight: 600;
 }
 
+
+#demo .sp {
+    margin-top: -9px;
+    color: #000;
+    text-transform: uppercase;
+    font-size: 22px;
+    margin-left: 1px;
+    font-weight: bold;
+}
 #demo .sp{
 border:unset;
 width:100%;
