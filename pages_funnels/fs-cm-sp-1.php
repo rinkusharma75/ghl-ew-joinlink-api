@@ -1000,7 +1000,7 @@ p#demo span {
     min-width: 202px;
 }
 #demo {
-    margin-bottom: 38px;
+    margin-bottom: 38px !important;
 }
 #demo .sp {
     font-size: 27px !important;
