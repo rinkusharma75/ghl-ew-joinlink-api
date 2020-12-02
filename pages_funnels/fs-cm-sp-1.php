@@ -57,9 +57,7 @@ first section
     margin-top: 0;
     margin-bottom: 0;
 }
-.time-sales {
-    width: 100%;
-}
+
 .twobrain-inner {
     width: 100%;
 }
