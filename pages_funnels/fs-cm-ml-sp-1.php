@@ -1012,7 +1012,7 @@ p#demo span {
     margin-bottom: 18px !important;
 }
 #demo .sp {
-    font-size: 27px !important;
+    font-size: 20px !important;
 }
 #demo span {
     color: #fff;
