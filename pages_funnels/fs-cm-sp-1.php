@@ -6,7 +6,7 @@ h1, h2, h3, h4, h5, h6, button {
 p#demo span {
     border: 4px solid #000;
     border-radius: 100%;
-    padding: 27px 19px 23px 18px;
+    padding: 10px 10px 10px 10px;
     margin-left: 9px;
     font-size: 25px;
     font-weight: bold;
