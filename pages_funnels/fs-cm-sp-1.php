@@ -8,10 +8,13 @@ p#demo span {
     border-radius: 100%;
     padding: 27px 19px 23px 18px;
     margin-left: 9px;
-    font-size: 35px;
+    font-size: 25px;
     font-weight: bold;
     min-width: 200px;
     min-width: 202px;
+}
+#demo span {
+    color: #fff;
 }
 #demo .sp {
     margin-bottom: 26px;
@@ -1211,7 +1214,7 @@ var x = setInterval(function() {
   var seconds = Math.floor((distance % (1000 * 60)) / 1000);
     
   // Output the result in an element with id="demo"
-  document.getElementById("demo").innerHTML = "<span class='sp'>Offer End In </span><br/><br/> <span>" + hours + "h </span><span>"
+  document.getElementById("demo").innerHTML = "<span class='sp'>Hurry! Offer Ends In </span><br/><br/> <span>" + hours + "h </span><span>"
   + minutes + "m</span><span> " + seconds + "s</span>";
     
   // If the count down is over, write some text 
