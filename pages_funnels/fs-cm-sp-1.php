@@ -1176,8 +1176,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
     ?>
 
  
-<p id="demo"></p>
-
 <script>
 // Set the date we're counting down to
 var countDownDate = new Date("Dec 2, 2020 23:59:25 est").getTime();
@@ -1213,6 +1211,7 @@ var x = setInterval(function() {
     <div class="limited-section">
         <div class="container">
             <div class="row">
+		    <p id="demo"></p>
                 <div class="time-sales">
                     <h1>LIMITED TIME SALE - CYBER MONDAY SPECIAL</h1>
                     <h2>Try FITSQUAD ELITE For Just $1 </h2>
