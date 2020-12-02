@@ -3,13 +3,20 @@ h1, h2, h3, h4, h5, h6, button {
     font-family: 'Montserrat', sans-serif;
     font-weight: 600;
 }
-	#demo {
-    background: green;
-    color: #fff;
-    text-align: center;
-    font-size: 38px;
-		margin-bottom:0;
-		padding:10px;
+p#demo span {
+    border: 2px solid #000;
+    border-radius: 100%;
+    padding: 27px 19px 23px 18px;
+    margin-left: 9px;
+    font-size: 35px;
+    font-weight: bold;
+    min-width: 200px;
+    min-width: 202px;
+}
+#demo .sp{
+border:unset;
+width:100%;
+margin-bottom:20px;
 }
 p{
     font-family: 'Lato', sans-serif;
@@ -1191,8 +1198,8 @@ var x = setInterval(function() {
   var seconds = Math.floor((distance % (1000 * 60)) / 1000);
     
   // Output the result in an element with id="demo"
-  document.getElementById("demo").innerHTML = "Offer End In : " + hours + "h "
-  + minutes + "m " + seconds + "s ";
+  document.getElementById("demo").innerHTML = "<span class='sp'>Offer End In </span><br/><br/> <span>" + hours + "h </span><span>"
+  + minutes + "m</span><span> " + seconds + "s</span>";
     
   // If the count down is over, write some text 
   if (distance < 0) {
