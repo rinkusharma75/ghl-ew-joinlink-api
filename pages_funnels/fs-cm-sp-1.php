@@ -58,13 +58,13 @@ first section
 }
 .time-sales h1 {
     color: #000000;
-    font-size: 32px;
+    font-size: 25px;
     text-align: center;
     margin-top: 0px;
 }
 .time-sales h2 {
     color: #ffffff;
-    font-size: 30px;
+    font-size: 25px;
     text-align: center;
     margin-top: 0;
     margin-bottom: 0;
@@ -1266,11 +1266,12 @@ var x = setInterval(function() {
     <div class="limited-section">
         <div class="container">
             <div class="row">
-		    <p id="demo"></p>
+		    
                 <div class="time-sales">
                     <h1>LIMITED TIME SALE - CYBER MONDAY SPECIAL</h1>
                     <h2>Try FITSQUAD ELITE For Just $1 </h2>
                 </div>
+				<p id="demo"></p>
             </div>
         </div>
     </div>
