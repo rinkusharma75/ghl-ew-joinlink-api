@@ -1009,7 +1009,7 @@ p#demo span {
     min-width: 202px;
 }
 #demo {
-    margin-bottom: 38px !important;
+    margin-bottom: 18px !important;
 }
 #demo .sp {
     font-size: 27px !important;
