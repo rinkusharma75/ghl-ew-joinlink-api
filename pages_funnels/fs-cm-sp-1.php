@@ -982,7 +982,13 @@ ul.steplsfs1 li {
 	.mobo{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
 
-
+#demo .hrr {
+    margin-left: 1px;
+}
+#demo .sp {
+    margin-bottom: 1px;
+    margin-top: 13px;
+}
 p#demo span {
     border: 4px solid #000;
     border-radius: 100%;
