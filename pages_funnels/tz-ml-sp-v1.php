@@ -4359,7 +4359,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                              <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -4416,7 +4416,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                         <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                         <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
