@@ -3,94 +3,9 @@ h1, h2, h3, h4, h5, h6, button {
     font-family: 'Montserrat', sans-serif;
     font-weight: 600;
 }
-	
-#demo .sp {
-    margin-top: -9px;
-    color: #000;
-    text-transform: uppercase;
-    
-    margin-left: 1px;
-    font-weight: bold;
-}
-#demo .sp{
-border:unset;
-width:100%;
-margin-bottom:20px;
-}
-#demo {
-    margin: 0 auto;
-    width: 28%;
-}
-.hrr {
-    border: 4px solid #000;
-    border-radius: 100%;
-    height: 80px;
-    width: 80px;
-    text-align: center;
-    font-size: 23px;
-	padding-top: 16px;
-	background: #fff;
-}
-p#demo .hrr p {
-    font-weight: bold;
-    font-size: 26px;
-}
-p#demo .sc p {
-    font-weight: bold;
-    font-size: 26px;
-}
-p#demo .min p {
-    font-weight: bold;
-    font-size: 26px;
-}
-.min {
-    border: 4px solid #000;
-	padding-top: 16px;
-    border-radius: 100%;
-    height: 80px;
-    width: 80px;
-    text-align: center;
-    font-size: 23px;
-	background: #fff;
-}
-.sc {
-    border: 4px solid #000;
-    border-radius: 100%;
-	padding-top: 16px;
-    height: 80px;
-    width: 80px;
-    text-align: center;
-    font-size: 23px;
-	background: #fff;
-}
-#demo .sp {
-    font-size: 22px;
-    margin-bottom: 7px;
-	font-family:'Montserrat', sans-serif !important;
-}
-p#demo div {
-    float: left;
-    margin-left: 15px;
-}
 
-#demo span {
-    color: #fff;
-}
-
-#demo {
-    text-align: center;
-}
-	#demo {
-   
-    float: left;
-}
-#demo .sp{
-border:unset;
-width:100%;
-
-}
 	.time-sales {
-    width: 50%;
+    width: 100%;
     float: left;
 }
 p{
@@ -1378,37 +1293,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
     ?>
 
  
-<script>
-// Set the date we're counting down to
-var countDownDate = new Date("Dec 2, 2020 23:59:25 est").getTime();
 
-// Update the count down every 1 second
-var x = setInterval(function() {
-
-  // Get today's date and time
-  var now = new Date().getTime();
-    
-  // Find the distance between now and the count down date
-  var distance = countDownDate - now;
-    
-  // Time calculations for days, hours, minutes and seconds
-  var days = Math.floor(distance / (1000 * 60 * 60 * 24));
-  var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-  var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-  var seconds = Math.floor((distance % (1000 * 60)) / 1000);
-    
-  // Output the result in an element with id="demo"
-  document.getElementById("demo").innerHTML = "<div class='sp'><p>Hurry! Offer Ends In</p></div><br/><div class='tmr'><div class='hrr'><p>" + hours + "h </p></div><div class='min'><p>"
-  + minutes + "m</p></div><div class='sc'><p> " + seconds + "s</p></div></div>";
-    
-  // If the count down is over, write some text 
-  if (distance < 0) {
-    clearInterval(x);
-    document.getElementById("demo").innerHTML = "EXPIRED";
-  }
-}, 1000);
-</script>
- 
     <div class="limited-section">
         <div class="container">
             <div class="row">
@@ -1417,7 +1302,7 @@ var x = setInterval(function() {
                     <h1>LIMITED TIME SALE - CYBER MONDAY SPECIAL</h1>
                     <h2>Try FITSQUAD ELITE For Just $1 </h2>
                 </div>
-				<p id="demo"></p>
+			
             </div>
         </div>
     </div>
@@ -1463,8 +1348,10 @@ var x = setInterval(function() {
 		    
 				    
 				    </div>
+                       
                         <div class="my-cart" id="crtt">
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
+						<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/sld.png?v=1607006715" class="img-responsive">
+                            <!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button-->
 							
                         </div>
                     </div>
@@ -1649,8 +1536,11 @@ var x = setInterval(function() {
                             <h3>You’ll also receive 2 incredible bonuses.</h3>
                             <p>Both bonuses have been strategically included to help you get even better results and make your<br> whole body transformation process easier than ever.</p>
                         </div>
-                        <div class="my-cart">
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
+                        
+                        <div class="my-cart" id="crtt">
+						<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/sld.png?v=1607006715" class="img-responsive">
+                            <!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button-->
+							
                         </div>
                     </div>
                 </div>
@@ -1827,8 +1717,11 @@ var x = setInterval(function() {
             <div class="row">
                 <div class="frequntly-section">
                    
-                   <div class="my-cart">
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
+                   
+                        <div class="my-cart" id="crtt">
+						<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/sld.png?v=1607006715" class="img-responsive">
+                            <!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button-->
+							
                         </div>
                     <div class="frqualy-head">
                         <h3>Frequently Asked Questions</h3>
