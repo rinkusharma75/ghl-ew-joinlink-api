@@ -487,6 +487,10 @@ span.thatsdd {
     margin-bottom: 20px;
 }
 
+#crtt {
+    width: 257px;
+    margin: 0 auto;
+}
 /***********************************
 seven section
 ************************************/
@@ -1454,9 +1458,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                             <h3>You’ll also receive 2 incredible bonuses.</h3>
                             <p>Both bonuses have been strategically included to help you get even better results and make your<br> whole body transformation process easier than ever.</p>
                         </div>
-                        <div class="my-cart">
+                         <div class="my-cart" id="crtt">
 						<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/sld.png?v=1607006715" class="img-responsive">
                             <!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button-->
+							
                         </div>
                     </div>
                 </div>
@@ -1627,8 +1632,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
             <div class="row">
                 <div class="frequntly-section">
                    
-                   <div class="my-cart">
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
+                    <div class="my-cart" id="crtt">
+						<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/sld.png?v=1607006715" class="img-responsive">
+                            <!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button-->
+							
                         </div>
                     <div class="frqualy-head">
                         <h3>Frequently Asked Questions</h3>
