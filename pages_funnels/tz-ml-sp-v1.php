@@ -2,7 +2,43 @@
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="/css/stylefunnel.css">
 
+<?php
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
 
+
+    $productnames3=array('THYROZINE 3 Bottles ');
+$sku3=array('THYROZINE');
+$price3=array(39.00);
+$qty3=array(3);
+$shipping3=array(0);
+$subscription3=array(0);
+$monthly3=array(117);
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
+
+    $productnames6=array('THYROZINE 6 Bottles');
+$sku6=array('THYROZINE');
+$price6=array(29.00);
+$qty6=array(6);
+$shipping6=array(0);
+$subscription6=array(0);
+$monthly6=array(117);
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
+
+$productnames1=array('THYROZINE 1 Bottles');
+$sku1=array('THYROZINE');
+$price1=array(49);
+$qty1=array(1);
+$shipping1=array(0);
+$subscription1=array(0);
+$monthly1=array(49);
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
+
+
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
 
     <header>
         <div class="container">
@@ -2723,7 +2759,8 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+										<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                       
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -2781,7 +2818,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                   <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -2839,7 +2876,8 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+										<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                       
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -2903,7 +2941,8 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                           
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -2961,7 +3000,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                            <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3018,7 +3057,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                         <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3137,7 +3176,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                         <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3195,7 +3234,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                          <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3253,7 +3292,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                     <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3317,7 +3356,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3375,7 +3414,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3432,7 +3471,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                       <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3526,7 +3565,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                           <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3584,7 +3623,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                       <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3642,7 +3681,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                           <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3706,7 +3745,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                          <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3764,7 +3803,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                  <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -3821,7 +3860,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                         <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -4082,7 +4121,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                            <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -4140,7 +4179,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                      <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -4198,7 +4237,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                     <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -4262,7 +4301,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                          <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
@@ -4377,7 +4416,7 @@
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                         <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/css/carddetals.svg">
