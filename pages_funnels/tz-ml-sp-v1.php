@@ -9,7 +9,7 @@
 
 
     $productnames3=array('THYROZINE 3 Bottles ');
-$sku3=array('THYROZINE');
+$sku3=array('THYROZINE-MALE');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
@@ -18,7 +18,7 @@ $monthly3=array(117);
 $ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
     $productnames6=array('THYROZINE 6 Bottles');
-$sku6=array('THYROZINE');
+$sku6=array('THYROZINE-MALE');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
@@ -27,7 +27,7 @@ $monthly6=array(117);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
 
 $productnames1=array('THYROZINE 1 Bottles');
-$sku1=array('THYROZINE');
+$sku1=array('THYROZINE-MALE');
 $price1=array(49);
 $qty1=array(1);
 $shipping1=array(0);
@@ -4451,5 +4451,3 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
             </div>
         </div>
     </footer>
-
-
