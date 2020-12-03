@@ -3,7 +3,10 @@ h1, h2, h3, h4, h5, h6, button {
     font-family: 'Montserrat', sans-serif;
     font-weight: 600;
 }
-
+#crtt {
+    width: 275px;
+    margin: 0 auto;
+}
 	.time-sales {
     width: 100%;
     float: left;
