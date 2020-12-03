@@ -1268,7 +1268,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 			    
 			    
                         <div class="my-cart" id="crtt">
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
+						<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/sld.png?v=1607006715" class="img-responsive">
+                            <!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button-->
 							
                         </div>
                     </div>
@@ -1454,7 +1455,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
                             <p>Both bonuses have been strategically included to help you get even better results and make your<br> whole body transformation process easier than ever.</p>
                         </div>
                         <div class="my-cart">
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
+						<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/sld.png?v=1607006715" class="img-responsive">
+                            <!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button-->
                         </div>
                     </div>
                 </div>
