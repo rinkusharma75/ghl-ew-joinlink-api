@@ -90,6 +90,9 @@ $data=activeCampaignAdd($_SESSION['contactEmail'], 83, $firstName, $lastName, $p
 	elseif($FunnelId == 569) {
 $data=activeCampaignAdd($_SESSION['contactEmail'], 84, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
         }
+	elseif($FunnelId == 570) {
+$data=activeCampaignAdd($_SESSION['contactEmail'], 87, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
+        }
         else {
             $data=activeCampaignAdd($Email);
         }
