@@ -507,14 +507,15 @@ display:block;
 				
 				<div class="mob">
 
-<div id="vidalytics_embed_C9vsao7GYTILBUxQ" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="Nz1nyR5ZFoxNsg4G" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'vidalytics_embed_C9vsao7GYTILBUxQ', 'https://quick.vidalytics.com/embeds/t4218U2g/C9vsao7GYTILBUxQ/player.settings.json');
+    })(window, document, 'Vidalytics', 'Nz1nyR5ZFoxNsg4G', 'https://quick.vidalytics.com/embeds/t4218U2g/Nz1nyR5ZFoxNsg4G/player.settings.json');
 </script>
+
 
 
 
@@ -601,19 +602,66 @@ display:block;
 				</div>
 			</div>
 		</footer>
-<script>
-  $(document).ready(function(){
 
-setTimeout(function(){
- $('#manframs').addClass('expand');
-  },30000); 
- 
-  setTimeout(function(){
-	  document.getElementById("rght").style.display = "block"; 
-	 }, 30000); 
-});
-  </script>
   
+ <script>
+			var TIME_TO_SHOW_THINGS = 420; // in seconds
+			var HIDDEN_CONTENT_ID = 'rght';
+					var EMBED_CODE_ID = 'vidalytics_embed_dtZlmE95IuRUPddL';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
+
+			function checkVideoTime() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID]) {
+					var player = embeds[EMBED_CODE_ID].player || {};
+					if (player.getCurrentVideoTime) {
+						var currentTime = player.getCurrentVideoTime();
+						if (currentTime >= TIME_TO_SHOW_THINGS) {
+							showHiddenItem();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime, 1000);
+			}
+			checkVideoTime();
+
+			function showHiddenItem() {
+					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+                           $('#manframs').addClass('expand');
+			}
+		</script>
+
+
+ <script>
+			var TIME_TO_SHOW_THINGS1 = 420; // in seconds
+          var HIDDEN_CONTENT_ID1 = 'rght';
+		  	var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
+			var EMBED_CODE_ID1 = 'Nz1nyR5ZFoxNsg4G';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
+
+			function checkVideoTime1() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID1]) {
+					var player1 = embeds[EMBED_CODE_ID1].player || {};
+					if (player1.getCurrentVideoTime) {
+						var currentTime1 = player1.getCurrentVideoTime();
+						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+							showHiddenItem1();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime1, 1000);
+			}
+			checkVideoTime1();
+
+			function showHiddenItem1() {
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+						 $('#manframs').addClass('expand');
+			}
+		</script>
 <?php
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
