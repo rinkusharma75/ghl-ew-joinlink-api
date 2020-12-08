@@ -127,13 +127,13 @@ footer {
     font-weight: 300;
 }
 .specail-time {
-    border: 10px solid #E6118E;
+    border: 10px solid #599039;
     background-color: #fff;
     padding: 0 0 20px 0;
 }
 .specail-off {
     width: 100%;
-    background:#E6118E;
+    background:#599039;
     margin: 0 auto;
     padding: 3px 0px;
 }
@@ -164,7 +164,7 @@ footer {
 
 .my-carts a {
     font-weight: 600;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    background:#599039;
     font-size: 24px;
     text-align: center;
     display: block;
@@ -205,7 +205,7 @@ footer {
 }
 
 .three-get p {
-    color: #E6118E;
+    color: #599039;
     font-size: 32px;
     font-family: 'Oswald', sans-serif;
     font-weight: 500;
@@ -573,7 +573,7 @@ FOR 72% OFF </p>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/547/glucozine-vid-oto2-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/574/glucozine-vid-ml-oto2-v4">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
