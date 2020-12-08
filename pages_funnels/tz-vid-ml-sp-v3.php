@@ -11,7 +11,7 @@
 		font-family: 'Lato', sans-serif;
 	}
 	.price-box {
-		background: linear-gradient(90.64deg, rgba(244, 244, 244, 0.99) 0.3%, rgba(223, 223, 223, 0.82) 53.3%, #E8E8E8 103.09%);
+		background: #f5f5f5;
 		border: 1px solid #E0E0E0;
 		box-sizing: border-box;
 		padding-bottom: 30px;
@@ -29,7 +29,7 @@
 		position: absolute;
 		top: 19%;
 		left: 20%;
-		border: 2px solid #E6118E;
+		border: 2px solid #599039;
 		width: 61%;
 		transform: rotate(-4deg);
 		text-align: center;
@@ -97,7 +97,7 @@
 		font-weight: 600;
 	}
 	.price-each {
-		background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+		background:#599039;
 		padding: 12px 0px;
 	}
 
@@ -117,7 +117,7 @@
 		margin: 0 !important;
 		}
 	.price-cut h3 {
-		color: #E6118E;
+		color: #599039;
 		text-align: center;
 		font-weight: 600;
 		font-size: 24px;
@@ -192,14 +192,14 @@
 		margin-right: 10px;
 	}
 	.bestsller .tb-name {
-		background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+		background:#599039;
 	}
 	.add-btns {
 		text-align: center;
 		margin: 18px 0px 30px;
 	}
 	.money-section {
-	background: linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+	background: #599039;
 	
 	padding: 30px 0px;}
 
@@ -410,7 +410,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/1-Bottle.png">
 									<div class="top-left">
-										<img src="/images/discount-box-1.svg">
+										<img src="/images/discountbx1.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -469,7 +469,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/6-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-2.svg">
+										<img src="/images/discountbx2.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -529,7 +529,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/3-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-3.svg">
+										<img src="/images/discountbx3.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -600,7 +600,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/6-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-2.svg">
+										<img src="/images/discountbx2.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -658,7 +658,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/3-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-3.svg">
+										<img src="/images/discountbx3.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -716,7 +716,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="https://funnels.liferenu.com/images/1-Bottle.png">
 									<div class="top-left">
-										<img src="/images/discount-box-1.svg">
+										<img src="/images/discountbx1.svg">
 									</div>
 								</div>
 								<div class="price-cut">
