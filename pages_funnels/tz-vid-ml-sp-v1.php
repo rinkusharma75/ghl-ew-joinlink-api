@@ -409,7 +409,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/1-Bottle.png">
 									<div class="top-left">
-										<img src="/images/discount-box-1.svg">
+										<img src="/images/discountbx1.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -468,7 +468,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/6-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-2.svg">
+										<img src="/images/discountbx2.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -528,7 +528,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/3-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-3.svg">
+										<img src="/images/discountbx3.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -599,7 +599,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/6-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-2.svg">
+										<img src="/images/discountbx2.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -657,7 +657,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="/images/3-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-3.svg">
+										<img src="/images/discountbx3.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -715,7 +715,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<div class="bottle-img">
 									<img src="https://funnels.liferenu.com/images/1-Bottle.png">
 									<div class="top-left">
-										<img src="/images/discount-box-1.svg">
+										<img src="/images/discountbx1.svg">
 									</div>
 								</div>
 								<div class="price-cut">
