@@ -73,6 +73,18 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 570){
 		$funnelFlow = array('tz-ml-oto1-6b-v1','glucozine-ml-oto2-v1','tz-ml-oc-v1');
 	}
+	if($FunnelId == 571){
+		$funnelFlow = array('tz-vid-ml-oto1-6b-v1','glucozine-vid-ml-oto2-v1','tz-vid-ml-oc-v1');
+	}
+	if($FunnelId == 572){
+		$funnelFlow = array('tz-vid-ml-oto1-6b-v2','glucozine-vid-ml-oto2-v2','tz-vid-ml-oc-v2');
+	}
+	if($FunnelId == 573){
+		$funnelFlow = array('tz-vid-ml-oto1-6b-v3','glucozine-vid-ml-oto2-v3','tz-vid-ml-oc-v3');
+	}
+	if($FunnelId == 574){
+		$funnelFlow = array('tz-vid-ml-oto1-6b-v4','glucozine-vid-ml-oto2-v4','tz-vid-ml-oc-v4');
+	}
 	
 	# End funnel flows
 	########################
