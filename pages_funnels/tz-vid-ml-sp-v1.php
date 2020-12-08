@@ -11,7 +11,7 @@
 		font-family: 'Lato', sans-serif;
 	}
 	.price-box {
-		background: #599039;
+		background: #59903929;
 		border: 1px solid #E0E0E0;
 		box-sizing: border-box;
 		padding-bottom: 30px;
