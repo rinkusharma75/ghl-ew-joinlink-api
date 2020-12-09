@@ -105,6 +105,15 @@ $data=activeCampaignAdd($_SESSION['contactEmail'], 90, $firstName, $lastName, $p
 					   elseif($FunnelId == 574) {
 $data=activeCampaignAdd($_SESSION['contactEmail'], 91, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
         }
+	elseif($FunnelId == 575) {
+$data=activeCampaignAdd($_SESSION['contactEmail'], 92, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
+        }
+					   elseif($FunnelId == 578) {
+$data=activeCampaignAdd($_SESSION['contactEmail'], 93, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
+        }
+					   elseif($FunnelId == 577) {
+$data=activeCampaignAdd($_SESSION['contactEmail'], 94, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity);
+        }
         else {
             $data=activeCampaignAdd($Email);
         }
