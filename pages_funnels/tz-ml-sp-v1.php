@@ -1353,7 +1353,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                         </div>
                     </div>
                     <div class="dwon-arwo clearfix">
-                        <img src="/css/downarrow.svg">
+                        <img src="/css/grdownarrow.svg">
                     </div>
                 </div>
 
@@ -1774,7 +1774,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                         </div>
                     </div>
                     <div class="qustionmark1">
-                        <img src="/css/downarrow.svg">
+                        <img src="/css/grdownarrow.svg">
                     </div>
                 </div>
             </div>
@@ -2448,7 +2448,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                         </div>
                     </div>
                     <div class="dwon-arwo">
-                        <img src="/css/downarrow.svg">
+                        <img src="/css/grdownarrow.svg">
                     </div>
                 </div>
             </div>
