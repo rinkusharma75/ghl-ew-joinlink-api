@@ -661,13 +661,13 @@ FOR 72% OFF </p>
 		</script>
 
 <script>
-  localStorage.removeItem('tzmaleoto1');
+  localStorage.removeItem('tzoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('tzotomaledown' , "73.50" );
+localStorage.setItem('tzotodown' , "73.50" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('tzotomaledown' , "73.50" );
+localStorage.setItem('tzotodown' , "73.50" );
 });
 
   </script>
@@ -833,4 +833,5 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 break;
         }
     }
-</script>
+</script
+>
