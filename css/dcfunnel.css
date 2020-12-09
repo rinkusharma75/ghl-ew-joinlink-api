@@ -40,7 +40,7 @@ li {
     position: absolute;
     top: 19%;
     left: 20%;
-    border: 2px solid #db5999;
+    border: 2px solid #5CAE26;
     width: 61%;
     transform: rotate(-4deg);
     text-align: center;
@@ -114,7 +114,7 @@ li {
 }
 
 .price-each {
-    background: linear-gradient(74.29deg, #D83D89 5.84%, rgba(216, 61, 137, 0.82) 53.81%, rgba(216, 61, 137, 0.85) 95.96%);
+    background: #5CAE26;
     padding: 12px 0px;
 }
 
@@ -131,7 +131,7 @@ li {
 }
 
 .price-cut h3 {
-    color: #DE5C9C;
+    color: #5CAE26;
     text-align: center;
     font-weight: 800;
     font-size: 24px;
@@ -206,7 +206,7 @@ li {
 }
 
 .bestsller .tb-name {
-    background: linear-gradient(74.29deg, #D83D89 5.84%, rgba(216, 61, 137, 0.82) 53.81%, rgba(216, 61, 137, 0.85) 95.96%);
+    background: #5CAE26;
 }
 
 .add-btns {
@@ -3811,7 +3811,7 @@ h6.listper {
 ================================================== */
 .goingsomrting-section {
     background-color: rgba(255, 255, 255, 0.94);
-    border-color: rgb(217 72 133);
+    border-color: #5CAE26;
     border-width: 3px;
     border-style: dashed;
     padding: 12px 10px 35px;
@@ -3844,7 +3844,7 @@ b.perbo {
 .metabolism-starthead h6 {
     text-align: center;
     font-size: 24px;
-    color: #da4c88;
+    color: #5CAE26;
     line-height: 35px;
     text-decoration: underline;
     text-transform: capitalize;
@@ -3901,7 +3901,7 @@ p.butboth {
 
 .backed-section {
     background-color: #f7f7f7;
-    border-color: rgb(217 72 133);
+    border-color: #5CAE26;
     border-width: 2px;
     border-style: dashed;
     padding: 40px 35px 30px;
@@ -4064,7 +4064,7 @@ span.waitindg {
 }
 .american-section h6 {
     font-size: 23px;
-    color: #d94b87;
+    color: #5CAE26;
     line-height: 28px;
     margin-bottom: 25px;
     text-align: center;
@@ -4120,7 +4120,7 @@ b.chnfghj {
   section57 Styling
 ================================================== */
 .lastoffer-section {
-    background: #fbecf3;
+    background: #5CAE2647;
     padding: 30px 0px 70px;
 }
 
