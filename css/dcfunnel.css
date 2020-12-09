@@ -319,7 +319,7 @@ header {
 ================================================== */
 .hero {
     position: relative;
-    background-image: url(/css/lead_bg.svg);
+    background-image: url(/css/grlead_bg.svg);
     background-size: cover;
     padding: 50px 0 50px;
     color: #fff;
@@ -872,7 +872,7 @@ span.love img {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(/css/pinkticks.svg);
+    background-image: url(/css/grpinkticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -1154,7 +1154,7 @@ span.meta-slim {
 ================================================== */
 .hero3 {
     position: relative;
-    background-image: url(/css/dc_bg.svg);
+    background-image: url(/css/grdc_bg.svg);
     background-size: cover;
     padding: 30px 0 15px;
     color: #fff;
@@ -1381,7 +1381,7 @@ span.tsl-leval {
     width: 30px;
     height: 30px;
     position: absolute;
-    background-image: url(/css/questionsicons.svg);
+    background-image: url(/css/grquestionsicons.svg);
     background-size: cover;
     background-position: center;
     margin-left: -45px;
@@ -1558,7 +1558,7 @@ b.ohglnd {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(/css/pluspinks.svg);
+    background-image: url(/css/grpluspinks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -29px;
@@ -1651,7 +1651,7 @@ span.chbg {
     width: 25px;
     height: 25px;
     position: absolute;
-    background-image: url(/css/iconcross.svg);
+    background-image: url(/css/griconcross.svg);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -2282,7 +2282,7 @@ p.pinkbld {
     width: 26px;
     height: 26px;
     position: absolute;
-    background-image: url(/css/pinkticks.svg);
+    background-image: url(/css/grpinkticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -2367,7 +2367,7 @@ p.pinkbld {
     background-size: cover;
     background-position: center;
     margin-left: -36px;
-    background-image: url(/css/pluspinks.svg);
+    background-image: url(/css/grpluspinks.svg);
     margin-top: 5px;
 }
 
@@ -2412,7 +2412,7 @@ p.pinkbld {
     background-size: cover;
     background-position: center;
     margin-left: -36px;
-    background-image: url(/css/pluspinks.svg);
+    background-image: url(/css/grpluspinks.svg);
     margin-top: 5px;
 }
 
@@ -2935,7 +2935,7 @@ p.butfildf {
     background-size: cover;
     background-position: center;
     margin-left: -36px;
-    background-image: url(/css/pluspinks.svg);
+    background-image: url(/css/grpluspinks.svg);
     margin-top: 5px;
 }
 
@@ -3121,7 +3121,7 @@ p.finldid {
     width: 22px;
     height: 22px;
     position: absolute;
-    background-image: url(/css/pinkticks.svg);
+    background-image: url(/css/grpinkticks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -40px;
@@ -3662,7 +3662,7 @@ p.butsbo {
     width: 25px;
     height: 25px;
     position: absolute;
-    background-image: url(/css/iconcross.svg);
+    background-image: url(/css/griconcross.svg);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -3927,7 +3927,7 @@ p.butboth {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(/css/vectors.svg);
+    background-image: url(/css/grvectors.svg);
     background-size: contain;
     background-position: center;
     margin-left: -28px;
@@ -4043,7 +4043,7 @@ span.clickons {
     width: 20px;
     height: 20px;
     position: absolute;
-    background-image: url(/css/pluspinks.svg);
+    background-image: url(/css/grpluspinks.svg);
     background-size: cover;
     background-position: center;
     margin-left: -30px;
