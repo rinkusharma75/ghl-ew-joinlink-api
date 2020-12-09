@@ -1932,7 +1932,7 @@ span.cutd img {
 ================================================== */
 .hero5 {
     position: relative;
-    background-image: url(/css/Dcpink_bg.png);
+    background-image: url(/css/grDcpink_bg.png);
     background-size: cover;
     padding: 25px 0 8px;
     color: #fff;
@@ -5697,4 +5697,3 @@ span.whitebg {
     }
 
 }
-
