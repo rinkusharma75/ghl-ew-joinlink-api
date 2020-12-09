@@ -602,7 +602,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		</footer>
 
 <script>
-    localStorage.removeItem('otodown');
+    localStorage.removeItem('tzotomaledown');
 var x = document.cookie; 
 	 
   var amount = <?php echo $_SESSION['Total'];?>;
@@ -614,7 +614,7 @@ var x = document.cookie;
    //var g = getCookie("my_order_value2"); 
    //var amount = d.substring(4, 7);
 
-  //$('input[name=custom_type]').val(amount1);
+  //$('input[name=custom_type]').val(amount1);`
   console.log(amount);
  //console.log(sto);
 </script>
@@ -626,24 +626,22 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'TZORDERFORM',
- 'firstorder': amount
+ 'event': 'TZORDERFORMMALE',
+ 'malefirstorder': amount
  });  
  </script>
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('tzmaleoto1' , "147.00" );
 });
   </script>
 
 <script>
   $('#button-92757').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('tzmaleoto1' , "147.00" );
 });
   </script>
-
-
 
  <script>
 			var TIME_TO_SHOW_THINGS = 420; // in seconds
