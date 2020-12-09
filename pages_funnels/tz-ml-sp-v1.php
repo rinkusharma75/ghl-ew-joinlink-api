@@ -1720,7 +1720,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                 </div>
 
                 <div class="qustionmark">
-                    <img src="/css/questionmark.svg">
+                    <img src="/css/grquestionmark.svg">
                 </div>
             </div>
         </div>
@@ -2252,7 +2252,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                         </div>
                     </div>
                     <div class="qustionmarks">
-                        <img src="/css/questionmark.svg">
+                        <img src="/css/grquestionmark.svg">
                     </div>
                 </div>
             </div>
