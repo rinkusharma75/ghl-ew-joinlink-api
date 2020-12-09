@@ -662,17 +662,16 @@ FOR 72% OFF </p>
 		</script>
 
 <script>
-  localStorage.removeItem('tzoto1');
+  localStorage.removeItem('tzmaleoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('tzotomaledown' , "73.50" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('tzotomaledown' , "73.50" );
 });
 
   </script>
-  
 <?php
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
