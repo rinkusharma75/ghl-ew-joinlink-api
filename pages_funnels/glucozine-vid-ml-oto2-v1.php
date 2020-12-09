@@ -720,7 +720,7 @@ console.log(getoto1);
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'TZMALEOTO1',
- 'otoprice': getoto1
+ 'maleotoprice': getoto1
  });
   }
   
@@ -731,7 +731,7 @@ console.log(getotodown);
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'TZMALEOTODOWN',
- 'downprice': getotodown
+ 'maledownprice': getotodown
  });  
   }
   </script>
