@@ -603,7 +603,7 @@ display:block;
 		</footer>
 
 <script>
-    localStorage.removeItem('otomaledown');
+    localStorage.removeItem('tzotomaledown');
 var x = document.cookie; 
 	 
   var amount = <?php echo $_SESSION['Total'];?>;
