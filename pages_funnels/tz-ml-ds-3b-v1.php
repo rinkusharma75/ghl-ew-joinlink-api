@@ -4,7 +4,7 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'THYROZINE-DS';
+$Sku = 'THYROZINE';
 $ProdName = 'THYROZINE 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
@@ -573,7 +573,7 @@ FOR 72% OFF </p>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/571/glucozine-vid-ml-oto2-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/570/glucozine-ml-oto2-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
