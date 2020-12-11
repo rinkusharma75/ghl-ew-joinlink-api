@@ -45,7 +45,7 @@ section2 Styling
 ================================================== */ 
 .exposedbgs {
     position: relative;
-    background-image: url(images/lead-2-bg.png);
+    background-image: url(/images/lead-2-bg.png);
     background-size: cover;
     padding: 56px 0 35px;
     color: #fff;
@@ -57,7 +57,7 @@ section2 Styling
     margin-top: 20px;
 }
 .optimaizationd-left {
-	background-image: url(images/How-Much-Water-Should-You-Drink-Per-Day_-1.png);
+	background-image: url(/images/How-Much-Water-Should-You-Drink-Per-Day_-1.png);
     background-size: cover;
     padding: 100px 20px 0px;
 }
