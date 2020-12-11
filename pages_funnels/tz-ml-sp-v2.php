@@ -39,7 +39,126 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v2';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
+<style>
+/* ==================================================
+section2 Styling
+================================================== */ 
+.exposedbgs {
+    position: relative;
+    background-image: url(image/lead-2-bg.png);
+    background-size: cover;
+    padding: 56px 0 35px;
+    color: #fff;
+    width: 100%;
+    background-repeat: no-repeat;
+}       
+.optimaizationd-left img {
+    width: 85%;
+    margin-top: 20px;
+}
+.optimaizationd-left {
+	background-image: url(image/How-Much-Water-Should-You-Drink-Per-Day_-1.png);
+    background-size: cover;
+    padding: 100px 20px 0px;
+}
+.energy-list ul li h3 {
+    font-size: 36px;
+    color: #000000;
+    line-height: 40px;
+}
 
+.energy-list ul li p {
+    font-size: 17px;
+    color: #000000;
+    line-height: 23px;
+}
+
+.optim-head h3 {
+    font-size: 40px;
+    color: #000000;
+    line-height: 50px;
+    text-align: center;
+}
+
+.gibing-head h2 {
+    font-size: 55px;
+    color: #000000;
+    line-height: 60px;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.optimization-text p {
+    font-size: 20px;
+    color: #000000;
+    line-height: 30px;
+    text-align: center;
+}
+.dsply2 .write-review-btn-hidden {
+    color: #fff !important;
+}
+.dsply2 {
+    color: #fff !important;
+    margin-top: 10px;
+}
+.box-over {
+    background: #5cae278c;
+    padding: 30px 40px;
+    display: inline-block;
+    margin: 60px 0 0;
+}
+.eg2 h4 {
+    color: #000;
+    font-size: 18px;
+    line-height: 22px;
+    text-transform: uppercase;
+}
+.box-over button {
+    border: none;
+    clear: both;
+    float: left;
+    margin-top: 15px;
+    background: #fff;
+    color: #5cae27;
+    font-weight: bold;
+    padding: 5px 25px;
+    border-radius: 5px;
+}
+.box-over h3 {
+    font-size: 18px;
+    font-weight: 100;
+    line-height: 25px;
+}
+.optimaizationd-right h3 {
+    color: #000;
+    font-size: 28px;
+	line-height: 40px;
+}
+.optimaizationd-right h3 span {
+    background: #5cae27;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 3px;
+    padding: 0 8px 3px;
+}
+.energy-list ul {
+    padding-left: 0;
+}
+.energy-list ul li {
+    list-style: none;
+	margin-top: 25px;
+}
+.energy-list ul li {
+    list-style: none;
+    margin-top: 25px;
+}
+
+
+</style>
+   
+   
+   
     <header>
         <div class="container">
             <div class="row">
@@ -60,65 +179,58 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v2';
 
     <!-- Hero -->
 
-    <section class="hero">
+    <div class="section2 exposedbgs">
         <div class="container">
             <div class="row">
-             
-                <div class="puttingsection clearfix">
-                    <div class="col-sm-3">
-                        <div class="amanda-left">
-                            <img src="/css/Obese_male_tired.png">
+                <div class="optimaizationd-section">                   
+
+                    <div class="optimtion-inner clearfix">
+                        <div class="col-sm-5">
+                            <div class="optimaizationd-left">
+								<div class="box-over">
+									<h3>Over time, high concentrations of these chemicals build up in our systems and can lead to a wide variety of problems including things like</h3>
+									<button>Weight gain</button>
+									<button>Mood swings</button>
+									<button>Joint aches and pains</button>
+									<button>And trouble sleeping</button>
+								</div>
+                            </div>
                         </div>
-                    </div>
-                    <div class="col-sm-9">
-                        <div class="amanda-right">
-                           <div class="puttinglite">
-                        <div class="mikestart">
-                            <h1>When Mike started putting on a little weight…</h1>
-                            <h2>he wasn’t surprised.</h2>
-                        </div>
-                    </div>
-                            <div class="putting-text">
-                                <div class="tsl-text">
-                                    <p>After all, he was in his 40’s and he just figured that’s what happens…</p>
-
-                                    <p>He thought maybe he just had to work out a little harder, get a little more strict on his diet…</p>
-
-                                    <p>And that’s exactly what he did. But it didn’t work… You see, within a few months Mike packed on 27 pounds… And nothing he did seemed to matter. </p>
-
-
-                                    <p>Sure, he thought he might see a little weight gain… 5, 10 maybe 12 pounds… You know...just a little until he was able to dial things in.</p>
-                                </div>
-                                <div class="butproud">
-                                    <h4>But 27 pounds in 6 months?</h4>
-                                </div>
-                                <div class="tsl-text">
-                                    <p>That was way too much. And when Mike went to his doctor…</p>
-
-                                    <p>His testosterone was fine...it wasn’t low t that was causing HIS problems.</p>
-
-                                    <p>You see, what millions of guys all across the country including Mike don’t know… Is that their body is constantly under attack.</p>
-
+                        <div class="col-sm-7">
+                            <div class="optimaizationd-right">
+								<h3>Let’s face it, we’re exposed to an alarming amount of <span>toxins on a daily basis.</span></h3>
+                                <div class="energy-list">
+                                    <ul>
+                                        <li class="eg1">
+                                            <p>From the air we breathe to the water we drink... </p>
+                                        </li>
+                                        <li class="eg1">                                          
+                                            <p>Our bodies are constantly absorbing an outrageous amount of chemicals.</p>
+                                        </li>
+                                        <li class="eg1">                                           
+                                            <p>And while many of us try to live as pure a life as possible, sneaky sources of dangerous metals, toxins and chemicals are everywhere…</p>
+                                        </li>
+										<li class="eg1">
+                                            <p>They do this by disrupting our hormones as well as the glands that produce them. And while every gland is at risk from these toxins.</p>
+                                        </li>
+										<li class="eg1">
+                                            <p>Your thyroid gland and your thyroid hormones are probably MOST affected. </p>
+                                        </li>
+										<li class="eg1">
+                                            <p>Try as you may, there’s just no getting around the obscene amounts of toxins your thyroid gland is exposed to daily. And to make matters worse.</p>
+                                        </li>
+										<li class="eg2">                                          
+                                            <h4>These chemicals can be found in many items inside our own homes…</h4>
+                                        </li>
+                                    </ul>
                                 </div>
                             </div>
-                            <div class="metahorms">
-                    <div class="metahor-text">
-                        <p>Right now, inside your home there are toxic chemicals working to destroy your metabolis.</p>
-
-                    </div>
-                    <div class="disruptin">
-                        <h4>And they do it by disrupting your thyroid hormones.</h4>
-                    </div>
-                </div>
                         </div>
                     </div>
                 </div>
-
-                
             </div>
         </div>
-
-    </section>
+    </div>
     <!-- /Hero -->
 
 
