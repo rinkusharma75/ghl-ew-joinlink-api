@@ -39,7 +39,54 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v3';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
-
+    
+<style>
+/* ==================================================
+section1 Styling
+================================================== */ 
+.cringebg {
+    position: relative;
+    background-image: url(/images/lead3bg.png);
+    background-size: cover;
+    padding: 56px 0 35px;
+    color: #fff;
+    width: 100%;
+    background-repeat: no-repeat;
+	background-position: center;
+}
+.just-think h3 {
+    color: #000;
+    font-size: 30px;
+    font-weight: bold;
+}
+.just-think {
+    width: 100%;
+    display: inline-block;
+}
+.just-think button {
+    border: none;
+    margin-top: 15px;
+    background: #5cae27;
+    color: #fff;
+    padding: 10px 8px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.just-think img {
+    margin: 25px 0;
+	max-width: 100%;
+}
+.just-think p {
+    color: #000;
+    font-size: 18px;
+    width: 80%;
+    padding-top: 10px;
+    padding-right: 1%;
+    line-height: 25px;
+}  
+</style>
+   
+   
     <header>
         <div class="container">
             <div class="row">
@@ -60,65 +107,27 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v3';
 
     <!-- Hero -->
 
-    <section class="hero">
+    <div class="section1 cringebg">
         <div class="container">
             <div class="row">
-             
-                <div class="puttingsection clearfix">
-                    <div class="col-sm-3">
-                        <div class="amanda-left">
-                            <img src="/css/Obese_male_tired.png">
-                        </div>
-                    </div>
-                    <div class="col-sm-9">
-                        <div class="amanda-right">
-                           <div class="puttinglite">
-                        <div class="mikestart">
-                            <h1>When Mike started putting on a little weight…</h1>
-                            <h2>he wasn’t surprised.</h2>
-                        </div>
-                    </div>
-                            <div class="putting-text">
-                                <div class="tsl-text">
-                                    <p>After all, he was in his 40’s and he just figured that’s what happens…</p>
-
-                                    <p>He thought maybe he just had to work out a little harder, get a little more strict on his diet…</p>
-
-                                    <p>And that’s exactly what he did. But it didn’t work… You see, within a few months Mike packed on 27 pounds… And nothing he did seemed to matter. </p>
-
-
-                                    <p>Sure, he thought he might see a little weight gain… 5, 10 maybe 12 pounds… You know...just a little until he was able to dial things in.</p>
-                                </div>
-                                <div class="butproud">
-                                    <h4>But 27 pounds in 6 months?</h4>
-                                </div>
-                                <div class="tsl-text">
-                                    <p>That was way too much. And when Mike went to his doctor…</p>
-
-                                    <p>His testosterone was fine...it wasn’t low t that was causing HIS problems.</p>
-
-                                    <p>You see, what millions of guys all across the country including Mike don’t know… Is that their body is constantly under attack.</p>
-
-                                </div>
-                            </div>
-                            <div class="metahorms">
-                    <div class="metahor-text">
-                        <p>Right now, inside your home there are toxic chemicals working to destroy your metabolis.</p>
-
-                    </div>
-                    <div class="disruptin">
-                        <h4>And they do it by disrupting your thyroid hormones.</h4>
+                <div class="col-sm-12">                   
+					<div class="just-think">
+						<h3>Just thinking about it makes me cringe.</h3>
+						<p>Back when I was just a kid, the walls and windowsills were covered in lead paint. Cars ran on lead based gasoline... The ceiling tiles were lined with asbestos. The lawns were drenched in pesticides and weed killers…</p>
+						<p>And in many places, it was perfectly acceptable to smoke. </p>
+						<img src="/images/image.png">
+						<p>Nowadays we wouldn’t think of exposing ourselves to toxins like these...</p>
+						<p>Yet everyday...we do.<br/>
+							In fact, we’re all exposed to hundreds of toxins each and every day. Toxins that damage our health, destroy our immune systems… Disrupt our hormones and destroy our metabolisms.
+						</p>
+						<p>And there’s one gland in the body that seems to be more affected than others.</p>
+						
+						<button>I’m talking about your thyroid gland.</button>
                     </div>
                 </div>
-                        </div>
-                    </div>
-                </div>
-
-                
             </div>
         </div>
-
-    </section>
+    </div>
     <!-- /Hero -->
 
 
