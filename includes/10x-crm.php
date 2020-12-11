@@ -776,7 +776,7 @@ function maropostAddRemoveTag($Email, $Tag, $Type='add'){
 ###	  ACTIVE CAMPAIGN   ###
 ###########################
 
-function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $phone="", $billingZip="", $billingAddress1="", $billingCountry="", $billingState="", $billingCity="") {
+function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $phone="", $billingZip="", $billingAddress1="", $billingCountry="", $billingState="", $billingCity="", $billingOrderid="", $billingOrderdate="", $billingCurrencyiso="", $billingExtsku="" ) {
     //Endpoint url
     $url = ACTIVECAMPAIGNURL . '/admin/api.php';
     //Data being sent
@@ -822,6 +822,18 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
     }
     if($billingCity != '') {
         $fields['field[%CITY%,0]'] = $billingCity;
+    }
+	 if($billingOrderid != '') {
+        $fields['field[%order_id%,0]'] = $billingOrderid;
+    }
+	 if($billingOrderdate != '') {
+        $fields['field[%order_date%,0]'] = $billingOrderdate;
+    }
+	 if($billingCurrencyiso != '') {
+        $fields['field[%currency_iso%,0]'] = $billingCurrencyiso;
+    }
+	if($billingExtsku != '') {
+        $fields['field[%external_sku%,0]'] = $billingExtsku;
     }
 
     return sendCurl($url, $fields);
