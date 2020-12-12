@@ -4,6 +4,7 @@ echo "hello";
  echo $OrderId = $_SESSION['OrderId'];
        echo   $response = orderGet($OrderId, $_SESSION['ContactId']);
          echo $response = json_decode($response, true);
+print_r($response);
         echo  $Email = $response['Order'][$OrderId]['Email'];
        echo   $_SESSION['contactEmail'] = $Email;
 ?>
