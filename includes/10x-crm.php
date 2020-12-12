@@ -827,13 +827,13 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
         $fields['field[%ORDER%,0]'] = $billingOrderid;
     }
 	 if($billingOrderdate != '') {
-        $fields['field[%ORDER_DATE%,0]'] = $billingOrderdate;
+        $fields['field[%ORDERDATE%,0]'] = $billingOrderdate;
     }
 	 if($billingCurrencyiso != '') {
         $fields['field[%CURRENCY_ISO%,0]'] = $billingCurrencyiso;
     }
 	if($billingExtsku != '') {
-        $fields['field[%EXTERNAL_SKU%,0]'] = $billingExtsku;
+        $fields['field[%ORDERSKU%,0]'] = $billingExtsku;
     }
 
     return sendCurl($url, $fields);
