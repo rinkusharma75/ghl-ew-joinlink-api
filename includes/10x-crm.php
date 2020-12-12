@@ -824,16 +824,16 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
         $fields['field[%CITY%,0]'] = $billingCity;
     }
 	 if($billingOrderid != '') {
-        $fields['field[%order_id%,0]'] = $billingOrderid;
+        $fields['field[%ORDER_ID%,0]'] = $billingOrderid;
     }
 	 if($billingOrderdate != '') {
-        $fields['field[%order_date%,0]'] = $billingOrderdate;
+        $fields['field[%ORDER_DATE%,0]'] = $billingOrderdate;
     }
 	 if($billingCurrencyiso != '') {
-        $fields['field[%currency_iso%,0]'] = $billingCurrencyiso;
+        $fields['field[%CURRENCY_ISO%,0]'] = $billingCurrencyiso;
     }
 	if($billingExtsku != '') {
-        $fields['field[%external_sku%,0]'] = $billingExtsku;
+        $fields['field[%EXTERNAL_SKU%,0]'] = $billingExtsku;
     }
 
     return sendCurl($url, $fields);
