@@ -39,7 +39,44 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v4';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
+<style>       
+/* ==================================================
+section1 Styling
+================================================== */ 
+.dcversion {
+    position: relative;
+    background-image: url(/images/lead_bg.png);
+    background-size: cover;
+    padding: 56px 0 35px;
+    color: #fff;
+    width: 100%;
+    background-repeat: no-repeat;
+	background-position: center;
+}
+.dcversionfirstpart {
+    background-color: #5cae26;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
 
+.dcversionfirstpart h3 {
+    color: #fff;
+    font-size: 30px;
+    line-height: 38px;
+    font-weight: 500 !important;
+    margin: 0;
+}
+.dcversion-img {
+    position: absolute;
+    top: -110px;
+}
+.dcversion-txt p {
+    color: #000;
+    font-size: 18px;
+    line-height: 27px;
+    margin-bottom: 20px;
+}
+</style>
     <header>
         <div class="container">
             <div class="row">
@@ -59,66 +96,36 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v4';
     </header>
 
     <!-- Hero -->
-
-    <section class="hero">
+   <div class="dcversionfirstpart">
         <div class="container">
             <div class="row">
-             
-                <div class="puttingsection clearfix">
-                    <div class="col-sm-3">
-                        <div class="amanda-left">
-                            <img src="/css/Obese_male_tired.png">
-                        </div>
-                    </div>
-                    <div class="col-sm-9">
-                        <div class="amanda-right">
-                           <div class="puttinglite">
-                        <div class="mikestart">
-                            <h1>When Mike started putting on a little weight…</h1>
-                            <h2>he wasn’t surprised.</h2>
-                        </div>
-                    </div>
-                            <div class="putting-text">
-                                <div class="tsl-text">
-                                    <p>After all, he was in his 40’s and he just figured that’s what happens…</p>
-
-                                    <p>He thought maybe he just had to work out a little harder, get a little more strict on his diet…</p>
-
-                                    <p>And that’s exactly what he did. But it didn’t work… You see, within a few months Mike packed on 27 pounds… And nothing he did seemed to matter. </p>
-
-
-                                    <p>Sure, he thought he might see a little weight gain… 5, 10 maybe 12 pounds… You know...just a little until he was able to dial things in.</p>
-                                </div>
-                                <div class="butproud">
-                                    <h4>But 27 pounds in 6 months?</h4>
-                                </div>
-                                <div class="tsl-text">
-                                    <p>That was way too much. And when Mike went to his doctor…</p>
-
-                                    <p>His testosterone was fine...it wasn’t low t that was causing HIS problems.</p>
-
-                                    <p>You see, what millions of guys all across the country including Mike don’t know… Is that their body is constantly under attack.</p>
-
-                                </div>
-                            </div>
-                            <div class="metahorms">
-                    <div class="metahor-text">
-                        <p>Right now, inside your home there are toxic chemicals working to destroy your metabolis.</p>
-
-                    </div>
-                    <div class="disruptin">
-                        <h4>And they do it by disrupting your thyroid hormones.</h4>
+              <div class="countless">
+                  <h3>Did you know that through the course of a single day, your hands,<br> mouth, and body come in contact with countless pieces of paper,<br> plastic, fabric, and furniture?</h3>
+              </div>
+            </div>
+       </div>
+    </div>
+    <div class="section1 dcversion">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-7">                   
+					<div class="dcversion-txt">
+				      <p>You probably never gave it much thought. And you probably don't think about the chemicals in these substances… Or consider that they have a drug-like effect on health.</p>
+				      <p>But many do. </p>
+				      <p>They can make metabolisms slow down, zap your body of energy, accelerate the aging process, and mess with your mind.</p>
+				      <p>They’re called "endocrine disruptors," and they're around us all the time. These chemicals change how our bodies work by shifting the way hormones operate…</p>
+				      <p>And of all the hormones in your body, thyroid hormones are probably MOST affected.</p>
+				      <p><b>So let me ask you…</b></p>
                     </div>
                 </div>
-                        </div>
+                <div class="col-sm-5">
+                    <div class="dcversion-img">
+                        <img src="/images/image_lead4.png">
                     </div>
                 </div>
-
-                
             </div>
         </div>
-
-    </section>
+    </div>
     <!-- /Hero -->
 
 
