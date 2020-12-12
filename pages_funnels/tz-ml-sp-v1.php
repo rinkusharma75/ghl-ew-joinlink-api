@@ -2794,7 +2794,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -2852,7 +2852,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -2917,7 +2917,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -2976,7 +2976,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3210,7 +3210,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3268,7 +3268,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3332,7 +3332,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3390,7 +3390,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3599,7 +3599,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3657,7 +3657,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3721,7 +3721,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3779,7 +3779,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -4155,7 +4155,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -4213,7 +4213,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -4277,7 +4277,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -4335,7 +4335,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
