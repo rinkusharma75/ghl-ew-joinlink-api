@@ -2801,7 +2801,7 @@ section1 Styling
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -2859,7 +2859,7 @@ section1 Styling
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -2924,7 +2924,7 @@ section1 Styling
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -2983,7 +2983,7 @@ section1 Styling
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3217,7 +3217,7 @@ section1 Styling
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3275,7 +3275,7 @@ section1 Styling
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3339,7 +3339,7 @@ section1 Styling
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3397,7 +3397,7 @@ section1 Styling
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3606,7 +3606,7 @@ section1 Styling
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3664,7 +3664,7 @@ section1 Styling
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3728,7 +3728,7 @@ section1 Styling
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -3786,7 +3786,7 @@ section1 Styling
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -4162,7 +4162,7 @@ section1 Styling
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -4220,7 +4220,7 @@ section1 Styling
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -4284,7 +4284,7 @@ section1 Styling
                                             <h3>Sale Price:$179.94</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$29.99 PER BOTTLE</h3>
+                                            <h3>$29.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
@@ -4342,7 +4342,7 @@ section1 Styling
                                             <h3>Sale Price:$119.97</h3>
                                         </div>
                                         <div class="price-each">
-                                            <h3>$39.99 PER BOTTLE</h3>
+                                            <h3>$39.00 PER BOTTLE</h3>
                                         </div>
 
                                         <div class="free-shop clearfix">
