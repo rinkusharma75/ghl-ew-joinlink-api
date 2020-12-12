@@ -2798,7 +2798,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.00 PER BOTTLE</h3>
@@ -2856,7 +2856,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$39.00 PER BOTTLE</h3>
@@ -2921,7 +2921,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.00 PER BOTTLE</h3>
@@ -2980,7 +2980,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$39.00 PER BOTTLE</h3>
@@ -3214,7 +3214,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.00 PER BOTTLE</h3>
@@ -3272,7 +3272,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$39.00 PER BOTTLE</h3>
@@ -3336,7 +3336,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.00 PER BOTTLE</h3>
@@ -3394,7 +3394,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$39.00 PER BOTTLE</h3>
@@ -3603,7 +3603,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.00 PER BOTTLE</h3>
@@ -3661,7 +3661,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$39.00 PER BOTTLE</h3>
@@ -3725,7 +3725,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.00 PER BOTTLE</h3>
@@ -3783,7 +3783,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$39.00 PER BOTTLE</h3>
@@ -4159,7 +4159,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.00 PER BOTTLE</h3>
@@ -4217,7 +4217,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$39.00 PER BOTTLE</h3>
@@ -4281,7 +4281,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$534</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$179.94</h3>
+                                            <h3>Sale Price:$174.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$29.00 PER BOTTLE</h3>
@@ -4339,7 +4339,7 @@ section1 Styling
                                         <div class="price-cut">
                                             <h4>Regular Price:$267</h4>
                                             <div class="cut-line"></div>
-                                            <h3>Sale Price:$119.97</h3>
+                                            <h3>Sale Price:$117.00</h3>
                                         </div>
                                         <div class="price-each">
                                             <h3>$39.00 PER BOTTLE</h3>
