@@ -1,6 +1,11 @@
 <?php
 print_r($_SESSION);
 echo "hello";
+ echo $OrderId = $_SESSION['OrderId'];
+       echo   $response = orderGet($OrderId, $_SESSION['ContactId']);
+         echo $response = json_decode($response, true);
+        echo  $Email = $response['Order'][$OrderId]['Email'];
+       echo   $_SESSION['contactEmail'] = $Email;
 ?>
 <?php
 /*Clear Cart*/
