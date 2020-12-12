@@ -824,7 +824,7 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
         $fields['field[%CITY%,0]'] = $billingCity;
     }
 	 if($billingOrderid != '') {
-        $fields['field[%ORDER_ID%,0]'] = $billingOrderid;
+        $fields['field[%ORDER%,0]'] = $billingOrderid;
     }
 	 if($billingOrderdate != '') {
         $fields['field[%ORDER_DATE%,0]'] = $billingOrderdate;
