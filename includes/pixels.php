@@ -28,7 +28,7 @@
         $billingCountry = $response['value']['BillingCountry'];
         $billingState = $response['value']['BillingState'];
         $billingCity = $response['value']['BillingCity'];
-		$billingOrderid = $response['value']['OrderId'];
+		$billingOrderid = $_SESSION['OrderId'];
 
         if($FunnelId == 547) {
             $data=activeCampaignAdd($_SESSION['contactEmail'], 50, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
