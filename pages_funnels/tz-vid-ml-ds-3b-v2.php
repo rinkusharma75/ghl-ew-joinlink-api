@@ -4,7 +4,7 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'THYROZINE-DS';
+$Sku = 'THYROZINE';
 $ProdName = 'THYROZINE 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
@@ -603,7 +603,7 @@ FOR 72% OFF </p>
 			</div>
 		</footer>
  <script>
-			var TIME_TO_SHOW_THINGS = 189; // in seconds
+			var TIME_TO_SHOW_THINGS = 60; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
 					var EMBED_CODE_ID = 'vidalytics_embed_S6uF_kq4j2Ap2E0j';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -632,7 +632,7 @@ FOR 72% OFF </p>
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 189; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
