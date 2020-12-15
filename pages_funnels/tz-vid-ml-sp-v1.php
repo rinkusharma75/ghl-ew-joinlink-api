@@ -313,7 +313,18 @@
 
 
 	</style>
+<?php
+  if(isset($_GET['email']))
+{
+	  ?>
+<script>
+	fbq('track', 'Lead');
+</script>
 
+<?php
+    
+}
+?>
 	<?php
 	/*Clear Cart*/
 	unset($_SESSION['cart']);
