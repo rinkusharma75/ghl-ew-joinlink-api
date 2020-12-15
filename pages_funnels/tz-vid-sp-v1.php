@@ -320,7 +320,7 @@
 	  ?>
 
 <script>
-	setTimeout(myURL, 2000);
+	setTimeout(myURL, 5000);
          function myURL(){
              
   !function(f,b,e,v,n,t,s)
