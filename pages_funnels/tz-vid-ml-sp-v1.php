@@ -331,7 +331,7 @@
 </script>
 <noscript>
   <img height="1" width="1" style="display:none" 
-       src="https://www.facebook.com/tr?id=2324688397760159&ev=InitiateCheckout&noscript=1"/>
+       src="https://www.facebook.com/tr?id=2324688397760159&ev=Lead&noscript=1"/>
 </noscript>
 
 <?php
