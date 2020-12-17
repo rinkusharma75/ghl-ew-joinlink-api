@@ -1219,7 +1219,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="/images/1-Bottle.png">
+                                        <img src="https://funnels.liferenu.com/images/1-Bottle.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
                                         </div>
