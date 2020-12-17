@@ -1314,8 +1314,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32649775841326&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
-										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                      										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
                                         <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
@@ -1403,7 +1402,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/6-Bottles.png?v=1600076895">
+                                        <img src="/images/6-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/discount-box-2.svg?v=1600077055">
                                         </div>
@@ -1462,7 +1461,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3-Bottles.png?v=1600076895">
+                                        <img src="/images/3-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/discount-box-3.svg?v=1600077058">
                                         </div>
@@ -1521,7 +1520,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1-Bottle_9ac270f2-8284-4d44-845b-1f5769af5f38.png?v=1600076893">
+                                        <img src="/images/1-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/discount-box-1.svg?v=1600077057">
                                         </div>
@@ -1777,7 +1776,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
+                                        <img src="/images/1-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
                                         </div>
@@ -1836,7 +1835,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/6_bottles_6c1163fc-5eef-4c1e-8bcd-f31e5eaf189e.png?v=1607087861">
+                                        <img src="/images/6-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
                                         </div>
@@ -1894,7 +1893,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_bottles_ce5aaa9d-a9d8-459a-8415-fc8fb348223c.png?v=1607088078">
+                                        <img src="/images/3-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-2.svg?v=1606988442">
                                         </div>
@@ -1959,7 +1958,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/6-Bottles.png?v=1600076895">
+                                        <img src="/images/6-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/discount-box-2.svg?v=1600077055">
                                         </div>
@@ -2018,7 +2017,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3-Bottles.png?v=1600076895">
+                                        <img src="/images/3-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/discount-box-3.svg?v=1600077058">
                                         </div>
@@ -2069,7 +2068,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width:100%;">
+                                        <img src="/images/1-Bottles.png" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
