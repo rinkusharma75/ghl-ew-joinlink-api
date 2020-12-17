@@ -19,6 +19,50 @@
           .modal-content {
     background-color: #030708 !important;
 }
+header {
+    background-color: #eeeeee;
+    padding: 20px 0px 20px;
+}
+.need-help {
+    text-align: right;
+}
+.need-help h3 {
+    font-weight: 800;
+    font-style: italic;
+    margin: 0;
+}
+.need-help p {
+    font-size: 25px;
+    font-style: italic;
+    margin-bottom: 0;
+}
+footer {
+    background-color: #292929;
+    padding: 35px 18px 30px;
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+    width: 100%;
+}
+.copyright {
+    font-size: 92%;
+    float: left;
+    width: 100%;
+}
+.terms-list {
+    text-align: center;
+    width: 100%;
+}
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: #ffff;
+}
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
 .img {
     max-width: 100%;
 }
@@ -2245,24 +2289,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
             </div>
         </div>
 
-        <div class="container">
-
-            <script type="text/javascript">
-                (function e() {
-                    var e = document.createElement("script");
-                    e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
-                    var t = document.getElementsByTagName("script")[0];
-                    t.parentNode.insertBefore(e, t)
-                })();
-
-            </script>
-            <!--<div id='yotpo-testimonials-custom-tab'></div>-->
-
-            <div class="yotpo yotpo-main-widget" data-product-id="4646519439406" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url">
-
-            </div>
-
-        </div>
         <script>
             function myFunction() {
                 var elmnt = document.getElementById("table-section");
