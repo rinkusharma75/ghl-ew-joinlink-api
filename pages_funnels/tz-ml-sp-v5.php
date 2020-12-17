@@ -1776,7 +1776,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="/images/1-Bottles.png">
+                                        <img src="https://funnels.liferenu.com/images/1-Bottle.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
                                         </div>
@@ -2068,7 +2068,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/1-Bottles.png" style="width:100%;">
+                                        <img src="https://funnels.liferenu.com/images/1-Bottle.png" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
