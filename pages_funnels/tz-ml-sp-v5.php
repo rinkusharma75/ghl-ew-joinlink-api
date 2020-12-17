@@ -23,6 +23,9 @@ header {
     background-color: #eeeeee;
     padding: 20px 0px 20px;
 }
+	    .frequntly-section {
+    width: 100%;
+}
 .need-help {
     text-align: right;
 }
@@ -472,7 +475,7 @@ section5 Styling
 }
 
 .bottle-img img {
-    width: 70%;
+    width: 95%;
 }
 
 .cut-line {
@@ -1216,7 +1219,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_thyrozine_4.png?v=1608101486">
+                                        <img src="/images/1-Bottle.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
                                         </div>
@@ -1275,7 +1278,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_thyrozine_4.png?v=1608101486">
+                                        <img src="/images/6-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
                                         </div>
@@ -1335,7 +1338,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_thyrozine_4.png?v=1608101486">
+                                        <img src="/images/3-Bottles.png">
                                         <div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-2.svg?v=1606988442">
                                         </div>
