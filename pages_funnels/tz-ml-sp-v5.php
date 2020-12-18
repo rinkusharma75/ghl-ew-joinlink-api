@@ -24,6 +24,9 @@ a:active, a:focus {
   border: none;
   -moz-outline-style: none;
 }
+.container {
+    width: 85% !important;
+}
 header {
     background-color: #eeeeee;
     padding: 20px 0px 20px;
@@ -866,6 +869,9 @@ ul.steplsfs1 li {
  .video-setion-mobile{
 		display:block;
 	}
+	.hero .col-sm-12 {
+    padding: 0;
+}
 	.video-setion{
 		display:none;
 	}
