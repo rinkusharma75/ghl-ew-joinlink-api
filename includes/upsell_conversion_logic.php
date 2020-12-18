@@ -1,6 +1,6 @@
 <?php
 if($upsellSku == 'GLUCOZINE') {
-activeCampaignAdd($_SESSION['contactEmail'], 52);
+activeCampaignAdd($_SESSION['contactEmail'], 6);
 }
 if($upsellSku == 'CUSTOM-MEAL') {
 activeCampaignAdd($_SESSION['contactEmail'], 64);
