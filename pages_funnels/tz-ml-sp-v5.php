@@ -2086,7 +2086,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://funnels.liferenu.com/images/1-Bottle.png" style="width:100%;">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_e3e17529-f3ee-4932-9744-7961f62bd494.svg?v=1607087653" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
@@ -2130,7 +2130,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                       <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                       <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
                                         <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
