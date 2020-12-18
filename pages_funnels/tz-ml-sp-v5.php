@@ -849,7 +849,31 @@ ul.steplsfs1 li {
  body {
     padding-right: 0px !important;
 }       
+
+.video-setion {
+    width: 86%;
+    margin: 0 auto;
+}
+
+.video-setion-mobile{
+		display:none;
+	}
+	.video-setion{
+		display:block;
+	}
+
  @media only screen and (min-width: 320px) and (max-width: 940px) {
+ .video-setion-mobile{
+		display:block;
+	}
+	.video-setion{
+		display:none;
+	}
+.video-setion-mobile {
+    padding: 0;
+    margin-top: -5px;
+    margin-bottom: -7px;
+}
     .desktop-tables {
         display: none !important;
     }
@@ -1193,6 +1217,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
                 <div class="col-sm-12">
                     <div class="singlebottles">
 						<h2>Try Thyrozine for Over 80% Off!</h2>
+						<div class="video-setion">
                         <div id="vidalytics_embed_nSIJBMh1JLZIcv7T" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
@@ -1205,6 +1230,20 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
 })(window, document, 'Vidalytics', 'vidalytics_embed_nSIJBMh1JLZIcv7T', 'https://quick.vidalytics.com/embeds/t4218U2g/nSIJBMh1JLZIcv7T/');
 </script>
+</div>
+<div class="video-setion-mobile">
+<div id="Dedv456653ZsOWA0" style="width: 100%; position:relative; padding-top: 220%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'Dedv456653ZsOWA0', 'https://quick.vidalytics.com/embeds/t4218U2g/Dedv456653ZsOWA0/player.settings.json');
+</script>
+</div>
+
+
+
 
 						<div class="add-cart"><a href="#table-section">YES! Add to My Cart</a></div>
                     </div>
