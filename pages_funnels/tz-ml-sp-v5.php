@@ -19,6 +19,11 @@
           .modal-content {
     background-color: #030708 !important;
 }
+a:active, a:focus {
+  outline: 0;
+  border: none;
+  -moz-outline-style: none;
+}
 header {
     background-color: #eeeeee;
     padding: 20px 0px 20px;
@@ -124,6 +129,7 @@ footer {
     padding: 15px 40px;
 	font-family: montserrat !important;
     border-radius: 10px;
+	text-decoration:none;
 }
 .add-cart {
     width: 100%;
@@ -1200,7 +1206,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 })(window, document, 'Vidalytics', 'vidalytics_embed_nSIJBMh1JLZIcv7T', 'https://quick.vidalytics.com/embeds/t4218U2g/nSIJBMh1JLZIcv7T/');
 </script>
 
-						<div class="add-cart"><a href="">YES! Add to My Cart</a></div>
+						<div class="add-cart"><a href="#table-section">YES! Add to My Cart</a></div>
                     </div>
                 </div>
                 
