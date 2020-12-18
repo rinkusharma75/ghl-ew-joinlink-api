@@ -542,7 +542,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/570/tz-ml-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/581/tz-ml-oc-v5">No I don't Need this!</a>
                         </div>
                      </div>
                  </div>
