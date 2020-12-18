@@ -109,7 +109,7 @@ footer {
 ================================================== */       
  .hero {
     position: relative;
-    background-image: url(https://cdn.shopify.com/s/files/1/0013/0731/2174/files/hero_section_bg.png?v=16081014906);
+    background-image: url(/images/hero-section-bgml.png);
     background-size: cover;
     padding: 50px 0 50px;
     color: #fff;
@@ -1187,7 +1187,19 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
                 <div class="col-sm-12">
                     <div class="singlebottles">
 						<h2>Try Thyrozine for Over 80% Off!</h2>
-                        <iframe src="https://www.youtube.com/embed/tf88GFLtj18?autoplay=0&amp;controls=0&amp;showinfo=0&amp;title=0&amp;rel=0&amp;wmode=transparent" allowtransparency="true" frameborder="0" scrolling="no" class="wistia_embed" name="wistia_embed" allowfullscreen="allowfullscreen" mozallowfullscreen="mozallowfullscreen" webkitallowfullscreen="webkitallowfullscreen" oallowfullscreen="oallowfullscreen" msallowfullscreen="msallowfullscreen" id="fitvid960402"></iframe>
+                        <div id="vidalytics_embed_nSIJBMh1JLZIcv7T" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<script type="text/javascript">
+(function (v, i, d, a, l, y, t, c, s) {
+    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+    if (!vsl){vsl=function(u,cb){
+        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+        i.getElementsByTagName("head")[0].appendChild(s);
+    };}
+    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+})(window, document, 'Vidalytics', 'vidalytics_embed_nSIJBMh1JLZIcv7T', 'https://quick.vidalytics.com/embeds/t4218U2g/nSIJBMh1JLZIcv7T/');
+</script>
+
 						<div class="add-cart"><a href="">YES! Add to My Cart</a></div>
                     </div>
                 </div>
