@@ -484,7 +484,7 @@ section5 Styling
 }
 
 .bottle-img img {
-    width: 95%;
+    width: 100%;
 }
 
 .cut-line {
@@ -871,6 +871,18 @@ ul.steplsfs1 li {
 	}
 	.hero .col-sm-12 {
     padding: 0;
+}
+	 .logo {
+    text-align: center;
+}
+	 .need-help {
+    text-align: center;
+    margin-top: 30px;
+}
+	 .meaning h3 {
+		 font-size: 26px;}
+	.hero .container {
+    width: 100% !important;
 }
 	.video-setion{
 		display:none;
