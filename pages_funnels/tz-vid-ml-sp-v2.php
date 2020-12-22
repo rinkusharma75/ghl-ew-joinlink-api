@@ -199,7 +199,7 @@
 		margin: 18px 0px 30px;
 	}
 	.money-section {
-	background: #599039);
+	background: #599039;
 	
 	padding: 30px 0px;}
 
