@@ -1229,7 +1229,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
     </header>
 
     <!-- Hero -->
-  <section class="hero">
+  <!--section class="hero">
         <div class="container">
             <div class="row">
                 <div class="col-sm-12">
@@ -1271,10 +1271,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
             </div>
         </div>
 
-    </section>
+    </section-->
 	
 	
-	  <div class="section6" id="table-section">
+	  <!--div class="section6" id="table-section">
         <div class="container">
             <div class="row">
                 <div class="tabless-sections clearfix">
@@ -1645,7 +1645,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
                 </div>
             </div>
         </div>
-    </div>
+    </div-->
 	
 	
 	
