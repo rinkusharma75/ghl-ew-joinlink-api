@@ -15,10 +15,10 @@ $ProdImgGood = CDN . '/images/3-Bottles.png';
 $ProdImgReg = CDN . '/images/3-Bottles.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
-$PriceASReg = '24.50';
+$PriceASReg = '24.33';
 $PriceBest = '49.95';
 $PriceGood = '59.95';
-$PriceReg = '24.50';
+$PriceReg = '24.33';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -127,13 +127,13 @@ footer {
     font-weight: 300;
 }
 .specail-time {
-    border: 10px solid #E6118E;
+    border: 10px solid #599039;
     background-color: #fff;
     padding: 0 0 20px 0;
 }
 .specail-off {
     width: 100%;
-    background:#E6118E;
+    background:#599039;
     margin: 0 auto;
     padding: 3px 0px;
 }
@@ -164,7 +164,7 @@ footer {
 
 .my-carts a {
     font-weight: 600;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    background:#599039;
     font-size: 24px;
     text-align: center;
     display: block;
@@ -205,7 +205,7 @@ footer {
 }
 
 .three-get p {
-    color: #E6118E;
+    color: #599039;
     font-size: 32px;
     font-family: 'Oswald', sans-serif;
     font-weight: 500;
@@ -492,30 +492,31 @@ display:block;
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
-       <div id="vidalytics_embed_yKQpuS9j2yaYDj03" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+      <div id="vidalytics_embed_S6uF_kq4j2Ap2E0j" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_yKQpuS9j2yaYDj03', 'https://quick.vidalytics.com/embeds/t4218U2g/yKQpuS9j2yaYDj03/');
+y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+if (!vsl){vsl=function(u,cb){
+if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+i.getElementsByTagName("head")[0].appendChild(s);
+};}
+vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+})(window, document, 'Vidalytics', 'vidalytics_embed_S6uF_kq4j2Ap2E0j', 'https://quick.vidalytics.com/embeds/t4218U2g/S6uF_kq4j2Ap2E0j/');
 </script>
 
 
                 </div>
 				
 				<div class="mob">
-<div id="vidalytics_embed_Ca964cbwVYi8U9yq" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="8K4t8sHPvWLm_Wa5" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
-    (function (v, i, d, a, l, y, t, c, s) {
-        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'vidalytics_embed_Ca964cbwVYi8U9yq', 'https://quick.vidalytics.com/embeds/t4218U2g/Ca964cbwVYi8U9yq/player.settings.json');
+(function (v, i, d, a, l, y, t, c, s) {
+y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+})(window, document, 'Vidalytics', '8K4t8sHPvWLm_Wa5', 'https://quick.vidalytics.com/embeds/t4218U2g/8K4t8sHPvWLm_Wa5/player.settings.json');
 </script>
 
 
@@ -572,7 +573,7 @@ FOR 72% OFF </p>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/582/glucozine-vid-oto2-v5">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/574/glucozine-vid-ml-oto2-v4">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -602,9 +603,9 @@ FOR 72% OFF </p>
 			</div>
 		</footer>
  <script>
-			var TIME_TO_SHOW_THINGS = 189; // in seconds
+			var TIME_TO_SHOW_THINGS = 60; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-					var EMBED_CODE_ID = 'vidalytics_embed_yKQpuS9j2yaYDj03';
+					var EMBED_CODE_ID = 'vidalytics_embed_S6uF_kq4j2Ap2E0j';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -631,11 +632,11 @@ FOR 72% OFF </p>
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 189; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'vidalytics_embed_Ca964cbwVYi8U9yq';
+			var EMBED_CODE_ID1 = '8K4t8sHPvWLm_Wa5';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
@@ -661,13 +662,13 @@ FOR 72% OFF </p>
 		</script>
 
 <script>
-  localStorage.removeItem('tzoto1');
+  localStorage.removeItem('tzmaleoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('tzotomaledown' , "73.50" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('tzotomaledown' , "73.50" );
 });
 
   </script>
