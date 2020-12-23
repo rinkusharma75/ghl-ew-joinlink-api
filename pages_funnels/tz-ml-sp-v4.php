@@ -9,7 +9,7 @@
 
 
     $productnames3=array('THYROZINE 3 Bottles ');
-$sku3=array('THYROZINE-MALE');
+$sku3=array('THYROZINE');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
