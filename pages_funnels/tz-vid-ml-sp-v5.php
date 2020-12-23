@@ -835,7 +835,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-ml-co-v4';
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
-			var EMBED_CODE_ID = 'vidalytics_embed_nSIJBMh1JLZIcv7T"';
+			var EMBED_CODE_ID = 'vidalytics_embed_nSIJBMh1JLZIcv7T';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
