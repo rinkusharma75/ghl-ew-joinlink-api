@@ -119,6 +119,9 @@ $data=activeCampaignAdd($_SESSION['contactEmail'], 23, $firstName, $lastName, $p
         }
 	elseif($FunnelId == 581) {
 $data=activeCampaignAdd($_SESSION['contactEmail'], 24, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+        } 
+	elseif($FunnelId == 582) {
+$data=activeCampaignAdd($_SESSION['contactEmail'], 41, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
         }
         else {
             $data=activeCampaignAdd($Email);
