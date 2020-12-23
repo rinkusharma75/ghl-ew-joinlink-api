@@ -573,7 +573,7 @@ FOR 72% OFF </p>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/574/glucozine-vid-ml-oto2-v4">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/582/glucozine-vid-ml-oto2-v5">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
