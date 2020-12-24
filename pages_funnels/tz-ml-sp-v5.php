@@ -149,7 +149,7 @@ footer {
     color: #5cae26;
     font-size: 50px;
     font-weight: bold;
-    margin: 40px 0;
+    margin: 0px 0 40px 0;
 	font-family: montserrat;
 }
 .singlebottles iframe#fitvid960402 {
