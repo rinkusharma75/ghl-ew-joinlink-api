@@ -406,6 +406,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-ml-co-v5';
 
 
 		</div>
+<div class="video-setion-mobile">
 	<div id="nSIJBMh1JLZIcv7T" style="width: 100%; position:relative; padding-top: 220%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
