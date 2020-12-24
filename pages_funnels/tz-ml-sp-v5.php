@@ -854,7 +854,7 @@ ul.steplsfs1 li {
 }       
 
 .video-setion {
-    width: 86%;
+    width: 100%;
     margin: 0 auto;
 }
 
