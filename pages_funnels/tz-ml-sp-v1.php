@@ -4433,7 +4433,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
             </div>
         </div>
     </div>
-
+<div class="row">
+	<div class="container">
 <script type="text/javascript"> (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0, e.src="//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";var t=document.getElementsByTagName("script")[0]; t.parentNode.insertBefore(e,t)})(); </script>
 <!--<div id='yotpo-testimonials-custom-tab'></div>-->
 
@@ -4446,6 +4447,8 @@ data-url="The url of your product page"
 data-image-url="The product image url"> 
 
 </div>
+		</div>
+	</div>
 
     <footer>
         <div class="container">
