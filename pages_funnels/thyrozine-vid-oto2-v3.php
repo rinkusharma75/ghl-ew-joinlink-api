@@ -11,9 +11,9 @@ $ProdType = 'bottle';
 $QtyBest = 6;
 $QtyGood = 3;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/gl6.png';
-$ProdImgGood = CDN . '/images/gl3.png';
-$ProdImgReg = CDN . '/images/gl1.png';
+$ProdImgBest = CDN . '/images/6-Bottles-thyrozine.png';
+$ProdImgGood = CDN . '/images/3-Bottles-thyrozine.png';
+$ProdImgReg = CDN . '/images/1-Bottles-thyrozine.png';
 $PriceASBest = '29.99';
 $PriceASGood = '34.99';
 $PriceASReg = '49.99';
@@ -411,21 +411,18 @@ width:100%;
 			</section>
                
                <div class="vedio-section">
-        <div id="vidalytics_embed_vL51rbFbKQ0gy3yw" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
-<script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_vL51rbFbKQ0gy3yw', 'https://quick.vidalytics.com/embeds/t4218U2g/vL51rbFbKQ0gy3yw/');
+<div id="vidalytics_embed_orvIgtj2lMyixC_q" style="width: 100%; position:relative; padding-top: 56.25%;"></div> 
+<script type="text/javascript"> 
+(function (v, i, d, a, l, y, t, c, s) { 
+y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed'; 
+if (!vsl){vsl=function(u,cb){ 
+if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u; 
+if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};} 
+i.getElementsByTagName("head")[0].appendChild(s); 
+};} 
+vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});}); 
+})(window, document, 'Vidalytics', 'vidalytics_embed_orvIgtj2lMyixC_q', 'https://quick.vidalytics.com/embeds/t4218U2g/orvIgtj2lMyixC_q/'); 
 </script>
-
-
-
                </div>
 			   
 			   
@@ -472,7 +469,7 @@ width:100%;
                              <p>6 Bottle</p>
                          </div>
                          <div class="bottle-img">
-                             <img src="/images/gl6.png">
+                             <img src="/images/6-Bottles-thyrozine.png">
                          </div>
                          <div class="price">
                              <h3>$29.99/Each</h3>
@@ -498,7 +495,7 @@ width:100%;
                               <p>3 Bottle</p>
                          </div>
                          <div class="bottle3-img">
-                             <img src="/images/gl3.png">
+                             <img src="/images/3-Bottles-thyrozine.png">
                          </div>
                          <div class="price">
                              <h3>$34.99/Each</h3>
@@ -532,7 +529,7 @@ width:100%;
                              <p>1 Bottle</p>
                          </div>
                          <div class="bottle1-img">
-                             <img src="/images/gl1.png">
+                             <img src="/images/1-Bottles-thyrozine.png">
                          </div>
                          <div class="price oneprices">
                              <h3>$49.99</h3>
@@ -560,7 +557,7 @@ width:100%;
                              <p>6 Bottle</p>
                          </div>
                          <div class="bottle-img">
-                             <img src="/images/gl6.png">
+                             <img src="/images/6-Bottles-thyrozine.png">
                          </div>
                          <div class="price">
                              <h3>$29.99/Each</h3>
@@ -586,7 +583,7 @@ width:100%;
                               <p>3 Bottle</p>
                          </div>
                          <div class="bottle3-img">
-                             <img src="/images/gl3.png">
+                             <img src="/images/3-Bottles-thyrozine.png">
                          </div>
                          <div class="price">
                              <h3>$34.99/Each</h3>
@@ -626,7 +623,7 @@ width:100%;
   <script>
 			var TIME_TO_SHOW_THINGS = 1095; // in seconds
 			var HIDDEN_CONTENT_ID = 'tbl';
-					var EMBED_CODE_ID = 'vidalytics_embed_vL51rbFbKQ0gy3yw';
+					var EMBED_CODE_ID = 'vidalytics_embed_orvIgtj2lMyixC_q';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
