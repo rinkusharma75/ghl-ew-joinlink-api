@@ -407,8 +407,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v1';
 									</div>
 								</div>
 
-								<div class="bottle-img btlss1">
-									<img src="/images/1-gluco.png">
+								<div class="bottle-img">
+									<img class="btlss1" src="/images/1-gluco.png">
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
@@ -713,8 +713,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v1';
 									</div>
 								</div>
 
-								<div class="bottle-img btlss1">
-									<img src="https://funnels.liferenu.com/images/1-gluco.png">
+								<div class="bottle-img">
+									<img class="btlss1" src="https://funnels.liferenu.com/images/1-gluco.png">
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
