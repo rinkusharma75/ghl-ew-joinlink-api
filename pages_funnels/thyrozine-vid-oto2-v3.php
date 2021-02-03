@@ -5,8 +5,8 @@ unset($_SESSION['cartcount']);
 
 ### OFFER DETAILS ###
 $headingText = 'Month Supply';
-$Sku = 'GLUCOZINE';
-$ProdName = 'GLUCOZINE';
+$Sku = 'THYROZINE';
+$ProdName = 'THYROZINE';
 $ProdType = 'bottle';
 $QtyBest = 6;
 $QtyGood = 3;
@@ -62,7 +62,7 @@ $ShippingAS = 0;
     width: 100%;
 }
 .bottle1-img img {
-    width: 65%;
+    width: 80%;
 }
 
 .stop-text p {
@@ -259,7 +259,7 @@ span.undervideo {
 }
 
 .bottle3-img img {
-    width: 85%;
+    width: 100%;
 }
 
 .bottle3-img {
@@ -291,13 +291,13 @@ span.undervideo {
     font-size: 20px;
 }
 .twored {
-    margin-bottom: 95px;
+    margin-bottom: 71px;
 }
 .yes-add button:hover {
     background-color: #4f7b36;
 }
 .thired {
-    margin-bottom: 59px;
+    margin-bottom: 69px;
 }
 
 .oneprices {
@@ -463,7 +463,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <h3>MOST POPULAR</h3>
                         </div>
                          <div class="ignite-heading">
-                             <h3>GLUCOZINE</h3>
+                             <h3>THYROZINE</h3>
                          </div>
                          <div class="ignite-text">
                              <p>6 Bottle</p>
@@ -489,7 +489,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                        <div class="col-sm-4 firstbottle">
                      <div class="table-box">
                          <div class="ignite-heading">
-                              <h3>GLUCOZINE</h3>
+                              <h3>THYROZINE</h3>
                          </div>
                          <div class="ignite-text">
                               <p>3 Bottle</p>
@@ -523,7 +523,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                  <div class="col-sm-4 firstbottle">
                      <div class="table-box">
                          <div class="ignite-heading">
-                             <h3>GLUCOZINE</h3>
+                             <h3>THYROZINE</h3>
                          </div>
                          <div class="ignite-text">
                              <p>1 Bottle</p>
@@ -551,7 +551,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <h3>MOST POPULAR</h3>
                         </div>
                          <div class="ignite-heading">
-                             <h3>GLUCOZINE</h3>
+                             <h3>THYROZINE</h3>
                          </div>
                          <div class="ignite-text">
                              <p>6 Bottle</p>
@@ -577,7 +577,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                        <div class="col-sm-4 firstbottle">
                      <div class="table-box">
                          <div class="ignite-heading">
-                              <h3>GLUCOZINE</h3>
+                              <h3>THYROZINE</h3>
                          </div>
                          <div class="ignite-text">
                               <p>3 Bottle</p>
