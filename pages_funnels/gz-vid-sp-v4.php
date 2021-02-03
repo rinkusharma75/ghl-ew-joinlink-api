@@ -327,7 +327,7 @@ $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
+$ProdImg3 ='https://funnels.liferenu.com/images/3-gluco.png';
 
 	$productnames6=array('THYROZINE 6 Bottles');
 $sku6=array('THYROZINE');
@@ -336,7 +336,7 @@ $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(117);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
 
 $productnames1=array('THYROZINE 1 Bottles');
 $sku1=array('THYROZINE');
@@ -345,7 +345,7 @@ $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 
 
@@ -409,7 +409,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/1-Bottle.png">
+									<img src="/images/1-gluco.png">
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
@@ -468,7 +468,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/6-Bottles.png">
+									<img src="/images/6-gluco.png">
 									<div class="top-left">
 										<img src="/images/gsave360.svg">
 									</div>
@@ -528,7 +528,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/3-Bottles.png">
+									<img src="/images/3-gluco.png">
 									<div class="top-left">
 										<img src="/images/gsave150.svg">
 									</div>
@@ -599,7 +599,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/6-Bottles.png">
+									<img src="/images/6-gluco.png">
 									<div class="top-left">
 										<img src="/images/gsave360.svg">
 									</div>
@@ -657,7 +657,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/3-Bottles.png">
+									<img src="/images/3-gluco.png">
 									<div class="top-left">
 										<img src="/images/gsave150.svg">
 									</div>
@@ -715,7 +715,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								</div>
 
 								<div class="bottle-img">
-									<img src="https://funnels.liferenu.com/images/1-Bottle.png">
+									<img src="https://funnels.liferenu.com/images/1-gluco.png">
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
