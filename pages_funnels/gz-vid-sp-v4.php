@@ -29,7 +29,7 @@
 		position: absolute;
 		top: 19%;
 		left: 20%;
-		border: 2px solid #E6118E;
+		border: 2px solid #51a123;
 		width: 61%;
 		transform: rotate(-4deg);
 		text-align: center;
@@ -97,9 +97,9 @@
 		font-weight: 600;
 	}
 	.price-each {
-		background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
-		padding: 12px 0px;
-	}
+    padding: 12px 0px;
+    background: #51a122;
+}
 
 	.price-each h3 {
 		text-align: center;
@@ -117,12 +117,12 @@
 		margin: 0 !important;
 		}
 	.price-cut h3 {
-		color: #E6118E;
-		text-align: center;
-		font-weight: 600;
-		font-size: 24px;
-		margin-top: 10px;
-	}
+    color: #51a123;
+    text-align: center;
+    font-weight: 800;
+    font-size: 24px;
+    margin-top: 10px;
+}
 
 	.price-cut h4 {
 		color: #929292;
@@ -175,7 +175,7 @@
 		width: 75%;
 	}
 	.add-btns a {
-		background-color: #76D139;
+		background-color: #e6118e;
 		color: #fff;
 		padding: 9px 32px;
 		border-radius: 3px;
@@ -401,7 +401,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 									<h3>SAMPLER PACKAGE</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
 									<div class="centered">
 										<p>1 Bottle</p>
 										<h3>30 DAY SUPPLY</h3>
@@ -411,7 +411,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								<div class="bottle-img">
 									<img src="/images/1-Bottle.png">
 									<div class="top-left">
-										<img src="/images/discount-box-1.svg">
+										<img src="/images/gsave40.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -460,7 +460,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 									<h3>BEST SELLER</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/arrow-box-2.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
 									<div class="centered">
 										<p>6 Bottle</p>
 										<h3>6 MONTH SUPPLY</h3>
@@ -470,7 +470,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								<div class="bottle-img">
 									<img src="/images/6-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-2.svg">
+										<img src="/images/gsave360.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -520,7 +520,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 									<h3>MOST POPULAR</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/arrow-box-3.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
 									<div class="centered">
 										<p>3 Bottle</p>
 										<h3>90 DAY SUPPLY</h3>
@@ -530,7 +530,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								<div class="bottle-img">
 									<img src="/images/3-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-3.svg">
+										<img src="/images/gsave150.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -591,7 +591,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 									<h3>BEST SELLER</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/arrow-box-2.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
 									<div class="centered">
 										<p>6 Bottle</p>
 										<h3>6 MONTH SUPPLY</h3>
@@ -601,7 +601,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								<div class="bottle-img">
 									<img src="/images/6-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-2.svg">
+										<img src="/images/gsave360.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -649,7 +649,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 									<h3>MOST POPULAR</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/arrow-box-3.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
 									<div class="centered">
 										<p>3 Bottle</p>
 										<h3>90 DAY SUPPLY</h3>
@@ -659,7 +659,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								<div class="bottle-img">
 									<img src="/images/3-Bottles.png">
 									<div class="top-left">
-										<img src="/images/discount-box-3.svg">
+										<img src="/images/gsave150.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -707,7 +707,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 									<h3>SAMPLER PACKAGE</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
 									<div class="centered">
 										<p>1 Bottle</p>
 										<h3>30 DAY SUPPLY</h3>
@@ -717,7 +717,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v4';
 								<div class="bottle-img">
 									<img src="https://funnels.liferenu.com/images/1-Bottle.png">
 									<div class="top-left">
-										<img src="/images/discount-box-1.svg">
+										<img src="/images/gsave40.svg">
 									</div>
 								</div>
 								<div class="price-cut">
