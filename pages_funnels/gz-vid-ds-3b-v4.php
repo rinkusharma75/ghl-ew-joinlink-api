@@ -5,8 +5,8 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'THYROZINE';
-$ProdName = 'THYROZINE 3 Bottle';
+$Sku = 'GLUCOZINE';
+$ProdName = 'GLUCOZINE 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
@@ -534,14 +534,14 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                         <img src="/images/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-                        <img src="/images/3-Bottles2.png">
+                        <img src="/images/3-gluco-new.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 										<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
-                        <p>GET 3 BOTTLES OF Thyrozine<br>
+                        <p>GET 3 BOTTLES OF GLUCOZINE<br>
 FOR 72% OFF </p>
                     </div>
                     
