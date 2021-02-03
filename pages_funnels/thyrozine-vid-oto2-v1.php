@@ -62,7 +62,7 @@ $ShippingAS = 0;
     width: 100%;
 }
 .bottle1-img img {
-    width: 65%;
+    width: 80%;
 }
 
 .stop-text p {
@@ -259,7 +259,7 @@ span.undervideo {
 }
 
 .bottle3-img img {
-    width: 85%;
+    width: 100%;
 }
 
 .bottle3-img {
@@ -291,13 +291,13 @@ span.undervideo {
     font-size: 20px;
 }
 .twored {
-    margin-bottom: 95px;
+    margin-bottom: 72px;
 }
 .yes-add button:hover {
     background-color: #4f7b36;
 }
 .thired {
-    margin-bottom: 59px;
+    margin-bottom: 69px;
 }
 
 .oneprices {
