@@ -20,3 +20,6 @@ activeCampaignAdd($_SESSION['contactEmail'], 80);
 if($upsellSku == 'FATLOSSSTACK-MALE') {
 activeCampaignAdd($_SESSION['contactEmail'], 78);
 }
+if($upsellSku == 'THYROZINE') {
+activeCampaignAdd($_SESSION['contactEmail'], 56);
+}
