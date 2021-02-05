@@ -629,7 +629,7 @@ var x = document.cookie;
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'TZORDERFORMMALE',
- 'malefirstorder': amount
+ 'firstorder': amount
  });  
  </script>
 
