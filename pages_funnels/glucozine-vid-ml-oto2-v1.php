@@ -721,7 +721,7 @@ console.log(getoto1);
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'TZMALEOTO1',
- 'maleotoprice': getoto1
+ 'otoprice': getoto1
  });
   }
   
