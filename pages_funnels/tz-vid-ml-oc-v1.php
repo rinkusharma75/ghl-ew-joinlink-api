@@ -399,7 +399,7 @@ var getvalue = localStorage.getItem("tzmaleoto2")
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'TZMALEOTO2',
- 'maleprice': getvalue
+ 'price': getvalue
  });
   </script>
 	<script>
