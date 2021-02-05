@@ -732,7 +732,7 @@ console.log(getotodown);
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'TZMALEOTODOWN',
- 'maledownprice': getotodown
+ 'downprice': getotodown
  });  
   }
   </script>
