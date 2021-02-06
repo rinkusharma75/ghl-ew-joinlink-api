@@ -713,7 +713,7 @@ console.log(getoto1);
   if(getoto1 != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'TZOTO1',
+ 'event': 'gzupsellOffer',
  'otoprice': getoto1
  });
   }
@@ -724,7 +724,7 @@ console.log(getotodown);
   if(getotodown != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'TZOTODOWN',
+ 'event': 'gzdownsellOffer',
  'downprice': getotodown
  });  
   }
