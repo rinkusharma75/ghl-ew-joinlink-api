@@ -398,7 +398,7 @@ var getvalue = localStorage.getItem("tzoto2")
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'TZOTO2',
+ 'event': 'gzcrosssellOffer',
  'price': getvalue
  });
   </script>
