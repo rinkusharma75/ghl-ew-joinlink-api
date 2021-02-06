@@ -622,7 +622,7 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'TZORDERFORM',
+ 'event': 'gzCoreOffer',
  'firstorder': amount
  });  
  </script>
