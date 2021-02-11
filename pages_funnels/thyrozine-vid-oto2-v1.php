@@ -327,6 +327,9 @@ display:none;
 	.deskt{
 display:none;
 }
+.mobs {
+    display: block;
+}
 .mobss{
 display:block;
 }
