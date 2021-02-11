@@ -505,14 +505,15 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 				
 				
 				<div class="mob">
-<div id="oAue1yqBurrFWf6p" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="GbBahcickecJljRj" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-})(window, document, 'Vidalytics', 'oAue1yqBurrFWf6p', 'https://quick.vidalytics.com/embeds/t4218U2g/oAue1yqBurrFWf6p/player.settings.json');
-</script>				
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'GbBahcickecJljRj', 'https://quick.vidalytics.com/embeds/t4218U2g/GbBahcickecJljRj/player.settings.json');
+</script>
+				
             </div>
           
             
@@ -673,7 +674,7 @@ localStorage.setItem('tzoto1' , "147.00" );
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'oAue1yqBurrFWf6p';
+			var EMBED_CODE_ID1 = 'GbBahcickecJljRj';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
