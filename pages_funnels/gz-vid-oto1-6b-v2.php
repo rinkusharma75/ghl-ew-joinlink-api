@@ -513,7 +513,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
     })(window, document, 'Vidalytics', 'GbBahcickecJljRj', 'https://quick.vidalytics.com/embeds/t4218U2g/GbBahcickecJljRj/player.settings.json');
 </script>
-				
+		</div>		
             </div>
           
             
