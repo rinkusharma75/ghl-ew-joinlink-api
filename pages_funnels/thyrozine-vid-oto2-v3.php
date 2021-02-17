@@ -411,7 +411,7 @@ width:100%;
     </div>
 	    </div>
 		    </div>
-			</section>
+			
                
                <div class="vedio-section">
 <div id="vidalytics_embed_orvIgtj2lMyixC_q" style="width: 100%; position:relative; padding-top: 56.25%;"></div> 
@@ -441,7 +441,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
  </div>
 			   
-			   
+</section>			   
             
             
 
