@@ -1122,7 +1122,11 @@ img.btls1 {
     background-image: unset !important;
 }   
     
-    
+ .formulated-section .col-sm-5 {max-width: 100% !important;}
+
+.formulated-section .col-sm-7 {
+    max-width: 100%;
+}   
 .botlsimg img {
     width: 65%;
 }
@@ -1296,6 +1300,7 @@ main#MainContent {
     line-height: 28px;
     text-align: left;
 }
+    
 .section7 {
     padding-top: 0px;
 }
