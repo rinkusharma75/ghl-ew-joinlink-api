@@ -911,7 +911,17 @@ footer {
     display: inline-block;
     padding: 0px 10px;
 }
+.footer-logo {
+    width: 100%;
+}
 
+.copyright {
+    width: 100%;
+}
+
+.terms-list {
+    width: 100%;
+}
 .terms-list {
     text-align: center;
 }
