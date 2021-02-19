@@ -1081,6 +1081,12 @@ footer {
     padding: 0px 20px 0px;
     margin-top: 0px;
 }
+ .call-glucozibe {
+    margin-bottom: 0px;
+}
+.section7 {
+    padding: 0px 20px;
+}    
 .heronew5 {
     background-image: url(/images/gzmobilbg8.png) !important;
     clip-path: unset;
