@@ -316,8 +316,8 @@ span.optxt {
 }
 .callgl-head h3 {
     color: #000;
-    font-size: 32px;
-    line-height: 40px;
+    font-size: 35px;
+    line-height: 45px;
 }
 .callgl-head h3 span.bolderf {
     font-weight: 800;
@@ -422,6 +422,7 @@ sectionnew5 Styling
     background-color: #5cae26;
     background-position: top center;
     min-height: 945px;
+    clip-path: polygon(50% 0%, 100% 0, 100% 92%, 0 100%, 0 0);
 }
 .optionsavilas-head {
     text-align: center;
@@ -509,7 +510,9 @@ img.btls3 {
 }      
 .section5 {
     background-color: #f6f6f6;
-    padding: 1px 0px 19px;
+    padding: 85px 0px 19px;
+    clip-path: polygon(0 10%, 100% 0, 100% 50%, 100% 100%, 0 100%, 0% 50%);
+    margin-top: -82px;
 }
 .monyback-section {
     width: 65%;
@@ -848,7 +851,7 @@ ul.steplsfs1 li {
 .panel-group .panel {
 
     border-radius: 0px !important;
-    margin-bottom: 30px !important;
+    margin-bottom: 15px !important;
 }  
  .glyphicon-plus:before {
     margin-left: 7px;
@@ -954,13 +957,33 @@ footer {
  
       
 @media only screen and (min-width: 320px) and (max-width: 940px) {
-  .botlsimg img {
+.hero-vedio video {
+    width: 100%;
+}
+
+.hero-heading h1 {
+    font-size: 30px !important;
+    line-height: 38px !important;
+}
+
+img.btls6 {
+    margin-bottom: 0px !important;
+}
+
+img.btls3 {
+    margin-bottom: 0px !important;
+}
+
+img.btls1 {
+    margin-bottom: 0px !important;
+}    
+    
+    
+    
+.botlsimg img {
     width: 65%;
 }
-.hero {  
-  background-image: url(https://cdn.shopify.com/s/files/1/0013/0731/2174/files/bg-1.svg?v=1603109954) !important;
-   
-}  
+  
 .opoo {
     margin-top: 12px;
 }
@@ -1661,7 +1684,7 @@ div#table-section .container .row {
                 <div class="formulated-section">
                     <div class="col-sm-5">
                         <div class="formulated-left">
-                           
+                           <div class="mobilebg"></div>
                         </div>
                     </div>
                     <div class="col-sm-7">
