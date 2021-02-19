@@ -335,12 +335,12 @@ $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
-$monthly6=array(117);
+$monthly6=array(174);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
 
 $productnames1=array('GLUCOZINE 1 Bottles');
 $sku1=array('GLUCOZINE');
-$price1=array(49);
+$price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
