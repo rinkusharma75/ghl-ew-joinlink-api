@@ -335,12 +335,12 @@ $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
-$monthly6=array(117);
+$monthly6=array(174);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
 
 $productnames1=array('GLUCOZINE 1 Bottles');
 $sku1=array('GLUCOZINE');
-$price1=array(49);
+$price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
@@ -446,7 +446,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v3';
 								
 								<div class="add-btns clearfix">
 							
-										<a href="javascript:;"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+										<a href="javascript:;"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -506,7 +506,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v3';
 
 
 								<div class="add-btns clearfix">
-<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -565,7 +565,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v3';
 								
 
 								<div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 									
 								
@@ -635,7 +635,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v3';
 								</div>
 								
 								<div class="add-btns clearfix">
-										<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+										<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -694,7 +694,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v3';
 								
 
 								<div class="add-btns clearfix">
-										<a href="javascript:;"  onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+										<a href="javascript:;"  onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -752,7 +752,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v3';
 								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
 
 								<div class="add-btns clearfix">
-								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php'")"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
 								</div>
 								<div class="card-icons">
