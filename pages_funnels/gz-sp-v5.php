@@ -94,15 +94,18 @@ h1, h2, h3, h4, h5, h6, a {
  /* ==================================================
   Hero Styling
 ================================================== */       
- .hero {
+.hero {
     position: relative;
-    background-image: url(https://cdn.shopify.com/s/files/1/0013/0731/2174/files/hero_section_bg_012fa2b5-7024-45c4-947c-dc752139e7e9.png?v=1613657684);
+    background-image: url(/images/gzhero_bg.png);
     background-size: cover;
     padding: 50px 0 90px;
     color: #fff;
     width: 100%;
     background-repeat: no-repeat;
 }
+.hero-inners {
+    width: 100%;
+}        
 .hero-heading h1 {
     color: #5cae26;
     font-size: 50px;
@@ -1198,7 +1201,7 @@ div#table-section .container .row {
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Arrow-box-1.svg?v=1600076971" style="width:100%;">
+                                        <img src="/images/gzarrow_box1.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
@@ -1206,9 +1209,9 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls1" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-7th_section.png?v=1602758538">
+                                        <img class="btls1" src="/images/gzbottleones.png">
                                         <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_bottle.svg?v=1613727775">
+                                            <img src="/images/gzsave1.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -1227,7 +1230,7 @@ div#table-section .container .row {
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                                <img src="/images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1236,7 +1239,7 @@ div#table-section .container .row {
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                                <img src="/images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1248,7 +1251,7 @@ div#table-section .container .row {
                                         <a href="https://store.liferenu.com/cart/add?id=32704965705774&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                     </div>
                                     <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                        <img src="/images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1260,7 +1263,7 @@ div#table-section .container .row {
                                         <h3>BEST SELLER</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/arrow-box-2.svg?v=1600076972" style="width:100%;">
+                                        <img src="/images/gzarrow_box2.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>6 Bottle</p>
                                             <h3>6 MONTH SUPPLY</h3>
@@ -1268,9 +1271,9 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls6" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/6_Bottles_c14011fd-ce72-4ac8-ac1e-46dd0f4af59c.png?v=1602758441">
+                                        <img class="btls6" src="/images/gzbottlesixs.png">
                                         <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/6_bottles.svg?v=1613727775">
+                                            <img src="/images/gzsave6.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -1289,7 +1292,7 @@ div#table-section .container .row {
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                                <img src="/images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1298,7 +1301,7 @@ div#table-section .container .row {
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                                <img src="/images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1310,7 +1313,7 @@ div#table-section .container .row {
                                         <a href="https://store.liferenu.com/cart/add?id=32704965771310&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                     </div>
                                     <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                        <img src="/images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1322,7 +1325,7 @@ div#table-section .container .row {
                                         <h3>MOST POPULAR</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/arrow-box-3.svg?v=1600076972" style="width:100%;">
+                                        <img src="/images/gzarrow_box3.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>3 Bottle</p>
                                             <h3>90 DAY SUPPLY</h3>
@@ -1330,9 +1333,9 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls3" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_bottles_f306302b-56f9-460e-aacc-245234f4b75b.png?v=1602758439">
+                                        <img class="btls3" src="/images/gzbottlethrees.png">
                                         <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_bottles.svg?v=1613727775">
+                                            <img src="/images/gzsave3.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -1351,7 +1354,7 @@ div#table-section .container .row {
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                                <img src="/images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1360,7 +1363,7 @@ div#table-section .container .row {
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                                <img src="/images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1372,7 +1375,7 @@ div#table-section .container .row {
                                         <a href="https://store.liferenu.com/cart/add?id=32704965738542&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                     </div>
                                     <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                        <img src="/images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1390,7 +1393,7 @@ div#table-section .container .row {
                                         <h3>BEST SELLER</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/arrow-box-2.svg?v=1600076972" style="width:100%;">
+                                        <img src="/images/gzarrow_box2.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>6 Bottle</p>
                                             <h3>6 MONTH SUPPLY</h3>
@@ -1398,9 +1401,9 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls6" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/6_Bottles_c14011fd-ce72-4ac8-ac1e-46dd0f4af59c.png?v=1602758441">
+                                        <img class="btls6" src="/images/gzbottlesixs.png">
                                         <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/6_bottles.svg?v=1613727775">
+                                            <img src="/images/gzsave6.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -1419,7 +1422,7 @@ div#table-section .container .row {
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                                <img src="/images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1428,7 +1431,7 @@ div#table-section .container .row {
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                                <img src="/images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1440,7 +1443,7 @@ div#table-section .container .row {
                                         <a href="https://store.liferenu.com/cart/add?id=32704965771310&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                     </div>
                                     <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                        <img src="/images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1452,7 +1455,7 @@ div#table-section .container .row {
                                         <h3>MOST POPULAR</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/arrow-box-3.svg?v=1600076972" style="width:100%;">
+                                        <img src="/images/gzarrow_box3.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>3 Bottle</p>
                                             <h3>90 DAY SUPPLY</h3>
@@ -1460,9 +1463,9 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls3" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_bottles_f306302b-56f9-460e-aacc-245234f4b75b.png?v=1602758439">
+                                        <img class="btls3" src="/images/gzbottlethrees.png">
                                         <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_bottles.svg?v=1613727775">
+                                            <img src="/images/gzsave3.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -1481,7 +1484,7 @@ div#table-section .container .row {
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                                <img src="/images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1490,7 +1493,7 @@ div#table-section .container .row {
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                                <img src="/images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1503,7 +1506,7 @@ div#table-section .container .row {
 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                        <img src="/images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1514,7 +1517,7 @@ div#table-section .container .row {
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Arrow-box-1.svg?v=1600076971" style="width:100%;">
+                                        <img src="/images/gzarrow_box1.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
@@ -1522,9 +1525,9 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls1" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-7th_section.png?v=1602758538">
+                                        <img class="btls1" src="/images/gzbottleones.png">
                                         <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_bottle.svg?v=1613727775">
+                                            <img src="/images/gzsave1.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -1543,7 +1546,7 @@ div#table-section .container .row {
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                                <img src="/images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1552,7 +1555,7 @@ div#table-section .container .row {
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                                <img src="/images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1564,7 +1567,7 @@ div#table-section .container .row {
                                         <a href="https://store.liferenu.com/cart/add?id=32704965705774&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
                                     </div>
                                     <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                        <img src="/images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
