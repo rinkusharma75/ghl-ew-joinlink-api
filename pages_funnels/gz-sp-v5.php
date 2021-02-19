@@ -953,6 +953,9 @@ footer {
 .mobils {
     display: none !important;
 }
+.mobilebg {
+    display: none;
+}     
 }
  
       
@@ -960,12 +963,52 @@ footer {
 .hero-vedio video {
     width: 100%;
 }
+.mobilebg {
+    display: block !important;
+}
+.formulated-section .col-sm-5 {
+    padding: 0px;
+}
+.stuck-traffice h2 {
+    font-size: 20px !important;
+    line-height: 28px !important;
+}
 
+.formulated-right {
+    padding-top: 25px;
+}
+
+.guess-wat h4 {
+    margin-bottom: 15px !important;
+}
+.putsimply h5 {
+    margin-bottom: 15px !important;
+}    
 .hero-heading h1 {
     font-size: 30px !important;
     line-height: 38px !important;
 }
+.heronew {
+    background-image: url(/images/gzmobilbg4.png) !important;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
 
+.insulin-head h3 {
+    font-size: 20px !important;
+    line-height: 28px !important;
+}
+.heronew1 {
+    background-image: url(/images/gzmobilbg5.png) !important;
+}
+
+.masterswit-head h3 {
+    font-size: 22px;
+    line-height: 28px;
+}    
+    
+    
+    
 img.btls6 {
     margin-bottom: 0px !important;
 }
@@ -977,7 +1020,11 @@ img.btls3 {
 img.btls1 {
     margin-bottom: 0px !important;
 }    
-    
+ .hero2 {
+    padding: 0px 0 20px;
+    background-color: #5CAE26 !important;
+    background-image: unset !important;
+}   
     
     
 .botlsimg img {
@@ -987,10 +1034,7 @@ img.btls1 {
 .opoo {
     margin-top: 12px;
 }
-.hero2 {
-    background-image: url(https://cdn.shopify.com/s/files/1/0013/0731/2174/files/BACKGROUND-IMG_88e427a5-16a0-442e-b784-f625b5621f65.png?v=1603111953) !important;
-   
-}
+
 .opoo1 {
     margin-top: 8px;
 }
@@ -1684,7 +1728,9 @@ div#table-section .container .row {
                 <div class="formulated-section">
                     <div class="col-sm-5">
                         <div class="formulated-left">
-                           <div class="mobilebg"></div>
+                           <div class="mobilebg">
+                               <img src="/images/gzmobilsarah.png">
+                           </div>
                         </div>
                     </div>
                     <div class="col-sm-7">
