@@ -1006,9 +1006,34 @@ footer {
     font-size: 22px;
     line-height: 28px;
 }    
-    
-    
-    
+.sectionnew3 {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}    
+.insulin-head p br {
+    display: none;
+}    
+.callgl-head h3 {
+    font-size: 25px;
+    line-height: 32px;
+}
+
+.callgl-head h5 {
+    font-size: 19px;
+    line-height: 29px;
+    font-weight: 500;
+}
+.yesjustprt-headings h3 {
+    font-size: 25px;
+    line-height: 32px;
+}
+.tabledetialsd {
+    padding-top: 0;
+    padding-left: 15px;
+}
+.heronew4 {
+    background-image: unset !important;
+}    
 img.btls6 {
     margin-bottom: 0px !important;
 }
@@ -1830,7 +1855,9 @@ div#table-section .container .row {
                                        <h5>Blood Suger And Metabolism Support Formula</h5>
                                    </div>
                                </div>
-                    
+                                <div class="mobileimgdf">
+                                    <img src="/images/gzbottles1.png">
+                                </div>
                                 <div class="energy-list">
                                     <ul>
                                         <li class="eg1">
@@ -1874,6 +1901,9 @@ div#table-section .container .row {
                            <p>That said, <b>I’m only able to guarantee this special pricing for today</b> or until our limited inventory runs out... as I’ve recently received word from our suppliers that the cost of key nutrients in GLUCOZINE like GTF Chromium is most likely going up substantially on our next order...</p>
                            <p>And, we’re selling out of this current stock faster than anyone could have ever anticipated.</p>
                            </div>
+                     </div>
+                     <div class="col-sm-4 mobileladyimg">
+                         <img src="/images/gzladybotles.png">
                      </div>
               </div>
             </div>
