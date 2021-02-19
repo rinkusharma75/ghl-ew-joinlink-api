@@ -966,6 +966,18 @@ footer {
  
       
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+ .need-help {
+    display: none;
+}
+html, body {
+    overflow-x: hidden !important;
+}    
+.logo {
+    text-align: center;
+} 
+ .manylogo img {
+    width: 30% !important;
+}   
  .mobileimgdf img {
     width: 100%;
 }   
@@ -1289,15 +1301,12 @@ main#MainContent {
 .table-section .col-sm-4 {
     padding: 0;
 }
-div#table-section .container {
-    padding: 0px;
-}
-div#table-section .container .row {
-    padding: 0px !important;
-}
+
 .section6 {
-    padding-top: 0px;
-}  
+    padding-top: 30px;
+    padding-bottom: 10px;
+}
+    
 .frqualy-head h3 {
     font-size: 22px;
     line-height: 30px;
