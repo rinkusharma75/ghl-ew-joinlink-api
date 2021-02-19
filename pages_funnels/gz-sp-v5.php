@@ -91,7 +91,35 @@ p,  span, b, button, li {
 h1, h2, h3, h4, h5, h6, a {
    font-family: 'Montserrat', sans-serif;
 }
- /* ==================================================
+/* ==================================================
+  header Styling
+================================================== */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.need-help {
+    text-align: right;
+}
+
+.need-help p {
+    font-size: 25px;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+.need-help h3 {
+    font-weight: 800;
+    font-style: italic;
+    margin: 0;
+}
+
+header {
+    background-color: #eeeeee;
+    padding: 20px 0px 20px;
+}        
+/* ==================================================
   Hero Styling
 ================================================== */       
 .hero {
@@ -809,7 +837,9 @@ div#accordion h4 a {
     padding-left: 0px;
 }
 
-
+.frequntly-section {
+    width: 100%;
+}
 ul.steplsfs1 li {
     font-size: 18px;
     line-height: 25px;
@@ -864,6 +894,33 @@ ul.steplsfs1 li {
 .frquntly-text {
     margin-bottom: 25px;
 }
+        
+footer {
+    background-color: #292929;
+    padding: 35px 18px 30px;
+}
+
+
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: #ffff;
+}
+
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+
+.terms-list {
+    text-align: center;
+}
+
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}        
+        
  body {
     padding-right: 0px !important;
 }       
@@ -1160,7 +1217,23 @@ div#table-section .container .row {
 </head>
 
 <body>
-
+ <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <div class="logo">
+                        <img src="/images/logo.png">
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="need-help">
+                        <h3><span><i class="fa fa-question-circle" aria-hidden="true"></i></span> Need Any Help?</h3>
+                        <p>help@liferenu.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
 
     <!-- Hero -->
 
@@ -2335,25 +2408,26 @@ div#table-section .container .row {
                 </div>
             </div>
         </div>
-
+    </div>
+          <footer>
         <div class="container">
-
-            <script type="text/javascript">
-                (function e() {
-                    var e = document.createElement("script");
-                    e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
-                    var t = document.getElementsByTagName("script")[0];
-                    t.parentNode.insertBefore(e, t)
-                })();
-
-            </script>
-            <!--<div id='yotpo-testimonials-custom-tab'></div>-->
-
-            <div class="yotpo yotpo-main-widget" data-product-id="4664221925422" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url">
-
+            <div class="row">
+                <div class="footer-logo">
+                    <img src="/images/footerlogo.png">
+                </div>
+                <div class="copyright">
+                    <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+                </div>
+                <div class="terms-list">
+                    <ul>
+<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+                    </ul>
+                </div>
             </div>
-
         </div>
+    </footer> 
+   
         <script>
             function myFunction() {
                 var elmnt = document.getElementById("table-section");
