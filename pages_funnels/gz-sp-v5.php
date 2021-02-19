@@ -955,14 +955,29 @@ footer {
 }
 .mobilebg {
     display: none;
+}
+.mobileimgdf {
+    display: none;
+}
+.col-sm-4.mobileladyimg {
+    display: none;
 }     
 }
  
       
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+ .mobileimgdf img {
+    width: 100%;
+}   
+ .metabolismsupp-left {
+    display: none;
+}    
 .hero-vedio video {
     width: 100%;
 }
+.col-sm-4.mobileladyimg {
+    display: block !important;
+}    
 .mobilebg {
     display: block !important;
 }
@@ -1033,6 +1048,45 @@ footer {
 }
 .heronew4 {
     background-image: unset !important;
+    padding-bottom: 0;
+}
+.col-sm-4.mobileladyimg {
+    padding: 0px;
+}
+ .col-sm-4.mobileladyimg img {
+    width: 100%;
+}
+.optionsavilas-head h3 {
+    font-size: 22px;
+    line-height: 28px;
+}
+.optionsavilas-head h5 {
+    font-size: 20px;
+    line-height: 26px;
+}
+ .packagesecure-parts {
+    background-color: unset !important;
+    width: 100% !important;
+    margin: 0 auto;
+    padding: 0px 20px 35px;
+    margin-top: 0px;
+}
+.heronew5 {
+    background-image: url(/images/gzmobilbg8.png) !important;
+    clip-path: unset;
+}
+ .packagesecure-parts h5 {
+    font-size: 20px;
+    line-height: 28px;
+
+}
+ .packagesecure-parts h4 {
+    font-size: 20px;
+    line-height: 28px;
+}
+.section5 {
+    padding: 54px 20px 19px;
+    margin-top: -77px;
 }    
 img.btls6 {
     margin-bottom: 0px !important;
@@ -1211,16 +1265,14 @@ main#MainContent {
     padding: 25px 0 0px;
  
 }
-.section5 {
-    padding: 15px 0px;
-}
+
 .monyback-section {
     width: 100% !IMPORTANT;
 }
 .monyback-headings h3 {
-    font-size: 22px;
-    line-height: 21px;
-    text-align: left;
+    font-size: 20px;
+    line-height: 30px;
+    text-align: center;
 }
 .monyback-texts p {
     font-size: 18px;
@@ -1232,6 +1284,7 @@ main#MainContent {
 }
 .monyback-texts p {
     margin-bottom: 30px;
+    text-align: center;
 }
 .table-section .col-sm-4 {
     padding: 0;
