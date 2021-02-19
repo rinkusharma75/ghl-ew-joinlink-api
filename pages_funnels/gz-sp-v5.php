@@ -969,9 +969,7 @@ footer {
  .need-help {
     display: none;
 }
-html, body {
-    overflow-x: hidden !important;
-}    
+   
 .logo {
     text-align: center;
 } 
@@ -1080,12 +1078,13 @@ html, body {
     background-color: unset !important;
     width: 100% !important;
     margin: 0 auto;
-    padding: 0px 20px 35px;
+    padding: 0px 20px 0px;
     margin-top: 0px;
 }
 .heronew5 {
     background-image: url(/images/gzmobilbg8.png) !important;
     clip-path: unset;
+    padding: 17px 0 60px;
 }
  .packagesecure-parts h5 {
     font-size: 20px;
