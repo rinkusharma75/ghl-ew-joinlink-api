@@ -1308,7 +1308,15 @@ main#MainContent {
     width: 100% !important;
     max-width: 100%;
 }
-
+.optimtion-inner .col-sm-7 {
+    max-width: 100%;
+}
+.heronew4 .col-sm-8 {
+    max-width: 100%;
+}
+.yesjustprt .col-sm-4 {
+    max-width: 100%;
+}
 .section6 {
     padding-top: 30px;
     padding-bottom: 10px;
