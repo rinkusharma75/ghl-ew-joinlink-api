@@ -1297,10 +1297,7 @@ div#table-section .container .row {
                                             <img src="/images/gzsave1.svg">
                                         </div>
                                     </div>
-                                    <div class="dsply">
-                                        <div class="yotpo bottomLine" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="{{shop.permanent_domain | escape }}" data-product-id="{{ product.id }}" data-product-models="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: 'large' |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}" data-bread-crumbs="{% for tag in product.tags %}{{ tag | escape }};{% endfor %}" style="text-align:center;">
-                                        </div>
-                                    </div>
+                                   
                                     <div class="price-cut">
                                         <h4>Regular Price:$89</h4>
                                         <div class="cut-line"></div>
@@ -1331,7 +1328,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965705774&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
@@ -1359,10 +1356,7 @@ div#table-section .container .row {
                                             <img src="/images/gzsave6.svg">
                                         </div>
                                     </div>
-                                    <div class="dsply">
-                                        <div class="yotpo bottomLine" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="{{shop.permanent_domain | escape }}" data-product-id="{{ product.id }}" data-product-models="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: 'large' |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}" data-bread-crumbs="{% for tag in product.tags %}{{ tag | escape }};{% endfor %}" style="text-align:center;">
-                                        </div>
-                                    </div>
+                                 
                                     <div class="price-cut">
                                         <h4>Regular Price:$534</h4>
                                         <div class="cut-line"></div>
@@ -1393,7 +1387,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965771310&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
@@ -1421,10 +1415,7 @@ div#table-section .container .row {
                                             <img src="/images/gzsave3.svg">
                                         </div>
                                     </div>
-                                    <div class="dsply">
-                                        <div class="yotpo bottomLine" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="{{shop.permanent_domain | escape }}" data-product-id="{{ product.id }}" data-product-models="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: 'large' |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}" data-bread-crumbs="{% for tag in product.tags %}{{ tag | escape }};{% endfor %}" style="text-align:center;">
-                                        </div>
-                                    </div>
+                                    
                                     <div class="price-cut">
                                         <h4>Regular Price:$267</h4>
                                         <div class="cut-line"></div>
@@ -1455,7 +1446,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965738542&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
@@ -1523,7 +1514,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965771310&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
@@ -1585,7 +1576,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965738542&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
 
                                     </div>
                                     <div class="card-icons">
@@ -1647,7 +1638,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965705774&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
@@ -1887,10 +1878,7 @@ div#table-section .container .row {
                                             <img src="/images/gzsave1.svg">
                                         </div>
                                     </div>
-                                    <div class="dsply">
-                                        <div class="yotpo bottomLine" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="{{shop.permanent_domain | escape }}" data-product-id="{{ product.id }}" data-product-models="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: 'large' |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}" data-bread-crumbs="{% for tag in product.tags %}{{ tag | escape }};{% endfor %}" style="text-align:center;">
-                                        </div>
-                                    </div>
+                                   
                                     <div class="price-cut">
                                         <h4>Regular Price:$89</h4>
                                         <div class="cut-line"></div>
@@ -1921,7 +1909,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965705774&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
@@ -1949,10 +1937,7 @@ div#table-section .container .row {
                                             <img src="/images/gzsave6.svg">
                                         </div>
                                     </div>
-                                    <div class="dsply">
-                                        <div class="yotpo bottomLine" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="{{shop.permanent_domain | escape }}" data-product-id="{{ product.id }}" data-product-models="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: 'large' |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}" data-bread-crumbs="{% for tag in product.tags %}{{ tag | escape }};{% endfor %}" style="text-align:center;">
-                                        </div>
-                                    </div>
+                                 
                                     <div class="price-cut">
                                         <h4>Regular Price:$534</h4>
                                         <div class="cut-line"></div>
@@ -1983,7 +1968,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965771310&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
@@ -2011,10 +1996,7 @@ div#table-section .container .row {
                                             <img src="/images/gzsave3.svg">
                                         </div>
                                     </div>
-                                    <div class="dsply">
-                                        <div class="yotpo bottomLine" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="{{shop.permanent_domain | escape }}" data-product-id="{{ product.id }}" data-product-models="{{ product.id }}" data-name="{{ product.title | escape }}" data-url="{{ shop.url }}{{ product.url }}" data-image-url="{{ product.featured_image | product_img_url: 'large' |replace: '?', '%3F' | replace: '&','%26'}}" data-description="{{ product.description | escape }}" data-bread-crumbs="{% for tag in product.tags %}{{ tag | escape }};{% endfor %}" style="text-align:center;">
-                                        </div>
-                                    </div>
+                                    
                                     <div class="price-cut">
                                         <h4>Regular Price:$267</h4>
                                         <div class="cut-line"></div>
@@ -2045,7 +2027,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965738542&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
@@ -2113,7 +2095,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965771310&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
@@ -2175,7 +2157,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965738542&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
 
                                     </div>
                                     <div class="card-icons">
@@ -2237,7 +2219,7 @@ div#table-section .container .row {
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="https://store.liferenu.com/cart/add?id=32704965705774&quantity=1"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
                                         <img src="/images/gzcarddetails.svg">
