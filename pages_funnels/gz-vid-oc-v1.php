@@ -396,11 +396,13 @@ var getvalue = localStorage.getItem("tzoto2")
 </script>
 
 <script>
+	 if(getotodown != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'gzcrosssellOffer',
  'price': getvalue
  });
+	 }
   </script>
 	<script>
 		// dynamically change the page title.
