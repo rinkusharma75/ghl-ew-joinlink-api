@@ -393,10 +393,8 @@ var getvalue = localStorage.getItem("tzoto2")
 
   console.log(getvalue);
 
-</script>
 
-<script>
-	 if(getotodown != null){
+	if(getvalue != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'gzcrosssellOffer',
