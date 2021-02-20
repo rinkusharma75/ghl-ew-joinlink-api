@@ -1379,6 +1379,45 @@ main#MainContent {
 
 }   
 </style>
+<?php
+	/*Clear Cart*/
+	unset($_SESSION['cart']);
+	unset($_SESSION['cartcount']);
+
+
+	$productnames3=array('GLUCOZINE 3 Bottles ');
+$sku3=array('GLUCOZINE');
+$price3=array(39.00);
+$qty3=array(3);
+$shipping3=array(0);
+$subscription3=array(0);
+$monthly3=array(117);
+$ProdImg3 ='https://funnels.liferenu.com/images/3-gluco.png';
+
+	$productnames6=array('GLUCOZINE 6 Bottles');
+$sku6=array('GLUCOZINE');
+$price6=array(29.00);
+$qty6=array(6);
+$shipping6=array(0);
+$subscription6=array(0);
+$monthly6=array(174);
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
+
+$productnames1=array('GLUCOZINE 1 Bottles');
+$sku1=array('GLUCOZINE');
+$price1=array(49.00);
+$qty1=array(1);
+$shipping1=array(0);
+$subscription1=array(0);
+$monthly1=array(49);
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v4';
+
+
+
+	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+	?>
+
  <header>
         <div class="container">
             <div class="row">
@@ -2598,4 +2637,69 @@ main#MainContent {
             $(".panel-group").on("shown.bs.collapse", toggleIcon);
 
         </script>
+
+
+
+ <script>
+			var TIME_TO_SHOW_THINGS = 60; // in seconds
+			var HIDDEN_CONTENT_ID = 'offer-div';
+			var HIDDEN_CONTENT_ID2 = 'headeer';
+			var HIDDEN_CONTENT_ID3 = 'mny';
+			var EMBED_CODE_ID = 'vidalytics_embed_MJKpiu_sR0DIeQOs';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
+
+			function checkVideoTime() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID]) {
+					var player = embeds[EMBED_CODE_ID].player || {};
+					if (player.getCurrentVideoTime) {
+						var currentTime = player.getCurrentVideoTime();
+						if (currentTime >= TIME_TO_SHOW_THINGS) {
+							showHiddenItem();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime, 1000);
+			}
+			checkVideoTime();
+
+			function showHiddenItem() {
+					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
+							 document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
+			}
+		</script>
+
+
+ <script>
+			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+          var HIDDEN_CONTENT_ID1 = 'offer-div2';
+		  	var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
+			var EMBED_CODE_ID1 = 'vZyJarBaPoGgE_j4';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
+
+			function checkVideoTime1() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID1]) {
+					var player1 = embeds[EMBED_CODE_ID1].player || {};
+					if (player1.getCurrentVideoTime) {
+						var currentTime1 = player1.getCurrentVideoTime();
+						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+							showHiddenItem1();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime1, 1000);
+			}
+			checkVideoTime1();
+
+			function showHiddenItem1() {
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+							 document.getElementById(HIDDEN_CONTENT_ID4).style.display = 'block';
+							  document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
+			}
+		</script>
 
