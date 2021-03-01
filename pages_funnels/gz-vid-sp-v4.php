@@ -1,5 +1,93 @@
-		<style>
-		
+<?php $Ouibounce = true; ?>
+<div id="ouibounce-modal">
+<div class="underlay"></div>
+<div class="ouibounce-modal">
+<div class="row">
+<div class="container">
+<h1>WAIT!</h1><br/>
+<p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
+	<div class="prt">
+<p>Click <a href="#" id="grn2">Watch Video</a> to continue watching</p>
+<p>Click<a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5"> Read Transcript</a> to read about the opportunity </p>
+		</div>
+<div class="row">
+	<div class="btrn">
+<div class="col-md-6"><a href="#" class="grn" id="grn">Watch Video</a></div>
+<div class="col-md-6"><a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5" class="pnk">Read Transcript</a></div>
+		</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+	$("#grn").click(function(){
+ $('#ouibounce-modal').hide();
+});
+	$("#grn2").click(function(){
+ $('#ouibounce-modal').hide();
+});
+	
+	</script>
+<!-- OuiBounce Modal -->
+
+<style>
+	.pnk:hover {
+    background: #ff0096;
+}
+	.grn:hover{
+	background:#4fd004;
+	}
+		.prt {
+    margin-top: 55px;
+}
+	.prt p {
+    margin-bottom: 16px;
+    margin-top: 20px;
+}
+	.ouibounce-modal {
+    text-align: center;
+    padding: 19px 20px 50px 30px;
+}
+.ouibounce-modal h1{
+    font-size: 64px;
+    font-weight: bold;
+    color: #f00;
+}
+.ouibounce-modal {
+    font-size: 20px;
+    line-height: 34px !important;
+}
+	
+.btrn a {
+color: #fff;
+    padding: 13px 30px 14px 30px;
+  border-radius: 4px;
+	width: 100% !important;
+display: block;
+	
+}
+.grn {
+background:#51a122;
+	 border-color: rgba(0,0,0,0.2);
+    box-shadow: inset 0 2px 0 rgba(255,255,255,0.0125),0px 2px 2px rgba(0,0,0,0.05);
+    border-top-width: .0625rem;
+    border-bottom-width: 0.3rem;
+    border-style: solid;
+	}
+.pnk {
+    background: #e6118e;
+    border-color: rgba(0,0,0,0.2);
+    box-shadow: inset 0 2px 0 rgba(255,255,255,0.0125),0px 2px 2px rgba(0,0,0,0.05);
+    border-top-width: .0625rem;
+    border-bottom-width: 0.3rem;
+    border-style: solid;
+}
+
+.btrn {
+    width: 100%;
+    margin-top: 6%;
+}		
 		h1,
 	h2,
 	h3,
