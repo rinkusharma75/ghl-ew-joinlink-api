@@ -19,10 +19,10 @@
 </div>
 </div>
 <script>
-	$('#grn').click(){
-		$('#ouibounce-modal').hide();
-		
-	});
+	$("#grn").click(function(){
+ $('#ouibounce-modal').hide();
+});
+	
 	</script>
 <!-- OuiBounce Modal -->
 
