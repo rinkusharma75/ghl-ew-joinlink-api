@@ -10,7 +10,7 @@
 <p>Click<a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5"> Read Transcript</a> to read about the opportunity </p>
 <div class="row">
 	<div class="btrn">
-<div class="col-md-6"><a href="" class="grn" id="grn">Watch Video</a></div>
+<div class="col-md-6"><a href="#" class="grn" id="grn">Watch Video</a></div>
 <div class="col-md-6"><a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5" class="pnk">Read Transcript</a></div>
 		</div>
 </div>
