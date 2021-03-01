@@ -32,6 +32,12 @@
 <!-- OuiBounce Modal -->
 
 <style>
+	.pnk:hover {
+    background: #ff0096;
+}
+	.grn:hover{
+	background:#4fd004;
+	}
 		.prt {
     margin-top: 55px;
 }
