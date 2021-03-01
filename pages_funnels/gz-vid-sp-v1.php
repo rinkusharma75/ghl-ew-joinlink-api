@@ -42,7 +42,7 @@
    
     color: #fff;
     padding: 13px 30px 14px 30px;
-    border: 1px solid #ddd;
+   
     
     border-radius: 4px;
 
@@ -50,12 +50,14 @@
 .grn {
 background:#51a122;
 	box-shadow:  0 3px 5px #51a122;
+	
 
 
 }
 .pnk{
  background: #e6118e;
 	box-shadow:  0 3px 5px #e6118e;
+	 border: 1px solid #e6118e;
 
 
 }
