@@ -11,6 +11,7 @@
 <div class="row">
 	<div class="btrn">
 <div class="col-md-6"><a href="#video-setion" class="grn">Watch Video</a></div>
+		  <button type="button" class="btn btn-default" data-dismiss="modal">Watch Video</button>
 <div class="col-md-6"><a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5" class="pnk">Read Transcript</a></div>
 		</div>
 </div>
