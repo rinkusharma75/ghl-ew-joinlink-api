@@ -2,7 +2,18 @@
 <div id="ouibounce-modal">
 <div class="underlay"></div>
 <div class="ouibounce-modal">
-Content/divs here
+<div class="row">
+<div class="container">
+<h1>WAIT!</h1>
+<p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
+<p>Click <a href="">Watch Video</a> to continue watching
+<p>Click<a href=""> Read Transcript</a> to read about the opportunity </p>
+<div class="row">
+<a href="">Watch Video</a>
+<a href="">Read Transcript</a>
+</div>
+</div>
+</div>
 </div>
 </div>
 
