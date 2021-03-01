@@ -10,8 +10,8 @@
 <p>Click<a href=""> Read Transcript</a> to read about the opportunity </p>
 <div class="row">
 	<div class="btrn">
-<div class="col-md-6"><a href="">Watch Video</a></div>
-<div class="col-md-6"><a href="">Read Transcript</a></div>
+<div class="col-md-6"><a href="#video-setion">Watch Video</a></div>
+<div class="col-md-6"><a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5">Read Transcript</a></div>
 		</div>
 </div>
 </div>
@@ -426,7 +426,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 			</div>
 		</header>
 
-		<div class="video-setion">
+		<div class="video-setion" id="video-setion">
 <div id="vidalytics_embed_JV26Rh67Mp6HYPmG" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
