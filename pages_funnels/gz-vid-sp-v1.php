@@ -51,7 +51,7 @@ color: #fff;
   border-radius: 4px;
 	width: 100% !important;
 display: block;
-	border-color:rgba(0,0,0,0.2)
+	
 }
 .grn {
 background:#51a122;
@@ -63,7 +63,10 @@ background:#51a122;
 .pnk{
  background: #e6118e;
 	box-shadow:  0 3px 5px #e6118e;
-	 border: 1px solid #e6118e;
+	border-color:rgba(0,0,0,0.2)
+	box-shadow: inset 0 1px 0 rgba(255,255,255,0.0125),0 1px 1px rgba(0,0,0,0.05);
+border-top-width: .0625rem;
+border-bottom-width: calc(.2rem + .0625rem);
 
 
 }
