@@ -6,8 +6,8 @@
 <div class="container">
 <h1>WAIT!</h1><br/>
 <p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
-<p>Click <a href="">Watch Video</a> to continue watching</p>
-<p>Click<a href=""> Read Transcript</a> to read about the opportunity </p>
+<p>Click <a href="#video-setion">Watch Video</a> to continue watching</p>
+<p>Click<a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5"> Read Transcript</a> to read about the opportunity </p>
 <div class="row">
 	<div class="btrn">
 <div class="col-md-6"><a href="#video-setion" class="grn">Watch Video</a></div>
