@@ -22,7 +22,7 @@
 	$('#grn').click(){
 		$('#ouibounce-modal').hide();
 		
-	}
+	});
 	</script>
 <!-- OuiBounce Modal -->
 
