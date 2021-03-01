@@ -10,8 +10,8 @@
 <p>Click<a href=""> Read Transcript</a> to read about the opportunity </p>
 <div class="row">
 	<div class="btrn">
-<div class="col-md-6"><a href="#video-setion">Watch Video</a></div>
-<div class="col-md-6"><a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5">Read Transcript</a></div>
+<div class="col-md-6 grn"><a href="#video-setion">Watch Video</a></div>
+<div class="col-md-6 pnk"><a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5">Read Transcript</a></div>
 		</div>
 </div>
 </div>
@@ -47,15 +47,15 @@
     border-radius: 4px;
 
 }
-.btrn a:first-child {
-background:#e6118e;
-	box-shadow:  0 3px 5px #e6118e;
+.grn {
+background:#51a122;
+	box-shadow:  0 3px 5px #51a122;
 
 
 }
-.btrn a:last-child {
- background: #51a122;
-	box-shadow:  0 3px 5px #51a122;
+.pnk{
+ background: #e6118e;
+	box-shadow:  0 3px 5px #e6118e;
 
 
 }
