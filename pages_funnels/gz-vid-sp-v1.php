@@ -8,9 +8,7 @@
 <p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
 	<br/>
 <p>Click <a href="">Watch Video</a> to continue watching</p>
-	<br/>
 <p>Click<a href=""> Read Transcript</a> to read about the opportunity </p>
-	<br/>
 <div class="row">
 	<div class="btrn">
 <div class="col-md-6"><a href="">Watch Video</a></div>
