@@ -46,14 +46,12 @@
 }
 	
 .btrn a {
-
-   
-    color: #fff;
+color: #fff;
     padding: 13px 30px 14px 30px;
-   
-    
-    border-radius: 4px;
-
+  border-radius: 4px;
+	width: 100% !important;
+display: block;
+	border-color:rgba(0,0,0,0.2)
 }
 .grn {
 background:#51a122;
