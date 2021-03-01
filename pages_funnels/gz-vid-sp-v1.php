@@ -10,8 +10,8 @@
 <p>Click<a href=""> Read Transcript</a> to read about the opportunity </p>
 <div class="row">
 	<div class="btrn">
-<a href="">Watch Video</a>
-<a href="">Read Transcript</a>
+<div class="col-md-6"><a href="">Watch Video</a></div>
+<div class="col-md-6"><a href="">Read Transcript</a></div>
 		</div>
 </div>
 </div>
@@ -27,7 +27,7 @@
     text-align: center;
     padding: 19px 20px 40px 30px;
 }
-.ouibounce-modal {
+.ouibounce-modal h1{
     font-size: 50px;
     font-weight: bold;
     color: #f00;
