@@ -32,7 +32,13 @@
 <!-- OuiBounce Modal -->
 
 <style>
-		
+		.prt {
+    margin-top: 55px;
+}
+	.prt p {
+    margin-bottom: 16px;
+    margin-top: 20px;
+}
 	.ouibounce-modal {
     text-align: center;
     padding: 19px 20px 50px 30px;
