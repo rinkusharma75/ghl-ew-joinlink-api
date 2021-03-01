@@ -6,7 +6,6 @@
 <div class="container">
 <h1>WAIT!</h1><br/>
 <p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
-	<br/>
 <p>Click <a href="">Watch Video</a> to continue watching</p>
 <p>Click<a href=""> Read Transcript</a> to read about the opportunity </p>
 <div class="row">
@@ -26,7 +25,7 @@
 		
 	.ouibounce-modal {
     text-align: center;
-    padding: 19px 20px 40px 30px;
+    padding: 19px 20px 50px 30px;
 }
 .ouibounce-modal h1{
     font-size: 50px;
@@ -44,17 +43,19 @@
     color: #fff;
     padding: 13px 30px 14px 30px;
     border: 1px solid #ddd;
-    box-shadow: 0px 0 11px 0px #ddd;
+    
     border-radius: 4px;
 
 }
 .btrn a:first-child {
 background:#e6118e;
+	box-shadow:  0 3px 5px #e6118e;
 
 
 }
 .btrn a:last-child {
  background: #51a122;
+	box-shadow:  0 3px 5px #51a122;
 
 
 }
