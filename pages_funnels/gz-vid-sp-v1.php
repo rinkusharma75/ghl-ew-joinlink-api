@@ -36,6 +36,33 @@
     font-size: 20px;
     line-height: 34px !important;
 }
+	
+.btrn a {
+
+   
+    color: #fff;
+    padding: 13px 30px 14px 30px;
+    border: 1px solid #ddd;
+    box-shadow: 0px 0 11px 0px #ddd;
+    border-radius: 4px;
+
+}
+.btrn a:first-child {
+background:#e6118e;
+
+
+}
+.btrn a:last-child {
+ background: #51a122;
+
+
+}
+
+.btrn {
+    width: 100%;
+    margin-top: 6%;
+}
+
 		h1,
 	h2,
 	h3,
