@@ -55,11 +55,12 @@ display: block;
 }
 .grn {
 background:#51a122;
-	box-shadow:  0 3px 5px #51a122;
-	
-
-
-}
+	 border-color: rgba(0,0,0,0.2);
+    box-shadow: inset 0 2px 0 rgba(255,255,255,0.0125),0px 2px 2px rgba(0,0,0,0.05);
+    border-top-width: .0625rem;
+    border-bottom-width: 0.3rem;
+    border-style: solid;
+	}
 .pnk {
     background: #e6118e;
     border-color: rgba(0,0,0,0.2);
