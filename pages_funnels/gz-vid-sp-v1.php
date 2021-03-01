@@ -4,10 +4,13 @@
 <div class="ouibounce-modal">
 <div class="row">
 <div class="container">
-<h1>WAIT!</h1>
+<h1>WAIT!</h1><br/>
 <p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
-<p>Click <a href="">Watch Video</a> to continue watching
+	<br/>
+<p>Click <a href="">Watch Video</a> to continue watching</p>
+	<br/>
 <p>Click<a href=""> Read Transcript</a> to read about the opportunity </p>
+	<br/>
 <div class="row">
 	<div class="btrn">
 <div class="col-md-6"><a href="">Watch Video</a></div>
