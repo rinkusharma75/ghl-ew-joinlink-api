@@ -9,8 +9,10 @@
 <p>Click <a href="">Watch Video</a> to continue watching
 <p>Click<a href=""> Read Transcript</a> to read about the opportunity </p>
 <div class="row">
+	<div class="btrn">
 <a href="">Watch Video</a>
 <a href="">Read Transcript</a>
+		</div>
 </div>
 </div>
 </div>
