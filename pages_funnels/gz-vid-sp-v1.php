@@ -23,6 +23,19 @@
 
 <style>
 		
+	.ouibounce-modal {
+    text-align: center;
+    padding: 19px 20px 40px 30px;
+}
+.ouibounce-modal {
+    font-size: 50px;
+    font-weight: bold;
+    color: #f00;
+}
+.ouibounce-modal {
+    font-size: 20px;
+    line-height: 34px !important;
+}
 		h1,
 	h2,
 	h3,
