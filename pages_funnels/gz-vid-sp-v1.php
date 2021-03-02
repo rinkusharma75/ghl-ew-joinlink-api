@@ -903,7 +903,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 
 
  <script>
-			var TIME_TO_SHOW_THINGS = 60; // in seconds
+			var TIME_TO_SHOW_THINGS = 2330; // in seconds
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
@@ -935,7 +935,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 2330; // in seconds
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
