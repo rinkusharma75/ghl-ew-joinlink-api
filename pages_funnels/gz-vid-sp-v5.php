@@ -1438,7 +1438,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
     <!-- Hero -->
 
-    <section class="hero">
+    <!--section class="hero">
         <div class="container">
             <div class="row">
                 <div class="hero-inners">
@@ -1459,7 +1459,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
             </div>
         </div>
 
-    </section>
+    </section-->
     <!-- /Hero -->
      
      <div class="tablesection">
