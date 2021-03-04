@@ -113,6 +113,13 @@ span.undervideo {
     padding: 20px;
 }
 
+		.elHeadline {
+    padding: 10px;
+}
+		.elHeadline b {
+    color: rgb(92, 174, 39);
+			font-size:30px;
+}
 .fotter {
     padding-top: 45px;
     padding-bottom: 40px;
@@ -536,8 +543,7 @@ width:100%;
                          </div>
                          <div class="price oneprices">
                              <h3>$49.99</h3>
-				 <h1 class="elHeadline" style="text-align: center; font-size: 32px; 
-			color: rgb(228, 59, 44); background-color: rgb(36, 36, 36);" data-bold="inherit" data-gramm="false" contenteditable="false">
+				 <h1 class="elHeadline" style="text-align: center; background-color: rgb(36, 36, 36);">
 					 <b>Sale Price: $49.99<br></b></h1>
                          </div>
                         <div class="yes-add">
