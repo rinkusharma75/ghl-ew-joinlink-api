@@ -536,6 +536,9 @@ width:100%;
                          </div>
                          <div class="price oneprices">
                              <h3>$49.99</h3>
+				 <h1 class="elHeadline" style="text-align: center; font-size: 32px; 
+			color: rgb(228, 59, 44); background-color: rgb(36, 36, 36);" data-bold="inherit" data-gramm="false" contenteditable="false">
+					 <b>Sale Price: $49.99<br></b></h1>
                          </div>
                         <div class="yes-add">
 						                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
