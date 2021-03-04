@@ -486,6 +486,8 @@ width:100%;
                          </div>
                           <div class="price-red twored">
                              <h3>$179.94</h3>
+				   <h1 class="elHeadline" style="text-align: center; background-color: rgb(36, 36, 36);">
+					 <b>Sale Price: $179.94<br></b></h1>
                          </div>
                         <div class="yes-add">
 				<button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
@@ -602,6 +604,8 @@ width:100%;
                          </div>
                            <div class="price-red thired">
                              <h3>104.97</h3>
+				   <h1 class="elHeadline" style="text-align: center; background-color: rgb(36, 36, 36);">
+					 <b>Sale Price: $104.97<br></b></h1>
                          </div>
                         <div class="yes-add">
 										<button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
