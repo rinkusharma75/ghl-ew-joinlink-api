@@ -290,8 +290,29 @@ span.undervideo {
     margin-bottom: 18px;
     font-size: 20px;
 }
+.sale_price h3 {
+    text-align: center;
+    font-size: 32px;
+    background-color: rgb(36, 36, 36);
+    color: rgb(92, 174, 39);
+    font-weight: 700;
+    padding: 10px 0px;
+}
+.sale_price {
+    margin-bottom: 35px;
+}
+.twored h3 {
+    display: none;
+}
+.thired h3 {
+    display: none;
+}
+.firstbottle .bottle1-img img {
+    width: 139px;
+}
+        
 .twored {
-    margin-bottom: 95px;
+    margin-bottom: 62px;
 }
 .yes-add button:hover {
     background-color: #4f7b36;
