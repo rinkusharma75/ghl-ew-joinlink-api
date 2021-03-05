@@ -33,8 +33,8 @@ $Shipping = 0;
 $ShippingAS = 0;
 ?>
 
-	<style>
-	  .header-oto {
+<style>
+    .header-oto {
     background-color: rgb(0, 0, 0);
     padding-top: 30px;
     padding-bottom: 25px;
@@ -384,429 +384,507 @@ width:100%;
 
 
 </style>
-	
-	
 
-    <div class="header-oto">
-        <div class="container">
-            <div class="row">
-                <div class="oto-icons">
-                    <img src="https://www.liferenu.co/hosted/images/83/235ec981c04aacb61ba1ceb821cd77/step2.png">
-                </div>
 
-                <div class="stop-text">
-                    <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>STOP!</b> YOUR ORDER IS NOT COMPLETE !</p>
-                </div>
-                <div class="back-button">
-                    <p>**Do Not Hit the Back Button Or Exit This Page or You Could <br> Be Double Charged**</p>
-                </div>
 
+<div class="header-oto">
+    <div class="container">
+        <div class="row">
+            <div class="oto-icons">
+                <img src="https://www.liferenu.co/hosted/images/83/235ec981c04aacb61ba1ceb821cd77/step2.png">
+            </div>
+
+            <div class="stop-text">
+                <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>STOP!</b> YOUR ORDER IS NOT COMPLETE !</p>
+            </div>
+            <div class="back-button">
+                <p>**Do Not Hit the Back Button Or Exit This Page or You Could <br> Be Double Charged**</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<section class="section-padding parallax bg-image-2 sections">
+    <div class="container">
+        <div class="row">
+            <div class="vedio-watch">
+                <div class="deskt">
+                    <div class="click-play">
+                        <p>Click Play To Watch Video Then Follow <br>the Instructions Below of the Video</p>
+                    </div>
+                    <div class="up-on">
+                        <p>(Instructions Will Pop Up below of the Video When Complete)</p>
+                    </div>
+                </div>
+                <div class="mobss">
+                    <div class="click-play">
+                        <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
+                    </div>
+                    <div class="up-on">
+                        <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
+</section>
+
+<div class="vedio-section">
+    <div id="vidalytics_embed_vL51rbFbKQ0gy3yw" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+    <script type="text/javascript">
+        (function(v, i, d, a, l, y, t, c, s) {
+            y = '_' + d.toLowerCase();
+            c = d + 'L';
+            if (!v[d]) {
+                v[d] = {};
+            }
+            if (!v[c]) {
+                v[c] = {};
+            }
+            if (!v[y]) {
+                v[y] = {};
+            }
+            var vl = 'Loader',
+                vli = v[y][vl],
+                vsl = v[c][vl + 'Script'],
+                vlf = v[c][vl + 'Loaded'],
+                ve = 'Embed';
+            if (!vsl) {
+                vsl = function(u, cb) {
+                    if (t) {
+                        cb();
+                        return;
+                    }
+                    s = i.createElement("script");
+                    s.type = "text/javascript";
+                    s.async = 1;
+                    s.src = u;
+                    if (s.readyState) {
+                        s.onreadystatechange = function() {
+                            if (s.readyState === "loaded" || s.readyState == "complete") {
+                                s.onreadystatechange = null;
+                                vlf = 1;
+                                cb();
+                            }
+                        };
+                    } else {
+                        s.onload = function() {
+                            vlf = 1;
+                            cb();
+                        };
+                    }
+                    i.getElementsByTagName("head")[0].appendChild(s);
+                };
+            }
+            vsl(l + 'loader.min.js', function() {
+                if (!vli) {
+                    var vlc = v[c][vl];
+                    vli = new vlc();
+                }
+                vli.loadScript(l + 'player.min.js', function() {
+                    var vec = v[d][ve];
+                    t = new vec();
+                    t.run(a);
+                });
+            });
+        })(window, document, 'Vidalytics', 'vidalytics_embed_vL51rbFbKQ0gy3yw', 'https://quick.vidalytics.com/embeds/t4218U2g/vL51rbFbKQ0gy3yw/');
+
+    </script>
 
 
-    <section class="section-padding parallax bg-image-2 sections">
-        <div class="container">
-            <div class="row">
-                <div class="vedio-watch">
-                  	<div class="deskt">
-        <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions Below of the Video</p>
-        </div>
-        <div class="up-on">
-            <p>(Instructions Will Pop Up below of the Video When Complete)</p>
-        </div>
-		</div>
-		<div class="mobss">
-        <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
-        </div>
-        <div class="up-on">
-            <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
-        </div>
-		</div>
-    </div>
-	    </div>
-		    </div>
-			</section>
-               
-               <div class="vedio-section">
-     <div id="vidalytics_embed_vL51rbFbKQ0gy3yw" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
-<script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_vL51rbFbKQ0gy3yw', 'https://quick.vidalytics.com/embeds/t4218U2g/vL51rbFbKQ0gy3yw/');
-</script>
+
+
+</div>
+
+
+<div class="mob">
+
+    <div id="B1qfc4C4FAmOm7kp" style="width: 100%; position:relative; padding-top: 175%;"></div>
+    <script type="text/javascript">
+        (function(v, i, d, a, l, y, t, c, s) {
+            y = '_' + d.toLowerCase();
+            if (!v[y]) {
+                v[y] = {}
+            }
+            if (!v[y].embeds) {
+                v[y].embeds = {}
+            }
+            t = function() {
+                if (v[d] && v[d].Embed) {
+                    var ve = v[d].Embed;
+                    c = new ve();
+                    c.run(a);
+                    c.loadCss();
+                } else {
+                    setTimeout(t, 1000)
+                }
+            };
+            s = new XMLHttpRequest();
+            s.open("GET", l + '?ac=' + (new Date()).getTime(), true);
+            s.onreadystatechange = function() {
+                if (s.readyState == 4) {
+                    if ((s.status == 200 || s.status == 304)) {
+                        var sd = JSON.parse(s.responseText);
+                        v[y].embeds[a] = {
+                            type: "video",
+                            options: sd
+                        };
+                        t();
+                    }
+                }
+            };
+            s.send();
+        })(window, document, 'Vidalytics', 'B1qfc4C4FAmOm7kp', 'https://quick.vidalytics.com/embeds/t4218U2g/B1qfc4C4FAmOm7kp/player.settings.json');
+
+    </script>
 
 
 
 
-               </div>
-			   
-			   
-			   <div class="mob">
-			   
-	<div id="B1qfc4C4FAmOm7kp" style="width: 100%; position:relative; padding-top: 175%;"></div>
-<script type="text/javascript">
-    (function (v, i, d, a, l, y, t, c, s) {
-        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'B1qfc4C4FAmOm7kp', 'https://quick.vidalytics.com/embeds/t4218U2g/B1qfc4C4FAmOm7kp/player.settings.json');
-</script>
+
+
+</div>
 
 
 
 
-			   
-			   
-			   </div>
-			   
-			   
-            
-            
 
 
-   
-    <section class="table-section" id="tbl" style="display:none;">
-        <div class="container">
-            <div class="row">
-			
-			<div class="mobs">
-			
-			                 
-                       <div class="col-sm-4">
-                       
-                     <div class="table-boxs">
-                        <div class="most-poplar">
-                            <h3>MOST POPULAR</h3>
-                        </div>
-                         <div class="ignite-heading">
-                             <h3>GLUCOZINE</h3>
-                         </div>
-                         <div class="ignite-text">
-                             <p>6 Bottle</p>
-                         </div>
-                         <div class="bottle-img">
-                             <img src="/images/gl6.png">
-                         </div>
-                         <div class="price">
-                             <h3>$29.99/Each</h3>
-                         </div>
-                          <div class="price-red twored">
-                             <h3>$179.94</h3>
-                         </div>
-                         
-                         <div class="sale_price">
-                           <h3>Sale Price: $179.94</h3>  
-                         </div>
-                         
-                        <div class="yes-add">
-				<button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
-                        </div>
-                        <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
-                        </div>
-                     </div>
-                 </div>
-                 
-                       <div class="col-sm-4 firstbottle">
-                     <div class="table-box">
-                         <div class="ignite-heading">
-                              <h3>GLUCOZINE</h3>
-                         </div>
-                         <div class="ignite-text">
-                              <p>3 Bottle</p>
-                         </div>
-                         <div class="bottle3-img">
-                             <img src="/images/gl3.png">
-                         </div>
-                         <div class="price">
-                             <h3>$34.99/Each</h3>
-                         </div>
-                           <div class="price-red thired">
-                             <h3>104.97</h3>
-                         </div>
-                           <div class="sale_price">
-                           <h3>Sale Price: $104.97</h3>  
-                         </div>
-                         
-                        <div class="yes-add">
-										<button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
-                        </div>
-                        <div class="need-this">
-                                <a  href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
-                        </div>
-                     </div>
-                 </div>
-			  <div class="col-sm-4 firstbottle">
-                     <div class="table-box">
-                         <div class="ignite-heading">
-                             <h3>GLUCOZINE</h3>
-                         </div>
-                         <div class="ignite-text">
-                             <p>1 Bottle</p>
-                         </div>
-                         <div class="bottle1-img">
-                             <img src="/images/gl1.png">
-                         </div>
-                         <div class="price oneprices">
-                             <h3>$49.99</h3>
-                         </div>
+
+<section class="table-section" id="tbl" style="display:none;">
+    <div class="container">
+        <div class="row">
+            <div class="table-inner">
+                <div class="mobs">
+
+
+                    <div class="col-sm-4">
+
+                        <div class="table-boxs">
+                            <div class="most-poplar">
+                                <h3>MOST POPULAR</h3>
+                            </div>
+                            <div class="ignite-heading">
+                                <h3>GLUCOZINE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>6 Bottle</p>
+                            </div>
+                            <div class="bottle-img">
+                                <img src="/images/gl6.png">
+                            </div>
+                            <div class="price">
+                                <h3>$29.99/Each</h3>
+                            </div>
+                            <div class="price-red twored">
+                                <h3>$179.94</h3>
+                            </div>
+
                             <div class="sale_price">
-                           <h3>Sale Price: $49.99</h3>  
-                         </div>
-                        <div class="yes-add">
-						                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
+                                <h3>Sale Price: $179.94</h3>
+                            </div>
 
+                            <div class="yes-add">
+                                <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
+                            </div>
+                            <div class="need-this">
+                                <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
+                            </div>
                         </div>
-                        <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
-                        </div>
-                     </div>
-                 </div>
-			
-			
-			
-			
-			</div>
-			
-			
-                <div class="table-inner">
-             
-                 <div class="desk">
-                          <div class="col-sm-4 firstbottle">
-                     <div class="table-box">
-                         <div class="ignite-heading">
-                             <h3>GLUCOZINE</h3>
-                         </div>
-                         <div class="ignite-text">
-                             <p>1 Bottle</p>
-                         </div>
-                         <div class="bottle1-img">
-                             <img src="/images/gl1.png">
-                         </div>
-                         <div class="price oneprices">
-                             <h3>$49.99</h3>
-                         </div>
-                            <div class="sale_price">
-                           <h3>Sale Price: $49.99</h3>  
-                         </div>
-                        <div class="yes-add">
-						                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
+                    </div>
 
-                        </div>
-                        <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
-                        </div>
-                     </div>
-                 </div>
-                      
-                       <div class="col-sm-4">
-                       
-                     <div class="table-boxs">
-                        <div class="most-poplar">
-                            <h3>MOST POPULAR</h3>
-                        </div>
-                         <div class="ignite-heading">
-                             <h3>GLUCOZINE</h3>
-                         </div>
-                         <div class="ignite-text">
-                             <p>6 Bottle</p>
-                         </div>
-                         <div class="bottle-img">
-                             <img src="/images/gl6.png">
-                         </div>
-                         <div class="price">
-                             <h3>$29.99/Each</h3>
-                         </div>
-                          <div class="price-red twored">
-                             <h3>$179.94</h3>
-                         </div>
+                    <div class="col-sm-4 firstbottle">
+                        <div class="table-box">
+                            <div class="ignite-heading">
+                                <h3>GLUCOZINE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>3 Bottle</p>
+                            </div>
+                            <div class="bottle3-img">
+                                <img src="/images/gl3.png">
+                            </div>
+                            <div class="price">
+                                <h3>$34.99/Each</h3>
+                            </div>
+                            <div class="price-red thired">
+                                <h3>104.97</h3>
+                            </div>
                             <div class="sale_price">
-                           <h3>Sale Price: $179.94</h3>  
-                         </div>
-                        <div class="yes-add">
-				<button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
-                        </div>
-                        <div class="need-this">
+                                <h3>Sale Price: $104.97</h3>
+                            </div>
+
+                            <div class="yes-add">
+                                <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
+                            </div>
+                            <div class="need-this">
                                 <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
+                            </div>
                         </div>
-                     </div>
-                 </div>
-                 
-                       <div class="col-sm-4 firstbottle">
-                     <div class="table-box">
-                         <div class="ignite-heading">
-                              <h3>GLUCOZINE</h3>
-                         </div>
-                         <div class="ignite-text">
-                              <p>3 Bottle</p>
-                         </div>
-                         <div class="bottle3-img">
-                             <img src="/images/gl3.png">
-                         </div>
-                         <div class="price">
-                             <h3>$34.99/Each</h3>
-                         </div>
-                           <div class="price-red thired">
-                             <h3>104.97</h3>
-                         </div>
-                          <div class="sale_price">
-                           <h3>Sale Price: $104.97</h3>  
-                         </div>
-                        <div class="yes-add">
-										<button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
-                        </div>
-                        <div class="need-this">
+                    </div>
+                    <div class="col-sm-4 firstbottle">
+                        <div class="table-box">
+                            <div class="ignite-heading">
+                                <h3>GLUCOZINE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>1 Bottle</p>
+                            </div>
+                            <div class="bottle1-img">
+                                <img src="/images/gl1.png">
+                            </div>
+                            <div class="price oneprices">
+                                <h3>$49.99</h3>
+                            </div>
+                            <div class="sale_price">
+                                <h3>Sale Price: $49.99</h3>
+                            </div>
+                            <div class="yes-add">
+                                <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
+
+                            </div>
+                            <div class="need-this">
                                 <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
+                            </div>
                         </div>
-                     </div>
-                 </div>
-				 </div>
+                    </div>
+
+
+
+
+                </div>
+
+
+
+
+                <div class="desk">
+                    <div class="col-sm-4 firstbottle">
+                        <div class="table-box">
+                            <div class="ignite-heading">
+                                <h3>GLUCOZINE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>1 Bottle</p>
+                            </div>
+                            <div class="bottle1-img">
+                                <img src="/images/gl1.png">
+                            </div>
+                            <div class="price oneprices">
+                                <h3>$49.99</h3>
+                            </div>
+                            <div class="sale_price">
+                                <h3>Sale Price: $49.99</h3>
+                            </div>
+                            <div class="yes-add">
+                                <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
+
+                            </div>
+                            <div class="need-this">
+                                <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4">
+
+                        <div class="table-boxs">
+                            <div class="most-poplar">
+                                <h3>MOST POPULAR</h3>
+                            </div>
+                            <div class="ignite-heading">
+                                <h3>GLUCOZINE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>6 Bottle</p>
+                            </div>
+                            <div class="bottle-img">
+                                <img src="/images/gl6.png">
+                            </div>
+                            <div class="price">
+                                <h3>$29.99/Each</h3>
+                            </div>
+                            <div class="price-red twored">
+                                <h3>$179.94</h3>
+                            </div>
+                            <div class="sale_price">
+                                <h3>Sale Price: $179.94</h3>
+                            </div>
+                            <div class="yes-add">
+                                <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
+                            </div>
+                            <div class="need-this">
+                                <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 firstbottle">
+                        <div class="table-box">
+                            <div class="ignite-heading">
+                                <h3>GLUCOZINE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>3 Bottle</p>
+                            </div>
+                            <div class="bottle3-img">
+                                <img src="/images/gl3.png">
+                            </div>
+                            <div class="price">
+                                <h3>$34.99/Each</h3>
+                            </div>
+                            <div class="price-red thired">
+                                <h3>104.97</h3>
+                            </div>
+                            <div class="sale_price">
+                                <h3>Sale Price: $104.97</h3>
+                            </div>
+                            <div class="yes-add">
+                                <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
+                            </div>
+                            <div class="need-this">
+                                <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
-    </section>
-
-
-    <div class="fotter clearfix">
-        <div class="liferenu-logo">
-            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
-        </div>
-        <div class="copyright">
-            <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
-        </div>
-        <div class="termslist">
-           <ul>
-							<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
-							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
-						</ul>
-        </div>
     </div>
-  <script>
-			var TIME_TO_SHOW_THINGS = 1095; // in seconds
-			var HIDDEN_CONTENT_ID = 'tbl';
-					var EMBED_CODE_ID = 'vidalytics_embed_r53EBdb5bLcfI6iu';
-			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
-
-			function checkVideoTime() {
-				var embeds = (_vidalytics || {}).embeds || {};
-				if (embeds[EMBED_CODE_ID]) {
-					var player = embeds[EMBED_CODE_ID].player || {};
-					if (player.getCurrentVideoTime) {
-						var currentTime = player.getCurrentVideoTime();
-						if (currentTime >= TIME_TO_SHOW_THINGS) {
-							showHiddenItem();
-							return;
-						}
-					}
-				}
-				setTimeout(checkVideoTime, 1000);
-			}
-			checkVideoTime();
-
-			function showHiddenItem() {
-					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-                           $('#manframs').addClass('expand');
-			}
-		</script>
+</section>
 
 
- <script>
-			var TIME_TO_SHOW_THINGS1 = 1095; // in seconds
-          var HIDDEN_CONTENT_ID1 = 'tbl';
-		  	var HIDDEN_CONTENT_ID4 = 'headeer';
-			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'B1qfc4C4FAmOm7kp';
-			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
-
-			function checkVideoTime1() {
-				var embeds = (_vidalytics || {}).embeds || {};
-				if (embeds[EMBED_CODE_ID1]) {
-					var player1 = embeds[EMBED_CODE_ID1].player || {};
-					if (player1.getCurrentVideoTime) {
-						var currentTime1 = player1.getCurrentVideoTime();
-						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
-							showHiddenItem1();
-							return;
-						}
-					}
-				}
-				setTimeout(checkVideoTime1, 1000);
-			}
-			checkVideoTime1();
-
-			function showHiddenItem1() {
-                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
-						 $('#manframs').addClass('expand');
-			}
-		</script>
+<div class="fotter clearfix">
+    <div class="liferenu-logo">
+        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
+    </div>
+    <div class="copyright">
+        <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+    </div>
+    <div class="termslist">
+        <ul>
+            <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+            <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+        </ul>
+    </div>
+</div>
 <script>
-  $('#button-18449-101').click(function(){
-localStorage.setItem('tzoto2' , "49.00" );
-});
-   
-  </script>
+    var TIME_TO_SHOW_THINGS = 1095; // in seconds
+    var HIDDEN_CONTENT_ID = 'tbl';
+    var EMBED_CODE_ID = 'vidalytics_embed_r53EBdb5bLcfI6iu';
+    var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
+
+    function checkVideoTime() {
+        var embeds = (_vidalytics || {}).embeds || {};
+        if (embeds[EMBED_CODE_ID]) {
+            var player = embeds[EMBED_CODE_ID].player || {};
+            if (player.getCurrentVideoTime) {
+                var currentTime = player.getCurrentVideoTime();
+                if (currentTime >= TIME_TO_SHOW_THINGS) {
+                    showHiddenItem();
+                    return;
+                }
+            }
+        }
+        setTimeout(checkVideoTime, 1000);
+    }
+    checkVideoTime();
+
+    function showHiddenItem() {
+        document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+        $('#manframs').addClass('expand');
+    }
+
+</script>
+
 
 <script>
-  $('#button-61375-139').click(function(){
-localStorage.setItem('tzoto2' , "179.94" );
-});
-   
-  
-  </script>
-  <script>
-  $('#button-61375-1391').click(function(){
-localStorage.setItem('tzoto2' , "179.94" );
-});
-   
-  
-  </script>
-<script>
-  $('#button-96581-171').click(function(){
-localStorage.setItem('tzoto2' , "104.97" );
-});
-   
-  </script>
-<script>
-  $('#button-96581-1721').click(function(){
-localStorage.setItem('tzoto2' , "104.97" );
-});
-   
-  </script>
-<script>
+    var TIME_TO_SHOW_THINGS1 = 1095; // in seconds
+    var HIDDEN_CONTENT_ID1 = 'tbl';
+    var HIDDEN_CONTENT_ID4 = 'headeer';
+    var HIDDEN_CONTENT_ID5 = 'mny';
+    var EMBED_CODE_ID1 = 'B1qfc4C4FAmOm7kp';
+    var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
-var getoto1 = localStorage.getItem("tzoto1")
-console.log(getoto1);
-  if(getoto1 != null){
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'TZOTO1',
- 'otoprice': getoto1
- });
-  }
-  
-  
-var getotodown = localStorage.getItem("tzotodown")
-console.log(getotodown);
-  if(getotodown != null){
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'TZOTODOWN',
- 'downprice': getotodown
- });  
-  }
-  </script>
-	
-	  
+    function checkVideoTime1() {
+        var embeds = (_vidalytics || {}).embeds || {};
+        if (embeds[EMBED_CODE_ID1]) {
+            var player1 = embeds[EMBED_CODE_ID1].player || {};
+            if (player1.getCurrentVideoTime) {
+                var currentTime1 = player1.getCurrentVideoTime();
+                if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+                    showHiddenItem1();
+                    return;
+                }
+            }
+        }
+        setTimeout(checkVideoTime1, 1000);
+    }
+    checkVideoTime1();
+
+    function showHiddenItem1() {
+        document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+        $('#manframs').addClass('expand');
+    }
+
+</script>
+<script>
+    $('#button-18449-101').click(function() {
+        localStorage.setItem('tzoto2', "49.00");
+    });
+
+</script>
+
+<script>
+    $('#button-61375-139').click(function() {
+        localStorage.setItem('tzoto2', "179.94");
+    });
+
+</script>
+<script>
+    $('#button-61375-1391').click(function() {
+        localStorage.setItem('tzoto2', "179.94");
+    });
+
+</script>
+<script>
+    $('#button-96581-171').click(function() {
+        localStorage.setItem('tzoto2', "104.97");
+    });
+
+</script>
+<script>
+    $('#button-96581-1721').click(function() {
+        localStorage.setItem('tzoto2', "104.97");
+    });
+
+</script>
+<script>
+    var getoto1 = localStorage.getItem("tzoto1")
+    console.log(getoto1);
+    if (getoto1 != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'TZOTO1',
+            'otoprice': getoto1
+        });
+    }
+
+
+    var getotodown = localStorage.getItem("tzotodown")
+    console.log(getotodown);
+    if (getotodown != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'TZOTODOWN',
+            'downprice': getotodown
+        });
+    }
+
+</script>
+
+
 <?php
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
@@ -816,7 +894,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
 
 <script type="text/javascript">
     //show and hide pricing grid options
-    jQuery('.widget-product-radio-standard').click(function(){
+    jQuery('.widget-product-radio-standard').click(function() {
         jQuery(this).addClass('widget-product-radio-selected');
         jQuery(this).parent().prev('.widget-product-radio-wrapper').children('.widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
         jQuery(this).parent().siblings('.widget-product-radio-wrapper .widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
@@ -824,7 +902,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
         jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').show();
         jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'hidden');
     });
-    jQuery('.widget-product-radio-autorefill').click(function(){
+    jQuery('.widget-product-radio-autorefill').click(function() {
         jQuery(this).addClass('widget-product-radio-selected');
         jQuery(this).parent().next('.widget-product-radio-wrapper').children('.widget-product-radio-standard').removeClass('widget-product-radio-selected');
         jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').hide();
@@ -864,8 +942,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
         let orderShip = jQuery('input[name="mobile-shipping"]:checked').val();
         if (orderShip == 1) {
             buySubscribe(orderQty);
-        }
-        else {
+        } else {
             buyStandard(orderQty);
         }
     });
@@ -873,17 +950,16 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
     function buyStandard(amount) {
         let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
         let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
-        switch(amount) {
+        switch (amount) {
             case <?=$QtyReg?>:
                 // Regular count
-                if(offerType == 'front') {
+                if (offerType == 'front') {
                     //FE Order
                     addItem('jsondata<?=$QtyReg?>', skipEmailModal);
-                    if(!skipEmailModal) {
+                    if (!skipEmailModal) {
                         openModal('vsl_optin_ns.php')
                     }
-                }
-                else {
+                } else {
                     //Upsell Order
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceReg?>, <?=$Shipping?>, <?=$QtyReg?>, 0, 0);
                 }
@@ -891,28 +967,26 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 break;
             case <?=$QtyGood?>:
                 // Good count
-                if(offerType == 'front') {
+                if (offerType == 'front') {
                     //FE Order
                     addItem('jsondata<?=$QtyGood?>', skipEmailModal);
-                    if(!skipEmailModal) {
+                    if (!skipEmailModal) {
                         openModal('vsl_optin_ns.php')
                     }
-                }
-                else {
+                } else {
                     //Upsell Order
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceGood?>, <?=$Shipping?>, <?=$QtyGood?>, 0, 0);
                 }
                 break;
             case <?=$QtyBest?>:
                 // Best count
-                if(offerType == 'front') {
+                if (offerType == 'front') {
                     //FE Order
                     addItem('jsondata<?=$QtyBest?>', skipEmailModal);
-                    if(!skipEmailModal) {
+                    if (!skipEmailModal) {
                         openModal('vsl_optin_ns.php')
                     }
-                }
-                else {
+                } else {
                     //Upsell Order
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceBest?>, <?=$Shipping?>, <?=$QtyBest?>, 0, 0);
                 }
@@ -923,49 +997,47 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
     function buySubscribe(amount) {
         let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
         let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
-        switch(amount) {
+        switch (amount) {
             case <?=$QtyReg?>:
                 // Regular count, subscription
-                if(offerType == 'front') {
+                if (offerType == 'front') {
                     //FE Order
                     addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
-                    if(!skipEmailModal) {
+                    if (!skipEmailModal) {
                         openModal('vsl_optin_ns.php')
                     }
-                }
-                else {
+                } else {
                     //Upsell Order
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
                 }
                 break;
             case <?=$QtyGood?>:
                 // Good count, subscription
-                if(offerType == 'front') {
+                if (offerType == 'front') {
                     //FE Order
                     addItem('jsondataAS<?=$QtyGood?>', skipEmailModal);
-                    if(!skipEmailModal) {
+                    if (!skipEmailModal) {
                         openModal('vsl_optin_ns.php')
                     }
-                }
-                else {
+                } else {
                     //Upsell Order
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
                 }
                 break;
             case <?=$QtyBest?>:
                 // Best count, subscription
-                if(offerType == 'front') {
+                if (offerType == 'front') {
                     //FE Order
                     addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
-                    if(!skipEmailModal) {
+                    if (!skipEmailModal) {
                         openModal('vsl_optin_ns.php')
                     }
-                }
-                else {
+                } else {
                     //Upsell Order
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
                 }
                 break;
         }
     }
+
 </script>
