@@ -266,12 +266,12 @@ span.undervideo {
     text-align: center;
 }
 .table-box:hover {
-    border: 1px solid #609740;
+    border: 1px solid #d7138a;
     transition: all .3s;
     transform: scale(1.04);
 }
 .table-boxs:hover {
-    border: 1px solid #609740;
+    border: 1px solid #d7138a;
     transition: all .3s;
     transform: scale(1.04);
 }
@@ -315,7 +315,7 @@ span.undervideo {
     margin-bottom: 62px;
 }
 .yes-add button:hover {
-    background-color: #4f7b36;
+    background-color: #b21072;
 }
 .thired {
     margin-bottom: 59px;
