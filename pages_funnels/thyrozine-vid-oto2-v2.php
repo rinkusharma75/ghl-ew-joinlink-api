@@ -253,7 +253,26 @@ span.undervideo {
     color: rgb(66, 100, 130);
     font-size: 22px;
 }
-
+.sale_prices h2 {
+    text-align: center;
+    font-size: 32px;
+    background-color: rgb(36, 36, 36);
+    color: rgb(92, 174, 39);
+    padding: 9px 0px;
+    font-weight: 700;
+}
+.sale_prices {
+    margin-bottom: 35px;
+}
+.twored h3 {
+    display: none;
+}
+.thired h3 {
+    display: none;
+}
+.firstbottle .bottle1-img img {
+    width: 195px;
+}
 .need-this {
     text-align: center;
 }
@@ -266,12 +285,12 @@ span.undervideo {
     text-align: center;
 }
 .table-box:hover {
-    border: 1px solid color: rgb(215, 19, 138);
+    border: 1px solid rgb(215, 19, 138);
     transition: all .3s;
     transform: scale(1.04);
 }
 .table-boxs:hover {
-    border: 1px solid color: rgb(215, 19, 138);
+    border: 1px solid rgb(215, 19, 138);
     transition: all .3s;
     transform: scale(1.04);
 }
