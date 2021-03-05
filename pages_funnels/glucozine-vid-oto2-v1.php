@@ -546,16 +546,7 @@ width:100%;
                         </div>
                      </div>
                  </div>
-			
-			
-			
-			
-			
-			</div>
-			
-			
-                <div class="table-inner">
-                 <div class="col-sm-4 firstbottle">
+			  <div class="col-sm-4 firstbottle">
                      <div class="table-box">
                          <div class="ignite-heading">
                              <h3>GLUCOZINE</h3>
@@ -581,7 +572,43 @@ width:100%;
                         </div>
                      </div>
                  </div>
+			
+			
+			
+			
+			</div>
+			
+			
+                <div class="table-inner">
+             
                  <div class="desk">
+                          <div class="col-sm-4 firstbottle">
+                     <div class="table-box">
+                         <div class="ignite-heading">
+                             <h3>GLUCOZINE</h3>
+                         </div>
+                         <div class="ignite-text">
+                             <p>1 Bottle</p>
+                         </div>
+                         <div class="bottle1-img">
+                             <img src="/images/gl1.png">
+                         </div>
+                         <div class="price oneprices">
+                             <h3>$49.99</h3>
+                         </div>
+                            <div class="sale_price">
+                           <h3>Sale Price: $49.99</h3>  
+                         </div>
+                        <div class="yes-add">
+						                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
+
+                        </div>
+                        <div class="need-this">
+                            <a href="https://funnels.liferenu.com/news/547/tz-vid-oc-v1">No I don't Need this!</a>
+                        </div>
+                     </div>
+                 </div>
+                      
                        <div class="col-sm-4">
                        
                      <div class="table-boxs">
