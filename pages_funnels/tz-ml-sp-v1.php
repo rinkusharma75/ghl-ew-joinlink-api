@@ -4435,10 +4435,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
     </div>
 <div class="row tenx">
 	<div class="container">
-<script type="text/javascript"> (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0, e.src="//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";var t=document.getElementsByTagName("script")[0]; t.parentNode.insertBefore(e,t)})(); </script>
+<script type="text/javascript"> (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0, e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0]; t.parentNode.insertBefore(e,t)})(); </script>
 <!--<div id='yotpo-testimonials-custom-tab'></div>-->
-	<div class="yotpo yotpo-main-widget" data-product-id="4646519439406" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url">
-
+	<div class="yotpo yotpo-main-widget" data-product-id="THYROZINE" data-price="49" data-currency="USD" data-name="THYROZINE" data-url="https://funnels.liferenu.com/news/559/tz-ml-sp-v1" data-image-url="https://funnels.liferenu.com/css/1_Bottle.png">
+		
             </div>
 		
 		
