@@ -39,7 +39,7 @@
 	<script type="text/javascript">
                 (function e() {
                     var e = document.createElement("script");
-                    e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
+                    e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";
                     var t = document.getElementsByTagName("script")[0];
                     t.parentNode.insertBefore(e, t)
                 })();
