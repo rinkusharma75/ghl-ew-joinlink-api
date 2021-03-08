@@ -217,7 +217,7 @@ span.undervideo {
     text-align: center;
     font-size: 32px;
     margin-bottom: 5px;
-    background-color: rgb(215, 19, 138);
+    color: rgb(215, 19, 138);
     line-height: 42px;
 }
 
@@ -229,7 +229,7 @@ span.undervideo {
 }
 
 .price h3 {
-    background-color: rgb(215, 19, 138);
+    color: rgb(215, 19, 138);
     font-family: 'Oswald', sans-serif;
     font-weight: 600;
     text-align: center;
