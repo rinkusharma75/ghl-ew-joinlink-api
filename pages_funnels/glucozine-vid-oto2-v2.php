@@ -202,7 +202,7 @@ span.undervideo {
 .most-poplar h3 {
     font-size: 30px;
     line-height: 39px;
-    background-color: #609740;
+    background-color: rgb(215, 19, 138);
     font-family: 'Oswald', sans-serif;
     font-weight: 600;
     text-align: center;
@@ -217,7 +217,7 @@ span.undervideo {
     text-align: center;
     font-size: 32px;
     margin-bottom: 5px;
-    color: #609740;
+    color: rgb(215, 19, 138);
     line-height: 42px;
 }
 
@@ -240,7 +240,7 @@ span.undervideo {
 
 .yes-add button {
     color: rgb(255, 255, 255);
-    background-color: rgb(97, 151, 67);
+    background-color: rgb(215, 19, 138);
     font-size: 25px;
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
     border-radius: 4px;
@@ -294,7 +294,7 @@ span.undervideo {
     margin-bottom: 95px;
 }
 .yes-add button:hover {
-    background-color: #4f7b36;
+   background-color: #b21072;
 }
 .thired {
     margin-bottom: 59px;
@@ -478,6 +478,9 @@ width:100%;
                           <div class="price-red twored">
                              <h3>$179.94</h3>
                          </div>
+                         <div class="sales_pices">
+  <h3>Sale Price: $179.94</h3>
+</div>
                         <div class="yes-add">
 				<button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
@@ -504,6 +507,9 @@ width:100%;
                            <div class="price-red thired">
                              <h3>104.97</h3>
                          </div>
+                         <div class="sales_pices">
+  <h3>Sale Price: $104.94</h3>
+</div>
                         <div class="yes-add">
 										<button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
@@ -535,6 +541,9 @@ width:100%;
                          <div class="price oneprices">
                              <h3>$49.99</h3>
                          </div>
+                         <div class="sales_pices">
+  <h3>Sale Price: $49.99</h3>
+</div>
                         <div class="yes-add">
 						                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
 
@@ -566,6 +575,9 @@ width:100%;
                           <div class="price-red twored">
                              <h3>$179.94</h3>
                          </div>
+                         <div class="sales_pices">
+  <h3>Sale Price: $179.94</h3>
+</div>
                         <div class="yes-add">
 				<button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
@@ -592,6 +604,9 @@ width:100%;
                            <div class="price-red thired">
                              <h3>104.97</h3>
                          </div>
+                         <div class="sales_pices">
+  <h3>Sale Price: $104.97</h3>
+</div>
                         <div class="yes-add">
 										<button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
