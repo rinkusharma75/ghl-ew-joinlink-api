@@ -229,7 +229,7 @@ span.undervideo {
 }
 
 .price h3 {
-    color: #609740;
+   color: rgb(215, 19, 138);
     font-family: 'Oswald', sans-serif;
     font-weight: 600;
     text-align: center;
@@ -266,12 +266,12 @@ span.undervideo {
     text-align: center;
 }
 .table-box:hover {
-    border: 1px solid #609740;
+    border: 1px solid rgb(215, 19, 138);
     transition: all .3s;
     transform: scale(1.04);
 }
 .table-boxs:hover {
-    border: 1px solid #609740;
+    border: 1px solid rgb(215, 19, 138);
     transition: all .3s;
     transform: scale(1.04);
 }
@@ -290,8 +290,30 @@ span.undervideo {
     margin-bottom: 18px;
     font-size: 20px;
 }
+.sales_pices h3 {
+    text-align: center;
+    font-size: 32px;
+    background-color: rgb(36, 36, 36);
+    color: rgb(92, 174, 39);
+    font-weight: 700;
+    padding: 10px 0px;
+}
+.sales_pices {
+    margin-bottom: 35px;
+}
+
+.twored h3 {
+    display: none;
+}
+.thired h3 {
+    display: none;
+}
+.firstbottle .bottle1-img img {
+    width: 139px;
+}
+        
 .twored {
-    margin-bottom: 95px;
+    margin-bottom: 63px;
 }
 .yes-add button:hover {
    background-color: #b21072;
