@@ -2,7 +2,7 @@
 /*Clear Cart*/
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
-
+echo "hello";
 $headingText = 'Month Supply';
 $Sku = 'THYROZINE';
 $ProdName = 'THYROZINE 6 Bottle';
