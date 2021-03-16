@@ -2,8 +2,7 @@
 /*Clear Cart*/
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
-print_r($_SESSION);
-echo $_SESSION['Total'];
+
 
 $headingText = 'Month Supply';
 $Sku = 'THYROZINE';
