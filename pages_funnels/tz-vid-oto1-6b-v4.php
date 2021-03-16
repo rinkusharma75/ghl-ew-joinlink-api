@@ -451,7 +451,7 @@ display:block;
 echo $_SESSION['Total'];
 echo "hello";
 ?>
-    <div class="header-oto">
+    <div class="header-oto1">
         <div class="container">
             <div class="row">
                     <div class="oto-icons">
