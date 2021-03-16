@@ -449,6 +449,7 @@ display:block;
 <?php /*require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') */?>
 <?php print_r($_SESSION);
 echo $_SESSION['Total'];
+echo "hello";
 ?>
     <div class="header-oto">
         <div class="container">
