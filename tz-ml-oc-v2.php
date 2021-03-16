@@ -346,7 +346,7 @@
 
 
 		} else {
-			echo'<h1 class="featured">We weren&apos;t able to find your order details</h1>';
+			echo'<h1 class="featured">We weren&apos;t able to find your order details.</h1>';
 			echo'<p><strong>If you just placed your order</strong> please try refreshing this page; it&apos;s possible we were still building your order when the page loaded.</p>';
 			echo'<p><strong>If your order was placed more than 2 hours ago</strong> your confirmation page has expired for your security. You should have received an email containing your order details (if you don&apos;t see it make sure to check your junk/spam folder).</p> ';
 			echo'<p>If you need any further assistance please call our customer support team at ' . PHONE . ' or you can email us using the email address you used to place your order at ' . SUPPORT_EMAIL . '</p>';
