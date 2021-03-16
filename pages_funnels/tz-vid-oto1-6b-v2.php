@@ -611,7 +611,7 @@ var x = document.cookie;
 //var amount = Cookies.get('my_order_value3');
 //var amount1 = parseFloat(amount)
 //amount = amount.replace("$","");
-//alert(amount);
+alert(amount);
    //var g = getCookie("my_order_value2"); 
    //var amount = d.substring(4, 7);
 
