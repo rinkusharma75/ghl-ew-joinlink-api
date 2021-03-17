@@ -1884,3 +1884,4 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
         </div>
     </footer>
     <!--/ Footer-->
+
