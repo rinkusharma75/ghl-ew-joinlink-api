@@ -488,7 +488,7 @@ span.thatsdd {
 }
 
 #crtt {
-    width: 257px;
+    width: 430px;
     margin: 0 auto;
 }
 /***********************************
