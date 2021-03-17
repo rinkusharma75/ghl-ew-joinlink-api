@@ -905,8 +905,6 @@ ul.steplsfs1 li {
 }
 #crtt {
     width: 309px;
-    margin: 0 auto;
-        margin-top: 0px;
 }
 #demo .hrr {
     margin-left: 1px;
@@ -1860,7 +1858,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
 						 $('#manframs').addClass('expand');
 			}
 		</script>
-
 
 
 <script type="text/javascript">
