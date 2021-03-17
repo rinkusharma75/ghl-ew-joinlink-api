@@ -1211,7 +1211,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-co-1';
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
 
-hello
+
     <div class="limited-section">
         <div class="container">
             <div class="row">
