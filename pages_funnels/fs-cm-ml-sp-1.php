@@ -3,6 +3,9 @@ h1, h2, h3, h4, h5, h6, button {
     font-family: 'Montserrat', sans-serif;
     font-weight: 600;
 }
+	.fitsquad-banner.clearfix {
+    width: 100%;
+}
 #crtt {
     width: 430px;
     margin: 0 auto;
