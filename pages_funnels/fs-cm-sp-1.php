@@ -7,7 +7,9 @@ h1, h2, h3, h4, h5, h6, button {
 .time-sales {
     width: 100%;
 }
-
+.fitsquad-banner.clearfix {
+    width: 100%;
+}
 p{
     font-family: 'Lato', sans-serif;
 }
