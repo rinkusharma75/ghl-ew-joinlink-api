@@ -1302,7 +1302,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
             <div class="row">
 		    
                 <div class="time-sales">
-                    <h1>LIMITED TIME SALE - CYBER MONDAY SPECIAL</h1>
+                    <!--h1>LIMITED TIME SALE - CYBER MONDAY SPECIAL</h1-->
                     <h2>Try FITSQUAD ELITE For Just $1 </h2>
                 </div>
 			
@@ -1631,7 +1631,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
         </div>
     </div>
     
-<div class="said_section">
+<!--div class="said_section">
     <div class="container">
         <div class="row">
             <div class="said-inner">
@@ -1656,7 +1656,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
             </div>
         </div>
     </div>
-</div>
+</div-->
    
    <div class="incredible-deal">
        <div class="container">
