@@ -455,7 +455,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 						<div class="col-sm-4 bestsller">
 							<div class="price-box">
 								<div class="tb-name">
-									<h3>BEST SELLER</h3>
+									<h3>BEST SELLER...</h3>
 								</div>
 								<div class="boder-img">
 									<img src="https://funnels.liferenu.com/images/arrow-box-2.svg" style="width:100%;">
