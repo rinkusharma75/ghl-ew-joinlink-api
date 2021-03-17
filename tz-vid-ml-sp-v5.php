@@ -427,7 +427,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
 										</div>
 										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
+											<p>FREE Shipping (USA Only..)</p>
 										</div>
 									</div>
 
