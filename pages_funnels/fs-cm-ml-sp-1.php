@@ -916,6 +916,12 @@ ul.steplsfs1 li {
    
     margin-top: 13px;
 }
+#crtt {
+    margin-top: 25px;
+}
+#crtt {
+    width: 309px;
+}
 p#demo span {
     border: 4px solid #000;
     border-radius: 100%;
