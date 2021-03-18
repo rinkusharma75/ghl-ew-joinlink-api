@@ -1289,7 +1289,7 @@ img.mobildpl {
     unset($_SESSION['cartcount']);
 
 
-$productnames=array('FITSQUAD ELITE Cyber Monday Offer Monthly Plan');
+$productnames=array('FITSQUAD ELITE Monthly Plan');
 $sku=array('FITSQUAD-ELITE-CYBER');
 $price=array(1);
 $qty=array(1);
