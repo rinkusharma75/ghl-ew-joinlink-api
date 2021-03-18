@@ -1,31 +1,14 @@
 <?php
-$headingText = 'Month Supply';
-$Sku = 'CUSTOM-MEAL';
-$ProdName = 'Custom Meal Plan';
-$ProdType = 'meal';
-$QtyBest = 4;
-$QtyGood = 2;
-$QtyReg = 1;
-$ProdImgBest = CDN . '/images/10x-btl4.png';
-$ProdImgGood = CDN . '/images/10x-btl2.png';
-$ProdImgReg = 'https://www.liferenu.co/hosted/images/83/235ec981c04aacb61ba1ceb821cd77/step2.png';
-$PriceASBest = '44.96';
-$PriceASGood = '53.96';
-$PriceASReg = '97.25';
-$PriceBest = '49.95';
-$PriceGood = '59.95';
-$PriceReg = '97.25';
-$SaveASBest = 36;
-$SaveASGood = 23;
-$SaveASReg = 10;
-$SaveBest = 29;
-$SaveGood = 14;
-$SaveReg = 0;
-$SubBest = 30;
-$SubGood = 29;
-$SubReg = 5;
-$Shipping = 13;
-$ShippingAS = 0;
+
+
+$productnames1=array('Custom Meal Plan');
+$sku1=array('CUSTOM-MEAL');
+$price1=array(97.25);
+$qty1=array(1);
+$shipping1=array(0);
+$subscription1=array(0);
+$monthly1=array(97.25);
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
 ?>
 	<link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet'>
 	<style>
@@ -680,7 +663,7 @@ display:block;
 					<div class="get-days">So the choice is yours...</div>
                     <div class="my-carts">
 										<a id="button-61375-1391" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">   YES! Add to My order for $97   </a>
-											
+ <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 	
                     </div>
                   
                     <div class="donts-need">
