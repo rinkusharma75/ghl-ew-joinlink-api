@@ -919,6 +919,25 @@ footer {
  body {
     padding-right: 0px !important;
 }       
+
+	.video-setion-mobile{
+		display:none;
+	}
+	.video-setion{
+		display:block;
+	}
+
+	@media only screen and (min-width: 320px) and (max-width: 940px) {
+	.desktop-tables {
+		display: none !important;
+	}
+	.video-setion{
+		display:none;
+	}
+	.video-setion-mobile{
+		display:block;
+	}
+}
  @media only screen and (min-width: 320px) and (max-width: 940px) {
     .desktop-tables {
         display: none !important;
