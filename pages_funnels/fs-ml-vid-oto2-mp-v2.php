@@ -676,7 +676,7 @@ display:block;
 </p>
 					<div class="regularly">Regularly: $250.00</div>
 					
-					<div class="today">TODAY ONLY: $97/mo</div>
+					<div class="today">TODAY ONLY: $97</div>
 					<div class="get-dis">(60% Off the Retail Price)</div>
 					<div class="get-days">So the choice is yours...</div>
                     <div class="my-carts">
