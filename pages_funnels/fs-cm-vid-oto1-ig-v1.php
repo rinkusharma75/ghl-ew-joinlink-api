@@ -555,9 +555,7 @@ display:block;
         width: 177px;
     }
 </style>
-<?php echo '<pre>';
-var_dump($_SESSION);
-echo '</pre>';?>
+
 <?php /*require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') */?>
 
     <div class="header-oto">
