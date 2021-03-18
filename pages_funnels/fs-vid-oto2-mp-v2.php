@@ -1,10 +1,9 @@
 <?php
-
 $headingText = 'Month Supply';
 $Sku = 'CUSTOM-MEAL';
 $ProdName = 'Custom Meal Plan';
 $ProdType = 'meal';
-$QtyBest = 4;
+$QtyBest = 1;
 $QtyGood = 2;
 $QtyReg = 1;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
@@ -13,7 +12,7 @@ $ProdImgReg = 'https://www.liferenu.co/hosted/images/83/235ec981c04aacb61ba1ceb8
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
 $PriceASReg = '97.25';
-$PriceBest = '49.95';
+$PriceBest = '97.25';
 $PriceGood = '59.95';
 $PriceReg = '97.25';
 $SaveASBest = 36;
@@ -22,7 +21,7 @@ $SaveASReg = 10;
 $SaveBest = 29;
 $SaveGood = 14;
 $SaveReg = 0;
-$SubBest = 30;
+$SubBest = 0;
 $SubGood = 29;
 $SubReg = 5;
 $Shipping = 13;
@@ -676,12 +675,12 @@ display:block;
 </p>
 					<div class="regularly">Regularly: $250.00</div>
 					
-					<div class="today">TODAY ONLY: $97/mo</div>
+					<div class="today">TODAY ONLY: $97</div>
 					<div class="get-dis">(60% Off the Retail Price)</div>
 					<div class="get-days">So the choice is yours...</div>
                     <div class="my-carts">
-										<a id="button-61375-1391" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">   YES! Add to My order for $97   </a>
-											
+
+																	<a id="button-61375-1391" href="javascript:;" onclick="buyStandard(<?=$QtyBest?>)">   YES! Add to My order for $97   </a>				
                     </div>
                   
                     <div class="donts-need">
