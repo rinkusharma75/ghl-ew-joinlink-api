@@ -101,6 +101,15 @@ header {
     background-color: #eeeeee;
     padding: 20px 0px 20px;
 }        
+.video-setion {
+    width: 86%;
+    margin: 0 auto;
+}
+.video-setion-mobile {
+    padding: 0;
+    margin-top: -5px;
+    margin-bottom: -7px;
+}
 /* ==================================================
   Hero Styling
 ================================================== */       
