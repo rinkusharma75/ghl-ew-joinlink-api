@@ -557,7 +557,7 @@ display:block;
 </style>
 
 <?php /*require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') */?>
-<?php echo '<pre>' . print_r($_SESSION, TRUE) . '</pre>';?>
+
     <div class="header-oto">
         <div class="container">
             <div class="row">
