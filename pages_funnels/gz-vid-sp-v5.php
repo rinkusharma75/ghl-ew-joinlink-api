@@ -103,7 +103,7 @@ header {
 }        
 .video-setion {
     width: 86%;
-    margin: 40 auto;
+    margin: 40px auto;
 }
 .video-setion-mobile {
     padding: 0;
