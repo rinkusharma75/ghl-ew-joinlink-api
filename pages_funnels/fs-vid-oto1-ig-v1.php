@@ -557,7 +557,7 @@ display:block;
 </style>
 
 <?php /*require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') */?>
-
+<?php echo '<pre>' . print_r($_SESSION, TRUE) . '</pre>';?>
     <div class="header-oto">
         <div class="container">
             <div class="row">
@@ -732,29 +732,29 @@ display:block;
 		</script>
 
   <script>
-    localStorage.removeItem('fsotodown');
+    localStorage.removeItem('otodown');
 var x = document.cookie; 
+	 
   var amount = <?php echo $_SESSION['Total'];?>;
+  //alert(x);
+//var amount = Cookies.get('my_order_value3');
+//var amount1 = parseFloat(amount)
+//amount = amount.replace("$","");
+//alert(amount);
+   //var g = getCookie("my_order_value2"); 
+   //var amount = d.substring(4, 7);
+
+  //$('input[name=custom_type]').val(amount1);
   console.log(amount);
-</script>
+ //console.log(sto);
 
-<script>
 
-</script>
-
-<script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'FSORDERFORM',
+ 'event': 'gzCoreOffer',
  'firstorder': amount
  });  
  </script>
-
-<script>
-  $('#tmp_button-66320').click(function(){
-localStorage.setItem('fsoto1' , "69.00" );
-});
-  </script>
 <?php
 # Just add this php code to create the buy button
 # Shipping and everything after is not required, unless you want to change default values
