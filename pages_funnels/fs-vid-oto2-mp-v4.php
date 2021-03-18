@@ -971,3 +971,4 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
 // dynamically change the page title.
 jQuery(document).prop('title', 'FITSQUAD ELITE');
 </script>
+
