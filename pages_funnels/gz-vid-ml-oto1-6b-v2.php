@@ -122,7 +122,7 @@ footer {
     font-weight: 300;
 }
 .specail-time {
-    border: 10px solid #E6118E;
+    border: 10px solid #5cae26;
     background-color: #fff;
     padding: 0 0 4% 0;
 }
@@ -131,7 +131,7 @@ footer {
 }
 .specail-off {
     width: 100%;
-    background:#E6118E;
+    background: #5cae26;
     margin: 0 auto;
     padding: 3px 0px;
 }
