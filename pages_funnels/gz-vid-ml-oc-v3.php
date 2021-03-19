@@ -153,7 +153,7 @@
 		max-width: 100%;
 		margin-left: auto;
 		margin-right: auto;
-		border-color: #E6118E;
+		border-color: #5cae26;
 		border-width: 5px;
 		border-style: solid;
 		box-shadow: 0 1px 5px rgba(0,0,0,0.2);
