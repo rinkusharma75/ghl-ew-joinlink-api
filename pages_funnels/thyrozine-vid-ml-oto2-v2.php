@@ -203,7 +203,7 @@ span.undervideo {
 .most-poplar h3 {
     font-size: 30px;
     line-height: 39px;
-    background-color: rgb(215, 19, 138);
+    background-color: #5cae26;
     font-family: 'Oswald', sans-serif;
     font-weight: 600;
     text-align: center;
@@ -218,7 +218,7 @@ span.undervideo {
     text-align: center;
     font-size: 32px;
     margin-bottom: 5px;
-    color: rgb(215, 19, 138);
+    color: #5cae26;
     line-height: 42px;
 }
 
@@ -230,7 +230,7 @@ span.undervideo {
 }
 
 .price h3 {
-    color: rgb(215, 19, 138);
+    color: #5cae26;
     font-family: 'Oswald', sans-serif;
     font-weight: 600;
     text-align: center;
@@ -286,12 +286,12 @@ span.undervideo {
     text-align: center;
 }
 .table-box:hover {
-    border: 1px solid rgb(215, 19, 138);
+    border: 1px solid #5cae26;
     transition: all .3s;
     transform: scale(1.04);
 }
 .table-boxs:hover {
-    border: 1px solid rgb(215, 19, 138);
+    border: 1px solid #5cae26;
     transition: all .3s;
     transform: scale(1.04);
 }
