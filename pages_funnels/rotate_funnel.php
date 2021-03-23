@@ -127,7 +127,7 @@ if(!isset($_SESSION['funnelFlow'])){
 		$funnelFlow = array('gz-vid-ml-oto1-6b-v3','thyrozine-vid-ml-oto2-v3','gz-vid-ml-oc-v3');
 	}
 	if($FunnelId == 591){
-		$funnelFlow = array('gz-vid-ml-oto1-6b-v5','thyrozine-vid-ml-oto2-v4','gz-vid-ml-oc-v4');
+		$funnelFlow = array('gz-vid-ml-oto1-6b-v4','thyrozine-vid-ml-oto2-v4','gz-vid-ml-oc-v4');
 	}
 	# End funnel flows
 	########################
