@@ -118,7 +118,7 @@ background:#51a122;
 		position: absolute;
 		top: 19%;
 		left: 20%;
-		border: 2px solid #51a123;
+		border: 2px solid #0c78dd;
 		width: 61%;
 		transform: rotate(-4deg);
 		text-align: center;
@@ -173,7 +173,23 @@ background:#51a122;
 		color: #fff;
 		font-size: 22px;
 	}
+img.btlpm1 {
+    width: 38% !important;
+    margin-bottom: 21px;
+    margin-top: 20px;
+}
 
+img.btlpm6 {
+    width: 82%;
+    margin-bottom: 22px;
+    margin-top: 20px;
+}
+
+img.btlpm3 {
+    width: 92%;
+    margin-bottom: 23px;
+    margin-top: 20px;
+}
 	.tb-name {
 		background-color: #000;
 		padding: 13px 0px;
@@ -187,7 +203,9 @@ background:#51a122;
 	}
 	.price-each {
     padding: 12px 0px;
-    background: #51a122;
+    background: linear-gradient(
+74.29deg
+, #0c78dd 5.84%, #0c78dd8f 53.81%, rgb(13 120 221 / 49%) 95.96%);
 }
 
 	.price-each h3 {
@@ -206,7 +224,7 @@ background:#51a122;
 		margin: 0 !important;
 		}
 	.price-cut h3 {
-		color: #51a123;
+		color: #0c78dd;
 		text-align: center;
 		font-weight: 600;
 		font-size: 24px;
@@ -264,7 +282,7 @@ background:#51a122;
 		width: 75%;
 	}
 	.add-btns a {
-		background-color: #e6118e;
+		background-color: #76D139;
 		color: #fff;
 		padding: 9px 32px;
 		border-radius: 3px;
