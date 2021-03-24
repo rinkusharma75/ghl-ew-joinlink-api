@@ -529,7 +529,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                         <img src="/images/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-                        <img src="/images/6-gluco.png">
+                        <img src="/images/6_Bottle_ignite_pm.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
