@@ -129,6 +129,20 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 591){
 		$funnelFlow = array('gz-vid-ml-oto1-6b-v4','thyrozine-vid-ml-oto2-v4','gz-vid-ml-oc-v4');
 	}
+	
+	
+	if($FunnelId == 592){
+		$funnelFlow = array('ig-vid-oto1-6b-v1','thyrozine-vid-ml-oto2-v1','ig-vid-oc-v1');
+	}
+	if($FunnelId == 593){
+		$funnelFlow = array('ig-vid-oto1-6b-v2','thyrozine-vid-ml-oto2-v2','ig-vid-oc-v2');
+	}
+	if($FunnelId == 594){
+		$funnelFlow = array('ig-vid-oto1-6b-v3','thyrozine-vid-ml-oto2-v3','ig-vid-oc-v3');
+	}
+	if($FunnelId == 595){
+		$funnelFlow = array('ig-vid-oto1-6b-v4','thyrozine-vid-ml-oto2-v4','ig-vid-oc-v4');
+	}
 	# End funnel flows
 	########################
 	
@@ -156,3 +170,4 @@ if($funnelFlow[$_SESSION['Place'] - 1 ] != ''){
 	redirect("/news/$FunnelId/thankyou?".$getVariables);
 }
 ?>
+
