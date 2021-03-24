@@ -417,7 +417,7 @@ $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-gluco.png';
+$ProdImg3 ='https://funnels.liferenu.com/images/3_Bottles_pm.png';
 
 	$productnames6=array('GLUCOZINE 6 Bottles');
 $sku6=array('GLUCOZINE');
@@ -426,7 +426,7 @@ $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(174);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
+$ProdImg6 = 'https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png';
 
 $productnames1=array('GLUCOZINE 1 Bottles');
 $sku1=array('GLUCOZINE');
@@ -435,7 +435,7 @@ $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
+$ProdImg6 = 'https://funnels.liferenu.com/images/Single_Bottle_pm.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 
 
@@ -489,7 +489,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 									<h3>SAMPLER PACKAGE</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/pmbox_1.svg" style="width:100%;">
 									<div class="centered">
 										<p>1 Bottle</p>
 										<h3>30 DAY SUPPLY</h3>
@@ -497,7 +497,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img class="btlss1" src="/images/1-gluco.png">
+									<img class="btlss1" src="/images/Single_Bottle_pm.png">
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
@@ -533,7 +533,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								
 								<div class="add-btns clearfix">
 							
-										<a href="javascript:;"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+										<a href="javascript:;"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -548,7 +548,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 									<h3>BEST SELLER</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/pmbox_2.svg" style="width:100%;">
 									<div class="centered">
 										<p>6 Bottle</p>
 										<h3>6 MONTH SUPPLY</h3>
@@ -556,7 +556,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/6-gluco.png">
+									<img src="/images/6_Bottle_ignite_pm.png">
 									<div class="top-left">
 										<img src="/images/gsave360.svg">
 									</div>
@@ -593,7 +593,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 
 
 								<div class="add-btns clearfix">
-<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -608,7 +608,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 									<h3>MOST POPULAR</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/pmbox_3.svg" style="width:100%;">
 									<div class="centered">
 										<p>3 Bottle</p>
 										<h3>90 DAY SUPPLY</h3>
@@ -616,7 +616,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/3-gluco.png">
+									<img src="/images/3_Bottles_pm.png">
 									<div class="top-left">
 										<img src="/images/gsave150.svg">
 									</div>
@@ -652,7 +652,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								
 
 								<div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 									
 								
@@ -679,7 +679,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 									<h3>BEST SELLER</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/pmbox_2.svg" style="width:100%;">
 									<div class="centered">
 										<p>6 Bottle</p>
 										<h3>6 MONTH SUPPLY</h3>
@@ -687,7 +687,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/6-gluco.png">
+									<img src="/images/6_Bottle_ignite_pm.png">
 									<div class="top-left">
 										<img src="/images/gsave360.svg">
 									</div>
@@ -722,7 +722,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 								
 								<div class="add-btns clearfix">
-										<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+										<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -737,7 +737,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 									<h3>MOST POPULAR</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/pmbox_3.svg" style="width:100%;">
 									<div class="centered">
 										<p>3 Bottle</p>
 										<h3>90 DAY SUPPLY</h3>
@@ -745,7 +745,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/3-gluco.png">
+									<img src="/images/3_Bottles_pm.png">
 									<div class="top-left">
 										<img src="/images/gsave150.svg">
 									</div>
@@ -781,7 +781,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								
 
 								<div class="add-btns clearfix">
-										<a href="javascript:;"  onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+										<a href="javascript:;"  onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -795,7 +795,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 									<h3>SAMPLER PACKAGE</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
+									<img src="https://funnels.liferenu.com/images/pmbox_1.svg" style="width:100%;">
 									<div class="centered">
 										<p>1 Bottle</p>
 										<h3>30 DAY SUPPLY</h3>
@@ -803,7 +803,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img class="btlss1" src="https://funnels.liferenu.com/images/1-gluco.png">
+									<img class="btlss1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
