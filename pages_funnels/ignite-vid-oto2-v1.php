@@ -316,7 +316,7 @@ span.undervideo {
     margin-bottom: 43px;
 }
 .yes-add button:hover {
-    background-color: #b21072;
+   background-color: #4c8229;
 }
 .thired {
     margin-bottom: 40px;
