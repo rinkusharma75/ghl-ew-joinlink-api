@@ -202,7 +202,7 @@ span.undervideo {
 .most-poplar h3 {
     font-size: 30px;
     line-height: 39px;
-    background-color: rgb(215, 19, 138);
+    background: #599039;
     font-family: 'Oswald', sans-serif;
     font-weight: 600;
     text-align: center;
@@ -217,7 +217,7 @@ span.undervideo {
     text-align: center;
     font-size: 32px;
     margin-bottom: 5px;
-    color: rgb(215, 19, 138);
+    color: #599039;
     line-height: 42px;
 }
 
@@ -229,7 +229,7 @@ span.undervideo {
 }
 
 .price h3 {
-    color: rgb(215, 19, 138);
+    color: #599039;
     font-family: 'Oswald', sans-serif;
     font-weight: 600;
     text-align: center;
@@ -240,7 +240,7 @@ span.undervideo {
 
 .yes-add button {
     color: rgb(255, 255, 255);
-    background-color: rgb(215, 19, 138);
+    background: #599039;
     font-size: 25px;
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
     border-radius: 4px;
@@ -282,18 +282,18 @@ span.undervideo {
     display: none;
 }
 .firstbottle .bottle1-img img {
-    width: 196px;
+    width: 100%;
 }
 .bottle3-img {
     text-align: center;
 }
 .table-box:hover {
-    border: 1px solid rgb(215, 19, 138);
+    border: 1px solid #599039;
     transition: all .3s;
     transform: scale(1.04);
 }
 .table-boxs:hover {
-    border: 1px solid rgb(215, 19, 138);
+    border: 1px solid #599039;
     transition: all .3s;
     transform: scale(1.04);
 }
@@ -313,13 +313,13 @@ span.undervideo {
     font-size: 20px;
 }
 .twored {
-    margin-bottom: 72px;
+    margin-bottom: 43px;
 }
 .yes-add button:hover {
     background-color: #b21072;
 }
 .thired {
-    margin-bottom: 69px;
+    margin-bottom: 40px;
 }
 
 .oneprices {
