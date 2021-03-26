@@ -127,13 +127,13 @@ footer {
     font-weight: 300;
 }
 .specail-time {
-    border: 10px solid #E6118E;
+    border: 10px solid #5cae26;
     background-color: #fff;
     padding: 0 0 20px 0;
 }
 .specail-off {
     width: 100%;
-    background:#E6118E;
+    background: #5cae26;
     margin: 0 auto;
     padding: 3px 0px;
 }
@@ -205,7 +205,7 @@ footer {
 }
 
 .three-get p {
-    color: #E6118E;
+    color: #5cae26;
     font-size: 32px;
     font-family: 'Oswald', sans-serif;
     font-weight: 500;
