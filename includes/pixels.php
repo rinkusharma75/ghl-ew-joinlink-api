@@ -134,7 +134,19 @@ $data=activeCampaignAdd($_SESSION['contactEmail'], 59, $firstName, $lastName, $p
         }
 	elseif($FunnelId == 586) {
 $data=activeCampaignAdd($_SESSION['contactEmail'], 60, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-        }				   
+        }		
+	elseif($FunnelId == 588) {
+$data=activeCampaignAdd($_SESSION['contactEmail'], 104, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+        }
+	elseif($FunnelId == 589) {
+$data=activeCampaignAdd($_SESSION['contactEmail'], 100, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+        }
+	elseif($FunnelId == 590) {
+$data=activeCampaignAdd($_SESSION['contactEmail'], 101, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+        }
+	 elseif($FunnelId == 591	) {
+$data=activeCampaignAdd($_SESSION['contactEmail'], 102, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+        }
         else {
             $data=activeCampaignAdd($Email);
         }
