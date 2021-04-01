@@ -23,3 +23,6 @@ activeCampaignAdd($_SESSION['contactEmail'], 78);
 if($upsellSku == 'THYROZINE') {
 activeCampaignAdd($_SESSION['contactEmail'], 56);
 }
+if($upsellSku == 'IGN') {
+activeCampaignAdd($_SESSION['contactEmail'], 92);
+}
