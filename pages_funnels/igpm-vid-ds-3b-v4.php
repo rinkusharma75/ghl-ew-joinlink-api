@@ -4,8 +4,8 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'GLUCOZINE';
-$ProdName = 'GLUCOZINE 3 Bottle';
+$Sku = 'IGNPM';
+$ProdName = 'IGNITE PM 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
@@ -569,7 +569,7 @@ FOR 72% OFF </p>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/583/thyrozine-vid-oto2-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/595/ignite-vid-sp-v4">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
