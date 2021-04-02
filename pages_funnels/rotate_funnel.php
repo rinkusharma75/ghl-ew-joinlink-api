@@ -146,16 +146,16 @@ if(!isset($_SESSION['funnelFlow'])){
 	
 	
 	if($FunnelId == 596){
-		$funnelFlow = array('igpm-vid-ml-oto1-6b-v1','ignite-vid-ml-sp-v1','igpm-ml-vid-oc-v1');
+		$funnelFlow = array('igpm-vid-ml-oto1-6b-v1','ignite-vid-ml-oto2-v1','igpm-vid-ml-oc-v1');
 	}
 	if($FunnelId == 597){
-		$funnelFlow = array('igpm-vid-ml-oto1-6b-v2','ignite-vid-ml-sp-v2','igpm-ml-vid-oc-v2');
+		$funnelFlow = array('igpm-vid-ml-oto1-6b-v2','ignite-vid-ml-oto2-v2','igpm-vid-ml-oc-v2');
 	}
 	if($FunnelId == 598){
-		$funnelFlow = array('igpm-vid-ml-oto1-6b-v3','ignite-vid-ml-sp-v3','igpm-ml-vid-oc-v3');
+		$funnelFlow = array('igpm-vid-ml-oto1-6b-v3','ignite-vid-ml-oto2-v3','igpm-vid-ml-oc-v3');
 	}
 	if($FunnelId == 599){
-		$funnelFlow = array('igpm-vid-ml-oto1-6b-v4','ignite-vid-ml-sp-v4','igpm-ml-vid-oc-v4');
+		$funnelFlow = array('igpm-vid-ml-oto1-6b-v4','ignite-vid-ml-oto2-v4','igpm-vid-ml-oc-v4');
 	}
 	
 	# End funnel flows
