@@ -570,7 +570,7 @@ FOR 72% OFF </p>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/598/ignite-ml-vid-sp-v3">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/598/ignite-vid-ml-oto2-v3">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
