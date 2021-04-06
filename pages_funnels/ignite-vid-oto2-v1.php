@@ -747,14 +747,12 @@ width:100%;
         localStorage.setItem('tzoto2', "104.97");
     });
 
-</script>
-<script>
     var getoto1 = localStorage.getItem("tzoto1")
     console.log(getoto1);
     if (getoto1 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'gzupsellOffer',
+            'event': 'igpmfMupsellOffer',
             'otoprice': getoto1
         });
     }
@@ -765,7 +763,7 @@ width:100%;
     if (getotodown != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'gzdownsellOffer',
+            'event': 'igpmfMdownsellOffer',
             'downprice': getotodown
         });
     }
