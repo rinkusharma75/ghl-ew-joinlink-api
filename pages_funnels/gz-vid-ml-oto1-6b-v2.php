@@ -620,7 +620,7 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'gzCoreOffer',
+ 'event': 'gzMlCoreOffer',
  'firstorder': amount
  });  
  </script>
