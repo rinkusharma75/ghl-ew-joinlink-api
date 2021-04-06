@@ -778,7 +778,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
     if (getoto1 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'gzupsellOffer',
+            'event': 'gzMlupsellOffer',
             'otoprice': getoto1
         });
     }
@@ -789,7 +789,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
     if (getotodown != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'gzdownsellOffer',
+            'event': 'gzMldownsellOffer',
             'downprice': getotodown
         });
     }
