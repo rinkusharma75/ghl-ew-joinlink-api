@@ -39,6 +39,10 @@ $ShippingAS = 0;
     padding-top: 30px;
     padding-bottom: 25px;
 }
+			.container {
+			width:85%;
+    max-width: 85%;
+}
 .stop-text p b {
     color: rgb(237, 56, 51);
 }
