@@ -543,7 +543,7 @@ display:block;
 										<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
-                        <p>GET 3 BOTTLES OF GLUCOZINE<br>
+                        <p>GET 3 BOTTLES<br>
 FOR 72% OFF </p>
                     </div>
                     
