@@ -8,7 +8,7 @@
 <p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
 	<div class="prt">
 <p>Click <a href="#" id="grn2">Watch Video</a> to continue watching</p>
-<p>Click<a href="https://funnels.liferenu.com/news/600/igpm-vid-sp-v6"> Read Transcript</a> to read about the opportunity </p>
+<p>Click<a href="https://funnels.liferenu.com/news/600/igpm-vid-sp-v5"> Read Transcript</a> to read about the opportunity </p>
 		</div>
 <div class="row">
 	<div class="btrn">
