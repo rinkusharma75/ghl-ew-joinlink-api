@@ -34,6 +34,7 @@ $ShippingAS = 0;
 
 
 	<style>
+		.container{width:85%;}
 	  .header-oto {
     background-color: rgb(0, 0, 0);
     padding-top: 30px;
