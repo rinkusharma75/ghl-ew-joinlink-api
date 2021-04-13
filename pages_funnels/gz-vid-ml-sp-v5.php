@@ -1,5 +1,5 @@
 <style>
-        @font-face {
+       @font-face {
 		font-family: 'Proxima Nova Rg';
 		src: url('https://cdn.shopify.com/s/files/1/0013/0731/2174/files/ProximaNova-Regular.woff2?v=1586945411') format('woff2'),
 			url('https://cdn.shopify.com/s/files/1/0013/0731/2174/files/ProximaNova-Regular.woff?v=1586945411') format('woff');
@@ -110,53 +110,115 @@ header {
     margin-top: -5px;
     margin-bottom: -7px;
 }
-/* ==================================================
+ /* ==================================================
   Hero Styling
 ================================================== */       
-.hero {
+ .hero {
     position: relative;
-    background-image: url(/images/gzhero_bg.png);
+    background-image: url(image/section4bg.png);
     background-size: cover;
     padding: 50px 0 90px;
     color: #fff;
     width: 100%;
     background-repeat: no-repeat;
 }
-.hero-inners {
-    width: 100%;
-}        
-.hero-heading h1 {
-    color: #5cae26;
+.tyzone-texti p {
+    font-size: 16px;
+    color: #000000;
+    font-style: italic;
+}
+.singlebottles h2 {
+    text-align: center;
     font-size: 50px;
-    line-height: 72px;
-    text-align: center;
-    font-weight: 700;
+    padding: 30px 0;
+    color: #5cae26;
 }
-.hero-vedio {
-    text-align: center;
+.tyzone-heading h1 {
+    color: #000000;
+    font-size: 44px;
+    line-height: 55px;
+    margin-bottom: 0;
 }
-.hero-heading {
-    margin-bottom: 30px;
-}
-.yesbtns a {
-    background-color: #ff7900;
-    color: #fff;
-    padding: 13px 30px;
-    font-size: 22px;
+.all-natural p {
+    color: #000000;
+    font-size: 18px;
+    margin-bottom: 0;
     font-weight: 600;
-    border-radius: 3px;
-    text-decoration: none;
 }
-.yesbtns {
-    text-align: center;
-    margin-top: 50px;
+.rating p {
+    color: #000000;
+    font-size: 18px;
+}
+.singlebottles img {
+    width: 90%;
+}
+.tyzone-text p {
+    color: #000000;
+    font-size: 18px;
+    line-height: 23px;
+}
+.singlebottles {
+    text-align: right;
 }        
+span.stars img {
+    width: 12%;
+    margin-top: -3px;
+}
+ .tyzone-texti {
+    margin-bottom: 35px;
+}       
+.supplemens-btns button {
+    padding: 9px 30px 9px;
+    border-radius: 25px;
+    background-color: rgba(255, 255, 255, 1);
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    display: inline-block;
+    color: #000000;
+    border: none;
+}
+.supplemens-btns {
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+button.blocks {
+    background-color: #ff7900;
+    border: none;
+    padding: 12px 60px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 20px;
+} 
+      
+ .modal-body img {
+    width: 100%;
+}
+.modal-dialog .modal-header {
+    padding: 0px !important;
+    border-bottom: 0;
+    background-color: #101213 !important;
+}
+
+button.close {
+    opacity: unset !important;
+    color: #fff !important;
+}
+.modal-dialog {
+    width: 80% !IMPORTANT;
+}        
+.modal-body {
+    padding: 0px !important;
+}
+       
 /* ==================================================
   Hero1 Styling
 ================================================== */ 
   .hero2 {
     position: relative;
-    background-image: url(/images/gzsection_bg.png);
+    background-image: url(images/section3bg.png);
     background-size: cover;
     padding: 30px 0 35px;
     color: #fff;
@@ -209,7 +271,7 @@ header {
 ================================================== */              
   .heronew {
     position: relative;
-    background-image: url(/images/gzsection_bg2.png);
+    background-image: url(images/gzsection_bg2.png);
     background-size: cover;
     padding: 70px 0 70px;
     color: #fff;
@@ -245,7 +307,7 @@ header {
 ================================================== */              
   .heronew1 {
     position: relative;
-    background-image: url(/images/gzsection_bg5.png);
+    background-image: url(images/section5bg.png);
     background-size: cover;
     padding: 30px 0 35px;
     color: #fff;
@@ -336,7 +398,7 @@ span.optxt {
     width: 40px;
     height: 40px;
     position: absolute;
-    background-image: url(/images/gzbalanced_insulin.svg);
+    background-image: url(images/gzbalanced_insulin.svg);
     background-size: contain;
     background-position: center;
     margin-left: -63px;
@@ -348,7 +410,7 @@ span.optxt {
     width: 40px;
     height: 40px;
     position: absolute;
-    background-image: url(/images/gzclinically_proven.svg);
+    background-image: url(images/gzclinically_proven.svg);
     background-size: contain;
     background-position: center;
     margin-left: -63px;
@@ -360,7 +422,7 @@ span.optxt {
     width: 40px;
     height: 40px;
     position: absolute;
-    background-image: url(/images/gzglass_hour.svg);
+    background-image: url(images/gzglass_hour.svg);
     background-size: contain;
     background-position: center;
     margin-left: -63px;
@@ -375,7 +437,7 @@ sectionnew4 Styling
 ================================================== */               
 .heronew4 {
     position: relative;
-    background-image: url(/images/gzsection_bg7.png);
+    background-image: url(images/bg6.png);
     background-size: cover;
     padding: 0px 0 35px;
     width: 100%;
@@ -405,7 +467,7 @@ sectionnew5 Styling
 ================================================== */               
 .heronew5 {
     position: relative;
-    background-image: url(/images/gzsection_bg8.png);
+    background-image: url(images/section8bg.png);
     background-size: cover;
     padding: 50px 0 60px;
     width: 100%;
@@ -937,6 +999,9 @@ footer {
 	}
 
 	@media only screen and (min-width: 320px) and (max-width: 940px) {
+	iframe {
+    max-width: 100%;
+}
 	.desktop-tables {
 		display: none !important;
 	}
@@ -1026,7 +1091,7 @@ footer {
     line-height: 38px !important;
 }
 .heronew {
-    background-image: url(/images/gzmobilbg4.png) !important;
+    background-image: url(images/gzmobilbg4.png) !important;
     padding-top: 50px;
     padding-bottom: 50px;
 }
@@ -1036,7 +1101,7 @@ footer {
     line-height: 28px !important;
 }
 .heronew1 {
-    background-image: url(/images/gzmobilbg5.png) !important;
+    background-image: url(images/gzmobilbg5.png) !important;
 }
 
 .masterswit-head h3 {
@@ -1100,7 +1165,7 @@ footer {
     padding: 0px 20px;
 }    
 .heronew5 {
-    background-image: url(/images/gzmobilbg8.png) !important;
+    background-image: url(images/gzmobilbg8.png) !important;
     clip-path: unset;
     padding: 17px 0 60px;
 }
@@ -1407,7 +1472,7 @@ main#MainContent {
     margin-left: 40px;
 }
 
-}   
+}
 </style>
 <?php
 	/*Clear Cart*/
@@ -1448,12 +1513,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
 	?>
 
+ 
  <header>
         <div class="container">
             <div class="row">
                 <div class="col-sm-6">
                     <div class="logo">
-                        <img src="/images/logo.png">
+                        <img src="images/logo.png">
                     </div>
                 </div>
                 <div class="col-sm-6">
@@ -1465,31 +1531,44 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
             </div>
         </div>
     </header>
-<div class="video-setion">
-<div id="vidalytics_embed_eVzk0WNgZA9WaKwY" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
-<script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_eVzk0WNgZA9WaKwY', 'https://quick.vidalytics.com/embeds/t4218U2g/eVzk0WNgZA9WaKwY/');
-</script>
-</div>
-		<div class="video-setion-mobile">
-<div id="YCFwophqxHXJea8j" style="width: 100%; position:relative; padding-top: 175%;"></div>
-<script type="text/javascript">
-    (function (v, i, d, a, l, y, t, c, s) {
-        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'YCFwophqxHXJea8j', 'https://quick.vidalytics.com/embeds/t4218U2g/YCFwophqxHXJea8j/player.settings.json');
-</script>
+	<section class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="singlebottles">
+						<h2>Try GLUCOZINE for Over 80% Off!</h2>
+                        <iframe width="1100" height="619" src="https://www.youtube.com/embed/tf88GFLtj18" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+                    </div>
+					<div class="addbtns text-center">
+						<button type="button" onclick="myFunction()" class="blocks">YES! ADD TO MY CART</button>
+					</div>
+                </div>
+                
 
-	</div>
+                <div class="modleboxs">
+                    <!-- Modal -->
+                    <div class="modal fade" id="myModal" role="dialog">
+                        <div class="modal-dialog">
+
+                            <!-- Modal content-->
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+
+                                </div>
+                                <div class="modal-body">
+                                    <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Label-01.png?v=1600156251">
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
      
      <div class="tablesection">
              <div class="section6" id="table-section">
@@ -1504,7 +1583,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box1.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box1.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
@@ -1512,9 +1591,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls1" src="/images/gzbottleones.png">
+                                        <img class="btls1" src="images/gzbottleones.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave1.svg">
+                                            <img src="images/gzsave1.svg">
                                         </div>
                                     </div>
                                    
@@ -1530,7 +1609,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1539,7 +1618,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1551,7 +1630,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1563,7 +1642,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>BEST SELLER</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box2.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box2.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>6 Bottle</p>
                                             <h3>6 MONTH SUPPLY</h3>
@@ -1571,9 +1650,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls6" src="/images/gzbottlesixs.png">
+                                        <img class="btls6" src="images/gzbottlesixs.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave6.svg">
+                                            <img src="images/gzsave6.svg">
                                         </div>
                                     </div>
                                  
@@ -1589,7 +1668,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1598,7 +1677,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1610,7 +1689,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1622,7 +1701,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>MOST POPULAR</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box3.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box3.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>3 Bottle</p>
                                             <h3>90 DAY SUPPLY</h3>
@@ -1630,9 +1709,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls3" src="/images/gzbottlethrees.png">
+                                        <img class="btls3" src="images/gzbottlethrees.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave3.svg">
+                                            <img src="images/gzsave3.svg">
                                         </div>
                                     </div>
                                     
@@ -1648,7 +1727,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1657,7 +1736,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1669,7 +1748,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1687,7 +1766,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>BEST SELLER</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box2.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box2.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>6 Bottle</p>
                                             <h3>6 MONTH SUPPLY</h3>
@@ -1695,9 +1774,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls6" src="/images/gzbottlesixs.png">
+                                        <img class="btls6" src="images/gzbottlesixs.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave6.svg">
+                                            <img src="images/gzsave6.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -1716,7 +1795,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1725,7 +1804,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1737,7 +1816,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1749,7 +1828,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>MOST POPULAR</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box3.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box3.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>3 Bottle</p>
                                             <h3>90 DAY SUPPLY</h3>
@@ -1757,9 +1836,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls3" src="/images/gzbottlethrees.png">
+                                        <img class="btls3" src="images/gzbottlethrees.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave3.svg">
+                                            <img src="images/gzsave3.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -1778,7 +1857,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1787,7 +1866,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1800,7 +1879,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1811,7 +1890,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box1.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box1.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
@@ -1819,9 +1898,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls1" src="/images/gzbottleones.png">
+                                        <img class="btls1" src="images/gzbottleones.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave1.svg">
+                                            <img src="images/gzsave1.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -1840,7 +1919,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -1849,7 +1928,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -1861,7 +1940,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -1882,7 +1961,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                     <div class="col-sm-5">
                         <div class="formulated-left">
                            <div class="mobilebg">
-                               <img src="/images/gzmobilsarah.png">
+                               <img src="images/gzmobilsarah.png">
                            </div>
                         </div>
                     </div>
@@ -1984,7 +2063,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                    </div>
                                </div>
                                 <div class="mobileimgdf">
-                                    <img src="/images/gzbottles1.png">
+                                    <img src="images/gzbottles1.png">
                                 </div>
                                 <div class="energy-list">
                                     <ul>
@@ -2003,7 +2082,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                         </div>
                         <div class="col-sm-5">
                           <div class="metabolismsupp-left">
-                                <img src="/images/gzbottles1.png">
+                                <img src="images/gzbottles1.png">
                             </div>
                         </div>
                     </div>
@@ -2031,7 +2110,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                            </div>
                      </div>
                      <div class="col-sm-4 mobileladyimg">
-                         <img src="/images/gzladybotles.png">
+                         <img src="images/gzladybotles.png">
                      </div>
               </div>
             </div>
@@ -2065,7 +2144,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
             <div class="row">
                 <div class="monyback-section">
                     <div class="manylogo">
-                        <img src="/images/gzcertified_icon.svg">
+                        <img src="images/gzcertified_icon.svg">
                     </div>
                     <div class="monyback-headings">
                         <h3>There’s absolutely no risk to you.</h3>
@@ -2092,7 +2171,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box1.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box1.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
@@ -2100,9 +2179,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls1" src="/images/gzbottleones.png">
+                                        <img class="btls1" src="images/gzbottleones.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave1.svg">
+                                            <img src="images/gzsave1.svg">
                                         </div>
                                     </div>
                                    
@@ -2118,7 +2197,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -2127,7 +2206,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -2139,7 +2218,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -2151,7 +2230,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>BEST SELLER</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box2.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box2.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>6 Bottle</p>
                                             <h3>6 MONTH SUPPLY</h3>
@@ -2159,9 +2238,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls6" src="/images/gzbottlesixs.png">
+                                        <img class="btls6" src="images/gzbottlesixs.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave6.svg">
+                                            <img src="images/gzsave6.svg">
                                         </div>
                                     </div>
                                  
@@ -2177,7 +2256,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -2186,7 +2265,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -2198,7 +2277,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -2210,7 +2289,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>MOST POPULAR</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box3.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box3.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>3 Bottle</p>
                                             <h3>90 DAY SUPPLY</h3>
@@ -2218,9 +2297,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls3" src="/images/gzbottlethrees.png">
+                                        <img class="btls3" src="images/gzbottlethrees.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave3.svg">
+                                            <img src="images/gzsave3.svg">
                                         </div>
                                     </div>
                                     
@@ -2236,7 +2315,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -2245,7 +2324,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -2257,7 +2336,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -2275,7 +2354,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>BEST SELLER</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box2.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box2.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>6 Bottle</p>
                                             <h3>6 MONTH SUPPLY</h3>
@@ -2283,9 +2362,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls6" src="/images/gzbottlesixs.png">
+                                        <img class="btls6" src="images/gzbottlesixs.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave6.svg">
+                                            <img src="images/gzsave6.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -2304,7 +2383,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -2313,7 +2392,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -2325,7 +2404,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -2337,7 +2416,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>MOST POPULAR</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box3.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box3.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>3 Bottle</p>
                                             <h3>90 DAY SUPPLY</h3>
@@ -2345,9 +2424,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls3" src="/images/gzbottlethrees.png">
+                                        <img class="btls3" src="images/gzbottlethrees.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave3.svg">
+                                            <img src="images/gzsave3.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -2366,7 +2445,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -2375,7 +2454,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -2388,7 +2467,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -2399,7 +2478,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="/images/gzarrow_box1.svg" style="width:100%;">
+                                        <img src="images/gzarrow_box1.svg" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
@@ -2407,9 +2486,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img class="btls1" src="/images/gzbottleones.png">
+                                        <img class="btls1" src="images/gzbottleones.png">
                                         <div class="top-left">
-                                            <img src="/images/gzsave1.svg">
+                                            <img src="images/gzsave1.svg">
                                         </div>
                                     </div>
                                     <div class="dsply">
@@ -2428,7 +2507,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="/images/gzfreeshoping.svg">
+                                                <img src="images/gzfreeshoping.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -2437,7 +2516,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="/images/gzurtanteess.svg">
+                                                <img src="images/gzurtanteess.svg">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -2449,7 +2528,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                                         <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
                                     </div>
                                     <div class="card-icons">
-                                        <img src="/images/gzcarddetails.svg">
+                                        <img src="images/gzcarddetails.svg">
                                     </div>
                                 </div>
                             </div>
@@ -2632,7 +2711,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
         <div class="container">
             <div class="row">
                 <div class="footer-logo">
-                    <img src="/images/footerlogo.png">
+                    <img src="images/footerlogo.png">
                 </div>
                 <div class="copyright">
                     <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
@@ -2646,8 +2725,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
             </div>
         </div>
     </footer> 
-   
-        <script>
+          <script>
             function myFunction() {
                 var elmnt = document.getElementById("table-section");
                 elmnt.scrollIntoView();
