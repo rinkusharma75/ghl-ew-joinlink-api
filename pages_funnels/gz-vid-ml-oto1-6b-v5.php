@@ -567,7 +567,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/588/gz-vid-ml-ds-3b-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/602/gz-vid-ml-ds-3b-v5">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
