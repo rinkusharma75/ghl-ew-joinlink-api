@@ -1540,32 +1540,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v4';
 						<h2>Try Ignite PM for Over 80% Off!</h2>
                         <iframe width="1100" height="619" src="https://www.youtube.com/embed/tf88GFLtj18" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
                     </div>
-					<div class="addbtns text-center">
-						<button type="button" onclick="myFunction()" class="blocks">YES! ADD TO MY CART</button>
-					</div>
-                </div>
-                
+	                </div>
 
-                <div class="modleboxs">
-                    <!-- Modal -->
-                    <div class="modal fade" id="myModal" role="dialog">
-                        <div class="modal-dialog">
-
-                            <!-- Modal content-->
-                            <div class="modal-content">
-                                <div class="modal-header">
-                                    <button type="button" class="close" data-dismiss="modal">&times;</button>
-
-                                </div>
-                                <div class="modal-body">
-                                    <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Label-01.png?v=1600156251">
-                                </div>
-
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
 
@@ -1700,7 +1676,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v4';
                         </div>
                         <div class="col-sm-5">
                           <div class="metabolismsupp-left">
-                                <img src="/images/iignitepm.png">
+                                <img src="/images/ignitepm.png">
                             </div>
                         </div>
                     </div>
