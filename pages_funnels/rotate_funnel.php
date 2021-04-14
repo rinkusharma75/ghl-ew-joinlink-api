@@ -157,6 +157,9 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 599){
 		$funnelFlow = array('igpm-vid-ml-oto1-6b-v4','ignite-vid-ml-oto2-v4','igpm-vid-ml-oc-v4');
 	}
+	if($FunnelId == 602){
+		$funnelFlow = array('gz-vid-ml-oto1-6b-v5','thyrozine-vid-ml-oto2-v5','gz-vid-ml-oc-v5');
+	}
 	
 	# End funnel flows
 	########################
