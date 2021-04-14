@@ -2133,7 +2133,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                     <div class="frqualy-head">
                         <h3>Frequently Asked Questions</h3>
                     </div>
-                   <div class="faq-section">
+                <div class="faq-section">
                         <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
 
                             <div class="panel panel-default">
@@ -2141,22 +2141,31 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                     <h4 class="panel-title">
                                         <button role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
                                             <i class="more-less glyphicon glyphicon-plus"></i>
-                                            1. How exactly does GLUCOZINE Work?
+                                            1. How do we lose fat while we sleep? 
                                         </button>
                                     </h4>
                                 </div>
                                 <div id="collapseOne" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingOne">
                                     <div class="panel-body">
-                                        <p>Restoring your body’s sensitivity to insulin is easier than most people think.</p>
-                                        <p>The trick is to turn on the Metabolic Master Switch by boosting levels of AMPK.</p>
-                                        <h4>And that’s exactly what GLUCOZINE does.</h4>
-                                        <ul>
-                                            <li>First increasing AMPK stimulates the pancreas to make more insulin.</li>
-                                            <li>Second the increase in insulin transports glucose (sugar) from the bloodstream into the cells of the body.</li>
-                                            <li>Inside the cells the glucose is converted into usable energy.</li>
-                                            <li>Finally increased AMPK makes both fat cells and muscle cells more sensitive to insulin which helps to reverse insulin resistance. </li>
+                                        <p>When we lose weight, we expel around 85% of our fat through our breath in the form of CO2. And much of this occurs while we are in a state of deep sleep.</p>
+                                        <!--<p>The trick is to also increase your body's sensitivity to thyroid hormones.
+                                        </p>
+                                        <p>And that’s exactly what Thyrozine does through a four step process.</p>
+
+                                        <ul class="steplsfs1">
+                                            <li>First it helps reduce circulating levels of cortisol…</li>
+                                            <li> Second it naturally stimulates the production of the thyroid hormones (T3 and T4.)</li>
+                                            <li>It then activates those thyroid hormones...</li>
+                                            <li>And reverses Thyroid Resistance.</li>
                                         </ul>
-                                        <p>All of these steps are critical.</p>
+                                        <p class="steplsfs"> <b>All four steps are crucial…</b></p>
+
+                                        <p>But the problem with most thyroid supplements is that they only focus on step one - creating more thyroid hormones.</p>
+
+                                        <p> The reason that’s not enough is because your thyroid hormones are meaningless unless they’re actually activated, and your body is sensitive to them.</p>
+
+                                        <p>Thyrozine does exactly that, by using a powerful blend of nutrients including a patented form of Ashwagandha along with supporting nutrients designed to help lower thyroid killing cortisol levels, activate thyroid hormones and enhance your body’s sensitivity to them.</p>
+										-->
                                     </div>
                                 </div>
                             </div>
@@ -2166,16 +2175,18 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                     <h4 class="panel-title">
                                         <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
                                             <i class="more-less glyphicon glyphicon-plus"></i>
-                                           2. How is insulin responsible for weight gain, fatigue, depression, brain fog, mood swings, etc.?
+                                            2. How does Ignite PM help with weight loss again?
                                         </button>
                                     </h4>
                                 </div>
                                 <div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
                                     <div class="panel-body">
-                                        <p>Since insulin is the primary hormone responsible for lowering your blood sugar levels, when you’re insulin resistant means that your blood sugar levels are higher than they should be. </p>
-                                        <p>It also means that you store fat a lot more easily because insulin promotes fat storage.</p>
-                                        <p>In one study published in the New England Journal of Medicine researchers looked at 708 diabetics who were given insulin. They all gained weight. Why? Because when we have too much insulin our body becomes resistant to it and insulin resistance results in more fat storage.</p>
+                                        <p>The ingredients in Ignite PM help by optimizing the process of fat oxidation…Through  the accelerating breakdown of stored fat you’re then able to expel more of those fat molecules through your breath while you sleep.</p>
 
+                                        <p>That’s because the  powerful ingredients also help to restore a depleted sleep drive, which then allows you to achieve more rejuvenating deep sleep.</p>
+
+                                        <p>And that's important because it’s during deep sleep that you expel the most CO2.</p>
+                                    
                                     </div>
                                 </div>
                             </div>
@@ -2185,21 +2196,18 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                     <h4 class="panel-title">
                                         <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
                                             <i class="more-less glyphicon glyphicon-plus"></i>
-                                            3. What are the terms of the guarantee again?
+                                            3. What are the ingredients inside Ignite PM again?
                                         </button>
                                     </h4>
                                 </div>
                                 <div id="collapseThree" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
                                     <div class="panel-body">
-                                        <p>Glad you asked.</p>
-                                        <h4>GLUCOZINE comes with a 60 Day, 100% Money Back Guarantee.</h4>
+                                        <p>Ignite PM contains…</p>
 
-                                        <p>That means if you change your mind about this investment for any reason whatsoever…</p>
-                                        <p>Simply contact our customer support team, and you’ll get an instant refund.</p>
-                                        <p>That being said, our refund rates tend to be extremely low…</p>
+                                        <p>Valerian Root, Chamomile, 5 HTP, Mucuna Pruriens, Melatonin, Guggulsterones, Acetyl-L-Carnitine and L-Tyrosine.</p>
 
-                                        <p>Because we only provide high quality supplement formulations that are backed by cutting edge, scientific studies.</p>
-
+                                        <p>It’s a powerful combination formulated to maximize Deep Sleep Fat Loss Acceleration.</p>
+                                       
                                     </div>
                                 </div>
                             </div>
@@ -2209,21 +2217,21 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                     <h4 class="panel-title">
                                         <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
                                             <i class="more-less glyphicon glyphicon-plus"></i>
-                                            4. What else can you tell me about GLUCOZINE?
+                                            4. What are the terms of the guarantee again?
                                         </button>
                                     </h4>
                                 </div>
                                 <div id="collapsefour" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingfour">
                                     <div class="panel-body">
-                                        <p>Well for one thing…GLUCOZINE is manufactured right here in the United States, in an FDA compliant facility.</p>
+                                        <p>It’s super straight forward…</p>
 
-                                        <p>Which means,  your investment in our product supports American jobs and the American economy.</p>
+                                        <p>You have a full 60 Days to order Ignite and try it out for yourself…</p>
 
-                                        <p>Also, each batch of GLUCOZINE is independently tested by a certified, third-party laboratory.</p>
+                                        <p>And if you don’t love your experience with this fat-elimination breakthrough…</p>
 
-                                        <p>This ensures safety and quality…</p>
+                                        <p>Simply call or email my U.S. Based customer support team…</p>
 
-                                        <p>As well as confirms that what’s on our label is actually inside each capsule.</p>
+                                        <p>And we’ll refund your entire order with no questions asked.</p>
 
                                     </div>
                                 </div>
@@ -2234,64 +2242,30 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                     <h4 class="panel-title">
                                         <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsefive" aria-expanded="false" aria-controls="collapsefive">
                                             <i class="more-less glyphicon glyphicon-plus"></i>
-                                            5. How long will GLUCOZINE be available for?
+                                            5. Okay, I’m ready. What now?
                                         </button>
                                     </h4>
                                 </div>
                                 <div id="collapsefive" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingfive">
                                     <div class="panel-body">
-                                        <p>Well our goal is certainly to keep GLUCOZINE available forever.</p>
+                                        <p>This is the fun part!</p>
 
-                                        <p>Especially because we believe it can bring such powerful, life changing results to so many people.</p>
-                                        <p>That being said…</p>
-                                        <p>Because the ingredients inside come from all over the world…</p>
-                                        <p>And the patented ingredients we use are in very high demand...</p>
-                                        <p>There are frequently times where supply may be unavailable.</p>
-                                        <p>Then it means we have to wait up to 3 months for more..</p>
-                                        <p>That’s why I do urge you to go ahead and place your order today…</p>
-                                        <p>Because if there are currently supplies in stock, you should go ahead and take us up on that risk-free order right away.</p>
-
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            
-                             <div class="panel panel-default">
-                                <div class="panel-heading" role="tab" id="headingsix">
-                                    <h4 class="panel-title">
-                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsesix" aria-expanded="false" aria-controls="collapsesix">
-                                            <i class="more-less glyphicon glyphicon-plus"></i>
-                                            6. Okay and finally, what do I do next?
-                                        </button>
-                                    </h4>
-                                </div>
-                                <div id="collapsesix" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingsix">
-                                    <div class="panel-body">
-                                        <p>Well like I just mentioned…</p>
-
-                                        <p>All you need to do is place your order today.</p>
-                                        <p>To do that, just move your mouse over one of the three packages see at the bottom of this page…</p>
-                                        <p>Then click on whichever of the packages is best for you.</p>
-                                        <p>Once you’ve done that…</p>
-                                        <p>You’ll then be taken to our secure order page, where you’ll enter your order details…</p>
-                                        <p>And as soon as you’ve entered your order, we’ll begin the process of shipping out GLUCOZINE.</p>
-                                        <p>Shipping takes about 3-5 business days…</p>
-                                        <p>And you’ll also get a receipt email containing your order summary as soon as your order is complete.</p>
-
+                                        <p>Just click on one of the packages you see on this page and place your order.</p>
+                                        
                                     </div>
                                 </div>
                             </div>
 
-
+                           
                         </div><!-- panel-group -->
 
 
 
                     </div>
-                </div>
             </div>
         </div>
     </div>
+	</div>
           <footer>
         <div class="container">
             <div class="row">
