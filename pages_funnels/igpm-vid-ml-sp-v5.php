@@ -462,451 +462,826 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v4';
 	?>
 
 
-		<header id="headeer">
-			<div class="logo">
-				<img src="https://funnels.liferenu.com/images/footerlogo.png">
-			</div>
-		</header>
-
-		<div class="video-setion" id="video-setion">
-<div id="vidalytics_embed_xZnS30TokkjJkezh" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
-<script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_xZnS30TokkjJkezh', 'https://quick.vidalytics.com/embeds/t4218U2g/xZnS30TokkjJkezh/');
-</script>
-
-
-		</div>
-		<div class="video-setion-mobile">
-<div id="xfRUrbhEhzAMBond" style="width: 100%; position:relative; padding-top: 175%;"></div>
-<script type="text/javascript">
-    (function (v, i, d, a, l, y, t, c, s) {
-        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'xfRUrbhEhzAMBond', 'https://quick.vidalytics.com/embeds/t4218U2g/xfRUrbhEhzAMBond/player.settings.json');
-</script>
-
-
-	</div>
-
-
-		<div id="offer-div" style="display:none" class="desktop-tables new">
-			<div class="table-section">
-				<div class="container">
-					<div class="row">
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>SAMPLER PACKAGE</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_1.svg" style="width:100%;">
-									<div class="centered">
-										<p>1 Bottle</p>
-										<h3>30 DAY SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-									<img class="btlpm1" src="/images/Single_Bottle_pm.png">
-									<div class="top-left">
-										<img src="/images/gsave40.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$49.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$49.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-								<div class="add-btns clearfix">
-							
-										<a href="javascript:;"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-
-
-						<div class="col-sm-4 bestsller">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>BEST SELLER</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_2.svg" style="width:100%;">
-									<div class="centered">
-										<p>6 Bottle</p>
-										<h3>6 MONTH SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-									<img class="btlpm6" src="/images/6_Bottle_ignite_pm.png">
-									<div class="top-left">
-										<img src="/images/gsave360.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$174.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$29.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-
-
-
-								<div class="add-btns clearfix">
-<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-
-
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>MOST POPULAR</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_3.svg" style="width:100%;">
-									<div class="centered">
-										<p>3 Bottle</p>
-										<h3>90 DAY SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-									<img class="btlpm3" src="/images/3_Bottles_pm.png">
-									<div class="top-left">
-										<img src="/images/gsave150.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$117.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$39.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-
-								<div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-									
-								
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-
+		
+ <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <div class="logo">
+                        <img src="/images/ilogo.png">
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="need-help">
+                        <h3><span><i class="fa fa-question-circle" aria-hidden="true"></i></span> Need Any Help?</h3>
+                        <p>help@liferenu.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+	<section class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="singlebottles">
+						<h2>Try Ignite PM for Over 80% Off!</h2>
+                        <iframe width="1100" height="619" src="https://www.youtube.com/embed/tf88GFLtj18" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+                    </div>
+					<div class="addbtns text-center">
+						<button type="button" onclick="myFunction()" class="blocks">YES! ADD TO MY CART</button>
 					</div>
-				</div>
-			</div>
-		</div>
+                </div>
+                
+
+                <div class="modleboxs">
+                    <!-- Modal -->
+                    <div class="modal fade" id="myModal" role="dialog">
+                        <div class="modal-dialog">
+
+                            <!-- Modal content-->
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+
+                                </div>
+                                <div class="modal-body">
+                                    <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Label-01.png?v=1600156251">
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+     
+     
+    <div class="section1 hero2">
+        <div class="container">
+            <div class="row">
+                <div class="formulated-section">
+                    <div class="col-sm-5">
+                        <div class="formulated-left">
+                           <div class="mobilebg">
+                               <img src="/images/igzmobilsarah.png">
+                           </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-7">
+                        <div class="formulated-right">
+                           <div class="stuck-traffice">
+                           <h2>We’ve all been stuck in traffic, right?</h2>
+                           <p>No matter how much of a hurry we’re in, no matter where we’re trying to go and no matter how late we already are, the traffic doesn’t budge. And to make matters worse…we even have a full tank of gas!</p>
+                           <p>But something is blocking our way and keeping us from reaching our destination.</p>
+                           </div>
+                           <div class="guess-wat">
+                               <h4>And guess what?</h4>
+                               <p>When it comes to weight loss, your body works the EXACT same way.</p>
+                           </div>
+                           <div class="putsimply">
+                               <h5>Put simply…</h5>
+                               <p>There’s something blocking your ability to reach your weight loss goals.</p>
+                               <p>But thanks to brilliant new research from Boston University, you can now remove that roadblock and get to your weight loss destination faster than ever before.</p>
+                               <p>This discovery has already transformed the lives of thousands of men  and women all across the country. Helping them lose pound after pound of previously stubborn fat from all over their body.</p>
+                               <p>What they found was that a person's ability to lose weight is in direct proportion to…</p>
+                           </div>
+                           
+                           </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     
+    <div class="sectionnew heronew">
+        <div class="container">
+            <div class="row">
+                <div class="sensitiveby-section">
+                  <div class="insulin-head">
+                      <h3>How Sensitive Your Body Is To Insulin</h3>
+                      <p>See, when you’re insulin-resistant, your body doesn’t have the ability to respond to and use the insulin it produces. Which causes your body to store fat. The question is why do we become insulin resistant in the first place?</p>
+                      <p>And Boston University found the answer.</p>
+                      <p>See, what researchers discovered is that insulin resistance is caused by the lack of a key protein made in the body called AMPK.</p>
+                      <p>Some experts refer to AMPK as...</p>
+
+                  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     
+    <div class="sectionnew1 heronew1">
+        <div class="container">
+            <div class="row">
+                <div class="metabolics-section">
+                  <div class="col-sm-7">
+                    <div class="masterswit-head">
+                      <h3>Your Metabolic “Master Switch”…</h3>
+                      <p>Due to its influence on your metabolism. And when AMPK levels are low, you become insulin resistant.</p>
+                      <p>In fact, AMPK is so powerful, it has become the prime target for dozens of future weight loss drugs. But, that is years, if not decades away…</p>
+                      <p><b>And frankly who wants to wait that long?</b></p>
+                      <p>The good news is you don’t have to wait years, months or even weeks to experience the benefits of increased AMPK. In fact, you can start making more AMPK and flip on your Metabolic Master Switch as quickly as today.</p>
+                      <p>That’s because researchers have identified a single nutrient that has the potential to crank up your AMPK production, <b>reverse insulin resistance</b> and boost your ability to <b>burn unwanted body fat almost overnight.</b></p>
+                      <p>It’s a special form of chromium called <b>GTF Chromium</b> and it’s been proven to have a HUGE impact on your Metabolic Master Switch.</p>
+                      <p>But that’s not the only thing it does to help with weight loss.</p>
+                      </div>
+                  </div>
+                  <div class="col-sm-5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+     
+    <div class="sectionnew3">
+        <div class="container">
+            <div class="row">
+                <div class="chromiuns-section">
+                  <div class="insulin-head">
+                      <h3>GTF Chromium Also Helps Regulate Leptin </h3>
+                      <p>Leptin is the second most important weight loss hormone after insulin.</p>
+                      <p>You can think of it as the "I'm full" hormone. Because Leptin’s job is to tell your brain that you’ve had enough to eat. Leptin sends signals to the brain telling it that you’re full. But, unfortunately insulin resistance can also lead to leptin resistance as well. </p>
+                      <p>In other words...<br>
+                      Leptin stops working in your body.<br>
+                      That’s why we decided to create the most powerful AMPK activating supplement on the planet.
+                      Complete with GTF Chromium and<br> 3 additional patented minerals all proven to help boost your AMPK levels.</p>
+                      
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section2 hero3">
+        <div class="container">
+            <div class="row">
+                <div class="optimaizationd-section">
+
+                    <div class="optimtion-inner clearfix">
+                        <div class="col-sm-7">
+                            <div class="metabolismsupp-right">
+                               <div class="call-glucozibe">
+                                   <div class="callgl-head">
+                                       <h3>We call it <span class="bolderf">GLUCOZINE</span></h3>
+                                       <h5>Blood Suger And Metabolism Support Formula</h5>
+                                   </div>
+                               </div>
+                                <div class="mobileimgdf">
+                                    <img src="/images/iignitepm.png">
+                                </div>
+                                <div class="energy-list">
+                                    <ul>
+                                        <li class="eg1">
+                                        <p>It has already helped thousands of men and women overcome their struggle to lose weight due to insulin resistance.</p>
+                                        </li>
+                                        <li class="eg2">
+                                           <p>Every capsule of GLUCOZINE is manufactured here in the USA in our state of the art FDA approved and GMP (good manufacturing practices) certified facility under the most sterile, strict and precise standards.</p>
+                                        </li>
+                                        <li class="eg3">
+                                            <p>And for a limited time, you can get a 1 bottle, which is a 30-day supply of GLUCOZINE for a simple, one-time low price of just $49...</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-5">
+                          <div class="metabolismsupp-left">
+                                <img src="/images/iignitepm.png">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="sectionnew4 heronew4">
+        <div class="container">
+            <div class="row">
+                <div class="yesjustprt clearfix">
+                     <div class="col-sm-4"></div>
+                     <div class="col-sm-8 tabledetialsd">
+                         <div class="yesjustprt-headings">
+                            <h3>YES! Just $49.</h3>
+                        </div>
+                        <div class="yesjustprt-txt">
+                           <p>Yet, before you order, know that research shows it’s best to take GLUCOZINE consistently for at least 90 days and at least 180 days if you really want to experience optimal results.</p>
+                           <p>So, to guarantee the most impactful, life-changing results possible, <b>we’re allowing orders of 90 and 180 days today at incredible, one-time discounts...</b></p>
+                           <p>Saving you even more money on top of today’s special price.</p>
+                           <p>That said, <b>I’m only able to guarantee this special pricing for today</b> or until our limited inventory runs out... as I’ve recently received word from our suppliers that the cost of key nutrients in GLUCOZINE like GTF Chromium is most likely going up substantially on our next order...</p>
+                           <p>And, we’re selling out of this current stock faster than anyone could have ever anticipated.</p>
+                           </div>
+                     </div>
+                     <div class="col-sm-4 mobileladyimg">
+                         <img src="/images/igzladybotles.png">
+                     </div>
+              </div>
+            </div>
+        </div>
+    </div>
+    
+<div class="sectionnew5 heronew5">
+        <div class="container">
+            <div class="row">
+              <div class="optionsavailbe clearfix">
+                  <div class="optionsavilas-head">
+                      <h3>If the 90 and 180 options are available, </h3>
+                      <h5>I highly recommend you stock up while you can.</h5>
+                  </div> 
+                  
+                   <div class="packagesecure-parts">
+                       <h5>Simply, select your package and then click the Add To Cart button to proceed to our 256 bit secure order page...</h5>
+                       <p>Next, fill in your order information and confirm your order on our 100% safe and secure order form and we’ll get your package sent directly to your door, right away.</p>
+                       <p>And because we’re so confident that you’ll experience a faster more efficient metabolism leading to the most profound, life changing results you’ve ever experienced - We’re not just promising the results - We’re going to completely guarantee them. That’s because GLUCOZINE is backed by a 60 day, no questions asked</p>
+                       <h4>100% money back guarantee</h4>
+                       <p>If taking GLUCOZINE doesn’t turn out to be one of the best decisions of your life, or if you change your mind for any reason whatsoever, just let us know anytime in the next 60 days and we’ll refund quickly and easily refund the purchase price right away.</p>
+                       <p>Our team is extremely easy to get a hold of and we’re always here to help.</p>
+                     </div> 
+              </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section5">
+        <div class="container">
+            <div class="row">
+                <div class="monyback-section">
+                    <div class="manylogo">
+                        <img src="/images/igzcertified_icon.svg">
+                    </div>
+                    <div class="monyback-headings">
+                        <h3>There’s absolutely no risk to you.</h3>
+                    </div>
+                    <div class="monyback-texts">
+                       <p>In fact, the only risk is the one of pain and regret if you miss out on experiencing this life-changing formula when you had the chance.</p>
+                       <p>Right now, you have 2 full months to test drive the amazing impact this breakthrough fat burning formula will have on your health, your metabolism, your appearance and your life… then you can decide.</p>
+                       <p>Select your money savings package below and take advantage of today’s 100% risk free opportunity to claim the body, the health and the life you truly deserve.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+             <div class="section6" id="table-section">
+        <div class="container">
+            <div class="row">
+                <div class="tabless-sections clearfix">
+                    <div id="offer-div" class="desktop-tables">
+                        <div class="table-section">
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>SAMPLER PACKAGE</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="/images/igzarrow_box1.svg" style="width:100%;">
+                                        <div class="centered">
+                                            <p>1 Bottle</p>
+                                            <h3>30 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img class="btls1" src="/images/iBOX1-PRODUCT IMG.png">
+                                        <!--<div class="top-left">
+                                            <img src="/images/igzsave1.svg">
+                                        </div>-->
+                                    </div>
+                                   
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$89</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$49</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$49.00 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="/images/igzfreeshoping.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="/images/igzurtanteess.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="/images/igzcarddetails.svg">
+                                    </div>
+                                </div>
+                            </div>
 
 
-		<div id="offer-div2" style="display:none" class="mobile-tables">
-			<div class="table-section">
-				<div class="container">
-					<div class="row">
+                            <div class="col-sm-4 bestsller">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>BEST SELLER</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="/images/igzarrow_box2.svg" style="width:100%;">
+                                        <div class="centered">
+                                            <p>6 Bottle</p>
+                                            <h3>6 MONTH SUPPLY</h3>
+                                        </div>
+                                    </div>
 
-						<div class="col-sm-4 bestsller">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>BEST SELLER</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_2.svg" style="width:100%;">
-									<div class="centered">
-										<p>6 Bottle</p>
-										<h3>6 MONTH SUPPLY</h3>
-									</div>
-								</div>
+                                    <div class="bottle-img">
+                                        <img class="btls6" src="/images/iBOX2-PRODUCTIMG.png">
+                                        <!--<div class="top-left">
+                                            <img src="/images/igzsave6.svg">
+                                        </div>-->
+                                    </div>
+                                 
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$534</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$174.00</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$29.00 PER BOTTLE</h3>
+                                    </div>
 
-								<div class="bottle-img">
-									<img class="btlpm6" src="/images/6_Bottle_ignite_pm.png">
-									<div class="top-left">
-										<img src="/images/gsave360.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$174.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$29.00 PER BOTTLE</h3>
-								</div>
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="/images/igzfreeshoping.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
 
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="/images/igzurtanteess.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
 
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-								<div class="add-btns clearfix">
-										<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="/images/igzcarddetails.svg">
+                                    </div>
+                                </div>
+                            </div>
 
 
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>MOST POPULAR</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_3.svg" style="width:100%;">
-									<div class="centered">
-										<p>3 Bottle</p>
-										<h3>90 DAY SUPPLY</h3>
-									</div>
-								</div>
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>MOST POPULAR</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="/images/igzarrow_box3.svg" style="width:100%;">
+                                        <div class="centered">
+                                            <p>3 Bottle</p>
+                                            <h3>90 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
 
-								<div class="bottle-img">
-									<img class="btlpm3" src="/images/3_Bottles_pm.png">
-									<div class="top-left">
-										<img src="/images/gsave150.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$117.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$39.00 PER BOTTLE</h3>
-								</div>
+                                    <div class="bottle-img">
+                                        <img class="btls3" src="/images/iBOX3-PRODUCTIMG.png">
+                                       <!-- <div class="top-left">
+                                            <img src="/images/igzsave3.svg">
+                                        </div>-->
+                                    </div>
+                                    
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$267</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$117.00</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$39.00 PER BOTTLE</h3>
+                                    </div>
 
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="/images/igzfreeshoping.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
 
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="/images/igzurtanteess.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
 
-								<div class="add-btns clearfix">
-										<a href="javascript:;"  onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="/images/igzcarddetails.svg">
+                                    </div>
+                                </div>
+                            </div>
 
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>SAMPLER PACKAGE</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_1.svg" style="width:100%;">
-									<div class="centered">
-										<p>1 Bottle</p>
-										<h3>30 DAY SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-									<img class="btlpm1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
-									<div class="top-left">
-										<img src="/images/gsave40.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$49.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$49.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
-
-								<div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
+                        </div>
+                    </div>
 
 
-		<div class="money-section" id="mny">
-			<div class="container">
-				<div class="row">
-					<div class="col-sm-3">
-						<div class="moneyleft">
-							<img src="https://funnels.liferenu.com/images/SilverMoneyBackGauranteeSeal1.png">
-						</div>
-					</div>
-					<div class="col-sm-9">
-						<div class="grantee-text">
-							<p>LifeRenu Ignite Pm is backed by money back guarantee for 60 full days from your original purchase. If you're not totally and completely satisfied with this product, your results or your experience in the first 60 days from your purchase simply let us know by calling our toll free number or dropping us an email and we'll give you a full refund within 48 hours of the product being returned. That's right, simply return the product, even empty bottles, anytime within 60 days of your purchase and you'll receive a full, no questions asked refund (less shipping and handling).</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
+                    <div id="offer-div2" class="mobile-tables">
+                        <div class="table-section">
 
-		<footer>
-			<div class="container">
-				<div class="row">
-					<div class="footer-logo">
-						<img src="https://funnels.liferenu.com/images/footerlogo.png">
-					</div>
-					<div class="copyright">
-						<p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
-					</div>
-					<div class="terms-list">
-						<ul>
-							<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+                            <div class="col-sm-4 bestsller">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>BEST SELLER</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="/images/igzarrow_box2.svg" style="width:100%;">
+                                        <div class="centered">
+                                            <p>6 Bottle</p>
+                                            <h3>6 MONTH SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img class="btls6" src="/images/iBOX2-PRODUCTIMG.png">
+                                        <!--<div class="top-left">
+                                            <img src="/images/igzsave6.svg">
+                                        </div>-->
+                                    </div>
+                                  
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$534</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$174.00</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$29.00 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="/images/igzfreeshoping.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="/images/igzurtanteess.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="/images/igzcarddetails.svg">
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>MOST POPULAR</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="/images/igzarrow_box3.svg" style="width:100%;">
+                                        <div class="centered">
+                                            <p>3 Bottle</p>
+                                            <h3>90 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img class="btls3" src="/images/iBOX3-PRODUCTIMG.png">
+                                        <!--<div class="top-left">
+                                            <img src="/images/igzsave3.svg">
+                                        </div>-->
+                                    </div>
+                                  
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$267</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$117.00</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$39.00 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="/images/igzfreeshoping.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="/images/igzurtanteess.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
+
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="/images/igzcarddetails.svg">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>SAMPLER PACKAGE</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="/images/igzarrow_box1.svg" style="width:100%;">
+                                        <div class="centered">
+                                            <p>1 Bottle</p>
+                                            <h3>30 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img class="btls1" src="/images/iBOX1-PRODUCT IMG.png">
+                                        <!--<div class="top-left">
+                                            <img src="/images/igzsave1.svg">
+                                        </div>-->
+                                    </div>
+                                   
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$89</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$49</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$49.00 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="/images/igzfreeshoping.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="/images/igzurtanteess.svg">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="/images/igzcarddetails.svg">
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section7">
+        <div class="container">
+            <div class="row">
+                <div class="frequntly-section">
+                    <div class="frqualy-head">
+                        <h3>Frequently Asked Questions</h3>
+                    </div>
+                   <div class="faq-section">
+                        <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+
+                            <div class="panel panel-default">
+                                <div class="panel-heading" role="tab" id="headingOne">
+                                    <h4 class="panel-title">
+                                        <button role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                            <i class="more-less glyphicon glyphicon-plus"></i>
+                                            1. How exactly does GLUCOZINE Work?
+                                        </button>
+                                    </h4>
+                                </div>
+                                <div id="collapseOne" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingOne">
+                                    <div class="panel-body">
+                                        <p>Restoring your body’s sensitivity to insulin is easier than most people think.</p>
+                                        <p>The trick is to turn on the Metabolic Master Switch by boosting levels of AMPK.</p>
+                                        <h4>And that’s exactly what GLUCOZINE does.</h4>
+                                        <ul>
+                                            <li>First increasing AMPK stimulates the pancreas to make more insulin.</li>
+                                            <li>Second the increase in insulin transports glucose (sugar) from the bloodstream into the cells of the body.</li>
+                                            <li>Inside the cells the glucose is converted into usable energy.</li>
+                                            <li>Finally increased AMPK makes both fat cells and muscle cells more sensitive to insulin which helps to reverse insulin resistance. </li>
+                                        </ul>
+                                        <p>All of these steps are critical.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="panel panel-default">
+                                <div class="panel-heading" role="tab" id="headingTwo">
+                                    <h4 class="panel-title">
+                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                            <i class="more-less glyphicon glyphicon-plus"></i>
+                                           2. How is insulin responsible for weight gain, fatigue, depression, brain fog, mood swings, etc.?
+                                        </button>
+                                    </h4>
+                                </div>
+                                <div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
+                                    <div class="panel-body">
+                                        <p>Since insulin is the primary hormone responsible for lowering your blood sugar levels, when you’re insulin resistant means that your blood sugar levels are higher than they should be. </p>
+                                        <p>It also means that you store fat a lot more easily because insulin promotes fat storage.</p>
+                                        <p>In one study published in the New England Journal of Medicine researchers looked at 708 diabetics who were given insulin. They all gained weight. Why? Because when we have too much insulin our body becomes resistant to it and insulin resistance results in more fat storage.</p>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="panel panel-default">
+                                <div class="panel-heading" role="tab" id="headingThree">
+                                    <h4 class="panel-title">
+                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                            <i class="more-less glyphicon glyphicon-plus"></i>
+                                            3. What are the terms of the guarantee again?
+                                        </button>
+                                    </h4>
+                                </div>
+                                <div id="collapseThree" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
+                                    <div class="panel-body">
+                                        <p>Glad you asked.</p>
+                                        <h4>GLUCOZINE comes with a 60 Day, 100% Money Back Guarantee.</h4>
+
+                                        <p>That means if you change your mind about this investment for any reason whatsoever…</p>
+                                        <p>Simply contact our customer support team, and you’ll get an instant refund.</p>
+                                        <p>That being said, our refund rates tend to be extremely low…</p>
+
+                                        <p>Because we only provide high quality supplement formulations that are backed by cutting edge, scientific studies.</p>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="panel panel-default">
+                                <div class="panel-heading" role="tab" id="headingfour">
+                                    <h4 class="panel-title">
+                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
+                                            <i class="more-less glyphicon glyphicon-plus"></i>
+                                            4. What else can you tell me about GLUCOZINE?
+                                        </button>
+                                    </h4>
+                                </div>
+                                <div id="collapsefour" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingfour">
+                                    <div class="panel-body">
+                                        <p>Well for one thing…GLUCOZINE is manufactured right here in the United States, in an FDA compliant facility.</p>
+
+                                        <p>Which means,  your investment in our product supports American jobs and the American economy.</p>
+
+                                        <p>Also, each batch of GLUCOZINE is independently tested by a certified, third-party laboratory.</p>
+
+                                        <p>This ensures safety and quality…</p>
+
+                                        <p>As well as confirms that what’s on our label is actually inside each capsule.</p>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="panel panel-default">
+                                <div class="panel-heading" role="tab" id="headingfive">
+                                    <h4 class="panel-title">
+                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsefive" aria-expanded="false" aria-controls="collapsefive">
+                                            <i class="more-less glyphicon glyphicon-plus"></i>
+                                            5. How long will GLUCOZINE be available for?
+                                        </button>
+                                    </h4>
+                                </div>
+                                <div id="collapsefive" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingfive">
+                                    <div class="panel-body">
+                                        <p>Well our goal is certainly to keep GLUCOZINE available forever.</p>
+
+                                        <p>Especially because we believe it can bring such powerful, life changing results to so many people.</p>
+                                        <p>That being said…</p>
+                                        <p>Because the ingredients inside come from all over the world…</p>
+                                        <p>And the patented ingredients we use are in very high demand...</p>
+                                        <p>There are frequently times where supply may be unavailable.</p>
+                                        <p>Then it means we have to wait up to 3 months for more..</p>
+                                        <p>That’s why I do urge you to go ahead and place your order today…</p>
+                                        <p>Because if there are currently supplies in stock, you should go ahead and take us up on that risk-free order right away.</p>
+
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            
+                             <div class="panel panel-default">
+                                <div class="panel-heading" role="tab" id="headingsix">
+                                    <h4 class="panel-title">
+                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsesix" aria-expanded="false" aria-controls="collapsesix">
+                                            <i class="more-less glyphicon glyphicon-plus"></i>
+                                            6. Okay and finally, what do I do next?
+                                        </button>
+                                    </h4>
+                                </div>
+                                <div id="collapsesix" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingsix">
+                                    <div class="panel-body">
+                                        <p>Well like I just mentioned…</p>
+
+                                        <p>All you need to do is place your order today.</p>
+                                        <p>To do that, just move your mouse over one of the three packages see at the bottom of this page…</p>
+                                        <p>Then click on whichever of the packages is best for you.</p>
+                                        <p>Once you’ve done that…</p>
+                                        <p>You’ll then be taken to our secure order page, where you’ll enter your order details…</p>
+                                        <p>And as soon as you’ve entered your order, we’ll begin the process of shipping out GLUCOZINE.</p>
+                                        <p>Shipping takes about 3-5 business days…</p>
+                                        <p>And you’ll also get a receipt email containing your order summary as soon as your order is complete.</p>
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div><!-- panel-group -->
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+          <footer>
+        <div class="container">
+            <div class="row">
+                <div class="footer-logo">
+                    <img src="/images/ifooterlogo.png">
+                </div>
+                <div class="copyright">
+                    <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+                </div>
+                <div class="terms-list">
+                    <ul>
+<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
 							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
-						</ul>
-					</div>
-				</div>
-			</div>
-		</footer>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer> 
 	<div class="modal fade" id="ouibounce-modal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
   <div class="modal-dialog">
     <div class="modal-content">
