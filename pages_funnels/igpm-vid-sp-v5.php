@@ -1469,8 +1469,44 @@ main#MainContent {
 }
 
 }
-
-
+@media only screen and (min-width: 320px) and (max-width: 940px) { 
+.singlebottles h2 { 
+font-size: 40px; 
+line-height: 50px; 
+} 
+.hero2 { 
+background-color: #4576a8!important; 
+} 
+.heronew1 { 
+background: #4576a8; 
+} 
+.heronew5 { 
+background: #568bc0; 
+} 
+.optionsavilas-head h3 { 
+color: #fff; 
+} 
+.optionsavilas-head h5 { 
+color: #fff; 
+} 
+.packagesecure-parts h5 { 
+color: #fff; 
+} 
+.packagesecure-parts p { 
+color: #fff; 
+} 
+.packagesecure-parts h4 { 
+color: #fff; 
+} 
+}	
+	
+	
+	
+@media only screen and (min-width: 1680px) and (max-width: 1920px) { 
+.masterswit-head p { 
+margin-right: 10%; 
+} 
+}
 	</style>
 
 
