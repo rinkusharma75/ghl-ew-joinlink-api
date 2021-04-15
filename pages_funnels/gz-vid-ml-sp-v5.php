@@ -1016,7 +1016,12 @@ footer {
     .desktop-tables {
         display: none !important;
     }
-   
+   .masterswit-head h3 { 
+color: #fff; 
+} 
+.heronew1 { 
+background: #5cae26; 
+} 
    .opti-sidesection {
     display: none;
 }
