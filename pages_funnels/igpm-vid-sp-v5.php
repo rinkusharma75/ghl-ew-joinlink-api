@@ -1598,11 +1598,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                     <div class="col-sm-7">
                         <div class="formulated-right">
                            <div class="stuck-traffice">
-                           <h2>We’ve all been stuck in traffic, right?</h2>
-                           <p>No matter how much of a hurry we’re in, no matter where we’re trying to go and no matter how late we already are, the traffic doesn’t budge. And to make matters worse…we even have a full tank of gas!</p>
-                           <p>But something is blocking our way and keeping us from reaching our destination.</p>
+                           <h2>Which organ in the body burns the most fat?</h2>
+                           <p>A lot of people...including experts often get this question wrong.</p>
+                           <p>But thanks to a breathtaking new study from Princeton University we now know which unusual organ is most responsible for our ability to lose weight. And it’s not the liver, the gut or even the thyroid gland. In fact, it's not one you'd expect at all...</p>
+						   <p>Instead this organ -- actually evaporates fat making it disappear into thin air. And the best part is that it can even be fully optimized to make losing weight even faster AND easier than ever.Better still - it doesn't even require that you exercise more or the need to follow a bland, boring or restrictive diet... </p>
+						   <p>And due to the unique nature of this weight loss discovery…</p>
                            </div>
-                           <div class="guess-wat">
+                          <!-- <div class="guess-wat">
                                <h4>And guess what?</h4>
                                <p>When it comes to weight loss, your body works the EXACT same way.</p>
                            </div>
@@ -1612,7 +1614,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                <p>But thanks to brilliant new research from Boston University, you can now remove that roadblock and get to your weight loss destination faster than ever before.</p>
                                <p>This discovery has already transformed the lives of thousands of men  and women all across the country. Helping them lose pound after pound of previously stubborn fat from all over their body.</p>
                                <p>What they found was that a person's ability to lose weight is in direct proportion to…</p>
-                           </div>
+                           </div>-->
                            
                            </div>
                     </div>
@@ -1626,11 +1628,17 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
             <div class="row">
                 <div class="sensitiveby-section">
                   <div class="insulin-head">
-                      <h3>How Sensitive Your Body Is To Insulin</h3>
-                      <p>See, when you’re insulin-resistant, your body doesn’t have the ability to respond to and use the insulin it produces. Which causes your body to store fat. The question is why do we become insulin resistant in the first place?</p>
-                      <p>And Boston University found the answer.</p>
-                      <p>See, what researchers discovered is that insulin resistance is caused by the lack of a key protein made in the body called AMPK.</p>
-                      <p>Some experts refer to AMPK as...</p>
+                      <h3>It actually burns off excess fat while we SLEEP. </h3>
+                      <p>It's so easy - and such a radical breakthrough - scientists everywhere are scratching their heads in disbelief.</p>
+                      <p>And to fully understand this breakthrough... and how it can be harnessed by anyone looking to eliminate unwanted fat...</p>
+                      <p>We first have to start with a question…</p>
+                      <p>And that question is...“where does fat "go" when we lose weight?</p>
+					  <p>To answer that, researchers from the University of South Wales asked a group of doctors, dieticians and personal trainers. </p>
+                      <p>And almost everyone got it wrong!</p>
+                      <p>In fact, at the end of the day after all of the answers were submitted, only three people got it right!</p>
+					  <p>In other words…98% of the health professionals surveyed got it wrong!</p>
+                      <p>The correct answer, believe it or not is that anytime we lose weight…</p>
+                      <p>The majority of the fat we lose, well over 84% of it, is converted into carbon dioxide...</p>
 
                   </div>
                 </div>
@@ -1644,14 +1652,12 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                 <div class="metabolics-section">
                   <div class="col-sm-7">
                     <div class="masterswit-head">
-                      <h3>Your Metabolic “Master Switch”…</h3>
-                      <p>Due to its influence on your metabolism. And when AMPK levels are low, you become insulin resistant.</p>
-                      <p>In fact, AMPK is so powerful, it has become the prime target for dozens of future weight loss drugs. But, that is years, if not decades away…</p>
-                      <p><b>And frankly who wants to wait that long?</b></p>
-                      <p>The good news is you don’t have to wait years, months or even weeks to experience the benefits of increased AMPK. In fact, you can start making more AMPK and flip on your Metabolic Master Switch as quickly as today.</p>
-                      <p>That’s because researchers have identified a single nutrient that has the potential to crank up your AMPK production, <b>reverse insulin resistance</b> and boost your ability to <b>burn unwanted body fat almost overnight.</b></p>
-                      <p>It’s a special form of chromium called <b>GTF Chromium</b> and it’s been proven to have a HUGE impact on your Metabolic Master Switch.</p>
-                      <p>But that’s not the only thing it does to help with weight loss.</p>
+                      <h3>Put simply...we breathe fat out!</h3>
+                      <p>Which means, our #1 fat burning organ is our lungs.</p>
+                      <p>But what’s even more surprising is that new research suggests that most of our fat loss occurs overnight while we sleep. You see, according to research published in the journal Current Neurology and Neuroscience reports…<b>“Oxidation of fatty acids and ketone bodies partly replace glucose as a cerebral energy source during sleep.”</b></p>
+					  <p>What this means is that as we sleep, our body switches from burning glucose to breaking down fat through a process called fat oxidation. And the end result of fat oxidation is the creation of CO2 which we breathe out.</p>
+                      <p>Cool right?</p>
+					  
                       </div>
                   </div>
                   <div class="col-sm-5"></div>
@@ -1665,14 +1671,12 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
             <div class="row">
                 <div class="chromiuns-section">
                   <div class="insulin-head">
-                      <h3>GTF Chromium Also Helps Regulate Leptin </h3>
-                      <p>Leptin is the second most important weight loss hormone after insulin.</p>
-                      <p>You can think of it as the "I'm full" hormone. Because Leptin’s job is to tell your brain that you’ve had enough to eat. Leptin sends signals to the brain telling it that you’re full. But, unfortunately insulin resistance can also lead to leptin resistance as well. </p>
-                      <p>In other words...<br>
-                      Leptin stops working in your body.<br>
-                      That’s why we decided to create the most powerful AMPK activating supplement on the planet.
-                      Complete with GTF Chromium and<br> 3 additional patented minerals all proven to help boost your AMPK levels.</p>
-                      
+                      <h3>And what’s even more exciting</h3>
+                      <p>Is the fact that the entire process can be fully optimized using nothing more than a simple 30 second bedtime routine. Allowing anyone to wake up leaner, lighter and healthier each and every morning was they burn off more fat while they sleep.</p>
+                      <p>In fact, many of the world's top doctors and weight loss experts are now praising this weight loss discovery as the first “sure thing” when it comes to losing weight...</p>
+                      <p>It all comes down to getting enough Deep Sleep each night. Also known as our fat burning sleep because it’s during this phase of sleep where human growth hormone is released.</p>
+					  <p>And the more human growth hormone that is released the more fat we oxidize and the more weight we lose.</p>
+					  
                     </div>
                 </div>
             </div>
@@ -1688,7 +1692,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                             <div class="metabolismsupp-right">
                                <div class="call-glucozibe">
                                    <div class="callgl-head">
-                                       <h3>We call it <span class="bolderf">GLUCOZINE</span></h3>
+                                       <h3>We call it  <span class="bolderf">IGNITE PM.</span></h3>
                                        <h5>Blood Suger And Metabolism Support Formula</h5>
                                    </div>
                                </div>
@@ -1698,13 +1702,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                 <div class="energy-list">
                                     <ul>
                                         <li class="eg1">
-                                        <p>It has already helped thousands of men and women overcome their struggle to lose weight due to insulin resistance.</p>
+                                        <p>And it has already helped thousands of men and women overcome their inability to achieve the levels of deep sleep that they need. </p>
                                         </li>
                                         <li class="eg2">
-                                           <p>Every capsule of GLUCOZINE is manufactured here in the USA in our state of the art FDA approved and GMP (good manufacturing practices) certified facility under the most sterile, strict and precise standards.</p>
+                                           <p>Every capsule of IGNITE PM is manufactured here in the USA in our state of the art FDA approved and GMP (good manufacturing practices) certified facility under the most sterile, strict and precise standards.</p>
                                         </li>
                                         <li class="eg3">
-                                            <p>And for a limited time, you can get a 1 bottle, which is a 30-day supply of GLUCOZINE for a simple, one-time low price of just $49...</p>
+                                            <p>And for a limited time, you can get a 1 bottle, which is a 30-day supply of IGNITE PM for a simple, one-time low price of just $49...</p>
                                         </li>
                                     </ul>
                                 </div>
@@ -1732,11 +1736,12 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                             <h3>YES! Just $49.</h3>
                         </div>
                         <div class="yesjustprt-txt">
-                           <p>Yet, before you order, know that research shows it’s best to take GLUCOZINE consistently for at least 90 days and at least 180 days if you really want to experience optimal results.</p>
+                           <p>Yet, before you order, know that research shows it’s best to take IGNITE PM consistently for at least 90 days and at least 180 days if you really want to experience optimal results.</p>
                            <p>So, to guarantee the most impactful, life-changing results possible, <b>we’re allowing orders of 90 and 180 days today at incredible, one-time discounts...</b></p>
-                           <p>Saving you even more money on top of today’s special price.</p>
-                           <p>That said, <b>I’m only able to guarantee this special pricing for today</b> or until our limited inventory runs out... as I’ve recently received word from our suppliers that the cost of key nutrients in GLUCOZINE like GTF Chromium is most likely going up substantially on our next order...</p>
-                           <p>And, we’re selling out of this current stock faster than anyone could have ever anticipated.</p>
+						    <p>Saving you even more money on top of today’s special price.</p>
+						    <p>That said, <b>I’m only able to guarantee this special pricing for today</b> or until our limited inventory runs out... as I’ve recently received word from our suppliers that the cost of these six deep sleep fat loss accelerating nutrients is most likely going up substantially on our next order...</p>
+					        <p>And, we’re selling out of this current stock faster than anyone could have ever anticipated.</p>
+						    <p></p>
                            </div>
                      </div>
                      <div class="col-sm-4 mobileladyimg">
@@ -2183,12 +2188,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                 </div>
                                 <div id="collapseOne" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingOne">
                                     <div class="panel-body">
-                                        <p>When we lose weight, we expel around 85% of our fat through our breath in the form of CO2. And much of this occurs while we are in a state of deep sleep.</p>
-                                        <!--<p>The trick is to also increase your body's sensitivity to thyroid hormones.
-                                        </p>
-                                        <p>And that’s exactly what Thyrozine does through a four step process.</p>
-
-                                        <ul class="steplsfs1">
+                                        <p>Yep</p>
+                                        <p>In fact, the science is irrefutable.</p>
+                                        <p>When we lose weight, we expel around 85% of our fat through our breath in the form of CO2.</p>
+										<p>The rest is water.</p>
+                                        <!--<ul class="steplsfs1">
                                             <li>First it helps reduce circulating levels of cortisol…</li>
                                             <li> Second it naturally stimulates the production of the thyroid hormones (T3 and T4.)</li>
                                             <li>It then activates those thyroid hormones...</li>
@@ -2217,12 +2221,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                 </div>
                                 <div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
                                     <div class="panel-body">
-                                        <p>The ingredients in Ignite PM help by optimizing the process of fat oxidation…Through  the accelerating breakdown of stored fat you’re then able to expel more of those fat molecules through your breath while you sleep.</p>
+                                        <p>The ingredients in Ignite PM help by optimizing the process of fat oxidation…</p>
+
+                                        <p>Through  the accelerating breakdown of stored fat you’re then able to expel more of those fat molecules through your breath while you sleep.</p>
 
                                         <p>That’s because the  powerful ingredients also help to restore a depleted sleep drive, which then allows you to achieve more rejuvenating deep sleep.</p>
-
-                                        <p>And that's important because it’s during deep sleep that you expel the most CO2.</p>
-                                    
+										
+										<p>And that's important because it’s during deep sleep that you expel the most CO2.</p>
                                     </div>
                                 </div>
                             </div>
@@ -2232,7 +2237,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                     <h4 class="panel-title">
                                         <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
                                             <i class="more-less glyphicon glyphicon-plus"></i>
-                                            3. What are the ingredients inside Ignite PM again?
+                                            3. What are the ingredients inside Ignite PM?
                                         </button>
                                     </h4>
                                 </div>
@@ -2243,6 +2248,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                         <p>Valerian Root, Chamomile, 5 HTP, Mucuna Pruriens, Melatonin, Guggulsterones, Acetyl-L-Carnitine and L-Tyrosine.</p>
 
                                         <p>It’s a powerful combination formulated to maximize Deep Sleep Fat Loss Acceleration.</p>
+										
+										
                                        
                                     </div>
                                 </div>
@@ -2268,6 +2275,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                         <p>Simply call or email my U.S. Based customer support team…</p>
 
                                         <p>And we’ll refund your entire order with no questions asked.</p>
+										
+										
 
                                     </div>
                                 </div>
@@ -2286,8 +2295,23 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                     <div class="panel-body">
                                         <p>This is the fun part!</p>
 
-                                        <p>Just click on one of the packages you see on this page and place your order.</p>
-                                        
+                                        <p>Just click on one of the packages below and place your order.</p>
+										
+										<p>You’ll then go to our secure checkout page, where you’ll enter your basic details…</p>
+
+                                        <p>And after you’re finished…</p>
+										
+										<p>Your order of Ignite PM will be sent out to you in just 3 business days</p>
+
+                                        <p>And remember, you’re covered by that 60 Day, 100% Money Back Guarantee too…</p>
+										
+										<p>So there’s really no reason not to go ahead and place your order today…</p>
+
+                                        <p>Especially since right now, if you’re on this page, it means we do have some bottles in stock…which isn’t always the case…</p>
+										
+										<p>And because right now we’re offering our biggest discount on Ignite PM ever...</p>
+
+                                        <p>But only for a limited time.</p>
                                     </div>
                                 </div>
                             </div>
