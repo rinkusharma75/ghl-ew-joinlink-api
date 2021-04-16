@@ -110,6 +110,12 @@ header {
     margin-top: -5px;
     margin-bottom: -7px;
 }
+	.masterswit-head p {
+margin-right: 10%;
+}
+.heronew1 {
+background-position: center;
+}
  /* ==================================================
   Hero Styling
 ================================================== */       
