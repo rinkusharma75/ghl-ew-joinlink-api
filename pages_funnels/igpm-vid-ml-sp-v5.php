@@ -1581,7 +1581,12 @@ main#MainContent {
     margin-left: 40px;
 }
 
-}   
+}
+@media only screen and (width: 1024px){
+.singlebottles iframe {
+    width: 100%;
+}
+}	     
 </style>
 
 	<?php
