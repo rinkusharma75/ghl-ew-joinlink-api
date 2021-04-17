@@ -1207,11 +1207,7 @@ img.btls3 {
 img.btls1 {
     margin-bottom: 0px !important;
 }    
- .hero2 {
-    padding: 0px 0 20px;
-    background-color: #5CAE26 !important;
-    background-image: unset !important;
-}   
+ 
     
  .formulated-section .col-sm-5 {max-width: 100% !important;}
 
@@ -1497,9 +1493,10 @@ main#MainContent {
 .singlebottles iframe {
     height: auto;
 }
-.hero2 { 
-background-color: #4576a8!important; 
-} 
+.hero2 {
+   padding: 20px 0 20px;
+    background-image: url(/images/igSection_3land.png) !important;
+}
 .heronew1 { 
 background: #4576a8; 
 } 
@@ -1613,9 +1610,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                 <div class="formulated-section">
                     <div class="col-sm-5">
                         <div class="formulated-left">
+<!--
                            <div class="mobilebg">
                                <img src="/images/igzmobilsarah.png">
                            </div>
+-->
                         </div>
                     </div>
                     <div class="col-sm-7">
