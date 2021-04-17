@@ -1179,9 +1179,10 @@ footer {
     padding: 0px 20px;
 }    
 .heronew5 {
-    background-image: url(/images/igzmobilbg8.png) !important;
+    background-image: url(/images/ihjksection_bg.png) !important;
     clip-path: unset;
     padding: 17px 0 60px;
+    min-height: auto !important;
 }
  .packagesecure-parts h5 {
     font-size: 20px;
@@ -1500,24 +1501,7 @@ main#MainContent {
 .heronew1 { 
 background: #4576a8; 
 } 
-.heronew5 { 
-background: #568bc0; 
-} 
-.optionsavilas-head h3 { 
-color: #fff; 
-} 
-.optionsavilas-head h5 { 
-color: #fff; 
-} 
-.packagesecure-parts h5 { 
-color: #fff; 
-} 
-.packagesecure-parts p { 
-color: #fff; 
-} 
-.packagesecure-parts h4 { 
-color: #fff; 
-} 
+ 
 }	
 	
 	
@@ -1719,7 +1703,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                    </div>
                                </div>
                                 <div class="mobileimgdf">
-                                    <img src="/images/iignitepm.png">
+                                    <img src="/images/ignitepmnews.png">
                                 </div>
                                 <div class="energy-list">
                                     <ul>
@@ -1767,7 +1751,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                            </div>
                      </div>
                      <div class="col-sm-4 mobileladyimg">
-                         <img src="/images/igzladybotles.png">
+                         <img src="/images/ignladyflyinf.png">
                      </div>
               </div>
             </div>
