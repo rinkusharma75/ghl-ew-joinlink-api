@@ -1274,9 +1274,17 @@ footer {
     padding: 0px 20px;
 }    
 .heronew5 {
-    background-image: url(/images/gzmobilbg8.png) !important;
+    background-image: url(/images/igmmbilsction8.png) !important;
     clip-path: unset;
     padding: 17px 0 60px;
+}
+.singlebottles h2 {
+    font-size: 25px;
+    line-height: 32px;
+    padding-top: 0px;
+}
+.singlebottles iframe {
+    height: auto;
 }
  .packagesecure-parts h5 {
     font-size: 20px;
@@ -1856,7 +1864,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                 </div>
                             </div>
                             <div class="col-sm-4 mobileladyimg">
-                                <img src="/images/gzladybotles.png">
+                                <img src="/images/igmmmengood.png">
                             </div>
                         </div>
                     </div>
@@ -1883,9 +1891,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                     </ul>
                                 </div>
                             </div>
-                            <div class="col-sm-4 mobileladyimg">
-                                <img src="/images/gzladybotles.png">
-                            </div>
+                            
                         </div>
                     </div>
                 </div>
