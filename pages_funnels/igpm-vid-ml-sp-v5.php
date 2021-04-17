@@ -840,10 +840,7 @@ img.btls3 {
 .table-section {
     margin-bottom: 25px;
 }
-.section6 {
-    padding-top: 50px;
-    padding-bottom: 90px;
-}
+
         
 /* ==================================================
 section7 Styling
