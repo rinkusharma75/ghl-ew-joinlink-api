@@ -1818,7 +1818,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                             </div>
                                         </div>
                                         <div class="mobileimgdf">
-                                            <img src="/images/ignitepm.png">
+                                            <img src="/images/ignsleepasd.svg">
                                         </div>
                                         <div class="energy-list">
                                             <ul>
@@ -1865,7 +1865,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                 </div>
                             </div>
                             <div class="col-sm-4 mobileladyimg">
-                                <img src="/images/igmmmengood.png">
+                                <img src="/images/igmphimagewith_tag.png">
                             </div>
                         </div>
                     </div>
