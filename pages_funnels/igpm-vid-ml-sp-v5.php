@@ -1593,7 +1593,15 @@ main#MainContent {
 .singlebottles iframe {
     width: 100%;
 }
+}
+@media only screen and (min-width: 1680px) and (max-width: 1980px){
+.sleprgtssimg img {
+    width: 100%;
+    object-fit: cover;
+    height: 473px;
+}
 }	     
+	     
 </style>
 
 	<?php
