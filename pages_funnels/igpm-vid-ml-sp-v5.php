@@ -1127,6 +1127,29 @@ footer {
  
       
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+.metabolics-section .masterswit-head {
+    margin-left: 0;
+    margin-top: 40px;
+}
+.sleprgtss .col-sm-6 {
+    padding-right: 15px;
+}
+.metabolics-section {
+    padding-bottom: 45px;
+}
+.exiting-section {
+    margin: 0px 15px;
+}
+.prblboxinr {
+    margin-bottom: 20px;
+}
+.sectionnewss3 {
+    padding-bottom: 30px;
+}
+.minfgyesjustprt-txt {
+    margin: 0px 15px;
+}	
+	
  .need-help {
     display: none;
 }
