@@ -1916,7 +1916,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                             </div>
 
                                             <div class="bottle-img">
-                                                <img class="btls1" src="/images/BOX1-PRODUCT IMG.png">
+                                                <img class="btls1" src="/images/iBOX1-PRODUCT IMG.png">
                                                 <!--<div class="top-left">
                                             <img src="/images/gzsave1.svg">
                                         </div>-->
@@ -1975,7 +1975,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                             </div>
 
                                             <div class="bottle-img">
-                                                <img class="btls6" src="/images/BOX2-PRODUCTIMG.png">
+                                                <img class="btls6" src="/images/iBOX2-PRODUCTIMG.png">
                                                 <!--<div class="top-left">
                                             <img src="/images/gzsave6.svg">
                                         </div>-->
@@ -2034,7 +2034,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                             </div>
 
                                             <div class="bottle-img">
-                                                <img class="btls3" src="/images/BOX3-PRODUCTIMG.png">
+                                                <img class="btls3" src="/images/iBOX3-PRODUCTIMG.png">
                                                 <!-- <div class="top-left">
                                             <img src="/images/gzsave3.svg">
                                         </div>-->
@@ -2099,7 +2099,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                             </div>
 
                                             <div class="bottle-img">
-                                                <img class="btls6" src="/images/BOX2-PRODUCTIMG.png">
+                                                <img class="btls6" src="/images/iBOX2-PRODUCTIMG.png">
                                                 <!--<div class="top-left">
                                             <img src="/images/gzsave6.svg">
                                         </div>-->
@@ -2158,7 +2158,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                             </div>
 
                                             <div class="bottle-img">
-                                                <img class="btls3" src="/images/BOX3-PRODUCTIMG.png">
+                                                <img class="btls3" src="/images/iBOX3-PRODUCTIMG.png">
                                                 <!--<div class="top-left">
                                             <img src="/images/gzsave3.svg">
                                         </div>-->
@@ -2217,7 +2217,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                             </div>
 
                                             <div class="bottle-img">
-                                                <img class="btls1" src="/images/BOX1-PRODUCT IMG.png">
+                                                <img class="btls1" src="/images/iBOX1-PRODUCT IMG.png">
                                                 <!--<div class="top-left">
                                             <img src="/images/gzsave1.svg">
                                         </div>-->
