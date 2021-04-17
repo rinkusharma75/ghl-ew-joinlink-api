@@ -1310,12 +1310,11 @@ img.btls3 {
 img.btls1 {
     margin-bottom: 0px !important;
 }    
+  
  .hero2 {
-    padding: 0px 0 20px;
-    background-color: #5CAE26 !important;
-    background-image: unset !important;
+    padding: 20px 0 20px;
+    background-image: url(/images/igmmobil_section3.png) !important;
 }   
-    
  .formulated-section .col-sm-5 {max-width: 100% !important;}
 
 .formulated-section .col-sm-7 {
@@ -1678,9 +1677,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                         <div class="formulated-section">
                             <div class="col-sm-5">
                                 <div class="formulated-left">
+<!--
                                     <div class="mobilebg">
                                         <img src="/images/gzmobilsarah.png">
                                     </div>
+-->
                                 </div>
                             </div>
                             <div class="col-sm-7">
