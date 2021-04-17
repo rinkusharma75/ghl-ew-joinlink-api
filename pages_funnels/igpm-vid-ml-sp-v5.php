@@ -1,5 +1,5 @@
-<style>
-	@font-face {
+     <style>
+                @font-face {
 		font-family: 'Proxima Nova Rg';
 		src: url('https://cdn.shopify.com/s/files/1/0013/0731/2174/files/ProximaNova-Regular.woff2?v=1586945411') format('woff2'),
 			url('https://cdn.shopify.com/s/files/1/0013/0731/2174/files/ProximaNova-Regular.woff?v=1586945411') format('woff');
@@ -110,20 +110,14 @@ header {
     margin-top: -5px;
     margin-bottom: -7px;
 }
-	.masterswit-head p {
-margin-right: 10%;
-}
-.heronew1 {
-background-position: center;
-}
  /* ==================================================
   Hero Styling
 ================================================== */       
  .hero {
     position: relative;
-    background-image: url(/images/iherosectionbg.png);
+    background-image: url(images/igmhero_section_bg.png);
     background-size: cover;
-    padding: 50px 0 90px;
+    padding: 30px 0 70px;
     color: #fff;
     width: 100%;
     background-repeat: no-repeat;
@@ -135,7 +129,8 @@ background-position: center;
 }
 .singlebottles h2 {
     text-align: center;
-    font-size: 50px;
+    font-size: 40px;
+    font-weight: 700;
     padding: 30px 0;
     color: #5492d0;
 }
@@ -224,7 +219,7 @@ button.close {
 ================================================== */ 
   .hero2 {
     position: relative;
-    background-image: url(/images/isection3bg.png);
+    background-image: url(images/igmsection_3_bg.png);
     background-size: cover;
     padding: 30px 0 35px;
     color: #fff;
@@ -277,7 +272,7 @@ button.close {
 ================================================== */              
   .heronew {
     position: relative;
-    background-image: url(/images/igzsection_bg2.png);
+    background-image: url(images/igmsection_4_bg.png);
     background-size: cover;
     padding: 70px 0 70px;
     color: #fff;
@@ -311,14 +306,14 @@ button.close {
 /* ==================================================
  sectionnew1 Styling
 ================================================== */              
-  .heronew1 {
+.heronew1 {
     position: relative;
-    background-image: url(/images/isection5bg.png);
-    background-size: cover;
-    padding: 30px 0 35px;
     color: #fff;
     width: 100%;
     background-repeat: no-repeat;
+    background: linear-gradient(
+102.23deg
+, #4576A8 6.86%, #639BD2 27.86%, #5492D0 46.73%, #5492D0 61.11%, #86B0DA 97.65%);
 }
 .masterswit-head h3 {
     color: #fff;
@@ -327,14 +322,35 @@ button.close {
     font-weight: 600;
     margin-bottom: 15px;
 }
-
+.sleprgtssimg img {
+    width: 100%;
+}
 .masterswit-head p {
     font-size: 18px;
     line-height: 26px;
     margin-bottom: 20px;
     color: #fff;
 }
-        
+ .sleprgtssimg img {
+    width: 100%;
+}
+.sectionnew1 .container {
+    max-width: 100%;
+    width: 1334px;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0px;
+}
+
+.metabolics-section .masterswit-head {
+    margin-left: 120px;
+    margin-top: 70px;
+}
+
+.sleprgtss .col-sm-6 {
+    padding-right: 0px;
+}
+       
 .chromiuns-section {
     width: 89%;
     margin: 0 auto;
@@ -342,7 +358,40 @@ button.close {
 .sectionnew3 {
     padding-top: 45px;
     padding-bottom: 45px;
-}        
+} 
+ .exiting-head h3 {
+    color: #000;
+    font-size: 22px;
+    line-height: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.exiting-head p {
+    color: #000;
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.prblboxinr p {
+    color: #000;
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.prblboxinr {
+    background-color: #d6e2ee;
+    padding: 20px;
+}
+
+.exiting-head {
+    margin-bottom: 35px;
+}       
 /* ==================================================
 section2 Styling
 ================================================== */
@@ -384,9 +433,8 @@ span.optxt {
 }
 .callgl-head h5 {
     color: #fff;
-    font-size: 22px;
+    font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
 }
 .call-glucozibe {
     margin-bottom: 50px;
@@ -404,7 +452,7 @@ span.optxt {
     width: 40px;
     height: 40px;
     position: absolute;
-    background-image: url(/images/igzbalanced_insulin.svg);
+    background-image: url(images/gzbalanced_insulin.svg);
     background-size: contain;
     background-position: center;
     margin-left: -63px;
@@ -416,7 +464,7 @@ span.optxt {
     width: 40px;
     height: 40px;
     position: absolute;
-    background-image: url(/images/igzclinically_proven.svg);
+    background-image: url(images/gzclinically_proven.svg);
     background-size: contain;
     background-position: center;
     margin-left: -63px;
@@ -428,7 +476,7 @@ span.optxt {
     width: 40px;
     height: 40px;
     position: absolute;
-    background-image: url(/images/igzglass_hour.svg);
+    background-image: url(images/gzglass_hour.svg);
     background-size: contain;
     background-position: center;
     margin-left: -63px;
@@ -443,7 +491,7 @@ sectionnew4 Styling
 ================================================== */               
 .heronew4 {
     position: relative;
-    background-image: url(/images/iimage7.2.png);
+    background-image: url(images/igmbg_8.png);
     background-size: cover;
     padding: 0px 0 35px;
     width: 100%;
@@ -474,15 +522,12 @@ sectionnew5 Styling
 ================================================== */               
 .heronew5 {
     position: relative;
-    background-image: url(/images/isection8bg.png);
+    background-image: url(images/igmsection_10_bg.png);
     background-size: cover;
-    padding: 50px 0 60px;
+    padding: 70px 0 90px;
     width: 100%;
     background-repeat: no-repeat;
-    background-color: #5cae26;
     background-position: top center;
-    min-height: 945px;
-    clip-path: polygon(50% 0%, 100% 0, 100% 92%, 0 100%, 0 0);
 }
 .optionsavilas-head {
     text-align: center;
@@ -492,7 +537,7 @@ sectionnew5 Styling
     font-size: 35px;
     line-height: 42px;
     font-weight: 700;
-    color: #5cae26;
+    color: #568bc0;
 }
 .optionsavilas-head h5 {
     color: #000;
@@ -508,7 +553,7 @@ sectionnew5 Styling
     margin-bottom: 20px;
 }
 .packagesecure-parts h5 {
-    color: #5cae26;
+    color: #000;
     font-size: 24px;
     line-height: 30px;
     text-align: center;
@@ -516,7 +561,7 @@ sectionnew5 Styling
     margin-bottom: 20px;
 }
 .packagesecure-parts h4 {
-    color: #5cae26;
+    color: #000;
     font-size: 24px;
     line-height: 30px;
     text-align: center;
@@ -524,13 +569,7 @@ sectionnew5 Styling
     margin-top: 35px;
     margin-bottom: 17px;
 }
-.packagesecure-parts {
-    background-color: #ffffffc9;
-    width: 85%;
-    margin: 0 auto;
-    padding: 40px 30px 35px;
-    margin-top: 130px;
-}        
+       
 /* ==================================================
 section5 Styling
 ================================================== */   
@@ -551,8 +590,8 @@ img.btls3 {
 }
 
 .monyback-headings h3 {
-    font-size: 32px;
-    line-height: 38px;
+    font-size: 25px;
+    line-height: 35px;
     font-weight: 700;
     text-transform: uppercase;
     margin-bottom: 22px;
@@ -748,7 +787,7 @@ img.btls3 {
 }
 
 .add-btns a {
-    background-color: #ff7900;
+    background-color: #76d139;
     color: #fff;
     padding: 9px 32px;
     border-radius: 3px;
@@ -883,7 +922,14 @@ div#accordion h4.panel-title {
     text-decoration: none;
     list-style: none;
 }
-       
+ p.pblhding {
+    font-size: 26px;
+}
+.sectionnewss3 {
+    background-color: #f6f6f6;
+    padding-top: 35px;
+    padding-bottom: 60px;
+}        
 div#accordion h4 a {
     line-height: 20px;
     color: #000204;
@@ -957,7 +1003,37 @@ footer {
     background-color: #292929;
     padding: 35px 18px 30px;
 }
+.meinpics-headings h3 {
+    color: #568bc0;
+    font-size: 30px;
+    line-height: 38px;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
 
+.minfgyesjustprt-txt p {
+    color: #000;
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 20px;
+}
+
+.minfgyesjustprt-txt ul li {
+    color: #000;
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 18px;
+}
+
+.meinpics-headings {
+    margin-bottom: 30px;
+}
+
+.sectionnewaad4 {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
 
 .copyright p {
     font-size: 17px;
@@ -1093,7 +1169,7 @@ footer {
     line-height: 38px !important;
 }
 .heronew {
-    background-image: url(/images/igzmobilbg4.png) !important;
+    background-image: url(images/gzmobilbg4.png) !important;
     padding-top: 50px;
     padding-bottom: 50px;
 }
@@ -1103,7 +1179,7 @@ footer {
     line-height: 28px !important;
 }
 .heronew1 {
-    background-image: url(/images/igzmobilbg5.png) !important;
+    background-image: url(images/gzmobilbg5.png) !important;
 }
 
 .masterswit-head h3 {
@@ -1167,7 +1243,7 @@ footer {
     padding: 0px 20px;
 }    
 .heronew5 {
-    background-image: url(/images/igzmobilbg8.png) !important;
+    background-image: url(images/gzmobilbg8.png) !important;
     clip-path: unset;
     padding: 17px 0 60px;
 }
@@ -1474,47 +1550,8 @@ main#MainContent {
     margin-left: 40px;
 }
 
-}
-@media only screen and (min-width: 320px) and (max-width: 940px) { 
-.singlebottles h2 { 
-font-size: 40px; 
-line-height: 50px; 
-} 
-.hero2 { 
-background-color: #4576a8!important; 
-} 
-.heronew1 { 
-background: #4576a8; 
-} 
-.heronew5 { 
-background: #568bc0; 
-} 
-.optionsavilas-head h3 { 
-color: #fff; 
-} 
-.optionsavilas-head h5 { 
-color: #fff; 
-} 
-.packagesecure-parts h5 { 
-color: #fff; 
-} 
-.packagesecure-parts p { 
-color: #fff; 
-} 
-.packagesecure-parts h4 { 
-color: #fff; 
-} 
-}	
-	
-	
-	
-@media only screen and (min-width: 1680px) and (max-width: 1920px) { 
-.masterswit-head p { 
-margin-right: 10%; 
-} 
-}
-	</style>
-
+}   
+</style>
 
 	<?php
 	/*Clear Cart*/
@@ -1548,7 +1585,7 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/Single_Bottle_pm.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
 
 
 
@@ -1557,813 +1594,822 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
 
 
 		
- <header>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-6">
-                    <div class="logo">
-                        <img src="/images/ilogo.png">
-                    </div>
-                </div>
-                <div class="col-sm-6">
-                    <div class="need-help">
-                        <h3><span><i class="fa fa-question-circle" aria-hidden="true"></i></span> Need Any Help?</h3>
-                        <p>help@liferenu.com</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-	<section class="hero">
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-12">
-                    <div class="singlebottles">
-						<h2>Try Ignite PM for Over 80% Off!</h2>
-                        <iframe width="1100" height="619" src="https://www.youtube.com/embed/tf88GFLtj18" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
-                    </div>
-	                </div>
-
-            </div>
-        </div>
-
-    </section>
-     
-     
-    <div class="section1 hero2">
-        <div class="container">
-            <div class="row">
-                <div class="formulated-section">
-                    <div class="col-sm-5">
-                        <div class="formulated-left">
-                           <div class="mobilebg">
-                               <img src="/images/igzmobilsarah.png">
-                           </div>
+            <header>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="logo">
+                                <img src="images/logo.png">
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="need-help">
+                                <h3><span><i class="fa fa-question-circle" aria-hidden="true"></i></span> Need Any Help?</h3>
+                                <p>help@liferenu.com</p>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-sm-7">
-                        <div class="formulated-right">
-                           <div class="stuck-traffice">
-                           <h2>Which organ in the body burns the most fat?</h2>
-                           <p>A lot of people...including experts often get this question wrong.</p>
-                           <p>But thanks to a breathtaking new study from Princeton University we now know which unusual organ is most responsible for our ability to lose weight. And it’s not the liver, the gut or even the thyroid gland. In fact, it's not one you'd expect at all...</p>
-						   <p>Instead this organ -- actually evaporates fat making it disappear into thin air. And the best part is that it can even be fully optimized to make losing weight even faster AND easier than ever.Better still - it doesn't even require that you exercise more or the need to follow a bland, boring or restrictive diet... </p>
-						   <p>And due to the unique nature of this weight loss discovery…</p>
-                           </div>
-                          <!-- <div class="guess-wat">
-                               <h4>And guess what?</h4>
-                               <p>When it comes to weight loss, your body works the EXACT same way.</p>
-                           </div>
-                           <div class="putsimply">
-                               <h5>Put simply…</h5>
-                               <p>There’s something blocking your ability to reach your weight loss goals.</p>
-                               <p>But thanks to brilliant new research from Boston University, you can now remove that roadblock and get to your weight loss destination faster than ever before.</p>
-                               <p>This discovery has already transformed the lives of thousands of men  and women all across the country. Helping them lose pound after pound of previously stubborn fat from all over their body.</p>
-                               <p>What they found was that a person's ability to lose weight is in direct proportion to…</p>
-                           </div>-->
+                </div>
+            </header>
+            <section class="hero">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div class="singlebottles">
+                                <h2>Try Ignite PM for Over 80% Off!</h2>
+                                <iframe width="1100" height="619" src="https://www.youtube.com/embed/tf88GFLtj18" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+                            </div>
                            
-                           </div>
+                        </div>
+
                     </div>
                 </div>
-            </div>
-        </div>
-    </div>
-     
-    <div class="sectionnew heronew">
-        <div class="container">
-            <div class="row">
-                <div class="sensitiveby-section">
-                  <div class="insulin-head">
-                      <h3>It actually burns off excess fat while we SLEEP. </h3>
-                      <p>It's so easy - and such a radical breakthrough - scientists everywhere are scratching their heads in disbelief.</p>
-                      <p>And to fully understand this breakthrough... and how it can be harnessed by anyone looking to eliminate unwanted fat...</p>
-                      <p>We first have to start with a question…</p>
-                      <p>And that question is...“where does fat "go" when we lose weight?</p>
-					  <p>To answer that, researchers from the University of South Wales asked a group of doctors, dieticians and personal trainers. </p>
-                      <p>And almost everyone got it wrong!</p>
-                      <p>In fact, at the end of the day after all of the answers were submitted, only three people got it right!</p>
-					  <p>In other words…98% of the health professionals surveyed got it wrong!</p>
-                      <p>The correct answer, believe it or not is that anytime we lose weight…</p>
-                      <p>The majority of the fat we lose, well over 84% of it, is converted into carbon dioxide...</p>
 
-                  </div>
-                </div>
-            </div>
-        </div>
-    </div>
-     
-    <div class="sectionnew1 heronew1">
-        <div class="container">
-            <div class="row">
-                <div class="metabolics-section">
-                  <div class="col-sm-7">
-                    <div class="masterswit-head">
-                      <h3>Put simply...we breathe fat out!</h3>
-                      <p>Which means, our #1 fat burning organ is our lungs.</p>
-                      <p>But what’s even more surprising is that new research suggests that most of our fat loss occurs overnight while we sleep. You see, according to research published in the journal Current Neurology and Neuroscience reports…<b>“Oxidation of fatty acids and ketone bodies partly replace glucose as a cerebral energy source during sleep.”</b></p>
-					  <p>What this means is that as we sleep, our body switches from burning glucose to breaking down fat through a process called fat oxidation. And the end result of fat oxidation is the creation of CO2 which we breathe out.</p>
-                      <p>Cool right?</p>
-					  
-                      </div>
-                  </div>
-                  <div class="col-sm-5"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-     
-    <div class="sectionnew3">
-        <div class="container">
-            <div class="row">
-                <div class="chromiuns-section">
-                  <div class="insulin-head">
-                      <h3>And what’s even more exciting</h3>
-                      <p>Is the fact that the entire process can be fully optimized using nothing more than a simple 30 second bedtime routine. Allowing anyone to wake up leaner, lighter and healthier each and every morning was they burn off more fat while they sleep.</p>
-                      <p>In fact, many of the world's top doctors and weight loss experts are now praising this weight loss discovery as the first “sure thing” when it comes to losing weight...</p>
-                      <p>It all comes down to getting enough Deep Sleep each night. Also known as our fat burning sleep because it’s during this phase of sleep where human growth hormone is released.</p>
-					  <p>And the more human growth hormone that is released the more fat we oxidize and the more weight we lose.</p>
-					  
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="section2 hero3">
-        <div class="container">
-            <div class="row">
-                <div class="optimaizationd-section">
+            </section>
 
-                    <div class="optimtion-inner clearfix">
-                        <div class="col-sm-7">
-                            <div class="metabolismsupp-right">
-                               <div class="call-glucozibe">
-                                   <div class="callgl-head">
-                                       <h3>We call it  <span class="bolderf">IGNITE PM.</span></h3>
-                                       <h5>Blood Suger And Metabolism Support Formula</h5>
-                                   </div>
-                               </div>
-                                <div class="mobileimgdf">
-                                    <img src="/images/iignitepm.png">
+    
+            <div class="section1 hero2">
+                <div class="container">
+                    <div class="row">
+                        <div class="formulated-section">
+                            <div class="col-sm-5">
+                                <div class="formulated-left">
+                                    <div class="mobilebg">
+                                        <img src="images/gzmobilsarah.png">
+                                    </div>
                                 </div>
-                                <div class="energy-list">
+                            </div>
+                            <div class="col-sm-7">
+                                <div class="formulated-right">
+                                    <div class="stuck-traffice">
+                                        <h2>Which organ in the body burns the most fat?</h2>
+                                        <p>A lot of people...including experts often get this question wrong.</p>
+                                        <p>But thanks to a breathtaking new study from Princeton University we now know which unusual organ is most responsible for our ability to lose weight. And it’s not the liver, the gut or even the thyroid gland. In fact, it's not one you'd expect at all...</p>
+                                        <p>Instead this organ -- actually evaporates fat making it disappear into thin air. And the best part is that it can even be fully optimized to make losing weight even faster AND easier than ever.Better still - it doesn't even require that you exercise more or the need to follow a bland, boring or restrictive diet...</p>
+                                        <p>And due to the unique nature of this weight loss discovery…</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sectionnew heronew">
+                <div class="container">
+                    <div class="row">
+                        <div class="sensitiveby-section">
+                            <div class="insulin-head">
+                                <h3>It actually burns off excess fat while we SLEEP. </h3>
+                                <p>It's so easy - and such a radical breakthrough - scientists everywhere are scratching their heads in disbelief.</p>
+                                <p>And to fully understand this breakthrough... and how it can be harnessed by anyone looking to eliminate unwanted fat...</p>
+                                <p>We first have to start with a question…</p>
+                                <p>And that question is...<b>“where does fat "go" when we lose weight?</b></p>
+                                <p>To answer that, researchers from the University of South Wales asked a group of doctors, dieticians and personal trainers. </p>
+                                <p>And almost everyone got it wrong!</p>
+                                <p>In fact, at the end of the day after all of the answers were submitted, only three people got it right!</p>
+                                <p>In other words…98% of the health professionals surveyed got it wrong!</p>
+                                <p>The correct answer, believe it or not is that anytime we lose weight…</p>
+                                <p>The majority of the fat we lose, well over 84% of it, is converted into carbon dioxide...</p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sectionnew1 heronew1">
+                <div class="container">
+                    <div class="row">
+                        <div class="metabolics-section">
+                            <div class="col-sm-6">
+                                <div class="masterswit-head">
+                                    <h3>Put simply...we breathe fat out!</h3>
+                                    <p>Which means, our #1 fat burning organ is our lungs.</p>
+                                    <p>But what’s even more surprising is that new research suggests that most of our fat loss occurs overnight while we sleep. You see, according to research published in the journal Current Neurology and Neuroscience reports…“Oxidation of fatty acids and ketone bodies partly replace glucose as a cerebral energy source during sleep.”</p>
+                                    <p>What this means is that as we sleep, our body switches from burning glucose to breaking down fat through a process called fat oxidation. And the end result of fat oxidation is the creation of CO2 which we breathe out.</p>
+                                    <p><b>Cool right?</b></p>
+                                </div>
+                            </div>
+                            <div class="sleprgtss">
+                                <div class="col-sm-6">
+                                    <div class="sleprgtssimg">
+                                        <img src="images/igmman-sleeping.png">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sectionnewss3">
+                <div class="container">
+                    <div class="row">
+                        <div class="exiting-section">
+                            <div class="exiting-head">
+                                <h3>And what’s even more exciting...</h3>
+                                <p>Is the fact that the entire process can be fully optimized using nothing more than a simple 30 second bedtime routine. Allowing anyone to wake up leaner, lighter and healthier each and every morning was they burn off more fat while they sleep.</p>
+                                <p>In fact, many of the world's top doctors and weight loss experts are now praising this weight loss discovery as the first “sure thing” when it comes to losing weight... </p>
+                                <p>It all comes down to getting enough Deep Sleep each night. Also known as our fat burning sleep because it’s during this phase of sleep where human growth hormone is released.</p>
+                                <p>And the more human growth hormone that is released the more fat we oxidize and the more weight we lose.</p>
+
+                            </div>
+
+                            <div class="prblmbox">
+                                <div class="col-sm-6">
+                                    <div class="prblboxinr">
+                                        <p class="pblhding">The problem is…</p>
+                                        <p>Our ability to consistently achieve a high level of deep sleep gradually begins to drop as we inch closer to our forties. This gradual decline in deep sleep starts to take its toll immediately and can manifest as signs of aging and a slowing down of your metabolism.</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-sm-6">
+                                    <div class="prblboxinr">
+                                        <p class="pblhding">The good news is...</p>
+                                        <p>Researchers have now discovered a way to maximize fat oxidation and accelerate weight loss while you sleep.Allowing anyone to expel pound after pound of useless body fat quickly, easily and efficiently throughout the night.You see, the more fat oxidized during deep sleep, the MORE you breathe out.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="sectionnew3">
+                <div class="container">
+                    <div class="row">
+                        <div class="chromiuns-section">
+                            <div class="insulin-head">
+                                <h3>And The More You Breathe Out… <br>...The More Weight You Lose.</h3>
+                                <p>On the contrary the more deep sleep we miss out on…</p>
+                                <p>The more fat oxidation and ultimately the more fat loss we miss out on too</p>
+                                <p>Well it turns out...a LOT! And much of the science comes directly from the experts in sleep medicine. You see, researchers have identified key nutrients proven to help us achieve high levels of deep sleep and accelerate the process of fat oxidation.</p>
+                                <p>They’re called Deep Sleep Fat Loss Accelerators...</p>
+                                <p>Together these Deep Sleep Fat Loss Accelerating Nutrients help in the oxidation of fat molecules.</p>
+                                <p>Which means they help to break down fat cells into carbon and water so that you can breathe them out while you sleep.</p>
+                                <p>They also help to calm your mind and relax your body so that you can fall asleep fast and get the deep sleep you need. </p>
+                                <p>You’ll be amazed at how well they work and how much more powerful they are at triggering Deep Sleep and overnight weight loss. </p>
+                                <p>Which is exactly why we’ve put them all into our new nighttime fat loss formula.</p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section2 hero3">
+                <div class="container">
+                    <div class="row">
+                        <div class="optimaizationd-section">
+
+                            <div class="optimtion-inner clearfix">
+                                <div class="col-sm-7">
+                                    <div class="metabolismsupp-right">
+                                        <div class="call-glucozibe">
+                                            <div class="callgl-head">
+                                                <h3>We call it <span class="bolderf">IGNITE PM</span></h3>
+                                                <h5>Blood Suger And Metabolism Support Formula</h5>
+                                            </div>
+                                        </div>
+                                        <div class="mobileimgdf">
+                                            <img src="images/ignitepm.png">
+                                        </div>
+                                        <div class="energy-list">
+                                            <ul>
+                                                <li class="eg1">
+                                                    <p>it has already helped thousands of men and women overcome their inability to achieve the levels of deep sleep that they need. </p>
+                                                </li>
+                                                <li class="eg2">
+                                                    <p>Every capsule of IGNITE PM is manufactured here in the USA in our state of the art FDA approved and GMP (good manufacturing practices) certified facility under the most sterile, strict and precise standards.</p>
+                                                </li>
+                                                <li class="eg3">
+                                                    <p>And for a limited time, you can get a 1 bottle, which is a 30-day supply of IGNITE PM for a simple, one-time low price of just $49...</p>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-5">
+                                    <div class="metabolismsupp-left">
+                                        <img src="images/ignitepm.png">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="sectionnew4 heronew4">
+                <div class="container">
+                    <div class="row">
+                        <div class="yesjustprt clearfix">
+                            <div class="col-sm-4"></div>
+                            <div class="col-sm-8 tabledetialsd">
+                                <div class="yesjustprt-headings">
+                                    <h3>YES! Just $49.</h3>
+                                </div>
+                                <div class="yesjustprt-txt">
+                                    <p>Yet, before you order, know that research shows it’s best to take IGNITE PM consistently for at least 90 days and at least 180 days if you really want to experience optimal results.</p>
+                                    <p>So, to guarantee the most impactful, life-changing results possible, <b>we’re allowing orders of 90 and 180 days today at incredible, one-time discounts...</b></p>
+                                    <p>Saving you even more money on top of today’s special price.</p>
+                                    <p>That said, <b>I’m only able to guarantee this special pricing for today</b> or until our limited inventory runs out... as I’ve recently received word from our suppliers that the cost of these six deep sleep fat loss accelerating nutrients is most likely going up substantially on our next order...</p>
+                                    <p>And, we’re selling out of this current stock faster than anyone could have ever anticipated.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 mobileladyimg">
+                                <img src="images/gzladybotles.png">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sectionnewaad4">
+                <div class="container">
+                    <div class="row">
+                        <div class="meinpics clearfix">
+                            <div class="col-sm-12">
+                                <div class="meinpics-headings">
+                                    <h3>Meaning that picking up at least a 90 day supply of IGNITE PM today is by far the smartest option.</h3>
+                                </div>
+                                <div class="minfgyesjustprt-txt">
+                                    <p>And just to be crystal clear about a few things:</p>
                                     <ul>
-                                        <li class="eg1">
-                                        <p>And it has already helped thousands of men and women overcome their inability to achieve the levels of deep sleep that they need. </p>
-                                        </li>
-                                        <li class="eg2">
-                                           <p>Every capsule of IGNITE PM is manufactured here in the USA in our state of the art FDA approved and GMP (good manufacturing practices) certified facility under the most sterile, strict and precise standards.</p>
-                                        </li>
-                                        <li class="eg3">
-                                            <p>And for a limited time, you can get a 1 bottle, which is a 30-day supply of IGNITE PM for a simple, one-time low price of just $49...</p>
-                                        </li>
+                                        <li>You’ll never be able to buy IGNITE PM cheaper than today...</li>
+                                        <li>And IGNITE PM will never be available for purchase anywhere else online or in stores. </li>
+                                        <li>We’re only able to offer today’s incredible pricing because we’ve completely eliminated all middlemen and agents and have an exclusive relationship with our manufacturer.</li>
+                                        <li>That way, we can ship directly to you right away.</li>
+                                        <li>Furthermore, rest assured your payment today is a one time payment. There are no hidden charges or subscription fees whatsoever. Trust me when I say, we hate that stuff as much as you do.</li>
+                                        <li>So, as long as IGNITE PM is still in stock, you should see three order options down below. If you only see an option to buy a single bottle, that means we’re running dangerously low on inventory and are limiting purchases to just a 30 day supply until we receive more in.</li>
                                     </ul>
                                 </div>
                             </div>
-                        </div>
-                        <div class="col-sm-5">
-                          <div class="metabolismsupp-left">
-                                <img src="/images/ignitepm.png">
+                            <div class="col-sm-4 mobileladyimg">
+                                <img src="images/gzladybotles.png">
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
-
-   
-    <div class="sectionnew4 heronew4">
-        <div class="container">
-            <div class="row">
-                <div class="yesjustprt clearfix">
-                     <div class="col-sm-4"></div>
-                     <div class="col-sm-8 tabledetialsd">
-                         <div class="yesjustprt-headings">
-                            <h3>YES! Just $49.</h3>
-                        </div>
-                        <div class="yesjustprt-txt">
-                           <p>Yet, before you order, know that research shows it’s best to take IGNITE PM consistently for at least 90 days and at least 180 days if you really want to experience optimal results.</p>
-                           <p>So, to guarantee the most impactful, life-changing results possible, <b>we’re allowing orders of 90 and 180 days today at incredible, one-time discounts...</b></p>
-						    <p>Saving you even more money on top of today’s special price.</p>
-						    <p>That said, <b>I’m only able to guarantee this special pricing for today</b> or until our limited inventory runs out... as I’ve recently received word from our suppliers that the cost of these six deep sleep fat loss accelerating nutrients is most likely going up substantially on our next order...</p>
-					        <p>And, we’re selling out of this current stock faster than anyone could have ever anticipated.</p>
-						    <p></p>
-                           </div>
-                     </div>
-                     <div class="col-sm-4 mobileladyimg">
-                         <img src="/images/igzladybotles.png">
-                     </div>
-              </div>
-            </div>
-        </div>
-    </div>
-    
-<div class="sectionnew5 heronew5">
-        <div class="container">
-            <div class="row">
-              <div class="optionsavailbe clearfix">
-                  <div class="optionsavilas-head">
-                      <h3>If the 90 and 180 options are available, </h3>
-                      <h5>I highly recommend you stock up while you can.</h5>
-                  </div> 
-                  
-                   <div class="packagesecure-parts">
-                       <h5>Simply, select your package and then click the Add To Cart button to proceed to our 256 bit secure order page...</h5>
-                       <p>Next, fill in your order information and confirm your order on our 100% safe and secure order form and we’ll get your package sent directly to your door, right away.</p>
-                       <p>And because we’re so confident that you’ll experience a faster more efficient metabolism leading to the most profound, life changing results you’ve ever experienced - We’re not just promising the results - We’re going to completely guarantee them. That’s because GLUCOZINE is backed by a 60 day, no questions asked</p>
-                       <h4>100% money back guarantee</h4>
-                       <p>If taking GLUCOZINE doesn’t turn out to be one of the best decisions of your life, or if you change your mind for any reason whatsoever, just let us know anytime in the next 60 days and we’ll refund quickly and easily refund the purchase price right away.</p>
-                       <p>Our team is extremely easy to get a hold of and we’re always here to help.</p>
-                     </div> 
-              </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="section5">
-        <div class="container">
-            <div class="row">
-                <div class="monyback-section">
-                    <div class="manylogo">
-                        <img src="/images/igzcertified_icon.svg">
-                    </div>
-                    <div class="monyback-headings">
-                        <h3>There’s absolutely no risk to you.</h3>
-                    </div>
-                    <div class="monyback-texts">
-                       <p>In fact, the only risk is the one of pain and regret if you miss out on experiencing this life-changing formula when you had the chance.</p>
-                       <p>Right now, you have 2 full months to test drive the amazing impact this breakthrough fat burning formula will have on your health, your metabolism, your appearance and your life… then you can decide.</p>
-                       <p>Select your money savings package below and take advantage of today’s 100% risk free opportunity to claim the body, the health and the life you truly deserve.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-             <div class="section6" id="table-section">
-        <div class="container">
-            <div class="row">
-                <div class="tabless-sections clearfix">
-                    <div id="offer-div" class="desktop-tables">
-                        <div class="table-section">
-                            <div class="col-sm-4 fistbottle">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>SAMPLER PACKAGE</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="/images/igzarrow_box1.svg" style="width:100%;">
-                                        <div class="centered">
-                                            <p>1 Bottle</p>
-                                            <h3>30 DAY SUPPLY</h3>
-                                        </div>
-                                    </div>
-
-                                    <div class="bottle-img">
-                                        <img class="btls1" src="/images/iBOX1-PRODUCT IMG.png">
-                                        <!--<div class="top-left">
-                                            <img src="/images/igzsave1.svg">
-                                        </div>-->
-                                    </div>
-                                   
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$89</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$49</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$49.00 PER BOTTLE</h3>
-                                    </div>
-
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="/images/igzfreeshoping.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="/images/igzurtanteess.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="/images/igzcarddetails.svg">
-                                    </div>
-                                </div>
+            <div class="sectionnew5 heronew5">
+                <div class="container">
+                    <div class="row">
+                        <div class="optionsavailbe clearfix">
+                            <div class="optionsavilas-head">
+                                <h3>If the 90 and 180 options are available, </h3>
+                                <h5>I highly recommend you stock up while you can.</h5>
                             </div>
 
-
-                            <div class="col-sm-4 bestsller">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>BEST SELLER</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="/images/igzarrow_box2.svg" style="width:100%;">
-                                        <div class="centered">
-                                            <p>6 Bottle</p>
-                                            <h3>6 MONTH SUPPLY</h3>
-                                        </div>
-                                    </div>
-
-                                    <div class="bottle-img">
-                                        <img class="btls6" src="/images/iBOX2-PRODUCTIMG.png">
-                                        <!--<div class="top-left">
-                                            <img src="/images/igzsave6.svg">
-                                        </div>-->
-                                    </div>
-                                 
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$534</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$174.00</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$29.00 PER BOTTLE</h3>
-                                    </div>
-
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="/images/igzfreeshoping.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="/images/igzurtanteess.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="/images/igzcarddetails.svg">
-                                    </div>
-                                </div>
+                            <div class="packagesecure-parts">
+                                <h5>Simply, select your package and then click the Add To Cart button to proceed to our 256 bit secure order page...</h5>
+                                <p>Next, fill in your order information and confirm your order on our 100% safe and secure order form and we’ll get your package sent directly to your door, right away.</p>
+                                <p>And because we’re so confident that you’ll experience deeper more restful sleep resulting in accelerated fat oxidation throughout the night leading to the most profound, life changing weight loss results than you’ve ever had - We’re not just promising the results - We’re going to completely guarantee them.</p>
+                                <h4>100% money back guarantee</h4>
+                                <p>If taking IGNITE PM doesn’t turn out to be one of the best decisions of your life, or if you change your mind for any reason whatsoever, just let us know anytime in the next 60 days and we’ll refund quickly and easily refund the purchase price right away. </p>
+                                <p>Our team is extremely easy to get a hold of and we’re always here to help.</p>
                             </div>
-
-
-                            <div class="col-sm-4 fistbottle">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>MOST POPULAR</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="/images/igzarrow_box3.svg" style="width:100%;">
-                                        <div class="centered">
-                                            <p>3 Bottle</p>
-                                            <h3>90 DAY SUPPLY</h3>
-                                        </div>
-                                    </div>
-
-                                    <div class="bottle-img">
-                                        <img class="btls3" src="/images/iBOX3-PRODUCTIMG.png">
-                                       <!-- <div class="top-left">
-                                            <img src="/images/igzsave3.svg">
-                                        </div>-->
-                                    </div>
-                                    
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$267</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$117.00</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$39.00 PER BOTTLE</h3>
-                                    </div>
-
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="/images/igzfreeshoping.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="/images/igzurtanteess.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="/images/igzcarddetails.svg">
-                                    </div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-
-                    <div id="offer-div2" class="mobile-tables">
-                        <div class="table-section">
-
-                            <div class="col-sm-4 bestsller">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>BEST SELLER</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="/images/igzarrow_box2.svg" style="width:100%;">
-                                        <div class="centered">
-                                            <p>6 Bottle</p>
-                                            <h3>6 MONTH SUPPLY</h3>
-                                        </div>
-                                    </div>
-
-                                    <div class="bottle-img">
-                                        <img class="btls6" src="/images/iBOX2-PRODUCTIMG.png">
-                                        <!--<div class="top-left">
-                                            <img src="/images/igzsave6.svg">
-                                        </div>-->
-                                    </div>
-                                  
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$534</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$174.00</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$29.00 PER BOTTLE</h3>
-                                    </div>
-
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="/images/igzfreeshoping.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="/images/igzurtanteess.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="/images/igzcarddetails.svg">
-                                    </div>
-                                </div>
-                            </div>
-
-
-                            <div class="col-sm-4 fistbottle">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>MOST POPULAR</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="/images/igzarrow_box3.svg" style="width:100%;">
-                                        <div class="centered">
-                                            <p>3 Bottle</p>
-                                            <h3>90 DAY SUPPLY</h3>
-                                        </div>
-                                    </div>
-
-                                    <div class="bottle-img">
-                                        <img class="btls3" src="/images/iBOX3-PRODUCTIMG.png">
-                                        <!--<div class="top-left">
-                                            <img src="/images/igzsave3.svg">
-                                        </div>-->
-                                    </div>
-                                  
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$267</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$117.00</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$39.00 PER BOTTLE</h3>
-                                    </div>
-
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="/images/igzfreeshoping.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="/images/igzurtanteess.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
-
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="/images/igzcarddetails.svg">
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-sm-4 fistbottle">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>SAMPLER PACKAGE</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="/images/igzarrow_box1.svg" style="width:100%;">
-                                        <div class="centered">
-                                            <p>1 Bottle</p>
-                                            <h3>30 DAY SUPPLY</h3>
-                                        </div>
-                                    </div>
-
-                                    <div class="bottle-img">
-                                        <img class="btls1" src="/images/iBOX1-PRODUCT IMG.png">
-                                        <!--<div class="top-left">
-                                            <img src="/images/igzsave1.svg">
-                                        </div>-->
-                                    </div>
-                                   
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$89</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$49</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$49.00 PER BOTTLE</h3>
-                                    </div>
-
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="/images/igzfreeshoping.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="/images/igzurtanteess.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="/images/igzcarddetails.svg">
-                                    </div>
-                                </div>
-                            </div>
-
-
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
 
-    <div class="section7">
-        <div class="container">
-            <div class="row">
-                <div class="frequntly-section">
-                    <div class="frqualy-head">
-                        <h3>Frequently Asked Questions</h3>
+            <div class="section5">
+                <div class="container">
+                    <div class="row">
+                        <div class="monyback-section">
+                            <div class="manylogo">
+                                <img src="images/gzcertified_icon.svg">
+                            </div>
+                            <div class="monyback-headings">
+                                <h3>There’s absolutely no risk to you.</h3>
+                            </div>
+                            <div class="monyback-texts">
+                                <p>In fact, the only risk is the one of pain and regret if you miss out on experiencing this life-changing formula when you had the chance.</p>
+                                <p>Right now, you have 2 full months to test drive the amazing impact this breakthrough nighttime fat burning formula will have on your health, your metabolism, your appearance and your life… then you can decide.</p>
+                                <p>Select your money savings package below and take advantage of today’s 100% risk free opportunity to claim the body, the health and the life you truly deserve.</p>
+                            </div>
+                        </div>
                     </div>
-                <div class="faq-section">
-                        <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
-
-                            <div class="panel panel-default">
-                                <div class="panel-heading" role="tab" id="headingOne">
-                                    <h4 class="panel-title">
-                                        <button role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                            <i class="more-less glyphicon glyphicon-plus"></i>
-                                            1. How do we lose fat while we sleep? 
-                                        </button>
-                                    </h4>
-                                </div>
-                                <div id="collapseOne" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingOne">
-                                    <div class="panel-body">
-                                        <p>Yep</p>
-                                        <p>In fact, the science is irrefutable.</p>
-                                        <p>When we lose weight, we expel around 85% of our fat through our breath in the form of CO2.</p>
-										<p>The rest is water.</p>
-                                        <!--<ul class="steplsfs1">
-                                            <li>First it helps reduce circulating levels of cortisol…</li>
-                                            <li> Second it naturally stimulates the production of the thyroid hormones (T3 and T4.)</li>
-                                            <li>It then activates those thyroid hormones...</li>
-                                            <li>And reverses Thyroid Resistance.</li>
-                                        </ul>
-                                        <p class="steplsfs"> <b>All four steps are crucial…</b></p>
-
-                                        <p>But the problem with most thyroid supplements is that they only focus on step one - creating more thyroid hormones.</p>
-
-                                        <p> The reason that’s not enough is because your thyroid hormones are meaningless unless they’re actually activated, and your body is sensitive to them.</p>
-
-                                        <p>Thyrozine does exactly that, by using a powerful blend of nutrients including a patented form of Ashwagandha along with supporting nutrients designed to help lower thyroid killing cortisol levels, activate thyroid hormones and enhance your body’s sensitivity to them.</p>
-										-->
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="panel panel-default">
-                                <div class="panel-heading" role="tab" id="headingTwo">
-                                    <h4 class="panel-title">
-                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                            <i class="more-less glyphicon glyphicon-plus"></i>
-                                            2. How does Ignite PM help with weight loss again?
-                                        </button>
-                                    </h4>
-                                </div>
-                                <div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
-                                    <div class="panel-body">
-                                        <p>The ingredients in Ignite PM help by optimizing the process of fat oxidation…</p>
-
-                                        <p>Through  the accelerating breakdown of stored fat you’re then able to expel more of those fat molecules through your breath while you sleep.</p>
-
-                                        <p>That’s because the  powerful ingredients also help to restore a depleted sleep drive, which then allows you to achieve more rejuvenating deep sleep.</p>
-										
-										<p>And that's important because it’s during deep sleep that you expel the most CO2.</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="panel panel-default">
-                                <div class="panel-heading" role="tab" id="headingThree">
-                                    <h4 class="panel-title">
-                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                            <i class="more-less glyphicon glyphicon-plus"></i>
-                                            3. What are the ingredients inside Ignite PM?
-                                        </button>
-                                    </h4>
-                                </div>
-                                <div id="collapseThree" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
-                                    <div class="panel-body">
-                                        <p>Ignite PM contains…</p>
-
-                                        <p>Valerian Root, Chamomile, 5 HTP, Mucuna Pruriens, Melatonin, Guggulsterones, Acetyl-L-Carnitine and L-Tyrosine.</p>
-
-                                        <p>It’s a powerful combination formulated to maximize Deep Sleep Fat Loss Acceleration.</p>
-										
-										
-                                       
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="panel panel-default">
-                                <div class="panel-heading" role="tab" id="headingfour">
-                                    <h4 class="panel-title">
-                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
-                                            <i class="more-less glyphicon glyphicon-plus"></i>
-                                            4. What are the terms of the guarantee again?
-                                        </button>
-                                    </h4>
-                                </div>
-                                <div id="collapsefour" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingfour">
-                                    <div class="panel-body">
-                                        <p>It’s super straight forward…</p>
-
-                                        <p>You have a full 60 Days to order Ignite and try it out for yourself…</p>
-
-                                        <p>And if you don’t love your experience with this fat-elimination breakthrough…</p>
-
-                                        <p>Simply call or email my U.S. Based customer support team…</p>
-
-                                        <p>And we’ll refund your entire order with no questions asked.</p>
-										
-										
-
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="panel panel-default">
-                                <div class="panel-heading" role="tab" id="headingfive">
-                                    <h4 class="panel-title">
-                                        <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsefive" aria-expanded="false" aria-controls="collapsefive">
-                                            <i class="more-less glyphicon glyphicon-plus"></i>
-                                            5. Okay, I’m ready. What now?
-                                        </button>
-                                    </h4>
-                                </div>
-                                <div id="collapsefive" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingfive">
-                                    <div class="panel-body">
-                                        <p>This is the fun part!</p>
-
-                                        <p>Just click on one of the packages below and place your order.</p>
-										
-										<p>You’ll then go to our secure checkout page, where you’ll enter your basic details…</p>
-
-                                        <p>And after you’re finished…</p>
-										
-										<p>Your order of Ignite PM will be sent out to you in just 3 business days</p>
-
-                                        <p>And remember, you’re covered by that 60 Day, 100% Money Back Guarantee too…</p>
-										
-										<p>So there’s really no reason not to go ahead and place your order today…</p>
-
-                                        <p>Especially since right now, if you’re on this page, it means we do have some bottles in stock…which isn’t always the case…</p>
-										
-										<p>And because right now we’re offering our biggest discount on Ignite PM ever...</p>
-
-                                        <p>But only for a limited time.</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                           
-                        </div><!-- panel-group -->
-
-
-
-                    </div>
-            </div>
-        </div>
-    </div>
-	</div>
-          <footer>
-        <div class="container">
-            <div class="row">
-                <div class="footer-logo">
-                    <img src="/images/ifooterlogo.png">
-                </div>
-                <div class="copyright">
-                    <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
-                </div>
-                <div class="terms-list">
-                    <ul>
-<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
-							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
-                    </ul>
                 </div>
             </div>
-        </div>
-    </footer> 
-	<div class="modal fade" id="ouibounce-modal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-body">
-        Place your marketing message here!
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-primary" data-dismiss="modal">No thanks</button>
-      </div>
-    </div>
-  </div>
-</div>
+
+            <div class="section6" id="table-section">
+                <div class="container">
+                    <div class="row">
+                        <div class="tabless-sections clearfix">
+                            <div id="offer-div" class="desktop-tables">
+                                <div class="table-section">
+                                    <div class="col-sm-4 fistbottle">
+                                        <div class="price-box">
+                                            <div class="tb-name">
+                                                <h3>SAMPLER PACKAGE</h3>
+                                            </div>
+                                            <div class="boder-img">
+                                                <img src="images/gzarrow_box1.svg" style="width:100%;">
+                                                <div class="centered">
+                                                    <p>1 Bottle</p>
+                                                    <h3>30 DAY SUPPLY</h3>
+                                                </div>
+                                            </div>
+
+                                            <div class="bottle-img">
+                                                <img class="btls1" src="images/BOX1-PRODUCT IMG.png">
+                                                <!--<div class="top-left">
+                                            <img src="images/gzsave1.svg">
+                                        </div>-->
+                                            </div>
+
+                                            <div class="price-cut">
+                                                <h4>Regular Price:$89</h4>
+                                                <div class="cut-line"></div>
+                                                <h3>Sale Price:$49</h3>
+                                            </div>
+                                            <div class="price-each">
+                                                <h3>$49.00 PER BOTTLE</h3>
+                                            </div>
+
+                                            <div class="free-shop clearfix">
+                                                <div class="left-free">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzfreeshoping.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>FREE Shipping (USA Only)</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="right-day">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzurtanteess.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>60 Day Money Back Guarantee</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="add-btns clearfix">
+                                                <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class=" fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                                            </div>
+                                            <div class="card-icons">
+                                                <img src="images/gzcarddetails.svg">
+                                            </div>
+                                        </div>
+                                    </div>
 
 
+                                    <div class="col-sm-4 bestsller">
+                                        <div class="price-box">
+                                            <div class="tb-name">
+                                                <h3>BEST SELLER</h3>
+                                            </div>
+                                            <div class="boder-img">
+                                                <img src="images/gzarrow_box2.svg" style="width:100%;">
+                                                <div class="centered">
+                                                    <p>6 Bottle</p>
+                                                    <h3>6 MONTH SUPPLY</h3>
+                                                </div>
+                                            </div>
+
+                                            <div class="bottle-img">
+                                                <img class="btls6" src="images/BOX2-PRODUCTIMG.png">
+                                                <!--<div class="top-left">
+                                            <img src="images/gzsave6.svg">
+                                        </div>-->
+                                            </div>
+
+                                            <div class="price-cut">
+                                                <h4>Regular Price:$534</h4>
+                                                <div class="cut-line"></div>
+                                                <h3>Sale Price:$174.00</h3>
+                                            </div>
+                                            <div class="price-each">
+                                                <h3>$29.00 PER BOTTLE</h3>
+                                            </div>
+
+                                            <div class="free-shop clearfix">
+                                                <div class="left-free">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzfreeshoping.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>FREE Shipping (USA Only)</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="right-day">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzurtanteess.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>60 Day Money Back Guarantee</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="add-btns clearfix">
+                                                <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class=" fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                                            </div>
+                                            <div class="card-icons">
+                                                <img src="images/gzcarddetails.svg">
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="col-sm-4 fistbottle">
+                                        <div class="price-box">
+                                            <div class="tb-name">
+                                                <h3>MOST POPULAR</h3>
+                                            </div>
+                                            <div class="boder-img">
+                                                <img src="images/gzarrow_box3.svg" style="width:100%;">
+                                                <div class="centered">
+                                                    <p>3 Bottle</p>
+                                                    <h3>90 DAY SUPPLY</h3>
+                                                </div>
+                                            </div>
+
+                                            <div class="bottle-img">
+                                                <img class="btls3" src="images/BOX3-PRODUCTIMG.png">
+                                                <!-- <div class="top-left">
+                                            <img src="images/gzsave3.svg">
+                                        </div>-->
+                                            </div>
+
+                                            <div class="price-cut">
+                                                <h4>Regular Price:$267</h4>
+                                                <div class="cut-line"></div>
+                                                <h3>Sale Price:$117.00</h3>
+                                            </div>
+                                            <div class="price-each">
+                                                <h3>$39.00 PER BOTTLE</h3>
+                                            </div>
+
+                                            <div class="free-shop clearfix">
+                                                <div class="left-free">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzfreeshoping.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>FREE Shipping (USA Only)</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="right-day">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzurtanteess.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>60 Day Money Back Guarantee</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="add-btns clearfix">
+                                                <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class=" fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                                            </div>
+                                            <div class="card-icons">
+                                                <img src="images/gzcarddetails.svg">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+
+                            <div id="offer-div2" class="mobile-tables">
+                                <div class="table-section">
+
+                                    <div class="col-sm-4 bestsller">
+                                        <div class="price-box">
+                                            <div class="tb-name">
+                                                <h3>BEST SELLER</h3>
+                                            </div>
+                                            <div class="boder-img">
+                                                <img src="images/gzarrow_box2.svg" style="width:100%;">
+                                                <div class="centered">
+                                                    <p>6 Bottle</p>
+                                                    <h3>6 MONTH SUPPLY</h3>
+                                                </div>
+                                            </div>
+
+                                            <div class="bottle-img">
+                                                <img class="btls6" src="images/BOX2-PRODUCTIMG.png">
+                                                <!--<div class="top-left">
+                                            <img src="images/gzsave6.svg">
+                                        </div>-->
+                                            </div>
+                                         
+                                            <div class="price-cut">
+                                                <h4>Regular Price:$534</h4>
+                                                <div class="cut-line"></div>
+                                                <h3>Sale Price:$174.00</h3>
+                                            </div>
+                                            <div class="price-each">
+                                                <h3>$29.00 PER BOTTLE</h3>
+                                            </div>
+
+                                            <div class="free-shop clearfix">
+                                                <div class="left-free">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzfreeshoping.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>FREE Shipping (USA Only)</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="right-day">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzurtanteess.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>60 Day Money Back Guarantee</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="add-btns clearfix">
+                                                <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class=" fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                                            </div>
+                                            <div class="card-icons">
+                                                <img src="images/gzcarddetails.svg">
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="col-sm-4 fistbottle">
+                                        <div class="price-box">
+                                            <div class="tb-name">
+                                                <h3>MOST POPULAR</h3>
+                                            </div>
+                                            <div class="boder-img">
+                                                <img src="images/gzarrow_box3.svg" style="width:100%;">
+                                                <div class="centered">
+                                                    <p>3 Bottle</p>
+                                                    <h3>90 DAY SUPPLY</h3>
+                                                </div>
+                                            </div>
+
+                                            <div class="bottle-img">
+                                                <img class="btls3" src="images/BOX3-PRODUCTIMG.png">
+                                                <!--<div class="top-left">
+                                            <img src="images/gzsave3.svg">
+                                        </div>-->
+                                            </div>
+                                            
+                                            <div class="price-cut">
+                                                <h4>Regular Price:$267</h4>
+                                                <div class="cut-line"></div>
+                                                <h3>Sale Price:$117.00</h3>
+                                            </div>
+                                            <div class="price-each">
+                                                <h3>$39.00 PER BOTTLE</h3>
+                                            </div>
+
+                                            <div class="free-shop clearfix">
+                                                <div class="left-free">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzfreeshoping.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>FREE Shipping (USA Only)</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="right-day">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzurtanteess.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>60 Day Money Back Guarantee</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="add-btns clearfix">
+                                                <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class=" fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+
+                                            </div>
+                                            <div class="card-icons">
+                                                <img src="images/gzcarddetails.svg">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-4 fistbottle">
+                                        <div class="price-box">
+                                            <div class="tb-name">
+                                                <h3>SAMPLER PACKAGE</h3>
+                                            </div>
+                                            <div class="boder-img">
+                                                <img src="images/gzarrow_box1.svg" style="width:100%;">
+                                                <div class="centered">
+                                                    <p>1 Bottle</p>
+                                                    <h3>30 DAY SUPPLY</h3>
+                                                </div>
+                                            </div>
+
+                                            <div class="bottle-img">
+                                                <img class="btls1" src="images/BOX1-PRODUCT IMG.png">
+                                                <!--<div class="top-left">
+                                            <img src="images/gzsave1.svg">
+                                        </div>-->
+                                            </div>
+                                          
+                                            <div class="price-cut">
+                                                <h4>Regular Price:$89</h4>
+                                                <div class="cut-line"></div>
+                                                <h3>Sale Price:$49</h3>
+                                            </div>
+                                            <div class="price-each">
+                                                <h3>$49.00 PER BOTTLE</h3>
+                                            </div>
+
+                                            <div class="free-shop clearfix">
+                                                <div class="left-free">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzfreeshoping.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>FREE Shipping (USA Only)</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="right-day">
+                                                    <div class="freeimg">
+                                                        <img src="images/gzurtanteess.svg">
+                                                    </div>
+                                                    <div class="free-text">
+                                                        <p>60 Day Money Back Guarantee</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="add-btns clearfix">
+                                                <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class=" fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                                            </div>
+                                            <div class="card-icons">
+                                                <img src="images/gzcarddetails.svg">
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section7">
+                <div class="container">
+                    <div class="row">
+                        <div class="frequntly-section">
+                            <div class="frqualy-head">
+                                <h3>Frequently Asked Questions</h3>
+                            </div>
+                            <div class="faq-section">
+                                <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+
+                                    <div class="panel panel-default">
+                                        <div class="panel-heading" role="tab" id="headingOne">
+                                            <h4 class="panel-title">
+                                                <button role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                                    <i class="more-less glyphicon glyphicon-plus"></i>
+                                                    1. Do I really breathe out the majority of my fat?
+
+                                                </button>
+                                            </h4>
+                                        </div>
+                                        <div id="collapseOne" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingOne">
+                                            <div class="panel-body">
+                                                <p>Yep. </p>
+                                                <p>In fact, the science is irrefutable.</p>
+                                                <p>When we lose weight, we expel around 85% of our fat through our breath in the form of CO2.</p>
+                                                <p>The rest is water.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="panel panel-default">
+                                        <div class="panel-heading" role="tab" id="headingTwo">
+                                            <h4 class="panel-title">
+                                                <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                                    <i class="more-less glyphicon glyphicon-plus"></i>
+                                                    2. How does Ignite PM help with weight loss again?
+                                                </button>
+                                            </h4>
+                                        </div>
+                                        <div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
+                                            <div class="panel-body">
+                                                <p>The ingredients in Ignite PM help by optimizing the process of fat oxidation…</p>
+                                                <p>Through the accelerating breakdown of stored fat you’re then able to expel more of those fat molecules through your breath while you sleep.</p>
+                                                <p>That’s because the powerful ingredients also help to restore a depleted sleep drive, which then allows you to achieve more rejuvenating deep sleep.</p>
+                                                <p>And that's important because it’s during deep sleep that you expel the most CO2.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="panel panel-default">
+                                        <div class="panel-heading" role="tab" id="headingThree">
+                                            <h4 class="panel-title">
+                                                <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                                    <i class="more-less glyphicon glyphicon-plus"></i>
+                                                    3. What are the ingredients inside Ignite PM?
+
+                                                </button>
+                                            </h4>
+                                        </div>
+                                        <div id="collapseThree" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
+                                            <div class="panel-body">
+                                                <p> Ignite PM contains…</p>
+                                                <p>Valerian Root, Chamomile, 5 HTP, Mucuna Pruriens, Melatonin, <br>Guggulsterones, Acetyl-L-Carnitine and L-Tyrosine.</p>
+                                                <p>It’s a powerful combination formulated to maximize Deep Sleep Fat Loss Acceleration.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="panel panel-default">
+                                        <div class="panel-heading" role="tab" id="headingfour">
+                                            <h4 class="panel-title">
+                                                <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
+                                                    <i class="more-less glyphicon glyphicon-plus"></i>
+                                                    4. What are the terms of the guarantee again?
+
+                                                </button>
+                                            </h4>
+                                        </div>
+                                        <div id="collapsefour" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingfour">
+                                            <div class="panel-body">
+                                                <p>It’s super straight forward…</p>
+                                                <p>You have a full 60 Days to order Ignite and try it out for yourself…</p>
+                                                <p>And if you don’t love your experience with this fat-elimination breakthrough…</p>
+                                                <p>Simply call or email my U.S. Based customer support team…</p>
+                                                <p>And we’ll refund your entire order with no questions asked.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="panel panel-default">
+                                        <div class="panel-heading" role="tab" id="headingfive">
+                                            <h4 class="panel-title">
+                                                <button class="collapsed" role="button" data-toggle="collapse" data-parent="#accordion" href="#collapsefive" aria-expanded="false" aria-controls="collapsefive">
+                                                    <i class="more-less glyphicon glyphicon-plus"></i>
+                                                    5. Okay, I’m ready. What now?
+
+                                                </button>
+                                            </h4>
+                                        </div>
+                                        <div id="collapsefive" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingfive">
+                                            <div class="panel-body">
+                                                <p>This is the fun part!</p>
+                                                <p>Just click on one of the packages below and place your order.</p>
+                                                <p>You’ll then go to our secure checkout page, where you’ll enter your basic details…</p>
+                                                <p>And after you’re finished…</p>
+                                                <p>Your order of Ignite PM will be sent out to you in just 3 business days</p>
+                                                <p>And remember, you’re covered by that 60 Day, 100% Money Back Guarantee too…</p>
+                                                <p>So there’s really no reason not to go ahead and place your order today…</p>
+                                                <p>Especially since right now, if you’re on this page, it means we do have some bottles in stock…which isn’t always the case…</p>
+                                                <p>And because right now we’re offering our biggest discount on Ignite PM ever...</p>
+                                                <p>But only for a limited time.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div><!-- panel-group -->
+
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer>
+                <div class="container">
+                    <div class="row">
+                        <div class="footer-logo">
+                            <img src="images/footerlogo.png">
+                        </div>
+                        <div class="copyright">
+                            <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+                        </div>
+                        <div class="terms-list">
+                            <ul>
+                                <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+                                <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </footer>
  <script>
 			var TIME_TO_SHOW_THINGS = 2330; // in seconds
 			var HIDDEN_CONTENT_ID = 'offer-div';
