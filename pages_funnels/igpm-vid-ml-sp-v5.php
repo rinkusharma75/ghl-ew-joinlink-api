@@ -1153,10 +1153,17 @@ footer {
     margin: 0px 15px;
 }	
 	
- .need-help {
-    display: none;
+.need-help {
+    text-align: center;
+    margin-top: 25px;
 }
-   .tablesection {
+ .need-help h3 {
+    font-size: 20px;
+} 
+.need-help p {
+    font-size: 20px;
+}    
+.tablesection {
     margin-left: 23px;
 }
 .logo {
