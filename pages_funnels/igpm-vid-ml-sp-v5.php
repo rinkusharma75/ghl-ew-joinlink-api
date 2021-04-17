@@ -29,6 +29,16 @@ img.btlpm1 {
     margin-bottom: 21px;
     margin-top: 20px;
 }
+img.btlpm6 {
+    width: 82%;
+    margin-bottom: 22px;
+    margin-top: 20px;
+}
+img.btlpm3 {
+    width: 92%;
+    margin-bottom: 23px;
+    margin-top: 20px;
+}
 .panel-title button {
     border: unset;
     padding: 11px 19px;
