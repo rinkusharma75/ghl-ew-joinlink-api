@@ -4443,6 +4443,18 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-ml-v1';
 		
 		
 		
+		<div id="y-embedded-widget" class="yotpo embedded-widget"
+ data-appkey="OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf" 
+ data-product-id="THYROZINE"
+ data-layout="pictures"
+ data-width="100"
+ data-reviews="5"
+ data-header-text="Recent Reviews"
+ data-header-background-color="919191"
+ data-body-background-color="FFFFFF"
+ data-font-size="18"
+ data-font-color="FFFFFF">&nbsp;</div>
+            </div>
 		
 		
 		
