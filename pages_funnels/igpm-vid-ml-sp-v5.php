@@ -351,9 +351,7 @@ button.close {
 }
 .sectionnew1 .container {
     max-width: 100%;
-    width: 1334px;
-    box-sizing: border-box;
-    padding: 0;
+    width: 100%;
     margin: 0px;
 }
 
