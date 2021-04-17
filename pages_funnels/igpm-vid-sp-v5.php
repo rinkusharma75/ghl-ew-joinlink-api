@@ -23,7 +23,22 @@
     .modal-header .close {
     opacity: unset;
     color: #fff;
-}  
+} 
+img.btlpm1 {
+    width: 38% !important;
+    margin-bottom: 21px;
+    margin-top: 20px;
+}
+img.btlpm6 {
+    width: 82%;
+    margin-bottom: 22px;
+    margin-top: 20px;
+}
+img.btlpm3 {
+    width: 92%;
+    margin-bottom: 23px;
+    margin-top: 20px;
+} 
 .panel-title button {
     border: unset;
     padding: 11px 19px;
@@ -587,9 +602,6 @@ img.btls3 {
     padding-bottom: 30px;
 }
 
-.bottle-img img {
-    width: 100%;
-}
 
 .cut-line {
     position: absolute;
@@ -1801,189 +1813,378 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
     </div>
 
              <div class="section6" id="table-section">
-        <div class="container">
-            <div class="row">
-                <div class="tabless-sections clearfix">
-                    <div id="offer-div" class="desktop-tables">
-                        <div class="table-section">
-                            <div class="col-sm-4 fistbottle">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>SAMPLER PACKAGE</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="/images/igzarrow_box1.svg" style="width:100%;">
-                                        <div class="centered">
-                                            <p>1 Bottle</p>
-                                            <h3>30 DAY SUPPLY</h3>
-                                        </div>
-                                    </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="tabless-sections clearfix">
+                            <div id="offer-div" class="desktop-tables">
+                                <div class="table-section">
+                                   <div class="col-sm-4 fistbottle">
+							<div class="price-box">
+								<div class="tb-name">
+									<h3>SAMPLER PACKAGE</h3>
+								</div>
+								<div class="boder-img">
+									<img src="https://funnels.liferenu.com/images/pmbox_1.svg" style="width:100%;">
+									<div class="centered">
+										<p>1 Bottle</p>
+										<h3>30 DAY SUPPLY</h3>
+									</div>
+								</div>
 
-                                    <div class="bottle-img">
-                                        <img class="btls1" src="/images/iBOX1-PRODUCT IMG.png">
-                                        <!--<div class="top-left">
-                                            <img src="/images/igzsave1.svg">
-                                        </div>-->
-                                    </div>
-                                   
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$89</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$49</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$49.00 PER BOTTLE</h3>
-                                    </div>
+								<div class="bottle-img">
+									<img class="btlpm1" src="/images/Single_Bottle_pm.png">
+									<div class="top-left">
+										<img src="/images/gsave40.svg">
+									</div>
+								</div>
+								<div class="price-cut">
+									<h4>Regular Price:$89</h4>
+									<div class="cut-line"></div>
+									<h3>Sale Price:$49.00</h3>
+								</div>
+								<div class="price-each">
+									<h3>$49.00 PER BOTTLE</h3>
+								</div>
 
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="/images/igzfreeshoping.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
+								<div class="free-shop clearfix">
+									<div class="left-free">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+										</div>
+										<div class="free-text">
+											<p>FREE Shipping (USA Only)</p>
+										</div>
+									</div>
 
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="/images/igzurtanteess.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
+									<div class="right-day">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+										</div>
+										<div class="free-text">
+											<p>60 Day Money Back Guarantee</p>
+										</div>
+									</div>
+								</div>
+								
+								<div class="add-btns clearfix">
+							
+										<a href="javascript:;"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								</div>
+								<div class="card-icons">
+									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+								</div>
+							</div>
+						</div>
 
-                                    <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="/images/igzcarddetails.svg">
-                                    </div>
+                                   <div class="col-sm-4 bestsller">
+							<div class="price-box">
+								<div class="tb-name">
+									<h3>BEST SELLER</h3>
+								</div>
+								<div class="boder-img">
+									<img src="https://funnels.liferenu.com/images/pmbox_2.svg" style="width:100%;">
+									<div class="centered">
+										<p>6 Bottle</p>
+										<h3>6 MONTH SUPPLY</h3>
+									</div>
+								</div>
+
+								<div class="bottle-img">
+									<img class="btlpm6" src="/images/6_Bottle_ignite_pm.png">
+									<div class="top-left">
+										<img src="/images/gsave360.svg">
+									</div>
+								</div>
+								<div class="price-cut">
+									<h4>Regular Price:$534</h4>
+									<div class="cut-line"></div>
+									<h3>Sale Price:$174.00</h3>
+								</div>
+								<div class="price-each">
+									<h3>$29.00 PER BOTTLE</h3>
+								</div>
+
+								<div class="free-shop clearfix">
+									<div class="left-free">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+										</div>
+										<div class="free-text">
+											<p>FREE Shipping (USA Only)</p>
+										</div>
+									</div>
+
+									<div class="right-day">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+										</div>
+										<div class="free-text">
+											<p>60 Day Money Back Guarantee</p>
+										</div>
+									</div>
+								</div>
+
+
+
+								<div class="add-btns clearfix">
+<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								</div>
+								<div class="card-icons">
+									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+								</div>
+							</div>
+						</div>
+
+
+
+
+                                 <div class="col-sm-4 fistbottle">
+							<div class="price-box">
+								<div class="tb-name">
+									<h3>MOST POPULAR</h3>
+								</div>
+								<div class="boder-img">
+									<img src="https://funnels.liferenu.com/images/pmbox_3.svg" style="width:100%;">
+									<div class="centered">
+										<p>3 Bottle</p>
+										<h3>90 DAY SUPPLY</h3>
+									</div>
+								</div>
+
+								<div class="bottle-img">
+									<img class="btlpm3" src="/images/3_Bottles_pm.png">
+									<div class="top-left">
+										<img src="/images/gsave150.svg">
+									</div>
+								</div>
+								<div class="price-cut">
+									<h4>Regular Price:$267</h4>
+									<div class="cut-line"></div>
+									<h3>Sale Price:$117.00</h3>
+								</div>
+								<div class="price-each">
+									<h3>$39.00 PER BOTTLE</h3>
+								</div>
+
+								<div class="free-shop clearfix">
+									<div class="left-free">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+										</div>
+										<div class="free-text">
+											<p>FREE Shipping (USA Only)</p>
+										</div>
+									</div>
+
+									<div class="right-day">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+										</div>
+										<div class="free-text">
+											<p>60 Day Money Back Guarantee</p>
+										</div>
+									</div>
+								</div>
+								
+
+								<div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								</div>
+									
+								
+								<div class="card-icons">
+									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+								</div>
+							</div>
+						</div>
+
+
                                 </div>
                             </div>
 
 
-                            <div class="col-sm-4 bestsller">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>BEST SELLER</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="/images/igzarrow_box2.svg" style="width:100%;">
-                                        <div class="centered">
-                                            <p>6 Bottle</p>
-                                            <h3>6 MONTH SUPPLY</h3>
-                                        </div>
-                                    </div>
+                            <div id="offer-div2" class="mobile-tables">
+                                <div class="table-section">
 
-                                    <div class="bottle-img">
-                                        <img class="btls6" src="/images/iBOX2-PRODUCTIMG.png">
-                                        <!--<div class="top-left">
-                                            <img src="/images/igzsave6.svg">
-                                        </div>-->
-                                    </div>
-                                 
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$534</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$174.00</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$29.00 PER BOTTLE</h3>
-                                    </div>
+                                <div class="col-sm-4 bestsller">
+							<div class="price-box">
+								<div class="tb-name">
+									<h3>BEST SELLER</h3>
+								</div>
+								<div class="boder-img">
+									<img src="https://funnels.liferenu.com/images/pmbox_2.svg" style="width:100%;">
+									<div class="centered">
+										<p>6 Bottle</p>
+										<h3>6 MONTH SUPPLY</h3>
+									</div>
+								</div>
 
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="/images/igzfreeshoping.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
+								<div class="bottle-img">
+									<img class="btlpm6" src="/images/6_Bottle_ignite_pm.png">
+									<div class="top-left">
+										<img src="/images/gsave360.svg">
+									</div>
+								</div>
+								<div class="price-cut">
+									<h4>Regular Price:$534</h4>
+									<div class="cut-line"></div>
+									<h3>Sale Price:$174.00</h3>
+								</div>
+								<div class="price-each">
+									<h3>$29.00 PER BOTTLE</h3>
+								</div>
 
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="/images/igzurtanteess.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
+								<div class="free-shop clearfix">
+									<div class="left-free">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+										</div>
+										<div class="free-text">
+											<p>FREE Shipping (USA Only)</p>
+										</div>
+									</div>
 
-                                    <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="/images/igzcarddetails.svg">
-                                    </div>
-                                </div>
+									<div class="right-day">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+										</div>
+										<div class="free-text">
+											<p>60 Day Money Back Guarantee</p>
+										</div>
+									</div>
+								</div>
+								
+								<div class="add-btns clearfix">
+										<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								</div>
+								<div class="card-icons">
+									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+								</div>
+							</div>
+						</div>
+
+
+						<div class="col-sm-4 fistbottle">
+							<div class="price-box">
+								<div class="tb-name">
+									<h3>MOST POPULAR</h3>
+								</div>
+								<div class="boder-img">
+									<img src="https://funnels.liferenu.com/images/pmbox_3.svg" style="width:100%;">
+									<div class="centered">
+										<p>3 Bottle</p>
+										<h3>90 DAY SUPPLY</h3>
+									</div>
+								</div>
+
+								<div class="bottle-img">
+									<img class="btlpm3" src="/images/3_Bottles_pm.png">
+									<div class="top-left">
+										<img src="/images/gsave150.svg">
+									</div>
+								</div>
+								<div class="price-cut">
+									<h4>Regular Price:$267</h4>
+									<div class="cut-line"></div>
+									<h3>Sale Price:$117.00</h3>
+								</div>
+								<div class="price-each">
+									<h3>$39.00 PER BOTTLE</h3>
+								</div>
+
+								<div class="free-shop clearfix">
+									<div class="left-free">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+										</div>
+										<div class="free-text">
+											<p>FREE Shipping (USA Only)</p>
+										</div>
+									</div>
+
+									<div class="right-day">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+										</div>
+										<div class="free-text">
+											<p>60 Day Money Back Guarantee</p>
+										</div>
+									</div>
+								</div>
+								
+
+								<div class="add-btns clearfix">
+										<a href="javascript:;"  onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+								</div>
+								<div class="card-icons">
+									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+								</div>
+							</div>
+						</div>
+
+						<div class="col-sm-4 fistbottle">
+							<div class="price-box">
+								<div class="tb-name">
+									<h3>SAMPLER PACKAGE</h3>
+								</div>
+								<div class="boder-img">
+									<img src="https://funnels.liferenu.com/images/pmbox_1.svg" style="width:100%;">
+									<div class="centered">
+										<p>1 Bottle</p>
+										<h3>30 DAY SUPPLY</h3>
+									</div>
+								</div>
+
+								<div class="bottle-img">
+									<img class="btlpm1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
+									<div class="top-left">
+										<img src="/images/gsave40.svg">
+									</div>
+								</div>
+								<div class="price-cut">
+									<h4>Regular Price:$89</h4>
+									<div class="cut-line"></div>
+									<h3>Sale Price:$49.00</h3>
+								</div>
+								<div class="price-each">
+									<h3>$49.00 PER BOTTLE</h3>
+								</div>
+
+								<div class="free-shop clearfix">
+									<div class="left-free">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+										</div>
+										<div class="free-text">
+											<p>FREE Shipping (USA Only)</p>
+										</div>
+									</div>
+
+									<div class="right-day">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+										</div>
+										<div class="free-text">
+											<p>60 Day Money Back Guarantee</p>
+										</div>
+									</div>
+								</div>
+								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
+
+								<div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+
+								</div>
+								<div class="card-icons">
+									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+								</div>
+							</div>
+						</div>
                             </div>
-
-
-                            <div class="col-sm-4 fistbottle">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>MOST POPULAR</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="/images/igzarrow_box3.svg" style="width:100%;">
-                                        <div class="centered">
-                                            <p>3 Bottle</p>
-                                            <h3>90 DAY SUPPLY</h3>
-                                        </div>
-                                    </div>
-
-                                    <div class="bottle-img">
-                                        <img class="btls3" src="/images/iBOX3-PRODUCTIMG.png">
-                                       <!-- <div class="top-left">
-                                            <img src="/images/igzsave3.svg">
-                                        </div>-->
-                                    </div>
-                                    
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$267</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$117.00</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$39.00 PER BOTTLE</h3>
-                                    </div>
-
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="/images/igzfreeshoping.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="/images/igzurtanteess.svg">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a> 
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="/images/igzcarddetails.svg">
-                                    </div>
-                                </div>
-                            </div>
-
                         </div>
                     </div>
+                </div>
+            </div>
 
 
                     <div id="offer-div2" class="mobile-tables">
