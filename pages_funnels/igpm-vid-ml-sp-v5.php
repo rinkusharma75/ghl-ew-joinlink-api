@@ -641,9 +641,7 @@ img.btls3 {
     padding-bottom: 30px;
 }
 
-.bottle-img img {
-    width: 100%;
-}
+
 
 .cut-line {
     position: absolute;
@@ -2222,9 +2220,63 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
 						</div>
 
 						<div class="col-sm-4 fistbottle">
+							<div class="price-box">
+								<div class="tb-name">
+									<h3>SAMPLER PACKAGE</h3>
+								</div>
+								<div class="boder-img">
+									<img src="https://funnels.liferenu.com/images/pmbox_1.svg" style="width:100%;">
+									<div class="centered">
+										<p>1 Bottle</p>
+										<h3>30 DAY SUPPLY</h3>
+									</div>
+								</div>
 
+								<div class="bottle-img">
+									<img class="btlpm1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
+									<div class="top-left">
+										<img src="/images/gsave40.svg">
+									</div>
+								</div>
+								<div class="price-cut">
+									<h4>Regular Price:$89</h4>
+									<div class="cut-line"></div>
+									<h3>Sale Price:$49.00</h3>
+								</div>
+								<div class="price-each">
+									<h3>$49.00 PER BOTTLE</h3>
+								</div>
 
-                                </div>
+								<div class="free-shop clearfix">
+									<div class="left-free">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+										</div>
+										<div class="free-text">
+											<p>FREE Shipping (USA Only)</p>
+										</div>
+									</div>
+
+									<div class="right-day">
+										<div class="freeimg">
+											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+										</div>
+										<div class="free-text">
+											<p>60 Day Money Back Guarantee</p>
+										</div>
+									</div>
+								</div>
+								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
+
+								<div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+
+								</div>
+								<div class="card-icons">
+									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+								</div>
+							</div>
+						</div>
                             </div>
                         </div>
                     </div>
