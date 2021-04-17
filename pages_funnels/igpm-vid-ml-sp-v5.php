@@ -465,7 +465,7 @@ span.optxt {
     width: 40px;
     height: 40px;
     position: absolute;
-    background-image: url(/images/gzbalanced_insulin.svg);
+    background-image: url(/images/ignsleepasd.svg);
     background-size: contain;
     background-position: center;
     margin-left: -63px;
@@ -1818,7 +1818,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                                             </div>
                                         </div>
                                         <div class="mobileimgdf">
-                                            <img src="/images/ignsleepasd.svg">
+                                            <img src="/images/ignitepm.png">
                                         </div>
                                         <div class="energy-list">
                                             <ul>
