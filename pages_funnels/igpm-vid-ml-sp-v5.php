@@ -1002,6 +1002,7 @@ filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#d0e4f7', end
 }
 .section7 {
     padding-bottom: 50px;
+    padding-top: 45px;
 }
 .frquntly-text {
     margin-bottom: 25px;
@@ -1947,7 +1948,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                 </div>
             </div>
 
-            <div class="section6" id="table-section">
+            <div class="section6 topbnmklus" id="table-section">
                 <div class="container">
                     <div class="row">
                         <div class="tabless-sections clearfix">
