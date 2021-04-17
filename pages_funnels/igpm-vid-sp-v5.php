@@ -1666,7 +1666,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
 					  
                       </div>
                   </div>
-                  <div class="col-sm-5"></div>
+                  <div class="col-sm-5">
+                      <img src="/images/ignsleeping_woman.png">
+                  </div>
                 </div>
             </div>
         </div>
