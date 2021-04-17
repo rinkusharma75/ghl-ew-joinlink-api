@@ -1471,14 +1471,7 @@ main#MainContent {
 } 
  }
 @media only screen and (min-width: 500px) and (max-width: 940px) {
-	.singlebottles h2 {
-    font-size: 25px;
-    line-height: 32px;
-    padding-top: 0px;
-}
-.singlebottles iframe {
-    height: auto;
-}	
+	
    .singlebottles img {
     width: 24% !IMPORTANT;
 }
@@ -1496,7 +1489,14 @@ main#MainContent {
 
 }
 @media only screen and (min-width: 320px) and (max-width: 940px) { 
- 
+ 	.singlebottles h2 {
+    font-size: 25px;
+    line-height: 32px;
+    padding-top: 0px;
+}
+.singlebottles iframe {
+    height: auto;
+}
 .hero2 { 
 background-color: #4576a8!important; 
 } 
