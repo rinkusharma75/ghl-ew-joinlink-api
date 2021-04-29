@@ -1579,7 +1579,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                     <div class="singlebottles">
 						<h2>Try Ignite PM for Over 80% Off!</h2>
                   <div class="video-setion">
-			   <div id="vidalytics_embed_y7tNeFlTtjPrqOGA" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+		<div id="vidalytics_embed_G6vz4BrLz8UZgEbj" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -1589,20 +1589,22 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_y7tNeFlTtjPrqOGA', 'https://quick.vidalytics.com/embeds/t4218U2g/y7tNeFlTtjPrqOGA/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_G6vz4BrLz8UZgEbj', 'https://quick.vidalytics.com/embeds/t4218U2g/G6vz4BrLz8UZgEbj/');
 </script>
+
 
 			   
 			   </div>
 			    <div class="video-setion-mobile">
-			    <div id="y9eQOk5TwjFoG8CX" style="width: 100%; position:relative; padding-top: 175%;"></div>
+		<div id="iMxnrrvOmhO2eu38" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'y9eQOk5TwjFoG8CX', 'https://quick.vidalytics.com/embeds/t4218U2g/y9eQOk5TwjFoG8CX/player.settings.json');
+    })(window, document, 'Vidalytics', 'iMxnrrvOmhO2eu38', 'https://quick.vidalytics.com/embeds/t4218U2g/iMxnrrvOmhO2eu38/player.settings.json');
 </script>
+
 
 			</div>
 			
