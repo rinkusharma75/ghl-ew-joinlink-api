@@ -1578,7 +1578,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                 <div class="col-sm-12">
                     <div class="singlebottles">
 						<h2>Try Ignite PM for Over 80% Off!</h2>
-                  <div class="video-setion">
+                 
+			
+			</div>
+	                </div>
+
+            </div>
+        </div>
+ <div class="video-setion">
 		<div id="vidalytics_embed_G6vz4BrLz8UZgEbj" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
@@ -1607,13 +1614,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
 
 
 			</div>
-			
-			</div>
-	                </div>
-
-            </div>
-        </div>
-
     </section>
      
      
