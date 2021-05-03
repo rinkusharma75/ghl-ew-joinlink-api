@@ -33,7 +33,7 @@
 	$billingExtsku	= $_SESSION['Sku'];
 
         if($FunnelId == 547) {
-            $data=activeCampaignAdd($_SESSION['contactEmail'], 37, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+            $data=activeCampaignAdd($_SESSION['contactEmail'], 12, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
 
         }
 		elseif($FunnelId == 553) {
