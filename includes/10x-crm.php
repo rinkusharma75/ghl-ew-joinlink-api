@@ -839,6 +839,19 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
     return sendCurl($url, $fields);
 }
 
+function klaviyoListAdd($email, $listId, $firstName='', $lastName='', $phone="", $billingZip="", $billingAddress1="", $billingCountry="", $billingState="", $billingCity="", $billingOrderid="", $billingOrderdate="", $billingCurrencyiso="", $billingExtsku="" ){
+    //Endpoint url
+    $url = 'https://a.klaviyo.com/api/v2/list/' . $listId . '/members';
+    //Data being sent
+    $fields = array(
+        'api_key' => KLAVIYOKEY,
+        'profiles' => array('0' => array(
+            'email' => $email
+        )),
+    );
+    return sendCurl($url, $fields);
+}
+
 ############################
 ###	 Global function for all POST curl
 function sendCurl($url, $fields){
