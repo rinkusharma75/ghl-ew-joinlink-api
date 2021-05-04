@@ -38,6 +38,8 @@ define('LISTDEFAULT', 1);
 define('ACTIVECAMPAIGNURL', 'https://liferenu.api-us1.com');
 //Active campaign api key
 define('ACTIVECAMPAIGNKEY', 'c1e724fd848ecb124e6084698dbb22500de354cd8d15ecdf5c57e9c0e4221fb79aa89785');
+//Klaviyo api key
+define('KLAVIYOKEY', 'pk_851ed7387e47659b1ac2cfba61eebb7a69');
 #Set a default them and define it as a variable if it hasnt been over ridden
 define('THEME', 'default');
 

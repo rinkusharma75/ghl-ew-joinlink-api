@@ -839,17 +839,54 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
     return sendCurl($url, $fields);
 }
 
-function klaviyoListAdd($email, $listId, $firstName='', $lastName='', $phone="", $billingZip="", $billingAddress1="", $billingCountry="", $billingState="", $billingCity="", $billingOrderid="", $billingOrderdate="", $billingCurrencyiso="", $billingExtsku="" ){
+function klaviyoFrontEndOrderListAdd($email, $listId, $first_name='', $last_name='', $phone_number="", $sms_consent="", $gender="", $product="", $address="", $city="", $region="", $zip="", $country=""){
     //Endpoint url
-    $url = 'https://a.klaviyo.com/api/v2/list/' . $listId . '/members';
+    $url = 'https://a.klaviyo.com/api/v2/list/' . $listId . '/subscribe?api_key=' . KLAVIYOKEY;
+    //Phone numbers cannot have special characters and need to start with a 1
+    $phone_number = preg_replace("/[^0-9]/", "", $phone_number);
+    if(strlen($phone_number) <= 10) {
+        $phone_number = '1' . $phone_number;
+    }
     //Data being sent
-    $fields = array(
-        'api_key' => KLAVIYOKEY,
-        'profiles' => array('0' => array(
-            'email' => $email
-        )),
+    $fields = array (
+        'profiles' => array (
+            array (
+                'email' => $email,
+                'first_name' => $first_name,
+                'last_name' => $last_name,
+                'phone_number' => $phone_number,
+                'sms_consent' => $sms_consent,
+                'gender' => $gender,
+                'product' => $product,
+                'address' => $address,
+                'city' => $city,
+                'region' => $region,
+                'zip' => $zip,
+                'country' => $country
+            )
+        )
     );
-    return sendCurl($url, $fields);
+    $curl = curl_init();
+
+    curl_setopt_array($curl, [
+        CURLOPT_URL => $url,
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_ENCODING => "",
+        CURLOPT_MAXREDIRS => 10,
+        CURLOPT_TIMEOUT => 30,
+        CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+        CURLOPT_CUSTOMREQUEST => "POST",
+        CURLOPT_POSTFIELDS => json_encode($fields),
+        CURLOPT_HTTPHEADER => [
+            "Accept: application/json",
+            "Content-Type: application/json"
+        ],
+    ]);
+
+    $response = curl_exec($curl);
+    $err = curl_error($curl);
+
+    return $response;
 }
 
 ############################
