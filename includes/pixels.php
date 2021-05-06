@@ -43,8 +43,7 @@
 
         }
 		elseif($FunnelId == 554) {
-			$data=activeCampaignAdd($_SESSION['contactEmail'], 14, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],X7f2er, $firstName, $lastName, $phone, false, 'M', $billingExtsku, billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],X7f2er, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
 		}
 		elseif($FunnelId == 555) {
 			$data=activeCampaignAdd($_SESSION['contactEmail'],15, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
