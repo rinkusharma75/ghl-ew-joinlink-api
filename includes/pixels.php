@@ -32,9 +32,11 @@
 	$billingOrderdate = date("Y-m-d");
 	$billingExtsku	= $_SESSION['Sku'];
 
+					   
+					   
         if($FunnelId == 547) {
             $data=activeCampaignAdd($_SESSION['contactEmail'], 12, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'], R7bz7N, $firstNam, $lastName, '1234567890', false, 'M', $billingExtsku, $billingAddress1, $billingState, $billingCity', $billingZip, $billingCountry);
         }
 		elseif($FunnelId == 553) {
            
