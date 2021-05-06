@@ -44,8 +44,7 @@
         }
 		elseif($FunnelId == 554) {
 			$data=activeCampaignAdd($_SESSION['contactEmail'], 14, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-                        $data = klaviyoFrontEndOrderListAdd('rinku.rinkusharma@gmail.com',X7f2er, 'Chad', 'Nelson', '8132982358', false, 'M', 'sku', '3100 Technology Pkwy', 'Tampa', 'Florida', '33619', 'United States');
-		
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],X7f2er, $firstName, $lastName, $phone, false, 'M', $billingExtsku, billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
 		}
 		elseif($FunnelId == 555) {
 			$data=activeCampaignAdd($_SESSION['contactEmail'],15, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
