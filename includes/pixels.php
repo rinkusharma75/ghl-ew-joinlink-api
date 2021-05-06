@@ -35,18 +35,18 @@
 					   
 					   
         if($FunnelId == 547) {
-            $data=activeCampaignAdd($_SESSION['contactEmail'], 12, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-        }
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],Vn97hQ, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
+	}
 		elseif($FunnelId == 553) {
            
-			$data=activeCampaignAdd($_SESSION['contactEmail'], 13, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],TkZWPT, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
 
         }
 		elseif($FunnelId == 554) {
-$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],X7f2er, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],WjrVgA, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
 		}
 		elseif($FunnelId == 555) {
-			$data=activeCampaignAdd($_SESSION['contactEmail'],15, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],RBMzyD, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 		elseif($FunnelId == 557) {
         $data=activeCampaignAdd($_SESSION['contactEmail'], 10, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
