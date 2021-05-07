@@ -32,148 +32,158 @@
 	$billingOrderdate = date("Y-m-d");
 	$billingExtsku	= $_SESSION['Sku'];
 
+					   
+					   
         if($FunnelId == 547) {
-            $data=activeCampaignAdd($_SESSION['contactEmail'], 12, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-
-        }
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],Vn97hQ, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
+	}
 		elseif($FunnelId == 553) {
            
-			$data=activeCampaignAdd($_SESSION['contactEmail'], 13, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],TkZWPT, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
 
         }
 		elseif($FunnelId == 554) {
-			$data=activeCampaignAdd($_SESSION['contactEmail'], 14, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-
-     }
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],WjrVgA, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
+		}
 		elseif($FunnelId == 555) {
-			$data=activeCampaignAdd($_SESSION['contactEmail'],15, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],RBMzyD, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 		elseif($FunnelId == 557) {
-        $data=activeCampaignAdd($_SESSION['contactEmail'], 10, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],W5UEah, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
 
         }
 		elseif($FunnelId == 558) {
-			$data=activeCampaignAdd($_SESSION['contactEmail'], 11, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],TDDdXn, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 	elseif($FunnelId == 556) {
-          $data=activeCampaignAdd($_SESSION['contactEmail'], 9, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],VitAUF, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
 
         }
 		elseif($FunnelId == 552) {
-  $data=activeCampaignAdd($_SESSION['contactEmail'], 8, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],WSbXwd, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 		elseif($FunnelId == 559) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 25, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],SeUm9m, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 	 elseif($FunnelId == 561) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 27, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],XTp2Ma, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 	elseif($FunnelId == 562) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 29, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],UdEKpm, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 					   
 	 elseif($FunnelId == 563) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 31, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],V2TyL3, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 	elseif($FunnelId == 564) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 72, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],RfB2V4, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 		elseif($FunnelId == 565) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 73, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],UR43Yn, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 	elseif($FunnelId == 566) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 74, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],Wjya9D, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 	elseif($FunnelId == 567) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 76, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],WHgFLs, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 	elseif($FunnelId == 568) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 83, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],S6nkpm, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 	elseif($FunnelId == 569) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 84, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],Uf6Zqu, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		
         }
 	elseif($FunnelId == 570) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 20, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-        }
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],RaDMq4, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		              
+	}
 					   elseif($FunnelId == 571) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 16, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-        }
+						   
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],UGq4iN, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		        
+					   }
 					   elseif($FunnelId == 572) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 17, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-        }
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],WeWaM7, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		        
+					   }
 					   elseif($FunnelId == 573) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 18, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-        }
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],USfP3W, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		        
+					   }
 					   elseif($FunnelId == 574) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 19, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
-        }
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],XtyvUc, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
+					   }
 	elseif($FunnelId == 575) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 21, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],WJrG8g, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 					   elseif($FunnelId == 578) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 22, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],Rkjxx2, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 					   elseif($FunnelId == 577) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 23, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],Rkjxx2, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 581) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 24, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],V2hiTK, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         } 
 	elseif($FunnelId == 582) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 41, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],VD57uV, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 583) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 57, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],SmQnqY, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 584) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 58, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],S4S76w, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 585) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 59, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],YapiCk, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 586) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 60, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],UapfSq, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }		
 	elseif($FunnelId == 588) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 79, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],V5N5DA, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
+        }
+					   elseif($FunnelId == 587) {
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],R6h2Rw, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 589) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 80, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],UV94WD, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 590) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 81, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],TLUJ9v, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	 elseif($FunnelId == 591	) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 83, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],S376PT, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 592	) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 84, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],VxA7ij, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	 elseif($FunnelId == 593) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 85, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],TkBc7e, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 					   elseif($FunnelId == 594) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 86, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],TBFte8, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 					   elseif($FunnelId == 595) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 87, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],TFudvH, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 					   
  elseif($FunnelId == 596) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 88, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],XLPLAk, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 					    elseif($FunnelId == 597) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 89, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],UJ8xPa, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	 elseif($FunnelId == 598) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 90, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],V2Yz58, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 599) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 91, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],Sw5SwP, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
 	elseif($FunnelId == 602) {
-$data=activeCampaignAdd($_SESSION['contactEmail'], 93, $firstName, $lastName, $phone, $billingZip, $billingAddress1, $billingCountry, $billingState, $billingCity, $billingOrderid, $billingOrderdate, $billingCurrencyiso, $billingExtsku);
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],SdERAR, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
+        }
+					   elseif($FunnelId == 600) {
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],RK7zhA, $firstName, $lastName, $phone, false, 'F', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
+        }
+					   elseif($FunnelId == 601) {
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],RvP4hL, $firstName, $lastName, $phone, false, 'M', $billingExtsku, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
         else {
             $data=activeCampaignAdd($Email);
