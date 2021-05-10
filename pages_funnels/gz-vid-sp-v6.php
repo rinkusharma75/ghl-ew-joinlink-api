@@ -446,7 +446,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v4';
 	</div>
 
 
-		<div id="offer-div" style="display:none" class="desktop-tables new">
+		<div id="offer-div" class="desktop-tables new">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
