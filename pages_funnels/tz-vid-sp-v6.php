@@ -888,7 +888,18 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-co-v6';
 				</div>
 			</div>
 		</footer>
-	
+	<div class="modal fade" id="ouibounce-modal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-body">
+        Place your marketing message here!
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-dismiss="modal">No thanks</button>
+      </div>
+    </div>
+  </div>
+</div>
 
  <script>
 			var TIME_TO_SHOW_THINGS = 3240; // in seconds
