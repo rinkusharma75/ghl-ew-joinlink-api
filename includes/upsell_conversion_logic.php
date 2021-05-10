@@ -24,5 +24,5 @@ if($upsellSku == 'THYROZINE') {
 klaviyoListAdd($_SESSION['contactEmail'],WeWaM7);
 }
 if($upsellSku == 'IGN') {
-activeCampaignAdd($_SESSION['contactEmail'], 92);
+klaviyoListAdd($_SESSION['contactEmail'],XAsLZz);
 }
