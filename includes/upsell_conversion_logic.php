@@ -1,6 +1,6 @@
 <?php
 if($upsellSku == 'GLUCOZINE') {
-klaviyoListAdd($_SESSION['contactEmail'], XMHZYn) 
+klaviyoListAdd($_SESSION['contactEmail'], XMHZYn); 
 }
 if($upsellSku == 'CUSTOM-MEAL') {
 activeCampaignAdd($_SESSION['contactEmail'], 64);
