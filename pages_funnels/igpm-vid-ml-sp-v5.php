@@ -2487,7 +2487,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                             <img src="/images/footerlogo.png">
                         </div>
                         <div class="copyright">
-                            <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+                            <p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
                         </div>
                         <div class="terms-list">
                             <ul>
