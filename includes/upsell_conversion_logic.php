@@ -21,7 +21,7 @@ if($upsellSku == 'FATLOSSSTACK-MALE') {
 activeCampaignAdd($_SESSION['contactEmail'], 78);
 }
 if($upsellSku == 'THYROZINE') {
-klaviyoListAdd($_SESSION['contactEmail'],WeWaM7);
+klaviyoListAdd($_SESSION['contactEmail'],RbsYMF);
 }
 if($upsellSku == 'IGN') {
 klaviyoListAdd($_SESSION['contactEmail'],XAsLZz);
