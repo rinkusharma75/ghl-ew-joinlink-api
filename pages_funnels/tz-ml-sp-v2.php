@@ -4552,7 +4552,7 @@ section2 Styling
                     <img src="/css/footerlogo.png">
                 </div>
                 <div class="copyright">
-                    <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+                    <p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
                 </div>
                 <div class="terms-list">
                     <ul>
