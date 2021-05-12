@@ -789,7 +789,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 						<img src="https://funnels.liferenu.com/images/footerlogo.png">
 					</div>
 					<div class="copyright">
-						<p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+						<p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
 					</div>
 					<div class="terms-list">
 						<ul>
