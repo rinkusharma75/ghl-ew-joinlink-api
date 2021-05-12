@@ -364,7 +364,7 @@
 				</div>
 			</div>
 			
-	<div class="row">
+	<div class="row latrs">
 
 <div class="container">
 
@@ -373,6 +373,7 @@
 <div class="prods">
 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/image_1.png" class="img-responsive">
 <h3>Female Factor</h3>
+<a href="">Buy Now</a>
 </div>
 </div>
 
@@ -380,6 +381,7 @@
 <div class="prods">
 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
 <h3>Glucozine</h3>
+<a href="">Buy Now</a>
 </div>
 </div>
 
@@ -387,7 +389,7 @@
 <div class="prods">
 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
 <h3>Thyrozine</h3>
-
+<a href="">Buy Now</a>
 </div>
 </div>
 
