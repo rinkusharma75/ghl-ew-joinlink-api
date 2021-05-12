@@ -1,5 +1,8 @@
 <style>
-	
+	.latrs h1 {
+    margin-bottom: 30px;
+    margin-top: 0;
+}
 .prods {
     background: #ffff;
     text-align: center;
