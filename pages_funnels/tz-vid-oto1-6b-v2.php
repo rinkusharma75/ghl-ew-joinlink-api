@@ -617,7 +617,7 @@ var x = document.cookie;
 
   //$('input[name=custom_type]').val(amount1);
   console.log(amount);
- //console.log(sto);
+ //console.log(sto); 
 </script>
 
 <script>
