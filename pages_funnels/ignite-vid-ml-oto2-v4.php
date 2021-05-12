@@ -554,7 +554,7 @@ width:100%;
                             <h3>IGNITE</h3>
                         </div>
                         <div class="ignite-text">
-                            <p>1 Bottle</p>
+                            <p>1 Bottles</p>
                         </div>
                         <div class="bottle1-img">
                             <img class="intbpmss1" src="/images/Ignite-1-Bottle_pms.png">
@@ -614,7 +614,7 @@ width:100%;
                                 <h3>IGNITE</h3>
                             </div>
                             <div class="ignite-text">
-                                <p>3 Bottle</p>
+                                <p>3 Bottles</p>
                             </div>
                             <div class="bottle3-img">
                                 <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
