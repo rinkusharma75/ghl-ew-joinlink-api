@@ -1,9 +1,9 @@
 <style>
-	.latrs h1 {
+.latrs h1 {
     margin-bottom: 30px;
     margin-top: 0;
 }
-	.latrs .col-md-4 {
+.latrs .col-md-4 {
     margin-bottom: 10px;
 }
 .prods {
