@@ -10,6 +10,8 @@
 }
 .prods h3 {
     margin-bottom: 29px;
+    text-transform: uppercase;
+}
 }
 .prods a {
     background: #ff7900;
