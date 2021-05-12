@@ -646,7 +646,7 @@ display:block;
 					</div>
 					<div class="copyright">
 						<p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
-					</div>
+					</div> 
 					<div class="terms-list">
 						<ul>
 							<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
