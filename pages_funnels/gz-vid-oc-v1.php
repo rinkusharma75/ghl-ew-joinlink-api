@@ -1,5 +1,6 @@
 <style>
-	.prods {
+	
+.prods {
     background: #ffff;
     text-align: center;
     padding: 20px 15px 35px 15px;
@@ -15,8 +16,9 @@
     margin-top: 10px;
     text-align: center;
 }
-.row.latrs {
+.latrs {
     text-align: center;
+	margin-top: 40px;
 }
 	 .funnel .salescopy {
 			padding: 15px 5%;
@@ -383,7 +385,7 @@
 				</div>
 			</div>
 			
-	<div class="row">
+	<div class="row latrs">
 
 	<div class="container">
 
