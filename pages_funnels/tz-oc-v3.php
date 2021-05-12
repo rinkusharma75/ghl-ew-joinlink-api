@@ -428,11 +428,7 @@
 		</div>
 		</div>
 		</section>
-
-
 	   
-
-
 
 		<div class="fotter clearfix">
 			<div class="liferenu-logo">
