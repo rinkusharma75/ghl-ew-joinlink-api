@@ -387,7 +387,7 @@
 		</div>
 	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
 		
-<script>
+<script> 
 
 var getvalue = localStorage.getItem("fsoto2")
 
