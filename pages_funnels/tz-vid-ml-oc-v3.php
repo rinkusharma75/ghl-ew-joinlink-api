@@ -1,4 +1,37 @@
 <style>
+	.latrs h1 {
+    margin-bottom: 30px;
+    margin-top: 0;
+}
+.latrs .col-md-4 {
+    margin-bottom: 10px;
+}
+.prods {
+    background: #ffff;
+    text-align: center;
+    padding: 20px 15px 35px 15px;
+}
+.prods h3 {
+    margin-bottom: 29px;
+    text-transform: uppercase;
+}
+
+.prods a {
+    background: #ff7900;
+    color: #fff;
+    padding: 10px 30px 10px 30px;
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+	text-decoration:none;
+}
+	.prods a:hover{
+	text-decoration:none;
+	}
+.latrs {
+    text-align: center;
+	margin-top: 40px;
+}
 	 .funnel .salescopy {
 			padding: 15px 5%;
 		}
@@ -142,7 +175,7 @@
 	}
 	.sections {
 		position: relative;
-		padding: 70px 0 267px 0;
+		padding: 70px 0 100px 0;
 		display: block;
 	}
 
@@ -363,6 +396,38 @@
 					</div>
 				</div>
 			</div>
+					<div class="row latrs">
+
+		<div class="container">
+
+		<h3>Customers Also Bought</h3>
+		<h1>Checkout our other best selling products</h1>
+		<div class="col-md-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/males.png?v=1620824855" class="img-responsive">
+		<h3>Male Factor</h3>
+		<a href="https://store.liferenu.com/products/male-factor">Buy Now</a>
+		</div>
+		</div>
+
+		<div class="col-md-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Ignite-Bottle-1.png?v=1610953252" class="img-responsive">
+		<h3>Ignite</h3>
+		<a href="https://store.liferenu.com/products/ignite">Buy Now</a>
+		</div>
+		</div>
+
+		<div class="col-md-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_ignite-pm2.png?v=1602827873" class="img-responsive">
+		<h3>Ignite Pm</h3>
+		<a href="https://store.liferenu.com/products/ignite-pm">Buy Now</a>
+		</div>
+		</div>
+		</div>
+		</div>
+			
 		</section>
 
 
