@@ -3,6 +3,9 @@
     margin-bottom: 30px;
     margin-top: 0;
 }
+	.latrs .col-md-4 {
+    margin-bottom: 10px;
+}
 .prods {
     background: #ffff;
     text-align: center;
