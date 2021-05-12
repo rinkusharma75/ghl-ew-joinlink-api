@@ -1573,7 +1573,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
         </div>
     </header>
 	<section class="hero">
-        <div class="container">
+        <!--div class="container">
             <div class="row">
                 <div class="col-sm-12">
                     <div class="singlebottles">
@@ -1584,7 +1584,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
 	                </div>
 
             </div>
-        </div>
+        </div-->
  <div class="video-setion">
 		<div id="vidalytics_embed_G6vz4BrLz8UZgEbj" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
