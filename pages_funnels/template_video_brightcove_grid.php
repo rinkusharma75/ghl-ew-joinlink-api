@@ -108,7 +108,7 @@ require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.
     }
 </style>
 
-<?php
+<?php 
 #############################
 ### Video Autostart       ###
 #############################
