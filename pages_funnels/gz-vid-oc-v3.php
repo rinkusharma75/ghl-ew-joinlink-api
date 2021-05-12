@@ -1,7 +1,10 @@
 <style>
-	.latrs h1 {
+.latrs h1 {
     margin-bottom: 30px;
     margin-top: 0;
+}
+.latrs .col-md-4 {
+    margin-bottom: 10px;
 }
 .prods {
     background: #ffff;
@@ -12,7 +15,7 @@
     margin-bottom: 29px;
     text-transform: uppercase;
 }
-}
+
 .prods a {
     background: #ff7900;
     color: #fff;
@@ -393,12 +396,12 @@
 					</div>
 				</div>
 			</div>
-				<div class="row">
+				<div class="row latrs">
 
 	<div class="container">
 
 	<h3>Customers Also Bought</h3>
-	<h2>Checkout our other best selling products</h2>
+	<h1>Checkout our other best selling products</h1>
 	<div class="col-md-4">
 	<div class="prods">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/image_1.png" class="img-responsive">
