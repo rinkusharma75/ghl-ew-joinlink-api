@@ -1,4 +1,23 @@
 <style>
+	.prods {
+    background: #ffff;
+    text-align: center;
+    padding: 20px 15px 35px 15px;
+}
+.prods h3 {
+    margin-bottom: 29px;
+}
+.prods a {
+    background: #ff7900;
+    color: #fff;
+    padding: 10px 30px 10px 30px;
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+}
+.row.latrs {
+    text-align: center;
+}
 	 .funnel .salescopy {
 			padding: 15px 5%;
 		}
