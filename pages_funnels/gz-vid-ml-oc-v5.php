@@ -396,7 +396,7 @@
 					</div>
 				</div>
 			</div>
-				<div class="row latrs">
+					<div class="row latrs">
 
 	<div class="container">
 
@@ -404,8 +404,8 @@
 	<h1>Checkout our other best selling products</h1>
 	<div class="col-md-4">
 	<div class="prods">
-	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487" class="img-responsive">
-	<h3>Female Factor</h3>
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/males.png?v=1620824855" class="img-responsive">
+	<h3>Male Factor</h3>
 	<a href="https://store.liferenu.com/products/male-factor">Buy Now</a>
 	</div>
 	</div>
