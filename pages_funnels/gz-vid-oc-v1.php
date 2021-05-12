@@ -17,6 +17,9 @@
     text-align: center;
 	text-decoration:none;
 }
+	.prods a:hover{
+	text-decoration:none;
+	}
 .latrs {
     text-align: center;
 	margin-top: 40px;
