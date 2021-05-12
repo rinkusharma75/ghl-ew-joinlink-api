@@ -363,9 +363,8 @@
 					</div>
 				</div>
 			</div>
-		</section>
-
-<div class="row">
+			
+			<div class="row">
 
 <div class="container">
 
@@ -395,7 +394,9 @@
 
 
 </div>
-	   
+			
+		</section>
+
 
 
 
