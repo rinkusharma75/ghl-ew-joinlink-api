@@ -885,7 +885,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
 						</ul>
 					</div>
-				</div>
+				</div> 
 			</div>
 		</footer>
 	<div class="modal fade" id="ouibounce-modal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
