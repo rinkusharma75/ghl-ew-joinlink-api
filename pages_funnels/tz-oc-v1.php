@@ -436,7 +436,7 @@
 
 
 		<div class="fotter clearfix">
-			<div class="liferenu-logo">
+			<div class="liferenu-logo"> 
 				<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
 			</div>
 			<div class="copyright">
