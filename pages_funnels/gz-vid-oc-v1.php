@@ -364,27 +364,31 @@
 				</div>
 			</div>
 			
-			<div class="row">
+	<div class="row">
 
 <div class="container">
 
 <h2>Our Other Products</h2>
 <div class="col-md-4">
+<div class="prods">
 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/image_1.png" class="img-responsive">
 <h3>Female Factor</h3>
-
+</div>
 </div>
 
 <div class="col-md-4">
-
+<div class="prods">
 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
 <h3>Glucozine</h3>
 </div>
+</div>
 
 <div class="col-md-4">
+<div class="prods">
 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
 <h3>Thyrozine</h3>
 
+</div>
 </div>
 
 
