@@ -15,6 +15,7 @@
     font-size: 20px;
     margin-top: 10px;
     text-align: center;
+	text-decoration:none;
 }
 .latrs {
     text-align: center;
@@ -163,7 +164,7 @@
 	}
 	.sections {
 		position: relative;
-		padding: 70px 0 267px 0;
+		padding: 70px 0 100px 0;
 		display: block;
 	}
 
