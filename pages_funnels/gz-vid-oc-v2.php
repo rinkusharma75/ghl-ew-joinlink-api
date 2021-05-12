@@ -393,7 +393,7 @@
 					</div>
 				</div>
 			</div>
-				<div class="row">
+				<div class="row latrs">
 
 	<div class="container">
 
