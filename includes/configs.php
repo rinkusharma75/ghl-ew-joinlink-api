@@ -18,7 +18,7 @@ define('ADDRESS_2LINE', '3100 Technology Drive <br/> Plano, TX 75074');
 define('CDN10X', 'https://cdn.10x-crm.com');
 define('CRM', 'liferenu.10x-crm.com');
 define('CDN', 'https://cdn.' . CRM);
-define('HEAP', '');
+define('HEAP', '1876252272');
 define('HOTJAR', '');
 define('GA', '');
 define('LOGO', '');
