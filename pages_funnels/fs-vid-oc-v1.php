@@ -461,7 +461,7 @@ var getvalue = localStorage.getItem("fsoto2")
 </script>
 
 <script>
- window.dataLayer = window.dataLayer || [];
+ window.dataLayer = window.dataLayer || []; 
  window.dataLayer.push({
  'event': 'FSOTO2',
  'price': getvalue
