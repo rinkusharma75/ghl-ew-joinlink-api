@@ -406,7 +406,7 @@
 		<div class="col-md-4 col-sm-4">
 		<div class="prods">
 			<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/image_1.png" class="img-responsive">
-		<h3>Male Factor</h3>
+		<h3>Female Factor</h3>
 	<a href="https://store.liferenu.com/products/female-factor">Buy Now</a>
 		</div>
 		</div>
