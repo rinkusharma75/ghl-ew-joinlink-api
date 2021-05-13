@@ -1,4 +1,37 @@
 <style>
+	.latrs h1 {
+    margin-bottom: 30px;
+    margin-top: 0;
+}
+.latrs .col-md-4 {
+    margin-bottom: 10px;
+}
+.prods {
+    background: #ffff;
+    text-align: center;
+    padding: 20px 15px 35px 15px;
+}
+.prods h3 {
+    margin-bottom: 29px;
+    text-transform: uppercase;
+}
+
+.prods a {
+    background: #ff7900;
+    color: #fff;
+    padding: 10px 30px 10px 30px;
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+	text-decoration:none;
+}
+	.prods a:hover{
+	text-decoration:none;
+	}
+.latrs {
+    text-align: center;
+	margin-top: 40px;
+}
 	 .funnel .salescopy {
 			padding: 15px 5%;
 		}
@@ -142,7 +175,7 @@
 	}
 	.sections {
 		position: relative;
-		padding: 70px 0 267px 0;
+		padding: 70px 0 100px 0;
 		display: block;
 	}
 
