@@ -685,7 +685,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
     </div>
 </div>
 <script>
-    var TIME_TO_SHOW_THINGS = 60; // in seconds
+    var TIME_TO_SHOW_THINGS = 1230; // in seconds
     var HIDDEN_CONTENT_ID = 'tbl';
     var EMBED_CODE_ID = 'vidalytics_embed_VsjxQjv6reNLh_hD';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -715,7 +715,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
 
 <script>
-    var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+    var TIME_TO_SHOW_THINGS1 = 1230; // in seconds
     var HIDDEN_CONTENT_ID1 = 'tbl';
     var HIDDEN_CONTENT_ID4 = 'headeer';
     var HIDDEN_CONTENT_ID5 = 'mny';
