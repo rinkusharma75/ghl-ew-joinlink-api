@@ -467,13 +467,13 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
 		</div>
 		<div class="video-setion-mobile">
-<div id="ppejYJ5pvM2SUM_J" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="xMPOWex7nxhTaCdK" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
-    (function (v, i, d, a, l, y, t, c, s) {
-        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'ppejYJ5pvM2SUM_J', 'https://quick.vidalytics.com/embeds/t4218U2g/ppejYJ5pvM2SUM_J/player.settings.json');
+(function (v, i, d, a, l, y, t, c, s) {
+y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+})(window, document, 'Vidalytics', 'xMPOWex7nxhTaCdK', 'https://quick.vidalytics.com/embeds/t4218U2g/xMPOWex7nxhTaCdK/player.settings.json');
 </script>
 
 
@@ -944,11 +944,11 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 2330; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 3429; // in seconds
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'ppejYJ5pvM2SUM_J';
+			var EMBED_CODE_ID1 = 'xMPOWex7nxhTaCdK';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
