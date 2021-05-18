@@ -504,8 +504,7 @@ i.getElementsByTagName("head")[0].appendChild(s);
 vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
 })(window, document, 'Vidalytics', 'vidalytics_embed_vgs61N6VkQdP6SZK', 'https://quick.vidalytics.com/embeds/t4218U2g/vgs61N6VkQdP6SZK/');
 </script>
-
-                </div>
+ </div>
 				
 				<div class="mob">
 <div id="2xB258g7pfmOvbhT" style="width: 100%; position:relative; padding-top: 175%;"></div>
