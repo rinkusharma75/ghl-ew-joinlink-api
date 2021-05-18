@@ -497,7 +497,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img class="btlss1" src="/images/1-gluco.png">
+<!-- 									<img class="btlss1" src="/images/1-gluco.png"> -->
+									<img class="btlss1" src="https://images.clickfunnels.com/ec/214a329b474ac9bf2308c7c3f1606c/Female-1-Bottle-Discount-40pink.png">
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
@@ -556,7 +557,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/6-gluco.png">
+                                                                 <!-- <img src="/images/6-gluco.png"> -->
+		                                                     <img src="https://images.clickfunnels.com/f1/af800fc7894267af56b81ff4ad7c81/female-6-bottles-discount-360.png">
+
 									<div class="top-left">
 										<img src="/images/gsave360.svg">
 									</div>
@@ -616,7 +619,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/3-gluco.png">
+							<!--<img src="/images/3-gluco.png">-->
+						         <img src="https://images.clickfunnels.com/1a/658d3eb95b4d7c8a61c0de5cf131a3/Female-3-bottles-discount-150-pink.png">
+
 									<div class="top-left">
 										<img src="/images/gsave150.svg">
 									</div>
