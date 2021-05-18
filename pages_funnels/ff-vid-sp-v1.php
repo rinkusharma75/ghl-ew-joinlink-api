@@ -498,7 +498,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
 								<div class="bottle-img">
 <!-- 									<img class="btlss1" src="/images/1-gluco.png"> -->
-									<img class="btlss1" src="https://images.clickfunnels.com/ec/214a329b474ac9bf2308c7c3f1606c/Female-1-Bottle-Discount-40pink.png">
+									<img class="btlss1" src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png">
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
@@ -558,7 +558,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
 								<div class="bottle-img">
                                                                  <!-- <img src="/images/6-gluco.png"> -->
-		                                                     <img src="https://images.clickfunnels.com/f1/af800fc7894267af56b81ff4ad7c81/female-6-bottles-discount-360.png">
+		                                                     <img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">
 
 									<div class="top-left">
 										<img src="/images/gsave360.svg">
@@ -620,7 +620,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
 								<div class="bottle-img">
 							<!--<img src="/images/3-gluco.png">-->
-						         <img src="https://images.clickfunnels.com/1a/658d3eb95b4d7c8a61c0de5cf131a3/Female-3-bottles-discount-150-pink.png">
+						         <img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
 
 									<div class="top-left">
 										<img src="/images/gsave150.svg">
@@ -692,7 +692,8 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/6-gluco.png">
+									<!--<img src="/images/6-gluco.png">-->
+									<img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">				  
 									<div class="top-left">
 										<img src="/images/gsave360.svg">
 									</div>
@@ -750,7 +751,8 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 								</div>
 
 								<div class="bottle-img">
-									<img src="/images/3-gluco.png">
+								<!--<img src="/images/3-gluco.png">--->
+									<img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
 									<div class="top-left">
 										<img src="/images/gsave150.svg">
 									</div>
