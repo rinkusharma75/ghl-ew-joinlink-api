@@ -810,7 +810,8 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 								</div>
 
 								<div class="bottle-img">
-									<img class="btlss1" src="https://funnels.liferenu.com/images/1-gluco.png">
+                                                                  <!--<img class="btlss1" src="https://funnels.liferenu.com/images/1-gluco.png"> -->
+									<img class="btlss1" src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png"> 									 
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
