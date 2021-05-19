@@ -383,10 +383,6 @@ width:100%;
 }
 
 }
-
-
-
-
 </style>
 
 
@@ -508,7 +504,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/606/ff-vid-oc-v2">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -537,7 +533,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/606/ff-vid-oc-v2">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -572,7 +568,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/606/ff-vid-oc-v2">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -605,7 +601,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/606/ff-vid-oc-v2">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -634,7 +630,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/606/ff-vid-oc-v2">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
