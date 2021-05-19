@@ -478,10 +478,10 @@ display:block;
 		</div>
 		<div class="mobss">
         <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
+            <p>Click Play To Watch Video Then Follow <br>the Instructions Under the Video</p>
         </div>
         <div class="up-on">
-            <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
+            <p>(Instructions Will Pop Up Under the Video When Complete)</p>
         </div>
 		</div>
         
@@ -571,7 +571,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/605/ff-vid-ds-3b-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/608/ff-vid-ds-3b-v4">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
