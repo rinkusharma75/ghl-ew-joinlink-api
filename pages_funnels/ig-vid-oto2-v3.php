@@ -485,7 +485,7 @@ display:block;
             <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
         </div>
         <div class="up-on">
-            <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
+            <p>(Instructions Will Pop Up Under the Video When Complete)</p>
         </div>
 		</div>
         
@@ -538,8 +538,8 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                        <img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">
                     </div>
                     <div class="my-carts">
-										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										<img src="https://funnels.liferenu.com/images/grnt.png">
+			 <a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+			<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES OF GLUCOZINE<br>
@@ -572,7 +572,7 @@ FOR 72% OFF </p>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/605/ig-vid-oto2-v2">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/607/ig-vid-oto2-v3">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
