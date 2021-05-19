@@ -451,7 +451,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 		</header>
 
 		<div class="video-setion" id="video-setion">
-<div id="vidalytics_embed_xMPOWex7nxhTaCdK" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_Lw1XXRCShjW393AC" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
@@ -462,8 +462,9 @@ if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.r
 i.getElementsByTagName("head")[0].appendChild(s);
 };}
 vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_xMPOWex7nxhTaCdK', 'https://quick.vidalytics.com/embeds/t4218U2g/xMPOWex7nxhTaCdK/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_Lw1XXRCShjW393AC', 'https://quick.vidalytics.com/embeds/t4218U2g/Lw1XXRCShjW393AC/');
 </script>
+
 
 		</div>
 		<div class="video-setion-mobile">
@@ -916,7 +917,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
-			var EMBED_CODE_ID = 'vidalytics_embed_xMPOWex7nxhTaCdK';
+			var EMBED_CODE_ID = 'vidalytics_embed_Lw1XXRCShjW393AC';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
