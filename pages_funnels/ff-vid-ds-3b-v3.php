@@ -484,9 +484,9 @@ display:block;
         <div class="click-play">
             <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
         </div>
-        <div class="up-on">
+<!--         <div class="up-on">
             <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
-        </div>
+        </div> -->
 		</div>
         
         <div class="viedo-offer clearfix">
