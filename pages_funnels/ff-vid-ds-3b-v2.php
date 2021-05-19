@@ -583,6 +583,7 @@ FOR 72% OFF </p>
     </div>
 </div>
 </div>
+ </div>
 <footer>
 			<div class="container">
 				<div class="row">
@@ -600,7 +601,7 @@ FOR 72% OFF </p>
 					</div>
 				</div>
 			</div>
-	</div>
+	 
 		</footer>
  <script>
 			var TIME_TO_SHOW_THINGS = 60; // in seconds
