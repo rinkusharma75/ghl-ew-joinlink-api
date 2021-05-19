@@ -419,7 +419,7 @@ width:100%;
                         <p>Click Play To Watch Video Then Follow <br>the Instructions Below of the Video</p>
                     </div>
                     <div class="up-on">
-                        <p>(Instructions Will Pop Up below of the Video When Complete)</p>
+                        <p>(Instructions Will Pop Up below the Video When Complete)</p>
                     </div>
                 </div>
                 <div class="mobss">
@@ -427,7 +427,7 @@ width:100%;
                         <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
                     </div>
                     <div class="up-on">
-                        <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
+                        <p>(Instructions Will Pop Up Under the Video When Complete)</p>
                     </div>
                 </div>
             </div>
