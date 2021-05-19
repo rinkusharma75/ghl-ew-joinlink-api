@@ -476,9 +476,9 @@ display:block;
         <div class="click-play">
             <p>Click Play To Watch Video Then Follow <br>the Instructions On The Right Side of the Video</p>
         </div>
-        <div class="up-on">
+<!--         <div class="up-on">
             <p>(Instructions Will Pop Up On the Right Side of the Video When Complete)</p>
-        </div>
+        </div> -->
 		</div>
 		<div class="mobss">
         <div class="click-play">
@@ -572,7 +572,7 @@ FOR 72% OFF </p>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/605/ig-vid-oto2-v2">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/607/ig-vid-oto2-v3">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
