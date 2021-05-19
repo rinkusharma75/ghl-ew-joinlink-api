@@ -48,7 +48,9 @@
     margin-top: 24px;
     margin-bottom: 18px;
 }
-
+.tabless-sections {
+    margin-left: 24px;
+}
 .panel-body ul li {
     font-size: 18px;
     line-height: 26px;
