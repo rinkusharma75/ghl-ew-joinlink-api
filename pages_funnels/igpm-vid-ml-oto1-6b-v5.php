@@ -383,7 +383,7 @@ display:block;
 }   
 .viedo-offer {
     margin-top: 30px;
-	padding-top: 20px;
+	
 }
  .man-video {
     margin-bottom: 40px;
@@ -434,6 +434,7 @@ display:block;
 }    
     .vedio-watch {
     padding: 0;
+	    padding-top: 20px;
 }
     
 }
