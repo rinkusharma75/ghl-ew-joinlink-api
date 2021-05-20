@@ -8,12 +8,12 @@
 <p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
 	<div class="prt">
 <p>Click <a href="#" id="grn2">Watch Video</a> to continue watching</p>
-<p>Click<a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5"> Read Transcript</a> to read about the opportunity </p>
+<p>Click<a href="https://funnels.liferenu.com/news/587/ff-sp-v1"> Read Transcript</a> to read about the opportunity </p>
 		</div>
 <div class="row">
 	<div class="btrn">
 <div class="col-md-6"><a href="#" class="grn" id="grn">Watch Video</a></div>
-<div class="col-md-6"><a href="https://funnels.liferenu.com/news/587/gz-vid-sp-v5" class="pnk">Read Transcript</a></div>
+<div class="col-md-6"><a href="https://funnels.liferenu.com/news/587/ff-sp-v1" class="pnk">Read Transcript</a></div>
 		</div>
 </div>
 </div>
@@ -34,6 +34,9 @@
 <style>
 	.pnk:hover {
     background: #ff0096;
+}
+	#grn {
+    margin-bottom: 8px;
 }
 	.grn:hover{
 	background:#4fd004;
@@ -410,33 +413,33 @@ background:#51a122;
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('GLUCOZINE 3 Bottles ');
-$sku3=array('GLUCOZINE');
+	$productnames3=array('FEMALE FACTOR 3 Bottles ');
+$sku3=array('FEMALE-FACTOR');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-gluco.png';
+$ProdImg3 ='https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png';
 
-	$productnames6=array('GLUCOZINE 6 Bottles');
-$sku6=array('GLUCOZINE');
+	$productnames6=array('FEMALE FACTOR 6 Bottles');
+$sku6=array('FEMALE-FACTOR');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(174);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
+$ProdImg6 = 'https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png';
 
-$productnames1=array('GLUCOZINE 1 Bottles');
-$sku1=array('GLUCOZINE');
+$productnames1=array('FEMALE FACTOR 1 Bottles');
+$sku1=array('FEMALE-FACTOR');
 $price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
+$ProdImg6 = 'https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 
 
 
@@ -451,8 +454,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
 		</header>
 
 		<div class="video-setion" id="video-setion">
-			
-<div id="vidalytics_embed_Lw1XXRCShjW393AC" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_ePm_gDtcXSvpY6fr" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
 y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -462,7 +464,7 @@ if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.r
 i.getElementsByTagName("head")[0].appendChild(s);
 };}
 vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_Lw1XXRCShjW393AC', 'https://quick.vidalytics.com/embeds/t4218U2g/Lw1XXRCShjW393AC/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_ePm_gDtcXSvpY6fr', 'https://quick.vidalytics.com/embeds/t4218U2g/ePm_gDtcXSvpY6fr/');
 </script>
 
 		</div>
@@ -872,7 +874,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 					</div>
 					<div class="col-sm-9">
 						<div class="grantee-text">
-							<p>LifeRenu Glucozine is backed by money back guarantee for 60 full days from your original purchase. If you're not totally and completely satisfied with this product, your results or your experience in the first 60 days from your purchase simply let us know by calling our toll free number or dropping us an email and we'll give you a full refund within 48 hours of the product being returned. That's right, simply return the product, even empty bottles, anytime within 60 days of your purchase and you'll receive a full, no questions asked refund (less shipping and handling).</p>
+							<p>LifeRenu Female Factor is backed by money back guarantee for 60 full days from your original purchase. If you're not totally and completely satisfied with this product, your results or your experience in the first 60 days from your purchase simply let us know by calling our toll free number or dropping us an email and we'll give you a full refund within 48 hours of the product being returned. That's right, simply return the product, even empty bottles, anytime within 60 days of your purchase and you'll receive a full, no questions asked refund (less shipping and handling).</p>
 						</div>
 					</div>
 				</div>
@@ -916,7 +918,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
-			var EMBED_CODE_ID = 'vidalytics_embed_Lw1XXRCShjW393AC';
+			var EMBED_CODE_ID = 'vidalytics_embed_ePm_gDtcXSvpY6fr';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
