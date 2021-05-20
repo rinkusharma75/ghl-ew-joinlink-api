@@ -345,6 +345,10 @@ display:none;
 .deskt{
 display:none;
 }
+	.container {
+    width: 100%;
+    max-width: 100%;
+}
 .mobss{
 display:block;
 }
