@@ -499,7 +499,7 @@ display:block;
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
 })(window, document, 'Vidalytics', 'vidalytics_embed_yNCdqJ5uUG87p7Rc', 'https://quick.vidalytics.com/embeds/t4218U2g/yNCdqJ5uUG87p7Rc/');
-</script>
+</script> 
 
 
                 </div>
