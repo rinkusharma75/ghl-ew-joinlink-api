@@ -5,7 +5,7 @@
 			url('https://cdn.shopify.com/s/files/1/0013/0731/2174/files/ProximaNova-Regular.woff?v=1586945411') format('woff');
 		font-weight: normal;
 		font-style: normal;
-	}
+	}	
 		  
 	  @font-face {
 		font-family: 'Proxima Nova Alt Rg';
@@ -1673,18 +1673,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v5';
                 </div>
             </header>
             <section class="hero">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-sm-12">
-                            <div class="singlebottles">
-                                <h2>Try Ignite PM for Over 80% Off!</h2>
-   
-				</div>
-                           
-                        </div>
-
-                    </div>
-                </div>
+                
  <div class="video-setion">
 			   <div id="vidalytics_embed_y7tNeFlTtjPrqOGA" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
