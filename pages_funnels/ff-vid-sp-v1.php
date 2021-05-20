@@ -410,33 +410,33 @@ background:#51a122;
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('GLUCOZINE 3 Bottles ');
-$sku3=array('GLUCOZINE');
+	$productnames3=array('FEMALE FACTOR 3 Bottles ');
+$sku3=array('FEMALE-FACTOR');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-gluco.png';
+$ProdImg3 ='https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png';
 
-	$productnames6=array('GLUCOZINE 6 Bottles');
-$sku6=array('GLUCOZINE');
+	$productnames6=array('FEMALE FACTOR 6 Bottles');
+$sku6=array('FEMALE-FACTOR');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(174);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
+$ProdImg6 = 'https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png';
 
-$productnames1=array('GLUCOZINE 1 Bottles');
-$sku1=array('GLUCOZINE');
+$productnames1=array('FEMALE FACTOR 1 Bottles');
+$sku1=array('FEMALE-FACTOR');
 $price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v1';
+$ProdImg6 = 'https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 
 
 
