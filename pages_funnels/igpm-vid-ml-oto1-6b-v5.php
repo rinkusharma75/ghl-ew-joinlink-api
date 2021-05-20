@@ -383,6 +383,7 @@ display:block;
 }   
 .viedo-offer {
     margin-top: 30px;
+	padding-top: 20px;
 }
  .man-video {
     margin-bottom: 40px;
