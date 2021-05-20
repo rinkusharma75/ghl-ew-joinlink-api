@@ -478,10 +478,10 @@ display:block;
 		</div>
 		<div class="mobss">
         <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
+            <p>Click Play To Watch Video Then Follow <br>the Instructions Under the Video</p>
         </div>
         <div class="up-on">
-            <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
+            <p>(Instructions Will Pop Up Under the Video When Complete)</p>
         </div>
 		</div>
         
