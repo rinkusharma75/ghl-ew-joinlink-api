@@ -4,8 +4,8 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'MALA-FACTOR';
-$ProdName = 'IGNITE PM 6 Bottle';
+$Sku = 'MALE-FACTOR';
+$ProdName = 'Male Factor 6 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
@@ -33,14 +33,14 @@ $ShippingAS = 0;
 ?>
 
 	<style>
+		.container {
+			width:85%;
+    max-width: 85%;
+}
 	  .header-oto {
     background-color: rgb(0, 0, 0);
     padding-top: 30px;
     padding-bottom: 25px;
-}
-		.container {
-			width:85%;
-    max-width: 85%;
 }
 .stop-text p b {
     color: rgb(237, 56, 51);
@@ -126,7 +126,7 @@ footer {
     font-weight: 300;
 }
 .specail-time {
-    border: 10px solid #E6118E;
+    border: 10px solid #5cae26;
     background-color: #fff;
     padding: 0 0 4% 0;
 }
@@ -135,7 +135,7 @@ footer {
 }
 .specail-off {
     width: 100%;
-    background:#E6118E;
+    background:#5cae26;
     margin: 0 auto;
     padding: 3px 0px;
 }
@@ -191,7 +191,7 @@ footer {
 }
 
 .three-get p {
-    color: #E6118E;
+    color: #5cae26;
     font-size: 32px;
     font-family: 'Oswald', sans-serif;
     font-weight: 500;
@@ -492,7 +492,7 @@ display:block;
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
-<div id="vidalytics_embed_TNcoXYx0IrzqOjul" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_Av6X6wUcYDxEAtsj" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -502,24 +502,21 @@ display:block;
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_TNcoXYx0IrzqOjul', 'https://quick.vidalytics.com/embeds/t4218U2g/TNcoXYx0IrzqOjul/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_Av6X6wUcYDxEAtsj', 'https://quick.vidalytics.com/embeds/t4218U2g/Av6X6wUcYDxEAtsj/');
 </script>
-
-
 
                 </div>
 				
 				
 				<div class="mob">
-<div id="CWt8eAGqDm1wyT_o" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="qulODHwoAjqIFiuZ" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'CWt8eAGqDm1wyT_o', 'https://quick.vidalytics.com/embeds/t4218U2g/CWt8eAGqDm1wyT_o/player.settings.json');
+    })(window, document, 'Vidalytics', 'qulODHwoAjqIFiuZ', 'https://quick.vidalytics.com/embeds/t4218U2g/qulODHwoAjqIFiuZ/player.settings.json');
 </script>
-
 
 </div>				
             </div>
@@ -534,8 +531,7 @@ display:block;
                         <img src="/images/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-<!--                         <img src="/images/6_Bottle_ignite_pm.png"> -->
-			     <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
+                        <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
@@ -571,11 +567,11 @@ display:block;
                     </div>
                     <div class="my-carts">
                        
-		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/592/igpm-vid-ds-3b-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/596/igpm-vid-ml-ds-3b-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -630,7 +626,7 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'igpmfMCoreOffer',
+ 'event': 'igpmMlCoreOffer',
  'firstorder': amount
  });  
  </script>
@@ -650,9 +646,9 @@ localStorage.setItem('tzoto1' , "147.00" );
 
 
  <script>
-			var TIME_TO_SHOW_THINGS = 480; // in seconds
+			var TIME_TO_SHOW_THINGS = 380; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-					var EMBED_CODE_ID = 'vidalytics_embed_TNcoXYx0IrzqOjul';
+					var EMBED_CODE_ID = 'vidalytics_embed_Av6X6wUcYDxEAtsj';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -679,11 +675,11 @@ localStorage.setItem('tzoto1' , "147.00" );
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 480; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 380; // in seconds
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'CWt8eAGqDm1wyT_o';
+			var EMBED_CODE_ID1 = 'qulODHwoAjqIFiuZ';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
