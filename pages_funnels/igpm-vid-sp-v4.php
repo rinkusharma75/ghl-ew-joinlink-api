@@ -374,13 +374,15 @@ img.btlpm3 {
 	.video-setion{
 		display:block;
 	}
-
+#mny-mob{
+		display:none !important;
+	}
 	@media only screen and (min-width: 320px) and (max-width: 940px) {
 	.desktop-tables {
 		display: none !important;
 	}
 	#mny{
-		display:none;
+		display:none !important;
 	}
 	.video-setion{
 		display:none;
