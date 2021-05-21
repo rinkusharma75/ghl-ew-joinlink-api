@@ -534,8 +534,8 @@ display:block;
                         <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
                     </div>
                     <div class="my-carts">
-										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-											<img src="https://funnels.liferenu.com/images/grnt.png">
+		 <a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+                <img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES FREE</p>
