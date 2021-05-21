@@ -4,7 +4,7 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'IGNPM';
+$Sku = 'MALA-FACTOR';
 $ProdName = 'IGNITE PM 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
@@ -537,7 +537,8 @@ display:block;
                         <img src="/images/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-                        <img src="/images/3_Bottles_pm.png">
+                       <!------ <img src="/images/3_Bottles_pm.png">---->
+			     <img src="https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
