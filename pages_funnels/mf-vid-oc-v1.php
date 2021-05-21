@@ -444,7 +444,7 @@
 			<div class="termslist">
 				<ul>
 				   <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
-								<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+				   <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
 				</ul>
 			</div>
 		</div>
