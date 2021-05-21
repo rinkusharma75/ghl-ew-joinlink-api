@@ -113,46 +113,23 @@ return init(function(){});}));
         </script>
     <?php } ?>
 
-    <?php if(GA != '') { ?>
-        <script>
-            (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-                (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-                m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-            })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-            ga('create', '<?=GA?>', 'auto');
-            ga('require', 'displayfeatures');
-        </script>
         <script>
             // store funnel id
             <?php if(isset($_SESSION['FunnelId'])) { ?>
-            ga('set', 'dimension1', '<?=$_SESSION['FunnelId']?>');
             heap.addUserProperties({'Last FID' : '<?=$_SESSION['FunnelId']?>'});
             heap.addEventProperties({'FID' : '<?=$_SESSION['FunnelId']?>'});
             <?php } ?>
 
-            // store ip address
-            ga('set', 'dimension3', '<?=$_SERVER['HTTP_X_FORWARDED_FOR']?>');
             heap.addUserProperties({'IP' : '<?=$_SERVER['HTTP_X_FORWARDED_FOR']?>'});
 
             // store tid
             <?php if(isset($_SESSION['tid'])) { ?>
-            ga('set', 'dimension4', '<?=$_SESSION['tid']?>');
             heap.addUserProperties({'Last TID': '<?=$_SESSION['tid']?>'});
             heap.addEventProperties({'TID' : '<?=$_SESSION['tid']?>'});
             <?php } ?>
 
-            ga('send', 'pageview', {
-                'page': '<?=$_SERVER['REQUEST_URI']?>',
-                'title': '<?=$_SERVER['REQUEST_URI']?>'
-            });
         </script>
-    <?php } else {?>
-    <script>
-        //if GA isn't defined we need a way to handle calls to it
-        const ga = new Proxy({'name': 'Google Analytics'}, proxyHandler);
-    </script>
-    <?php } ?>
+
 
     <?php if(HOTJAR != '') { ?>
         <!-- Hotjar -->
