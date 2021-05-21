@@ -379,6 +379,9 @@ img.btlpm3 {
 	.desktop-tables {
 		display: none !important;
 	}
+	#mny{
+		display:none;
+	}
 	.video-setion{
 		display:none;
 	}
@@ -888,7 +891,22 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v4';
 				</div>
 			</div>
 		</div>
-
+<div class="money-section" id="mny-mob" style="display:none;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm-3">
+						<div class="moneyleft">
+							<img src="https://funnels.liferenu.com/images/SilverMoneyBackGauranteeSeal1.png">
+						</div>
+					</div>
+					<div class="col-sm-9">
+						<div class="grantee-text">
+							<p>LifeRenu Ignite Pm is backed by money back guarantee for 60 full days from your original purchase. If you're not totally and completely satisfied with this product, your results or your experience in the first 60 days from your purchase simply let us know by calling our toll free number or dropping us an email and we'll give you a full refund within 48 hours of the product being returned. That's right, simply return the product, even empty bottles, anytime within 60 days of your purchase and you'll receive a full, no questions asked refund (less shipping and handling).</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
 		<footer>
 			<div class="container">
 				<div class="row">
@@ -922,7 +940,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v4';
 
 
  <script>
-			var TIME_TO_SHOW_THINGS = 70; // in seconds
+			var TIME_TO_SHOW_THINGS = 2895; // in seconds
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
@@ -954,10 +972,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v4';
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 70; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 2895; // in seconds
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
-			var HIDDEN_CONTENT_ID5= 'mny';
+			var HIDDEN_CONTENT_ID5= 'mny-mob';
 			var EMBED_CODE_ID1 = 'MVWemnGKFttLjK4C';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
