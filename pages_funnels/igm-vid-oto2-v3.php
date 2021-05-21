@@ -535,7 +535,7 @@ width:100%;
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/611/mf-vid-ds-3b-v2">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/612/mf-vid-ds-3b-v3">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -570,7 +570,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/611/mf-vid-ds-3b-v2">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/612/mf-vid-ds-3b-v3">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -603,7 +603,7 @@ width:100%;
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/611/mf-vid-ds-3b-v2">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/612/mf-vid-ds-3b-v3">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -632,7 +632,7 @@ width:100%;
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/611/mf-vid-ds-3b-v2">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/612/mf-vid-ds-3b-v3">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
