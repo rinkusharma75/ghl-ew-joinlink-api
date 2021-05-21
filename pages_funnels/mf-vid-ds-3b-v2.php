@@ -32,7 +32,6 @@ $Shipping = 1;
 $ShippingAS = 0;
 ?>
 
-
 	<style>
 		
 		
