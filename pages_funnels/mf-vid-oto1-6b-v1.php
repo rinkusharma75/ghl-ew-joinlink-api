@@ -567,11 +567,11 @@ display:block;
                     </div>
                     <div class="my-carts">
                        
-										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/596/igpm-vid-ml-ds-3b-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/610/mf-vid-ds-3b-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
