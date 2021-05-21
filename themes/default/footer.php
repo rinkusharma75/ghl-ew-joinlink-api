@@ -148,32 +148,32 @@ if (!isset($_SESSION['purchasedUpsells'])) {
     <?php $Qty = $_SESSION['Qty']; ?>
     <?php } ?>
     <!-- Dynamic page view for a front end or upsell -->
-    ga('send', 'pageview', {
+   /* ga('send', 'pageview', {
         'page': '<?=$gPage?>',
         'title': '<?=$Sku?>',
         'metric1': '<?=str_replace('.','',$Total)?>',
         'dimension1': '<?=$_SESSION['FunnelId']?>',
         'dimension2': '<?=$_SESSION['ContactId']?>'
-    });
+    });*/
 
     <!-- ID user -->
     <?php if(isset($_SESSION['ContactId'])) { ?>
     heap.identify('<?=$_SESSION['ContactId']?>');
     <?php } ?>
 
-    ga('send', 'event', 'purchase', '<?=$gType?>', '<?=$Sku?>','<?=str_replace('.','',$Total)?>');
+   /* ga('send', 'event', 'purchase', '<?=$gType?>', '<?=$Sku?>','<?=str_replace('.','',$Total)?>');*/
 
 
     <!-- We add a transaction to GA -->
 
-    ga('ecommerce:addTransaction', {
+  /*  ga('ecommerce:addTransaction', {
         'id': '<?=$_SESSION['OrderId']?>',         // Transaction ID. Required.
         'affiliation': '<?=BRAND?>',   			// Affiliation or store name.
         'revenue': '<?=$Total?>',              	// Grand Total.
         'shipping': '<?=$Shipping?>',           	// Shipping.
         'tax': '<?=$Tax?>'                     	// Tax.
     });
-    ga('ecommerce:send');
+    ga('ecommerce:send');*/
 
     <!-- On front end order we us the array of items -->
     <?php if(!isset($_GET['u'])){ //start fe order data?>
@@ -181,14 +181,14 @@ if (!isset($_SESSION['purchasedUpsells'])) {
     <?php $Items = json_decode(stripslashes($_SESSION['Items'])); ?>
     <?php if(is_array($Items)) {?>
     <?php foreach($Items as $i){ ?>
-    ga('ecommerce:addItem', {
+  /*  ga('ecommerce:addItem', {
         'id': '<?=$_SESSION['OrderId']?>',       // Transaction ID. Required.
         'name': '<?=$i->ProductName?>',    		// Product name. Required.
         'sku': '<?=$i->Sku?>',                	// SKU/code.
         'category': '',         					// Category or variation.
         'price': '<?=$i->Price?>',          		// Unit price.
         'quantity': '<?=$i->Qty?>'          		// Quantity.
-    });
+    });*/
     heap.track('Purchase - FE', {'OrderId': '<?=$_SESSION['OrderId']?>', 'SKU': '<?=$i->Sku?>', 'Price': '<?=$i->Price?>'});
     var metadata = {
         Amount: '<?=$i->Price?>'
@@ -206,14 +206,14 @@ if (!isset($_SESSION['purchasedUpsells'])) {
     array_push($_SESSION['purchasedUpsells'], $upsellSku);
     ?>
     // upsells are passed via get
-    ga('ecommerce:addItem', {
+   /* ga('ecommerce:addItem', {
         'id': '<?=$_SESSION['OrderId']?>',       // Transaction ID. Required.
         'name': '<?=$_GET['Sku']?>',    			// Product name. Required.
         'sku': '<?=$_GET['Sku']?>',              // SKU/code.
         'category': '',         					// Category or variation.
         'price': '<?=$_GET['Total']?>',          // Unit price.
         'quantity': '<?=$_GET['Qty']?>'          // Quantity.
-    });
+    });*/
     var metadata = {
         Amount: '<?=$_GET['Total']?>'
     };
