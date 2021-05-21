@@ -384,9 +384,7 @@ img.btlpm3 {
 	#mny{
 		display:none !important;
 	}
-	#mny-mob{
-		display:block !important;
-	}
+	
 	.video-setion{
 		display:none;
 	}
