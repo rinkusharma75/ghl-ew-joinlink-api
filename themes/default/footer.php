@@ -126,7 +126,7 @@ if (!isset($_SESSION['purchasedUpsells'])) {
     ?>
 
     //Load Ecommerce Plugin For GA
-    ga('require', 'ecommerce');
+   /* ga('require', 'ecommerce');*/
 
     <?php if(isset($_GET['u'])){ ?>
     <!-- there has been a sale and its an upsell -->
