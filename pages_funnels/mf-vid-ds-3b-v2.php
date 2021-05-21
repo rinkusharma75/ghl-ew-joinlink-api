@@ -542,8 +542,8 @@ display:block;
                           <img src="https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png">
                     </div>
                     <div class="my-carts">
-										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										<img src="https://funnels.liferenu.com/images/grnt.png">
+                   <a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+		  <img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES<br>
@@ -576,7 +576,7 @@ FOR 72% OFF </p>
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/610/imf-vid-ds-3b-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/611/mf-vid-ds-3b-v2">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
