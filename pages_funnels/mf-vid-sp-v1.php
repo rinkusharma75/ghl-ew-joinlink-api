@@ -936,7 +936,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
 
  <script>
-			var TIME_TO_SHOW_THINGS = 2895; // in seconds
+			var TIME_TO_SHOW_THINGS = 2740; // in seconds
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
