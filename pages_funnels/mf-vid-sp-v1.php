@@ -709,7 +709,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img class="btlpm6" src="/images/6_Bottle_ignite_pm.png">
+								<!---<img class="btlpm6" src="/images/6_Bottle_ignite_pm.png">-->
+			                                 	<img class="btlpm6" src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
+
 									<div class="top-left">
 										<img src="/images/gsave360.svg">
 									</div>
@@ -767,7 +769,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img class="btlpm3" src="/images/3_Bottles_pm.png">
+<!-- 									<img class="btlpm3" src="/images/3_Bottles_pm.png"> -->
+									<img class="btlpm3" src="https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png">
 									<div class="top-left">
 										<img src="/images/gsave150.svg">
 									</div>
@@ -825,7 +828,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
 								</div>
 
 								<div class="bottle-img">
-									<img class="btlpm1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
+<!-- 									<img class="btlpm1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png"> -->
+	                                                                <img class="btlpm1" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
+
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
