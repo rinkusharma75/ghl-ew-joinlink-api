@@ -428,8 +428,8 @@ img.btlpm3 {
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('IGNITE PM 3 Bottles ');
-$sku3=array('IGNPM');
+	$productnames3=array('Male Factor 3 Bottles ');
+$sku3=array('Male-Factor');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
