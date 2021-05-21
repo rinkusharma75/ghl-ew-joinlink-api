@@ -105,9 +105,7 @@ background:#51a122;
 		box-sizing: border-box;
 		padding-bottom: 30px;
 	}
-	div#mny {
-		display: none;
-	}
+	
 	#headeer {
 		display: none;
 	}
@@ -374,16 +372,12 @@ img.btlpm3 {
 	.video-setion{
 		display:block;
 	}
-#mny-mob{
-		display:none !important;
-	}
+
 	@media only screen and (min-width: 320px) and (max-width: 940px) {
 	.desktop-tables {
 		display: none !important;
 	}
-	#mny{
-		display:none !important;
-	}
+	
 	
 	.video-setion{
 		display:none;
@@ -878,7 +872,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v4';
 		</div>
 
 
-		<div class="money-section" id="mny">
+		<div class="money-section desktop-tables" id="mny" style="display:none;">
 			<div class="container">
 				<div class="row">
 					<div class="col-sm-3">
@@ -894,7 +888,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v4';
 				</div>
 			</div>
 		</div>
-<div class="money-section" id="mny-mob" style="display:none;">
+<div class="money-section mobile-tables" id="mny-mob" style="display:none;">
 			<div class="container">
 				<div class="row">
 					<div class="col-sm-3">
