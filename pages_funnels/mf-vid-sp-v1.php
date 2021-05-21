@@ -435,7 +435,7 @@ $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3_Bottles_pm.png';
+$ProdImg3 ='https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png';
 
 	$productnames6=array('Male Factor 6 Bottles');
 $sku6=array('MALE-FACTOR');
@@ -444,7 +444,7 @@ $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(174);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png';
+$ProdImg6 = 'https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png';
 
 $productnames1=array('Male Factor 1 Bottles');
 $sku1=array('MALE-FACTOR');
