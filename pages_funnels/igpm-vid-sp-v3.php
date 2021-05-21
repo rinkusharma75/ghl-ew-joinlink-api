@@ -317,7 +317,7 @@ img.btlpm3 {
 	}
 
 	.moneyleft img {
-		width: 67%;
+		width: 50%;
 	}
 	.table-section {
 		margin-bottom: 50px;
