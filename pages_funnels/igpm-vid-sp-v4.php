@@ -315,7 +315,7 @@ img.btlpm3 {
 	}
 
 	.moneyleft img {
-		width: 67%;
+		width: 50%;
 	}
 	.table-section {
 		margin-bottom: 50px;
@@ -872,7 +872,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v4';
 		</div>
 
 
-		<div class="money-section desktop-tables" id="mny" style="display:none;">
+<div class="money-section desktop-tables" id="mny" style="display:none;">
 			<div class="container">
 				<div class="row">
 					<div class="col-sm-3">
@@ -882,7 +882,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v4';
 					</div>
 					<div class="col-sm-9">
 						<div class="grantee-text">
-							<p>LifeRenu Ignite Pm is backed by money back guarantee for 60 full days from your original purchase. If you're not totally and completely satisfied with this product, your results or your experience in the first 60 days from your purchase simply let us know by calling our toll free number or dropping us an email and we'll give you a full refund within 48 hours of the product being returned. That's right, simply return the product, even empty bottles, anytime within 60 days of your purchase and you'll receive a full, no questions asked refund (less shipping and handling).</p>
+							<p>Your Purchase of IGNITE PM is Backed by Our MONEY-BACK GUARANTEE for a Full 60 Days. If you're not totally and completely satisfied with this product, your results, or your experience in the first 60 days from your purchase simply let us know by calling our toll-free number or dropping us an email and we'll give you a full refund, NO QUESTIONS ASKED.</p>
 						</div>
 					</div>
 				</div>
@@ -898,7 +898,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v4';
 					</div>
 					<div class="col-sm-9">
 						<div class="grantee-text">
-							<p>LifeRenu Ignite Pm is backed by money back guarantee for 60 full days from your original purchase. If you're not totally and completely satisfied with this product, your results or your experience in the first 60 days from your purchase simply let us know by calling our toll free number or dropping us an email and we'll give you a full refund within 48 hours of the product being returned. That's right, simply return the product, even empty bottles, anytime within 60 days of your purchase and you'll receive a full, no questions asked refund (less shipping and handling).</p>
+							<p>Your Purchase of IGNITE PM is Backed by Our MONEY-BACK GUARANTEE for a Full 60 Days. If you're not totally and completely satisfied with this product, your results, or your experience in the first 60 days from your purchase simply let us know by calling our toll-free number or dropping us an email and we'll give you a full refund, NO QUESTIONS ASKED.</p>
 						</div>
 					</div>
 				</div>
