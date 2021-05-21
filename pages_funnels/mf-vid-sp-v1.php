@@ -454,7 +454,7 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487g';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-vid-co-v1';
 
 
 
