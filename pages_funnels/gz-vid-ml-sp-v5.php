@@ -1541,7 +1541,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v5';
             <div class="row">
                 <div class="col-sm-12">
                     <div class="singlebottles">
-						<h2>Try GLUCOZINE for Over 80% Off!</h2>
                         <iframe width="1100" height="619" src="https://www.youtube.com/embed/tf88GFLtj18" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
                     </div>
 					                </div>
