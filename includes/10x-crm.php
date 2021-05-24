@@ -839,7 +839,7 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
     return sendCurl($url, $fields);
 }
 
-function klaviyoFrontEndOrderListAdd($email, $listId, $first_name='', $last_name='', $phone_number="", $sms_consent="", $gender="", $order="", $product="", $address="", $city="", $region="", $zip="", $country=""){
+function klaviyoFrontEndOrderListAdd($email, $listId, $first_name='', $last_name='', $phone_number="", $sms_consent="", $gender="", $product="", $address="", $city="", $region="", $zip="", $country=""){
     //Endpoint url
     $url = 'https://a.klaviyo.com/api/v2/list/' . $listId . '/subscribe?api_key=' . KLAVIYOKEY;
     //Phone numbers cannot have special characters and need to start with a 1
@@ -857,7 +857,6 @@ function klaviyoFrontEndOrderListAdd($email, $listId, $first_name='', $last_name
                 'phone_number' => $phone_number,
                 'sms_consent' => $sms_consent,
                 'gender' => $gender,
-		'order' => $order,
                 'product' => $product,
                 'address' => $address,
                 'city' => $city,
