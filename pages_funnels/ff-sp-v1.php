@@ -6149,7 +6149,7 @@ section.hero26 {
 }
 
 .termslist {
-    text-align: center;
+    text-align: center; 
     color: rgb(255, 255, 255);
     margin-top: 13px;
 }
