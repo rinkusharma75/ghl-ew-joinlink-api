@@ -31,7 +31,7 @@ color: #2f2f2f;
     margin-left: -29px;
     content: "\f055";
     color: rgb(215, 18, 133);
-    font-size: 23px;
+    font-size: 23px; 
     float: left;
     font-family: FontAwesome;
     margin-top: -2px;
