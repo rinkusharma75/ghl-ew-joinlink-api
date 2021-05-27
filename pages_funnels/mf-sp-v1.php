@@ -4207,7 +4207,6 @@ It’s time to make a decision.</p>
 	  <img src="https://www.liferenu.co/hosted/images/65/24e73f199c45a38cc8ca25547d59ec/Single-Bottle-2nd-varition-1-.png" class="img-responsive">
 	</div>
 	</div>
-	
 	</div>
 	</div>
 	
