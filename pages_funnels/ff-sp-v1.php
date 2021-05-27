@@ -793,7 +793,7 @@ span.hilight1 {
 
 /* ==================================================
  section16
-================================================== */
+================================================== */ 
 .section16 {
     padding-top: 50px;
     padding-bottom: 35px;
@@ -6241,6 +6241,43 @@ p.gurantee-text {
 
  	
  </style>
+<?php
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
+
+
+    $productnames3=array('Female  Factor ');
+$sku3=array('female-factor');
+$price3=array(39.00);
+$qty3=array(3);
+$shipping3=array(0);
+$subscription3=array(0);
+$monthly3=array(117);
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
+
+    $productnames6=array('THYROZINE 6 Bottles');
+$sku6=array('THYROZINE');
+$price6=array(29.00);
+$qty6=array(6);
+$shipping6=array(0);
+$subscription6=array(0);
+$monthly6=array(117);
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
+
+$productnames1=array('THYROZINE 1 Bottles');
+$sku1=array('THYROZINE');
+$price1=array(49);
+$qty1=array(1);
+$shipping1=array(0);
+$subscription1=array(0);
+$monthly1=array(49);
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
+
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?> 
+ 
 
     <div class="container">
         <div class="row">
