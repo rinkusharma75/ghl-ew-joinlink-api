@@ -7732,7 +7732,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
                         <p>In fact, I’d go as far as to say that a <b>LOT</b> of it is caused by food. Which is why I need to tell you about 3 foods that SPIKE cortisol. And as you <b>NOW</b>know high cortisol equals low testosterone. <br>
                             When that happens...
                         </p>
-                    </div>
+                    </div> 
 
                     <div class="ability">
                         <p>Your ability to lose weight and be healthy is compromised. So here's what I want you to do. So here's what I want you to do. </p>
