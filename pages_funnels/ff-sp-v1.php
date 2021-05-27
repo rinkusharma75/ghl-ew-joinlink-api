@@ -9464,7 +9464,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
                                     </ul>
                                 </div>
                                 <div class="payments-btns">
-                                    <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a>
+<!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
+                               <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+
                                 </div>
                                 <div class="card-icons">
                                     <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
