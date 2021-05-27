@@ -6237,9 +6237,6 @@ p.gurantee-text {
     padding-right: 20px;
 }  
 }
-
-
- 	
  </style>
 <?php
     /*Clear Cart*/
