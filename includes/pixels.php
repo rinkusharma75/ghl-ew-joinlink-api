@@ -30,7 +30,7 @@
         $billingCity = $response['value']['BillingCity'];
 	$billingOrderid = $_SESSION['OrderId'];
 	$billingOrderdate = date("Y-m-d");
-	$billingExtsku, $salesurl	= $_SESSION['Sku'];
+	$billingExtsku = $_SESSION['Sku'];
 
 $ur = "https://funnels.liferenu.com";
 $flw = $_SESSION['Flow'][1];
