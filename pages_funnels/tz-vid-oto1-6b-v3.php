@@ -1,7 +1,8 @@
 <?php
 echo '<pre>' . print_r($_SESSION, TRUE) . '</pre>';
-print_r($_SESSION['Flow'][1]);
-	
+$ur = "https://funnels.liferenu.com/";
+$flw = $_SESSION['Flow'][1]);
+echo $ur.''.$flw;	
 /*Clear Cart*/
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
