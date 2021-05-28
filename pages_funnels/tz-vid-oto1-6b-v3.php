@@ -1,4 +1,5 @@
 <?php
+echo '<pre>' . print_r($_SESSION, TRUE) . '</pre>';
 /*Clear Cart*/
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
