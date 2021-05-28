@@ -1,8 +1,5 @@
  <style type="text/css">
- 	
-/* ==================================================
- section1
-================================================== */
+
 .right-ring img {
     width: 100%;
 }
@@ -6244,33 +6241,33 @@ p.gurantee-text {
     unset($_SESSION['cartcount']);
 
 
-    $productnames3=array('Female  Factor ');
+    $productnames3=array('Female Factor 3 Bottles ');
 $sku3=array('FEMALE-FACTOR');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
+$ProdImg3 ='https://www.liferenu.co/hosted/images/f8/e2133d664b42d087cea8151fbc0350/3-bottles-copy.png';
 
-    $productnames6=array('THYROZINE 6 Bottles');
-$sku6=array('THYROZINE');
+    $productnames6=array('Female Factor 6 Bottles');
+$sku6=array('FEMALE-FACTOR');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(117);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
+$ProdImg6 = 'https://www.liferenu.co/hosted/images/54/e82b12e3ce40c0ac9955795747df47/6-bottles-copy.png';
 
-$productnames1=array('THYROZINE 1 Bottles');
-$sku1=array('THYROZINE');
+$productnames1=array('Female Factor 1 Bottles');
+$sku1=array('FEMALE-FACTOR');
 $price1=array(49);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
+$ProdImg6 = 'https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?> 
@@ -9504,7 +9501,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
                                 </div>
                                 <div class="payments-btns">
 <!--                        <a href="#"><i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
-       <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+       <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
 
                                 </div>
                                 <div class="card-icons">
@@ -9546,7 +9543,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v1';
                                 </div>
                                 <div class="payments-btns">
 <!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
-                <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+                <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
 
                                 </div>
                                 <div class="card-icons">
