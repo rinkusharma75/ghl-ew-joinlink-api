@@ -6245,7 +6245,7 @@ p.gurantee-text {
 
 
     $productnames3=array('Female  Factor ');
-$sku3=array('female-factor');
+$sku3=array('FEMALE-FACTOR');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
