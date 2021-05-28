@@ -1,6 +1,6 @@
 <?php
 echo '<pre>' . print_r($_SESSION, TRUE) . '</pre>';
-print_r($_SESSION['Flow']);
+print_r($_SESSION['Flow'][1]);
 	
 /*Clear Cart*/
 unset($_SESSION['cart']);
