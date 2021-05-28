@@ -1,3 +1,11 @@
+<?php
+
+$ur = "https://funnels.liferenu.com";
+$flw = $_SESSION['Flow'][1];
+
+$tt = $ur.''.$flw;
+echo $tt;
+?>
 <style>
 	.latrs h1 {
     margin-bottom: 30px;
