@@ -4,7 +4,8 @@
     width: 80%;
 }
 .section1 {
-    padding-bottom: 35px;
+    padding-bottom: 40px;
+	padding-top: 40px;
 }
 
 p,
