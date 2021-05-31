@@ -6272,10 +6272,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?> 
  
-
+ <div class="section1">
     <div class="container">
         <div class="row">
-            <div class="section1">
+           
                 <div class="jenny-head">
                     <h1>It’s 5 AM And Jenny’s Alarm Is Ringing...</h1>
                 </div>
