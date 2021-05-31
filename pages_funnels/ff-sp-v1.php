@@ -15,6 +15,9 @@ color: #2f2f2f;
     font-family: 'Lato', sans-serif;
 
 }
+.jenny-head {
+    width: 100%;
+}
 
  h2,h3,h4,h5{
     font-family: 'Montserrat', sans-serif;
