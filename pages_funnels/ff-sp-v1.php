@@ -26,7 +26,7 @@ color: #2f2f2f;
     font-size: 52px;
     color: rgb(215, 18, 133);
     font-weight: 500;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     margin-bottom: 41px;
 }
 .left-ring p {
@@ -88,13 +88,13 @@ sapn.watch {
 .keto-text p {
     color: #2f2f2f;
     font-size: 32px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     font-weight: 500;
 }
 span.hilight {
     color: rgb(215, 18, 133);
     font-weight: 600;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .moody p {
     color: #2f2f2f;
@@ -104,7 +104,7 @@ span.hilight {
     color: #2f2f2f;
     line-height: 52px;
     font-size: 44px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .keto-left p {
     color: #2f2f2f;
@@ -180,7 +180,7 @@ span.hilight {
     color: #d71285;
     font-size: 52px;
     margin-bottom: 15px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .she-cries-inner p {
     color: #2f2f2f;
@@ -257,7 +257,7 @@ p.stunned {
     text-align: center;
     font-size: 44px;
     color: #2f2f2f;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .driv {
     margin-bottom: 50px;
@@ -309,7 +309,7 @@ p.stunned {
     color: #2f2f2f;
     font-size: 50px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .diets p {
     color: #2f2f2f;
@@ -353,7 +353,7 @@ p.stunned {
     text-align: center;
     font-size: 44px;
     line-height: 57px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .food-text p {
     font-size: 20px;
@@ -430,7 +430,7 @@ p.stunned {
     font-size: 38px;
     line-height: 49px;
     margin-bottom: 18px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .head-text p {
     font-size: 20px;
@@ -473,7 +473,7 @@ p.stunned {
     font-size: 62px;
     line-height: 81px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .revelst p {
     color: #2f2f2f;
@@ -534,7 +534,7 @@ p.stunned {
     line-height: 52px;
     text-align: center;
     margin-bottom: 20px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .healthy-section.clearfix {
     width: 85%;
@@ -572,7 +572,7 @@ p.stunned {
     line-height: 52px;
     text-align: center;
     margin-bottom: 20px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .however-text1 p {
     color: #2f2f2f;
@@ -622,7 +622,7 @@ p.stunned {
     font-size: 40px;
     text-align: center;
     line-height: 52px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .said-about p {
     color: #2f2f2f;
@@ -673,7 +673,7 @@ p.stunned {
     text-align: center;
     line-height: 62px;
     margin-bottom: 30px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .unresponsive p {
     color: #2f2f2f;
@@ -725,7 +725,7 @@ span.hilight1 {
     font-size: 46px;
     line-height: 60px;
     margin-bottom: 20px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .look-feel p {
     font-size: 22px;
@@ -756,7 +756,7 @@ span.hilight1 {
     line-height: 83px;
     font-weight: 700;
     margin-bottom: 0;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .unaware-too p {
     text-align: center;
@@ -823,7 +823,7 @@ p.inste {
     line-height: 68px;
     color: #000000;
     margin-bottom: 35px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .ertainly-text p {
     text-align: left;
@@ -868,7 +868,7 @@ p.inste {
     line-height: 68px;
     color: #fff;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .hormons-box p {
     font-size: 26px;
@@ -938,7 +938,7 @@ p.inste {
     font-size: 62px;
     line-height: 81px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .blast.clearfix {
     padding: 40px 34px 20px;
@@ -999,7 +999,7 @@ p.inste {
     text-align: center;
     color: #000000;
     margin-bottom: 15px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .armed-text p {
     font-size: 26px;
@@ -1053,7 +1053,7 @@ p.inste {
     font-size: 34px;
     line-height: 44px;
     color: #000;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .fatloss-text p {
     font-size: 20px;
@@ -1080,7 +1080,7 @@ p.inste {
     line-height: 57px;
     text-align: center;
     margin-bottom: 45px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .levels-rise p {
     font-size: 28px;
@@ -1104,7 +1104,7 @@ p.inste {
     font-size: 28px;
     color: #000;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .function-level p {
     font-size: 20px;
@@ -1151,7 +1151,7 @@ span.reallys {
     color: #000000;
     font-size: 44px;
     line-height: 57px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .effct-text p {
     font-size: 19px;
@@ -1210,14 +1210,14 @@ span.dirve-in {
     line-height: 57px;
     text-align: center;
     margin-bottom: 30px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .cortisal-text p {
     color: #525252;
     font-size: 36px;
     line-height: 47px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .cortisal-text1 p {
     font-size: 20px;
@@ -1292,7 +1292,7 @@ span.femaled {
     line-height: 54px;
     text-align: center;
     color: #000;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .brain-text p {
     font-size: 20px;
@@ -1310,7 +1310,7 @@ span.femaled {
     line-height: 42px;
     text-align: center;
     color: #000000;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 
 .caveman-box {
@@ -1396,7 +1396,7 @@ span.femaled {
     line-height: 47px;
     color: #fff;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .researchers-left ul li {
     font-size: 20px;
@@ -1448,7 +1448,7 @@ span.femaled {
     line-height: 57px;
     text-align: center;
     margin-bottom: 25px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .producing-text p {
     font-size: 22px;
@@ -1563,7 +1563,7 @@ span.femaled {
     line-height: 52px;
     text-align: center;
     margin-bottom: 40px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .musclemass-list ul li {
     list-style: none;
@@ -1575,7 +1575,7 @@ span.femaled {
     font-size: 32px;
     line-height: 42px;
     color: #000000;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .hormonest-left img {
     width: 100%;
@@ -1612,7 +1612,7 @@ span.femaled {
     line-height: 68px;
     text-align: center;
     margin-bottom: 50px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .left-preety {
     width: 3%;
@@ -1662,7 +1662,7 @@ span.femaled {
     text-align: center;
     color: #000000;
     margin-bottom: 45px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .database-left p {
     font-size: 22px;
@@ -1751,7 +1751,7 @@ span.femaled {
     line-height: 57px;
     color: #000000;
     margin-bottom: 20px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .specially-text p {
     font-size: 24px;
@@ -1833,7 +1833,7 @@ span.femaled {
 .canactually-text p {
     font-size: 22px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
      margin-bottom: 30px;
 }
 .canactually-text1 p {
@@ -1882,7 +1882,7 @@ span.and-today {
     font-size: 36px;
     line-height: 47px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .suffering-list ul li {
     margin-bottom: 20px;
@@ -1898,7 +1898,7 @@ span.and-today {
 .suffering-text p {
     font-size: 24px;
     line-height: 31px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     font-style: italic;
     margin-bottom: 30px;
 }
@@ -2057,7 +2057,7 @@ p.startingsy {
 .let-mee p {
     font-size: 36px;
     line-height: 47px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .but-lines.clearfix {
     border-bottom: 2px solid rgb(163, 163, 163);
@@ -2125,7 +2125,7 @@ p.startingsy {
     line-height: 47px;
     color: #000000;
     background-color: rgb(255, 248, 34);
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .sunflower .col-sm-7 {
     padding-left: 0;
@@ -2335,14 +2335,14 @@ span.imd {
     font-size: 50px;
     line-height: 65px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     text-decoration: underline;
 }
 .tribulus-head1 p {
     font-size: 44px;
     line-height: 57px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     color: #ffff;
 }
 .tribulus-head1 {
@@ -2440,7 +2440,7 @@ p.new-lis {
     color: #d71285;
     font-size: 46px;
     font-weight: 700;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 
 .nutrient-line {
@@ -2477,7 +2477,7 @@ p.new-lis {
 ================================================== */
 .flavanol-head p {
     font-size: 44px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 
 
@@ -2531,7 +2531,7 @@ p.new-lis {
     font-size: 42px;
     line-height: 55px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     color: #000000;
 }
 .tribulusdd-section .tribulus-left {
@@ -2558,7 +2558,7 @@ p.new-lis {
     font-size: 50px;
     line-height: 65px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .longifolia-section {
     margin-top: 60px;
@@ -2569,13 +2569,13 @@ p.new-lis {
 }
 .regimen-head p {
     font-size: 38px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 
 span.hilight-lines {
     color: rgb(215, 18, 133);
     font-weight: 600;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 
 .regimen-section1 p {
@@ -2651,7 +2651,7 @@ b.itlic-two {
 .minimizes-headings p {
     font-size: 28px;
     line-height: 39px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     margin-bottom: 40px;
 }
 
@@ -2659,7 +2659,7 @@ b.itlic-two {
     font-size: 44px;
     line-height: 62px;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     margin-bottom: 40px;
 }
 
@@ -2708,7 +2708,7 @@ b.itlic-two {
 .nutrients-head p {
     font-size: 50px;
     line-height: 70px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 
 .nutrients-text p {
@@ -2913,14 +2913,14 @@ b.itlic-two {
 span.hilightf {
     color: rgb(215, 18, 133);
     font-weight: 600;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     text-decoration: underline;
 }
 
 .females-lower p {
     font-size: 26px;
     line-height: 36px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     text-align: center;
 }
 
@@ -3146,7 +3146,7 @@ span.hilightf {
     font-size: 50px;
     text-align: center;
     line-height: 65px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     margin-bottom: 0;
     margin-top: 0px;
 }
@@ -3155,7 +3155,7 @@ span.hilightf {
     font-size: 40px;
     text-align: center;
     line-height: 52px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .mentioned-box.clearfix {
     width: 90%;
@@ -3177,7 +3177,7 @@ span.hilightf {
 .nowlisten-top p {
     font-size: 62px;
     line-height: 81px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     margin-bottom: 0;
 }
 
@@ -3190,7 +3190,7 @@ span.hilightf {
 .nowlisten-small p {
     font-size: 44px;
     line-height: 57px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     margin-bottom: 30px;
 }
 
@@ -3242,7 +3242,7 @@ span.hilightf {
 .getworse-top p {
     font-size: 52px;
     line-height: 68px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 
 .getworse-line {
@@ -3280,7 +3280,7 @@ span.hilightf {
 .rapidly-head p {
     font-size: 34px;
     line-height: 44px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     margin-bottom: 15px;
 }
 
@@ -3306,7 +3306,7 @@ span.hilightf {
 .factoronly-head p {
     font-size: 52px;
     line-height: 68px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     text-align: center;
     margin-bottom: 20px;
 }
@@ -3374,7 +3374,7 @@ span.hilightf {
     text-align: center;
     font-size: 50px;
     line-height: 65px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 
 .allwalks-text p {
@@ -3414,7 +3414,7 @@ span.hilightf {
 .butbefore-head p {
     font-size: 50px;
     line-height: 65px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     text-align: center;
     margin-bottom: 30px;
 }
@@ -3521,7 +3521,7 @@ span.trust-me {
 .runout-head p {
     font-size: 52px;
     line-height: 68px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 
 .runout-small p {
@@ -3847,7 +3847,7 @@ span.unlibl {
     text-align: center;
     font-size: 47px;
     line-height: 62px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
 }
 .nicediscount-text p {
     font-size: 22px;
@@ -4035,7 +4035,7 @@ span.monys {
 .frustrating-read p {
     font-size: 34px;
     line-height: 52px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     margin-bottom: 0;
 }
 
@@ -4127,7 +4127,7 @@ span.monys {
 .rightnow-txt p {
     font-size: 35px;
     line-height: 49px;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     text-align: center;
 }
 
@@ -4220,7 +4220,7 @@ span.monys {
     font-weight: 700;
     color: #fff;
     text-align: center;
-    font-family: 'Roboto Slab', serif;
+    font-family:  'Montserrat', sans-serif;;
     width: 100%;
 }
 .payments-day {
