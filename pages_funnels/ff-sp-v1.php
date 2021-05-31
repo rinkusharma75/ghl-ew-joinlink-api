@@ -24,6 +24,19 @@ color: #2f2f2f;
 	font-weight: 800 !important;
      color: #2f2f2f;
 }
+.need-help {
+    text-align: right;
+}
+need-help h3 {
+    font-weight: 800;
+    font-style: italic;
+    margin: 0;
+}
+.need-help h3 {
+    font-weight: 800;
+    font-style: italic;
+    margin: 0;
+}
 .jenny-head h1 {
     text-align: center;
     font-size: 52px;
@@ -6284,7 +6297,23 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?> 
- 
+<header>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <div class="logo">
+                        <img src="/images/logo.png">
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="need-help">
+                        <h3><span><i class="fa fa-question-circle" aria-hidden="true"></i></span> Need Any Help?</h3>
+                        <p>help@liferenu.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
  <div class="section1">
     <div class="container">
         <div class="row">
