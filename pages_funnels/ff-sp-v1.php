@@ -16,6 +16,46 @@ color: #2f2f2f;
     font-family: 'Lato', sans-serif;
 
 }
+footer {
+    margin-top: 0px;
+    border: none;
+}
+footer {
+    background-color: #292929;
+    padding: 35px 18px 30px;
+}
+.footer-logo {
+    width: 100%;
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+}
+.copyright {
+    width: 100%;
+}
+.copyright {
+    font-size: 92%;
+}
+.terms-list {
+    width: 100%;
+}
+.terms-list {
+    text-align: center;
+}
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: #ffff;
+}
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
 .jenny-head {
     width: 100%;
 }
@@ -9607,6 +9647,24 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
         </div>
 
     </div>
+	<footer>
+        <div class="container">
+            <div class="row">
+                <div class="footer-logo">
+                    <img src="/images/footerlogo.png">
+                </div>
+                <div class="copyright">
+                    <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
+                </div>
+                <div class="terms-list">
+                    <ul>
+<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+                            <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>
