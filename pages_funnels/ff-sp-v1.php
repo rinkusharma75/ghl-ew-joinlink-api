@@ -1,14 +1,24 @@
  <style type="text/css">
 
 .right-ring img {
-    width: 100%;
+    width: 80%;
 }
-p{
+.section1 {
+    padding-bottom: 35px;
+}
+
+p,
+a,
+b,
+li {
 color: #2f2f2f;
-    font-family: 'PT Sans', sans-serif;
+    font-family: 'Lato', sans-serif;
+
 }
+
  h2,h3,h4,h5{
-     font-family: 'Roboto Slab', serif;
+    font-family: 'Montserrat', sans-serif;
+	font-weight: 800 !important;
      color: #2f2f2f;
 }
 .jenny-head h1 {
@@ -7643,8 +7653,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
             <div class="container">
                 <div class="row">
                     <div class="cortisol-lower clearfix">
-                        <div class="col-sm-5"></div>
-                        <div class="col-sm-7">
+                        <div class="col-sm-6"></div>
+                        <div class="col-sm-6">
                             <div class="cortisol-lowers">
                                 <div class="cortisol1-lowers">
                                     <h2>Sarah…</h2>
