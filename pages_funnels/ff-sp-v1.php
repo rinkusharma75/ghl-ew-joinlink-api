@@ -27,6 +27,10 @@ color: #2f2f2f;
 .need-help {
     text-align: right;
 }
+header {
+    background-color: #eeeeee;
+    padding: 20px 0px 20px;
+}
 need-help h3 {
     font-weight: 800;
     font-style: italic;
