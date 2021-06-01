@@ -4380,12 +4380,12 @@ p.line-btm {
     margin-top: 55px;
 }
 
-
+.mobilpymnyt{display:none;}
 
 
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
-    
+ .desktoppymnyt{display:none;}  
  .jenny-head h1 {
     font-size: 30px;
     margin-bottom: 10px;
