@@ -113,14 +113,14 @@ header {
  /* ==================================================
   Hero Styling
 ================================================== */       
- .hero {
-    position: relative;
-    background-image: url(image/section4bg.png);
-    background-size: cover;
-    padding: 50px 0 90px;
-    color: #fff;
-    width: 100%;
-    background-repeat: no-repeat;
+.hero {
+position: relative;
+background-image: url(image/section4bg.png);
+background-size: cover;
+padding: 50px 0 20px;
+color: #fff;
+width: 100%;
+background-repeat: no-repeat;
 }
 .tyzone-texti p {
     font-size: 16px;
