@@ -9914,7 +9914,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
   
    <div class="col-sm-5">
   <div class="firstimg">
- <img src="https://www.liferenu.co/hosted/images/8d/2c8a31c5f04084945c9501adb99b81/25454.jpg" class="img-responsive">
+ <img src="/images/women-ffv3.jpg" class="img-responsive">
   </div>
   </div>
   
@@ -9936,7 +9936,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
   
        <div class="col-sm-5">
   <div class="secimg">
- <img src="https://www.liferenu.co/hosted/images/02/e09c56c3894fca91fb0396cf359e8f/45887.jpg" class="img-responsive">
+ <img src="/images/metabolism-ffv3.jpg" class="img-responsive">
   </div>
   </div>
   
