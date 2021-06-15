@@ -10815,14 +10815,14 @@ Cortisol does have some positive benefits.</p>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/b7/be63e1bf0a439d9d51ad7e6edec95b/blood.png" class="img-responsive">
+	<img src="/images/sugar-ffv3.png" class="img-responsive">
 	<p>Increases your blood sugar when you need it</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/b7/137c30d08b4721ac5c08c24ada7743/sleep.png" class="img-responsive">
+	<img src="/images/sleep-ffv3.png" class="img-responsive">
 	<p>Controls your sleep/wake cycle</p>
 	</div>
      </div>
@@ -10889,7 +10889,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   
     <div class="col-sm-6">
     <div class="nin3">
-	<img src="https://www.liferenu.co/hosted/images/cb/e7cb16d4034b46baefb3c2295f5f15/design444.jpg" class="img-responsive">
+	<img src="/images/design-ffv3.jpg" class="img-responsive">
    </div>
   </div>
   
@@ -10914,7 +10914,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   <div class="nin5">
   <div class="col-sm-4">
   <div class="nin6">
-   <img src="https://www.liferenu.co/hosted/images/f5/9c203f6405458b9e6ee514dd5e7b11/8445.png" class="img-responsive">
+   <img src="/images/building-ffv3.png" class="img-responsive">
   </div>
 	 </div>
   
@@ -10950,7 +10950,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   
   <div class="col-sm-4">
   <div class="nin10">
-	 <img src="https://www.liferenu.co/hosted/images/bd/e82a9fe6fa4b4b8cc9a5cf35357f40/dsf44.jpg" class="img-responsive"> 
+	 <img src="/images/stress-ffv3.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -10990,7 +10990,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   <div class="twe8">
       <div class="col-sm-6">
   <div class="twe10">
-	 <img src="https://www.liferenu.co/hosted/images/10/3138b0ea754e2e9f78ee8d215351ed/high_stress.png" class="img-responsive"> 
+	 <img src="/images/high-ffv3.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11061,7 +11061,7 @@ More Being Added <span>Every Day</span></h2>
 	 </div>
 	  <div class="col-sm-5">
   <div class="twe10">
-	 <img src="https://www.liferenu.co/hosted/images/b8/092af41f2240a48507465428cb3673/6800.png" class="img-responsive"> 
+	 <img src="/images/trigger-ffv3.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11106,7 +11106,7 @@ More Being Added <span>Every Day</span></h2>
     
 	  <div class="col-sm-5">
   <div class="img23">
-	 <img src="https://www.liferenu.co/hosted/images/b6/33eb18ea7f4e96abdf76f1df1e6548/4545.png" class="img-responsive"> 
+	 <img src="/images/muscle-ffv3.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11290,7 +11290,7 @@ That's a great question…
 	 </div>
 	  <div class="col-sm-6">
   <div class="tp4">
-	 <img src="https://www.liferenu.co/hosted/images/e7/5d58a68e5d4a7092a3344f64cf623b/6800555.png" class="img-responsive"> 
+	 <img src="/images/root-ffv3.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11315,7 +11315,7 @@ That's a great question…
     
 	  <div class="col-sm-5">
   <div class="tp8">
-	 <img src="https://www.liferenu.co/hosted/images/88/c41758365141c7b2c0dc1c16d960fe/5184.jpg" class="img-responsive"> 
+	 <img src="/images/me-ffv3.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11388,7 +11388,7 @@ When that happens...</p>
 	 </div>
 	  <div class="col-sm-6">
   <div class="tm4">
-	 <img src="https://www.liferenu.co/hosted/images/3b/20b0f8e4f5456cb4bf569b5ba9d904/oil.jpg" class="img-responsive"> 
+	 <img src="/images/oil-ffv3.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11413,7 +11413,7 @@ When that happens...</p>
     
 	  <div class="col-sm-5">
   <div class="tm4">
-	 <img src="https://www.liferenu.co/hosted/images/3c/c7578129294dcf807de9c86b500dea/584.jpg" class="img-responsive"> 
+	 <img src="/images/yogurt-ffv3.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
