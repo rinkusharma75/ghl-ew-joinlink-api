@@ -13015,7 +13015,7 @@ From Women Who Feel Powerless…</span> </h1>
 	  
 	  <div class="col-sm-4">
 	  <div class="nxa3">
-	 <img src="https://www.liferenu.co/hosted/images/e0/ae9886437b4fb0969cf0c9148e0de9/64785.png" class="img-responsive">
+	 <img src="/images/gmail-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -13033,7 +13033,7 @@ From Women Who Feel Powerless…</span> </h1>
 	  
              <div class="col-sm-4">
 	  <div class="nbw3">
-	 <img src="https://www.liferenu.co/hosted/images/e0/850a92c3514605a549011b83d2c2d2/4747.jpg" class="img-responsive">
+	 <img src="/images/corstol-ffv3.jpg" class="img-responsive">
 	  </div>
 	  </div>
 
@@ -13070,7 +13070,7 @@ Then just sit back and relax as the unique formula we’ve created goes to work 
 	 <div class="col-sm-12">
        	  <div class="col-sm-5">
 	  <div class="twet81">
-     <img src="https://www.liferenu.co/hosted/images/a7/c206727ebf46d499679c67c6f24935/Single-Bottle-4nd-variationn.png" class="img-responsive">
+     <img src="/images/Single-ffv3.png" class="img-responsive">
 	 	</div>
 
 	 </div> 
@@ -13142,7 +13142,7 @@ It’s time to make a decision.</br></p>
                 </div>
                 <div class="col-sm-4">
                     <div class="right-ring">
-                        <img src="https://www.liferenu.co/hosted/images/7c/71b608457949c596e028d57c319135/Screenshot-8-.jpg">
+                        <img src="/images/lunches-ffv3.jpg">
                     </div>
                 </div>
             </div>
@@ -16571,5 +16571,4 @@ It’s time to make a decision.</br></p>
         </div>
     </footer>
 </body>
-
 </html>
