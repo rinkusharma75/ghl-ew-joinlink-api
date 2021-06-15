@@ -135,7 +135,7 @@ sapn.watch {
 .hero {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/fc/213365c4a949ea81bae57a9c00315e/484.png);
+  background-image: url(/images/zeroback-ffvt3.png);
   background-size: cover;
   padding: 50px 0  0;
   width: 100%;
