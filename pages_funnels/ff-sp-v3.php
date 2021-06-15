@@ -7176,7 +7176,7 @@ background: #d71285;
 
 
 .section16 {
-    background: url(https://www.liferenu.co/hosted/images/e8/433e8a40594c0cbe7ec6ce82a3b30a/55484.png);
+    background: url(/images/white-ffv3.png);
     padding: 35px 0 35px 0;
 }
 .sixt h1 {
