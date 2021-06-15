@@ -773,7 +773,7 @@ p.stunned {
 .hero6 {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/f7/f2d8286809406b9b97dd6e3c0911f2/bg-images-for-sss.jpg);
+  background-image: url(/images/bg-images-ffv3.jpg);
   background-size: cover;
   width: 100%;
 }
@@ -958,7 +958,7 @@ p.inste {
 .hero7 {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/82/ee19da77734ed99507a186f41dd1bd/289.png);
+  background-image: url(/images/fawcett-ffv3.png);
   background-size: cover;
   width: 100%;
 }
@@ -10255,7 +10255,7 @@ Your Energy Up…</h2>
    </div>
    <div class="col-sm-4">
    <div class="siz4">
-     <img src="https://www.liferenu.co/hosted/images/f3/0cb65ee68b4745a30acac76f5d406b/dht_structure.png" class="img-responsive">
+     <img src="/images/structure-ffv3.png" class="img-responsive">
   </div>
    </div>
      </div>
@@ -10403,7 +10403,7 @@ the hidden reason why you can’t lose weight.</h5>
   
    <div class="col-sm-5">
   <div class="elv4">
-  <img src="https://www.liferenu.co/hosted/images/4a/3e2fe3a2574629b6a0a42685ff9619/58.png" class="img-responsive">
+  <img src="/images/foood-ffv3.png" class="img-responsive">
    </div>
     </div>
   
@@ -10527,7 +10527,7 @@ about this powerful message.
   <div class="row">
   <div class="col-sm-5">
   <div class="forty1">
-  <img src="https://www.liferenu.co/hosted/images/a4/aa4ebafdd04a7ebcf2d76737ef9d5d/3695.png">
+  <img src="/images/doctor-ffv3.png">
   </div>
    </div>
   
@@ -10580,7 +10580,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
 	<div class="col-sm-4">
   <div class="forty4">
   
-  <img src="https://www.liferenu.co/hosted/images/09/74e7e9b9ce49f7ae48b433defaaaa9/44.jpg" class="Img-responsive">
+  <img src="/images/fat-ffv3.jpg" class="Img-responsive">
    </div>
        </div>
 	 <div class="col-sm-8">
@@ -10606,7 +10606,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
    </div>  
    <div class="col-sm-4">
     <div class="forty4">
-  <img src="https://www.liferenu.co/hosted/images/5a/680bb2faa14290a3317ad080ddbcce/4544.png" class="Img-responsive">
+  <img src="/images/strength-ffv3.png" class="Img-responsive">
   
        </div>  
 	   </div>
@@ -10618,7 +10618,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
    <div class="forty10">
 	<div class="col-sm-4">
   <div class="forty4">
-   <img src="https://www.liferenu.co/hosted/images/b0/98a2410daf4d599bbbd90935cade82/514.png" class="Img-responsive">
+   <img src="/images/enjoy-ffv3.png" class="Img-responsive">
        </div>
 	   </div>
 	 <div class="col-sm-8">
@@ -10648,7 +10648,7 @@ You’ll Enjoy More Energy And Healthy Sex Drive
    </div>  
 	<div class="col-sm-4">
   <div class="forty4">
-   <img src="https://www.liferenu.co/hosted/images/46/bff067343449628694f72517b6ac0c/4747.jpg" class="Img-responsive">
+   <img src="/images/cravings-ffv3 .jpg" class="Img-responsive">
   
        </div>
 	
@@ -10674,7 +10674,7 @@ You’ll Enjoy More Energy And Healthy Sex Drive
 	 </div>
 	 <div class="col-sm-4">
 	 <div class="fift">
-	 <img src="https://www.liferenu.co/hosted/images/36/d47a39b9d74a7d88d921a29f82934f/shadow-efeect.png" class="img-responsive">
+	 <img src="/images/shadow-ffv3.png" class="img-responsive">
 	  </div>
 	 </div>
 	 
@@ -10736,7 +10736,7 @@ your metabolism simply can’t function properly.</p>
 	
 	<div class="col-sm-5">
   <div class="sixt1">
-    <img src="https://www.liferenu.co/hosted/images/5e/898592625c4028a28b0240a7b0414e/yyyyy.png" class="img-responsive">
+    <img src="/images/body-ffv3.png" class="img-responsive">
   </div>
     </div>
 	
@@ -10753,7 +10753,7 @@ your metabolism simply can’t function properly.</p>
   <div class="seve">
     <h1>However, A <span>Blood Test Only</span> Provides A
 Snapshot Of  <span>Your Cortisol Levels</span> </h1>
-	<img src="https://www.liferenu.co/hosted/images/36/a231b71de84ab59e72aba6989f723d/Cortisol-Testing-Test-Cortisol-Levels-Blood-Urine-Saliva.jpg" class="img-responsive">
+	<img src="/images/blood-test-ffv3.jpg" class="img-responsive">
     <h2>The Fact Is, <strong>Cortisol Levels</strong> Fluctuate Dramatically Throughout The Day</h2>
 	
 	<p>So depending on the kind of day you’re having and when you have your blood drawn. It could be
@@ -10788,21 +10788,21 @@ Cortisol does have some positive benefits.</p>
 	 
 	<div class="col-sm-4">
 	<div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/9b/1a9817092446d8be62f10cc4e5386c/fat.png" class="img-responsive">
+	<img src="/images/proteins-ffv3.png" class="img-responsive">
 	<p>Cortisol manages how your body uses carbohydrates, fats, and proteins</p>
 	</div>
 	</div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/8a/a8f724af76423f82352542374cac54/in.png" class="img-responsive">
+	<img src="/images/down-ffv3.png" class="img-responsive">
 	<p>It keeps inflammation down</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/42/8a9374ffc3425b91253363560dda39/speed.png" class="img-responsive">
+	<img src="/images/blood-ffv3.png" class="img-responsive">
 	<p>Regulates your blood pressure</p>
 	</div>
      </div>
