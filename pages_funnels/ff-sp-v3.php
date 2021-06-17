@@ -13187,7 +13187,7 @@ It’s time to make a decision.</br></p>
                         </div>
                         <div class="col-sm-4">
                             <div class="keto-img">
-                                <img src="https://www.liferenu.co/hosted/images/ff/cf6d4f98414586aa7d17d1c72d841c/Screenshot-12-.jpg">
+                                <img src="/images/pound-ffv3.jpg">
                             </div>
                         </div>
                     </div>
@@ -13205,7 +13205,7 @@ It’s time to make a decision.</br></p>
                 <div class="cries-section">
                     <div class="col-sm-5">
                         <div class="she-cries">
-                            <img src="https://www.liferenu.co/hosted/images/b3/a84c1d996d43778429ac077ec5d0c8/Screenshot-20-.jpg">
+                            <img src="/images/laptopgirl-ffv3-.jpg">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -13249,7 +13249,7 @@ It’s time to make a decision.</br></p>
 
                     <div class="col-sm-5">
                         <div class="sara-img">
-                            <img src="https://www.liferenu.co/hosted/images/8d/2c8a31c5f04084945c9501adb99b81/25454.jpg">
+                            <img src="/images/women-ffv3.jpg">
                         </div>
                     </div>
                 </div>
@@ -13268,7 +13268,7 @@ It’s time to make a decision.</br></p>
                     <div class="movtion-section clearfix">
                         <div class="col-sm-6">
                             <div class="motivar">
-                                <img src="https://www.liferenu.co/hosted/images/a5/33699bf07a48d7947c66fb1fa9486f/dddf.png">
+                                <img src="/images/formula-ffv3.png">
                             </div>
                         </div>
                         <div class="col-sm-6">
@@ -13334,7 +13334,7 @@ It’s time to make a decision.</br></p>
                 <div class="food-section clearfix">
                     <div class="col-sm-5">
                         <div class="food-img1">
-                            <img src="https://www.liferenu.co/hosted/images/a0/eee7e426f24cce9510268e04e70657/592.png">
+                            <img src="/images/capgirl-ffv3.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -13372,7 +13372,7 @@ It’s time to make a decision.</br></p>
                     </div>
                     <div class="col-sm-5">
                         <div class="food-img">
-                            <img src="https://www.liferenu.co/hosted/images/b9/96919fc38645f1a7be6e704d961a31/Screenshot-26-.jpg">
+                            <img src="/images/men-ffv3.jpg">
                         </div>
                     </div>
                 </div>
@@ -13455,7 +13455,7 @@ It’s time to make a decision.</br></p>
                             <div class="col-sm-4">
                                 <div class="healthy-inner">
                                     <div class="chrg-img">
-                                        <img src="https://www.liferenu.co/hosted/images/de/8840c6c8be4b48916d52c09c2d068e/Energe.png">
+                                        <img src="/images/Energe-ffv3.png">
                                     </div>
                                     <div class="keep-text">
                                         <p>But healthy testosterone levels keep your energy up…</p>
@@ -13466,7 +13466,7 @@ It’s time to make a decision.</br></p>
                             <div class="col-sm-4">
                                 <div class="healthy-inner">
                                     <div class="chrg-img">
-                                        <img src="https://www.liferenu.co/hosted/images/13/165462976b45f5b1bc0ce5e543681b/bone.png">
+                                        <img src="/images/bone-ffv3.png">
                                     </div>
                                     <div class="keep-text">
                                         <p>Strengthens your bones…</p>
@@ -13477,7 +13477,7 @@ It’s time to make a decision.</br></p>
                             <div class="col-sm-4">
                                 <div class="healthy-inner">
                                     <div class="chrg-img">
-                                        <img src="https://www.liferenu.co/hosted/images/58/46a1247a9d438fabc878d4e5a0834e/brain.png">
+                                        <img src="/images/brain-ffv3.png">
                                     </div>
                                     <div class="keep-text">
                                         <p>And it even boosts your mood…</p>
@@ -13515,7 +13515,7 @@ It’s time to make a decision.</br></p>
                         </div>
                         <div class="col-sm-5">
                             <div class="suffer-img">
-                                <img src="https://www.liferenu.co/hosted/images/81/ffb7823bc54180a04a8b78093ef23f/2563.jpg">
+                                <img src="/images/htgril-ffv3.jpg">
                             </div>
                         </div>
                     </div>
