@@ -1477,7 +1477,7 @@ span.femaled {
     width: 50px;
     height: 50px;
     position: absolute;
-    background-image: url('https://www.liferenu.co/hosted/images/70/1e0216d5a140b99ee86740850f4f0e/arrow-white.png');
+    background-image: url('/images/arrow-white-ffv3.png');
     background-size: cover;
     background-position: center;
     left: -12px;
@@ -1613,7 +1613,7 @@ span.femaled {
 .hero8 {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/93/125fd9693940eb8d14f775d9c1896d/55484.png);
+  background-image: url(/images/rose-ffv3.png);
   background-size: cover;
   width: 100%;
     padding-top: 50px;
@@ -1792,7 +1792,7 @@ span.femaled {
 .hero9 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/54/468a0f2e73492ebbb12b8f983f5f12/shape3.png);
+    background-image: url(/images/shape3-ffv3.png);
     width: 100%;
     background-repeat: no-repeat;
     padding-top: 100px;
@@ -1831,7 +1831,7 @@ span.femaled {
 .hero10 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/36/cf4cf00871454fa08adab045572f52/548.png);
+    background-image: url(/images/veg-ffv3.png);
     width: 100%;
     background-repeat: no-repeat;
 }
@@ -1926,7 +1926,7 @@ span.and-today {
 .hero11 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/e1/05bc752d4d4414a88880819b0d61a0/question-mark-1872665_1920.jpg);
+    background-image: url(/images/question-mark-ffv3.jpg);
     width: 100%;
     background-repeat: no-repeat;
     background-attachment: fixed !important;
@@ -1997,7 +1997,7 @@ span.hilight11 {
 .hero12 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/5e/97c0cf065d4171bdb6d468e316680c/69895.jpg);
+    background-image: url(/images/whiteback-ffv3.jpg);
     width: 100%;
     background-repeat: no-repeat;
 }
@@ -2139,7 +2139,7 @@ p.startingsy {
 .hero13 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/e5/f9053d252547dcb0a7514066124881/9595.png);
+    background-image: url(/images/redcarpt-ffv3.jpg);
     width: 100%;
     background-repeat: no-repeat;
     padding-top: 70px;
