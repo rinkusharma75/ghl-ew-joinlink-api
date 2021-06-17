@@ -3539,7 +3539,7 @@ span.hilightf {
 .hero26 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/d7/22d07b46b0422fb93225aa06e44b77/887.png);
+    background-image: url(/images/bimage-ffv3.png);
     width: 100%;
     padding-top: 35px;
     padding-bottom: 15px;
@@ -3984,7 +3984,7 @@ span.monys {
 .hero27 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/fc/213365c4a949ea81bae57a9c00315e/484.png);
+    background-image: url(/images/capture-ffv3.png);
     width: 100%;
     padding-top: 35px;
     padding-bottom: 60px;
@@ -8861,7 +8861,7 @@ background: #d71285;
 
 
 .section49 {
-    background: url(https://www.liferenu.co/hosted/images/c2/c88e4b723a4ef0a814435a2cb16300/3w4ew.png);
+    background: url(/images/sadow-ffv3.png);
     padding: 25px 0 25px 0;
 }
 .kt22 {
@@ -9227,7 +9227,7 @@ hr.dashed {
     padding-bottom: 20px;
     background-color: rgb(255, 255, 255);
     outline: none;
-    background: url(https://www.liferenu.co/hosted/images/26/153e7b69e747e9b7cae00042f4d457/2366.png);
+    background: url(/images/sad-ffv3.png);
 }
 .t31 h1 {
     text-align: center;
@@ -9308,7 +9308,7 @@ hr.dashed {
 
 
 .section58 {
-    background: url(https://www.liferenu.co/hosted/images/d7/22d07b46b0422fb93225aa06e44b77/887.png);
+    background: url(/images/flow-ffv3.png);
 }
 
 
@@ -9695,7 +9695,7 @@ hr.dashed {
 
 
 .section67 {
-    background: url(https://www.liferenu.co/hosted/images/fc/213365c4a949ea81bae57a9c00315e/484.png);
+    background: url(/images/wheate-ffv3.png);
     padding: 0 0 35px 0;
 }
 
@@ -9870,7 +9870,7 @@ $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://www.liferenu.co/hosted/images/f8/e2133d664b42d087cea8151fbc0350/3-bottles-copy.png';
+$ProdImg3 ='/images/3-bottlecopy-ffv3.png';
 
     $productnames6=array('Female Factor 6 Bottles');
 $sku6=array('FEMALE-FACTOR');
@@ -9879,7 +9879,7 @@ $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(117);
-$ProdImg6 = 'https://www.liferenu.co/hosted/images/54/e82b12e3ce40c0ac9955795747df47/6-bottles-copy.png';
+$ProdImg6 = '/images/6-bottles-ffv3.png';
 
 $productnames1=array('Female Factor 1 Bottles');
 $sku1=array('FEMALE-FACTOR');
@@ -9888,7 +9888,7 @@ $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png';
+$ProdImg6 = '/images/saveimg-ffv3.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
