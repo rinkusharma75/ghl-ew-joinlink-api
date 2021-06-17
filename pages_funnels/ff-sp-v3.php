@@ -13657,7 +13657,7 @@ It’s time to make a decision.</br></p>
                     <div class="certainly-section clearfix">
                         <div class="col-sm-5">
                             <div class="ertainly-img">
-                                <img src="https://www.liferenu.co/hosted/images/4a/3e2fe3a2574629b6a0a42685ff9619/58.png">
+                                <img src="/images/hormones-ffv3.png">
                             </div>
                         </div>
 
