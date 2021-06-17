@@ -15311,7 +15311,7 @@ It’s time to make a decision.</br></p>
                         </div>
                         <div class="col-sm-6">
                             <div class="females-right">
-                                <img src="https://www.liferenu.co/hosted/images/e3/f3d0ccf59d4f95955ab743c3ad6596/66262.png">
+                                <img src="/images/ffactor-ffv3.png">
                             </div>
                         </div>
                     </div>
@@ -15343,7 +15343,7 @@ It’s time to make a decision.</br></p>
 
                     <div class="women-try-section clearfix">
                         <div class="col-sm-4">
-                            <img src="https://www.liferenu.co/hosted/images/52/686e3da2b2400481e49d64a7909f0c/595.png">
+                            <img src="/images/try-ffv3.png">
                         </div>
                         <div class="col-sm-8">
                             <div class="women-try-right">
@@ -15414,7 +15414,7 @@ It’s time to make a decision.</br></p>
                         </div>
                         <div class="col-sm-4">
                             <div class="toneup-left">
-                                <img src="https://www.liferenu.co/hosted/images/bb/96a680105e49a2890c9e128317364a/562.png">
+                                <img src="/images/good-ffv3.png">
                             </div>
                         </div>
                         <div class="col-sm-8">
@@ -15460,9 +15460,9 @@ It’s time to make a decision.</br></p>
                             <div class="col-sm-6">
                                 <div class="mentioned-left">
                                     <ul>
-                                        <li><span class="work-list"><img src="https://www.liferenu.co/hosted/images/ea/a9a47039ed414b881f9a541d5adf19/ONE.png"></span> First… Eliminating excess cortisol and putting a stop to Female Testosterone Suppression,</li>
+                                        <li><span class="work-list"><img src="/images/first-ffv3.png"></span> First… Eliminating excess cortisol and putting a stop to Female Testosterone Suppression,</li>
 
-                                        <li><span class="work-list"><img src="https://www.liferenu.co/hosted/images/f0/d311eb2ff541b5972b4074425717fa/2.png"></span> Second, it gently stimulates your body’s own natural testosterone production, boosting it to healthy natural levels...</li>
+                                        <li><span class="work-list"><img src="/images/sec-ffv3.png"></span> Second, it gently stimulates your body’s own natural testosterone production, boosting it to healthy natural levels...</li>
                                     </ul>
                                 </div>
                             </div>
