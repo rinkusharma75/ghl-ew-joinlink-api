@@ -7526,7 +7526,7 @@ background: #d71285;
 
 
 .section20 {
-    background: url(https://www.liferenu.co/hosted/images/93/125fd9693940eb8d14f775d9c1896d/55484.png);
+    background: url(/images/back-ffv3.png);
     padding: 50px 0 30px 0;
 }
 
@@ -7674,7 +7674,7 @@ background: #d71285;
 
 
 .section23 {
-    background: url(https://www.liferenu.co/hosted/images/54/468a0f2e73492ebbb12b8f983f5f12/shape3.png);
+    background: url(/images/shape3-ffv3.png);
     background-repeat: no-repeat;
     margin: 0px 0 0 0;
 }
@@ -7712,7 +7712,7 @@ background: #d71285;
 
 
 .section24 {
-    background: url(https://www.liferenu.co/hosted/images/36/cf4cf00871454fa08adab045572f52/548.png);
+    background: url(/images/carry-ffv3.png);
 	padding: 0px 0 80px 0;
 }
 .text21 h2 {
@@ -7813,7 +7813,7 @@ background: #d71285;
 
 
 .section26 {
-    background: url(https://www.liferenu.co/hosted/images/e1/05bc752d4d4414a88880819b0d61a0/question-mark-1872665_1920.jpg);
+    background: url(/images/due-ffv3.jpg);
 	background-attachment: fixed;
 	
 }
@@ -7886,7 +7886,7 @@ background: #d71285;
 
 
 .section28 {
-    background: url(https://www.liferenu.co/hosted/images/5e/97c0cf065d4171bdb6d468e316680c/69895.jpg);
+    background: url(/images/girlbg-ffv3.jpg);
 }
 
 .text43 {
@@ -7997,7 +7997,7 @@ background: #d71285;
 
 .section30 {
     /* border: azure; */
-    background: url(https://www.liferenu.co/hosted/images/6b/45ba5f1ab54b2c9df1d194ef2b1162/5655.jpg);
+    background: url(/images/redcarpt-ffv3.jpg);
     background-repeat: no-repeat;
     padding-top: 70px;
     padding-bottom: 70px;
@@ -8222,7 +8222,7 @@ background: #d71285;
 
 
 .section34 {
-    background: url(https://www.liferenu.co/hosted/images/53/ac0f6e2a1d4f01a31e2fb498fdfb9f/45.png);
+    background: url(/images/color-ffv3.png);
     padding: 0 0 30px 0;
 	background-attachment: fixed;
 }
@@ -8276,7 +8276,7 @@ background: #d71285;
 
 
 .section36 {
-    background: url(https://www.liferenu.co/hosted/images/c2/c88e4b723a4ef0a814435a2cb16300/3w4ew.png);
+    background: url(/images/bcnew-ffv3.png);
     padding: 25px 0 25px 0;
 }
 
@@ -8362,7 +8362,7 @@ background: #d71285;
 
 
 .section37 {
-    background: url(https://www.liferenu.co/hosted/images/20/ace054211644519ac48815735998f8/11215.png);
+    background: url(/images/white-bac-ffv3.png);
 }
 
 
@@ -8532,7 +8532,7 @@ background: #d71285;
 
 
 .section43 {
-    background: url(https://www.liferenu.co/hosted/images/27/25aa28ed894ff59365fccff8254ff9/56565.png);
+    background: url(/images/bar-ffv3.png);
 }
 .text143 h1 {
     padding: 30px 0 0px 25px;
@@ -8905,7 +8905,7 @@ background: #d71285;
 
 
 .section50 {
-    background: url(https://www.liferenu.co/hosted/images/6c/f55f4bf8fe49faac3dd5ce87d72a36/645585.png);
+    background: url(/images/girlbac-ffv3.png);
     background-repeat: no-repeat;
     width: 100%;
     background-size: cover;
@@ -14687,7 +14687,7 @@ It’s time to make a decision.</br></p>
 
                     <div class="col-sm-5">
                         <div class="sunflowering">
-                            <img src="https://www.liferenu.co/hosted/images/90/cb96f9155e41f1be4c2c8633380b82/food.png">
+                            <img src="/image/vegfood-ffv3.png">
                         </div>
                     </div>
 
@@ -14745,7 +14745,7 @@ It’s time to make a decision.</br></p>
                     <div class="unleashing-inner clearfix">
                         <div class="col-sm-5">
                             <div class="unleashing-img">
-                                <img src="https://www.liferenu.co/hosted/images/bb/d60aa52d3945b1afa9cd06d2376512/5787.png">
+                                <img src="/images/feel-ffv3.png">
                             </div>
                         </div>
                         <div class="col-sm-7">
@@ -14755,7 +14755,7 @@ It’s time to make a decision.</br></p>
                                     <li><span class="imd"><img src="/images/two-ffv3.png"></span> Your energy goes through the roof... </li>
                                     <li><span class="imd"><img src="/images/three-ffv3.png"></span> You’ll feel better... </li>
                                     <li><span class="imd"><img src="/images/four-ffv3.png"></span> Aches and pains magically disappear… </li>
-                                    <li><span class="imd"><img src="/images/fve-ffv3.png"></span> And you’ll start to enjoy sex again!</li>
+                                    <li><span class="imd"><img src="/images/five-ffv3.png"></span> And you’ll start to enjoy sex again!</li>
                                 </ul>
                             </div>
                         </div>
@@ -14840,7 +14840,7 @@ It’s time to make a decision.</br></p>
 
                                 <div class="col-sm-4">
                                     <div class="tribulus-right">
-                                        <img src="https://www.liferenu.co/hosted/images/67/857b2c57724aa39841f13a06a6282d/356.png">
+                                        <img src="/mages/made-ffv3.png">
                                     </div>
                                 </div>
                             </div>
@@ -14925,7 +14925,7 @@ It’s time to make a decision.</br></p>
 
                                 <div class="col-sm-4">
                                     <div class="tribulus-right">
-                                        <img src="https://www.liferenu.co/hosted/images/52/4efb41cfc4455580158fd5c878a5bc/eee.png">
+                                        <img src="/images/horny-ffv3.png">
                                     </div>
                                 </div>
                                 <div class="col-sm-8">
@@ -14995,7 +14995,7 @@ It’s time to make a decision.</br></p>
 
                                 <div class="col-sm-4">
                                     <div class="tribulus-right">
-                                        <img src="https://www.liferenu.co/hosted/images/d7/6fc740e4374ee992d7504521d2c204/2588.png">
+                                        <img src="/images/bee-ffv3.png">
                                     </div>
                                 </div>
                             </div>
@@ -15023,7 +15023,7 @@ It’s time to make a decision.</br></p>
 
                                 <div class="col-sm-4">
                                     <div class="tribulus-right">
-                                        <img src="https://www.liferenu.co/hosted/images/8e/c3516df6cc4ae5b0a51b75ed6227ed/5465.png">
+                                        <img src="/images/plus-ffv3.png">
                                     </div>
                                 </div>
                                 <div class="col-sm-8">
@@ -15081,17 +15081,17 @@ It’s time to make a decision.</br></p>
                     <div class="palmetto-section clearfix">
                         <div class="col-sm-4">
                             <div class="palmetto-box">
-                                <img src="https://www.liferenu.co/hosted/images/09/d87adab3ec4010a8d64a674ff5bb4b/berr.png">
+                                <img src="/images/berrias-ffv3.png">
                             </div>
                         </div>
                         <div class="col-sm-4">
                             <div class="palmetto-box">
-                                <img src="https://www.liferenu.co/hosted/images/b4/7dbd423c5049f088360bf1ad95ee9a/5655.png">
+                                <img src="/images/every-ffv3.png">
                             </div>
                         </div>
                         <div class="col-sm-4">
                             <div class="palmetto-box">
-                                <img src="https://www.liferenu.co/hosted/images/85/71a96eb4284878a6c3d6392d90eabb/353.png">
+                                <img src="/images/trust-ffv3.png">
                             </div>
                         </div>
                     </div>
@@ -15266,7 +15266,7 @@ It’s time to make a decision.</br></p>
                     <div class="turneds-section clearfix">
                         <div class="col-sm-5">
                             <div class="turneds-left">
-                                <img src="https://www.liferenu.co/hosted/images/98/fe35f1d9204c7a96b342d5443ef9d2/babybelly.jpg">
+                                <img src="/images/babybelly-ffv3.jpg">
                             </div>
                         </div>
                         <div class="col-sm-7">
@@ -16364,7 +16364,7 @@ It’s time to make a decision.</br></p>
                                     <div class="centered">90 DAY SUPPLY</div>
                                 </div>
                                 <div class="payments-img3">
-                                    <img src="https://www.liferenu.co/hosted/images/f8/e2133d664b42d087cea8151fbc0350/3-bottles-copy.png">
+                                    <img src="/images/3-bottles-copy-ffv3.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -16389,7 +16389,7 @@ It’s time to make a decision.</br></p>
 
                                 </div>
                                 <div class="card-icons">
-                                    <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
+                                    <img src="/images/hgrtu-ffv3.png">
                                 </div>
                             </div>
                         </div>
@@ -16417,7 +16417,7 @@ It’s time to make a decision.</br></p>
                                     <div class="centered"> 6 MONTH SUPPLY </div>
                                 </div>
                                 <div class="payments-img2">
-                                    <img src="https://www.liferenu.co/hosted/images/54/e82b12e3ce40c0ac9955795747df47/6-bottles-copy.png">
+                                    <img src="/images/6-bottlescopy-ffv3.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -16442,7 +16442,7 @@ It’s time to make a decision.</br></p>
 
                                 </div>
                                 <div class="card-icons">
-                                    <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
+                                    <img src="/images/hgrtu-ffv3.png">
                                 </div>
                             </div>
                         </div>
@@ -16527,7 +16527,7 @@ It’s time to make a decision.</br></p>
 
                                 </div>
                                 <div class="card-icons">
-                                    <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
+                                    <img src="/images/hgrtu-ffv3.png">
                                 </div>
                             </div>
                         </div>
