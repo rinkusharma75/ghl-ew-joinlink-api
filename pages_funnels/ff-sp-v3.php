@@ -11580,7 +11580,7 @@ But it's not all bad news…</p>
  <div class="col-sm-12">
 	  
   <div class="tk13">
-     <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+     <img src="/images/Bounce-arrow-ffv3.gif" class="img-responsive">
  </div>
  
 	 </div>
@@ -12882,7 +12882,7 @@ Because remember, your order is also <strong>covered by our 60 Day,</strong> “
 	 
 	<div class="col-sm-4">
 	<div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/4d/dff31549b24a34bed416bc65a178b3/7.png" class="img-responsive">
+	<img src="/images/start-ffv2.png" class="img-responsive">
 	<p>Start noticing how much more energetic you feel</p>
 	</div>
 	</div>
@@ -13294,7 +13294,7 @@ It’s time to make a decision.</br></p>
                         <p>Because, when you walk away from this letter…</p>
                     </div>
                     <div class="bounce">
-                        <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                        <img src="images/Bounce-arrow-ffv3.gif">
                     </div>
                 </div>
 
@@ -13574,7 +13574,7 @@ It’s time to make a decision.</br></p>
                             <p>Allowing you to quickly and easily turn up your fat burning metabolism…</p>
                         </div>
                         <div class="bounce1">
-                            <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                            <img src="images/Bounce-arrow-ffv3.gif">
                         </div>
                     </div>
                 </div>
@@ -13775,7 +13775,7 @@ It’s time to make a decision.</br></p>
                 <div class="bigger-scale clearfix">
                     <div class="col-sm-4">
                         <div class="bigger-img">
-                            <img src="https://www.liferenu.co/hosted/images/a4/aa4ebafdd04a7ebcf2d76737ef9d5d/3695.png">
+                            <img src="/images/bigger-ffv3.png">
                         </div>
                     </div>
                     <div class="col-sm-8">
@@ -13811,17 +13811,17 @@ It’s time to make a decision.</br></p>
                         <p>And this truth will allow you to put your testosterone issues far behind you once and for all. <br>By watching this carefully and taking to heart what I am revealing today...</p>
                     </div>
                     <div class="can-lights">
-                        <img src="https://www.liferenu.co/hosted/images/25/5d5994cb76479280d172262f07d5d0/wrw.gif">
+                        <img src="/images/bigger-ffv3-ffv3.png">
                     </div>
                     <div class="can-arow">
-                        <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                        <img src="/images/Bounce-arrow-ffv3.gif">
                     </div>
                 </div>
 
                 <div class="greatly clearfix">
                     <div class="col-sm-4">
                         <div class="greatly-img">
-                            <img src="https://www.liferenu.co/hosted/images/09/74e7e9b9ce49f7ae48b433defaaaa9/44.jpg">
+                            <img src="/images/path-ffv3.jpg">
                         </div>
                     </div>
 
