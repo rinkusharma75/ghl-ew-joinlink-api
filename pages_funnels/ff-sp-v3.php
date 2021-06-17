@@ -8403,14 +8403,14 @@ background: #d71285;
     left: 12%;
 }
 .section39 {
-    background: url(https://www.liferenu.co/hosted/images/e6/e794ed90744bccba227f420ea1df48/52659.png);
+    background: url(/images/rosed-ffv3.png);
 	
     padding: 0 0 50px 0
 }
 
 
 .section40 {
-    background: url(https://www.liferenu.co/hosted/images/af/043fa3e92e43b8b1ed438653ccd2f2/32262.png);
+    background: url(/images/green-ffv3.png);
 }
 
 
@@ -8935,7 +8935,7 @@ background: #d71285;
 
 
 .section51 {
-    background: url(https://www.liferenu.co/hosted/images/3a/ac9eb803e7467ca1dcaae760657868/4555.png);
+    background: url(/images/rosed-ffv3.png);
 }
 
 .paa1 p {
@@ -9074,7 +9074,7 @@ hr.dashed {
     padding-bottom: 20px;
     outline: none;
     background-color: rgb(255, 255, 255);
-    background-image: url(https://www.liferenu.co/hosted/images/33/e7f376365746c6a2c0f6e7ca69c599/3555488.png);
+    background-image: url(/images/bannerimg-ffv3.png);
     background-repeat: no-repeat;
 	padding: 10px 0 30px 0;
 }
@@ -9174,7 +9174,7 @@ hr.dashed {
 
 
 .section56 {
-    background: url(https://www.liferenu.co/hosted/images/a4/f21e547be0443eadd85a999d45ae0c/gvhwe0mu5dck.jpg);
+    background: url(/images/sea-ffv3.jpg);
     background-size: cover;
 }
 .tq1 {
