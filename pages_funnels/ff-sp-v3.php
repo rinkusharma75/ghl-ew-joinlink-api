@@ -10318,7 +10318,7 @@ Your Energy Up…</h2>
 	<p>And because we need less. It’s actually a <strong>LOT easier.</strong></p>
 	<p>You’ll discover how to restore your testosterone to healthy <strong>levels in as little as 28 days.</strong> Using nothing more than a few simple foods that you can get at just about any corner market.</p>
 	<p>Allowing you to quickly and easily turn up your fat burning metabolism…</p>
-	<img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+	<img src="/images/Bounce-arrow-ffv3.gif" class="img-responsive">
 	</div>
 	 
 	
@@ -10564,11 +10564,11 @@ Just wait until I show you how to get this rogue hormone responsible for blockin
   <h2>You'll Finally Be Armed With The Truth</h2>
      <P>And this truth will allow you to put your testosterone issues far behind you once and for all. 
 By watching this carefully and taking to heart what I am revealing today...</p>
-  <img src="https://www.liferenu.co/hosted/images/25/5d5994cb76479280d172262f07d5d0/wrw.gif" class="Img-responsive">
+  <img src="/images/wrw-ffv3.gif" class="Img-responsive">
   
    <div class="col-sm-12">
   <div class="forty31">
-   <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="Img-responsive">
+   <img src="/mages/Bounce-arrow-ffv3.gif" class="Img-responsive">
     
       </div>
    </div> 
@@ -10961,7 +10961,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
 	  <div class="col-sm-12">
   <div class="nin11">
   <P>If there’s too much cortisol in your blood, you’ll continue to suffer from the effects of a slow metabolism and low energy..</p>
-  <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+  <img src="/images/bounce-arrow-ffv3.gif" class="img-responsive">
 	 
 	</div>
 	 </div> 
@@ -14107,7 +14107,7 @@ It’s time to make a decision.</br></p>
                     </div>
                     <div class="boosts-line"></div>
                     <div class="boosts-arow">
-                        <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                        <img src="/images/bounce-arrow.gif">
                     </div>
 
                     <div class="caveman-box">
@@ -14177,7 +14177,7 @@ It’s time to make a decision.</br></p>
                 <div class="tremendous clearfix">
                     <div class="col-sm-4">
                         <div class="tremendous-left">
-                            <img src="https://www.liferenu.co/hosted/images/f5/9c203f6405458b9e6ee514dd5e7b11/8445.png">
+                            <img src="/images/building-ffv3.png">
                         </div>
                     </div>
                     <div class="col-sm-8">
@@ -14216,7 +14216,7 @@ It’s time to make a decision.</br></p>
 
                     <div class="col-sm-4">
                         <div class="lady-img">
-                            <img src="https://www.liferenu.co/hosted/images/bd/e82a9fe6fa4b4b8cc9a5cf35357f40/dsf44.jpg">
+                            <img src="/images/stress-ffv3.jpg">
                         </div>
                     </div>
                 </div>
@@ -14225,7 +14225,7 @@ It’s time to make a decision.</br></p>
                     <p>If there’s too much cortisol in your blood, you’ll continue to suffer from the effects of a slow metabolism and low energy..</p>
                 </div>
                 <div class="boosts-arow">
-                    <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                    <img src="/images/Bounce-arrow-ffv3.gif">
                 </div>
 
             </div>
@@ -14253,7 +14253,7 @@ It’s time to make a decision.</br></p>
                     <div class="hormonest">
                         <div class="col-sm-6">
                             <div class="hormonest-left">
-                                <img src="https://www.liferenu.co/hosted/images/10/3138b0ea754e2e9f78ee8d215351ed/high_stress.png">
+                                <img src="/images/high-ffv3.png">
                             </div>
 
                         </div>
@@ -14284,7 +14284,7 @@ It’s time to make a decision.</br></p>
                     </div>
                     <div class="pretty-section clearfix">
                         <div class="left-preety">
-                            <img src="https://www.liferenu.co/hosted/images/a5/7d680b2c69429a922e3b4e4f202426/li.png">
+                            <img src="/images/lilist-ffv3.png">
                         </div>
                         <div class="right-preety ">
                             <ul>
@@ -14320,7 +14320,7 @@ It’s time to make a decision.</br></p>
                     </div>
                     <div class="col-sm-5">
                         <div class="database-right">
-                            <img src="https://www.liferenu.co/hosted/images/b8/092af41f2240a48507465428cb3673/6800.png">
+                            <img src="/images/trigger-ffv3.png">
                         </div>
                     </div>
                 </div>
@@ -14364,7 +14364,7 @@ It’s time to make a decision.</br></p>
                     <div class="especially clearfix">
                         <div class="col-sm-5">
                             <div class="especially-left">
-                                <img src="https://www.liferenu.co/hosted/images/b6/33eb18ea7f4e96abdf76f1df1e6548/4545.png">
+                                <img src="/images/muscle-ffv3.png">
                             </div>
                         </div>
                         <div class="col-sm-7">
@@ -14525,7 +14525,7 @@ It’s time to make a decision.</br></p>
                         </div>
                         <div class="col-sm-6">
                             <div class="but-right">
-                                <img src="https://www.liferenu.co/hosted/images/e7/5d58a68e5d4a7092a3344f64cf623b/6800555.png">
+                                <img src="/images/root-ffv3.png">
                             </div>
                         </div>
                     </div>
@@ -14544,7 +14544,7 @@ It’s time to make a decision.</br></p>
                     <div class="letmee clearfix">
                         <div class="col-sm-4">
                             <div class="letmee-img">
-                                <img src="https://www.liferenu.co/hosted/images/88/c41758365141c7b2c0dc1c16d960fe/5184.jpg">
+                                <img src="/images/me-ffv3.jpg">
                             </div>
                         </div>
                         <div class="col-sm-8">
