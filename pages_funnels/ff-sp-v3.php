@@ -2384,7 +2384,7 @@ span.imd {
 .hero14 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/53/ac0f6e2a1d4f01a31e2fb498fdfb9f/45.png);
+    background-image: url(/images/rosed-ffv3.png);
     width: 100%;
     background-repeat: no-repeat;
     padding-top: 55px;
@@ -2477,7 +2477,7 @@ p.new-lis {
 .hero15 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/c2/c88e4b723a4ef0a814435a2cb16300/3w4ew.png);
+    background-image: url();
     width: 100%;
     background-repeat: no-repeat;
     padding-top: 40px;
@@ -2525,7 +2525,7 @@ p.new-lis {
 .hero16 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/20/ace054211644519ac48815735998f8/11215.png);
+    background-image: url(/images/whitebanner-ffv3.png);
     width: 100%;
     background-repeat: no-repeat;
     padding-top: 40px;
@@ -2581,7 +2581,7 @@ p.new-lis {
 .hero17 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/e6/e794ed90744bccba227f420ea1df48/52659.png);
+    background-image: url(/mges/bgreed.png);
     width: 100%;
     background-repeat: no-repeat;
     padding-top: 40px;
@@ -2608,7 +2608,7 @@ p.new-lis {
 .hero18 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/af/043fa3e92e43b8b1ed438653ccd2f2/32262.png);
+    background-image: url(/images/rosed-ffv3.png);
     width: 100%;
     background-repeat: no-repeat;
     padding-top: 40px;
@@ -2761,7 +2761,7 @@ b.itlic-two {
 .hero19 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/4b/883d5839c74934a3df63994f76f916/545451.png);
+    background-image: url(/images/backimage-ffv3.png);
     width: 100%;
     background-repeat: no-repeat;
     background-size: cover;
@@ -3001,7 +3001,7 @@ span.hilightf {
     width: 50px;
     height: 50px;
     position: absolute;
-    background-image: url(https://www.liferenu.co/hosted/images/b2/77b38d3e714ddc868704afc23735df/6.png);
+    background-image: url(/images/arrow-ffv3.png);
     background-position: center;
     background-repeat: no-repeat;
     margin-top: -9px;
@@ -3088,7 +3088,7 @@ span.hilightf {
 .hero20 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/21/1e6858f93f427d87c41e0672eb5521/pattern-2.png);
+    background-image: url(/images/pattern2-ffv3.png);
     width: 100%;
    padding-top: 60px;
     padding-bottom: 60px;
@@ -3140,7 +3140,7 @@ span.hilightf {
 .hero21 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/6c/f55f4bf8fe49faac3dd5ce87d72a36/645585.png);
+    background-image: url(/images/girlbanner-ffv3.png);
     width: 100%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -3186,7 +3186,7 @@ span.hilightf {
 .hero22 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/3a/ac9eb803e7467ca1dcaae760657868/4555.png);
+    background-image: url(images/flower-ffv3.png);
     width: 100%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -3333,7 +3333,7 @@ span.hilightf {
 .hero23 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/33/e7f376365746c6a2c0f6e7ca69c599/3555488.png);
+    background-image: url(/images/bannerimg-ffv3.png);
     width: 100%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -3416,7 +3416,7 @@ span.hilightf {
 .hero24 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/a4/f21e547be0443eadd85a999d45ae0c/gvhwe0mu5dck.jpg);
+    background-image: url(/images/sea-ffv3.jpg);
     width: 100%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -3459,7 +3459,7 @@ span.hilightf {
 .hero25 {
     display: table;
     position: relative;
-    background-image: url(https://www.liferenu.co/hosted/images/26/153e7b69e747e9b7cae00042f4d457/2366.png);
+    background-image: url(/mages/whitebac-ffv3.png);
     width: 100%;
     padding-top: 50px;
     padding-bottom: 15px;
