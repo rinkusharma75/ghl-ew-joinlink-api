@@ -361,7 +361,7 @@ p.stunned {
 .hero1 {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/21/1e6858f93f427d87c41e0672eb5521/pattern-2.png);
+  background-image: url(/images/pattern-ffv3.png);
   padding-top: 65px;
   padding-bottom: 70px;
   width: 100%;
@@ -474,7 +474,7 @@ p.stunned {
 .hero2 {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/22/967a2d63144ea892a64077c2990bab/6554.png);
+  background-image: url(/images/womenht-ffv3.png);
   background-size: cover;
   padding-top: 50px;
   padding-bottom: 50px;
@@ -560,7 +560,7 @@ p.stunned {
 .hero3 {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/c2/c88e4b723a4ef0a814435a2cb16300/3w4ew.png);
+  background-image: url(/images/wtnew-ffv3.png);
   background-size: cover;
   padding-top: 50px;
   padding-bottom: 50px;
@@ -616,7 +616,7 @@ p.stunned {
 .hero4 {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/95/be573c82674573bb66da0e485e81c6/23145.jpg);
+  background-image: url(/images/wtleaf-ffv3.jpg);
   background-size: cover;
   padding-top: 110px;
   padding-bottom: 80px;
