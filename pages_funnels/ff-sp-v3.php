@@ -723,7 +723,7 @@ p.stunned {
 .hero5 {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/bc/27619402ce4507be67a1fca147821c/content-bg.png);
+  background-image: url(/images/content-bg-ffv3.png);
   padding-top: 60px;
   padding-bottom: 25px;
   width: 100%;
@@ -14751,11 +14751,11 @@ It’s time to make a decision.</br></p>
                         <div class="col-sm-7">
                             <div class="unleashing-right">
                                 <ul>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/ef/2a7fd4bd7943af9215806f3b246a5b/1.png"></span> You’ll lose weight...</li>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/f3/547695566947ca88d7531c2ea98142/2.png"></span> Your energy goes through the roof... </li>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/ce/0ce864c20049b5b4c628434eb6b2a0/3.png"></span> You’ll feel better... </li>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/b3/9cae3f12c249aa9cc3d05c9ba18b7e/4.png"></span> Aches and pains magically disappear… </li>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/cb/ec7dfb595148518566d000a8214858/5.png"></span> And you’ll start to enjoy sex again!</li>
+                                    <li><span class="imd"><img src="/images/one-ffv3.png"></span> You’ll lose weight...</li>
+                                    <li><span class="imd"><img src="/images/two-ffv3.png"></span> Your energy goes through the roof... </li>
+                                    <li><span class="imd"><img src="/images/three-ffv3.png"></span> You’ll feel better... </li>
+                                    <li><span class="imd"><img src="/images/four-ffv3.png"></span> Aches and pains magically disappear… </li>
+                                    <li><span class="imd"><img src="/images/fve-ffv3.png"></span> And you’ll start to enjoy sex again!</li>
                                 </ul>
                             </div>
                         </div>
