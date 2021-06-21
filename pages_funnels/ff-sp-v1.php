@@ -6387,7 +6387,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                 </div>
                 <div class="col-sm-4">
                     <div class="right-ring">
-                        <img src="https://www.liferenu.co/hosted/images/7c/71b608457949c596e028d57c319135/Screenshot-8-.jpg">
+                        <img src="/images/Screenshot-12-ffv1.jpg">
                     </div>
                 </div>
             </div>
@@ -6432,7 +6432,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         </div>
                         <div class="col-sm-4">
                             <div class="keto-img">
-                                <img src="https://www.liferenu.co/hosted/images/ff/cf6d4f98414586aa7d17d1c72d841c/Screenshot-12-.jpg">
+                                <img src="/images/Screenshot-12-ffv1.jpg">
                             </div>
                         </div>
                     </div>
@@ -6450,7 +6450,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                 <div class="cries-section">
                     <div class="col-sm-5">
                         <div class="she-cries">
-                            <img src="https://www.liferenu.co/hosted/images/b3/a84c1d996d43778429ac077ec5d0c8/Screenshot-20-.jpg">
+                            <img src="/images/Screenshot-20-ffv1.jpg">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -6494,7 +6494,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                     <div class="col-sm-5">
                         <div class="sara-img">
-                            <img src="https://www.liferenu.co/hosted/images/8d/2c8a31c5f04084945c9501adb99b81/25454.jpg">
+                            <img src="/images/25454-ffv1.jpg">
                         </div>
                     </div>
                 </div>
@@ -6513,7 +6513,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="movtion-section clearfix">
                         <div class="col-sm-6">
                             <div class="motivar">
-                                <img src="https://www.liferenu.co/hosted/images/a5/33699bf07a48d7947c66fb1fa9486f/dddf.png">
+                                <img src="/images/dddf-ffv1.png">
                             </div>
                         </div>
                         <div class="col-sm-6">
@@ -6539,7 +6539,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         <p>Because, when you walk away from this letter…</p>
                     </div>
                     <div class="bounce">
-                        <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                        <img src="/images/Bounce-arrow-ffv1.gif">
                     </div>
                 </div>
 
@@ -6579,7 +6579,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                 <div class="food-section clearfix">
                     <div class="col-sm-5">
                         <div class="food-img1">
-                            <img src="https://www.liferenu.co/hosted/images/a0/eee7e426f24cce9510268e04e70657/592.png">
+                            <img src="/images/592-ffv1.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -6617,7 +6617,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     </div>
                     <div class="col-sm-5">
                         <div class="food-img">
-                            <img src="https://www.liferenu.co/hosted/images/b9/96919fc38645f1a7be6e704d961a31/Screenshot-26-.jpg">
+                            <img src="/images/Screenshot-26-ffv1.jpg">
                         </div>
                     </div>
                 </div>
@@ -6700,7 +6700,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                             <div class="col-sm-4">
                                 <div class="healthy-inner">
                                     <div class="chrg-img">
-                                        <img src="https://www.liferenu.co/hosted/images/de/8840c6c8be4b48916d52c09c2d068e/Energe.png">
+                                        <img src="/images/Energe-ffv1.png">
                                     </div>
                                     <div class="keep-text">
                                         <p>But healthy testosterone levels keep your energy up…</p>
@@ -6711,7 +6711,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                             <div class="col-sm-4">
                                 <div class="healthy-inner">
                                     <div class="chrg-img">
-                                        <img src="https://www.liferenu.co/hosted/images/13/165462976b45f5b1bc0ce5e543681b/bone.png">
+                                        <img src="/images/bone-ffv1.png">
                                     </div>
                                     <div class="keep-text">
                                         <p>Strengthens your bones…</p>
@@ -6722,7 +6722,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                             <div class="col-sm-4">
                                 <div class="healthy-inner">
                                     <div class="chrg-img">
-                                        <img src="https://www.liferenu.co/hosted/images/58/46a1247a9d438fabc878d4e5a0834e/brain.png">
+                                        <img src="/images/brain-ffv1.png">
                                     </div>
                                     <div class="keep-text">
                                         <p>And it even boosts your mood…</p>
@@ -6760,7 +6760,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         </div>
                         <div class="col-sm-5">
                             <div class="suffer-img">
-                                <img src="https://www.liferenu.co/hosted/images/81/ffb7823bc54180a04a8b78093ef23f/2563.jpg">
+                                <img src="/images/2563-ffv1.jpg">
                             </div>
                         </div>
                     </div>
@@ -6819,7 +6819,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                             <p>Allowing you to quickly and easily turn up your fat burning metabolism…</p>
                         </div>
                         <div class="bounce1">
-                            <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                            <img src="/images/Bounce-arrow-ffv1.gif">
                         </div>
                     </div>
                 </div>
@@ -6902,7 +6902,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="certainly-section clearfix">
                         <div class="col-sm-5">
                             <div class="ertainly-img">
-                                <img src="https://www.liferenu.co/hosted/images/4a/3e2fe3a2574629b6a0a42685ff9619/58.png">
+                                <img src="/images/58-ffv1.png">
                             </div>
                         </div>
 
@@ -7020,7 +7020,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                 <div class="bigger-scale clearfix">
                     <div class="col-sm-4">
                         <div class="bigger-img">
-                            <img src="https://www.liferenu.co/hosted/images/a4/aa4ebafdd04a7ebcf2d76737ef9d5d/3695.png">
+                            <img src="/images/3695-ffv1.png">
                         </div>
                     </div>
                     <div class="col-sm-8">
@@ -7056,17 +7056,17 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         <p>And this truth will allow you to put your testosterone issues far behind you once and for all. <br>By watching this carefully and taking to heart what I am revealing today...</p>
                     </div>
                     <div class="can-lights">
-                        <img src="https://www.liferenu.co/hosted/images/25/5d5994cb76479280d172262f07d5d0/wrw.gif">
+                        <img src="/images/wrw-ffv1.gif">
                     </div>
                     <div class="can-arow">
-                        <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                        <img src="/images/Bounce-arrow-ffv1.gif">
                     </div>
                 </div>
 
                 <div class="greatly clearfix">
                     <div class="col-sm-4">
                         <div class="greatly-img">
-                            <img src="https://www.liferenu.co/hosted/images/09/74e7e9b9ce49f7ae48b433defaaaa9/44.jpg">
+                            <img src="/images/44-ffv1.jpg">
                         </div>
                     </div>
 
@@ -7094,7 +7094,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                     <div class="col-sm-4">
                         <div class="greatly-img1">
-                            <img src="https://www.liferenu.co/hosted/images/5a/680bb2faa14290a3317ad080ddbcce/4544.png">
+                            <img src="/images/4544-ffv1.png">
                         </div>
                     </div>
                 </div>
@@ -7102,7 +7102,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                 <div class="greatly clearfix">
                     <div class="col-sm-4">
                         <div class="greatly-img">
-                            <img src="https://www.liferenu.co/hosted/images/b0/98a2410daf4d599bbbd90935cade82/514.png">
+                            <img src="/images/514-ffv1.png">
                         </div>
                     </div>
 
@@ -7134,7 +7134,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                     <div class="col-sm-4">
                         <div class="greatly-img">
-                            <img src="https://www.liferenu.co/hosted/images/46/bff067343449628694f72517b6ac0c/4747.jpg">
+                            <img src="/images/4747-ffv1.jpg">
                         </div>
                     </div>
                 </div>
@@ -7153,7 +7153,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="satisfied clearfix">
                         <div class="col-sm-4">
                             <div class="satisfied-img">
-                                <img src="https://www.liferenu.co/hosted/images/36/d47a39b9d74a7d88d921a29f82934f/shadow-efeect.png">
+                                <img src="/images/shadow-efeect-ffv1.png">
                             </div>
                         </div>
                         <div class="col-sm-8">
@@ -7222,7 +7222,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     </div>
                     <div class="col-sm-5">
                         <div class="sketetal-img">
-                            <img src="https://www.liferenu.co/hosted/images/5e/898592625c4028a28b0240a7b0414e/yyyyy.png">
+                            <img src="/images/yyyyy-ffv1.png">
                         </div>
                     </div>
 
@@ -7241,7 +7241,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         <p>However, A <span class="hilight">Blood Test Only</span> Provides A <br>Snapshot Of <span class="hilight">Your Cortisol Levels</span></p>
                     </div>
                     <div class="cortisal-img">
-                        <img src="https://www.liferenu.co/hosted/images/36/a231b71de84ab59e72aba6989f723d/Cortisol-Testing-Test-Cortisol-Levels-Blood-Urine-Saliva.jpg">
+                        <img src="/images/Cortisol-Testing-Test-Cortisol-Levels-Blood-Urine-Saliva-ffv1.jpg">
                     </div>
                     <div class="cortisal-text">
                         <p>The Fact Is, <b>Cortisol Levels</b> Fluctuate Dramatically <br>Throughout The Day</p>
@@ -7287,7 +7287,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="col-sm-4">
                         <div class="carbohydrates-box">
                             <div class="carbohydrates-img">
-                                <img src="https://www.liferenu.co/hosted/images/9b/1a9817092446d8be62f10cc4e5386c/fat.png">
+                                <img src="/images/fat-ffv1.png">
                             </div>
                             <div class="carbohydrates-text">
                                 <p>Cortisol manages how your body uses carbohydrates, fats, and proteins</p>
@@ -7298,7 +7298,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="col-sm-4">
                         <div class="carbohydrates-box">
                             <div class="carbohydrates-img">
-                                <img src="https://www.liferenu.co/hosted/images/8a/a8f724af76423f82352542374cac54/in.png">
+                                <img src="/images/in-ffv1.png">
                             </div>
                             <div class="carbohydrates-text">
                                 <p>It keeps inflammation down</p>
@@ -7309,7 +7309,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="col-sm-4">
                         <div class="carbohydrates-box">
                             <div class="carbohydrates-img">
-                                <img src="https://www.liferenu.co/hosted/images/42/8a9374ffc3425b91253363560dda39/speed.png">
+                                <img src="/images/speed-ffv1.png">
                             </div>
                             <div class="carbohydrates-text">
                                 <p>Regulates your blood pressure</p>
@@ -7322,7 +7322,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="col-sm-4 col-sm-offset-2">
                         <div class="carbohydrates-box">
                             <div class="carbohydrates-img">
-                                <img src="https://www.liferenu.co/hosted/images/b7/be63e1bf0a439d9d51ad7e6edec95b/blood.png">
+                                <img src="/images/blood-ffv1.png">
                             </div>
                             <div class="carbohydrates-text">
                                 <p>Increases your blood sugar when you need it</p>
@@ -7333,7 +7333,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="col-sm-4">
                         <div class="carbohydrates-box">
                             <div class="carbohydrates-img">
-                                <img src="https://www.liferenu.co/hosted/images/b7/137c30d08b4721ac5c08c24ada7743/sleep.png">
+                                <img src="/images/sleep-ffv1.png">
                             </div>
                             <div class="carbohydrates-text">
                                 <p>Controls your sleep/wake cycle</p>
@@ -7352,7 +7352,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     </div>
                     <div class="boosts-line"></div>
                     <div class="boosts-arow">
-                        <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                        <img src="/images/Bounce-arrow-ffv1.gif">
                     </div>
 
                     <div class="caveman-box">
@@ -7389,7 +7389,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         </div>
                         <div class="col-sm-6">
                             <div class="researchers-right">
-                                <img src="https://www.liferenu.co/hosted/images/cb/e7cb16d4034b46baefb3c2295f5f15/design444.jpg">
+                                <img src="/images/design444-ffv1.jpg">
                             </div>
                         </div>
                     </div>
@@ -7422,7 +7422,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                 <div class="tremendous clearfix">
                     <div class="col-sm-4">
                         <div class="tremendous-left">
-                            <img src="https://www.liferenu.co/hosted/images/f5/9c203f6405458b9e6ee514dd5e7b11/8445.png">
+                            <img src="/images/8445-ffv1.png">
                         </div>
                     </div>
                     <div class="col-sm-8">
@@ -7461,7 +7461,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                     <div class="col-sm-4">
                         <div class="lady-img">
-                            <img src="https://www.liferenu.co/hosted/images/bd/e82a9fe6fa4b4b8cc9a5cf35357f40/dsf44.jpg">
+                            <img src="/images/dsf44-ffv1.jpg">
                         </div>
                     </div>
                 </div>
@@ -7470,7 +7470,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <p>If there’s too much cortisol in your blood, you’ll continue to suffer from the effects of a slow metabolism and low energy..</p>
                 </div>
                 <div class="boosts-arow">
-                    <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                    <img src="/images/Bounce-arrow-ffv1.gif">
                 </div>
 
             </div>
@@ -7498,7 +7498,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="hormonest">
                         <div class="col-sm-6">
                             <div class="hormonest-left">
-                                <img src="https://www.liferenu.co/hosted/images/10/3138b0ea754e2e9f78ee8d215351ed/high_stress.png">
+                                <img src="/images/high_stress-ffv1.png">
                             </div>
 
                         </div>
@@ -7529,7 +7529,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     </div>
                     <div class="pretty-section clearfix">
                         <div class="left-preety">
-                            <img src="https://www.liferenu.co/hosted/images/a5/7d680b2c69429a922e3b4e4f202426/li.png">
+                            <img src="/images/li-ffv1.png">
                         </div>
                         <div class="right-preety ">
                             <ul>
@@ -7565,7 +7565,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     </div>
                     <div class="col-sm-5">
                         <div class="database-right">
-                            <img src="https://www.liferenu.co/hosted/images/b8/092af41f2240a48507465428cb3673/6800.png">
+                            <img src="/images/6800-ffv1.png">
                         </div>
                     </div>
                 </div>
@@ -7609,7 +7609,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="especially clearfix">
                         <div class="col-sm-5">
                             <div class="especially-left">
-                                <img src="https://www.liferenu.co/hosted/images/b6/33eb18ea7f4e96abdf76f1df1e6548/4545.png">
+                                <img src="/images/4545-ffv1.png">
                             </div>
                         </div>
                         <div class="col-sm-7">
@@ -7770,7 +7770,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         </div>
                         <div class="col-sm-6">
                             <div class="but-right">
-                                <img src="https://www.liferenu.co/hosted/images/e7/5d58a68e5d4a7092a3344f64cf623b/6800555.png">
+                                <img src="/images/6800555-ffv1.png">
                             </div>
                         </div>
                     </div>
@@ -7789,7 +7789,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="letmee clearfix">
                         <div class="col-sm-4">
                             <div class="letmee-img">
-                                <img src="https://www.liferenu.co/hosted/images/88/c41758365141c7b2c0dc1c16d960fe/5184.jpg">
+                                <img src="/images/5184-ffv1.jpg">
                             </div>
                         </div>
                         <div class="col-sm-8">
@@ -7868,7 +7868,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                     <div class="col-sm-5">
                         <div class="sunflowering">
-                            <img src="https://www.liferenu.co/hosted/images/3b/20b0f8e4f5456cb4bf569b5ba9d904/oil.jpg">
+                            <img src="/images/oil-ffv1.jpg">
                         </div>
                     </div>
 
@@ -7888,7 +7888,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     </div>
                     <div class="col-sm-5">
                         <div class="sunflowering">
-                            <img src="https://www.liferenu.co/hosted/images/3c/c7578129294dcf807de9c86b500dea/584.jpg">
+                            <img src="/images/584-ffv1.jpg">
                         </div>
                     </div>
 
@@ -7932,7 +7932,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                     <div class="col-sm-5">
                         <div class="sunflowering">
-                            <img src="https://www.liferenu.co/hosted/images/90/cb96f9155e41f1be4c2c8633380b82/food.png">
+                            <img src="/images/food-ffv1.png">
                         </div>
                     </div>
 
@@ -7990,17 +7990,17 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="unleashing-inner clearfix">
                         <div class="col-sm-5">
                             <div class="unleashing-img">
-                                <img src="https://www.liferenu.co/hosted/images/bb/d60aa52d3945b1afa9cd06d2376512/5787.png">
+                                <img src="/images/5787-ffv1.png">
                             </div>
                         </div>
                         <div class="col-sm-7">
                             <div class="unleashing-right">
                                 <ul>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/ef/2a7fd4bd7943af9215806f3b246a5b/1.png"></span> You’ll lose weight...</li>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/f3/547695566947ca88d7531c2ea98142/2.png"></span> Your energy goes through the roof... </li>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/ce/0ce864c20049b5b4c628434eb6b2a0/3.png"></span> You’ll feel better... </li>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/b3/9cae3f12c249aa9cc3d05c9ba18b7e/4.png"></span> Aches and pains magically disappear… </li>
-                                    <li><span class="imd"><img src="https://www.liferenu.co/hosted/images/cb/ec7dfb595148518566d000a8214858/5.png"></span> And you’ll start to enjoy sex again!</li>
+                                    <li><span class="imd"><img src="/1-ffv1.png"></span> You’ll lose weight...</li>
+                                    <li><span class="imd"><img src="/images/2-ffv1.png"></span> Your energy goes through the roof... </li>
+                                    <li><span class="imd"><img src="/images/3-ffv1.png"></span> You’ll feel better... </li>
+                                    <li><span class="imd"><img src="/images/4-ffv1.png"></span> Aches and pains magically disappear… </li>
+                                    <li><span class="imd"><img src="/images/5-ffv1.png"></span> And you’ll start to enjoy sex again!</li>
                                 </ul>
                             </div>
                         </div>
@@ -8023,7 +8023,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         </div>
                     </div>
                     <div class="boosts-arow">
-                        <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif">
+                        <img src="/images/Bounce-arrow-ffv1.gif">
                     </div>
                 </div>
             </div>
@@ -8036,7 +8036,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="lifeback-inner">
                         <div class="col-sm-5">
                             <div class="lifeback-img">
-                                <img src="https://www.liferenu.co/hosted/images/cc/96515b783a481db993463c8bccb553/2485.jpg">
+                                <img src="/images/2485-ffv1.jpg">
                             </div>
                         </div>
 
@@ -8085,7 +8085,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                                 <div class="col-sm-4">
                                     <div class="tribulus-right">
-                                        <img src="https://www.liferenu.co/hosted/images/67/857b2c57724aa39841f13a06a6282d/356.png">
+                                        <img src="images/356-ffv1.png">
                                     </div>
                                 </div>
                             </div>
@@ -8170,7 +8170,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                                 <div class="col-sm-4">
                                     <div class="tribulus-right">
-                                        <img src="https://www.liferenu.co/hosted/images/52/4efb41cfc4455580158fd5c878a5bc/eee.png">
+                                        <img src="/images/eee-ffv1.png">
                                     </div>
                                 </div>
                                 <div class="col-sm-8">
@@ -8240,7 +8240,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                                 <div class="col-sm-4">
                                     <div class="tribulus-right">
-                                        <img src="https://www.liferenu.co/hosted/images/d7/6fc740e4374ee992d7504521d2c204/2588.png">
+                                        <img src="/images/2588-ffv1.png">
                                     </div>
                                 </div>
                             </div>
@@ -8268,7 +8268,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                                 <div class="col-sm-4">
                                     <div class="tribulus-right">
-                                        <img src="https://www.liferenu.co/hosted/images/8e/c3516df6cc4ae5b0a51b75ed6227ed/5465.png">
+                                        <img src="/images/5465-ffv1.png">
                                     </div>
                                 </div>
                                 <div class="col-sm-8">
@@ -8326,17 +8326,17 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="palmetto-section clearfix">
                         <div class="col-sm-4">
                             <div class="palmetto-box">
-                                <img src="https://www.liferenu.co/hosted/images/09/d87adab3ec4010a8d64a674ff5bb4b/berr.png">
+                                <img src="/images/berr-ffv1.png">
                             </div>
                         </div>
                         <div class="col-sm-4">
                             <div class="palmetto-box">
-                                <img src="https://www.liferenu.co/hosted/images/b4/7dbd423c5049f088360bf1ad95ee9a/5655.png">
+                                <img src="/images/5655-ffv1.png">
                             </div>
                         </div>
                         <div class="col-sm-4">
                             <div class="palmetto-box">
-                                <img src="https://www.liferenu.co/hosted/images/85/71a96eb4284878a6c3d6392d90eabb/353.png">
+                                <img src="/images/353-ffv1.png">
                             </div>
                         </div>
                     </div>
@@ -8473,7 +8473,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         </div>
                         <div class="col-sm-4">
                             <div class="clients-right">
-                                <img src="https://www.liferenu.co/hosted/images/7b/b9b1e5664d4873b4a072736d259790/55.png">
+                                <img src="/images/55-ffv1.png">
                             </div>
                         </div>
                     </div>
@@ -8511,7 +8511,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="turneds-section clearfix">
                         <div class="col-sm-5">
                             <div class="turneds-left">
-                                <img src="https://www.liferenu.co/hosted/images/98/fe35f1d9204c7a96b342d5443ef9d2/babybelly.jpg">
+                                <img src="/images/babybelly-ffv1.jpg">
                             </div>
                         </div>
                         <div class="col-sm-7">
@@ -8556,7 +8556,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         </div>
                         <div class="col-sm-6">
                             <div class="females-right">
-                                <img src="https://www.liferenu.co/hosted/images/e3/f3d0ccf59d4f95955ab743c3ad6596/66262.png">
+                                <img src="/images/66262-ffv1.png">
                             </div>
                         </div>
                     </div>
@@ -8588,7 +8588,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                     <div class="women-try-section clearfix">
                         <div class="col-sm-4">
-                            <img src="https://www.liferenu.co/hosted/images/52/686e3da2b2400481e49d64a7909f0c/595.png">
+                            <img src="/images/595-ffv1.png">
                         </div>
                         <div class="col-sm-8">
                             <div class="women-try-right">
@@ -8659,7 +8659,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         </div>
                         <div class="col-sm-4">
                             <div class="toneup-left">
-                                <img src="https://www.liferenu.co/hosted/images/bb/96a680105e49a2890c9e128317364a/562.png">
+                                <img src="/images/562-ffv1.png">
                             </div>
                         </div>
                         <div class="col-sm-8">
@@ -8713,7 +8713,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                             </div>
                             <div class="col-sm-6">
                                 <div class="mentioned-right">
-                                    <img src="https://www.liferenu.co/hosted/images/f1/4df78027a341e6be060cfba9fcfb7a/Female.png">
+                                    <img src="/images/Female-ffv1.png">
                                 </div>
                             </div>
                         </div>
@@ -8829,7 +8829,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     </div>
                     <div class="col-sm-4">
                         <div class="factoronly-right">
-                            <img src="https://www.liferenu.co/hosted/images/a9/c94a1c4759412ab656884740e05f09/Captureffff.png">
+                            <img src="/images/Captureffff-ffv1.png">
                         </div>
                         <div class="botm-img"><img src="https://www.liferenu.co/hosted/images/64/11bd627c0345629d3391aa66f83313/548648.png"></div>
                     </div>
@@ -8929,7 +8929,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                             <p>And 6 bottles if you really want to see long-term changes…</p>
                         </div>
                         <div class="recommend-img">
-                            <img src="https://www.liferenu.co/hosted/images/f1/4df78027a341e6be060cfba9fcfb7a/Female.png">
+                            <img src="/images/Female-ffv1.png">
                         </div>
                         <div class="recommend-text">
                             <p><span class="trust-me"><b>Trust me,</b></span> if you want to stay looking and feeling great…</p>
@@ -9818,3 +9818,4 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 </body>
 
 </html>
+s
