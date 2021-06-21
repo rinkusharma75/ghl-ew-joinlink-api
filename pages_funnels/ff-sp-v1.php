@@ -6513,7 +6513,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="movtion-section clearfix">
                         <div class="col-sm-6">
                             <div class="motivar">
-                                <img src="/images/dddf(1)-ffv1.png">
+                                <img src="images/dddf(1)-ffv1.png">
                             </div>
                         </div>
                         <div class="col-sm-6">
