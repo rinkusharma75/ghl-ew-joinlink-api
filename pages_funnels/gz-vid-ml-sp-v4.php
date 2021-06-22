@@ -46,7 +46,7 @@
     margin-top: 20px;
 }
 	.ouibounce-modal {
-    text-align: center;
+    text-align: center; 
     padding: 19px 20px 50px 30px;
 }
 .ouibounce-modal h1{
