@@ -2258,7 +2258,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
                 (function e() {
                     var e = document.createElement("script");
                     e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
-                    var t = document.getElementsByTagName("script")[0];
+                    var t = document.getElementsByTagName("script")[1];
                     t.parentNode.insertBefore(e, t)
                 })();
 
