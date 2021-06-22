@@ -2264,6 +2264,24 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-co-v5';
 		
 		</div>
 	</div>
+	  <div class="container">
+
+            <script type="text/javascript">
+                (function e() {
+                    var e = document.createElement("script");
+                    e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
+                    var t = document.getElementsByTagName("script")[0];
+                    t.parentNode.insertBefore(e, t)
+                })();
+
+            </script>
+            <!--<div id='yotpo-testimonials-custom-tab'></div>-->
+
+            <div class="yotpo yotpo-main-widget" data-product-id="4655321284654" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="https://store.liferenu.com/products/glucozine" data-image-url="The product image url">
+
+            </div>
+
+        </div>
           <footer>
         <div class="container">
             <div class="row">
