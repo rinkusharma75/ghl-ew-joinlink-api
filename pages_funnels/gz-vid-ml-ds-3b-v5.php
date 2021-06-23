@@ -510,14 +510,15 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 		
 </div>		
 				<div class="mob">
-<div id="2xB258g7pfmOvbhT" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="lo8MJjdxUH3hL9yY" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', '2xB258g7pfmOvbhT', 'https://quick.vidalytics.com/embeds/t4218U2g/2xB258g7pfmOvbhT/player.settings.json');
+    })(window, document, 'Vidalytics', 'lo8MJjdxUH3hL9yY', 'https://quick.vidalytics.com/embeds/t4218U2g/lo8MJjdxUH3hL9yY/player.settings.json');
 </script>
+
  </div>
           </div>
 		  <div class="col-sm-6 downsell" id="rght">
@@ -629,7 +630,7 @@ FOR 72% OFF </p>
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = '2xB258g7pfmOvbhT';
+			var EMBED_CODE_ID1 = 'lo8MJjdxUH3hL9yY';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
