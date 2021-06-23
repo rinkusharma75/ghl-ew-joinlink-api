@@ -490,9 +490,9 @@ display:block;
         </div>
 		</div>
         
-        <div class="viedo-offer clearfix">
+        <div class="viedo-offer">
             <div class="col-sm-12" id="manframs">
-                <div class="man-video clearfix">
+                <div class="man-video">
 				
 <div id="vidalytics_embed_QuXFPPwBWUtOeGUM" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 
@@ -518,17 +518,9 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
     })(window, document, 'Vidalytics', '2xB258g7pfmOvbhT', 'https://quick.vidalytics.com/embeds/t4218U2g/2xB258g7pfmOvbhT/player.settings.json');
 </script>
-
-
-
-				
-				
-				
-            </div>
+ </div>
           </div>
-		  </div>
-            
-            <div class="col-sm-6 downsell" id="rght">
+		  <div class="col-sm-6 downsell" id="rght">
                     <div class="specail-time clearfix">
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
