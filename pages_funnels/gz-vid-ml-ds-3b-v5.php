@@ -1,4 +1,3 @@
-
 <?php
 /*Clear Cart*/
 unset($_SESSION['cart']);
@@ -398,7 +397,9 @@ display:block;
     width: 100%;
 }    
 .my-carts a {
-    font-size: 16px;
+   font-size: 16px;
+width: 90%;
+margin: 0 auto;
 }    
  .three-get1 p {
     font-size: 21px;
