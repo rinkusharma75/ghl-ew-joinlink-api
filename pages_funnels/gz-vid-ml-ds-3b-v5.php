@@ -493,7 +493,7 @@ display:block;
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
-				<div class="deskt">
+				
 <div id="vidalytics_embed_QuXFPPwBWUtOeGUM" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 
 <script type="text/javascript">
