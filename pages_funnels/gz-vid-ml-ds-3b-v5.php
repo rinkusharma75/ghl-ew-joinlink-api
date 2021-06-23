@@ -46,7 +46,7 @@ $ShippingAS = 0;
 p {
     font-family: 'Lato', sans-serif !important;
 }
-.oto-icons {
+.oto-icons {https://funnels.liferenu.com/news/602/gz-vid-ml-ds-3b-v5
     text-align: center;
     margin-bottom: 40px;
 } 
@@ -524,7 +524,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 				
 				
             </div>
-          
+          </div>
             
             <div class="col-sm-6 downsell" id="rght">
                     <div class="specail-time clearfix">
