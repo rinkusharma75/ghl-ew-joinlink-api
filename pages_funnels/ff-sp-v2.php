@@ -3808,7 +3808,7 @@ the hidden reason why you can’t lose weight.</h5>
   
    <div class="col-sm-5">
   <div class="elv4">
-  <img src="https://www.liferenu.co/hosted/images/4a/3e2fe3a2574629b6a0a42685ff9619/58.png" class="img-responsive">
+  <img src="/images/kenf-ffv2.png" class="img-responsive">
    </div>
     </div>
   
@@ -3932,7 +3932,7 @@ about this powerful message.
   <div class="row">
   <div class="col-sm-5">
   <div class="forty1">
-  <img src="https://www.liferenu.co/hosted/images/a4/aa4ebafdd04a7ebcf2d76737ef9d5d/3695.png">
+  <img src="/images/doctor-ffv2.png">
   </div>
    </div>
   
@@ -3969,8 +3969,8 @@ Just wait until I show you how to get this rogue hormone responsible for blockin
   <h2>You'll Finally Be Armed With The Truth</h2>
      <P>And this truth will allow you to put your testosterone issues far behind you once and for all. 
 By watching this carefully and taking to heart what I am revealing today...</p>
-  <img src="https://www.liferenu.co/hosted/images/25/5d5994cb76479280d172262f07d5d0/wrw.gif" class="Img-responsive">
-   <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="Img-responsive">
+  <img src="/images/expert-ffv2.gif" class="Img-responsive">
+   <img src="/images/Bounce-arrow-ffv2.gif" class="Img-responsive">
        </div>
    </div>
    
@@ -4234,7 +4234,7 @@ Cortisol does have some positive benefits.</p>
   <div class="eigh5">
      <p>And it boosts your energy so you can handle whatever it is causing the stress and restores balance afterward</p>
 	 <p>Cortisol can come in very handy when you need it.</p>
-   <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+   <img src="/images/Bounce-arrow-ffv2.gif" class="img-responsive">
 	 </div>
 	  </div>
    
@@ -4289,7 +4289,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   
     <div class="col-sm-6">
     <div class="nin3">
-	<img src="https://www.liferenu.co/hosted/images/cb/e7cb16d4034b46baefb3c2295f5f15/design444.jpg" class="img-responsive">
+	<img src="/images/designfor-ffv2.jpg" class="img-responsive">
    </div>
   </div>
   
@@ -4314,7 +4314,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   <div class="nin5">
   <div class="col-sm-4">
   <div class="nin6">
-   <img src="https://www.liferenu.co/hosted/images/f5/9c203f6405458b9e6ee514dd5e7b11/8445.png" class="img-responsive">
+   <img src="/images/tem-ffv2.png" class="img-responsive">
   </div>
 	 </div>
   
@@ -4350,7 +4350,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   
   <div class="col-sm-4">
   <div class="nin10">
-	 <img src="https://www.liferenu.co/hosted/images/bd/e82a9fe6fa4b4b8cc9a5cf35357f40/dsf44.jpg" class="img-responsive"> 
+	 <img src="/images/potent-ffv2.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -4390,7 +4390,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   <div class="twe8">
       <div class="col-sm-6">
   <div class="twe10">
-	 <img src="https://www.liferenu.co/hosted/images/10/3138b0ea754e2e9f78ee8d215351ed/high_stress.png" class="img-responsive"> 
+	 <img src="/images/high_stress-ffv2.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -4461,7 +4461,7 @@ More Being Added <span>Every Day</span></h2>
 	 </div>
 	  <div class="col-sm-5">
   <div class="twe10">
-	 <img src="https://www.liferenu.co/hosted/images/b8/092af41f2240a48507465428cb3673/6800.png" class="img-responsive"> 
+	 <img src="/images/every-ffv2.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -4506,7 +4506,7 @@ More Being Added <span>Every Day</span></h2>
     
 	  <div class="col-sm-5">
   <div class="img23">
-	 <img src="https://www.liferenu.co/hosted/images/b6/33eb18ea7f4e96abdf76f1df1e6548/4545.png" class="img-responsive"> 
+	 <img src="/images/hot-ffv2.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -4690,7 +4690,7 @@ That's a great question…
 	 </div>
 	  <div class="col-sm-6">
   <div class="tp4">
-	 <img src="https://www.liferenu.co/hosted/images/e7/5d58a68e5d4a7092a3344f64cf623b/6800555.png" class="img-responsive"> 
+	 <img src="/images/therapy-ffv2.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -4715,7 +4715,7 @@ That's a great question…
     
 	  <div class="col-sm-5">
   <div class="tp8">
-	 <img src="https://www.liferenu.co/hosted/images/88/c41758365141c7b2c0dc1c16d960fe/5184.jpg" class="img-responsive"> 
+	 <img src="/images/smallquestionmark-ffv2.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -4788,7 +4788,7 @@ When that happens...</p>
 	 </div>
 	  <div class="col-sm-6">
   <div class="tm4">
-	 <img src="https://www.liferenu.co/hosted/images/3b/20b0f8e4f5456cb4bf569b5ba9d904/oil.jpg" class="img-responsive"> 
+	 <img src="/images/oil-ffv2.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -4813,7 +4813,7 @@ When that happens...</p>
     
 	  <div class="col-sm-5">
   <div class="tm4">
-	 <img src="https://www.liferenu.co/hosted/images/3c/c7578129294dcf807de9c86b500dea/584.jpg" class="img-responsive"> 
+	 <img src="/images/veg-ffv2.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -5422,7 +5422,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	  
 	 <div class="col-sm-5">
 	  <div class="twa3">
-	 <img src="https://www.liferenu.co/hosted/images/7b/b9b1e5664d4873b4a072736d259790/55.png" class="img-responsive">
+	 <img src="/images/handsel-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -5457,7 +5457,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	
 	 <div class="col-sm-5">
 	  <div class="tt3">
-	 <img src="https://www.liferenu.co/hosted/images/98/fe35f1d9204c7a96b342d5443ef9d2/babybelly.jpg" class="img-responsive">
+	 <img src="/images/babybelly-ffv2.jpg" class="img-responsive">
 	  </div>
 	  </div>
 	
@@ -5516,7 +5516,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	  
 	 <div class="col-sm-5">
 	  <div class="taa3">
-	 <img src="https://www.liferenu.co/hosted/images/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png" class="img-responsive">
+	 <img src="/images/3-bottles-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -5552,7 +5552,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	
 	 <div class="col-sm-5">
 	  <div class="tx3">
-	 <img src="https://www.liferenu.co/hosted/images/52/686e3da2b2400481e49d64a7909f0c/595.png" class="img-responsive">
+	 <img src="/images/corsitol-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	
