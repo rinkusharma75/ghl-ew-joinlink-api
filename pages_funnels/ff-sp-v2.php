@@ -796,7 +796,7 @@ ul {
 
 
 .section16 {
-    background: url(https://www.liferenu.co/hosted/images/e8/433e8a40594c0cbe7ec6ce82a3b30a/55484.png);
+    background: url(/images/leaf-ffv2.png);
     padding: 35px 0 35px 0;
 }
 .sixt h1 {
@@ -4856,7 +4856,7 @@ is what spikes your cortisol. </h3>
 	 </div>
 	  <div class="col-sm-6">
   <div class="tm4">
-	 <img src="https://www.liferenu.co/hosted/images/90/cb96f9155e41f1be4c2c8633380b82/food.png" class="img-responsive"> 
+	 <img src="/images/foodtran-ffv2.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -4936,7 +4936,7 @@ But it's not all bad news…</p>
   
    <div class="col-sm-6">
     <div class="tk3">
-	<img src="https://www.liferenu.co/hosted/images/bb/d60aa52d3945b1afa9cd06d2376512/5787.png" class="img-responsive">
+	<img src="/images/oh-ffv2.png" class="img-responsive">
    </div>
   </div>
   
@@ -4980,7 +4980,7 @@ But it's not all bad news…</p>
  <div class="col-sm-12">
 	  
   <div class="tk13">
-     <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+     <img src="/images/Bounce-arrow-ffv2.gif" class="img-responsive">
  </div>
  
 	 </div>
@@ -4997,7 +4997,7 @@ But it's not all bad news…</p>
   
    <div class="col-sm-6">
     <div class="fk3">
-	<img src="https://www.liferenu.co/hosted/images/d7/27c7432af64168a3342000995ea70a/445.png" class="img-responsive">
+	<img src="/images/style-ffv2.png" class="img-responsive">
    </div>
   </div>
   
@@ -5047,7 +5047,7 @@ But it's not all bad news…</p>
   
      <div class="col-sm-6">
     <div class="sk3">
-	<img src="https://www.liferenu.co/hosted/images/67/857b2c57724aa39841f13a06a6282d/356.png" class="img-responsive">
+	<img src="/images/octs-ffv2.png" class="img-responsive">
    </div>
   </div>
  
@@ -5119,7 +5119,7 @@ Tribulus was found to have profound effects on the circulating levels of Cortiso
       
      <div class="col-sm-5">
     <div class="sk3">
-	<img src="https://www.liferenu.co/hosted/images/52/4efb41cfc4455580158fd5c878a5bc/eee.png" class="img-responsive">
+	<img src="/images/horny-ffv2.png" class="img-responsive">
    </div>
   </div>
   
@@ -5192,7 +5192,7 @@ And you’ll see it a lot in supplements that are marketed as “natural sexual 
   
       <div class="col-sm-5">
     <div class="sk3">
-	<img src="https://www.liferenu.co/hosted/images/d7/6fc740e4374ee992d7504521d2c204/2588.png" class="img-responsive">
+	<img src="/images/chrysin-ffv2.png" class="img-responsive">
    </div>
   </div>
   
@@ -5218,7 +5218,7 @@ And you’ll see it a lot in supplements that are marketed as “natural sexual 
     
       <div class="col-sm-5">
     <div class="sk3">
-	<img src="https://www.liferenu.co/hosted/images/8e/c3516df6cc4ae5b0a51b75ed6227ed/5465.png" class="img-responsive">
+	<img src="/images/nutritionleaf-ffv2.png" class="img-responsive">
    </div>
   </div>
   
@@ -5277,20 +5277,20 @@ And you’ll see it a lot in supplements that are marketed as “natural sexual 
 	
 	  <div class="col-sm-4">
 	    <div class="cc12">
-	   <img src="https://www.liferenu.co/hosted/images/09/d87adab3ec4010a8d64a674ff5bb4b/berr.png" class="img-responsive">
+	   <img src="/images/berry-ffv2.png" class="img-responsive">
      	</div>
 	</div>
 	
 	
 	  <div class="col-sm-4">
 	    <div class="cc12">
-	    <img src="https://www.liferenu.co/hosted/images/b4/7dbd423c5049f088360bf1ad95ee9a/5655.png" class="img-responsive">
+	    <img src="/images/cissus-ffv2.png" class="img-responsive">
      	</div>
 	</div>
 	
 	  <div class="col-sm-4">
 	    <div class="cc12">
-	    <img src="https://www.liferenu.co/hosted/images/85/71a96eb4284878a6c3d6392d90eabb/353.png" class="img-responsive">
+	    <img src="/images/nutrients-ffv3.png" class="img-responsive">
      	</div>
 	</div>
 	
