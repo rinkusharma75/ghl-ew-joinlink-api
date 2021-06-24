@@ -3723,7 +3723,7 @@ squashing this hormone without you ever knowing.
 	<p>And because we need less. It’s actually a <strong>LOT easier.</strong></p>
 	<p>You’ll discover how to restore your testosterone to healthy <strong>levels in as little as 28 days.</strong> Using nothing more than a few simple foods that you can get at just about any corner market.</p>
 	<p>Allowing you to quickly and easily turn up your fat burning metabolism…</p>
-	<img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+	<img src="/images/Bounce-arrow-ffv2.gif" class="img-responsive">
 	</div>
 	 
 	
