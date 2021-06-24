@@ -1879,7 +1879,7 @@ ul {
 
 
 .section36 {
-    background: url(https://www.liferenu.co/hosted/images/c2/c88e4b723a4ef0a814435a2cb16300/3w4ew.png);
+    background: url(/images/bgimage-ffv2.png);
     padding: 25px 0 25px 0;
 }
 
@@ -1965,7 +1965,7 @@ ul {
 
 
 .section37 {
-    background: url(https://www.liferenu.co/hosted/images/20/ace054211644519ac48815735998f8/11215.png);
+    background: url(/images/bannerflower-ffv2.png);
 }
 
 
@@ -2006,14 +2006,14 @@ ul {
     left: 12%;
 }
 .section39 {
-    background: url(https://www.liferenu.co/hosted/images/e6/e794ed90744bccba227f420ea1df48/52659.png);
+    background: url(/images/banner-Chrysin-ffv2.png);
 	
     padding: 0 0 50px 0
 }
 
 
 .section40 {
-    background: url(https://www.liferenu.co/hosted/images/af/043fa3e92e43b8b1ed438653ccd2f2/32262.png);
+    background: url(/images/bgleaf-ffv2.png);
 }
 
 
@@ -2107,7 +2107,7 @@ ul {
 
 
 .section43 {
-    background: url(https://www.liferenu.co/hosted/images/27/25aa28ed894ff59365fccff8254ff9/56565.png);
+    background: url(/images/bgbanner-ffv2.png);
 }
 .text143 h1 {
     padding: 30px 0 0px 25px;
