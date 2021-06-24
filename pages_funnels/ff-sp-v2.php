@@ -219,7 +219,7 @@ ul {
 
 
 .sectionfifth {
-    background: url(https://www.liferenu.co/hosted/images/21/1e6858f93f427d87c41e0672eb5521/pattern-2.png);
+    background: url(/images/pattern-ffv2.png);
     padding: 0 0 25px 0;
 	padding: 0 100px 0 100px;
 }
@@ -394,7 +394,7 @@ ul {
 
 
 .sectionnine {
-    background: url(https://www.liferenu.co/hosted/images/f7/f2d8286809406b9b97dd6e3c0911f2/bg-images-for-sss.jpg);
+    background: url(/images/bg-images-ffv2.jpg);
 	
 }
 
@@ -541,7 +541,7 @@ ul {
 
 
 .section12 {
-    background: url(https://www.liferenu.co/hosted/images/82/ee19da77734ed99507a186f41dd1bd/289.png);
+    background: url(/images/banner-ffv2.png);
 	padding: 0 0 20px 0;
 }
 .twe {
@@ -1129,7 +1129,7 @@ ul {
 
 
 .section20 {
-    background: url(https://www.liferenu.co/hosted/images/93/125fd9693940eb8d14f775d9c1896d/55484.png);
+    background: url(/images/leaf-ffv2.png);
     padding: 50px 0 30px 0;
 }
 
@@ -1277,7 +1277,7 @@ ul {
 
 
 .section23 {
-    background: url(https://www.liferenu.co/hosted/images/54/468a0f2e73492ebbb12b8f983f5f12/shape3.png);
+    background: url(/images/shape-ffv2.png);
     background-repeat: no-repeat;
     margin: 0px 0 0 0;
 }
@@ -1315,7 +1315,7 @@ ul {
 
 
 .section24 {
-    background: url(https://www.liferenu.co/hosted/images/36/cf4cf00871454fa08adab045572f52/548.png);
+    background: url(/images/healthy-ffv2.png);
 	padding: 0px 0 80px 0;
 }
 .text21 h2 {
@@ -1416,7 +1416,7 @@ ul {
 
 
 .section26 {
-    background: url(https://www.liferenu.co/hosted/images/e1/05bc752d4d4414a88880819b0d61a0/question-mark-1872665_1920.jpg);
+    background: url(/images/question-mark-ffv2.jpg);
 	background-attachment: fixed;
 	
 }
@@ -1489,7 +1489,7 @@ ul {
 
 
 .section28 {
-    background: url(https://www.liferenu.co/hosted/images/5e/97c0cf065d4171bdb6d468e316680c/69895.jpg);
+    background: url(/images/cortisol-ffv2.jpg);
 }
 
 .text43 {
@@ -1600,7 +1600,7 @@ ul {
 
 .section30 {
     /* border: azure; */
-    background: url(https://www.liferenu.co/hosted/images/e5/f9053d252547dcb0a7514066124881/9595.png);
+    background: url(/images/redwhite-ffv2.png);
     background-repeat: no-repeat;
     padding-top: 70px;
     padding-bottom: 70px;
@@ -1825,7 +1825,7 @@ ul {
 
 
 .section34 {
-    background: url(https://www.liferenu.co/hosted/images/53/ac0f6e2a1d4f01a31e2fb498fdfb9f/45.png);
+    background: url(/images/bannerflower-ffv3.png);
     padding: 0 0 30px 0;
 	background-attachment: fixed;
 }
