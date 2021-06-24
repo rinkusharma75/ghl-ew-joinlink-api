@@ -6258,21 +6258,21 @@ Because remember, your order is also covered by our 60 Day, “absolutely amazed
 	 
 	<div class="col-sm-4">
 	<div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/4d/dff31549b24a34bed416bc65a178b3/7.png" class="img-responsive">
+	<img src="/images/seven-ffv2.png" class="img-responsive">
 	<p>Start noticing how much more energetic you feel</p>
 	</div>
 	</div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/3e/8f547b63df45a68dd93aeeac9bca2f/8.png" class="img-responsive">
+	<img src="/images/eight-ffv2.png" class="img-responsive">
 	<p>How fat from your “trouble spots” magically starts to melt away</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/7e/d3f0d41ddd49a486bf090e1f2ccbda/9.png" class="img-responsive">
+	<img src="/images/nine-ffv2.png" class="img-responsive">
 	<p>How much more confident and 
 sexy you feel</p>
 	</div>
@@ -6285,14 +6285,14 @@ sexy you feel</p>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/9c/a57dceda1e448d86251dd9ebc32c46/10.png" class="img-responsive">
+	<img src="/images/ten-ffv2.png" class="img-responsive">
 	<p>And if for any reason you’re not happy with your results using Female Factor</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/47/bf359468f1440a908ed79c0e8b89c1/11.png" class="img-responsive">
+	<img src="/images/eleven-ffv2.png" class="img-responsive">
 	<p>Simply email or call our friendly U.S. Based Customer Support Team 24/7
 </p>
 	</div>
@@ -6300,7 +6300,7 @@ sexy you feel</p>
 	 
 	  <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/6b/e89210059f49dfa869226d244fa7c5/12.png" class="img-responsive">
+	<img src="/images/twelve-ffv2.png" class="img-responsive">
 	<p>And you’ll receive a prompt and immediate refund with zero questions asked
 </p>
 	</div>
@@ -6338,7 +6338,7 @@ sexy you feel</p>
 	 
 	  <div class="col-sm-4">
 	  <div class="twet1">
-     <img src="https://www.liferenu.co/hosted/images/d0/f080fd73ee47bda68bdf5a552cf0de/9655.png" class="img-responsive">
+     <img src="/images/fashion-ffv2.png" class="img-responsive">
 	 	</div>
 
 	 </div> 
@@ -6361,7 +6361,7 @@ sexy you feel</p>
 			<div class="nwa19">
 	<div class="col-sm-2">	
 	<div class="nwa9">
-		 <img src="https://www.liferenu.co/hosted/images/96/3f70d7065442c8bab51b3cfb2b9246/EMail.png" class="img-responsive">
+		 <img src="/images/email-ffv2.png" class="img-responsive">
 	</div>
 	</div>
 	
