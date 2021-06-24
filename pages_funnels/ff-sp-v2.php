@@ -3583,7 +3583,7 @@ squashing this hormone without you ever knowing.
 	
 	 <div class="col-sm-6">
   <div class="fifth4">
-  <img src="https://www.liferenu.co/hosted/images/1f/a5be50edad44d19a40209fd3741139/bruce-mars-tj27cwu86Wk-unsplash.jpg" class="img-responsive">
+  <img src="/images/bruce-mars-ffv2.jpg" class="img-responsive">
    </div>
     </div>
 	
@@ -3605,7 +3605,7 @@ squashing this hormone without you ever knowing.
   
    <div class="col-sm-6">
   <div class="six4">
-  <img src="https://www.liferenu.co/hosted/images/97/c0b1ea574a47d780969e3ee2182ae6/107429862.jpg" class="img-responsive">
+  <img src="/images/women-ffv2.jpg" class="img-responsive">
    </div>
     </div>
   
@@ -3664,7 +3664,7 @@ squashing this hormone without you ever knowing.
    
     <div class="col-sm-6">
    <div class="six3">
-     <img src="https://www.liferenu.co/hosted/images/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png" class="img-responsive">
+     <img src="/images/3-bottles-ffv2.png" class="img-responsive">
   </div>
    </div>
   </div>
@@ -4361,7 +4361,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
 	  <div class="col-sm-12">
   <div class="nin11">
   <P>If there’s too much cortisol in your blood, you’ll continue to suffer from the effects of a slow metabolism and low energy..</p>
-  <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+  <img src="/images/Bounce-arrow-ffv2.gif" class="img-responsive">
 	 
 	</div>
 	 </div> 
@@ -5883,8 +5883,8 @@ Common Question…</h1>
 	
 	 <div class="col-sm-5">
 	  <div class="t33">
-	 <img src="https://www.liferenu.co/hosted/images/6e/a3a4c98cc940c28fd6cff43cd24fef/testosterone-blood-test-to-measure-testosterone-levels.jpg" class="img-responsive">
-	 <img src="https://www.liferenu.co/hosted/images/64/11bd627c0345629d3391aa66f83313/548648.png" class="img-responsive">
+	 <img src="/images/testosterone-blood-ffv2.jpg" class="img-responsive">
+	 <img src="/images/black-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	
@@ -5901,7 +5901,7 @@ Common Question…</h1>
   <div class="t31">
      <h1>That’s Why I Recommend You <span>Start With At Least 3 Bottles Of Female Factor</span> </h1>
          <p>And 6 bottles if you really want to see long-term changes… </p>
-		<img src="https://www.liferenu.co/hosted/images/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png" class="img-responsive">
+		<img src="/images/female-6-3-bottles-ffv2.png" class="img-responsive">
         <p><strong>Trust me,</strong> if you want to stay looking and feeling great…</p>
 		<p>If you want to flip the “on” switch to your metabolism, and the “off” switch to cortisol which will help you shred fat, improve your sex drive, kick start your energy, and rapidly improve your health.</p>
 		<p>Then you’re going to want to <strong>KEEP</strong> taking it.</p>
@@ -6409,7 +6409,7 @@ From Women Who Feel Powerless…</span> </h1>
 	  
              <div class="col-sm-4">
 	  <div class="nbw3">
-	 <img src="https://www.liferenu.co/hosted/images/e0/850a92c3514605a549011b83d2c2d2/4747.jpg" class="img-responsive">
+	 <img src="/images/stress-ffv2.jpg" class="img-responsive">
 	  </div>
 	  </div>
 
