@@ -2383,7 +2383,7 @@ ul {
 
 
 .section49 {
-    background: url(https://www.liferenu.co/hosted/images/c2/c88e4b723a4ef0a814435a2cb16300/3w4ew.png);
+    background: url(/images/bgimage-ffv2.png);
     padding: 25px 0 25px 0;
 }
 .kt22 {
@@ -6391,7 +6391,7 @@ From Women Who Feel Powerless…</span> </h1>
 	  
 	  <div class="col-sm-4">
 	  <div class="nxa3">
-	 <img src="https://www.liferenu.co/hosted/images/e0/ae9886437b4fb0969cf0c9148e0de9/64785.png" class="img-responsive">
+	 <img src="/images/gmail-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -6446,7 +6446,7 @@ Then just sit back and relax as the unique formula we’ve created goes to work 
 	 <div class="col-sm-12">
        	  <div class="col-sm-5">
 	  <div class="twet81">
-     <img src="https://www.liferenu.co/hosted/images/a7/c206727ebf46d499679c67c6f24935/Single-Bottle-4nd-variationn.png" class="img-responsive">
+     <img src="/images/single-Bottle-4nd-variationn-ffv2.png" class="img-responsive">
 	 	</div>
 
 	 </div> 
