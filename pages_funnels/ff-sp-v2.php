@@ -5685,7 +5685,7 @@ I don’t care how you get there, but you need to do it.</p>
 	  
 	 <div class="col-sm-5">
 	  <div class="paa3">
-	 <img src="https://www.liferenu.co/hosted/images/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png" class="img-responsive">
+	 <img src="/images/female-6-3-bottles-copy-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -5810,8 +5810,8 @@ And yes as women we need it too.</p>
 	
 	 <div class="col-sm-5">
 	  <div class="t23">
-	 <img src="https://www.liferenu.co/hosted/images/a9/c94a1c4759412ab656884740e05f09/Captureffff.png" class="img-responsive">
-	 <img src="https://www.liferenu.co/hosted/images/64/11bd627c0345629d3391aa66f83313/548648.png" class="img-responsive">
+	 <img src="/images/Capture-ffv2.png" class="img-responsive">
+	 <img src="/images/black-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	
@@ -5980,7 +5980,7 @@ Not just on where they source their ingredients and if they test them for purity
 	  
 	 <div class="col-sm-5">
 	  <div class="swa3">
-	 <img src="https://www.liferenu.co/hosted/images/61/ff840ea1b145a7aaefb0cf6e4c362a/245.png" class="img-responsive">
+	 <img src="/image/boosting-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	  </div>
@@ -5990,7 +5990,7 @@ Not just on where they source their ingredients and if they test them for purity
 	 <div class="zzz1">
 	 <div class="col-sm-5">
 	  <div class="swa3">
-	 <img src="https://www.liferenu.co/hosted/images/a0/99448ad6da4008b635e44f005fb2cb/8855.png" class="img-responsive">
+	 <img src="/images/factboosting-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	 
@@ -6023,7 +6023,7 @@ Not just on where they source their ingredients and if they test them for purity
   <div class="twa1">
 	<h3>Because there are literally zero testosterone supplements on the market that have been engineered to deliver the ideal ratio of testosterone BOOSTING and cortisol LOWERING nutrients.</h3>	
 	<h1>Specifically For Women</h1>	
-	<img src="https://www.liferenu.co/hosted/images/b3/974c41a8304018ae05ba5f4d9609ce/55478.jpg" class="img-responsive">
+	<img src="/images/nutrients-ffv2.jpg" class="img-responsive">
 	</div>
 	    </div>
 		 </div>
@@ -6047,7 +6047,7 @@ Not just on where they source their ingredients and if they test them for purity
 	<div class="col-sm-12">
 	 <div class="col-sm-4">
 	  <div class="xwa3">
-	 <img src="https://www.liferenu.co/hosted/images/f4/e6b6ab407142d18fa2af2cc6b85254/441.png" class="img-responsive">
+	 <img src="/images/fine-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	 
@@ -6094,7 +6094,7 @@ I used to pay when I was trying to figure all this out.</p>
 	  
 	 <div class="col-sm-5">
 	  <div class="xwa7">
-	 <img src="https://www.liferenu.co/hosted/images/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png" class="img-responsive">
+	 <img src="/images/3-bottles-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	   </div>
@@ -6121,7 +6121,7 @@ I used to pay when I was trying to figure all this out.</p>
 	<div class="col-sm-12">
 	 <div class="col-sm-5">
 	  <div class="pwa3">
-	 <img src="https://www.liferenu.co/hosted/images/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png" class="img-responsive">
+	 <img src="/images/female-3-bottles-copy-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	 
