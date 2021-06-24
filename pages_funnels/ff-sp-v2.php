@@ -109,7 +109,7 @@ ul {
 
 
 .sectionthird {
-    background-image: url(https://www.liferenu.co/hosted/images/c0/a299ed63414aed8098d741e00837fd/harmon_bg.png);
+    background-image: url(/images/harmon_bg-ffv3.png);
     background-color: rgb(244, 244, 244);
     padding-top: 20px;
     padding-bottom: 20px;
@@ -2457,7 +2457,7 @@ ul {
 
 
 .section51 {
-    background: url(https://www.liferenu.co/hosted/images/3a/ac9eb803e7467ca1dcaae760657868/4555.png);
+    background: url(/images/flower-ffv2.png);
 }
 
 .paa1 p {
@@ -3980,7 +3980,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
 	<div class="col-sm-4">
   <div class="forty4">
   
-  <img src="https://www.liferenu.co/hosted/images/09/74e7e9b9ce49f7ae48b433defaaaa9/44.jpg" class="Img-responsive">
+  <img src="/images/fat-ffv2.jpg" class="Img-responsive">
    </div>
        </div>
 	 <div class="col-sm-8">
@@ -4006,7 +4006,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
    </div>  
    <div class="col-sm-4">
     <div class="forty4">
-  <img src="https://www.liferenu.co/hosted/images/5a/680bb2faa14290a3317ad080ddbcce/4544.png" class="Img-responsive">
+  <img src="/images/exersize-ffv2.png" class="Img-responsive">
   
        </div>  
 	   </div>
@@ -4018,7 +4018,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
    <div class="forty10">
 	<div class="col-sm-4">
   <div class="forty4">
-   <img src="https://www.liferenu.co/hosted/images/b0/98a2410daf4d599bbbd90935cade82/514.png" class="Img-responsive">
+   <img src="/images/enjoy-ffv2.png" class="Img-responsive">
        </div>
 	   </div>
 	 <div class="col-sm-8">
@@ -4048,7 +4048,7 @@ You’ll Enjoy More Energy And Healthy Sex Drive
    </div>  
 	<div class="col-sm-4">
   <div class="forty4">
-   <img src="https://www.liferenu.co/hosted/images/46/bff067343449628694f72517b6ac0c/4747.jpg" class="Img-responsive">
+   <img src="/images/metabolism-ffv2.jpg" class="Img-responsive">
   
        </div>
 	
@@ -4074,7 +4074,7 @@ You’ll Enjoy More Energy And Healthy Sex Drive
 	 </div>
 	 <div class="col-sm-4">
 	 <div class="fift">
-	 <img src="https://www.liferenu.co/hosted/images/36/d47a39b9d74a7d88d921a29f82934f/shadow-efeect.png" class="img-responsive">
+	 <img src="/images/shadow-efeect-ffv2.png" class="img-responsive">
 	  </div>
 	 </div>
 	 
@@ -4136,7 +4136,7 @@ your metabolism simply can’t function properly.</p>
 	
 	<div class="col-sm-5">
   <div class="sixt1">
-    <img src="https://www.liferenu.co/hosted/images/5e/898592625c4028a28b0240a7b0414e/yyyyy.png" class="img-responsive">
+    <img src="/images/bodys-ffv2.png" class="img-responsive">
   </div>
     </div>
 	
@@ -4153,7 +4153,7 @@ your metabolism simply can’t function properly.</p>
   <div class="seve">
     <h1>However, A <span>Blood Test Only</span>Provides A
 Snapshot Of  <span>Your Cortisol Levels</span> </h1>
-	<img src="https://www.liferenu.co/hosted/images/36/a231b71de84ab59e72aba6989f723d/Cortisol-Testing-Test-Cortisol-Levels-Blood-Urine-Saliva.jpg" class="img-responsive">
+	<img src="/images/Cortisol-testing-ffv2.jpg" class="img-responsive">
     <h2>The Fact Is, <strong>Cortisol Levels</strong> Fluctuate Dramatically Throughout The Day</h2>
 	
 	<p>So depending on the kind of day you’re having and when you have your blood drawn. It could be
@@ -4188,21 +4188,21 @@ Cortisol does have some positive benefits.</p>
 	 
 	<div class="col-sm-4">
 	<div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/9b/1a9817092446d8be62f10cc4e5386c/fat.png" class="img-responsive">
+	<img src="/images/fat-ffv2.png" class="img-responsive">
 	<p>Cortisol manages how your body uses carbohydrates, fats, and proteins</p>
 	</div>
 	</div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/8a/a8f724af76423f82352542374cac54/in.png" class="img-responsive">
+	<img src="/images/in-ffv2.png" class="img-responsive">
 	<p>It keeps inflammation down</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/42/8a9374ffc3425b91253363560dda39/speed.png" class="img-responsive">
+	<img src="/images/speed-ffv2.png" class="img-responsive">
 	<p>Regulates your blood pressure</p>
 	</div>
      </div>
@@ -4215,14 +4215,14 @@ Cortisol does have some positive benefits.</p>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/b7/be63e1bf0a439d9d51ad7e6edec95b/blood.png" class="img-responsive">
+	<img src="/images/blood-ffv2.png" class="img-responsive">
 	<p>Increases your blood sugar when you need it</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/b7/137c30d08b4721ac5c08c24ada7743/sleep.png" class="img-responsive">
+	<img src="/images/sleep-ffv2.png" class="img-responsive">
 	<p>Controls your sleep/wake cycle</p>
 	</div>
      </div>
