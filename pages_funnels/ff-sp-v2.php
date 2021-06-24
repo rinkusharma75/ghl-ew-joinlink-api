@@ -2427,7 +2427,7 @@ ul {
 
 
 .section50 {
-    background: url(https://www.liferenu.co/hosted/images/6c/f55f4bf8fe49faac3dd5ce87d72a36/645585.png);
+    background: url(/images/bannergirlcover-ffv2.png);
     background-repeat: no-repeat;
     width: 100%;
     background-size: cover;
@@ -2603,7 +2603,7 @@ ul {
     padding-bottom: 20px;
     outline: none;
     background-color: rgb(255, 255, 255);
-    background-image: url(https://www.liferenu.co/hosted/images/33/e7f376365746c6a2c0f6e7ca69c599/3555488.png);
+    background-image: url(/images/stuff-ffv2.png);
     background-repeat: no-repeat;
 	padding: 10px 0 30px 0;
 }
@@ -2685,7 +2685,7 @@ ul {
 
 
 .section56 {
-    background: url(https://www.liferenu.co/hosted/images/a4/f21e547be0443eadd85a999d45ae0c/gvhwe0mu5dck.jpg);
+    background: url(/images/bannersear-ffv2.jpg);
     background-size: cover;
 }
 .tq1 {
@@ -2729,7 +2729,7 @@ ul {
     padding-bottom: 20px;
     background-color: rgb(255, 255, 255);
     outline: none;
-    background: url(https://www.liferenu.co/hosted/images/26/153e7b69e747e9b7cae00042f4d457/2366.png);
+    background: url(/images/gry-ffv2.png);
 }
 .t31 h1 {
     text-align: center;
@@ -2800,7 +2800,7 @@ ul {
 
 
 .section58 {
-    background: url(https://www.liferenu.co/hosted/images/d7/22d07b46b0422fb93225aa06e44b77/887.png);
+    background: url(/images/blueleaf-ffv2.png);
 }
 
 
@@ -3187,7 +3187,7 @@ ul {
 
 
 .section67 {
-    background: url(https://www.liferenu.co/hosted/images/fc/213365c4a949ea81bae57a9c00315e/484.png);
+    background: url(/images/wheat-ffv2.png);
     padding: 0 0 35px 0;
 }
 
@@ -3360,7 +3360,7 @@ $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://www.liferenu.co/hosted/images/f8/e2133d664b42d087cea8151fbc0350/3-bottles-copy.png';
+$ProdImg3 ='/images/3-bottles-copy-ffv2.png';
 
     $productnames6=array('Female Factor 6 Bottles');
 $sku6=array('FEMALE-FACTOR');
@@ -3369,7 +3369,7 @@ $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(117);
-$ProdImg6 = 'https://www.liferenu.co/hosted/images/54/e82b12e3ce40c0ac9955795747df47/6-bottles-copy.png';
+$ProdImg6 = '/images/6-bottles-copy-ffv2.png';
 
 $productnames1=array('Female Factor 1 Bottles');
 $sku1=array('FEMALE-FACTOR');
@@ -3378,7 +3378,7 @@ $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png';
+$ProdImg6 = '/images/Single-Bottle-1-copy-ffv2.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
@@ -3457,7 +3457,7 @@ It’s why energy levels stay low and why it feels as if every day is a draw</p>
   
    <div class="col-sm-6">
   <div class="secimg">
- <img src="https://www.liferenu.co/hosted/images/67/f7e4c050ad48a9bee2449639d5ee6f/5655.jpg" class="img-responsive">
+ <img src="/images/headinch-ffv2.jpg" class="img-responsive">
   </div>
   </div>
   
@@ -3519,7 +3519,7 @@ squashing this hormone without you ever knowing.
     </div>
   <div class="col-sm-6">
   <div class="forth2">
-  <img src="https://www.liferenu.co/hosted/images/e6/d17643a6b848ec88b8639279ab440e/brandless-jRmlMIjuJQE-unsplash.jpg" class="img-responsive">
+  <img src="/image3s/brandless-unsplash-ffv2.jpg" class="img-responsive">
    </div>
     </div>
 	
@@ -3530,7 +3530,7 @@ squashing this hormone without you ever knowing.
   </div>
   <div class="col-sm-6">
   <div class="forth4">
-  <img src="https://www.liferenu.co/hosted/images/48/32fa62ba464e798e9e3ccdbb99382e/Mich-CancerDiet.jpg" class="img-responsive">
+  <img src="/images/mich-cancerdiet-ffv2.jpg" class="img-responsive">
    </div>
     </div>
 	
