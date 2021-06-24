@@ -5636,7 +5636,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	
 	 <div class="col-sm-5">
 	  <div class="stt3">
-	 <img src="https://www.liferenu.co/hosted/images/bb/96a680105e49a2890c9e128317364a/562.png" class="img-responsive">
+	 <img src="/images/loseweight-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	
@@ -6171,7 +6171,7 @@ I used to pay when I was trying to figure all this out.</p>
 	  
 	  <div class="col-sm-4">
 	  <div class="nwa3">
-	 <img src="https://www.liferenu.co/hosted/images/01/122d0f2ac04a71b88077c12fdf97d7/100.png" class="img-responsive">
+	 <img src="/images/hundred-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
