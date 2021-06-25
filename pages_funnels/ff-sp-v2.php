@@ -3519,7 +3519,7 @@ squashing this hormone without you ever knowing.
     </div>
   <div class="col-sm-6">
   <div class="forth2">
-  <img src="/image3s/brandless-unsplash-ffv2.jpg" class="img-responsive">
+  <img src="/images/brandless-unsplash-ffv2.jpg" class="img-responsive">
    </div>
     </div>
 	
