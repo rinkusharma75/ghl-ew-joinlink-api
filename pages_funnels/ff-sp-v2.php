@@ -4134,7 +4134,7 @@ your metabolism simply can’t function properly.</p>
 	
 	<div class="col-sm-5">
   <div class="sixt1">
-    <img src="https://www.liferenu.co/hosted/images/5e/898592625c4028a28b0240a7b0414e/yyyyy.png" class="img-responsive">
+    <img src="/images/bodys-ffv2.png" class="img-responsive">
   </div>
     </div>
      </div>
