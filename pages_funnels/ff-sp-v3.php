@@ -10961,7 +10961,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
 	  <div class="col-sm-12">
   <div class="nin11">
   <P>If there’s too much cortisol in your blood, you’ll continue to suffer from the effects of a slow metabolism and low energy..</p>
-  <img src="/images/bounce-arrow-ffv3.gif" class="img-responsive">
+  <img src="/images/Bounce-arrow-ffv3.gif" class="img-responsive">
 	 
 	</div>
 	 </div> 
