@@ -2805,7 +2805,7 @@ b.itlic-two {
 .section52 {
     padding-top: 36px;
     padding-bottom: 26px;
-    background-color: rgb(215, 18, 133);
+/*     background-color: rgb(215, 18, 133); */
 }
 
 .specifics-head h2 {
