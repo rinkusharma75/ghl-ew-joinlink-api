@@ -13294,7 +13294,7 @@ It’s time to make a decision.</br></p>
                         <p>Because, when you walk away from this letter…</p>
                     </div>
                     <div class="bounce">
-                        <img src="images/Bounce-arrow-ffv3.gif">
+                        <img src="/images/Bounce-arrow-ffv3.gif">
                     </div>
                 </div>
 
@@ -13574,7 +13574,7 @@ It’s time to make a decision.</br></p>
                             <p>Allowing you to quickly and easily turn up your fat burning metabolism…</p>
                         </div>
                         <div class="bounce1">
-                            <img src="images/Bounce-arrow-ffv3.gif">
+                            <img src="/images/Bounce-arrow-ffv3.gif">
                         </div>
                     </div>
                 </div>
