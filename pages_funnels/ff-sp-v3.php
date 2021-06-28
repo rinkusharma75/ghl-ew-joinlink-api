@@ -14687,7 +14687,7 @@ It’s time to make a decision.</br></p>
 
                     <div class="col-sm-5">
                         <div class="sunflowering">
-                            <img src="/image/vegfood-ffv3.png">
+                            <img src="/images/vegfood-ffv3.png">
                         </div>
                     </div>
 
