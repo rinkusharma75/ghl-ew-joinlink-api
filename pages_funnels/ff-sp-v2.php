@@ -3971,6 +3971,8 @@ Just wait until I show you how to get this rogue hormone responsible for blockin
      <P>And this truth will allow you to put your testosterone issues far behind you once and for all. 
 By watching this carefully and taking to heart what I am revealing today...</p>
   <img src="/images/expert-ffv2.gif" class="Img-responsive">
+  </div>
+  <div class="forty39">
    <img src="/images/Bounce-arrow-ffv2.gif" class="Img-responsive">
        </div>
    </div>
