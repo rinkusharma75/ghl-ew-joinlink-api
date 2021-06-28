@@ -720,6 +720,14 @@ ul {
 .forty {
     margin: 80px 0 0 0;
 }
+.forty39 {
+    display: flex;
+    justify-content: center;
+    margin: 0 0 50px 0;
+}
+.forty39 img.Img-responsive {
+    width: 5%;
+}
 
 
 
