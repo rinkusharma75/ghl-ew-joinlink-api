@@ -2051,7 +2051,7 @@ ul {
 .cc112 h2 {
     font-size: 38px;
     font-weight: 500;
-    margin: 20px 37px 0px 100px;
+    margin: 20px 37px 40px 100px;
     color: #2f2f2f;
     line-height: 47px;
 }
@@ -2065,10 +2065,16 @@ ul {
     background: #a6a6a6;
     height: 2px;
     width: 27%;
-    top: 40%;
+    top: 20%;
     left: 10%;
 }
-
+.cc112 p {
+    font-size: 22px;
+    line-height: 31px;
+    font-weight: 500;
+    color: #474747;
+    margin: 20px 0 30px 100px;
+}
 
 
 
