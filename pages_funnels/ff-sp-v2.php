@@ -2236,7 +2236,9 @@ ul {
     padding: 0 0 20px 0;
 }
 hr.solid {
-  border-top: 3px solid #bbb;
+  border-top: 1px solid #fff;
+    width: 85%;
+    margin: 0 0 25px 70px;
 }
 	
 	
