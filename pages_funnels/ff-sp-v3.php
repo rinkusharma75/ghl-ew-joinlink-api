@@ -12916,7 +12916,7 @@ sexy you feel</p>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="/imageas/call-ffv3.png" class="img-responsive">
+	<img src="/images/call-ffv3.png" class="img-responsive">
 	<p>Simply email or call our friendly U.S. Based Customer Support Team 24/7
 </p>
 	</div>
