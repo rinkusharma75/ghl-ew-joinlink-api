@@ -3456,6 +3456,22 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?> 
 <header>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-6">
+                    <div class="logo">
+                        <img src="/images/logo.png">
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="need-help">
+                        <h3><span><i class="fa fa-question-circle" aria-hidden="true"></i></span> Need Any Help?</h3>
+                        <p>help@liferenu.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
        <div class="sectionfirst">
   <div class="container">
   <div class="row">
