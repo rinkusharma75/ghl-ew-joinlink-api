@@ -3,8 +3,21 @@
     background-color: #eeeeee;
     padding: 20px 0px 20px;
 }
-	 
-	 footer {
+	 .logo {
+
+margin: 12px 0 0 0;
+}
+
+.need-help {
+text-align: end;
+}
+
+.need-help h3 {
+font-style: italic;
+font-weight: 700;
+}
+
+ footer {
     margin-top: 0px;
     border: none;
 }
