@@ -3,6 +3,10 @@
     background-color: #eeeeee;
     padding: 20px 0px 20px;
 }
+	 .need-help h3 {
+font-style: italic;
+font-weight: 700;
+}
 	 .logo {
 
 margin: 12px 0 0 0;
