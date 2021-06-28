@@ -875,14 +875,15 @@ span.hilight1 {
 .nin4 {
     padding-top: 20px;
     padding-bottom: 20px;
-    margin: -134px auto 0px;
-    width: 85%;
+    width: 100%;
     max-width: 100%;
     outline: none;
-    background-color: rgb(255, 255, 255);
-    border-color: rgb(205, 18, 78);
+    background-color: #fff;
+    border-color: #d9d9d9;
     border-radius: 9px;
     box-shadow: 0px 3px 0px 0px #cd124e;
+   
+    border: 1px solid #d9d9d9;
 }
 
 
@@ -1007,7 +1008,7 @@ p.inste {
 
 .section19 {
     padding-top: 20px;
-    padding-bottom: 45px;
+    padding-bottom: 210px;
     background-color: rgb(215, 18, 133);
 }
 .blast-heading p {
@@ -7440,7 +7441,7 @@ background: #d71285;
 
 .nin4 {
     text-align: center;
-    margin: 45px 0 45px 0;
+    margin: -150px 0 45px 0;
 }
 .nin4 h2 {
     font-size: 44px;
@@ -9873,6 +9874,11 @@ hr.dashed {
     margin: 50px 0 0px 50px;
     padding: 0 0 -1px 0;
 }
+
+.section191 {
+    background: #fff;
+}
+
 	 
 	 
 	 
