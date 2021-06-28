@@ -2048,7 +2048,26 @@ ul {
     background: url(/images/bgleaf-ffv2.png);
 }
 
-
+cc112 h2 {
+    font-size: 38px;
+    font-weight: 500;
+    margin: 20px 37px 0px 100px;
+    color: #2f2f2f;
+    line-height: 47px;
+}
+.cc112 span {
+    font-weight: 700;
+    color: #d71285;
+}
+.cc112 h2:after {
+    content: "";
+    position: absolute;
+    background: #a6a6a6;
+    height: 2px;
+    width: 27%;
+    top: 40%;
+    left: 10%;
+}
 
 
 
@@ -5279,7 +5298,7 @@ And you’ll see it a lot in supplements that are marketed as “natural sexual 
   <div class="container">
   <div class="row">
        <div class="col-sm-12">
-	   <div class="cc11">
+	   <div class="cc112">
 	  <h2>Researchers Found That E.<span>Longifolia </span>Effectively Lowered Cortisol While Boosting Testosterone. 
  </h2>
 	  
