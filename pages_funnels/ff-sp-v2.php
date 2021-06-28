@@ -2048,7 +2048,7 @@ ul {
     background: url(/images/bgleaf-ffv2.png);
 }
 
-cc112 h2 {
+.cc112 h2 {
     font-size: 38px;
     font-weight: 500;
     margin: 20px 37px 0px 100px;
