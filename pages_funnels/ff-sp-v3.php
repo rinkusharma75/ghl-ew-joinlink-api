@@ -15260,7 +15260,7 @@ It’s time to make a decision.</br></p>
 
                     <div class="turneds-section clearfix">
                         <div class="turneds">
-                            <h2>We Developed A Formula That Turned Out To Be<br> <span class="hilight">Something Pretty Special</span></h2>
+                            <h2>We dd Developed A Formula That Turned Out To Be<br> <span class="hilight">Something Pretty Special</span></h2>
                         </div>
                     </div>
                     <div class="turneds-section clearfix">
