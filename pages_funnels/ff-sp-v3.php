@@ -12507,7 +12507,7 @@ Common Question…</h1>
 	
 	 <div class="col-sm-5">
 	  <div class="t33">
-	 <img src="/mages/testosteroneblood-ffv3.jpg" class="img-responsive">
+	 <img src="/images/testosteroneblood-ffv3.jpg" class="img-responsive">
 	 <img src="https://www.liferenu.co/hosted/images/64/11bd627c0345629d3391aa66f83313/548648.png" class="img-responsive">
 	  </div>
 	  </div>
@@ -12525,7 +12525,7 @@ Common Question…</h1>
   <div class="t31">
      <h1>That’s Why I Recommend You <span>Start With At Least 3 Bottles Of Female Factor</span> </h1>
          <p>And 6 bottles if you really want to see long-term changes… </p>
-		<img src="/mages/female-6-ffv3.png" class="img-responsive">
+		<img src="/images/female-6-ffv3.png" class="img-responsive">
         <p><strong>Trust me,</strong> if you want to stay looking and feeling great…</p>
 		<p>If you want to flip the “on” switch to your metabolism, and the “off” switch to cortisol which will help you shred fat, improve your sex drive, kick start your energy, and rapidly improve your health.</p>
 		<p>Then you’re going to want to <strong>KEEP</strong> taking it.</p>
@@ -15251,7 +15251,7 @@ It’s time to make a decision.</br></p>
 
     </div>
 
-<!--     <div class="section54">
+    <div class="section54">
 
         <div class="container">
             <div class="row">
@@ -15285,7 +15285,7 @@ It’s time to make a decision.</br></p>
             </div>
         </div>
 
-    </div> -->
+    </div>  
     <div class="section55">
 
         <div class="container">
