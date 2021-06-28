@@ -10568,7 +10568,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
   
    <div class="col-sm-12">
   <div class="forty31">
-   <img src="/mages/Bounce-arrow-ffv3.gif" class="Img-responsive">
+   <img src="/images/Bounce-arrow-ffv3.gif" class="Img-responsive">
     
       </div>
    </div> 
