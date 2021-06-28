@@ -144,6 +144,23 @@ ul {
     font-weight: 700;
 }
 
+.thir22 {
+    text-align: center;
+}
+.thir22 h2 {
+    font-size: 44px;
+    color: #fff;
+    margin: 20px 20px 15px 20px;
+	font-weight: 500;
+}
+.thir22 p {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    margin: 30px 0 44px 0;
+	font-family: lato;
+}
+
 
 
 
