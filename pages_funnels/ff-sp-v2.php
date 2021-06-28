@@ -5992,7 +5992,7 @@ Not just on where they source their ingredients and if they test them for purity
 	  
 	 <div class="col-sm-5">
 	  <div class="swa3">
-	 <img src="/image/boosting-ffv2.png" class="img-responsive">
+	 <img src="/images/boosting-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	  </div>
