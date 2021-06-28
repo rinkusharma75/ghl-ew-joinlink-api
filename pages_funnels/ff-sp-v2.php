@@ -1,4 +1,49 @@
  <style type="text/css">
+	 header {
+    background-color: #eeeeee;
+    padding: 20px 0px 20px;
+}
+	 
+	 footer {
+    margin-top: 0px;
+    border: none;
+}
+footer {
+    background-color: #292929;
+    padding: 35px 18px 30px;
+}
+.footer-logo {
+    width: 100%;
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+}
+.copyright {
+    width: 100%;
+}
+.copyright {
+    font-size: 92%;
+}
+.terms-list {
+    width: 100%;
+}
+.terms-list {
+    text-align: center;
+}
+.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: #ffff;
+}
+.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
+.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
 .sectionfirst {
     background: #E7E7E7;
     padding: 0 0 20px 0;
