@@ -906,6 +906,12 @@ ul {
     text-align: center;
     margin: 0 0 60px 0;
 }
+.eig1:hover {
+    border: dashed 2px #424242;
+    box-shadow: 0 4px 8px 0 rgb(0 0 0 / 20%), 0 6px 20px 0 rgb(0 0 0 / 19%);
+    background-color: white;
+}
+
 .eig1 p {
     text-align: center;
     padding: 0px 0 0px 0px;
@@ -5992,7 +5998,7 @@ Not just on where they source their ingredients and if they test them for purity
 	  
 	 <div class="col-sm-5">
 	  <div class="swa3">
-	 <img src="/images/boosting-ffv2.png" class="img-responsive">
+	 <img src="/image/boosting-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	  </div>
@@ -6495,7 +6501,10 @@ It’s time to make a decision.</br></p>
                     <p>Copyright © 2020 LifeRenu - All Rights Reserved</p>
                 </div>
                 <div class="terms-list">
-                  
+                    <ul>
+<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+                            <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+                    </ul>
                 </div>
             </div>
         </div>
