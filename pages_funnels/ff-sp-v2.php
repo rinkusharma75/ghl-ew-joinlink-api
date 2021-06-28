@@ -900,11 +900,12 @@ ul {
 }
 .eig1 p {
     text-align: center;
-    padding: 0px 0 90px 0px;
+    padding: 0px 0 0px 0px;
     font-size: 18px;
     line-height: 25px;
     font-weight: 500;
     color: #2f2f2f;
+	height: 150px;
 }
 .eig1 img.img-responsive {
     width: 20%;
@@ -914,6 +915,8 @@ ul {
 .eig1 {
     border: 0px solid;
     background: #fff;
+	margin: 0px 0 35px 0;
+}
 }
 
 .eigh6 h1 {
@@ -5979,7 +5982,7 @@ Not just on where they source their ingredients and if they test them for purity
 	  
 	 <div class="col-sm-5">
 	  <div class="swa3">
-	 <img src="/images/boosting-ffv2.png" class="img-responsive">
+	 <img src="/image/boosting-ffv2.png" class="img-responsive">
 	  </div>
 	  </div>
 	  </div>
