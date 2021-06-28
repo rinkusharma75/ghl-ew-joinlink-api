@@ -869,6 +869,22 @@ span.hilight1 {
 .certainly-section.clearfix .col-sm-7 {
     margin-top: 30px;
 }
+.nin5 {
+    margin: 65px 0 0 0;
+}
+.nin4 {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: -134px auto 0px;
+    width: 85%;
+    max-width: 100%;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    border-color: rgb(205, 18, 78);
+    border-radius: 9px;
+    box-shadow: 0px 3px 0px 0px #cd124e;
+}
+
 
 .commons.clearfix {
     width: 85%;
@@ -10736,7 +10752,7 @@ your metabolism simply can’t function properly.</p>
 </p>
 	<p>Because those are the women whose testosterone levels have been suppressed the MOST and for the longest time.
 </p>
-	<p>Sound good? Ok, <strong> Let' Dive in...<strong></p>
+	<p>Sound good? Ok, <strong> Let' Dive in...</strong></p>
 	<p>Let’s start by revealing the #1 hidden reason so many women suffer from low levels of testosterone...</p>
 	<h3> You know the ONE hormone I’ve been telling you about?</h3>
 	<p>So what is it? <strong>Cortisol...</strong> Now you may be wondering…</p>
