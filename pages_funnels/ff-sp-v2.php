@@ -2226,7 +2226,20 @@ ul {
 
 
 
-
+    
+	
+	.tw13 h3 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+    padding: 0 0 20px 0;
+}
+hr.solid {
+  border-top: 3px solid #bbb;
+}
+	
+	
 
 .section45 {
     background: #EBEAEA;
@@ -5439,7 +5452,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	 <p>Which means you have to eat a lot of it to even get close to the clinical dose used in the research.</p>
 	 <h3>Not impossible, but not very inconvenient.</h3>
 	<p>Plus, running around from grocery store to grocery store wasn’t fun. That just adds more stress...and who needs that? So then I tried supplements. And honestly, this was a LOT easier, but it was still a BIG pain. It was impossible to find ANYTHING with all 7 of these nutrients. </p>
-	 
+	 <hr class="solid">
 	 </div>
 	 
 	  <div class="col-sm-12">
