@@ -616,7 +616,7 @@ ul {
     width: 44%;
     background: #000;
     left: 27%;
-    top: 24cv%;
+    top: 25%;
 }
 .thir p:after {
     content: "";
