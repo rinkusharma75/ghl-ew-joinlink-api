@@ -922,7 +922,7 @@ p.inste {
 .section17 {
     padding-top: 40px;
     padding-bottom: 80px;
-    background-color: rgb(215, 18, 133);
+   background: #fff;
 }
 .hormons-head p {
     font-size: 52px;
@@ -7074,9 +7074,9 @@ background: #d71285;
     position: absolute;
     height: 1px;
     background: #2f2f2f;
-    width: 40%;
+    width: 30%;
     left: 3%;
-    top: 54%;
+    top: 45%;
 }
 .forty11 {
     margin: 75px 0 0 0;
@@ -7094,7 +7094,7 @@ background: #d71285;
     color: #2f2f2f;
 }
 .forty {
-    margin: 80px 0 0 0;
+    margin: 35px 0 0 0;
 }
 .forty31 {
     width: 10%;
@@ -7305,6 +7305,8 @@ background: #d71285;
 .eig1 {
     border: 0px solid;
     background: #fff;
+    height: 300px;
+    margin: 0px 0 40px 0;
 }
 
 .eigh6 h1 {
@@ -7397,9 +7399,10 @@ background: #d71285;
     font-size: 36px;
     line-height: 47px;
     font-weight: 500;
+	color: #fff;
 }
 .nin1 {
-    border: 2px dashed;
+    border: 2px dashed #fff;
     display: inline-block;
     padding: 40px 0 40px 0;
 }
@@ -7411,6 +7414,7 @@ background: #d71285;
 }
 .nin2 li {
     padding: 20px 0 0 0;
+	color: #fff;
 }
 
 
@@ -7627,7 +7631,7 @@ background: #d71285;
     line-height: 57px;
     font-weight: 500;
     color: #000;
-    margin: 70px 85px 35px 85px;
+    margin: 70px 0px 35px 0px;
 }
 .sec1 p {
     font-size: 22px;
@@ -10904,7 +10908,15 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   
     </div>
 	</div>
+	</div>
+	</div>
+	</div>
 	
+	
+	
+	<div class="section191">
+  <div class="container">
+  <div class="row">
 	<div class="col-sm-12">
   <div class="nin4">
 	<h2>Here’s Why <span>This Is Important</span></h2>
