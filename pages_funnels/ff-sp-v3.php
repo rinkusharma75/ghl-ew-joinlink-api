@@ -10682,7 +10682,7 @@ You’ll Enjoy More Energy And Healthy Sex Drive
 	 </div>
 	 <div class="col-sm-4">
 	 <div class="fift">
-	 <img src="https://www.liferenu.co/hosted/images/36/d47a39b9d74a7d88d921a29f82934f/shadow-efeect.png" class="img-responsive">
+	 <img src="/images/shadow-ffv3.png" class="img-responsive">
 	  </div>
 	 </div>
 	 
@@ -10744,7 +10744,7 @@ your metabolism simply can’t function properly.</p>
 	
 	<div class="col-sm-5">
   <div class="sixt1">
-    <img src="https://www.liferenu.co/hosted/images/5e/898592625c4028a28b0240a7b0414e/yyyyy.png" class="img-responsive">
+    <img src="/images/body-ffv3.png" class="img-responsive">
   </div>
     </div>
 	
@@ -10761,7 +10761,7 @@ your metabolism simply can’t function properly.</p>
   <div class="seve">
     <h1>However, A <span>Blood Test Only</span> Provides A
 Snapshot Of  <span>Your Cortisol Levels</span> </h1>
-	<img src="https://www.liferenu.co/hosted/images/36/a231b71de84ab59e72aba6989f723d/Cortisol-Testing-Test-Cortisol-Levels-Blood-Urine-Saliva.jpg" class="img-responsive">
+	<img src="/images/blood-test-ffv3.jpg" class="img-responsive">
     <h2>The Fact Is, <strong>Cortisol Levels</strong> Fluctuate Dramatically Throughout The Day</h2>
 	
 	<p>So depending on the kind of day you’re having and when you have your blood drawn. It could be
@@ -10796,21 +10796,21 @@ Cortisol does have some positive benefits.</p>
 	 
 	<div class="col-sm-4">
 	<div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/9b/1a9817092446d8be62f10cc4e5386c/fat.png" class="img-responsive">
+	<img src="/images/proteins-ffv3.png" class="img-responsive">
 	<p>Cortisol manages how your body uses carbohydrates, fats, and proteins</p>
 	</div>
 	</div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/8a/a8f724af76423f82352542374cac54/in.png" class="img-responsive">
+	<img src="/images/down-ffv3.png" class="img-responsive">
 	<p>It keeps inflammation down</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/42/8a9374ffc3425b91253363560dda39/speed.png" class="img-responsive">
+	<img src="/images/blood-ffv3.png" class="img-responsive">
 	<p>Regulates your blood pressure</p>
 	</div>
      </div>
@@ -10823,14 +10823,14 @@ Cortisol does have some positive benefits.</p>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/b7/be63e1bf0a439d9d51ad7e6edec95b/blood.png" class="img-responsive">
+	<img src="/images/sugar-ffv3.png" class="img-responsive">
 	<p>Increases your blood sugar when you need it</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/b7/137c30d08b4721ac5c08c24ada7743/sleep.png" class="img-responsive">
+	<img src="/images/sleep-ffv3.png" class="img-responsive">
 	<p>Controls your sleep/wake cycle</p>
 	</div>
      </div>
@@ -10842,7 +10842,7 @@ Cortisol does have some positive benefits.</p>
   <div class="eigh5">
      <p>And it boosts your energy so you can handle whatever it is causing the stress and restores balance afterward</p>
 	 <p>Cortisol can come in very handy when you need it.</p>
-   <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+   <img src="/images/Bounce-arrow-ffv3.gif" class="img-responsive">
 	 </div>
 	  </div>
    
@@ -10897,7 +10897,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   
     <div class="col-sm-6">
     <div class="nin3">
-	<img src="https://www.liferenu.co/hosted/images/cb/e7cb16d4034b46baefb3c2295f5f15/design444.jpg" class="img-responsive">
+	<img src="/images/design-ffv3.jpg" class="img-responsive">
    </div>
   </div>
   
@@ -10922,7 +10922,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   <div class="nin5">
   <div class="col-sm-4">
   <div class="nin6">
-   <img src="https://www.liferenu.co/hosted/images/f5/9c203f6405458b9e6ee514dd5e7b11/8445.png" class="img-responsive">
+   <img src="/images/building-ffv3.png" class="img-responsive">
   </div>
 	 </div>
   
@@ -10958,7 +10958,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   
   <div class="col-sm-4">
   <div class="nin10">
-	 <img src="https://www.liferenu.co/hosted/images/bd/e82a9fe6fa4b4b8cc9a5cf35357f40/dsf44.jpg" class="img-responsive"> 
+	 <img src="/images/stress-ffv3.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -10969,7 +10969,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
 	  <div class="col-sm-12">
   <div class="nin11">
   <P>If there’s too much cortisol in your blood, you’ll continue to suffer from the effects of a slow metabolism and low energy..</p>
-  <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+  <img src="/images/Bounce-arrow-ffv3.gif" class="img-responsive">
 	 
 	</div>
 	 </div> 
@@ -10998,7 +10998,7 @@ And it's this excess cortisol that leads to <strong>Female Testosterone</strong>
   <div class="twe8">
       <div class="col-sm-6">
   <div class="twe10">
-	 <img src="https://www.liferenu.co/hosted/images/10/3138b0ea754e2e9f78ee8d215351ed/high_stress.png" class="img-responsive"> 
+	 <img src="/images/high-ffv3.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11069,7 +11069,7 @@ More Being Added <span>Every Day</span></h2>
 	 </div>
 	  <div class="col-sm-5">
   <div class="twe10">
-	 <img src="https://www.liferenu.co/hosted/images/b8/092af41f2240a48507465428cb3673/6800.png" class="img-responsive"> 
+	 <img src="/images/trigger-ffv3.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11114,7 +11114,7 @@ More Being Added <span>Every Day</span></h2>
     
 	  <div class="col-sm-5">
   <div class="img23">
-	 <img src="https://www.liferenu.co/hosted/images/b6/33eb18ea7f4e96abdf76f1df1e6548/4545.png" class="img-responsive"> 
+	 <img src="/images/muscle-ffv3.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11298,7 +11298,7 @@ That's a great question…
 	 </div>
 	  <div class="col-sm-6">
   <div class="tp4">
-	 <img src="https://www.liferenu.co/hosted/images/e7/5d58a68e5d4a7092a3344f64cf623b/6800555.png" class="img-responsive"> 
+	 <img src="/images/root-ffv3.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11323,7 +11323,7 @@ That's a great question…
     
 	  <div class="col-sm-5">
   <div class="tp8">
-	 <img src="https://www.liferenu.co/hosted/images/88/c41758365141c7b2c0dc1c16d960fe/5184.jpg" class="img-responsive"> 
+	 <img src="/images/me-ffv3.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11396,7 +11396,7 @@ When that happens...</p>
 	 </div>
 	  <div class="col-sm-6">
   <div class="tm4">
-	 <img src="https://www.liferenu.co/hosted/images/3b/20b0f8e4f5456cb4bf569b5ba9d904/oil.jpg" class="img-responsive"> 
+	 <img src="/images/oil-ffv3.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11421,7 +11421,7 @@ When that happens...</p>
     
 	  <div class="col-sm-5">
   <div class="tm4">
-	 <img src="https://www.liferenu.co/hosted/images/3c/c7578129294dcf807de9c86b500dea/584.jpg" class="img-responsive"> 
+	 <img src="/images/yogurt-ffv3.jpg" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11464,7 +11464,7 @@ is what spikes your cortisol. </h3>
 	 </div>
 	  <div class="col-sm-6">
   <div class="tm4">
-	 <img src="https://www.liferenu.co/hosted/images/90/cb96f9155e41f1be4c2c8633380b82/food.png" class="img-responsive"> 
+	 <img src="/images/food-ffv3.png" class="img-responsive"> 
 	 
 	</div>
 	 </div> 
@@ -11544,7 +11544,7 @@ But it's not all bad news…</p>
   
    <div class="col-sm-6">
     <div class="tk3">
-	<img src="https://www.liferenu.co/hosted/images/bb/d60aa52d3945b1afa9cd06d2376512/5787.png" class="img-responsive">
+	<img src="/images/flat-ffv3.png" class="img-responsive">
    </div>
   </div>
   
@@ -11588,7 +11588,7 @@ But it's not all bad news…</p>
  <div class="col-sm-12">
 	  
   <div class="tk13">
-     <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+     <img src="/images/Bounce-arrow-ffv3.gif" class="img-responsive">
  </div>
  
 	 </div>
@@ -11605,7 +11605,7 @@ But it's not all bad news…</p>
   
    <div class="col-sm-6">
     <div class="fk3">
-	<img src="https://www.liferenu.co/hosted/images/d7/27c7432af64168a3342000995ea70a/445.png" class="img-responsive">
+	<img src="/images/Life-ffv3.png" class="img-responsive">
    </div>
   </div>
   
@@ -11655,7 +11655,7 @@ But it's not all bad news…</p>
   
      <div class="col-sm-6">
     <div class="sk3">
-	<img src="https://www.liferenu.co/hosted/images/67/857b2c57724aa39841f13a06a6282d/356.png" class="img-responsive">
+	<img src="/images/made-ffv3.png" class="img-responsive">
    </div>
   </div>
  
@@ -11727,7 +11727,7 @@ Tribulus was found to have profound effects on the circulating levels of Cortiso
       
      <div class="col-sm-5">
     <div class="sk3">
-	<img src="https://www.liferenu.co/hosted/images/52/4efb41cfc4455580158fd5c878a5bc/eee.png" class="img-responsive">
+	<img src="/images/horny-ffv3.png" class="img-responsive">
    </div>
   </div>
   
@@ -11800,7 +11800,7 @@ And you’ll see it a lot in supplements that are marketed as “natural sexual 
   
       <div class="col-sm-5">
     <div class="sk3">
-	<img src="https://www.liferenu.co/hosted/images/d7/6fc740e4374ee992d7504521d2c204/2588.png" class="img-responsive">
+	<img src="/images/bee-ffv3.png" class="img-responsive">
    </div>
   </div>
   
@@ -11826,7 +11826,7 @@ And you’ll see it a lot in supplements that are marketed as “natural sexual 
     
       <div class="col-sm-5">
     <div class="sk3">
-	<img src="https://www.liferenu.co/hosted/images/8e/c3516df6cc4ae5b0a51b75ed6227ed/5465.png" class="img-responsive">
+	<img src="/images/plus-ffv3.png" class="img-responsive">
    </div>
   </div>
   
@@ -11885,20 +11885,20 @@ And you’ll see it a lot in supplements that are marketed as “natural sexual 
 	
 	  <div class="col-sm-4">
 	    <div class="cc12">
-	   <img src="https://www.liferenu.co/hosted/images/09/d87adab3ec4010a8d64a674ff5bb4b/berr.png" class="img-responsive">
+	   <img src="/images/berrias-ffv3.png" class="img-responsive">
      	</div>
 	</div>
 	
 	
 	  <div class="col-sm-4">
 	    <div class="cc12">
-	    <img src="https://www.liferenu.co/hosted/images/b4/7dbd423c5049f088360bf1ad95ee9a/5655.png" class="img-responsive">
+	    <img src="/images/every-ffv3.png" class="img-responsive">
      	</div>
 	</div>
 	
 	  <div class="col-sm-4">
 	    <div class="cc12">
-	    <img src="https://www.liferenu.co/hosted/images/85/71a96eb4284878a6c3d6392d90eabb/353.png" class="img-responsive">
+	    <img src="/images/trust-ffv3.png" class="img-responsive">
      	</div>
 	</div>
 	
@@ -12005,7 +12005,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	 
 	  <div class="col-sm-5">
   <div class="img13">
-	 <img src="https://www.liferenu.co/hosted/images/15/0776e33a2d486885bd29bd40179dd3/nutrients.jpg" class="img-responsive">
+	 <img src="/images/nutrients-ffv3.jpg" class="img-responsive">
 	 
 	 
 	 </div>
@@ -12053,7 +12053,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	  
 	 <div class="col-sm-5">
 	  <div class="twa3">
-	 <img src="https://www.liferenu.co/hosted/images/7b/b9b1e5664d4873b4a072736d259790/55.png" class="img-responsive">
+	 <img src="/images/hand-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -12088,7 +12088,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	
 	 <div class="col-sm-5">
 	  <div class="tt3">
-	 <img src="https://www.liferenu.co/hosted/images/98/fe35f1d9204c7a96b342d5443ef9d2/babybelly.jpg" class="img-responsive">
+	 <img src="/images/babybelly-ffv3.jpg" class="img-responsive">
 	  </div>
 	  </div>
 	
@@ -12147,7 +12147,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	  
 	 <div class="col-sm-5">
 	  <div class="taa3">
-	 <img src="https://www.liferenu.co/hosted/images/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png" class="img-responsive">
+	 <img src="/images/3-bottle-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -12183,7 +12183,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	
 	 <div class="col-sm-5">
 	  <div class="tx3">
-	 <img src="https://www.liferenu.co/hosted/images/52/686e3da2b2400481e49d64a7909f0c/595.png" class="img-responsive">
+	 <img src="/images/try-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	
@@ -12267,7 +12267,7 @@ Ok, so now let’s talk about the best way to get these nutrients and in the rig
 	
 	 <div class="col-sm-5">
 	  <div class="stt3">
-	 <img src="https://www.liferenu.co/hosted/images/bb/96a680105e49a2890c9e128317364a/562.png" class="img-responsive">
+	 <img src="/images/good-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	
@@ -12316,7 +12316,7 @@ I don’t care how you get there, but you need to do it.</p>
 	  
 	 <div class="col-sm-5">
 	  <div class="paa3">
-	 <img src="https://www.liferenu.co/hosted/images/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png" class="img-responsive">
+	 <img src="/images/3-bottles-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -12442,8 +12442,8 @@ And yes as women we need it too.</p>
 	
 	 <div class="col-sm-5">
 	  <div class="t23">
-	 <img src="https://www.liferenu.co/hosted/images/a9/c94a1c4759412ab656884740e05f09/Captureffff.png" class="img-responsive">
-	 <img src="https://www.liferenu.co/hosted/images/64/11bd627c0345629d3391aa66f83313/548648.png" class="img-responsive">
+	 <img src="/images/Capture-ffv3.png" class="img-responsive">
+	 <img src="/images/cortisol-ffv3.jpg" class="img-responsive">
 	  </div>
 	  </div>
 	
@@ -12515,8 +12515,8 @@ Common Question…</h1>
 	
 	 <div class="col-sm-5">
 	  <div class="t33">
-	 <img src="https://www.liferenu.co/hosted/images/6e/a3a4c98cc940c28fd6cff43cd24fef/testosterone-blood-test-to-measure-testosterone-levels.jpg" class="img-responsive">
-	 <img src="https://www.liferenu.co/hosted/images/64/11bd627c0345629d3391aa66f83313/548648.png" class="img-responsive">
+	 <img src="/images/testosteroneblood-ffv3.jpg" class="img-responsive">
+	 <img src="/images/whitebanner-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	
@@ -12533,7 +12533,7 @@ Common Question…</h1>
   <div class="t31">
      <h1>That’s Why I Recommend You <span>Start With At Least 3 Bottles Of Female Factor</span> </h1>
          <p>And 6 bottles if you really want to see long-term changes… </p>
-		<img src="https://www.liferenu.co/hosted/images/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png" class="img-responsive">
+		<img src="/images/female-6-ffv3.png" class="img-responsive">
         <p><strong>Trust me,</strong> if you want to stay looking and feeling great…</p>
 		<p>If you want to flip the “on” switch to your metabolism, and the “off” switch to cortisol which will help you shred fat, improve your sex drive, kick start your energy, and rapidly improve your health.</p>
 		<p>Then you’re going to want to <strong>KEEP</strong> taking it.</p>
@@ -12612,7 +12612,7 @@ Not just on where they source their ingredients and if they test them for purity
 	  
 	 <div class="col-sm-5">
 	  <div class="swa3">
-	 <img src="https://www.liferenu.co/hosted/images/61/ff840ea1b145a7aaefb0cf6e4c362a/245.png" class="img-responsive">
+	 <img src="/images/pack-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	  </div>
@@ -12622,7 +12622,7 @@ Not just on where they source their ingredients and if they test them for purity
 	 <div class="zzz1">
 	 <div class="col-sm-5">
 	  <div class="swa3">
-	 <img src="https://www.liferenu.co/hosted/images/a0/99448ad6da4008b635e44f005fb2cb/8855.png" class="img-responsive">
+	 <img src="/images/shop-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	 
@@ -12655,7 +12655,7 @@ Not just on where they source their ingredients and if they test them for purity
   <div class="twa1">
 	<h3>Because there are literally zero testosterone supplements on the market that have been engineered to deliver the ideal ratio of testosterone BOOSTING and cortisol LOWERING nutrients.</h3>	
 	<h1>Specifically For Women</h1>	
-	<img src="https://www.liferenu.co/hosted/images/b3/974c41a8304018ae05ba5f4d9609ce/55478.jpg" class="img-responsive">
+	<img src="/images/specal-ffv3.jpg" class="img-responsive">
 	</div>
 	    </div>
 		 </div>
@@ -12679,7 +12679,7 @@ Not just on where they source their ingredients and if they test them for purity
 	<div class="col-sm-12">
 	 <div class="col-sm-4">
 	  <div class="xwa3">
-	 <img src="https://www.liferenu.co/hosted/images/f4/e6b6ab407142d18fa2af2cc6b85254/441.png" class="img-responsive">
+	 <img src="/images/brain-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	 
@@ -12726,7 +12726,7 @@ I used to pay when I was trying to figure all this out.</p>
 	  
 	 <div class="col-sm-5">
 	  <div class="xwa7">
-	 <img src="https://www.liferenu.co/hosted/images/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png" class="img-responsive">
+	 <img src="/images/3-bottles-copy-2nd-variaon-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	   </div>
@@ -12753,7 +12753,7 @@ I used to pay when I was trying to figure all this out.</p>
 	<div class="col-sm-12">
 	 <div class="col-sm-5">
 	  <div class="pwa3">
-	 <img src="https://www.liferenu.co/hosted/images/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png" class="img-responsive">
+	 <img src="/images/female-6-3-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	 
@@ -12803,7 +12803,7 @@ I used to pay when I was trying to figure all this out.</p>
 	  
 	  <div class="col-sm-4">
 	  <div class="nwa3">
-	 <img src="https://www.liferenu.co/hosted/images/01/122d0f2ac04a71b88077c12fdf97d7/100.png" class="img-responsive">
+	 <img src="/images/bottles-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -12890,21 +12890,21 @@ Because remember, your order is also <strong>covered by our 60 Day,</strong> “
 	 
 	<div class="col-sm-4">
 	<div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/4d/dff31549b24a34bed416bc65a178b3/7.png" class="img-responsive">
+	<img src="/images/start-ffv2.png" class="img-responsive">
 	<p>Start noticing how much more energetic you feel</p>
 	</div>
 	</div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/3e/8f547b63df45a68dd93aeeac9bca2f/8.png" class="img-responsive">
+	<img src="/images/trouble-ffv3.png" class="img-responsive">
 	<p>How fat from your “trouble spots” magically starts to melt away</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/7e/d3f0d41ddd49a486bf090e1f2ccbda/9.png" class="img-responsive">
+	<img src="/images/much-ffv3.png" class="img-responsive">
 	<p>How much more confident and 
 sexy you feel</p>
 	</div>
@@ -12917,14 +12917,14 @@ sexy you feel</p>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/9c/a57dceda1e448d86251dd9ebc32c46/10.png" class="img-responsive">
+	<img src="/images/reason-ffv3.png" class="img-responsive">
 	<p>And if for any reason you’re not happy with your results using Female Factor</p>
 	</div>
      </div>
 	 
 	 <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/47/bf359468f1440a908ed79c0e8b89c1/11.png" class="img-responsive">
+	<img src="/images/call-ffv3.png" class="img-responsive">
 	<p>Simply email or call our friendly U.S. Based Customer Support Team 24/7
 </p>
 	</div>
@@ -12932,7 +12932,7 @@ sexy you feel</p>
 	 
 	  <div class="col-sm-4">
 	 <div class="eig1">
-	<img src="https://www.liferenu.co/hosted/images/6b/e89210059f49dfa869226d244fa7c5/12.png" class="img-responsive">
+	<img src="/images/prompt-ffv3.png" class="img-responsive">
 	<p>And you’ll receive a prompt and immediate refund with zero questions asked
 </p>
 	</div>
@@ -12970,7 +12970,7 @@ sexy you feel</p>
 	 
 	  <div class="col-sm-4">
 	  <div class="twet1">
-     <img src="https://www.liferenu.co/hosted/images/d0/f080fd73ee47bda68bdf5a552cf0de/9655.png" class="img-responsive">
+     <img src="/images/look-ffv3.png" class="img-responsive">
 	 	</div>
 
 	 </div> 
@@ -12993,7 +12993,7 @@ sexy you feel</p>
 			<div class="nwa19">
 	<div class="col-sm-2">	
 	<div class="nwa9">
-		 <img src="https://www.liferenu.co/hosted/images/96/3f70d7065442c8bab51b3cfb2b9246/EMail.png" class="img-responsive">
+		 <img src="/images/EMails-ffv3.png" class="img-responsive">
 	</div>
 	</div>
 	
@@ -13023,7 +13023,7 @@ From Women Who Feel Powerless…</span> </h1>
 	  
 	  <div class="col-sm-4">
 	  <div class="nxa3">
-	 <img src="https://www.liferenu.co/hosted/images/e0/ae9886437b4fb0969cf0c9148e0de9/64785.png" class="img-responsive">
+	 <img src="/images/gmail-ffv3.png" class="img-responsive">
 	  </div>
 	  </div>
 	  
@@ -13041,7 +13041,7 @@ From Women Who Feel Powerless…</span> </h1>
 	  
              <div class="col-sm-4">
 	  <div class="nbw3">
-	 <img src="https://www.liferenu.co/hosted/images/e0/850a92c3514605a549011b83d2c2d2/4747.jpg" class="img-responsive">
+	 <img src="/images/corstol-ffv3.jpg" class="img-responsive">
 	  </div>
 	  </div>
 
@@ -13078,7 +13078,7 @@ Then just sit back and relax as the unique formula we’ve created goes to work 
 	 <div class="col-sm-12">
        	  <div class="col-sm-5">
 	  <div class="twet81">
-     <img src="https://www.liferenu.co/hosted/images/a7/c206727ebf46d499679c67c6f24935/Single-Bottle-4nd-variationn.png" class="img-responsive">
+     <img src="/images/Single-ffv3.png" class="img-responsive">
 	 	</div>
 
 	 </div> 
