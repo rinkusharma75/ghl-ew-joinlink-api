@@ -9922,7 +9922,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
   
    <div class="col-sm-5">
   <div class="firstimg">
- <img src="https://www.liferenu.co/hosted/images/8d/2c8a31c5f04084945c9501adb99b81/25454.jpg" class="img-responsive">
+ <img src="/images/women-ffv3.jpg" class="img-responsive">
   </div>
   </div>
   
@@ -9944,7 +9944,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
   
        <div class="col-sm-5">
   <div class="secimg">
- <img src="https://www.liferenu.co/hosted/images/02/e09c56c3894fca91fb0396cf359e8f/45887.jpg" class="img-responsive">
+ <img src="/images/metabolism-ffv3.jpg" class="img-responsive">
   </div>
   </div>
   
@@ -9984,7 +9984,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 	
 	 <div class="col-sm-5">
   <div class="thir2">
- <img src="https://www.liferenu.co/hosted/images/4b/114c0960ad4ef6bf573e9a360e4cdb/24525.png" class="img-responsive">
+ <img src="/images/unfair-ffv3.png" class="img-responsive">
   </div>
   </div>
 	
@@ -10031,7 +10031,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
     </div>
   <div class="col-sm-6">
   <div class="forth2">
-  <img src="https://www.liferenu.co/hosted/images/9f/864e81ce0143b5bf588fa51c1b9ab6/54785.jpg" class="img-responsive">
+  <img src="/images/testosterone-ffv3.jpg" class="img-responsive">
    </div>
     </div>
 	
@@ -10077,7 +10077,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
   
    <div class="col-sm-5">
   <div class="fifth4">
-  <img src="https://www.liferenu.co/hosted/images/15/0776e33a2d486885bd29bd40179dd3/nutrients.jpg" class="img-responsive">
+  <img src="/images/eating-ffv3.jpg" class="img-responsive">
    </div>
     </div>
 	
@@ -10130,7 +10130,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
   
    <div class="col-sm-6">
   <div class="six4">
-  <img src="https://www.liferenu.co/hosted/images/86/2c8857cae24db0973b753e4b5e1ffa/Meal-planning-for-the-vegetarian-teen-resized.jpg" class="img-responsive">
+  <img src="/images/betrayal-ffv3.jpg" class="img-responsive">
    </div>
     </div>
   
@@ -10162,7 +10162,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
   <div class="six1">
    <div class="col-sm-4">
    <div class="six3">
-     <img src="https://www.liferenu.co/hosted/images/f3/67068c99ac44449d20f13af5da6203/LAB_7729.jpg" class="img-responsive">
+     <img src="/images/hormone-ffv3.jpg" class="img-responsive">
   </div>
    </div>
   
@@ -10220,7 +10220,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
    </div>
    <div class="col-sm-5">
    <div class="siz3">
-     <img src="https://www.liferenu.co/hosted/images/9f/864e81ce0143b5bf588fa51c1b9ab6/54785.jpg" class="img-responsive">
+     <img src="/images/testosterone-ffv3.jpg" class="img-responsive">
   </div>
    </div>
      </div>
@@ -10263,7 +10263,7 @@ Your Energy Up…</h2>
    </div>
    <div class="col-sm-4">
    <div class="siz4">
-     <img src="https://www.liferenu.co/hosted/images/f3/0cb65ee68b4745a30acac76f5d406b/dht_structure.png" class="img-responsive">
+     <img src="/images/structure-ffv3.png" class="img-responsive">
   </div>
    </div>
      </div>
@@ -10326,7 +10326,7 @@ Your Energy Up…</h2>
 	<p>And because we need less. It’s actually a <strong>LOT easier.</strong></p>
 	<p>You’ll discover how to restore your testosterone to healthy <strong>levels in as little as 28 days.</strong> Using nothing more than a few simple foods that you can get at just about any corner market.</p>
 	<p>Allowing you to quickly and easily turn up your fat burning metabolism…</p>
-	<img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="img-responsive">
+	<img src="/images/Bounce-arrow-ffv3.gif" class="img-responsive">
 	</div>
 	 
 	
@@ -10411,7 +10411,7 @@ the hidden reason why you can’t lose weight.</h5>
   
    <div class="col-sm-5">
   <div class="elv4">
-  <img src="https://www.liferenu.co/hosted/images/4a/3e2fe3a2574629b6a0a42685ff9619/58.png" class="img-responsive">
+  <img src="/images/foood-ffv3.png" class="img-responsive">
    </div>
     </div>
   
@@ -10535,7 +10535,7 @@ about this powerful message.
   <div class="row">
   <div class="col-sm-5">
   <div class="forty1">
-  <img src="https://www.liferenu.co/hosted/images/a4/aa4ebafdd04a7ebcf2d76737ef9d5d/3695.png">
+  <img src="/images/doctor-ffv3.png">
   </div>
    </div>
   
@@ -10572,11 +10572,11 @@ Just wait until I show you how to get this rogue hormone responsible for blockin
   <h2>You'll Finally Be Armed With The Truth</h2>
      <P>And this truth will allow you to put your testosterone issues far behind you once and for all. 
 By watching this carefully and taking to heart what I am revealing today...</p>
-  <img src="https://www.liferenu.co/hosted/images/25/5d5994cb76479280d172262f07d5d0/wrw.gif" class="Img-responsive">
+  <img src="/images/wrw-ffv3.gif" class="Img-responsive">
   
    <div class="col-sm-12">
   <div class="forty31">
-   <img src="https://www.liferenu.co/hosted/images/df/0e70859e4c4f9fb08e8a7e9c461b06/Bounce-arrow.gif" class="Img-responsive">
+   <img src="/images/Bounce-arrow-ffv3.gif" class="Img-responsive">
     
       </div>
    </div> 
@@ -10588,7 +10588,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
 	<div class="col-sm-4">
   <div class="forty4">
   
-  <img src="https://www.liferenu.co/hosted/images/09/74e7e9b9ce49f7ae48b433defaaaa9/44.jpg" class="Img-responsive">
+  <img src="/images/fat-ffv3.jpg" class="Img-responsive">
    </div>
        </div>
 	 <div class="col-sm-8">
@@ -10614,7 +10614,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
    </div>  
    <div class="col-sm-4">
     <div class="forty4">
-  <img src="https://www.liferenu.co/hosted/images/5a/680bb2faa14290a3317ad080ddbcce/4544.png" class="Img-responsive">
+  <img src="/images/strength-ffv3.png" class="Img-responsive">
   
        </div>  
 	   </div>
@@ -10626,7 +10626,7 @@ By watching this carefully and taking to heart what I am revealing today...</p>
    <div class="forty10">
 	<div class="col-sm-4">
   <div class="forty4">
-   <img src="https://www.liferenu.co/hosted/images/b0/98a2410daf4d599bbbd90935cade82/514.png" class="Img-responsive">
+   <img src="/images/enjoy-ffv3.png" class="Img-responsive">
        </div>
 	   </div>
 	 <div class="col-sm-8">
@@ -10656,7 +10656,7 @@ You’ll Enjoy More Energy And Healthy Sex Drive
    </div>  
 	<div class="col-sm-4">
   <div class="forty4">
-   <img src="https://www.liferenu.co/hosted/images/46/bff067343449628694f72517b6ac0c/4747.jpg" class="Img-responsive">
+   <img src="/images/cravings-ffv3 .jpg" class="Img-responsive">
   
        </div>
 	
