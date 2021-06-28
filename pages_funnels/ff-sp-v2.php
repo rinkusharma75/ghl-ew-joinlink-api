@@ -3485,7 +3485,7 @@ It’s why energy levels stay low and why it feels as if every day is a draw</p>
   <div class="container">
   <div class="row">
   <div class="col-sm-12">
-  <div class="thir">
+  <div class="thir22">
   <h2>Watch This Short Letter Now So You Too Can STOP 
 Making This Devastating Weight-Loss Mistake…</h2>
   <p>Because, when you walk away from this letter…</p>
