@@ -1521,7 +1521,7 @@ ul {
 
 
 .section28 {
-    background: url(/images/cortisol-ffv2.jpg);
+    background: url(https://funnels.liferenu.com/images/woman-banner-ffv3.jpg);
 }
 
 .text43 {
