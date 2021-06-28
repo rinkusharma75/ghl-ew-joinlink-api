@@ -6564,7 +6564,7 @@ It’s time to make a decision.</br></p>
 	</div>
 	 </div>
 
-	<footer>
+		<footer>
         <div class="container">
             <div class="row">
                 <div class="footer-logo">
@@ -6585,4 +6585,5 @@ It’s time to make a decision.</br></p>
 </body>
 
 </html>
+
 
