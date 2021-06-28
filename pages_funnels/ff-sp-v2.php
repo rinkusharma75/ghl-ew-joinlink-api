@@ -30,7 +30,7 @@ footer {
 }
 .terms-list {
     text-align: center;
-}
+} 
 .copyright p {
     font-size: 17px;
     text-align: center;
