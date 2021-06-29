@@ -9836,10 +9836,6 @@ hr.dashed {
 
 
 
-
-
-
-
 .twet81 {
     width: 90%;
     margin: 85px 0 0 0;
@@ -9878,9 +9874,54 @@ hr.dashed {
 .section191 {
     background: #fff;
 }
-
 	 
 	 
+@media only screen and (max-width: 768px) {
+	.firsth2 {
+    margin: 40px 0 20px 5px;
+}
+	.firsth2 h1 {
+    font-size: 56px;
+    line-height: 55px;
+}
+.sech2 {
+    margin: 35px 0 30px 0px;
+}
+	.sech2 h1 {
+    font-size: 40px;
+    line-height: 49px;
+}
+	.thir h2 {
+    font-size: 29px;
+    line-height: 40px;
+	text-align: left;	
+}
+	.forth h2 {
+    font-size: 29px;
+    line-height: 40px;
+    text-align: left;
+}
+.forth3 h2 {
+    font-size: 29px;
+    line-height: 40px;
+}
+	.forth4 h2 {
+    font-size: 33px;
+    line-height: 50px;
+}
+	.forth4 h2:after {
+    position: absolute;
+    content: "";
+    height: 4px;
+    background: #010101;
+    width: 62%;
+    top: 18%;
+    left: 19%;
+}
+	
+	
+	 
+	 }	 
 	 
  </style>
 <?php
