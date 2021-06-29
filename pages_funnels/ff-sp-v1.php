@@ -8085,7 +8085,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                                 <div class="col-sm-4">
                                     <div class="tribulus-right">
-                                        <img src="images/356-ffv1.png">
+                                        <img src="/images/356-ffv1.png">
                                     </div>
                                 </div>
                             </div>
