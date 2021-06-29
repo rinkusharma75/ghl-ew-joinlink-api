@@ -10175,7 +10175,182 @@ hr.dashed {
     margin: -74px 0 1px 0;
     font-size: 20px;
 }
-	
+	tw13 h1 {
+    font-size: 37px;
+}
+	.twa1 h1 {
+    font-size: 40px;
+    padding: 0 0 0 0;
+    line-height: 51px;
+}
+	.twa1 {
+    margin: 0 0 0 0;
+}
+	.twa2 {
+    margin: 0 0 0 15px;
+}
+	.twa3 {
+    margin: 15px 0 0 60px;
+}
+	.twa4 h2 {
+    margin: 25px 0 0 62px;
+    font-size: 25px;
+}
+	.twa4 p {
+    margin: 15px 0px 0 60px;
+    font-size: 20px;
+}
+.tt3 {
+    margin: 0 0 20px 31px;
+	}	
+	 tt2 {
+    padding: 0 0 0 27px;
+}
+	.tt4 p {
+    margin: 0 54px 0 19px;
+}
+	.taa2 p {
+    margin: 0 7px 20px 7px;
+}
+	.taa1 h1 {
+    padding: 0px 0px 38px 0px;
+    font-size: 45px;
+}
+	.taa4 ul {
+    margin: 35px 0 0 0;
+}
+	.tx3 img.img-responsive {
+    margin: 0 0 18px 3px;
+}
+	.kt22 {
+    margin: 0 0 0 0;
+}
+	.kt22 h2 {
+    font-size: 37px;
+    line-height: 46px;
+}
+	.kt22 h5 {
+    margin: 0 0 35px 72px;
+}
+	.tt1 h1 {
+    margin: 0 0 0 0;
+    font-size: 37px;
+    line-height: 53px;
+}
+	.stt3 {
+    margin: 0 0 0 0;
+}
+	.paa1 h1 {
+    font-size: 40px;
+    margin: 25px 0 0 0;
+    line-height: 51px;
+}
+	paa1 h3 {
+    line-height: 50px;
+    font-size: 33px;
+}
+	.paa2 {
+    margin: 0 0 0 0;
+}
+	.paa2 p {
+    margin: 0 0 0 0;
+    font-size: 20px;
+}
+	.laa1 h4 {
+    margin: 20px 0 0 0px;
+    text-align: center;
+}
+	.laa1 h1 {
+    font-size: 40px;
+    line-height: 51px;
+}
+	.laa1 h3 {
+    margin: 0 10px 0 10px;
+}
+	.laa1 p {
+    margin: 9px 20px 20px 20px;
+}
+	.laa1 h2 {
+    font-size: 40px;
+    margin: 0 0 0 0;
+    line-height: 51px;
+}
+	.xaa1 p {
+    margin: 0 20px 20px 20px;
+}
+	.xaa1 h1 {
+    font-size: 40px;
+    line-height: 51px;
+    margin: 30px 0 15px 0;
+}
+	.t21 p {
+    margin: 45px 0 0 0px;
+}
+	.t21 h1 {
+    font-size: 40px;
+    line-height: 51px;
+}
+	.t23 img.img-responsive {
+    padding: 0 0 15px 0;
+}
+	.t33 {
+    margin: 40px 0 0px 30px;
+}
+	.t31 h1 {
+    font-size: 40px;
+    line-height: 51px;
+    margin: 25px 0 15px 0;
+}
+	.pt31 h1 {
+    font-size: 40px;
+    line-height: 51px;
+}
+	.pwa1 h1 {
+    font-size: 40px;
+    line-height: 45px;
+}
+	.nkt22 h2 {
+    font-size: 40px;
+    padding: 0 0 0 0;
+    line-height: 55px;
+}
+	.nkt22 {
+    margin: 40px 0 40px 0;
+}
+	.text175 h1 {
+    margin: 0 0 0 0;
+}
+	.text345 h4 {
+    margin: 0 0 20px 0;
+}
+	.text345 p {
+    margin: 0 0 0 0;
+}
+	.twet811 h2 {
+    margin: 0 0 0 0;
+    font-size: 25px;
+    line-height: 35px;
+}
+	.nwa19 {
+    margin: 0 0 0 0;
+}
+	.nwa9 img.img-responsive {
+    margin: 30px 0 0 25px;
+    width: 60%;
+}
+	.nwv1 h1 {
+    margin: 25px 0 15px 0px;
+    font-size: 30px;
+    line-height: 41px;
+}
+	.maa1 h3 {
+    font-size: 20px;
+    margin: 0 0 12px 0;
+}
+	 
+	 
+	 
+	 
 	 }	 
 	 
  </style>
