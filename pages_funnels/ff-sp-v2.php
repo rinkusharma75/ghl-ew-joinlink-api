@@ -2937,12 +2937,6 @@ hr.solid {
     background: url(/images/blueleaf-ffv2.png);
 }
 
-
-
-
-
-
-
 .pt31 h1 {
     font-size: 52px;
     line-height: 68px;
@@ -2975,10 +2969,6 @@ hr.solid {
     color: #2f2f2f;
     margin: 0 0 40px 55px;
 }
-
-
-
-
 
 
 .section60 {
@@ -3033,12 +3023,6 @@ hr.solid {
     margin: 65px 0 0 0;
 }
 
-
-
-
-
-
-
 .twa1 h3 {
     font-size: 28px;
     line-height: 36px;
@@ -3059,9 +3043,6 @@ hr.solid {
     border: 2px solid #d9d9d9;
     margin: 30px auto;
 }
-
-
-
 .section62 {
     background: #EFEFEF;
     padding: 30px 0 30px 0;
@@ -3244,11 +3225,6 @@ hr.solid {
     color: #2f2f2f;
     padding: 10px 0 0 15px;
 }
-
-
-
-
-
 
 
 .nkt22 {
@@ -3566,6 +3542,13 @@ margin: 0 0 0 0;
     /* margin: 70px 85px 35px 85px; */
 }
 
+.thir22 p {
+    font-size: 34px;
+    font-weight: 700;
+    /* color: #fff; */
+    margin: 30px 0 44px 0;
+    font-family: lato;
+}	
  .twe81 p {
     font-size: 22px;
     line-height: 31px;
@@ -3574,6 +3557,13 @@ margin: 0 0 0 0;
     /* padding: 0 160px 15px 160px; */
     text-align: justify;
     margin: 0 0 0 0;
+}
+	.thir22 h2 {
+    font-size: 47px;
+    /* color: #fff; */
+    /* margin: 20px 20px 15px 20px; */
+    margin: 0 0 0 0;
+    font-weight: 400;
 }
 	.twe81 p {
     font-size: 22px;
