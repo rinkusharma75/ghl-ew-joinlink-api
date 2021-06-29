@@ -9918,6 +9918,77 @@ hr.dashed {
     top: 18%;
     left: 19%;
 }
+.six4 {
+    margin: 0 0 0 6px;
+}
+.six h2 {
+    font-size: 33px;
+    line-height: 50px;
+}
+	.ssix h2 {
+    font-size: 33px;
+    line-height: 50px;
+    margin: 30px 0 20px 0;
+}
+	.ssev h2 {
+    font-size: 33px;
+    line-height: 50px;
+    margin: 0 0 0 0;
+}
+	.ssev p {
+    margin: 0 0 7px 0;
+}
+	.nina h2 {
+    text-align: center;
+    font-size: 40px;
+    line-height: 50px;
+}
+	.ten h2 {
+    font-size: 40px;
+    line-height: 50px;
+    margin: 40px 0 40px 0;
+}
+	.elv h2 {
+    margin: 30px 0 30px 0;
+    font-size: 40px;
+    line-height: 50px;
+}
+	.elv4 img.img-responsive {
+    margin: 0px 0px 15px -15px;
+}
+	.elv1 {
+    margin: 0 0 0 25px;
+}
+	.elv9 {
+    margin: 0 5px 0 25px;
+}
+	
+.thir2 {
+    margin: 0 0 0 0;
+}
+	.thir2 h2 {
+    font-size: 40px;
+    line-height: 50px;
+}
+	.thir19 {
+    margin: 0 0 0 0;
+}
+	thir19 p {
+    line-height: 30px;
+    padding: 5px 10px 10px 10px;
+}
+	.thir2 h2:after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    width: 50%;
+    background: #fff;
+    left: 23%;
+    top: 90%;
+}
+	.forty2 {
+    margin: 0 0 0 10px;
+}
 	
 	
 	 
