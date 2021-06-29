@@ -3479,6 +3479,14 @@ hr.solid {
     margin: 50px 0 0px 50px;
     padding: 0 0 -1px 0;
 }
+@media only screen and (max-width: 768px) {
+.firsth2 p {
+margin: 0 0 0 0;
+}
+
+
+ }
+
 
  </style>
 <?php
