@@ -3484,8 +3484,14 @@ hr.solid {
 margin: 0 0 0 0;
 }
 
-
- }
+.elv h2 {
+    /* text-align: center; */
+      margin: 0px 0px 0px 0px;  
+    font-size: 52px;
+    line-height: 68px;
+    font-weight: 500;
+}
+}
 
 
  </style>
