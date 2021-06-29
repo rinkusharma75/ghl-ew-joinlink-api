@@ -3491,6 +3491,10 @@ margin: 0 0 0 0;
     line-height: 68px;
     font-weight: 500;
 }
+.forth3{
+	  margin: 0 0 0 0;
+
+	}
 }
 
 
