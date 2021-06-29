@@ -3483,7 +3483,16 @@ hr.solid {
 .firsth2 p {
 margin: 0 0 0 0;
 }
+.sech2 h1 {
+    font-size: 31px;
+    line-height: 54px;
+    font-weight: 400;
+    color: #2f2f2f;
+    margin: 0 0 0 0;
+}
 
+
+	
 .elv h2 {
      text-align: center;  
      font-size: 52px;
