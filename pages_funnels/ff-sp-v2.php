@@ -3525,6 +3525,48 @@ margin: 0 0 0 0;
     text-align: center;
     margin: 0 0 0 0;
 	}
+	.twe1 h2 {
+    text-align: center;
+    font-size: 40px;
+    line-height: 52px;
+    font-weight: 500;
+    color: #000;
+    /* margin: 0 85px 35px 85px; */
+    margin: 0 0 0 0;
+}
+.twe1 ul {
+    /* margin: 0 0px 50px 95px; */
+    font-size: 22px;
+    line-height: 31px;
+    font-weight: 500;
+    color: #2f2f2f;
+}
+	.twen ul {
+    /* margin: 0 0 0 100px; */
+    font-size: 24px;
+    line-height: 31px;
+    color: #000;
+    font-weight: 500;
+}
+ .sec22 h2 {
+    text-align: center;
+    font-size: 44px;
+    line-height: 57px;
+    font-weight: 500;
+    color: #000;
+    /* margin: 70px 85px 35px 85px; */
+}
+
+ .twe81 p {
+    font-size: 22px;
+    line-height: 31px;
+    color: #2f2f2f;
+    font-weight: 500;
+    /* padding: 0 160px 15px 160px; */
+    text-align: justify;
+    margin: 0 0 0 0;
+}
+	
 }
 
 
