@@ -10392,7 +10392,63 @@ eig1 {
     font-size: 15px;
     margin: -35px 0 0 0;
 }
-	 
+	.sixt h1:after {
+    content: "";
+    position: absolute;
+    width: 50%;
+    background: #000;
+    height: 1px;
+    left: 4%;
+    top: 13%;
+}
+	.eigh5 p:after {
+    content: "";
+    position: absolute;
+    width: 40%;
+    height: 1px;
+    top: 75%;
+    background: #000;
+    left: 30%;
+}
+	.twe81 h2:after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 45%;
+    top: 43%;
+    left: 25%;
+    background: #000;
+}
+	.fkt22 h2:after {
+    content: "";
+    position: absolute;
+    width: 66%;
+    height: 2px;
+    top: 20%;
+    left: 17%;
+    background: #a3a3a3;
+}
+	.text143 h1 {
+    font-size: 30px;
+    line-height: 41px;
+ margin: 15px 0 0 18px;
+}
+	.text43 p {
+    margin: -49px 0 22px 0;
+    font-size: 18px;
+}
+	 .text143 h1:after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    background: #000;
+    width: 36%;
+    top: 13%;
+    left: 13%;
+}
+	.text43 h3 {
+    margin: -35px 0 39px 0;
+}
 	 }	 
 	 
  </style>
