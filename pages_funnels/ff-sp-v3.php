@@ -10354,7 +10354,22 @@ eig1 {
     height: 300px;
     margin: 0px 0 40px 0;
 }	 
-	 
+	.twe81 p {
+    padding: 0 0 0 0;
+}
+	.fift2 p {
+    padding: 26px 0 19px 0;
+}
+	.thir00 p:after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    width: 44%;
+    background: #000;
+    left: 27%;
+    top: 97%;
+}
+	
 	 
 	 }	 
 	 
