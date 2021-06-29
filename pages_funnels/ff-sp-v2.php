@@ -3506,7 +3506,7 @@ margin: 0 0 0 0;
     line-height: 52px;
     font-weight: 500;
     color: #2f2f2f;
-	  margin: 0 0 0 0;
+     margin: 0 0 0 0;
 }
 	.ssev p {
     font-size: 24px;
@@ -3515,6 +3515,16 @@ margin: 0 0 0 0;
     /* padding: 0 77px 10px 85px; */
     color: #2f2f2f;
 }
+	.thir2 h2 {
+    font-size: 52px;
+    line-height: 68px;
+    font-weight: 700;
+    /* color: #fff; */
+}
+	.seve {
+    text-align: center;
+    margin: 0 0 0 0;
+	}
 }
 
 
