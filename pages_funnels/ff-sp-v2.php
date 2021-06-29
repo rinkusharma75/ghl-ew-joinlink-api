@@ -3566,7 +3566,13 @@ margin: 0 0 0 0;
     text-align: justify;
     margin: 0 0 0 0;
 }
-	
+	.twe81 p {
+    font-size: 22px;
+    line-height: 31px;
+    color: #2f2f2f;
+    font-weight: 500;
+    /* padding: 0 160px 15px 160px; */
+}
 }
 
 
