@@ -3487,6 +3487,7 @@ margin: 0 0 0 0;
 .elv h2 {
      text-align: center;  
      font-size: 52px;
+     margin: 0;
     line-height: 68px;
     font-weight: 500;
 }
