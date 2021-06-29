@@ -9989,9 +9989,193 @@ hr.dashed {
 	.forty2 {
     margin: 0 0 0 10px;
 }
+	.thir19 p {
+    padding: 0 20px 0 20px;
+}
+	.forty {
+    margin: 0 25px 0 25px;
+}
+.fift h2 {
+    margin: 35px 0 30px 0;
+    font-size: 35px;
+}
+	.fift {
+    margin: 0 0 0 0;
+}
+	.fift img.img-responsive {
+    margin: 0 0 0 25px;
+    width: 85%;
+}
+	fift2 p {
+    padding: 0 0 0 0;
+    text-align: left;
+}
+	.fift2 h3 {
+    text-align: left;
+}
+	.seve {
+    margin: 0 0 0 0;
+}
+	.seve img.img-responsive {
+    margin: 15px 0 15px 35px;
+}
+	.eigh6 h1 {
+    margin: 15px 0 15px 0;
+}
+	.eigh7 h3 {
+    padding: 0 0 0 0;
+    font-size: 22px;
+}
+	.eigh8 {
+    margin: 30px 0 0 0;
+}
+	.nin11 p {
+    margin: 25px 0 27px 18px;
+}
+	.nin10 {
+    margin: 0 0 0 30px;
+}
+	.twe1 h2 {
+    margin: 0 0 0 0;
+    font-size: 33px;
+}
+	.twe1 ul {
+    margin: 0 0 0 0;
+}
+	.twen ul {
+    margin: 0 0 0 0;
+}
+	.sec2 h3 {
+    margin: 0 0 20px 30px;
+}
+	.img23 {
+    margin: 0 0 00;
+}
+	.text21 h2 {
+    margin: 0 0 0 0;
+    font-size: 30px;
+    line-height: 37px;
+}
+	.text21 {
+    margin: 0 0 0 0;
+}
+	.twe81 h3 {
+    padding: 0 10px 0px 10px;
+}
+	twe81 p {
+    padding: 0 0 0 0;
+}
+	.te81 h2 {
+    padding: 0 0 0 0;
+    font-size: 30px;
+}
+	.te81 h3 {
+    padding: 0 0 0 0;
+    font-size: 26px;
+}
+	.te81 ul {
+    padding: 35px 30px 25px 50px;
+}
+	.te81 h4 {
+    margin: 0 23px 15px 23px;
+}
+	.te81 p {
+    padding: 0 25px 10px 25px;
+}
+	.tp8 {
+    margin: 0 0 0 40px;
+}
+	.tp10 p {
+    margin: 0 0 0 17px;
+}
+	.tm4 {
+    margin: 35px 0 0px 48px;
+}
+	.tm12 h2 {
+    font-size: 40px;
+    line-height: 54px;
+}
+	.tm12 p {
+    margin: 0 0 0 0;
+    text-align: center;
+}
+	.tk2 {
+    margin: 0 0 0 0;
+}
+	.tk2 h1 {
+    font-size: 27px;
+}
+	.tk3 img.img-responsive {
+    margin: 0 0 0 45px;
+}
+.tk1 {
+    margin: 0 0 0 0;
+}	
+	.fk3 {
+    margin: 0px 0 0 0px;
+    width: 100%;
+}
+	.skt5 h2 {
+    margin: 0 0 0 43px;
+    font-size: 30px;
+}
+	.sk5 {
+    margin: 0 0 0 0;
+}
+	.sk3 {
+    margin: 0 0 0 55px;
+}
+	.tkt5 h2 {
+    margin: 25px 0 0 0;
+    font-size: 37px;
+    line-height: 52px;
+}
+	.tkt5 p {
+    margin: 0 25px 0 25px;
+}
+	.tkt5 h5 {
+    margin: 20px 0 0 25px;
+}
+	.cc11 ul {
+    padding: 0 0 0 45px;
+}
+	.skt5 h1 {
+    font-size: 40px;
+    line-height: 51px;
+}
+	.cc121 h2 {
+    margin: 0 0 0 0;
+    font-size: 28px;
+    line-height: 40px;
+}
+	.cc121 p {
+    margin: 13px 0 0 0;
+}
+	.cc111 {
+    margin: 0 0 0 0;
+}
+	cc111 h1 {
+    font-size: 40px;
+}
+	.cc16 {
+    margin: 0 0 25px 0;
+}
+	.cc16 h3 {
+    padding: 0px 0 0 25px;
+}
+	.cc16 p {
+    padding: 0 25px 0 25px;
+}
+	.text143 h1 {
+    padding: 0px 0 0 10px;
+    font-size: 43px;
+    line-height: 62px;
+}
+	text43 p {
+    margin: -74px 0 1px 0;
+    font-size: 20px;
+}
 	
-	
-	 
 	 }	 
 	 
  </style>
