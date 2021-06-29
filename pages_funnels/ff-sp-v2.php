@@ -3500,6 +3500,21 @@ margin: 0 0 0 0;
     padding: 0 0 25px 0;
     /* padding: 0 100px 0 100px; */
 }
+	.ssev h2 {
+    text-align: center;
+    font-size: 40px;
+    line-height: 52px;
+    font-weight: 500;
+    color: #2f2f2f;
+	  margin: 0 0 0 0;
+}
+	.ssev p {
+    font-size: 24px;
+    text-align: center;
+    font-weight: 500;
+    /* padding: 0 77px 10px 85px; */
+    color: #2f2f2f;
+}
 }
 
 
