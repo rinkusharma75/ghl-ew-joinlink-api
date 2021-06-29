@@ -10369,7 +10369,29 @@ eig1 {
     left: 27%;
     top: 97%;
 }
-	
+	.ssev p {
+    padding: 0 0 0 0;
+}
+	.forty11 h2:after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    background: #2f2f2f;
+    width: 30%;
+    left: 5%;
+    top: 27%;
+}
+	.fifth p {
+    margin: 0 0 0 0;
+}
+	.need-help h3 {
+    font-size: 15px;
+    margin: -35px 0 0 0;
+}
+	.need-help h3 {
+    font-size: 15px;
+    margin: -35px 0 0 0;
+}
 	 
 	 }	 
 	 
