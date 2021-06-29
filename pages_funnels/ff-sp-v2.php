@@ -3494,10 +3494,10 @@ margin: 0 0 0 0;
      margin: 0 0 0 0;
 }
 	.ssev p {
-    font-size: 24px;
+    font-size: 20px;
     text-align: center;
     font-weight: 500;
-    /* padding: 0 77px 10px 85px; */
+    margin: 0 0 0 0;
     color: #2f2f2f;
 }
 	.thir2 h2 {
@@ -3572,6 +3572,7 @@ margin: 0 0 0 0;
     font-weight: 500;
     /* padding: 0 160px 15px 160px; */
 }
+	
 }
 
 
