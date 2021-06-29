@@ -10348,7 +10348,12 @@ hr.dashed {
     margin: 0 0 12px 0;
 }
 	 
-	 
+eig1 {
+    border: 1px solid #d9d9d9;
+    background: #fff;
+    height: 300px;
+    margin: 0px 0 40px 0;
+}	 
 	 
 	 
 	 }	 
