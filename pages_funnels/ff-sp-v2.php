@@ -3455,6 +3455,34 @@ hr.solid {
     margin: 50px 0 0px 50px;
     padding: 0 0 -1px 0;
 }
+/* ==================================================
+ section79
+================================================== */
+
+.payments-img img {
+    width: 100%;
+}
+
+.card-icons img {
+    width: 50%;
+}
+.card-icons {
+    text-align: center;
+    margin-top: 40px;
+}
+.payments-day img {
+    width: 100%;
+}
+.payments-list {
+    margin-left: 15px;
+    margin-bottom: 40px;
+}
+.section79 {
+    padding-top: 60px;
+    padding-bottom: 50px;
+    outline: none;
+    background-color: rgba(7, 7, 7, 0.87);
+}
 .payments-box {
     background-color: rgb(255, 255, 255);
     box-shadow: 0 2px 5px 2px rgba(0,0,0,0.4);
