@@ -508,7 +508,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/616/ig-oto2-v2">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
