@@ -6721,6 +6721,58 @@ It’s time to make a decision.</br></p>
 	 </div> 
 	</div>
 	 </div>
+ <div class="col-sm-4">
+                            <div class="payments-box">
+                                <div class="payments-name">
+                                    <p>SAMPLER PACKAGE</p>
+                                </div>
+                                <div class="payments-day">
+                                    <img src="https://www.liferenu.co/hosted/images/ce/657b54015c4f2e8cde30c131d19487/121.1.png">
+                                    <div class="centered">30 DAY SUPPLY </div>
+
+                                </div>
+                                <div class="payments-img1">
+                                    <img src="https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png">
+                                </div>
+                                <div class="payments-number clearfix">
+                                    <div class="payments-value">
+                                        <p>$49</p>
+                                    </div>
+                                    <div class="payments-each">
+                                        <p class="zero">.00</p>
+                                        <p class="line-btm"></p>
+                                        <p class="ech-txt">each</p>
+                                    </div>
+                                </div>
+
+                                <div class="payments-list">
+                                    <ul>
+                                        <li>FREE U.S SHIPPING</li>
+                                        <li>60 Day 100% Money Back Guarantee</li>
+                                    </ul>
+                                </div>
+                                <div class="payments-btns">
+<!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
+   <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+
+                                </div>
+                                <div class="card-icons">
+                                    <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
+                                </div>
+                            </div>
+                        </div>
+						
+						
+                    </div>				
+					
+					
+			 		
+
+                </div>
+            </div>
+        </div>
+
+    </div>
 
 		<footer>
         <div class="container">
