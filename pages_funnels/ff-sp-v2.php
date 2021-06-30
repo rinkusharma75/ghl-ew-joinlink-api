@@ -6865,10 +6865,238 @@ It’s time to make a decision.</br></p>
 	 </div> 
 	</div>
 	 </div>
-  <div class="section79">
+  
+    <div class="section79">
         <div class="container">
             <div class="row">
- <div class="col-sm-4">
+
+                <div class="payments clearfix">
+
+
+                    <div class="payments-section desktoppymnyt clearfix">
+                        <div class="col-sm-4">
+                            <div class="payments-box">
+                                <div class="payments-name">
+                                    <p>SAMPLER PACKAGE</p>
+                                </div>
+                                <div class="payments-day">
+                                    <img src="https://www.liferenu.co/hosted/images/ce/657b54015c4f2e8cde30c131d19487/121.1.png">
+                                    <div class="centered">30 DAY SUPPLY </div>
+
+                                </div>
+                                <div class="payments-img1">
+                                    <img src="https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png">
+                                </div>
+                                <div class="payments-number clearfix">
+                                    <div class="payments-value">
+                                        <p>$49</p>
+                                    </div>
+                                    <div class="payments-each">
+                                        <p class="zero">.00</p>
+                                        <p class="line-btm"></p>
+                                        <p class="ech-txt">each</p>
+                                    </div>
+                                </div>
+
+                                <div class="payments-list">
+                                    <ul>
+                                        <li>FREE U.S SHIPPING</li>
+                                        <li>60 Day 100% Money Back Guarantee</li>
+                                    </ul>
+                                </div>
+                                <div class="payments-btns">
+<!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
+   <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+
+                                </div>
+                                <div class="card-icons">
+                                    <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-sm-4">
+                            <div class="payments-box">
+                                <div class="best-name">
+                                    <p>BEST SELLER</p>
+                                </div>
+                                <div class="payments-day">
+                                    <img src="https://www.liferenu.co/hosted/images/8d/2a6122d9c242a1937ca4491f5f492a/Y8UT7458.png">
+
+                                    <div class="centered"> 6 MONTH SUPPLY </div>
+                                </div>
+                                <div class="payments-img2">
+                                    <img src="https://www.liferenu.co/hosted/images/54/e82b12e3ce40c0ac9955795747df47/6-bottles-copy.png">
+                                </div>
+                                <div class="payments-number clearfix">
+                                    <div class="payments-value">
+                                        <p>$22</p>
+                                    </div>
+                                    <div class="payments-each">
+                                        <p class="zero">.00</p>
+                                        <p class="line-btm"></p>
+                                        <p class="ech-txt">each</p>
+                                    </div>
+                                </div>
+
+                                <div class="payments-list">
+                                    <ul>
+                                        <li>FREE U.S SHIPPING</li>
+                                        <li>60 Day 100% Money Back Guarantee</li>
+                                    </ul>
+                                </div>
+                                <div class="payments-btns">
+<!--                        <a href="#"><i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
+       <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+
+                                </div>
+                                <div class="card-icons">
+                                    <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-sm-4">
+                            <div class="payments-box">
+                                <div class="payments-name">
+                                    <p>MOST POPULAR</p>
+                                </div>
+                                <div class="payments-day">
+                                    <img src="https://www.liferenu.co/hosted/images/25/0b22e0e0374452b1522305174c2956/1313.png">
+
+                                    <div class="centered">90 DAY SUPPLY</div>
+                                </div>
+                                <div class="payments-img3">
+                                    <img src="https://www.liferenu.co/hosted/images/f8/e2133d664b42d087cea8151fbc0350/3-bottles-copy.png">
+                                </div>
+                                <div class="payments-number clearfix">
+                                    <div class="payments-value">
+                                        <p>$39</p>
+                                    </div>
+                                    <div class="payments-each">
+                                        <p class="zero">.00</p>
+                                        <p class="line-btm"></p>
+                                        <p class="ech-txt">each</p>
+                                    </div>
+                                </div>
+
+                                <div class="payments-list">
+                                    <ul>
+                                        <li>FREE U.S SHIPPING</li>
+                                        <li>60 Day 100% Money Back Guarantee</li>
+                                    </ul>
+                                </div>
+                                <div class="payments-btns">
+<!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
+                <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+
+                                </div>
+                                <div class="card-icons">
+                                    <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+					
+					
+					
+					
+					
+					
+	                    <div class="payments-section mobilpymnyt clearfix">
+                     
+
+
+                        <div class="col-sm-4">
+                            <div class="payments-box">
+                                <div class="best-name">
+                                    <p>BEST SELLER</p>
+                                </div>
+                                <div class="payments-day">
+                                    <img src="https://www.liferenu.co/hosted/images/8d/2a6122d9c242a1937ca4491f5f492a/Y8UT7458.png">
+
+                                    <div class="centered"> 6 MONTH SUPPLY </div>
+                                </div>
+                                <div class="payments-img2">
+                                    <img src="https://www.liferenu.co/hosted/images/54/e82b12e3ce40c0ac9955795747df47/6-bottles-copy.png">
+                                </div>
+                                <div class="payments-number clearfix">
+                                    <div class="payments-value">
+                                        <p>$22</p>
+                                    </div>
+                                    <div class="payments-each">
+                                        <p class="zero">.00</p>
+                                        <p class="line-btm"></p>
+                                        <p class="ech-txt">each</p>
+                                    </div>
+                                </div>
+
+                                <div class="payments-list">
+                                    <ul>
+                                        <li>FREE U.S SHIPPING</li>
+                                        <li>60 Day 100% Money Back Guarantee</li>
+                                    </ul>
+                                </div>
+                                <div class="payments-btns">
+<!--                        <a href="#"><i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
+       <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+
+                                </div>
+                                <div class="card-icons">
+                                    <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-sm-4">
+                            <div class="payments-box">
+                                <div class="payments-name">
+                                    <p>MOST POPULAR</p>
+                                </div>
+                                <div class="payments-day">
+                                    <img src="https://www.liferenu.co/hosted/images/25/0b22e0e0374452b1522305174c2956/1313.png">
+
+                                    <div class="centered">90 DAY SUPPLY</div>
+                                </div>
+                                <div class="payments-img3">
+                                    <img src="https://www.liferenu.co/hosted/images/f8/e2133d664b42d087cea8151fbc0350/3-bottles-copy.png">
+                                </div>
+                                <div class="payments-number clearfix">
+                                    <div class="payments-value">
+                                        <p>$39</p>
+                                    </div>
+                                    <div class="payments-each">
+                                        <p class="zero">.00</p>
+                                        <p class="line-btm"></p>
+                                        <p class="ech-txt">each</p>
+                                    </div>
+                                </div>
+
+                                <div class="payments-list">
+                                    <ul>
+                                        <li>FREE U.S SHIPPING</li>
+                                        <li>60 Day 100% Money Back Guarantee</li>
+                                    </ul>
+                                </div>
+                                <div class="payments-btns">
+<!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
+                <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+
+                                </div>
+                                <div class="card-icons">
+                                    <img src="https://www.liferenu.co/hosted/images/2d/a7a9081813413397f1a5dba855f037/hgrtu.png">
+                                </div>
+                            </div>
+                        </div>
+
+						
+						
+			  <div class="col-sm-4">
                             <div class="payments-box">
                                 <div class="payments-name">
                                     <p>SAMPLER PACKAGE</p>
@@ -6913,7 +7141,6 @@ It’s time to make a decision.</br></p>
                     </div>				
 					
 					
-			 		
 
                 </div>
             </div>
