@@ -567,11 +567,11 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                     </div>
                     <div class="my-carts">
                        
-										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+	<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/605/ff-vid-ds-3b-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/616/ff-oto1-6b-v2">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
