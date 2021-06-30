@@ -6865,6 +6865,9 @@ It’s time to make a decision.</br></p>
 	 </div> 
 	</div>
 	 </div>
+  <div class="section79">
+        <div class="container">
+            <div class="row">
  <div class="col-sm-4">
                             <div class="payments-box">
                                 <div class="payments-name">
