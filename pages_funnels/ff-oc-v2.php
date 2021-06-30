@@ -396,9 +396,8 @@
 					</div>
 				</div>
 			</div>
-					<div class="row latrs">
-
-		<div class="container">
+			 <div class="row latrs">
+ 		<div class="container">
 
 		<h3>Customers Also Bought</h3>
 		<h1>Checkout our other best selling products</h1>
@@ -430,10 +429,7 @@
 			
 		</section>
 
-
-
-
-		<div class="fotter clearfix">
+ 		<div class="fotter clearfix">
 			<div class="liferenu-logo">
 				<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
 			</div>
