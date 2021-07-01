@@ -653,7 +653,6 @@ FOR 72% OFF </p>
 				setTimeout(checkVideoTime1, 1000);
 			}
 			checkVideoTime1();
-
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
 						 $('#manframs').addClass('expand');
