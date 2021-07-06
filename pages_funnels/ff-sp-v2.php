@@ -3748,6 +3748,26 @@ margin: 0 0 0 0;
 }
 
 
+	 @media only screen and (max-width: 600px) {
+		.firstp {
+    text-align: center;
+}
+		 .firstimg img {
+    margin: 0 0 25px 55px;
+}
+		 
+		 
+		 
+		 
+		 
+	 }
+	 
+	 
+	 
+	 
+	 
+	 
+
  </style>
 <?php
     /*Clear Cart*/
