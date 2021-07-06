@@ -4267,6 +4267,56 @@ margin: 0 0 0 0;
     left: 29%;
     top: 65%;
 }
+	.tx4 p {
+    padding: 0 0 0 20px;
+}
+		 .text43 {
+    margin: 0 0 0 24px;
+}
+		 .text43 h3 {
+    margin: 0 0 0 0;
+    font-size: 14px;
+}
+		 .cc16 {
+    margin: 0 0 30px 0;
+}
+		 .fkt22 h2:after {
+    content: "";
+    position: absolute;
+    width: 66%;
+    height: 2px;
+    top: 19%;
+    left: 17%;
+    background: #d9d9d9;
+}
+		 .skt5 h2 {
+    font-size: 30px;
+}
+		 .te81 h2 {
+    padding: 0 0 0 0;
+}
+		 .te81 h2:after {
+    content: "";
+    position: absolute;
+    width: 30%;
+    height: 2px;
+    background: #000;
+    left: 35%;
+    top: 24%;
+}
+		 .nin5:after {
+    content: "";
+    position: absolute;
+    width: 70%;
+    height: 2px;
+    background: #d9d9d9;
+    left: 15%;
+    top: 101%;
+}
+		 
+		 
+		 
+		 
 	 }
 	 
 	 
