@@ -3748,14 +3748,269 @@ margin: 0 0 0 0;
 }
 
 
-	 @media only screen and (max-width: 600px) {
+	 @media only screen and (max-width: 768px) {
 		.firstp {
     text-align: center;
 }
 		 .firstimg img {
     margin: 0 0 25px 55px;
 }
+		 .sech2 {
+    margin: 25px 0 0 0;
+}
+		 .secp {
+    text-align: center;
+}
+		 .secimg {
+    margin: 30px 0 0 35px;
+}
+		 .thir1 p {
+    padding: 0px 20px 0 20px;
+    line-height: 40px;
+}
+		 .thir1 h2 {
+    padding: 0 10px 5px 10px;
+}
 		 
+		 .forth h2:after {
+    content: "------------------";
+    width: 276px;
+    /* background: #d9d9d9; */
+    height: 2px;
+    position: absolute;
+    left: 12%;
+    top: 75%;
+    color: #d9d9d9;
+}
+		 .forth1 {
+    text-align: center;
+}
+		 .forth2 {
+    margin: 30px 0 10px 70px;
+}
+		 .forth3 h2 {
+    font-size: 27px;
+    line-height: 41px;
+}
+		 .forth4 {
+    margin: 10px 0 20px 50px;
+}
+		 .forth5 {
+    text-align: center;
+}
+		 .fifth h2 {
+    font-size: 35px;
+    line-height: 44px;
+}
+		 .fifth {
+    margin: 0 0 0 0;
+}
+		 .fifth1 {
+    text-align: center;
+}
+		 .fifth4 {
+    margin: 20px 0 0px 35px;
+}
+		 .six h2 {
+    font-size: 30px;
+    line-height: 41px;
+}
+		 .six4 {
+    margin: 0 0 0 50px;
+}
+		 .six1 {
+    text-align: center;
+}
+		 .ssev h2 {
+    font-size: 30px;
+    line-height: 45px;
+}
+		 .ssev p {
+    padding: 0 15px 20px 15px;
+    line-height: 35px;
+}
+		 .ssev {
+    margin: 30px 0 0 0;
+}
+		 .nina {
+    text-align: center;
+}
+		 .nina h2 {
+    font-size: 38px;
+    line-height: 52px;
+}
+		 .ten h2 {
+    font-size: 38px;
+    line-height: 51px;
+}
+		 .ten h4:after {
+    content: "";
+    position: absolute;
+    width: 55%;
+    height: 1px;
+    background: #2f2f2f;
+    left: 23%;
+    top: 12%;
+}
+		 .elv h2 {
+    font-size: 35px;
+    line-height: 51px;
+    margin: 30px 0 25px 0;
+}
+		 .elv4 {
+    margin: 0 0 0 0;
+}
+		 .elv1 {
+    text-align: center;
+    margin: 30px 0 0 0;
+}
+		 .elv9 {
+    margin: 0 0 0 0;
+    text-align: center;
+}
+		 .thir2 h2:after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    width: 50%;
+    position: absolute;
+    background: #fff;
+    left: 25%;
+    top: 80%;
+}
+		 .twe {
+    text-align: center;
+}
+		 .forty {
+    text-align: center;
+}
+		 .fift {
+    margin: 0 0 0 0;
+}
+		 .fift h2 {
+    font-size: 35px;
+    line-height: 51px;
+}
+		 .fift img.img-responsive {
+    margin: 0 0 0 0;
+}
+		 .fift1 {
+    text-align: center;
+}
+		 .fift2 h3:after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    width: 56%;
+    top: 23%;
+    left: 23%;
+    background: #000;
+}
+		 .sixt {
+    text-align: center;
+}
+		 .sixt h1:after {
+    content: "";
+    position: absolute;
+    width: 50%;
+    background: #000;
+    height: 1px;
+    left: 25%;
+    top: 13%;
+}
+		 .seve img.img-responsive {
+    margin: 25px 0 25px 35px;
+}
+		 .seve h3 {
+    margin: 0 0 16px 18px;
+}
+		 .eigh6 h1 {
+    margin: 0 0 0 0;
+    text-align: center;
+}
+		 .eigh6 p {
+    text-align: center;
+    margin: 20px 0 0 0;
+}
+		 .eigh7 h3 {
+    padding: 0 0 10px 0;
+}
+		 .eigh8 {
+    margin: 35px 0 0 0;
+}
+		 .nin10 {
+    margin: 0 0 0 35px;
+}
+		 .nin11 p {
+    margin: 25px 0 25px 20px;
+}
+		 .twe1 ul {
+    margin: 0 0 0 0;
+}
+		 .twen ul {
+    margin: 0 0 0 0;
+}
+		 .sec22 h2 {
+    margin: 30px 0 0 0;
+    font-size: 31px;
+    line-height: 51px;
+}
+		 .sec2 h3 {
+    margin: 0 0 30px 30px;
+}
+		 .img23 {
+    margin: 0 0 0 0;
+}
+		 .text21 h2 {
+    margin: 0 0 0 0;
+    font-size: 30px;
+    line-height: 41px;
+}
+		 .text21 {
+    margin: 0 0 0 0;
+}
+		 .twe81 p {
+    padding: 0 10px 0 10px;
+    text-align: center;
+}
+		 .twe81 h3 {
+    padding: 0 0 0 10px;
+}
+		 .twe81 h2:after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 35%;
+    top: 39%;
+    left: 30%;
+    background: #000;
+}
+		 .te81 p {
+    padding: 0 0 0 0;
+    text-align: center;
+}
+		 .te81 h4 {
+    margin: 0 0 15px 0px;
+    text-align: center;
+}
+		 .te81 ul {
+    padding: 0 25px 0 40px;
+}
+		 .te81 h3 {
+    padding: 0 0 0 0;
+}
+		 .tp8 {
+    margin: 0 0 0 40px;
+}
+		 .tp10 p {
+    margin: 0 0 0 0;
+}
+		 .tm4 {
+    margin: 30px 0px 0px 50px;
+}
+		 .tm12 p {
+    margin: 0 26px 20px 35px;
+}
 		 
 		 
 		 
