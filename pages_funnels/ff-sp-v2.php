@@ -4011,9 +4011,250 @@ margin: 0 0 0 0;
 		 .tm12 p {
     margin: 0 26px 20px 35px;
 }
+	.tk2 {
+    margin: 0 0 0 0;
+}
+		 .tk3 img.img-responsive {
+    margin: 0 0 0 50px;
+}
+		 .tk1 {
+    margin: 0 0 0 0;
+}
+		 .fk3 {
+    margin: 30px 0 0 70px;
+}
+		 .skt5 h2 {
+    margin: 0 0 0 45px;
+}
+		 .sk5 {
+    margin: 0 0 0 0;
+    text-align: center;
+}
+		 .sk3 {
+    margin: 0 0 0 60px;
+}
+		 .tkt5 p {
+    margin: 0 0 0 0;
+}
+		 .tkt5 h5 {
+    margin: 20px 0 0 0;
+}
+		 .tkt5 h2 {
+    margin: 30px 0 0 0;
+    font-size: 35px;
+    line-height: 51px;
+}
+		 .cc11 ul {
+    padding: 0 0 0 30px;
+}
+		 .cc11 h2:after {
+    content: "";
+    position: absolute;
+    background: #d9d9d9;
+    height: 2px;
+    width: 27%;
+    top: 25%;
+    left: 35%;
+}
+		 .cc112 p {
+    margin: 30px 0 0px 0;
+}
+		 .cc112 h2 {
+    margin: 0 0 0 0;
+}
+		 .cc112 h2:after {
+    content: "";
+    position: absolute;
+    background: #a6a6a6;
+    height: 2px;
+    width: 27%;
+    top: 24%;
+    left: 6%;
+}
+		 .cc111 h1 {
+    font-size: 35px;
+}
+		 .cc111 {
+    margin: 0 0 0 0;
+}
+		 .cc111 h1:after {
+    content: "";
+    position: absolute;
+    width: 26%;
+    background: #d6d6d6;
+    height: 3px;
+    left: 37%;
+    top: 96%;
+}
+		 hr.solid {
+    border-top: 1px solid #fff;
+    width: 85%;
+    margin: 0 0 25px 26px;
+}
+		 .text143 h1 {
+    margin: 0 0 0 0;
+    font-size: 35px;
+    line-height: 51px;
+}
+		 .text143 h1:after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    background: #000;
+    width: 36%;
+    top: 17%;
+    left: 12%;
+}
+		 .text43 p {
+    font-size: 16px;
+}
 		 
-		 
-		 
+	.twa1 h1 {
+    font-size: 30px;
+    line-height: 47px;
+}
+		 .twa2 {
+    margin: 0 25px 0 25px;
+}
+		 .twa3 {
+    margin: 0 0 0 63px;
+}
+		 .twa4 {
+    margin: 15px 0 0 0;
+}
+		 .twa4 h2 {
+    margin: 0 0 0 0;
+    text-align: center;
+}
+		 .twa4 p {
+    margin: 25px 0px 0px 0px;
+    text-align: center;
+}
+		 .tt3 {
+    margin: 0 0 35px 35px;
+}
+		 .tt2 p {
+    margin: 0 0 0 45px;
+}
+		 .tt4 p {
+    margin: 0 0 0 0;
+}
+		 .taa2 p {
+    margin: 0 0 0 0;
+    text-align: center;
+}
+		 .taa4 ul {
+    margin: 35px 0 0 0;
+}
+		 .tx3 img.img-responsive {
+    margin: 0 0 25px 0;
+}
+		 .tx2 h5 {
+    margin: 0 0 0 24px;
+}
+		 .kt22 {
+    margin: 0 0 0 0;
+}
+		 .kt22 h5 {
+    margin: 18px 0 35px 70px;
+}
+		 .stt3 {
+    margin: 0 0 0 0;
+}
+		 .paa1 h3 {
+    line-height: 45px;
+}
+		 .laa1 h2 {
+    margin: 15px 0 0 0;
+    font-size: 30px;
+    line-height: 45px;
+}
+		 .laa1 h4 {
+    margin: 0 0 0 39px;
+}
+		 .laa1 p {
+    margin: 25px 25px 20px 25px;
+}
+		 .laa1 h3 {
+    margin: 0 25px 0 25px;
+}
+		 .xaa1 p {
+    margin: 0 0 20px 0px;
+    text-align: center;
+}
+		 .t21 p {
+    margin: 0 0 0 0;
+}
+		 .t24 p {
+    text-align: center;
+}
+		 .t33 {
+    margin: 45px 0 0 25px;
+}
+		 .t31 h1 {
+    margin: 0 0 18px 0;
+}
+		 .swa2 p {
+    text-align: center;
+}
+		 .swa3 {
+    margin: 0 0 0 30px;
+}
+		 .pwa1 h1:after {
+    content: "";
+    position: absolute;
+    background: #d71285;
+    height: 5px;
+    width: 58%;
+    left: 21%;
+    top: 98%;
+}
+		 .nwa1 h1:before {
+    content: "";
+    position: absolute;
+    width: 29%;
+    height: 5px;
+    background: #d71285;
+    left: 32%;
+    top: 68%;
+}
+		 .nkt22 {
+    margin: 45px 0 45px 0;
+}
+		 .nkt22 h2 {
+    font-size: 35px;
+    padding: 0 0 0 0;
+    line-height: 41px;
+}
+		 .maa1 h3:after {
+    content: "";
+    position: absolute;
+    background: #000;
+    width: 14%;
+    height: 2px;
+    top: 57%;
+    left: 43%;
+}
+		 .text175 h1 {
+    margin: 24px 0 15px 0;
+}
+		 .text345 h4 {
+    margin: 0 0 20px 0;
+}
+		 .text345 p {
+    margin: 0 0 0 0;
+}
+		 .nwa19 {
+    margin: 34px 0 15px 0;
+}
+		 .nwa9 {
+    margin: 25px 0 0 23px;
+}
+		 .twet811 h2 {
+    margin: 0 0 20px 0;
+    font-size: 28px;
+    line-height: 45px;
+}
 		 
 	 }
 	 
