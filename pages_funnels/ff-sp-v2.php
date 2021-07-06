@@ -4258,6 +4258,15 @@ margin: 0 0 0 0;
 	.twet1 {
     margin: 0 0 0 0;
 }	 
+		 .t21 h1:after {
+    content: "";
+    position: absolute;
+    background: #d71285;
+    width: 38%;
+    height: 5px;
+    left: 29%;
+    top: 65%;
+}
 	 }
 	 
 	 
