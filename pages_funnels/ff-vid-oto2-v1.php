@@ -6,13 +6,13 @@ unset($_SESSION['cartcount']);
 ### OFFER DETAILS ###
 $headingText = 'Month Supply';
 $Sku = 'IGN';
-$ProdName = 'IGNITE';
+$ProdName = 'FEMALE-FACTOR';
 $ProdType = 'bottle';
 $QtyBest = 6;
 $QtyGood = 3;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/Ignite-6-Bottles_pms.png';
-$ProdImgGood = CDN . '/images/Ignite-3-Bottles_pms.png';
+$ProdImgBest = CDN . 'https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3fema.png';
+$ProdImgGood = CDN . 'https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2fema.png';
 $ProdImgReg = CDN . '/images/Ignite-1-Bottle_pms.png';
 $PriceASBest = '29.99';
 $PriceASGood = '34.99';
@@ -436,8 +436,7 @@ width:100%;
 
 
     <div class="vedio-section">
-
-<div id="vidalytics_embed_uEbDiJV4SHZQWURW" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_bZetWEktxxcmuQ_s" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -447,21 +446,24 @@ width:100%;
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_uEbDiJV4SHZQWURW', 'https://quick.vidalytics.com/embeds/t4218U2g/uEbDiJV4SHZQWURW/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_bZetWEktxxcmuQ_s', 'https://quick.vidalytics.com/embeds/t4218U2g/bZetWEktxxcmuQ_s/');
 </script>
+
+
 
     </div>
 
 
     <div class="mob">
-<div id="b68YpRapSOITf_yQ" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="bALdY9xVq4k8YB1t" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'b68YpRapSOITf_yQ', 'https://quick.vidalytics.com/embeds/t4218U2g/b68YpRapSOITf_yQ/player.settings.json');
+    })(window, document, 'Vidalytics', 'bALdY9xVq4k8YB1t', 'https://quick.vidalytics.com/embeds/t4218U2g/bALdY9xVq4k8YB1t/player.settings.json');
 </script>
+
 
     </div>
 
@@ -491,7 +493,7 @@ width:100%;
                             <p>6 Bottles</p>
                         </div>
                         <div class="bottle-img">
-                            <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
+                            <img class="intbpmss6" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3fema.png">
                         </div>
                         <div class="price">
                             <h3>$29.99/Each</h3>
@@ -506,7 +508,7 @@ width:100%;
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/592/igpm-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/618/ig-vid-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -520,7 +522,7 @@ width:100%;
                             <p>3 Bottles</p>
                         </div>
                         <div class="bottle3-img">
-                            <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
+                            <img class="intbpmss3" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2fema.png">
                         </div>
                         <div class="price">
                             <h3>$34.99/Each</h3>
@@ -535,7 +537,7 @@ width:100%;
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/592/igpm-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/618/ig-vid-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -557,7 +559,7 @@ width:100%;
                             <p>1 Bottle</p>
                         </div>
                         <div class="bottle1-img">
-                            <img class="intbpmss1" src="/images/Ignite-1-Bottle_pms.png">
+                            <img class="intbpmss1" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-1_fe.png">
                         </div>
                         <div class="price oneprices">
                             <h3>$49.99</h3>
@@ -570,7 +572,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/592/igpm-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/618/ig-vid-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -588,7 +590,7 @@ width:100%;
                                 <p>6 Bottles</p>
                             </div>
                             <div class="bottle-img">
-                                <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
+                                <img class="intbpmss6" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3fema.png">
                             </div>
                             <div class="price">
                                 <h3>$29.99/Each</h3>
@@ -617,7 +619,7 @@ width:100%;
                                 <p>3 Bottles</p>
                             </div>
                             <div class="bottle3-img">
-                                <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
+                                <img class="intbpmss3" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2fema.png">
                             </div>
                             <div class="price">
                                 <h3>$34.99/Each</h3>
@@ -660,7 +662,7 @@ width:100%;
 <script>
     var TIME_TO_SHOW_THINGS = 600; // in seconds
     var HIDDEN_CONTENT_ID = 'tbl';
-    var EMBED_CODE_ID = 'vidalytics_embed_uEbDiJV4SHZQWURW';
+    var EMBED_CODE_ID = 'vidalytics_embed_bZetWEktxxcmuQ_s';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
     function checkVideoTime() {
@@ -692,7 +694,7 @@ width:100%;
     var HIDDEN_CONTENT_ID1 = 'tbl';
     var HIDDEN_CONTENT_ID4 = 'headeer';
     var HIDDEN_CONTENT_ID5 = 'mny';
-    var EMBED_CODE_ID1 = 'b68YpRapSOITf_yQ';
+    var EMBED_CODE_ID1 = 'bALdY9xVq4k8YB1t';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
     function checkVideoTime1() {
@@ -927,3 +929,4 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
     }
 
 </script>
+	
