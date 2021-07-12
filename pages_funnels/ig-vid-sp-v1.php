@@ -174,7 +174,7 @@ background:#51a122;
 		font-size: 22px;
 	}
 img.btlpm1 {
-    width: 38% !important;
+    width: 48% !important;
     margin-bottom: 21px;
     margin-top: 20px;
 }
@@ -428,8 +428,8 @@ img.btlpm3 {
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('IGNITE PM 3 Bottles ');
-$sku3=array('IGNPM');
+	$productnames3=array('IGNITE 3 Bottles ');
+$sku3=array('IGN');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
@@ -437,8 +437,8 @@ $subscription3=array(0);
 $monthly3=array(117);
 $ProdImg3 ='https://funnels.liferenu.com/images/ignite-3bottles.png';
 
-	$productnames6=array('IGNITE PM 6 Bottles');
-$sku6=array('IGNPM');
+	$productnames6=array('IGNITE 6 Bottles');
+$sku6=array('IGN');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
@@ -446,15 +446,15 @@ $subscription6=array(0);
 $monthly6=array(174);
 $ProdImg6 = 'https://funnels.liferenu.com/images/ignite-6bottles.png';
 
-$productnames1=array('IGNITE PM 1 Bottles');
-$sku1=array('IGNPM');
+$productnames1=array('IGNITE 1 Bottles');
+$sku1=array('IGN');
 $price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/ignits-bottle1.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ig-vid-co-v1';
 
 
 
@@ -469,7 +469,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
 		</header>
 
 		<div class="video-setion" id="video-setion">
-<div id="vidalytics_embed_vclYCOC09TGyXucK" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_1ezJTjTIqBW6T752" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -479,20 +479,20 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_vclYCOC09TGyXucK', 'https://quick.vidalytics.com/embeds/t4218U2g/vclYCOC09TGyXucK/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_1ezJTjTIqBW6T752', 'https://quick.vidalytics.com/embeds/t4218U2g/1ezJTjTIqBW6T752/');
 </script>
 
 
 
 		</div>
 		<div class="video-setion-mobile">
-<div id="OiXL5NAcb5DEBoUu" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="rtPvgOF3qcibkzCi" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'OiXL5NAcb5DEBoUu', 'https://quick.vidalytics.com/embeds/t4218U2g/OiXL5NAcb5DEBoUu/player.settings.json');
+    })(window, document, 'Vidalytics', 'rtPvgOF3qcibkzCi', 'https://quick.vidalytics.com/embeds/t4218U2g/rtPvgOF3qcibkzCi/player.settings.json');
 </script>
 
 
@@ -885,7 +885,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
 					</div>
 					<div class="col-sm-9">
 						<div class="grantee-text">
-							<p>Your Purchase of IGNITE PM is Backed by Our MONEY-BACK GUARANTEE for a Full 60 Days. If you're not totally and completely satisfied with this product, your results, or your experience in the first 60 days from your purchase simply let us know by calling our toll-free number or dropping us an email and we'll give you a full refund, NO QUESTIONS ASKED.</p>
+							<p>Your Purchase of IGNITE is Backed by Our MONEY-BACK GUARANTEE for a Full 60 Days. If you're not totally and completely satisfied with this product, your results, or your experience in the first 60 days from your purchase simply let us know by calling our toll-free number or dropping us an email and we'll give you a full refund, NO QUESTIONS ASKED.</p>
 						</div>
 					</div>
 				</div>
@@ -901,7 +901,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
 					</div>
 					<div class="col-sm-9">
 						<div class="grantee-text">
-							<p>Your Purchase of IGNITE PM is Backed by Our MONEY-BACK GUARANTEE for a Full 60 Days. If you're not totally and completely satisfied with this product, your results, or your experience in the first 60 days from your purchase simply let us know by calling our toll-free number or dropping us an email and we'll give you a full refund, NO QUESTIONS ASKED.</p>
+							<p>Your Purchase of IGNITE is Backed by Our MONEY-BACK GUARANTEE for a Full 60 Days. If you're not totally and completely satisfied with this product, your results, or your experience in the first 60 days from your purchase simply let us know by calling our toll-free number or dropping us an email and we'll give you a full refund, NO QUESTIONS ASKED.</p>
 						</div>
 					</div>
 				</div>
@@ -945,7 +945,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
-			var EMBED_CODE_ID = 'vidalytics_embed_vclYCOC09TGyXucK';
+			var EMBED_CODE_ID = 'vidalytics_embed_1ezJTjTIqBW6T752';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -977,7 +977,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v1';
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny-mob';
-			var EMBED_CODE_ID1 = 'OiXL5NAcb5DEBoUu';
+			var EMBED_CODE_ID1 = 'rtPvgOF3qcibkzCi';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
