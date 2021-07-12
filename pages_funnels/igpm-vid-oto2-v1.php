@@ -492,7 +492,7 @@ width:100%;
                             <p>6 Bottles</p>
                         </div>
                         <div class="bottle-img">
-                            <img class="intbpmss6" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3fema.png">
+                            <img class="intbpmss6" src="https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png">
                         </div>
                         <div class="price">
                             <h3>$29.99/Each</h3>
@@ -521,7 +521,7 @@ width:100%;
                             <p>3 Bottles</p>
                         </div>
                         <div class="bottle3-img">
-                            <img class="intbpmss3" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2fema.png">
+                            <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
                         </div>
                         <div class="price">
                             <h3>$34.99/Each</h3>
@@ -558,7 +558,7 @@ width:100%;
                             <p>1 Bottle</p>
                         </div>
                         <div class="bottle1-img">
-                            <img class="intbpmss1" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-1_fe.png">
+                            <img class="intbpmss1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
                         </div>
                         <div class="price oneprices">
                             <h3>$49.99</h3>
@@ -589,7 +589,7 @@ width:100%;
                                 <p>6 Bottles</p>
                             </div>
                             <div class="bottle-img">
-                                <img class="intbpmss6" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3fema.png">
+                                <img class="intbpmss6" src="https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png">
                             </div>
                             <div class="price">
                                 <h3>$29.99/Each</h3>
@@ -618,7 +618,7 @@ width:100%;
                                 <p>3 Bottles</p>
                             </div>
                             <div class="bottle3-img">
-                                <img class="intbpmss3" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2fema.png">
+                                <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
                             </div>
                             <div class="price">
                                 <h3>$34.99/Each</h3>
