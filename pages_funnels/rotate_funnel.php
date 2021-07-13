@@ -205,7 +205,19 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 617){
         $funnelFlow = array('ff-oto1-6b-v3','ig-oto2-v3','ff-oc-v3');
         }
-
+	if($FunnelId == 618){
+        $funnelFlow = array('ff-oto1-6b-v3','ig-oto2-v3','ff-oc-v3');
+        }
+	if($FunnelId == 619){
+        $funnelFlow = array('ff-oto1-6b-v3','ig-oto2-v3','ff-oc-v3');
+        }
+	if($FunnelId == 620){
+        $funnelFlow = array('ff-oto1-6b-v3','ig-oto2-v3','ff-oc-v3');
+        }
+       if($FunnelId == 621){
+        $funnelFlow = array('ff-oto1-6b-v3','ig-oto2-v3','ff-oc-v3');
+        }
+	
 	# End funnel flows
 	########################
 	
