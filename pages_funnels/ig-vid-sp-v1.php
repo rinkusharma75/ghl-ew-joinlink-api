@@ -467,8 +467,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ig-vid-co-v1';
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
 			</div>
 		</header>
-
-		<div class="video-setion" id="video-setion">
+ 		<div class="video-setion" id="video-setion">
 <div id="vidalytics_embed_1ezJTjTIqBW6T752" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
