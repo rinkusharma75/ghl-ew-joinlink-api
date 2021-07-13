@@ -5,8 +5,8 @@
 
 	### OFFER DETAILS ###
 	$headingText = 'Month Supply';
-	$Sku = 'IGN';
-	$ProdName = 'FEMALE-FACTOR';
+	$Sku = 'IGNPM';
+	$ProdName = 'IGNITE PM';
 	$ProdType = 'bottle';
 	$QtyBest = 6;
 	$QtyGood = 3;
