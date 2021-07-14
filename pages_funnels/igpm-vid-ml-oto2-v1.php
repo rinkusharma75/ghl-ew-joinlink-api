@@ -112,7 +112,9 @@ span.undervideo {
     background-color: #fff;
     padding: 20px;
 }
-
+.table-inner {
+width: 100%;
+}
 .fotter {
     padding-top: 45px;
     padding-bottom: 40px;
