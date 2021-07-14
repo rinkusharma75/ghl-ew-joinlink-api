@@ -576,7 +576,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/596/igpm-vid-ml-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/623/ig-vid-ml-ds-3b-v2">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
