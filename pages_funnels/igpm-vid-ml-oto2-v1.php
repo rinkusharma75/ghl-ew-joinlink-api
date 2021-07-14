@@ -622,9 +622,8 @@ width:100%;
                                 <p>3 Bottle</p>
                             </div>
                             <div class="bottle3-img"> 
-				    <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png"> 
-<!-- 				 <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
- -->
+<!-- 				    <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">  -->
+ 				 <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
                             </div>
                             <div class="price">
                                 <h3>$34.99/Each</h3>
