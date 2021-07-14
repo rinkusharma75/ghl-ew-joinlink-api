@@ -539,7 +539,8 @@ display:block;
                         <img src="/images/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-                        <img src="/images/3_Bottles_pm.png">
+<!--                         <img src="/images/3_Bottles_pm.png"> -->
+	 <img src="https://funnels.liferenu.com/images/ignite-3bottles.png">		    
                     </div>
                     <div class="my-carts">
 										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
