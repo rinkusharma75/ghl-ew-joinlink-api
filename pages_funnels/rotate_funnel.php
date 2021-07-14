@@ -1,5 +1,5 @@
 <?php
-# NUMER FOR SPLIT TESTING
+# NUMER FOR SPLIT TESTING 
 $num = rand(1, 100);
 
 if(!isset($_SESSION['funnelFlow'])){
