@@ -139,7 +139,7 @@ width: 100%;
     display: inline-block;
 }
 .firstbottle .bottle1-img img {
-width: 47%;
+width: 47% !important;
 }
 
 .termslist {
