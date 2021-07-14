@@ -177,7 +177,12 @@ span.undervideo {
     display: block;
 }
 
-
+.table-inner {
+width: 100%;
+}
+.firstbottle .bottle1-img img {
+width: 47% !important;
+}
 /****/
 .bottle-img img {
     width: 100%;
@@ -199,12 +204,7 @@ span.undervideo {
 .firstbottle {
     margin-top: 30px;
 }
-	.table-inner {
-width: 100%;
-}
-.firstbottle .bottle1-img img {
-width: 47% !important;
-}
+	
 
 
 
