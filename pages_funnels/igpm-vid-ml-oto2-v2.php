@@ -199,6 +199,15 @@ span.undervideo {
 .firstbottle {
     margin-top: 30px;
 }
+	.table-inner {
+width: 100%;
+}
+.firstbottle .bottle1-img img {
+width: 47% !important;
+}
+
+
+
 .most-poplar h3 {
     font-size: 30px;
     line-height: 39px;
