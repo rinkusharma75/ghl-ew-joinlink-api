@@ -557,9 +557,9 @@ width:100%;
                             <p>1 Bottle</p>
                         </div>
                         <div class="bottle1-img">
-                 <img class="intbpmss1" src="/images/Ignite-1-Bottle_pms.png"> 
-<!--                         <img class="intbpmss1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
- -->
+<!--                  <img class="intbpmss1" src="/images/Ignite-1-Bottle_pms.png">  -->
+                         <img class="intbpmss1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
+ 
                         </div>
                         <div class="price oneprices">
                             <h3>$49.99</h3>
