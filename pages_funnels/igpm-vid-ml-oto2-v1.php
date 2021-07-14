@@ -513,7 +513,7 @@ width:100%;
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/596/igpm-vid-ml-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -544,7 +544,7 @@ width:100%;
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/596/igpm-vid-ml-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -581,7 +581,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/596/igpm-vid-ml-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -617,7 +617,7 @@ width:100%;
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/596/igpm-vid-ml-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -647,7 +647,7 @@ width:100%;
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/596/igpm-vid-ml-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
