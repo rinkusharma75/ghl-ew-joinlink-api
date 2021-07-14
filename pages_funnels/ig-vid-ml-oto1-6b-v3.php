@@ -31,7 +31,7 @@ $SubGood = 29;
 $SubReg = 28;
 $Shipping = 0;
 $ShippingAS = 0;
-?>
+?>  
 
 <style>
     .header-oto {
