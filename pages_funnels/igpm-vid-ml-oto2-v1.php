@@ -62,7 +62,7 @@ $ShippingAS = 0;
     width: 100%;
 }
 .bottle1-img img {
-    width: 80%;
+    width: 50%;
 }
 
 .stop-text p {
