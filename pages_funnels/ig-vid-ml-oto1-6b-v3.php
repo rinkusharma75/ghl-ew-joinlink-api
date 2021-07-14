@@ -64,6 +64,14 @@ $ShippingAS = 0;
 .bottle1-img img {
     width: 50%;
 }
+.table-inner {
+width: 100%;
+}
+.firstbottle .bottle1-img img {
+width: 47% !important;
+}
+
+
 
 .stop-text p {
     font-family: 'Oswald', sans-serif;
