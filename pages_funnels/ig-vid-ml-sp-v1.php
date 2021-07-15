@@ -454,7 +454,7 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/Single_Bottle_pm.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-ml-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ig-vid-ml-co-v1';
 
 
 
