@@ -494,7 +494,7 @@ width:100%;
                             <h3>MOST POPULAR</h3>
                         </div>
                         <div class="ignite-heading">
-                            <h3>IGNITE</h3>
+                            <h3>IGNITE PM</h3>
                         </div>
                         <div class="ignite-text">
                             <p>6 Bottles</p>
@@ -525,7 +525,7 @@ width:100%;
                 <div class="col-sm-4 firstbottle">
                     <div class="table-box">
                         <div class="ignite-heading">
-                            <h3>IGNITE</h3>
+                            <h3>IGNITE PM</h3>
                         </div>
                         <div class="ignite-text">
                             <p>3 Bottles</p>
@@ -564,7 +564,7 @@ width:100%;
                 <div class="col-sm-4 firstbottle">
                     <div class="table-box">
                         <div class="ignite-heading">
-                            <h3>IGNITE</h3>
+                            <h3>IGNITE PM</h3>
                         </div>
                         <div class="ignite-text">
                             <p>1 Bottle</p>
@@ -597,7 +597,7 @@ width:100%;
                                 <h3>MOST POPULAR</h3>
                             </div>
                             <div class="ignite-heading">
-                                <h3>IGNITE</h3>
+                                <h3>IGNITE PM</h3>
                             </div>
                             <div class="ignite-text">
                                 <p>6 Bottle</p>
@@ -629,7 +629,7 @@ width:100%;
                     <div class="col-sm-4 firstbottle">
                         <div class="table-box">
                             <div class="ignite-heading">
-                                <h3>IGNITE</h3>
+                                <h3>IGNITE PM</h3>
                             </div>
                             <div class="ignite-text">
                                 <p>3 Bottle</p>
