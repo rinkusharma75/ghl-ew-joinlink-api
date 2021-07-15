@@ -5,8 +5,8 @@ unset($_SESSION['cartcount']);
 
 ### OFFER DETAILS ###
 $headingText = 'Month Supply';
-$Sku = 'IGN';
-$ProdName = 'IGNITE';
+$Sku = 'IGPM';
+$ProdName = 'IGNITE PM';
 $ProdType = 'bottle';
 $QtyBest = 6;
 $QtyGood = 3;
