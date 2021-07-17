@@ -755,8 +755,8 @@
 		if (getoto1 != null) {
 			window.dataLayer = window.dataLayer || [];
 			window.dataLayer.push({
-				'event': 'upsellOffer',
-				'upsellOffer': getoto1
+				'event': 'igfMupsellOffer',
+				'otoprice': getoto1
 			});
 		}
 
@@ -767,7 +767,7 @@
 			window.dataLayer = window.dataLayer || [];
 			window.dataLayer.push({
 				'event': 'igfMdownsellOffer',
-				'downsellOffer': getotodown
+				'downprice': getotodown
 			});
 		}
 
