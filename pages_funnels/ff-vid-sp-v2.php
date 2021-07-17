@@ -917,7 +917,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
-			var EMBED_CODE_ID = 'vidalytics_embed_ePm_gDtcXSvpY6fr';
+			var EMBED_CODE_ID = 'vidalytics_embed_xMPOWex7nxhTaCdK';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
