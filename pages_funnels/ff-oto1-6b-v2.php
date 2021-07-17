@@ -488,6 +488,7 @@ display:block;
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
+
 <div id="vidalytics_embed_gyQvXc7osyJIYGVB" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
@@ -500,10 +501,7 @@ i.getElementsByTagName("head")[0].appendChild(s);
 vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
 })(window, document, 'Vidalytics', 'vidalytics_embed_gyQvXc7osyJIYGVB', 'https://quick.vidalytics.com/embeds/t4218U2g/gyQvXc7osyJIYGVB/');
 </script>
-
-
-
-
+ 
                 </div>
 				
 				
