@@ -501,10 +501,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 })(window, document, 'Vidalytics', 'vidalytics_embed_gyQvXc7osyJIYGVB', 'https://quick.vidalytics.com/embeds/t4218U2g/gyQvXc7osyJIYGVB/');
 </script>
 
-
-
-
-                </div>
+     </div>
 				
 				
 				<div class="mob">
