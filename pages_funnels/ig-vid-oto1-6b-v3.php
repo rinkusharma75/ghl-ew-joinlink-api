@@ -631,7 +631,7 @@ var x = document.cookie;
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'igfMCoreOffer',
- 'coreOffer': amount
+ 'firstorder': amount
  });  
  </script>
 
