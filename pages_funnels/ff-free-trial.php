@@ -420,13 +420,15 @@ input#email {
 }
 footer {
     background-color: #292929;
-    padding: 35px 18px 30px;
-	float:left;
-	width:100%;
+padding: 35px 18px 30px;
+float: left;
+width: 100%;
+margin-top: 0;
 }
 .footer-logo {
-    text-align: center;
-    margin-bottom: 23px;
+ text-align: center;
+margin-bottom: 23px;
+width: 100%;
 }
 .copyright {
     font-size: 92%;
