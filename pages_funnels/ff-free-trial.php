@@ -26,6 +26,8 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;}
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
 	width:100%;
+	background-repeat: no-repeat;
+background-size: cover;
 }
 .third-sec {
     float: left;
@@ -170,6 +172,8 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;}
     background-size: cover;
 	margin: 60px 0 0 0;
 	    width: 100%;
+		background-repeat: no-repeat;
+background-size: cover;
 }
 .forth-text {
     padding: 40px 0 20px 25px;
@@ -251,6 +255,8 @@ li {
     float: left;
 	width:100%;
 	padding:40px 0;
+	background-repeat: no-repeat;
+background-size: cover;
 }
 .sixt-sec1 h2 {
     text-align: center;
@@ -298,7 +304,9 @@ li {
     background-size: cover;
     padding: 40px 0 26px 0;
     width: 100%;
-}
+background-repeat: no-repeat;
+background-size: cover;
+	}
 .seven-sec h2 {
     font-family: 'Montserrat';
     margin: 50px 0 0 0px;
