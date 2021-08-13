@@ -22,7 +22,7 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;}
 }
 .hero-background {
     float: left;
-    background: url(hero-bgfreeff.png);
+    background: url(/images/hero-bgfreeff.png);
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
 	width:100%;
@@ -165,7 +165,7 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;}
 }
 
 .forth-sec {
-    background: url(sarah-imgfreeff.png);
+    background: url(/images/sarah-imgfreeff.png);
     float: left;
     background-size: cover;
 	margin: 60px 0 0 0;
@@ -247,7 +247,7 @@ li {
 
 
 .sixt-sec {
-    background: url(chemical-bgfreeff.png);
+    background: url(/images/chemical-bgfreeff.png);
     float: left;
 	width:100%;
 	padding:40px 0;
@@ -293,7 +293,7 @@ li {
 
 
 .seven-sec {
-    background: url(female-smilingfreeff.png);
+    background: url(/images/female-smilingfreeff.png);
     float: left;
     background-size: cover;
     padding: 40px 0 26px 0;
@@ -843,4 +843,3 @@ And with Female Factor you can too!
             </div>
         </div>
     </footer>
-  
