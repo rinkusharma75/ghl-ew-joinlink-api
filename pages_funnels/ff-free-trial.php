@@ -3,6 +3,8 @@
 margin:0;
 padding:0;
 }
+	html{margin:0;
+padding:0;}
 body{font-family: 'Montserrat', sans-serif;}
 	p{font-size:18px;}
 .hero-background li {
