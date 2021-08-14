@@ -1,11 +1,5 @@
 <style>
-*{
-margin:0;
-padding:0;
-}
-	html{margin:0;
-padding:0;}
-body{font-family: 'Montserrat', sans-serif;margin-top: -16px;}
+	body{font-family: 'Montserrat', sans-serif;margin-top: -16px;}
 	p{font-size:18px;}
 .hero-background li {
     color: #fff;
@@ -860,6 +854,11 @@ And with Female Factor you can too!
    </div>
 	</div>
 	</div>
+ 
+<script type="text/javascript">
+// dynamically change the page title.
+jQuery(document).prop('title', 'FITSQUAD ELITE');
+</script>
 <footer>
         <div class="container">
             <div class="row">
