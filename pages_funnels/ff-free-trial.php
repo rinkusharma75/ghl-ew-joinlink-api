@@ -11,6 +11,19 @@
 .bannerinr {
     margin-top: 70px;
 }
+	button {
+    border: 0px solid;
+    padding: 10px 50px 10px 50px;
+    background: #57c457;
+    margin: 0px 0 0px 3px;
+    width: 87%;
+    float: left;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+}
 .heroinr li {
     float: right;
 }
@@ -514,9 +527,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1';
    <div class="hero-text">
      <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It Even Better!</strong>
 </h2>
-<a href="">Click Here To Claim a Sample</a>
+	                               <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button>
+
 <br/>
-	                               <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
 <div class="btm">
 <p>Use Female Factor for more:</p>
 <h5>Fat Loss // Youthful Energy // Drive</h5>
@@ -696,7 +709,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1';
 </div>
 </div>
            <div class="link-text">
-             <a href="">Reserve your 14 day sample of Female Factor Today.</a>
+           
+		   	<button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">Reserve your 14 day sample of Female Factor Today.</button>
+
 			 </div>
 
 </div>
