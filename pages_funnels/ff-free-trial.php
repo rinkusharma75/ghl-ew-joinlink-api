@@ -522,6 +522,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1';
 </h2>
 <a href="">Click Here To Claim a Sample</a>
 <br/>
+	                               <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
 <div class="btm">
 <p>Use Female Factor for more:</p>
 <h5>Fat Loss // Youthful Energy // Drive</h5>
