@@ -468,7 +468,7 @@ width: 100%;
 
 $productnames=array('Female Factor Free Trial');
 $sku=array('Female-Factor-FREE-TRIAL');
-$price=array(1);
+$price=array(0);
 $qty=array(1);
 $shipping=array(4.99);
 $subscription=array(1);
