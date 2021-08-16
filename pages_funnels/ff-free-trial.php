@@ -470,6 +470,87 @@ width: 100%;
     color: #fff;
     font-size: 15px;
 }
+
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+.hero-text {
+    margin: 8px 0px 0 0px;
+    text-align: center;
+}
+.hero-text h2 {
+    line-height: 40px;
+    font-size: 25px;
+}
+button {
+    width: 100%;
+    font-size: 16px;
+}
+.btm {
+    width: 100%;
+    float: left;
+}
+.sec-text {
+    margin: 40px 0 10px 0;
+}
+.sec-img img {
+    width: 100%;
+}
+.third-sec h3 {
+    font-size: 30px;
+}
+.third-sec h2 {
+    font-size: 30px;
+}
+.forth-sec{margin:0;}
+}
+.forth-text {
+    padding: 40px 0 20px 0;
+}
+.fifth-sec h1 {
+    margin: 15px 0 0 0;
+    font-size: 40px;
+}
+.fifth-sec h2 {
+    margin: 10px 0 20px 0;
+}
+.fifth-img img {
+    width: 100%;
+}
+.fifth-text ul {
+    margin-left: 0;
+}
+.sixt-sec1 h2 {
+    font-size: 30px;
+}
+.sixt-list {
+    width: 100%;
+}
+.sixt-list li {
+    padding: 10px 5px 23px 1px;
+}
+.sixt-list ul {
+   padding-left: 16px;
+}
+.sixt-list li::after {
+    left: 0;
+}
+.two-box {
+height: auto;}
+.lasttext-part h4 {
+    margin: 0 0 10px 0px;
+    line-height: 26px;
+}
+.lasttext-part p {
+    padding: 5px 0px 5px 0px;
+}
+.seven-sec h2 {
+    margin: 0px 0 0 0px;
+}
+.seven-sec ul {
+    padding-left: 0;
+}
+.lastform {
+    width: 100%;
+}
 </style>
 
 <?php
