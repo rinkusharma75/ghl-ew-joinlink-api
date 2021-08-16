@@ -608,7 +608,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1';
    <div class="hero-text">
      <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It Even Better!</strong>
 </h2>
-	                               <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button>
+	                               <button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button>
 
 <br/>
 <div class="btm">
@@ -931,7 +931,7 @@ And with Female Factor you can too!
     <div class="col-md-6">
 	<div class="formff">
 	<p><strong>Enter Your Details Below</strong></p>
-	<form>
+	<form id="subscription_order_form" method="get">
    
     <div class="form-group">
       <input type="text" class="form-control" id="text" placeholder="Full Name" name="name">
@@ -950,7 +950,12 @@ And with Female Factor you can too!
    </div>
 	</div>
 	</div>
- 
+ <script>
+ $('#subscription_order_form').submit(function(e){
+	 $('#formbtn').click();
+        e.preventDefault();
+});
+</script>
 <script type="text/javascript">
 // dynamically change the page title.
 jQuery(document).prop('title', 'FITSQUAD ELITE');
