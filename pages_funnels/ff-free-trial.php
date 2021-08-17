@@ -570,7 +570,7 @@ $monthly=array(49);
 $override=array(0);
 $ProdImg = CDN . '/images/sg8.png';
 $ProdImg1 = CDN . '/images/sg8.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1';
+
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
@@ -959,11 +959,18 @@ And with Female Factor you can too!
     date.setTime(date.getTime()+(1*24*60*60*1000));
   document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
   document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
+<?php 
 
- alert('Data Saved!');
+
+$abc = "<script>document.getElementById('fname').value</script>";
+$ccc = "<script>document.getElementById('email').value</script>";
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1'.$abc;
+
+?>
+ //alert('Data Saved!');
  addItem('jsondata1', 1); openModal('vsl_optin_ns.php');
 }
- alert('SAVED DATA: '+document.cookie);
+ //alert('SAVED DATA: '+document.cookie);
 </script>
 <script type="text/javascript">
 // dynamically change the page title.
