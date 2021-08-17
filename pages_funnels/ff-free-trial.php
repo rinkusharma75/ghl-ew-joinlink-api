@@ -934,11 +934,11 @@ And with Female Factor you can too!
 	<form id="subscription_order_form" method="get" action="<?=$_SERVER['PHP_SELF'];?>">
    
     <div class="form-group">
-      <input type="text" class="form-control" id="text" placeholder="Full Name" name="name">
+      <input type="text" class="form-control" id="fname" placeholder="Full Name" name="name">
          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
     </div>
-	
-    <input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY">
+	  <button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php'); saveData()"> Click Here To Claim a Sample</button>
+    <!--input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY"-->
   </form>
   <p>Get Your 14 Day Sample Today!</p>
    <h5>EXCLUSIVE OFFER FOR TODAY ONLY!
@@ -955,6 +955,18 @@ And with Female Factor you can too!
 	 $('#formbtn').click();
         e.preventDefault();
 });
+</script>
+
+<script>
+ function saveData() {
+ var date = new Date();
+    date.setTime(date.getTime()+(1*24*60*60*1000));
+  document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date+";
+  document.cookie="email="+document.getElementById('email').value+"; expires=" + date+";
+
+ alert('Data Saved!');
+}
+ alert('SAVED DATA: '+document.cookie);
 </script>
 <script type="text/javascript">
 // dynamically change the page title.
@@ -978,4 +990,3 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
             </div>
         </div>
     </footer>
-  
