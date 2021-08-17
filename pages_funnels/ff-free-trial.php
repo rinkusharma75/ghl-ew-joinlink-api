@@ -974,7 +974,7 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
 
 $abc = $_COOKIE["fname"];;
 $ccc = $_COOKIE["email"];
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1&name'.$abc;
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1?name='.$abc;
 
 ?>
 <footer>
