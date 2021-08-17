@@ -968,7 +968,7 @@ $abc = "<script>document.getElementById('fname').value</script>";
  addItem('jsondata1', 1); openModal('vsl_optin_ns.php');
 }
  //alert('SAVED DATA: '+document.cookie);
-</scri	pt>
+</script>
 <script type="text/javascript">
 // dynamically change the page title.
 jQuery(document).prop('title', 'FITSQUAD ELITE');
