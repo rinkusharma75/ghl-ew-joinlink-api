@@ -937,7 +937,7 @@ And with Female Factor you can too!
       <input type="text" class="form-control" id="fname" placeholder="Full Name" name="name">
          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
     </div>
-	  <button type="button" id="formbtn" onclick=" saveData(); addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button>
+	  
     <input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY">
   </form>
   <p>Get Your 14 Day Sample Today!</p>
@@ -950,14 +950,9 @@ And with Female Factor you can too!
    </div>
 	</div>
 	</div>
- <!--script>
- $('#subscription_order_form').submit(function(e){
-	 $('#formbtn').click();
-        e.preventDefault();
-});
-</script-->
 
-<script>
+
+<!--script>
  function saveData() {
  
  var date = new Date();
@@ -973,7 +968,7 @@ And with Female Factor you can too!
 <script type="text/javascript">
 // dynamically change the page title.
 jQuery(document).prop('title', 'FITSQUAD ELITE');
-</script>
+</script-->
 <footer>
         <div class="container">
             <div class="row">
