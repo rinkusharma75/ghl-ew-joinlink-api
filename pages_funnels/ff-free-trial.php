@@ -962,8 +962,8 @@ And with Female Factor you can too!
  
  var date = new Date();
     date.setTime(date.getTime()+(1*24*60*60*1000));
-  document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date+";
-  document.cookie="email="+document.getElementById('email').value+"; expires=" + date+";
+  document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
+  document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
 
  alert('Data Saved!');
  addItem('jsondata1', 1); openModal('vsl_optin_ns.php');
