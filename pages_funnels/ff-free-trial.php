@@ -931,7 +931,7 @@ And with Female Factor you can too!
     <div class="col-md-6">
 	<div class="formff">
 	<p><strong>Enter Your Details Below</strong></p>
-	<form id="subscription_order_form" method="get">
+	<form id="subscription_order_form" method="get" action="<?=$_SERVER['PHP_SELF'];?>">
    
     <div class="form-group">
       <input type="text" class="form-control" id="text" placeholder="Full Name" name="name">
