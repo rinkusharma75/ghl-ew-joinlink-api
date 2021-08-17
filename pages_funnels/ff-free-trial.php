@@ -562,12 +562,12 @@ height: auto;}
 
 $productnames=array('Female Factor Free Trial');
 $sku=array('FEMALE-FACTOR-FREE-TRIAL');
-$price=array(0);
+$price=array(1);
 $qty=array(1);
 $shipping=array(4.99);
 $subscription=array(1);
 $monthly=array(49);
-$override=array(0);
+$override=array(1);
 $ProdImg = CDN . '/images/sg8.png';
 $ProdImg1 = CDN . '/images/sg8.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1';
