@@ -931,14 +931,14 @@ And with Female Factor you can too!
     <div class="col-md-6">
 	<div class="formff">
 	<p><strong>Enter Your Details Below</strong></p>
-	<form id="subscription_order_form" method="get" action="<?=$_SERVER['PHP_SELF'];?>">
+	<form id="subscription_order_form" method="get" action="javascript:saveData();">
    
     <div class="form-group">
       <input type="text" class="form-control" id="fname" placeholder="Full Name" name="name">
          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
     </div>
 	  <button type="button" id="formbtn" onclick=" saveData(); addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button>
-    <!--input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY"-->
+    <input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY">
   </form>
   <p>Get Your 14 Day Sample Today!</p>
    <h5>EXCLUSIVE OFFER FOR TODAY ONLY!
@@ -950,21 +950,23 @@ And with Female Factor you can too!
    </div>
 	</div>
 	</div>
- <script>
+ <!--script>
  $('#subscription_order_form').submit(function(e){
 	 $('#formbtn').click();
         e.preventDefault();
 });
-</script>
+</script-->
 
 <script>
  function saveData() {
+ 
  var date = new Date();
     date.setTime(date.getTime()+(1*24*60*60*1000));
   document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date+";
   document.cookie="email="+document.getElementById('email').value+"; expires=" + date+";
 
  alert('Data Saved!');
+ addItem('jsondata1', 1); openModal('vsl_optin_ns.php');
 }
  alert('SAVED DATA: '+document.cookie);
 </script>
