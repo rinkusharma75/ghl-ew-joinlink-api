@@ -562,12 +562,12 @@ height: auto;}
 
 $productnames=array('Female Factor Free Trial');
 $sku=array('FEMALE-FACTOR-FREE-TRIAL');
-$price=array(1);
+$price=array(0);
 $qty=array(1);
 $shipping=array(4.99);
 $subscription=array(1);
 $monthly=array(49);
-$override=array(1);
+$override=array(0);
 $ProdImg = CDN . '/images/sg8.png';
 $ProdImg1 = CDN . '/images/sg8.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1';
@@ -937,7 +937,7 @@ And with Female Factor you can too!
       <input type="text" class="form-control" id="fname" placeholder="Full Name" name="name">
          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
     </div>
-	  
+	  <button type="button" id="formbtn" onclick=" saveData(); addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button>
     <input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY">
   </form>
   <p>Get Your 14 Day Sample Today!</p>
@@ -952,7 +952,7 @@ And with Female Factor you can too!
 	</div>
 
 
-<!--script>
+<script>
  function saveData() {
  
  var date = new Date();
@@ -968,7 +968,7 @@ And with Female Factor you can too!
 <script type="text/javascript">
 // dynamically change the page title.
 jQuery(document).prop('title', 'FITSQUAD ELITE');
-</script-->
+</script>
 <footer>
         <div class="container">
             <div class="row">
