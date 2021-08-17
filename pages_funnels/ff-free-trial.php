@@ -954,7 +954,11 @@ And with Female Factor you can too!
 
 <script>
  function saveData() {
- 
+ <?php 
+
+
+$abc = "<script>document.getElementById('fname').value;</script>";
+?>
  var date = new Date();
     date.setTime(date.getTime()+(1*24*60*60*1000));
   document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
@@ -964,7 +968,7 @@ And with Female Factor you can too!
  addItem('jsondata1', 1); openModal('vsl_optin_ns.php');
 }
  //alert('SAVED DATA: '+document.cookie);
-</script>
+</scri	pt>
 <script type="text/javascript">
 // dynamically change the page title.
 jQuery(document).prop('title', 'FITSQUAD ELITE');
@@ -972,7 +976,7 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
 <?php 
 
 
-$abc = "<script>document.getElementById('fname').value;</script>";
+$abca = "<script>document.getElementById('fname').value;</script>";
 $ccc = $_COOKIE["email"];
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1?name='.$abc;
 
