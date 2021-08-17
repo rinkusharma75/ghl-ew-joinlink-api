@@ -957,7 +957,7 @@ And with Female Factor you can too!
  <?php 
 
 
-$abc = "<script>document.getElementById('fname').value;</script>";
+$abc = "<script>document.getElementById('fname').value</script>";
 ?>
  var date = new Date();
     date.setTime(date.getTime()+(1*24*60*60*1000));
@@ -976,7 +976,7 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
 <?php 
 
 
-$abca = "<script>document.getElementById('fname').value;</script>";
+$abca = "<script>document.getElementById('fname').value</script>";
 $ccc = $_COOKIE["email"];
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1?name='.$abc;
 
