@@ -937,7 +937,7 @@ And with Female Factor you can too!
       <input type="text" class="form-control" id="fname" placeholder="Full Name" name="name">
          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
     </div>
-	  <button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php'); saveData()"> Click Here To Claim a Sample</button>
+	  <button type="button" id="formbtn" onclick=" saveData(); addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button>
     <!--input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY"-->
   </form>
   <p>Get Your 14 Day Sample Today!</p>
@@ -990,3 +990,4 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
             </div>
         </div>
     </footer>
+  
