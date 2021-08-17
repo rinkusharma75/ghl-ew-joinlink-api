@@ -559,13 +559,12 @@ height: auto;}
     unset($_SESSION['cart']);
     unset($_SESSION['cartcount']);
 
-
 $productnames=array('Female Factor Free Trial');
 $sku=array('FEMALE-FACTOR-FREE-TRIAL');
 $price=array(0);
 $qty=array(1);
 $shipping=array(4.99);
-$subscription=array(1);
+$subscription=array(6);
 $monthly=array(49);
 $override=array(0);
 $ProdImg = CDN . '/images/sg8.png';
