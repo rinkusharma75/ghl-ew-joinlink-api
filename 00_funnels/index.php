@@ -118,11 +118,11 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
                         success: function (msg, status) {
                             var n = msg.includes("success");
                             console.log("function() ajaxPost : " + status);
-                            if (redirect == true) {
+                           
                                var url = "<?=$_SESSION['secureUrl']?>?" + formData;
                                window.open(url, '_blank');
 
-                            }
+                            
                         },
                         error: function (XMLHttpRequest, textStatus, errorThrown) {
                             alert("error" + textStatus + " - " + errorThrown);
