@@ -168,8 +168,43 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
 var formData = 'firstName=name&lastName=name';
            
 			
-        function addItemform(dataname = "jsondata", formData) {
-           		
+        function addItemform(dataname = "jsondata1", formData) {
+           		if (dataname == "jsondata1") {
+                var jsondata = "<?=$jsondata1?>";
+            }
+            if (dataname == "jsondata2") {
+                var jsondata = "<?=$jsondata2?>";
+            }
+            else if (dataname == "jsondata3") {
+                var jsondata = "<?=$jsondata3?>";
+            }
+            else if (dataname == "jsondata4") {
+                var jsondata = "<?=$jsondata4?>";
+            }
+            else if (dataname == "jsondata5") {
+                var jsondata = "<?=$jsondata5?>";
+            }
+            else if (dataname == "jsondata6") {
+                var jsondata = "<?=$jsondata6?>";
+            }
+            else if (dataname == "jsondataAS1") {
+                var jsondata = "<?=$jsondataAS1?>";
+            }
+            else if (dataname == "jsondataAS2") {
+                var jsondata = "<?=$jsondataAS2?>";
+            }
+            else if (dataname == "jsondataAS3") {
+                var jsondata = "<?=$jsondataAS3?>";
+            }
+            else if (dataname == "jsondataAS4") {
+                var jsondata = "<?=$jsondataAS4?>";
+            }
+            else if (dataname == "jsondataAS5") {
+                var jsondata = "<?=$jsondataAS5?>";
+            }
+            else if (dataname == "jsondataAS6") {
+                var jsondata = "<?=$jsondataAS6?>";
+            }
 			
 
             //make sure we're emptying the cart in cases where someone has made a selection already
@@ -206,6 +241,29 @@ var formData = 'firstName=name&lastName=name';
                     alert('There was a problem adding this item. If this problem persists please refresh the page or call us at <?=PHONE?>');
                 }
             });
+        }
+		
+		        var refreshSn = function () {
+            var time = 600000; // 10 mins
+            setTimeout(
+                function () {
+                    jQuery.ajax({
+                        url: '/session_keep_alive.php',
+                        cache: false,
+                        complete: function () {
+                            refreshSn();
+                        }
+                    });
+                },
+                time
+            );
+        };
+        refreshSn();
+
+        //set player based on ios version
+        const iVer = iOSversion();
+        if (iVer >= 11) {
+            jQuery('video').attr('playsinline', '');
         }
 		</script>
     <iframe src="<?= $url ?>" style="width:0;height:0;border:0;border:none;position:absolute;"></iframe>
