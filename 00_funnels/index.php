@@ -164,8 +164,8 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
             jQuery('video').attr('playsinline', '');
         }
     </script>
-<script>
-var formData = 'firstName=name&lastName=name';
+ <script type="text/javascript">
+let formData = 'firstName=name&lastName=name';
            
 			
         function addItemform(dataname = "jsondata1", formData) {
