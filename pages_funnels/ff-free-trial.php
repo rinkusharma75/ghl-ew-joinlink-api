@@ -959,9 +959,12 @@ And with Female Factor you can too!
     date.setTime(date.getTime()+(1*24*60*60*1000));
   document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
   document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
+var fnames = document.getElementById('fname').value;
+var emails = document.getElementById('email').value;
 
+var fulls = 'firstName='.fnames.'&lastName='.emails;
  //alert('Data Saved!');
- addItemform('jsondata1', 1);  openModal('vsl_optin_ns.php');
+ addItemform('jsondata1', 'fulls' );  openModal('vsl_optin_ns.php');
 }
  //alert('SAVED DATA: '+document.cookie);
 </script>
