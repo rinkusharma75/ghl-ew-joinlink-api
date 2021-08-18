@@ -168,7 +168,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
 var formData = 'firstName=name&lastName=name';
            
 			
-        function addItemform('jsondata', formData) {
+        function addItemform(dataname = "jsondata", formData) {
            		
 			
 
