@@ -165,7 +165,8 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
         }
     </script>
  <script type="text/javascript">
-let formData = 'firstName=name&lastName=name';
+             
+			 let formData = 'firstName=name&lastName=name';
            
 			
         function addItemform(dataname = "jsondata1", formData) {
