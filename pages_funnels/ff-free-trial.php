@@ -608,7 +608,8 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="hero-text">
      <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It Even Better!</strong>
 </h2>
-	                               <button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button>
+	   <a href="#forms">Click Here To Claim a Sample</a>
+	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
 <br/>
 <div class="btm">
@@ -790,8 +791,9 @@ $ProdImg1 = CDN . '/images/sg8.png';
 </div>
 </div>
            <div class="link-text">
+		   <a href="#forms">Click Here To Claim a Sample</a>
            
-		   	<button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">Reserve your 14 day sample of Female Factor Today.</button>
+		<!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">Reserve your 14 day sample of Female Factor Today.</button-->
 
 			 </div>
 
@@ -929,7 +931,7 @@ And with Female Factor you can too!
 	</div>
    
     <div class="col-md-6">
-	<div class="formff">
+	<div class="formff" id="forms">
 	<p><strong>Enter Your Details Below</strong></p>
 	<form id="subscription_order_form" method="get" action="javascript:saveData();">
    
@@ -979,6 +981,32 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-1';
 <script type="text/javascript">
 // dynamically change the page title.
 jQuery(document).prop('title', 'FITSQUAD ELITE');
+</script>
+<script>
+$(document).ready(function(){
+  // Add smooth scrolling to all links
+  $("a").on('click', function(event) {
+
+    // Make sure this.hash has a value before overriding default behavior
+    if (this.hash !== "") {
+      // Prevent default anchor click behavior
+      event.preventDefault();
+
+      // Store hash
+      var hash = this.hash;
+
+      // Using jQuery's animate() method to add smooth page scroll
+      // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+      $('html, body').animate({
+        scrollTop: $(hash).offset().top
+      }, 800, function(){
+   
+        // Add hash (#) to URL when done scrolling (default click behavior)
+        window.location.hash = hash;
+      });
+    } // End if
+  });
+});
 </script>
 <footer>
         <div class="container">
