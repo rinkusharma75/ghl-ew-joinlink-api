@@ -57,6 +57,8 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     ?>
 
     <script type="text/javascript">
+	
+	
         function addItem(dataname = "jsondata1", redirect) {
             if (dataname == "jsondata1") {
                 var jsondata = "<?=$jsondata1?>";
@@ -94,6 +96,9 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
             else if (dataname == "jsondataAS6") {
                 var jsondata = "<?=$jsondataAS6?>";
             }
+			
+			
+
             //make sure we're emptying the cart in cases where someone has made a selection already
             jQuery.ajax({
                 url: '/handlers/clear_cart.php',
@@ -129,7 +134,54 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
                 }
             });
         }
+		
+		
+		
+		let formData = 'firstName=name&lastName=name';
+           
+			
+        function addItemform('jsondata', formData) {
+           		
+			
 
+            //make sure we're emptying the cart in cases where someone has made a selection already
+            jQuery.ajax({
+                url: '/handlers/clear_cart.php',
+                cache: false,
+                headers: {
+                    "cache-control": "no-cache"
+                },
+                success: function () {
+                    jQuery.ajax({
+                        type: 'POST',
+                        url: '/includes/cartfunctions.php',
+                        data: {jsondata: jsondata, action: 'add'},
+                        cache: false,
+                        headers: {
+                            "cache-control": "no-cache"
+                        },
+                        success: function (msg, status) {
+                            var n = msg.includes("success");
+                            console.log("function() ajaxPost : " + status);
+                            if (redirect == true) {
+                               var url = "<?=$_SESSION['secureUrl']?>?" + formData;
+                               window.open(url, '_blank');
+
+                            }
+                        },
+                        error: function (XMLHttpRequest, textStatus, errorThrown) {
+                            alert("error" + textStatus + " - " + errorThrown);
+                        }
+                    })
+                },
+                error: function() {
+                    alert('There was a problem adding this item. If this problem persists please refresh the page or call us at <?=PHONE?>');
+                }
+            });
+        }
+
+		
+		
         var refreshSn = function () {
             var time = 600000; // 10 mins
             setTimeout(
