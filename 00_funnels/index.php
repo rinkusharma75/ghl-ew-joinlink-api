@@ -157,8 +157,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
         if (iVer >= 11) {
             jQuery('video').attr('playsinline', '');
         }
-		</script>
-    <script type="text/javascript">
+		
 	
 	
         function addItem(dataname = "jsondata1", redirect) {
