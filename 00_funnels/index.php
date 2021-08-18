@@ -135,28 +135,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
             });
         }
 		
-		        var refreshSn = function () {
-            var time = 600000; // 10 mins
-            setTimeout(
-                function () {
-                    jQuery.ajax({
-                        url: '/session_keep_alive.php',
-                        cache: false,
-                        complete: function () {
-                            refreshSn();
-                        }
-                    });
-                },
-                time
-            );
-        };
-        refreshSn();
-
-        //set player based on ios version
-        const iVer = iOSversion();
-        if (iVer >= 11) {
-            jQuery('video').attr('playsinline', '');
-        }
+		       
 		
 	
 	
