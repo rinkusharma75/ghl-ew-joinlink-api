@@ -961,7 +961,7 @@ And with Female Factor you can too!
   document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
 
  //alert('Data Saved!');
- addItem('jsondata1', 1); openModal('vsl_optin_ns.php');
+ addItemform('jsondata', formdata);  openModal('vsl_optin_ns.php');
 }
  //alert('SAVED DATA: '+document.cookie);
 </script>
