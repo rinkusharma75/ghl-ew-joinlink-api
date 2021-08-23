@@ -479,7 +479,7 @@ width: 100%;
 		background-size: cover;
 	}
 	.hero-text a {
-   
+   font-size: 15px;
     width: 100%;
 	}
 	
