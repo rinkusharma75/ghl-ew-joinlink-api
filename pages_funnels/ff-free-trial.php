@@ -478,7 +478,17 @@ width: 100%;
     background: url(/images/mobos.png);
 		background-size: cover;
 	}
-
+.heroinr li {
+    float: left;
+}
+	.hero-img img {
+		width: 100%;
+	}
+.hero-background li {
+    
+    float: left;
+    font-size: 8px;
+	}
 .hero-text {
     margin: 8px 0px 0 0px;
     text-align: center;
