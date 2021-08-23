@@ -1,7 +1,7 @@
 <style>
 	@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
 body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
-	p{font-size:18px;}
+	p{font-size:16px;}
 .hero-background li {
     color: #fff;
     float: left;
