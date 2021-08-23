@@ -1,4 +1,4 @@
-<style
+<style>
 body{font-family: 'Montserrat', sans-serif;margin-top: -16px;}
 	p{font-size:18px;}
 .hero-background li {
