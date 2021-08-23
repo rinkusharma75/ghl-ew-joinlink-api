@@ -482,6 +482,7 @@ width: 100%;
    
     width: 100%;
 	}
+	
 	.link-text a {
         font-size: 15px;
 	}
@@ -495,7 +496,7 @@ width: 100%;
 		width: 100%;
 	}
 .hero-background li {
-    
+    margin-right: 0;
     float: left;
     font-size: 10px;
 	}
