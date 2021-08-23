@@ -487,7 +487,7 @@ width: 100%;
 .hero-background li {
     
     float: left;
-    font-size: 8px;
+    font-size: 10px;
 	}
 .hero-text {
     margin: 8px 0px 0 0px;
@@ -598,12 +598,12 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="container">
    <div class="heroinr">
     <div class="row">
-	<div class="col-md-5 col-xs-4">
+	<div class="col-md-5 col-xs-3">
 	<div class="hero-img">
     <img src="/images/logofree.svg">
 	  </div>
 	</div>
-    <div class="col-md-7 col-xs-8">
+    <div class="col-md-7 col-xs-9">
 	<ul>
 	
 	<li><img src="/images/customer-serviceff.png"> Customer Care: 1-855-714-3234</li>
