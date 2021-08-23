@@ -475,7 +475,7 @@ width: 100%;
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
 	.hero-background {
-    background: url(/images/moble-hero-section-bg.png);
+    background: url(/images/mobos.png);
 	}
 
 .hero-text {
