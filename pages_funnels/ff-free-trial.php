@@ -498,7 +498,7 @@ width: 100%;
 .hero-background li {
     margin-right: 0;
     float: left;
-    font-size: 10px;
+    font-size: 8px;
 	}
 .hero-text {
     margin: 8px 0px 0 0px;
@@ -964,7 +964,7 @@ And with Female Factor you can too!
 	<form id="subscription_order_form" method="get" action="javascript:saveData();">
    
     <div class="form-group">
-      <input type="text" class="form-control" id="fname" placeholder="Full Name" name="name" required>
+      <input type="text" class="form-control" id="fname" placeholder="First Name" name="name" required>
          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email" required>
     </div>
 <!--button type="button" id="formbtn" onclick=" saveData(); addItemform('jsondata', formdata); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
