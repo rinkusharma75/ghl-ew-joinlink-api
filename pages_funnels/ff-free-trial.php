@@ -964,7 +964,7 @@ And with Female Factor you can too!
 var fnames = document.getElementById('fname').value;
 var emails = document.getElementById('email').value;
 
-var fulls = 'firstName='+fnames+'&lastName='+emails;
+var fulls = 'type=ffftlead&firstName='+fnames+'&lastName='+emails;
  //alert('Data Saved!');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
