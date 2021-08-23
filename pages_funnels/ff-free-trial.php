@@ -608,12 +608,12 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="container">
    <div class="heroinr">
     <div class="row">
-	<div class="col-md-5 col-xs-3">
+	<div class="col-md-5 col-xs-4">
 	<div class="hero-img">
     <img src="/images/logofree.svg">
 	  </div>
 	</div>
-    <div class="col-md-7 col-xs-9">
+    <div class="col-md-7 col-xs-8">
 	<ul>
 	
 	<li><img src="/images/customer-serviceff.png"> Customer Care: 1-855-714-3234</li>
