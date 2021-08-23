@@ -478,6 +478,9 @@ width: 100%;
     background: url(/images/mobos.png);
 		background-size: cover;
 	}
+	.heroinr .col-xs-3 {
+    padding: 0;
+}
 .heroinr li {
     float: left;
 }
