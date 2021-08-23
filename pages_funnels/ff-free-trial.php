@@ -427,7 +427,7 @@ input#email {
 .two-box {
     margin: 0px 0 35px 0px;
     padding: 10px 15px 10px 15px;
-	heigth:182px !important;
+	height:182px !important;
 }
 .lasttext-part h4 {
     color: #fff;
