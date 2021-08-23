@@ -478,6 +478,13 @@ width: 100%;
     background: url(/images/mobos.png);
 		background-size: cover;
 	}
+	.hero-text a {
+   
+    width: 100%;
+	}
+	.link-text a {
+        font-size: 15px;
+	}
 	.heroinr .col-xs-3 {
     padding: 0;
 }
