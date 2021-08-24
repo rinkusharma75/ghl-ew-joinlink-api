@@ -307,7 +307,7 @@ background-size: cover;
 
 
 .seven-sec {
-    background: url(/images/female-smilingfreeff.png);
+    background: url(/images/sarah-under-40-img.png);
     float: left;
     background-size: cover;
     padding: 40px 0 26px 0;
@@ -570,6 +570,10 @@ height: auto;}
 .lasttext-part p {
     padding: 5px 0px 5px 0px;
 }
+	.seven-sec {
+    background: url(/images/sarah-mobile.png);
+		background-size:cover;
+	}
 .seven-sec h2 {
     margin: 0px 0 0 0px;
 }
