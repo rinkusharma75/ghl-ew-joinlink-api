@@ -945,7 +945,7 @@ And with Female Factor you can too!
 	
 		 <div class="eight-sec">
 	  <div class="container">
-	 <h2>Rreseve Your Sample of Female Factor Today</h2>
+	 <h2>Reserve Your Sample of Female Factor Today</h2>
 	 <p>We are so confident in the science driven results behind Female Factor, we want you to experience its<br> life-changing benefits for the next 14 days without obligation.
 </p>
 	 <p><strong>Ready to live your best life yet?
