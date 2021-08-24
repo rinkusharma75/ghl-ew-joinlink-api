@@ -529,7 +529,7 @@ button {
     font-size: 30px;
 }
 .forth-sec{margin:0;}
-}
+
 .forth-text {
     padding: 40px 0 20px 0;
 }
@@ -582,6 +582,7 @@ height: auto;}
 }
 .lastform {
     width: 100%;
+}
 }
 </style>
 
