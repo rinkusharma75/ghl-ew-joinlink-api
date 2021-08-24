@@ -573,6 +573,8 @@ height: auto;}
 	.seven-sec {
     background: url(/images/sarah-mobile.png);
 		background-size:cover;
+    color: #fff;
+    margin-top: -7px;
 	}
 .seven-sec h2 {
     margin: 0px 0 0 0px;
