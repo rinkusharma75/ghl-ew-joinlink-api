@@ -543,7 +543,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 										<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
-                        <p>GET 3 BOTTLES OF GLUCOZINE<br>
+                        <p>GET 3 BOTTLES OF FEMALE FACTOR<br>
 FOR 72% OFF </p>
                     </div>
                     
