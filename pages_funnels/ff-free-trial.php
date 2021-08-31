@@ -994,18 +994,9 @@ And with Female Factor you can too!
 	</div>
 	</div>
 
-
-
-<div class="container">
-<div class="yotpors">
-<script type="text/javascript">
-          (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0,
-              e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0];
-              t.parentNode.insertBefore(e,t)})();
-          </script>
-<!--<div id='yotpo-testimonials-custom-tab'></div>-->
-
-<div class="yotpo yotpo-main-widget"
+<script type="text/javascript">(function e(){var e=document.createElement("script");e.type="text/javascript",e.async=true,e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)})();</script>
+		  
+		  <div class="yotpo yotpo-main-widget"
 data-product-id="4392765063214"
 data-price="Product Price"
 data-currency="Price Currency"
@@ -1014,9 +1005,11 @@ data-url="https://store.liferenu.com/products/female-factor"
 data-image-url="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Section-6_bottle.png"> 
 
 </div>
-  </div>
+		  
+		  
+		  <img src="https://api.yotpo.com/conversion_tracking.gif?app_key=OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf&order_id={{order_name|handleize}}&order_amount={{subtotal_price|money_without_currency}}&order_currency={{ shop.currency }}" width="1" height="1">
 
-        </div>
+
 
 <script>
  function saveData() {
