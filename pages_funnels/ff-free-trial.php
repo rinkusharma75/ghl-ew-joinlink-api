@@ -1040,7 +1040,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-v1';
 ?>
 <script type="text/javascript">
 // dynamically change the page title.
-jQuery(document).prop('title', 'FITSQUAD ELITE');
+jQuery(document).prop('title', 'LIFERENU FEMALE FACTOR');
 </script>
 <script>
 $(document).ready(function(){
