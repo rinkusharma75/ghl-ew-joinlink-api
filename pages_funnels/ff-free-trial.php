@@ -1005,9 +1005,9 @@ And with Female Factor you can too!
 data-product-id="4392765063214"
 data-price="Product Price"
 data-currency="Price Currency"
-data-name="Product Title"
-data-url="The url of your product page"
-data-image-url="The product image url"> 
+data-name="Female Factor"
+data-url="https://store.liferenu.com/products/female-factor"
+data-image-url="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Section-6_bottle.png"> 
 
 </div>
   </div>
