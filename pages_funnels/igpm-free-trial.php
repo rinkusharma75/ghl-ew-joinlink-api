@@ -641,15 +641,21 @@ $ProdImg1 = CDN . '/images/sg8.png';
    
    <div class="col-md-7">
    <div class="hero-text">
-     <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It Even Better!</strong>
-</h2>
+     <h2>
+	     We Took Our Game Changing, #1-Selling Nighttime Weight Loss Formula</br>
+	     Known For Its Ability To Accelerate Fat Loss While You Sleep - Allowing </br>
+	     You To Wake Up Leaner — And Made It Even Better!
+ </h2>
 	   <a href="#forms">Click Here To Claim a Sample</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
 <br/>
 <div class="btm">
-<p>Use Female Factor for more:</p>
-<h5>Fat Loss // Youthful Energy // Drive</h5>
+	
+
+<p>Use IGNITEIgnite PM for more:</p>
+<h5>Nighttime Fat Loss // Better Sleep // Boundless Energy
+</h5>
 </div>
    </div>
    </div> 
@@ -668,21 +674,23 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="container">
    <div class="col-md-7">
    <div class="sec-text">
-   <h2>Why Women Lose Their Body
+   <h2>Why Great Sleep Is Key To Accelerated Weight Loss
 </h2>
-   <div class="geybg"><p>Slowing Down And Finding It Hard To Catch Up?</p>
-<p>Energy Lagging And Struggling To Get Through The Day?</p>
-<p>Feel Like You’re Losing The Battle For Your Body</p>
+   <div class="geybg"><p>Finding It Hard To Sleep?</p>
+<p>Are You Gaining Weight And Don’t Know Why?</p>
+<p>Do You Wake Up Feeling Exhausted?</p>
 </div>
-   <h4>After 40, Things Change Pretty Fast.
+   <h4>Fact: You’ll Never Lose Weight If You Don’t Sleep Well
 </h4>
-   <p>But it’s not your fault — after decades of just trying to keep up with home life, work life, family and social responsibilities, stress piles up and it hits you from all sides.
+   <p>Deep sleep is essential to health and it optimizes our ability to burn fat. In fact, research shows that we actually lose most of our excess weight while we sleep. It’s when our primary fat burning organ is most active. Unfortunately, the majority of people aren't getting the sleep they need. 
 </p>
-<p>Meanwhile, your hormones take a beating, leaving you feeling less and less like the woman you once were or the woman you’d like to be. (That’s why every woman over 40 says: “I just can’t seem to get my body back, no matter how hard I try!)
+<p>But it’s not your fault — just trying to keep up with home life, work life, family and social responsibilities causes stress to pile up and it hits you from all sides.
+</p>
+<p>Meanwhile, your mind races at night. Thinking of everything you need to get done and worrying that you’ll never have time to do it all. So instead of waking up feeling refreshed and ready to tackle the day...you wake up tired and ready to go back to bed. To make matters worse, a lack of sleep destroys your metabolism, making it almost impossible to lose weight.
+ </p><p>
+And when it comes to finding solutions -  something that not only helps you get the sleep you need but also helps you optimize your metabolism — you quickly discover that nothing really works. And it’s all because everything out there has one or more of these 3 fatal flaws.
 
-</p>
-<p>And when it comes to finding solutions -  something to restore your youth and vitality — you quickly discover that nothing works. And it’s all because everything out there has one or more of these 3 fatal flaws.
-</p>
+	   </p>
    </div>
    </div>
    
@@ -700,16 +708,16 @@ $ProdImg1 = CDN . '/images/sg8.png';
 
     <div class="third-sec">
 	<div class="container">
-     <h3>3 Fatal Flaws With Female Health Formulas:</h3>
-	 <h2>You Can't Ignore</h2>
-   
+     <h3>3 Fatal Flaws With Nighttime Weight Loss Formulas:</h3>
+	 <h2>A Lack of Research and Scientific Proof </h2>
+		<p>Far too many night time weight loss supplements out there use ingredients that lack the backing of real science and peer reviewed studies. Which means they may make you drowsy but they aren’t really helping you get deep sleep. Which means they really don’t work at all.</p>
    
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconfreeff.svg">
-	<h5>A Lack of Research and Scientific Proof 
+	<h5>Ineffective Dosages
 </h5>
-	<p>Far too many supplements out there use ingredients that lack the backing of real science and peer reviewed studies. Which means you have no idea of knowing if they’ll.
+ <p>A lot of supplements out there fail to use what’s known as the clinically effective dose of their active ingredients. What this means is that  they use less than what the studies have shown to be effective. And without proven dosages, it’s doubtful you’ll get the results you’re looking for.
 </p>
    </div>
    </div>
@@ -718,9 +726,9 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconfreeff2.svg">
-	<h5>Ineffective Dosages
+	<h5>Added Fillers And Stimulants
 </h5>
-	<p>A lot of supplements out there fail to use what’s known as the clinically effective dose of their active ingredients. What this means is that they use less than what the studies have shown to be effective.
+	<p>Too many companies out there add unnecessary and sometimes harmful fillers to their supplements and these fillers and additives can act like stimulants which is the last thing you need when trying to sleep. 
 </p>
    </div>
    </div>
@@ -729,10 +737,35 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconff3.png">
-	<h5>Added Fillers And Stimulants
+	<h5>So… What Would The “Perfect” Night Time Weight Loss  Formula Look Like?
 </h5>
-	<p>Too many companies out there add unnecessary and sometimes harmful fillers to their supplements as well as stimulants designed to make you feel like it’s working when it’s really not.
+<p>
+A few short years ago, we launched a revolutionary weight loss supplement that focused on helping people improve the quality and quantity of their sleep.  Our formula was an instant success.
+</p><p>
+Since then, IGNITE PM has gone on to become one of the best selling night time weight loss  health supplements on the market and our #1 best selling night time formula 2 years in a row.
+</p><p>
+Countless men and women from all over the world have used IGNITE PM to restore their ability to sleep while optimizing their ability to burn fat.
+</p><p>
+But at LIFERENU, our goal isn’t just to help people sleep better, wake up  feeling more refreshed,  regain their energy  and reclaim their day... We want to help people transform and optimize their metabolisms while they sleep and wake up leaner and healthier than ever before. So when it came to designing the new IGNITE PM formula, our mission was clear.	
 </p>
+ <p> Create a stronger, bolder, more biologically active formula designed using the latest science. Not the old science and outdated way of looking at sleep aids, but the newer more cutting edge science that turns the tables on everything we thought we knew about the relationship between sleep and weight loss.</p>
+ <p>
+We painstakingly fortified and upgraded key components of our original formula by scouring the medical research and finding breakthrough science that made our formula better.	 
+ </p> 
+ <p>
+We added even more ingredients backed by the most recent and most rigorous double-blind, placebo-controlled clinical studies. 
+ </p>
+ <p>
+	 And re-confirmed our dosages to match what scientists say is NOW the most clinically effective dose. That way, you know exactly what you’re getting and the scientifically proven reason why.
+ </p>
+ <p>
+You are guaranteed to get better sleep — without waking up feeling groggy — by using ingredients specifically designed to enhance your natural sleep cycle and support your primary fat burning organ so that you consistently wake up leaner. 
+	    </p> 
+ <p>
+ We also included more of the best herbal and plant extracts available in the world, shown to help you achieve deeper,  more restful sleep and optimize the fat burning process for unbeatable results.
+  </p>	    
+ <p>Our goal was to create a high-quality, results driven supplement anyone looking to sleep better and lose weight faster could use to maximize their metabolism. And we did just that.</p>	    
+	    
    </div>
    </div>
    </div>
@@ -744,32 +777,24 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="container">
    <div class="col-md-8">
    <div class="forth-text">
-   <h3>So… What Would The “Perfect” Female Formula Look Like?
-</h3>
-   <p>A few short years ago, we launched a revolutionary new female focused health supplement that sent shock waves through the entire women’s health category.
+   <h3>IGNITE PM</h3>
+	   <p><strong>The Most-Advanced Night Time Sleep Optimizer And Metabolism  Booster On The Planet</strong></p>
+   <p>Welcome to a new era in weight loss. This is the most advanced science-backed nighttime sleep formula designed to safely restore healthy levels of deep sleep while optimizing  your metabolism. Resulting in you waking up feeling refreshed and ready to tackle the day and a faster and more efficient metabolism — at any age.
 </p>
-   <p>Since then, Female Factor has gone on to become one of the best selling female health supplements on the market and our #1 best seller 3 years in a row.
+   <p>
+Why night time? Because when it comes to losing weight, new research suggests that your fat burning metabolism is most active when you’re in a state of deep and restful sleep. 
+	   </p>
+   <p>Recharge your battery and start everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your metabolism.
 </p>
-   <p>Countless women from all over the world have used Female Factor to recharge, reinvigorate and reinvent themselves...
-
+   <p>Enhance your body’s ability to burn fat more efficiently and wake up feeling more refreshed, renewed and revitalized.  
 </p>
-   <p>But at LIFERENU, our goal isn’t just to help women lose weight, regain their energy, restore their drive and reclaim their youth. We want to help women transform and make their years after 40 their best years yet. So when it came to designing the new Female Factor, our mission was clear.
-
+   <p>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
 </p>
-   <p> Create a stronger, bolder, more biologically active formula designed using the latest science. Not the old science and outdated way of looking at female hormones, but the newer more cutting edge science that turns the tables on everything we thought we knew. 
+   <p>Be part of the movement towards a better night’s sleep and a faster, more efficient metabolism. 
 </p>
-   <p>We painstakingly fortified and upgraded key components of our original formula by scouring the medical research and finding breakthrough science that made our formula better.
+   <p>Reserve your 14 day sample of IGNITE PM Today.
 </p>
-   <p>We added even more ingredients backed by the most recent and most rigorous double-blind, placebo-controlled clinical studies. 
-</p>
-   <p>And re-confirmed our dosages to match what scientists say is NOW the most clinically effective dose. That way, you know exactly what you’re getting and the scientifically proven reason why.
-</p>
-   <p>It’s guaranteed to give you longer lasting energy — without stimulants— by using ingredients specifically designed to activate key molecules involved in the body’s primary energy pathways.
-</p>
-   <p>And has more of the best herbal and plant extracts available in the world, shown to boost a woman’s health and optimize her hormones for unbeatable results.
-</p>
-   <p>Our goal was to create a high-quality, results driven supplement any woman approaching 40 could use to maximize her metabolism and reclaim her body. And we did just that.
-</p>
+   
    
    
     </div>
@@ -791,11 +816,11 @@ $ProdImg1 = CDN . '/images/sg8.png';
 
    <div class="fifth-sec">
     <div class="container">
-    <h1>Female Factor
+    <h1>Unmatched Quality And Scientifically Validated Key Ingredients
 </h1>
-   <h2>The Most-Advanced Female Hormone <br>Optimizer On The Planet
-</h2>
-
+	    <p>We spent years selecting only the most scientifically proven ingredients at the right potency and dosage for a unique blend designed to improve your sleep and supercharge your metabolism. </p>
+   <h2>Valerian Root</h2>
+ <p>Valerian Root helps to ease the stresses of the day and gently lulls you into sleep. It supports all key sleep stages including the most important - deep sleep.</p>
        <div class="col-md-6">
      <div class="fifth-img">
       <img src="/images/productfreeff.png">  
@@ -803,11 +828,12 @@ $ProdImg1 = CDN . '/images/sg8.png';
 </div>
 <div class="col-md-6">
      <div class="fifth-text">
-           <p>Welcome to a new era in women’s health. This is the most advanced science-backed female specific formula designed to safely restore a woman's natural testosterone production while reigniting her metabolism. Resulting in faster and more efficient fat loss, enhanced muscle tone, healthier and more youthful looking skin and more energy — at any age.
+	     <h3>Griffonia Extract (5HTP)</h3>
+  <p>Griffonia seed comes from the Griffonia Simplicifolia plant. You’ll find Griffonia in west and central Africa. And you may hear it referred to as 5-HTP. .</p>
+  <h3>Velvet Seed Extract (Mucuna Pruriens)</h3>
+<p>Mucuna Pruriens increases something known as L-dopa, a growth hormone precursor. 
 </p>
-		   <p>Why testosterone? Because just like in men, testosterone drives a woman's ability to burn fat and gain muscle. It reactivates your metabolism and reboots your entire hormonal system.
-</p>
-		   <ul>
+<!-- 		   <ul>
 		   <li>Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youthful glow. 
 </li>
 		   <li>Build lean, sexy, feminine muscle and get the most out of every aspect of your healthy lifestyle. 
@@ -821,8 +847,27 @@ $ProdImg1 = CDN . '/images/sg8.png';
 		   
 		   </ul>
 		   <p>This groundbreaking formula was specifically designed for women who still want to look and feel sexy, healthy and vibrant and who still want to take charge of their life --- and who feel like the best is still yet to come. Female Factor is our flagship formula and a testament to our determination and desire to build the world's best and most effective female supplement. 
-</p>
-		   <h4>Be part of the movement towards restoring women's health, vitality and youth</h4>
+</p> -->
+		   <h3>Acetyl-L-Carnitine</h3>
+	     <p>Acetyl-L-Carnitine also known as ALC helps improve nervous system function which allows for improved performance. It also helps transport fatty acids to the mitochondria where they’re burned for energy.</p>
+<h4>Acetyl-L-Carnitine</h4>
+ <p>
+ Acetyl-L-Carnitine also known as ALC helps improve nervous system function which allows for improved performance. It also helps transport fatty acids to the mitochondria where they’re burned for energy.
+ </p>
+ <h3>
+L-Tyrosine	 
+  </h3>	 
+ <p>
+ L-Tyrosine is essential when you’re under stress and as I mentioned earlier. Stress and cortisol are the enemies of both weight loss and deep sleep. 
+ </p>	
+ <h3>Guggulsterones</h3>
+<p>Guggul is a fragrant resin produced by the Mukul myrrh tree and it’s found in India, Central Asia, and North Africa. One of its many benefits is its ability to trigger your fat burning metabolism.</p>	 
+ <h3>Chamomile</h3>
+<p>Chamomile is great at melting away any remaining nervousness you may have before trying to sleep. </p>	 
+ <h3>Na5t (Melatonin)</h3>
+<p>And Na5t is the “GO-TO” sleep aid for millions of people all over the world.Your body naturally produces Na5t in the part of your brain called the Pineal Gland.</p>
+<h3>IGNITE  PM Provides The “Keys”
+ To a Restful Night’s Sleep And An Optimized Fat Burning Metabolism</h3>	     
 </div>
 </div>
            <div class="link-text">
@@ -841,29 +886,28 @@ $ProdImg1 = CDN . '/images/sg8.png';
 	 <div class="sixt-sec">
 	  <div class="container">
 	 <div class="sixt-sec1">
-	<h2>Unmatched Quality And Scientifically Validated Key Ingredients</h2>
-	<p>We spent years selecting only the most scientifically proven ingredients at the right<br> potency and dosage for a unique blend designed to empower the female metabolism.
-</p>
-</div>
+	<h2>Reinvent Your Body While You Sleep!</h2>
+	 <p>IGNITE PM is scientifically optimized to naturally relax your body and your mind so that you can drift off into a state of deep  and restful sleep. While optimizing your primary fat burning organ and rebooting your metabolism. 
+		 </p>
+ <p>Packed with 8 highly effective  key ingredients — this is more than “just a sleep supplement.” IGNITE PM redefines what good sleep is and fully optimizes your fat burning metabolism in the process.</p>		 
+ </div>
 <div class="sixt-list">
 	<ul>
-	<li><strong>Fenugreek - </strong>Research suggests that Fenugreek naturally boosts testosterone by reducing the enzymes that convert testosterone into estrogen.
+	<li>✓IGNITE PM Is The Answer To A Fully Optimized Sleep</li>
+	<li>✓Recharge your battery and wake up feeling refreshed and reinvigorated.
 </li>
-	<li><strong>Tribulus Terrestris - </strong>Unlike MOST of the ingredients you’ll find in many of the so-called “testosterone boosting” supplements...Tribulus Terrestris really DOES work to naturally boost your testosterone levels...It even has the research to back it up.
+	<li>✓Maximize your body’s natural ability to lose weight
 </li>
-	<li><strong>Ashwagandha - </strong>Ashwagandha is by far the most proven of the adaptogenic plants. And adaptogens are natural substances that help your body adapt to stress. Research shows that an increase in stress hormones like cortisol can suppress testosterone production. Ashwagandha lowers cortisol.
+	<li>✓Shed unwanted belly fat while you sleep
 </li>
-	<li><strong>Panax Ginseng - </strong>Like Ashwagandha, Panax Ginseng is another adaptogenic herb that lowers cortisol. And it does it by nourishing your adrenal glands which produce cortisol.
-</li>
-	<li><strong>Cissus Quadrangularis - </strong>Studies have shown Cissus Quadrangularis to be extremely effective at boosting testosterone levels. But it also helps by improving the metabolism of fat. And that’s important because studies show a direct correlation between increased belly fat and higher cortisol levels. And  Cissus Quadrangularis is a natural cortisol inhibitor.
-</li>
-	
+	<li>Turn back  the clock on aging</li>
+ <li>✓Unmatched quality, potency and purity</li>
 
 	</ul>
 	
 	</div>
 	<div class="alone-text"
-	<p>Female Factor Also Contains</p>
+	<p>Everyone deserves to lose weight while they sleep and wake up leaner And with IGNITEIgnite PM now you can!</p>
 	</div>
 	<div class="col-md-12">
 	<div class="four-box">
@@ -952,9 +996,10 @@ And with Female Factor you can too!
 	
 		 <div class="eight-sec">
 	  <div class="container">
-	 <h2>Reserve Your Sample of Female Factor Today</h2>
-	 <p>We are so confident in the science driven results behind Female Factor, we want you to experience its<br> life-changing benefits for the next 14 days without obligation.
-</p>
+	 <h2>Everyone deserves to lose weight while they sleep and wake up leaner
+
+And with IGNITE  PM now you can!</h2>
+	 <p>We are so confident in the science driven results behind IGNITE PM, we want you to experience its life-changing benefits for the next 14 days without obligation.</p>
 	 <p><strong>Ready to live your best life yet?
 </strong></p>
 	 
