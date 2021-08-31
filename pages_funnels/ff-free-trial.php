@@ -9,6 +9,12 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
     list-style: none;
     margin-right: 28px;
 }
+	.yotpors {
+    padding-top: 40px;
+    float: left;
+    width: 100%;
+    padding-bottom: 20px;
+}
 .bannerinr {
     margin-top: 70px;
 }
