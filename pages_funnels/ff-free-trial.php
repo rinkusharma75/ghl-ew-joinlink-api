@@ -996,7 +996,11 @@ And with Female Factor you can too!
 	</div>
 
 	  
-		  <div class="yotpo yotpo-main-widget"
+		<div class="container">
+<div class="yotpors">
+          
+
+<div class="yotpo yotpo-main-widget"
 data-product-id="4392765063214"
 data-price="Product Price"
 data-currency="Price Currency"
@@ -1005,11 +1009,10 @@ data-url="https://store.liferenu.com/products/female-factor"
 data-image-url="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Section-6_bottle.png"> 
 
 </div>
-		  
-		  
-		  <img src="https://api.yotpo.com/conversion_tracking.gif?app_key=OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf&order_id={{order_name|handleize}}&order_amount={{subtotal_price|money_without_currency}}&order_currency={{ shop.currency }}" width="1" height="1">
+  </div>
 
-
+        </div>
+		
 
 <script>
  function saveData() {
