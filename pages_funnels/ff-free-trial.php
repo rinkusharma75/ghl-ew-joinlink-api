@@ -593,7 +593,8 @@ height: auto;}
 }
 }
 </style>
-
+<script type="text/javascript">(function e(){var e=document.createElement("script");e.type="text/javascript",e.async=true,e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)})();</script>
+	
 <?php
 
     /*Clear Cart*/
@@ -994,8 +995,7 @@ And with Female Factor you can too!
 	</div>
 	</div>
 
-<script type="text/javascript">(function e(){var e=document.createElement("script");e.type="text/javascript",e.async=true,e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)})();</script>
-		  
+	  
 		  <div class="yotpo yotpo-main-widget"
 data-product-id="4392765063214"
 data-price="Product Price"
