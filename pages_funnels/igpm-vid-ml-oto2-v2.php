@@ -472,8 +472,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 })(window, document, 'Vidalytics', 'nOkJfMZcnZlJCpS7', 'https://quick.vidalytics.com/embeds/t4218U2g/nOkJfMZcnZlJCpS7/player.settings.json');
 </script>
 
-
-    </div>
+  </div>
 
 </section>
 
