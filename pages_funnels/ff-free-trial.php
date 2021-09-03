@@ -651,7 +651,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
      <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It Even Better!</strong>
 </h2>
 	   <a href="#forms">Click Here To Claim a Sample</a>
-	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
+	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Claim Free Bottle</button-->
 
 <br/>
 <div class="btm">
@@ -833,7 +833,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
 </div>
 </div>
            <div class="link-text">
-		   <a href="#forms">Click Here To Claim a Sample</a>
+		   <a href="#forms">Claim Free Bottle</a>
            
 		<!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">Reserve your 14 day sample of Female Factor Today.</button-->
 
@@ -982,7 +982,7 @@ And with Female Factor you can too!
          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email" required>
     </div>
 <!--button type="button" id="formbtn" onclick=" saveData(); addItemform('jsondata', formdata); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
-    <input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY">
+    <input type="submit" class="btn" value="Claim Free Bottle">
   </form>
   <p>Get Your 14 Day Sample Today!</p>
    <h5>EXCLUSIVE OFFER FOR TODAY ONLY!
