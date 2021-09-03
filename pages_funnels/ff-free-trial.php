@@ -650,7 +650,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="hero-text">
      <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It Even Better!</strong>
 </h2>
-	   <a href="#forms">Click Here To Claim a Sample</a>
+	   <a href="#forms">Claim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Claim Free Bottle</button-->
 
 <br/>
