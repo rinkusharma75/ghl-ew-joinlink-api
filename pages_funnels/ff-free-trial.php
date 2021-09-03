@@ -648,7 +648,8 @@ $ProdImg1 = CDN . '/images/sg8.png';
    
    <div class="col-md-7">
    <div class="hero-text">
-     <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It Even Better!</strong>
+     <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It
+	     Even Better!</strong>
 </h2>
 	   <a href="#forms">Claim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Claim Free Bottle</button-->
@@ -738,7 +739,8 @@ $ProdImg1 = CDN . '/images/sg8.png';
 	<img src="/images/iconff3.png">
 	<h5>Added Fillers And Stimulants
 </h5>
-	<p>Too many companies out there add unnecessary and sometimes harmful fillers to their supplements as well as stimulants designed to make you feel like it’s working when it’s really not.
+	<p>Too many companies out there add unnecessary and sometimes harmful fillers to their supplements as well as stimulants designed to make you feel like it’s
+		working when it’s really not.
 </p>
    </div>
    </div>
