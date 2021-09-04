@@ -18,7 +18,7 @@
     <?php } ?>
 <style>
 	.yotpo testimonials{display:none;}
-	
+	</style>
     <!--title><?=$Title?></title-->
     <title>LifeRenu Fitness & Health Nutritions</title>
 <link rel="icon" href="/images/favicon.png" type="image/gif" sizes="16x16"> 
