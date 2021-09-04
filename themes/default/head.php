@@ -16,7 +16,9 @@
     <?php if(strpos($_SERVER['REQUEST_URI'], 'news/') !== false || strpos($_SERVER['REQUEST_URI'], 'story/') !== false) { ?>
         <meta name="robots" content="noindex,nofollow">
     <?php } ?>
-
+<style>
+	.yotpo testimonials{display:none;}
+	
     <!--title><?=$Title?></title-->
     <title>LifeRenu Fitness & Health Nutritions</title>
 <link rel="icon" href="/images/favicon.png" type="image/gif" sizes="16x16"> 
