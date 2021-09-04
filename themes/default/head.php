@@ -17,7 +17,7 @@
         <meta name="robots" content="noindex,nofollow">
     <?php } ?>
 <style>
-	.yotpo-testimonials{display:none;}
+	.yotpo.testimonials{display:none;}
 	</style>
     <!--title><?=$Title?></title-->
     <title>LifeRenu Fitness & Health Nutritions</title>
