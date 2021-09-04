@@ -331,7 +331,7 @@ span.undervideo {
     padding-bottom: 75px;
 }
 .mob{display:none;}
-.vedio-section{
+.vedio-section1{
 	display:block;
 	width:85%;
 	margin:0 auto;
@@ -355,7 +355,7 @@ display:none;
 .mobss{
 display:block;
 }
-.vedio-section{
+.vedio-section1{
 	display:none;
 }
 .desk {
