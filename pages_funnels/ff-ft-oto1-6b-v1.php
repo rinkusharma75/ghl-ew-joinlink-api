@@ -517,7 +517,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                     </div>
                     <div class="you-save">
 <!--                         <img src="/images/6-gluco.png"> -->
-			    <img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">
+			    <img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
