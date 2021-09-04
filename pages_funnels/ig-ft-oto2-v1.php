@@ -355,8 +355,7 @@ display:none;
 .mobss{
 display:block;
 }
-.vedio-section1{
-	display:none;
+.vedio-section1{width:100%;
 }
 .desk {
     display: none;
