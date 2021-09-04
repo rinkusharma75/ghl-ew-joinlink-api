@@ -634,6 +634,8 @@ localStorage.setItem('tzoto1' , "147.00" );
  <script>
 			var TIME_TO_SHOW_THINGS = 495000; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
+			var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
 			 var EMBED_CODE_ID = 'vidalytics_embed_gyQvXc7osyJIYGVB';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
@@ -660,35 +662,7 @@ localStorage.setItem('tzoto1' , "147.00" );
 		</script>
 
 
- <script>
-			var TIME_TO_SHOW_THINGS1 = 495000; // in seconds
-          var HIDDEN_CONTENT_ID1 = 'rght';
-		  	var HIDDEN_CONTENT_ID4 = 'headeer';
-			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'vidalytics_embed_gyQvXc7osyJIYGVB';
-			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
-			function checkVideoTime1() {
-				var embeds = (_vidalytics || {}).embeds || {};
-				if (embeds[EMBED_CODE_ID1]) {
-					var player1 = embeds[EMBED_CODE_ID1].player || {};
-					if (player1.getCurrentVideoTime) {
-						var currentTime1 = player1.getCurrentVideoTime();
-						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
-							showHiddenItem1();
-							return;
-						}
-					}
-				}
-				setTimeout(checkVideoTime1, 1000);
-			}
-			checkVideoTime1();
-
-			function showHiddenItem1() {
-                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
-						 $('#manframs').addClass('expand');
-			}
-		</script>
   
 <?php
 # Just add this php code to create the buy button
