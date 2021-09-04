@@ -435,7 +435,7 @@ width:100%;
     </div>
 
 
-    <div class="vedio-section">
+    <div class="vedio-section1">
 
 <div id="vidalytics_embed_MfOyxTSxK_ZhGSaI" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
