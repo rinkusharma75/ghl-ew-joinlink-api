@@ -9,6 +9,9 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
     list-style: none;
     margin-right: 28px;
 }
+	.promoted-products-box {
+    display: none !important;
+}
 	.yotpors {
     padding-top: 40px;
     float: left;
