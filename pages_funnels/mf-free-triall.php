@@ -758,7 +758,7 @@ Too many companies out there add unnecessary and sometimes harmful fillers to th
    <div class="container">
    <div class="col-md-8">
    <div class="forth-text">
-   <h3>MALE FACTOR</h3>
+   <h3>So… What Would The “Perfect” Male Optimization Formula Look Like?</h3>
  <p> 
    	
 A few short years ago, we launched a revolutionary new male optimization supplement that sent shock waves through the entire men’s health category.	
@@ -813,11 +813,11 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 
    <div class="fifth-sec">
     <div class="container">
-   
-   <h2>Indole-3-carbinol (I3C), Chrysin and Resveratrol
+   <h1>Male Factor</h1>
+   <h2>The Most-Advanced Male Hormone Optimizer On The Planet
+
 </h2>
- <p>I3C helps convert the less-desirable or “feminizing” estrogens into neutral or even helpful estrogens such as 2-hydroxyestrone. 
-</p>
+
        <div class="col-md-6">
      <div class="fifth-img">
       <img src="/images/productfreeff.png">  
@@ -825,25 +825,28 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 </div>
 <div class="col-md-6">
      <div class="fifth-text">
+	
 <p>Welcome to a new era in weight loss. This is the most advanced science-backed nighttime sleep formula designed to safely restore healthy levels of deep sleep while optimizing  your metabolism. Resulting in you waking up feeling refreshed and ready to tackle the day and a faster and more efficient metabolism — at any age.
 </p>
-    <p>
-Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youth.
+    <ul><li>Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youth.
+</li>
+<li>
+Build lean, healthy muscle, lose fat, increase your focus and drive and get the most out of every aspect of your healthy lifestyle. 
+</li>
+</li>
+   Enhance your body’s ability to make and use testosterone for a more efficient muscle growth and fat burning experience.  
+</li>
+   <li>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
+</li>
+</ul>
+   
+   <p>This is the groundbreaking formula specifically designed for men who still want to look and feel young, healthy, vibrant and in charge of their life --- and like the best is still yet to come. MALE FACTOR is our flagship men’s formula and a testament to our determination and desire  to build  the world's best and most effective male optimization supplement. 
 </p>
-   <p>Build lean, healthy muscle, lose fat, increase your focus and drive and get the most out of every aspect of your healthy lifestyle. 
-</p>
-   <p>Enhance your body’s ability to make and use testosterone for a more efficient muscle growth and fat burning experience.  
-</p>
-   <p>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
-</p>
-   <f the movement towards a better night’s sleep and a faster, more efficient metabolism. 
-</p>
-   <p>This is the groundbreaking formula specifically designed for men who still want to look and feel young, healthy, vibrant and in charge of their life --- and like the best is still yet to come. MALE FACTOR  is our flagship men’s formula and a testament to our determination and desire  to build  the world's best and most effective male optimization supplement. 
 
 </p>
  <h4>Be part of the movement towards restoring men's health, vitality and youth.
 
-Reserve your 14 day sample of MALE FACTOR  Today.</h4> 	   	     
+Reserve your 14 day sample of MALE FACTOR Today.</h4> 	   	     
 </div>
 </div>
            <div class="link-text">
