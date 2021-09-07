@@ -37,6 +37,7 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
 	background-repeat: no-repeat;
 background-size: cover;
 }
+	
 .third-sec {
     float: left;
     width: 100%;
@@ -52,7 +53,7 @@ background-size: cover;
     width: 45%;
     margin: 0px 0 6px 30px;
 }
-	.rev h1{text-align:center;}
+	.rev h1{text-align:center;line-height: 48px;}
 .btm {
     width: 89%;
     float: left;
