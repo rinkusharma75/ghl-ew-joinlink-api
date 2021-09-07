@@ -126,7 +126,7 @@ line-height: 43px;
     font-family: 'Montserrat';
     color: #b6b6ff;
     margin: 20px 0 17px 0;
-    font-size: 250px;
+    font-size: 20px;
     font-weight: 800;
 }
 .sec-text p {
