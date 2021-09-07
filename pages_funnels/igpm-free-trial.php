@@ -646,7 +646,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
 	     Known For Its Ability To Accelerate Fat Loss While You Sleep - Allowing </br>
 	     You To Wake Up Leaner — And Made It Even Better!
  </h2>
-	   <a href="#forms">Click Here To Claim a Sample</a>
+	   <a href="#forms">Claim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
 <br/>
@@ -980,7 +980,7 @@ And with IGNITE PM now you can!</h2>
          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email" required>
     </div>
 <!--button type="button" id="formbtn" onclick=" saveData(); addItemform('jsondata', formdata); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
-    <input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY">
+    <input type="submit" class="btn" value="Claim Free Bottle">
   </form>
   <p>Get Your 14 Day Sample Today!</p>
    <h5>EXCLUSIVE OFFER FOR TODAY ONLY!
