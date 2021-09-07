@@ -1000,7 +1000,7 @@ And with IGNITE  PM now you can!</h2>
          <input type="email" class="form-control" id="email" placeholder="Enter email" name="email" required>
     </div>
 <!--button type="button" id="formbtn" onclick=" saveData(); addItemform('jsondata', formdata); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
-    <input type="submit" class="btn" value="CLAIM YOUR SAMPLE TODAY">
+    <input type="submit" class="btn" value="CLAIM FREE BOTTLE">
   </form>
   <p>Get Your 14 Day Sample Today!</p>
    <h5>EXCLUSIVE OFFER FOR TODAY ONLY!
