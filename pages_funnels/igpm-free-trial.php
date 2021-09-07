@@ -1015,7 +1015,7 @@ var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails;
 
 $abc = "<script>document.getElementById('fname').value</script>";
 $ccc = "<script>document.getElementById('email').value</script>";
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-ft-co-v1';
 
 ?>
 <script type="text/javascript">
