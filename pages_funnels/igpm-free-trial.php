@@ -63,12 +63,12 @@ background-size: cover;
     font-weight: 800;
 }
 .hero-text h2 {
- color: #fff;
+    color: #fff;
     font-style: italic;
     font-family: 'Montserrat';
     margin: 0 0 25px 0;
-    line-height: 53px;
-    font-size: 35px;
+    line-height: 46px;
+    font-size: 30px;
 }
 .hero-text a {
     border: 0px solid;
@@ -709,8 +709,7 @@ And when it comes to finding solutions -  something that not only helps you get 
     <div class="third-sec">
 	<div class="container">
      <h3>3 Fatal Flaws With Nighttime Weight Loss Formulas:</h3>
-	 <h2>A Lack of Research and Scientific Proof </h2>
-		<p>Far too many night time weight loss supplements out there use ingredients that lack the backing of real science and peer reviewed studies. Which means they may make you drowsy but they aren’t really helping you get deep sleep. Which means they really don’t work at all.</p>
+	
    
    <div class="col-md-4">
     <div class="third-box">
@@ -726,9 +725,9 @@ And when it comes to finding solutions -  something that not only helps you get 
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconfreeff2.svg">
-	<h5>Added Fillers And Stimulants
+	<h5>A Lack of Research and Scientific Proof 
 </h5>
-	<p>Too many companies out there add unnecessary and sometimes harmful fillers to their supplements and these fillers and additives can act like stimulants which is the last thing you need when trying to sleep. 
+	<p>Far too many night time weight loss supplements out there use ingredients that lack the backing of real science and peer reviewed studies. Which means they may make you drowsy but they aren’t really helping you get deep sleep. Which means they really don’t work at all.
 </p>
    </div>
    </div>
@@ -737,10 +736,10 @@ And when it comes to finding solutions -  something that not only helps you get 
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconff3.png">
-	<h5>So… What Would The “Perfect” Night Time Weight Loss  Formula Look Like?
+	<h5>So… What Would The “Perfect” Night Time Weight Loss Formula Look Like? 
 </h5>
 <p>
-A few short years ago, we launched a revolutionary weight loss supplement that focused on helping people improve the quality and quantity of their sleep.  Our formula was an instant success.
+ A few short years ago, we launched a revolutionary weight loss supplement that focused on helping people improve the quality and quantity of their sleep. Our formula was an instant success. 
 </p><p>
 Since then, IGNITE PM has gone on to become one of the best selling night time weight loss  health supplements on the market and our #1 best selling night time formula 2 years in a row.
 </p><p>
