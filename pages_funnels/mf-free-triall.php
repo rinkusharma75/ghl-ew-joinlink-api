@@ -711,16 +711,17 @@ And when it comes to finding solutions -  something that not only helps you get 
     <div class="third-sec">
 	<div class="container">
      <h3>3 Fatal Flaws With Men’s Health Formulas:</h3>
-	 <h2>A Lack of Research and Scientific Proof  </h2>
- <p>Far too many supplements out there use ingredients that lack the backing of real science and peer reviewed studies. Which means you have no idea of knowing if they’ll  work.</p>
-   
+    
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconfreeff.svg">
-	<h5>Ineffective Dosages
+	<h5>
+		A Lack of Research and Scientific Proof
+
 </h5>
  <p>A lot of supplements out there fail to use what’s known as the clinically effective dose of their active ingredients. What this means is that  they use less than what the studies have shown to be effective.
- </p>
+ Far too many supplements out there use ingredients that lack the backing of real science and peer reviewed studies. Which means you have no idea of knowing if they’ll  work.
+	 </p>
    </div>
    </div>
    
@@ -728,7 +729,8 @@ And when it comes to finding solutions -  something that not only helps you get 
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconfreeff2.svg">
-	<h5>Added Fillers And Stimulants
+	<h5>
+Ineffective Dosages
 </h5>
  <p>Too many companies out there add unnecessary and sometimes harmful fillers to their supplements as well as stimulants designed to make you feel like it’s working when it’s really not.
 </p>
@@ -739,9 +741,45 @@ And when it comes to finding solutions -  something that not only helps you get 
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconff3.png">
-	<h5>So… What Would The “Perfect” Male Optimization Formula Look Like?
+	<h5>Added Fillers And Stimulants
 </h5>
 <p>
+Too many companies out there add unnecessary and sometimes harmful fillers to their supplements as well as stimulants designed to make you feel like it’s working when it’s really not.
+
+
+   </div>
+   </div>
+   </div>
+   </div>
+  
+   
+   
+   <div class="forth-sec">
+   <div class="container">
+   <div class="col-md-8">
+   <div class="forth-text">
+   <h3>MALE FACTOR</h3>
+	   <p><strong>The Most-Advanced Male Hormone Optimizer On The Planet</strong></p>
+   <p>Welcome to a new era in weight loss. This is the most advanced science-backed nighttime sleep formula designed to safely restore healthy levels of deep sleep while optimizing  your metabolism. Resulting in you waking up feeling refreshed and ready to tackle the day and a faster and more efficient metabolism — at any age.
+</p>
+<!--    <p>
+Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youth.
+	   </p>
+   <p>Build lean, healthy muscle, lose fat, increase your focus and drive and get the most out of every aspect of your healthy lifestyle. 
+</p>
+   <p>Enhance your body’s ability to make and use testosterone for a more efficient muscle growth and fat burning experience.  
+</p>
+   <p>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
+</p>
+   <p>Be part of the movement towards a better night’s sleep and a faster, more efficient metabolism. 
+</p>
+   <p>This is the groundbreaking formula specifically designed for men who still want to look and feel young, healthy, vibrant and in charge of their life --- and like the best is still yet to come. MALE FACTOR  is our flagship men’s formula and a testament to our determination and desire  to build  the world's best and most effective male optimization supplement. 
+
+</p>
+ <p>Be part of the movement towards restoring men's health, vitality and youth.
+
+Reserve your 14 day sample of MALE FACTOR  Today.</p> -->
+   	
 A few short years ago, we launched a revolutionary new male optimization supplement that sent shock waves through the entire men’s health category.	
 </p><p>
 Since then, MALE FACTOR  has gone on to become one of the best selling mens health supplements on the market and our #1 best selling men's formula 3 years in a row.
@@ -774,39 +812,6 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 </p>
  <p>Our goal was to create a high-quality, results driven supplement any man approaching 40 and beyond could use to maximize his metabolism and reclaim his physique.. And we did just that.
 </p>
-   </div>
-   </div>
-   </div>
-   </div>
-  
-   
-   
-   <div class="forth-sec">
-   <div class="container">
-   <div class="col-md-8">
-   <div class="forth-text">
-   <h3>MALE FACTOR</h3>
-	   <p><strong>The Most-Advanced Male Hormone Optimizer On The Planet</strong></p>
-   <p>Welcome to a new era in weight loss. This is the most advanced science-backed nighttime sleep formula designed to safely restore healthy levels of deep sleep while optimizing  your metabolism. Resulting in you waking up feeling refreshed and ready to tackle the day and a faster and more efficient metabolism — at any age.
-</p>
-   <p>
-Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youth.
-	   </p>
-   <p>Build lean, healthy muscle, lose fat, increase your focus and drive and get the most out of every aspect of your healthy lifestyle. 
-</p>
-   <p>Enhance your body’s ability to make and use testosterone for a more efficient muscle growth and fat burning experience.  
-</p>
-   <p>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
-</p>
-   <p>Be part of the movement towards a better night’s sleep and a faster, more efficient metabolism. 
-</p>
-   <p>This is the groundbreaking formula specifically designed for men who still want to look and feel young, healthy, vibrant and in charge of their life --- and like the best is still yet to come. MALE FACTOR  is our flagship men’s formula and a testament to our determination and desire  to build  the world's best and most effective male optimization supplement. 
-
-</p>
- <p>Be part of the movement towards restoring men's health, vitality and youth.
-
-Reserve your 14 day sample of MALE FACTOR  Today.</p>
-   
    
     </div>
     </div>
