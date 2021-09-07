@@ -109,7 +109,8 @@ background-size: cover;
 }
 .sec-text h2 {
     color: #fff;
-    font-size: 34px;
+font-size: 34px;
+line-height: 43px;
 }
 .geybg {
     background: #000;
@@ -125,7 +126,7 @@ background-size: cover;
     font-family: 'Montserrat';
     color: #b6b6ff;
     margin: 20px 0 17px 0;
-    font-size: 25px;
+    font-size: 250px;
     font-weight: 800;
 }
 .sec-text p {
@@ -140,6 +141,8 @@ background-size: cover;
     margin: 35px 0 0 0;
 	border-radius: 10px;
 	padding: 15px;
+	min-height: 365px;
+	
 }
 .third-sec h2 {
     font-family: 'Montserrat';
@@ -163,6 +166,7 @@ background-size: cover;
     font-weight: 600;
     font-family: 'Montserrat';
     font-size: 18px;
+	line-height: 28px;
 }
 .third-box p {
     
@@ -269,7 +273,7 @@ background-size: cover;
 .sixt-sec1 h2 {
     text-align: center;
     margin: 0px 0px 25px 0;
-    font-size: 50px;
+    font-size: 40px;
     font-family: 'Montserrat';
     color: #fff;
 }
