@@ -1002,7 +1002,7 @@ And with IGNITE PM now you can!</h2>
 	</div>
 <div class="rev">
 	<h1>
-Here's What Real People, Just Like You, Have To Say About IGNITE PM
+Here's What Real People, Just Like You, <br/> Have To Say About IGNITE PM
 </h1>
 	 <div class="container">
 
