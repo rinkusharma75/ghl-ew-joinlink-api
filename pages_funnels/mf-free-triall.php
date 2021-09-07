@@ -871,16 +871,17 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
  </p> </div>
 <div class="sixt-list">
 	<ul>
+	<li><strong>Indole-3-carbinol (I3C), Chrysin and Resveratrol - </strong>I3C helps convert the less-desirable or “feminizing” estrogens into neutral or even helpful estrogens such as 2-hydroxyestrone.
+</li>
 	<li><strong>Fenugreek - </strong>Research suggests that Fenugreek naturally boosts testosterone by reducing the enzymes that convert testosterone into estrogen.
 </li>
+
 	<li><strong>Tribulus Terrestris - </strong>Unlike MOST of the ingredients you’ll find in many of the so-called “testosterone boosting” supplements...Tribulus Terrestris really DOES work to naturally boost your testosterone levels...It even has the research to back it up.
 </li>
-	<li><strong>Ashwagandha - </strong>Ashwagandha is by far the most proven of the adaptogenic plants. And adaptogens are natural substances that help your body adapt to stress. Research shows that an increase in stress hormones like cortisol can suppress testosterone production. Ashwagandha lowers cortisol.
+
+	<li><strong>Panax Ginseng - </strong> Panax Ginseng is an adaptogenic herb that lowers cortisol. And it does it by nourishing your adrenal glands which produce cortisol.
 </li>
-	<li><strong>Panax Ginseng - </strong>Like Ashwagandha, Panax Ginseng is another adaptogenic herb that lowers cortisol. And it does it by nourishing your adrenal glands which produce cortisol.
-</li>
-	<li><strong>Cissus Quadrangularis - </strong>Studies have shown Cissus Quadrangularis to be extremely effective at boosting testosterone levels. But it also helps by improving the metabolism of fat. And that’s important because studies show a direct correlation between increased belly fat and higher cortisol levels. And  Cissus Quadrangularis is a natural cortisol inhibitor.
-</li>
+
 	
 
 	</ul>
@@ -898,7 +899,10 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
 	<div class="col-md-4">
 	<div class="two-box">
 	<h5>Magnesium inhibits ACTH</h5>
-	<p>a hormone that drives your adrenal glands to release cortisol.</p>
+	<p>Vitamin B6 increases the amount of androgen in your body and tells your system to boost its production, which in turn boosts your testosterone.
+
+Vitamin B12 plays such a crucial role in nervous system health, higher energy levels, and positive moods. It also has a significant effect on testicular function, sperm motility, and concentration.
+</p>
 	</div>
 	</div>
 	
@@ -939,17 +943,17 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
 <p>MALE FACTOR  is scientifically optimized to reignite a wide range of factors within the male metabolism, fight against aging, and transform your physique and your mind.
  Packed with 7 core ingredients — this is more than “just a supplement.” MALE FACTOR  redefines what it means to be a man and has revolutionized the male health supplement  industry.
  </p>	
- <p>✓MALE FACTOR Is The Answer To A Fully Optimized Metabolism
+ <p>✓ MALE FACTOR Is The Answer To A Fully Optimized Metabolism
 </p>
-   <p>✓Recharges your battery and reignites your life by fueling your passion, energy and drive 
+   <p>✓ Recharges your battery and reignites your life by fueling your passion, energy and drive 
 </p>
-   <p>✓Turns back the clock and floods your body with youthful energy
+   <p>✓ Turns back the clock and floods your body with youthful energy
  </p>
-   <p>✓Sheds unwanted belly fat
+   <p>✓ Sheds unwanted belly fat
   </p>	     
-    <p>✓Transcends your age and reclaims your physique
+    <p>✓ Transcends your age and reclaims your physique
    </p>	     
- <p>✓Unmatched quality, potency and purity
+ <p>✓ Unmatched quality, potency and purity
 </p>
  <p>Every man could use a little boost to his metabolism. Especially men over 40.
 </p>
