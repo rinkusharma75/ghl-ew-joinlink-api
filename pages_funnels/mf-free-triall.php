@@ -363,8 +363,13 @@ background-size: cover;
 	
     margin: 0 0 20px 0px;
 }
-.reve{padding:70px 0;}
-.reve h1{text-align:center;}
+.reve {
+    padding: 70px 0;
+    float: left;
+    width: 100%;
+}
+.reve h1{text-align: center;
+line-height: 55px;}
 .form-group input {
     height: 55px;
     margin-bottom: 18px;
@@ -1016,7 +1021,7 @@ And with IGNITE  PM now you can!</h2>
 	</div>
 	<dic class="reve">
   <div class="container">
-<h1>Here's What Real Men, Just Like You, Have To Say About MALE FACTORMale Factor.<h1>
+<h1>Here's What Real Men, Just Like You, Have To Say About <strong>MALE FACTOR.</strong><h1>
 
 
             <script type="text/javascript">
