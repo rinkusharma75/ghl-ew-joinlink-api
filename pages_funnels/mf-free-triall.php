@@ -125,7 +125,7 @@ background-size: cover;
     font-family: 'Montserrat';
     color: #b6b6ff;
     margin: 20px 0 17px 0;
-    font-size: 25px;
+    font-size: 21px;
     font-weight: 800;
 }
 .sec-text p {
@@ -140,6 +140,7 @@ background-size: cover;
     margin: 35px 0 0 0;
 	border-radius: 10px;
 	padding: 15px;
+	min-height: 427px;
 }
 .third-sec h2 {
     font-family: 'Montserrat';
@@ -163,6 +164,7 @@ background-size: cover;
     font-weight: 600;
     font-family: 'Montserrat';
     font-size: 18px;
+	line-height: 28px;
 }
 .third-box p {
     
@@ -820,7 +822,7 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 
        <div class="col-md-6">
      <div class="fifth-img">
-      <img src="/https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">  
+      <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">  
 </div>
 </div>
 <div class="col-md-6">
