@@ -759,8 +759,7 @@ Too many companies out there add unnecessary and sometimes harmful fillers to th
    <div class="col-md-8">
    <div class="forth-text">
    <h3>MALE FACTOR</h3>
-	   <p><strong>The Most-Advanced Male Hormone Optimizer On The Planet</strong></p>
- 
+ <p> 
    	
 A few short years ago, we launched a revolutionary new male optimization supplement that sent shock waves through the entire men’s health category.	
 </p><p>
@@ -830,25 +829,25 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 </p>
     <p>
 Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youth.
-	   </p>
+</p>
    <p>Build lean, healthy muscle, lose fat, increase your focus and drive and get the most out of every aspect of your healthy lifestyle. 
 </p>
    <p>Enhance your body’s ability to make and use testosterone for a more efficient muscle growth and fat burning experience.  
 </p>
    <p>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
 </p>
-   <p>Be part of the movement towards a better night’s sleep and a faster, more efficient metabolism. 
+   <f the movement towards a better night’s sleep and a faster, more efficient metabolism. 
 </p>
    <p>This is the groundbreaking formula specifically designed for men who still want to look and feel young, healthy, vibrant and in charge of their life --- and like the best is still yet to come. MALE FACTOR  is our flagship men’s formula and a testament to our determination and desire  to build  the world's best and most effective male optimization supplement. 
 
 </p>
- <p>Be part of the movement towards restoring men's health, vitality and youth.
+ <h4>Be part of the movement towards restoring men's health, vitality and youth.
 
-Reserve your 14 day sample of MALE FACTOR  Today.</p> 	   	     
+Reserve your 14 day sample of MALE FACTOR  Today.</h4> 	   	     
 </div>
 </div>
            <div class="link-text">
-		   <a href="#forms">Click Here To Claim a Sample</a>
+		   <a href="#forms">Claim Free Bottle</a>
            
 		<!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">Reserve your 14 day sample of Female Factor Today.</button-->
 
@@ -1009,7 +1008,7 @@ And with IGNITE  PM now you can!</h2>
 	 <div class="lastform">
 	  <div class="col-md-6">
 	  <div class="boximages">
-	<img src="/images/productfreeff.png">
+	<img src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png">
 	</div>
 	</div>
    
