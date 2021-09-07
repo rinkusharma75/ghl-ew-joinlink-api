@@ -827,10 +827,7 @@ Reserve your 14 day sample of MALE FACTOR  Today.</p>
 
    <div class="fifth-sec">
     <div class="container">
-    <h1>Unmatched Quality And Scientifically Validated Key Ingredients
-</h1>
- <p>We spent years selecting only the most scientifically proven ingredients at the right potency and dosage for a unique blend designed to empower the male metabolism.
- </p>
+   
    <h2>Indole-3-carbinol (I3C), Chrysin and Resveratrol
 </h2>
  <p>I3C helps convert the less-desirable or “feminizing” estrogens into neutral or even helpful estrogens such as 2-hydroxyestrone. 
@@ -936,11 +933,10 @@ Zinc and testosterone have a close association and healthy zinc levels are assoc
 	 <div class="sixt-sec">
 	  <div class="container">
 	 <div class="sixt-sec1">
-	<h2>Reinvent Your Body While You Sleep!</h2>
-	 <p>IGNITE PM is scientifically optimized to naturally relax your body and your mind so that you can drift off into a state of deep  and restful sleep. While optimizing your primary fat burning organ and rebooting your metabolism. 
-		 </p>
- <p>Packed with 8 highly effective  key ingredients — this is more than “just a sleep supplement.” IGNITE PM redefines what good sleep is and fully optimizes your fat burning metabolism in the process.</p>		 
- </div>
+ <h2>Unmatched Quality And Scientifically Validated Key Ingredients
+</h2>
+ <p>We spent years selecting only the most scientifically proven ingredients at the right potency and dosage for a unique blend designed to empower the male metabolism.
+ </p> </div>
 <div class="sixt-list">
 	<ul>
 	<li>✓IGNITE PM Is The Answer To A Fully Optimized Sleep</li>
