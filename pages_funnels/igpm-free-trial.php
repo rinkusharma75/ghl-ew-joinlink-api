@@ -653,7 +653,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
 <div class="btm">
 	
 
-<p>Use IGNITEIgnite PM for more:</p>
+<p>Use IGNITE PM for more:</p>
 <h5>Nighttime Fat Loss // Better Sleep // Boundless Energy
 </h5>
 </div>
