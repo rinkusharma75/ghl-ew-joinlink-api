@@ -867,19 +867,13 @@ Why night time? Because when it comes to losing weight, new research suggests th
 <li><strong>Guggulsterones - </strong>Guggul is a fragrant resin produced by the Mukul myrrh tree and it’s found in India, Central Asia, and North Africa. One of its many benefits is its ability to trigger your fat burning metabolism 
 
 </li>
-<li><strong>Chamomile - </strong>Chamomile is great at melting away any remaining nervousness you may have before trying to sleep.
-
 </li>
-</li>
-<li><strong>Na5t (Melatonin) - </strong>And Na5t is the “GO-TO” sleep aid for millions of people all over the world.Your body naturally produces Na5t in the part of your brain called the Pineal Gland.
-
-</li>	
-
 	</ul>
 	
 	</div>
-	<div class="alone-text"
-	<p>Everyone deserves to lose weight while they sleep and wake up leaner And with IGNITEIgnite PM now you can!</p>
+	<div class="alone-text">
+	<p>IGNITE PM also contains
+	</p>
 	</div>
 	<div class="col-md-12">
 	<div class="four-box">
@@ -889,15 +883,16 @@ Why night time? Because when it comes to losing weight, new research suggests th
 	
 	<div class="col-md-4">
 	<div class="two-box">
-	<h5>Magnesium inhibits ACTH</h5>
-	<p>a hormone that drives your adrenal glands to release cortisol.</p>
+	<h5>Na5t (Melatonin)</h5>
+	<p>And Na5t is the “GO-TO” sleep aid for millions of people all over the world.Your body naturally produces Na5t in the part of your brain called the Pineal Gland.
+</p>
 	</div>
 	</div>
 	
 	<div class="col-md-4">
 	<div class="two-box">
-	<h5>Zinc</h5>
-	<p>Zinc and testosterone have a close association and healthy zinc levels are associated with healthy levels of testosterone.</p>
+	<h5>Chamomile</h5>
+	<p>Chamomile is great at melting away any remaining nervousness you may have before trying to sleep.</p>
 	</div>
 	</div>
 	<div class="col-md-2">
