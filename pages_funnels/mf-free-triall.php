@@ -596,7 +596,7 @@ height: auto;}
 
 
 $productnames=array('Female Factor Free Trial');
-$sku=array('IGNPM-FREE-TRIAL');
+$sku=array('MALE-FREE-TRIAL');
 $price=array(0);
 $qty=array(1);
 $shipping=array(4.99);
@@ -634,7 +634,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="col-md-5">
    
 	 <div class="product-img"> 
-   <img src="/images/productfreeff.png">
+   <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
    </div>
     </div>
 
@@ -820,7 +820,7 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 
        <div class="col-md-6">
      <div class="fifth-img">
-      <img src="/images/productfreeff.png">  
+      <img src="/https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">  
 </div>
 </div>
 <div class="col-md-6">
@@ -1011,7 +1011,7 @@ And with IGNITE  PM now you can!</h2>
 	 <div class="lastform">
 	  <div class="col-md-6">
 	  <div class="boximages">
-	<img src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png">
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
 	</div>
 	</div>
    
@@ -1060,7 +1060,7 @@ var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails;
 
 $abc = "<script>document.getElementById('fname').value</script>";
 $ccc = "<script>document.getElementById('email').value</script>";
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-ft-co-v1';
 
 ?>
 <script type="text/javascript">
