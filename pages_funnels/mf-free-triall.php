@@ -597,8 +597,8 @@ height: auto;}
     unset($_SESSION['cartcount']);
 
 
-$productnames=array('Female Factor Free Trial');
-$sku=array('IGNPM-FREE-TRIAL');
+$productnames=array('Male Factor Free Trial');
+$sku=array('MALE-FACTOR-FREE-TRIAL');
 $price=array(0);
 $qty=array(1);
 $shipping=array(4.99);
