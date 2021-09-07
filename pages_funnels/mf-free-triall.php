@@ -788,7 +788,7 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
  We also included more of the best herbal and plant extracts available in the world, shown to help you achieve deeper,  more restful sleep and optimize the fat burning process for unbeatable results.
   </p>	    
  <p>
- MALE FACTORMale Factor is guaranteed to give you longer lasting energy — without stimulants— by using ingredients specifically designed to activate key molecules involved in the body’s primary energy pathways.
+ MALE FACTOR  is guaranteed to give you longer lasting energy — without stimulants— by using ingredients specifically designed to activate key molecules involved in the body’s primary energy pathways.
  </p>	
  <p>It also has more of the best herbal and plant extracts available in the world, shown to boost a man’s health and optimize his hormones for unbeatable results.
 </p>
