@@ -161,6 +161,9 @@ line-height: 43px;
    
     width: 20%;
 }
+	.rev{width:100%;
+	float:left;
+	padding:50px 0;}
 .third-box h5 {
     margin: 10px 0 10px 0px;
     font-weight: 600;
@@ -996,7 +999,26 @@ And with IGNITE PM now you can!</h2>
    </div>
 	</div>
 	</div>
+<div class="rev">
+	 <div class="container">
 
+            <script type="text/javascript">
+                (function e() {
+                    var e = document.createElement("script");
+                    e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
+                    var t = document.getElementsByTagName("script")[0];
+                    t.parentNode.insertBefore(e, t)
+                })();
+
+            </script>
+            <!--<div id='yotpo-testimonials-custom-tab'></div>-->
+
+            <div class="yotpo yotpo-main-widget" data-product-id="4664221925422" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url">
+
+            </div>
+
+        </div>
+	</div>
 
 <script>
  function saveData() {
