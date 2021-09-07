@@ -634,7 +634,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="col-md-5">
    
 	 <div class="product-img"> 
-   <img src="/images/productfreeff.png">
+   <img src="/images/Single_Bottle_ignite-pm2.webp">
    </div>
     </div>
 
