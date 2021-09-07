@@ -1019,8 +1019,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-ft-co-v1';
 
 ?>
 <script type="text/javascript">
-// dynamically change the page title.
-jQuery(document).prop('title', 'FITSQUAD ELITE');
+// dynamically change the page title IGNITE PM');
 </script>
 <script>
 $(document).ready(function(){
