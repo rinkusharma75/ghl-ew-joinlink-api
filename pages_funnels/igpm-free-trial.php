@@ -903,8 +903,8 @@ Why night time? Because when it comes to losing weight, new research suggests th
 	</div>
 	
 	<div class="lasttext-part">
-	<h4>Female Factor Provides The “Key”
- To The Optimized Female Metabolism
+	<h4>IGNITE PM Provides The “Key”
+To a Restful Night’s Sleep And An Optimized Fat Burning Metabolism
 </h4>
 	<p>"What woman over 40 hasn’t secretly wished for the metabolism of her youth? I know I have. 
  A time when you were thinner, tighter, more toned and fit. When you had more energy and the drive and motivation to use it. I used to think that living an active healthy lifestyle and achieving the best shape of my life was impossible once I reached 40. I was wrong!”
@@ -922,37 +922,30 @@ Why night time? Because when it comes to losing weight, new research suggests th
 	   <div class="container">
    
 	  <div class="col-md-6">
-	 <h2>Women Over 40: Reinvent Your Body</h2>
-	 <p>Female Factor is scientifically optimized to reignite a wide range of factors within the female metabolism, fight against aging, and transform your body and your mind.
+	 <h2>Reinvent Your Body While You Sleep!</h2>
+	 <p>IGNITE PM is scientifically optimized to naturally relax your body and your mind so that you can drift off into a state of deep  and restful sleep. While optimizing your primary fat burning organ and rebooting your metabolism. 
 </p>
-	 <p>Packed with 7 core ingredients — this is more than “just a female supplement.” Female Factor IS the female supplement and redefines what it means to be a woman while revolutionizing the female health industry.
+	 <p>Packed with 8 highly effective  key ingredients — this is more than “just a sleep supplement.” IGNITE PM redefines what good sleep is and fully optimizes your fat burning metabolism in the process.
+
 </p>
 	 <p></p>
 	 <ul>
-	 <li>✓ Female Factor Is The Answer To A Fully Optimized Metabolism 
+	 <li>✓ IGNITE PM Is The Answer To A Fully Optimized Sleep
 </li>
-	 <li>✓ Recharge your battery and reignite your life by fueling your passion, energy and drive  
+	 <li>✓ Recharge your battery and wake up feeling refreshed and reinvigorated. 
 </li>
-	 <li>✓ Turn back the clock and flood your body with youthful energy  
+	 <li>✓ Maximize your body’s natural ability to lose weight 
 </li>
-	 <li>✓ Shed unwanted belly, hip and thigh fat 
+	 <li>✓ Shed unwanted belly fat while you sleep 
 </li>
-	 <li>✓ Transcend your age and reclaim your body 
+	 <li>✓ Turn back  the clock on aging 
 </li>
-	 <li>✓ Unmatched quality, potency and purity - 
+	 <li>✓ Unmatched quality, potency and purity
 </li>
 	 
 	 
 	 </ul>
-	 
-	 
-	 
-	 <p>Look, every woman could use a little boost in her metabolism. Especially those over 40.
-</p>
-	 <p>
-And with Female Factor you can too!
-</p>
-	 
+
 	 
 	  </div>
    
@@ -965,7 +958,7 @@ And with Female Factor you can too!
 	  <div class="container">
 	 <h2>Everyone deserves to lose weight while they sleep and wake up leaner
 
-And with IGNITE  PM now you can!</h2>
+And with IGNITE PM now you can!</h2>
 	 <p>We are so confident in the science driven results behind IGNITE PM, we want you to experience its life-changing benefits for the next 14 days without obligation.</p>
 	 <p><strong>Ready to live your best life yet?
 </strong></p>
