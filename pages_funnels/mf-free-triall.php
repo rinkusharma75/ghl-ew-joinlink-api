@@ -868,18 +868,82 @@ Reserve your 14 day sample of MALE FACTOR  Today.</p>
  <p>We spent years selecting only the most scientifically proven ingredients at the right potency and dosage for a unique blend designed to empower the male metabolism.
  </p> </div>
 <div class="sixt-list">
-	<ul>
-	<li>✓IGNITE PM Is The Answer To A Fully Optimized Sleep</li>
-	<li>✓Recharge your battery and wake up feeling refreshed and reinvigorated.
+	  <h3>Fenugreek</h3>
+  <p>Research suggests that Fenugreek naturally boosts testosterone by reducing the enzymes that convert testosterone into estrogen.</p>
+  <h3>Tribulus Terrestris</h3>
+<p>Unlike MOST of the ingredients you’ll find in many of the so-called “testosterone boosting” supplements...Tribulus Terrestris really DOES work to naturally boost your testosterone levels...It even has the research to back it up.
+ 
+</p>
+<!-- 		   <ul>
+		   <li>Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youthful glow. 
 </li>
-	<li>✓Maximize your body’s natural ability to lose weight
+		   <li>Build lean, sexy, feminine muscle and get the most out of every aspect of your healthy lifestyle. 
 </li>
-	<li>✓Shed unwanted belly fat while you sleep
-</li>
-	<li>Turn back  the clock on aging</li>
- <li>✓Unmatched quality, potency and purity</li>
+		   <li>Enhance your body’s ability to make and use testosterone naturally and balance your female hormones for a more efficient fat burning and body sculpting experience.
 
-	</ul>
+</li>
+		   <li>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
+
+</li>
+		   
+		   </ul>
+		   <p>This groundbreaking formula was specifically designed for women who still want to look and feel sexy, healthy and vibrant and who still want to take charge of their life --- and who feel like the best is still yet to come. Female Factor is our flagship formula and a testament to our determination and desire to build the world's best and most effective female supplement. 
+</p> -->
+		   <h3>Panax Ginseng</h3>
+	     <p> Panax Ginseng is an adaptogenic herb that lowers cortisol. And it does it by nourishing your adrenal glands which produce cortisol.
+</p>
+<h4>MALE FACTOR  Also Contains
+</h4>
+ <h4>Vitamin B6, B12 </h4>
+  <p>
+Vitamin B6 increases the amount of androgen in your body and tells your system to boost its production, which in turn boosts your testosterone.
+
+Vitamin B12 plays such a crucial role in nervous system health, higher energy levels, and positive moods. It also has a significant effect on testicular function, sperm motility, and concentration.
+ </p>
+ <h3>
+And Zinc
+  </h3>	 
+ <p>
+Zinc and testosterone have a close association and healthy zinc levels are associated with healthy levels of testosterone.
+ </p>	
+ <h3>MALE FACTOR  Provides The “Keys”
+ To The Optimized Male Metabolism
+</h3>
+<p>"What man over 40 hasn’t secretly wished for the physique of his youth? I know I have. 
+ A time when you were stronger, leaner and more fit. When you had more energy and the drive and motivation to use it. I used to think that living an active healthy lifestyle and achieving the best shape of my life was impossible once I reached 40. I was wrong!”
+ <strong>- DC Fawcett
+</strong>
+ </p>	 
+ <h3>Men Over 40: It’s Time To Reinvent Yourself!
+</h3>
+<p>MALE FACTOR  is scientifically optimized to reignite a wide range of factors within the male metabolism, fight against aging, and transform your physique and your mind.
+ Packed with 7 core ingredients — this is more than “just a supplement.” MALE FACTOR  redefines what it means to be a man and has revolutionized the male health supplement  industry.
+ </p>	
+ <p>✓MALE FACTOR Is The Answer To A Fully Optimized Metabolism
+</p>
+   <p>✓Recharges your battery and reignites your life by fueling your passion, energy and drive 
+</p>
+   <p>✓Turns back the clock and floods your body with youthful energy
+ </p>
+   <p>✓Sheds unwanted belly fat
+  </p>	     
+    <p>✓Transcends your age and reclaims your physique
+   </p>	     
+ <p>✓Unmatched quality, potency and purity
+</p>
+ <p>Every man could use a little boost to his metabolism. Especially men over 40.
+</p>
+ <p>And with MALE FACTOR you can!
+</p>
+ <p>We are so confident in the science driven results behind MALE FACTOR, we want you to experience its life-changing benefits for the next 14 days without obligation.
+	 Ready to live your best life yet?
+
+</p>
+ <h3>EXCLUSIVE OFFER FOR TODAY ONLY!</h3>
+ <h4>Get Your 14 Day Sample Today!</h4>
+<p>And Na5t is the “GO-TO” sleep aid for millions of people all over the world.Your body naturally produces Na5t in the part of your brain called the Pineal Gland.</p>
+<h3>IGNITE  PM Provides The “Keys”
+ To a Restful Night’s Sleep And An Optimized Fat Burning Metabolism</h3>
 	
 	</div>
 	<div class="alone-text"
