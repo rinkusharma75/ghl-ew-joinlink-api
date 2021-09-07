@@ -347,6 +347,7 @@ background-size: cover;
     padding: 0px 0 0 0;
     font-weight: 600;
     margin-bottom: 27px;
+	line-height: 45px;
 }
 .eight-sec p {
     text-align: center;
@@ -897,7 +898,7 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
 	
 	</div>
 	<div class="alone-text"
-	<p>Everyone deserves to lose weight while they sleep and wake up leaner And with IGNITEIgnite PM now you can!</p>
+	<p>MALE FACTOR Also Contains</p>
 	</div>
 	<div class="col-md-12">
 	<div class="four-box">
@@ -907,7 +908,7 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
 	
 	<div class="col-md-4">
 	<div class="two-box">
-	<h5>Magnesium inhibits ACTH</h5>
+	<h5>Vitamin B6, B12 </h5>
 	<p>Vitamin B6 increases the amount of androgen in your body and tells your system to boost its production, which in turn boosts your testosterone.
 
 Vitamin B12 plays such a crucial role in nervous system health, higher energy levels, and positive moods. It also has a significant effect on testicular function, sperm motility, and concentration.
@@ -964,15 +965,7 @@ Vitamin B12 plays such a crucial role in nervous system health, higher energy le
    </p>	     
  <p>✓ Unmatched quality, potency and purity
 </p>
- <p>Every man could use a little boost to his metabolism. Especially men over 40.
-</p>
- <p>And with MALE FACTOR you can!
-</p>
- <p>We are so confident in the science driven results behind MALE FACTOR, we want you to experience its life-changing benefits for the next 14 days without obligation.
-	 Ready to live your best life yet?
-
-</p>
-	 
+ 	 
 	 
 	  </div>
    
@@ -983,9 +976,9 @@ Vitamin B12 plays such a crucial role in nervous system health, higher energy le
 	
 		 <div class="eight-sec">
 	  <div class="container">
-	 <h2>Everyone deserves to lose weight while they sleep and wake up leaner
+	 <h2>Every man could use a little boost to his metabolism. Especially men over 40.
 
-And with IGNITE  PM now you can!</h2>
+And with MALE FACTOR you can!</h2>
 	 <p>We are so confident in the science driven results behind MALE FACTOR, we want you to experience its life-changing benefits for the next 14 days without obligation..</p>
 	 <p><strong>Ready to live your best life yet?
 </strong></p>
