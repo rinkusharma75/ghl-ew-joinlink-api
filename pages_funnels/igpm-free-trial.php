@@ -803,10 +803,16 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
    <div class="fifth-sec">
     <div class="container">
 	<h1>IGNITE PM</h1>
-		    
+		    <h2>The Most-Advanced Night Time Sleep Optimizer And Metabolism  Booster On The Planet</h2>
+		 <div class="col-md-6">
+     <div class="fifth-img">
+      <img src="/images/Single_Bottle_ignite-pm2.webp">  
+</div>
+</div>
+<div class="col-md-6">
+     <div class="fifth-text">
 		
-		
-	   <p><strong>The Most-Advanced Night Time Sleep Optimizer And Metabolism  Booster On The Planet</strong></p>
+	   
    <p>Welcome to a new era in weight loss. This is the most advanced science-backed nighttime sleep formula designed to safely restore healthy levels of deep sleep while optimizing  your metabolism. Resulting in you waking up feeling refreshed and ready to tackle the day and a faster and more efficient metabolism — at any age.
 </p>
    <p>
@@ -837,79 +843,10 @@ Why night time? Because when it comes to losing weight, new research suggests th
 </h4> 
    	<button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">Claim Free Bottle</button>
    
-   
-   
-   
-    <h1>Unmatched Quality And Scientifically Validated Key Ingredients
-</h1>
-	    <p>We spent years selecting only the most scientifically proven ingredients at the right potency and dosage for a unique blend designed to improve your sleep and supercharge your metabolism. </p>
-   <h2>Valerian Root</h2>
- <p>Valerian Root helps to ease the stresses of the day and gently lulls you into sleep. It supports all key sleep stages including the most important - deep sleep.</p>
-       <div class="col-md-6">
-     <div class="fifth-img">
-      <img src="/images/Single_Bottle_ignite-pm2.webp">  
 </div>
 </div>
-<div class="col-md-6">
-     <div class="fifth-text">
-	 
-	 
-	 
-	 
-	     <h3>Griffonia Extract (5HTP)</h3>
-  <p>Griffonia seed comes from the Griffonia Simplicifolia plant. You’ll find Griffonia in west and central Africa. And you may hear it referred to as 5-HTP. .</p>
-  <h3>Velvet Seed Extract (Mucuna Pruriens)</h3>
-<p>Mucuna Pruriens increases something known as L-dopa, a growth hormone precursor. 
-</p>
-<!-- 		   <ul>
-		   <li>Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youthful glow. 
-</li>
-		   <li>Build lean, sexy, feminine muscle and get the most out of every aspect of your healthy lifestyle. 
-</li>
-		   <li>Enhance your body’s ability to make and use testosterone naturally and balance your female hormones for a more efficient fat burning and body sculpting experience.
-
-</li>
-		   <li>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
-
-</li>
-		   
-		   </ul>
-		   <p>This groundbreaking formula was specifically designed for women who still want to look and feel sexy, healthy and vibrant and who still want to take charge of their life --- and who feel like the best is still yet to come. Female Factor is our flagship formula and a testament to our determination and desire to build the world's best and most effective female supplement. 
-</p> -->
-		   <h3>Acetyl-L-Carnitine</h3>
-	     <p>Acetyl-L-Carnitine also known as ALC helps improve nervous system function which allows for improved performance. It also helps transport fatty acids to the mitochondria where they’re burned for energy.</p>
-<h4>Acetyl-L-Carnitine</h4>
- <p>
- Acetyl-L-Carnitine also known as ALC helps improve nervous system function which allows for improved performance. It also helps transport fatty acids to the mitochondria where they’re burned for energy.
- </p>
- <h3>
-L-Tyrosine	 
-  </h3>	 
- <p>
- L-Tyrosine is essential when you’re under stress and as I mentioned earlier. Stress and cortisol are the enemies of both weight loss and deep sleep. 
- </p>	
- <h3>Guggulsterones</h3>
-<p>Guggul is a fragrant resin produced by the Mukul myrrh tree and it’s found in India, Central Asia, and North Africa. One of its many benefits is its ability to trigger your fat burning metabolism.</p>	 
- <h3>Chamomile</h3>
-<p>Chamomile is great at melting away any remaining nervousness you may have before trying to sleep. </p>	 
- <h3>Na5t (Melatonin)</h3>
-<p>And Na5t is the “GO-TO” sleep aid for millions of people all over the world.Your body naturally produces Na5t in the part of your brain called the Pineal Gland.</p>
-<h3>IGNITE  PM Provides The “Keys”
- To a Restful Night’s Sleep And An Optimized Fat Burning Metabolism</h3>	     
 </div>
 </div>
-           <div class="link-text">
-		   <a href="#forms">Click Here To Claim a Sample</a>
-           
-		<!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">Reserve your 14 day sample of Female Factor Today.</button-->
-
-			 </div>
-
-</div>
-</div>
-
-
-
  
 	 <div class="sixt-sec">
 	  <div class="container">
