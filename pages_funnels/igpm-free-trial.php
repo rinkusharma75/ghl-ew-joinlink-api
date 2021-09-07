@@ -709,18 +709,7 @@ And when it comes to finding solutions -  something that not only helps you get 
     <div class="third-sec">
 	<div class="container">
      <h3>3 Fatal Flaws With Nighttime Weight Loss Formulas:</h3>
-	
-   
-   <div class="col-md-4">
-    <div class="third-box">
-	<img src="/images/iconfreeff.svg">
-	<h5>Ineffective Dosages
-</h5>
- <p>A lot of supplements out there fail to use what’s known as the clinically effective dose of their active ingredients. What this means is that  they use less than what the studies have shown to be effective. And without proven dosages, it’s doubtful you’ll get the results you’re looking for.
-</p>
-   </div>
-   </div>
-   
+	 
     
    <div class="col-md-4">
     <div class="third-box">
@@ -732,13 +721,40 @@ And when it comes to finding solutions -  something that not only helps you get 
    </div>
    </div>
    
-    
+   <div class="col-md-4">
+    <div class="third-box">
+	<img src="/images/iconfreeff.svg">
+	<h5>Ineffective Dosages
+</h5>
+ <p>A lot of supplements out there fail to use what’s known as the clinically effective dose of their active ingredients. What this means is that  they use less than what the studies have shown to be effective. And without proven dosages, it’s doubtful you’ll get the results you’re looking for.
+</p>
+   </div>
+   </div>
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconff3.png">
-	<h5>So… What Would The “Perfect” Night Time Weight Loss Formula Look Like? 
+	<h5>Added Fillers And Stimulants
+
 </h5>
-<p>
+ <p>Too many companies out there add unnecessary and sometimes harmful fillers to their supplements and these fillers and additives can act like stimulants which is the last thing you need when trying to sleep. 
+
+</p>
+   </div>
+   </div>
+  
+
+   </div>
+   </div>
+  
+   
+   
+   <div class="forth-sec">
+   <div class="container">
+   <div class="col-md-8">
+   <div class="forth-text">
+   <h3>So… What Would The “Perfect” Night Time Weight Loss Formula Look Like? </h3>
+   
+   <p>
  A few short years ago, we launched a revolutionary weight loss supplement that focused on helping people improve the quality and quantity of their sleep. Our formula was an instant success. 
 </p><p>
 Since then, IGNITE PM has gone on to become one of the best selling night time weight loss  health supplements on the market and our #1 best selling night time formula 2 years in a row.
@@ -765,18 +781,8 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
   </p>	    
  <p>Our goal was to create a high-quality, results driven supplement anyone looking to sleep better and lose weight faster could use to maximize their metabolism. And we did just that.</p>	    
 	    
-   </div>
-   </div>
-   </div>
-   </div>
-  
-   
-   
-   <div class="forth-sec">
-   <div class="container">
-   <div class="col-md-8">
-   <div class="forth-text">
-   <h3>IGNITE PM</h3>
+		
+		
 	   <p><strong>The Most-Advanced Night Time Sleep Optimizer And Metabolism  Booster On The Planet</strong></p>
    <p>Welcome to a new era in weight loss. This is the most advanced science-backed nighttime sleep formula designed to safely restore healthy levels of deep sleep while optimizing  your metabolism. Resulting in you waking up feeling refreshed and ready to tackle the day and a faster and more efficient metabolism — at any age.
 </p>
