@@ -596,7 +596,7 @@ height: auto;}
 
 
 $productnames=array('Female Factor Free Trial');
-$sku=array('MALE-FREE-TRIAL');
+$sku=array('IGNPM-FREE-TRIAL');
 $price=array(0);
 $qty=array(1);
 $shipping=array(4.99);
@@ -870,51 +870,20 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
  <p>We spent years selecting only the most scientifically proven ingredients at the right potency and dosage for a unique blend designed to empower the male metabolism.
  </p> </div>
 <div class="sixt-list">
-	  <h3>Fenugreek</h3>
-  <p>Research suggests that Fenugreek naturally boosts testosterone by reducing the enzymes that convert testosterone into estrogen.</p>
-  <h3>Tribulus Terrestris</h3>
-<p>Unlike MOST of the ingredients you’ll find in many of the so-called “testosterone boosting” supplements...Tribulus Terrestris really DOES work to naturally boost your testosterone levels...It even has the research to back it up.
- 
-</p>
-<!-- 		   <ul>
-		   <li>Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youthful glow. 
+	<ul>
+	<li><strong>Fenugreek - </strong>Research suggests that Fenugreek naturally boosts testosterone by reducing the enzymes that convert testosterone into estrogen.
 </li>
-		   <li>Build lean, sexy, feminine muscle and get the most out of every aspect of your healthy lifestyle. 
+	<li><strong>Tribulus Terrestris - </strong>Unlike MOST of the ingredients you’ll find in many of the so-called “testosterone boosting” supplements...Tribulus Terrestris really DOES work to naturally boost your testosterone levels...It even has the research to back it up.
 </li>
-		   <li>Enhance your body’s ability to make and use testosterone naturally and balance your female hormones for a more efficient fat burning and body sculpting experience.
+	<li><strong>Ashwagandha - </strong>Ashwagandha is by far the most proven of the adaptogenic plants. And adaptogens are natural substances that help your body adapt to stress. Research shows that an increase in stress hormones like cortisol can suppress testosterone production. Ashwagandha lowers cortisol.
+</li>
+	<li><strong>Panax Ginseng - </strong>Like Ashwagandha, Panax Ginseng is another adaptogenic herb that lowers cortisol. And it does it by nourishing your adrenal glands which produce cortisol.
+</li>
+	<li><strong>Cissus Quadrangularis - </strong>Studies have shown Cissus Quadrangularis to be extremely effective at boosting testosterone levels. But it also helps by improving the metabolism of fat. And that’s important because studies show a direct correlation between increased belly fat and higher cortisol levels. And  Cissus Quadrangularis is a natural cortisol inhibitor.
+</li>
+	
 
-</li>
-		   <li>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
-
-</li>
-		   
-		   </ul>
-		   <p>This groundbreaking formula was specifically designed for women who still want to look and feel sexy, healthy and vibrant and who still want to take charge of their life --- and who feel like the best is still yet to come. Female Factor is our flagship formula and a testament to our determination and desire to build the world's best and most effective female supplement. 
-</p> -->
-		   <h3>Panax Ginseng</h3>
-	     <p> Panax Ginseng is an adaptogenic herb that lowers cortisol. And it does it by nourishing your adrenal glands which produce cortisol.
-</p>
-<h4>MALE FACTOR  Also Contains
-</h4>
- <h4>Vitamin B6, B12 </h4>
-  <p>
-Vitamin B6 increases the amount of androgen in your body and tells your system to boost its production, which in turn boosts your testosterone.
-
-Vitamin B12 plays such a crucial role in nervous system health, higher energy levels, and positive moods. It also has a significant effect on testicular function, sperm motility, and concentration.
- </p>
- <h3>
-And Zinc
-  </h3>	 
- <p>
-Zinc and testosterone have a close association and healthy zinc levels are associated with healthy levels of testosterone.
- </p>	
- 
- 
- <h3>EXCLUSIVE OFFER FOR TODAY ONLY!</h3>
- <h4>Get Your 14 Day Sample Today!</h4>
-<p>And Na5t is the “GO-TO” sleep aid for millions of people all over the world.Your body naturally produces Na5t in the part of your brain called the Pineal Gland.</p>
-<h3>IGNITE  PM Provides The “Keys”
- To a Restful Night’s Sleep And An Optimized Fat Burning Metabolism</h3>
+	</ul>
 	
 	</div>
 	<div class="alone-text"
@@ -1060,7 +1029,7 @@ var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails;
 
 $abc = "<script>document.getElementById('fname').value</script>";
 $ccc = "<script>document.getElementById('email').value</script>";
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-ft-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-v1';
 
 ?>
 <script type="text/javascript">
