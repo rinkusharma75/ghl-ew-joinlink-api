@@ -945,8 +945,7 @@ Zinc and testosterone have a close association and healthy zinc levels are assoc
 	</div>
 	
 	<div class="lasttext-part">
-	<h3>MALE FACTOR  Provides The “Keys” To The Optimized Male Metabolism
-</h3>
+	<h4>MALE FACTOR  Provides The “Keys” To The Optimized Male Metabolism</h4>
 <p>"What man over 40 hasn’t secretly wished for the physique of his youth? I know I have. 
  A time when you were stronger, leaner and more fit. When you had more energy and the drive and motivation to use it. I used to think that living an active healthy lifestyle and achieving the best shape of my life was impossible once I reached 40. I was wrong!”
  <strong>- DC Fawcett
