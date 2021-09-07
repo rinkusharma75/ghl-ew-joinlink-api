@@ -906,39 +906,8 @@ And Zinc
  <p>
 Zinc and testosterone have a close association and healthy zinc levels are associated with healthy levels of testosterone.
  </p>	
- <h3>MALE FACTOR  Provides The “Keys”
- To The Optimized Male Metabolism
-</h3>
-<p>"What man over 40 hasn’t secretly wished for the physique of his youth? I know I have. 
- A time when you were stronger, leaner and more fit. When you had more energy and the drive and motivation to use it. I used to think that living an active healthy lifestyle and achieving the best shape of my life was impossible once I reached 40. I was wrong!”
- <strong>- DC Fawcett
-</strong>
- </p>	 
- <h3>Men Over 40: It’s Time To Reinvent Yourself!
-</h3>
-<p>MALE FACTOR  is scientifically optimized to reignite a wide range of factors within the male metabolism, fight against aging, and transform your physique and your mind.
- Packed with 7 core ingredients — this is more than “just a supplement.” MALE FACTOR  redefines what it means to be a man and has revolutionized the male health supplement  industry.
- </p>	
- <p>✓MALE FACTOR Is The Answer To A Fully Optimized Metabolism
-</p>
-   <p>✓Recharges your battery and reignites your life by fueling your passion, energy and drive 
-</p>
-   <p>✓Turns back the clock and floods your body with youthful energy
- </p>
-   <p>✓Sheds unwanted belly fat
-  </p>	     
-    <p>✓Transcends your age and reclaims your physique
-   </p>	     
- <p>✓Unmatched quality, potency and purity
-</p>
- <p>Every man could use a little boost to his metabolism. Especially men over 40.
-</p>
- <p>And with MALE FACTOR you can!
-</p>
- <p>We are so confident in the science driven results behind MALE FACTOR, we want you to experience its life-changing benefits for the next 14 days without obligation.
-	 Ready to live your best life yet?
-
-</p>
+ 
+ 
  <h3>EXCLUSIVE OFFER FOR TODAY ONLY!</h3>
  <h4>Get Your 14 Day Sample Today!</h4>
 <p>And Na5t is the “GO-TO” sleep aid for millions of people all over the world.Your body naturally produces Na5t in the part of your brain called the Pineal Gland.</p>
@@ -976,13 +945,13 @@ Zinc and testosterone have a close association and healthy zinc levels are assoc
 	</div>
 	
 	<div class="lasttext-part">
-	<h4>Female Factor Provides The “Key”
- To The Optimized Female Metabolism
-</h4>
-	<p>"What woman over 40 hasn’t secretly wished for the metabolism of her youth? I know I have. 
- A time when you were thinner, tighter, more toned and fit. When you had more energy and the drive and motivation to use it. I used to think that living an active healthy lifestyle and achieving the best shape of my life was impossible once I reached 40. I was wrong!”
-</p>
-	<p>- Sarah Fawcet</p>
+	<h3>MALE FACTOR  Provides The “Keys” To The Optimized Male Metabolism
+</h3>
+<p>"What man over 40 hasn’t secretly wished for the physique of his youth? I know I have. 
+ A time when you were stronger, leaner and more fit. When you had more energy and the drive and motivation to use it. I used to think that living an active healthy lifestyle and achieving the best shape of my life was impossible once I reached 40. I was wrong!”
+ <strong>- DC Fawcett
+</strong>
+ </p>	 
 	</div>
 	</div>
 	</div>
@@ -995,35 +964,30 @@ Zinc and testosterone have a close association and healthy zinc levels are assoc
 	   <div class="container">
    
 	  <div class="col-md-6">
-	 <h2>Women Over 40: Reinvent Your Body</h2>
-	 <p>Female Factor is scientifically optimized to reignite a wide range of factors within the female metabolism, fight against aging, and transform your body and your mind.
+	<h3>Men Over 40: It’s Time To Reinvent Yourself!
+</h3>
+<p>MALE FACTOR  is scientifically optimized to reignite a wide range of factors within the male metabolism, fight against aging, and transform your physique and your mind.
+ Packed with 7 core ingredients — this is more than “just a supplement.” MALE FACTOR  redefines what it means to be a man and has revolutionized the male health supplement  industry.
+ </p>	
+ <p>✓MALE FACTOR Is The Answer To A Fully Optimized Metabolism
 </p>
-	 <p>Packed with 7 core ingredients — this is more than “just a female supplement.” Female Factor IS the female supplement and redefines what it means to be a woman while revolutionizing the female health industry.
+   <p>✓Recharges your battery and reignites your life by fueling your passion, energy and drive 
 </p>
-	 <p></p>
-	 <ul>
-	 <li>✓ Female Factor Is The Answer To A Fully Optimized Metabolism 
-</li>
-	 <li>✓ Recharge your battery and reignite your life by fueling your passion, energy and drive  
-</li>
-	 <li>✓ Turn back the clock and flood your body with youthful energy  
-</li>
-	 <li>✓ Shed unwanted belly, hip and thigh fat 
-</li>
-	 <li>✓ Transcend your age and reclaim your body 
-</li>
-	 <li>✓ Unmatched quality, potency and purity - 
-</li>
-	 
-	 
-	 </ul>
-	 
-	 
-	 
-	 <p>Look, every woman could use a little boost in her metabolism. Especially those over 40.
+   <p>✓Turns back the clock and floods your body with youthful energy
+ </p>
+   <p>✓Sheds unwanted belly fat
+  </p>	     
+    <p>✓Transcends your age and reclaims your physique
+   </p>	     
+ <p>✓Unmatched quality, potency and purity
 </p>
-	 <p>
-And with Female Factor you can too!
+ <p>Every man could use a little boost to his metabolism. Especially men over 40.
+</p>
+ <p>And with MALE FACTOR you can!
+</p>
+ <p>We are so confident in the science driven results behind MALE FACTOR, we want you to experience its life-changing benefits for the next 14 days without obligation.
+	 Ready to live your best life yet?
+
 </p>
 	 
 	 
