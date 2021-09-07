@@ -979,7 +979,7 @@ Vitamin B12 plays such a crucial role in nervous system health, higher energy le
 	 <h2>Everyone deserves to lose weight while they sleep and wake up leaner
 
 And with IGNITE  PM now you can!</h2>
-	 <p>We are so confident in the science driven results behind IGNITE PM, we want you to experience its life-changing benefits for the next 14 days without obligation.</p>
+	 <p>We are so confident in the science driven results behind MALE FACTOR, we want you to experience its life-changing benefits for the next 14 days without obligation..</p>
 	 <p><strong>Ready to live your best life yet?
 </strong></p>
 	 
