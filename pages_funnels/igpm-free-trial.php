@@ -52,6 +52,7 @@ background-size: cover;
     width: 45%;
     margin: 0px 0 6px 30px;
 }
+	.rev h1{text-align:center;}
 .btm {
     width: 89%;
     float: left;
@@ -1000,6 +1001,9 @@ And with IGNITE PM now you can!</h2>
 	</div>
 	</div>
 <div class="rev">
+	<h1>
+Here's What Real People, Just Like You, Have To Say About IGNITE PM
+</h1>
 	 <div class="container">
 
             <script type="text/javascript">
