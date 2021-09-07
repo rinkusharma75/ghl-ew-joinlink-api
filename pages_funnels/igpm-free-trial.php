@@ -818,16 +818,7 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
    <p>
 Why night time? Because when it comes to losing weight, new research suggests that your fat burning metabolism is most active when you’re in a state of deep and restful sleep. 
 	   </p>
-   <p>Recharge your battery and start everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your metabolism.
-</p>
-   <p>Enhance your body’s ability to burn fat more efficiently and wake up feeling more refreshed, renewed and revitalized.  
-</p>
-   <p>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
-</p>
-   <p>Be part of the movement towards a better night’s sleep and a faster, more efficient metabolism. 
-</p>
-   <p>Reserve your 14 day sample of IGNITE PM Today.
-</p>
+  
  		   <ul>
 		   <li>Recharge your battery and start everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your metabolism. 
 </li>
@@ -851,22 +842,38 @@ Why night time? Because when it comes to losing weight, new research suggests th
 	 <div class="sixt-sec">
 	  <div class="container">
 	 <div class="sixt-sec1">
-	<h2>Reinvent Your Body While You Sleep!</h2>
-	 <p>IGNITE PM is scientifically optimized to naturally relax your body and your mind so that you can drift off into a state of deep  and restful sleep. While optimizing your primary fat burning organ and rebooting your metabolism. 
-		 </p>
- <p>Packed with 8 highly effective  key ingredients — this is more than “just a sleep supplement.” IGNITE PM redefines what good sleep is and fully optimizes your fat burning metabolism in the process.</p>		 
+	<h2>Unmatched Quality And Scientifically Validated Key Ingredients
+</h2>
+	 <p>We spent years selecting only the most scientifically proven ingredients at the right potency and dosage for a unique blend designed to improve your sleep and supercharge your metabolism. 
+		 
  </div>
 <div class="sixt-list">
 	<ul>
-	<li>✓IGNITE PM Is The Answer To A Fully Optimized Sleep</li>
-	<li>✓Recharge your battery and wake up feeling refreshed and reinvigorated.
+	<li><strong>Valerian Root - </strong>Valerian Root helps to ease the stresses of the day and gently lulls you into sleep. It supports all key sleep stages including the most important - deep sleep.
+
 </li>
-	<li>✓Maximize your body’s natural ability to lose weight
+	<li><strong>Griffonia Extract (5HTP) - </strong>Griffonia seed comes from the Griffonia Simplicifolia plant. You’ll find Griffonia in west and central Africa. And you may hear it referred to as 5-HTP. .
+
 </li>
-	<li>✓Shed unwanted belly fat while you sleep
+	<li><strong>Ashwagandha - </strong>Ashwagandha is by far the most proven of the adaptogenic plants. And adaptogens are natural substances that help your body adapt to stress. Research shows that an increase in stress hormones like cortisol can suppress testosterone production. Ashwagandha lowers cortisol.
 </li>
-	<li>Turn back  the clock on aging</li>
- <li>✓Unmatched quality, potency and purity</li>
+	<li><strong>Velvet Seed Extract (Mucuna Pruriens) - </strong>Mucuna Pruriens increases something known as L-dopa, a growth hormone precursor. </li>
+	<li><strong>Acetyl-L-Carnitine - </strong>Acetyl-L-Carnitine also known as ALC helps improve nervous system function which allows for improved performance. It also helps transport fatty acids to the mitochondria where they’re burned for energy.
+
+</li>
+<li><strong>L-Tyrosine - </strong>L-Tyrosine is essential when you’re under stress and as I mentioned earlier. Stress and cortisol are the enemies of both weight loss and deep sleep. 
+
+</li>
+<li><strong>Guggulsterones - </strong>Guggul is a fragrant resin produced by the Mukul myrrh tree and it’s found in India, Central Asia, and North Africa. One of its many benefits is its ability to trigger your fat burning metabolism 
+
+</li>
+<li><strong>Chamomile - </strong>Chamomile is great at melting away any remaining nervousness you may have before trying to sleep.
+
+</li>
+</li>
+<li><strong>Na5t (Melatonin) - </strong>And Na5t is the “GO-TO” sleep aid for millions of people all over the world.Your body naturally produces Na5t in the part of your brain called the Pineal Gland.
+
+</li>	
 
 	</ul>
 	
