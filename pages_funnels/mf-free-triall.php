@@ -192,7 +192,7 @@ background-size: cover;
 }
 .two-box {
     border: 0px solid;
-    height: 184px;
+    height: 300px;
     width: 100%;
     background: #f5f5f5;
     border-radius: 10px;
@@ -429,7 +429,7 @@ input#email {
 .two-box {
     margin: 0px 0 35px 0px;
     padding: 10px 15px 10px 15px;
-	height:182px !important;
+
 }
 .lasttext-part h4 {
     color: #fff;
@@ -647,7 +647,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
 We Took Our Breakthrough, #1-Selling Men’s Health Formula That Gives You More Muscle,
  Enhances Your Energy And Restores Your Drive — And Made It Work Even Better!
  </h2>
-	   <a href="#forms">Click Here To Claim a Sample</a>
+	   <a href="#forms">CLaim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
 <br/>
