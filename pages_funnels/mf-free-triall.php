@@ -642,9 +642,8 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="col-md-7">
    <div class="hero-text">
      <h2>
-	     We Took Our Game Changing, #1-Selling Nighttime Weight Loss Formula</br>
-	     Known For Its Ability To Accelerate Fat Loss While You Sleep - Allowing </br>
-	     You To Wake Up Leaner — And Made It Even Better!
+We Took Our Breakthrough, #1-Selling Men’s Health Formula That Gives You More Muscle,
+ Enhances Your Energy And Restores Your Drive — And Made It Work Even Better!
  </h2>
 	   <a href="#forms">Click Here To Claim a Sample</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
@@ -653,8 +652,8 @@ $ProdImg1 = CDN . '/images/sg8.png';
 <div class="btm">
 	
 
-<p>Use IGNITEIgnite PM for more:</p>
-<h5>Nighttime Fat Loss // Better Sleep // Boundless Energy
+<p>Use MALE FACTOR Factor for more:</p>
+<h5>Healthy Muscle // Focused Energy // Drive & Motivation
 </h5>
 </div>
    </div>
@@ -674,23 +673,26 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="container">
    <div class="col-md-7">
    <div class="sec-text">
-   <h2>Why Great Sleep Is Key To Accelerated Weight Loss
+   <h2>Why Men Deteriorate
 </h2>
-   <div class="geybg"><p>Finding It Hard To Sleep?</p>
-<p>Are You Gaining Weight And Don’t Know Why?</p>
-<p>Do You Wake Up Feeling Exhausted?</p>
-</div>
-   <h4>Fact: You’ll Never Lose Weight If You Don’t Sleep Well
-</h4>
-   <p>Deep sleep is essential to health and it optimizes our ability to burn fat. In fact, research shows that we actually lose most of our excess weight while we sleep. It’s when our primary fat burning organ is most active. Unfortunately, the majority of people aren't getting the sleep they need. 
+   <div class="geybg"><p> Energy Lagging And Feeling Like You Need a Nap?</p>
+<p>Losing strength, stamina and endurance?
 </p>
-<p>But it’s not your fault — just trying to keep up with home life, work life, family and social responsibilities causes stress to pile up and it hits you from all sides.
-</p>
-<p>Meanwhile, your mind races at night. Thinking of everything you need to get done and worrying that you’ll never have time to do it all. So instead of waking up feeling refreshed and ready to tackle the day...you wake up tired and ready to go back to bed. To make matters worse, a lack of sleep destroys your metabolism, making it almost impossible to lose weight.
- </p><p>
-And when it comes to finding solutions -  something that not only helps you get the sleep you need but also helps you optimize your metabolism — you quickly discover that nothing really works. And it’s all because everything out there has one or more of these 3 fatal flaws.
+<p>Putting on weight and feeling soft?</p>
+	  
 
-	   </p>
+</div>
+   <h4>When a Guy Closes in on 40 Things Change Fast
+
+</h4>
+   <p>But it’s not your fault — after decades of just trying to get ahead, stay in shape, take care of the family and fulfill your obligations - stress has accumulated and hits you from all sides</p>
+<p>Meanwhile, your testosterone takes a beating, leaving you feeling less and less like the man you once were or the man you’d like to be. (That’s why every guy over 40 says: “I just can’t keep up!)
+</p>
+<p>And when it comes to finding real, workable solutions  -  something that will restore your lost muscle, shed the spare tire and recharge your battery — it doesn’t take long for you to realize that nothing works. And everything out there has one or more of these 3 fatal flaws.
+ </p>
+<!--  <p>
+And when it comes to finding solutions -  something that not only helps you get the sleep you need but also helps you optimize your metabolism — you quickly discover that nothing really works. And it’s all because everything out there has one or more of these 3 fatal flaws.
+ </p> -->
    </div>
    </div>
    
@@ -708,17 +710,17 @@ And when it comes to finding solutions -  something that not only helps you get 
 
     <div class="third-sec">
 	<div class="container">
-     <h3>3 Fatal Flaws With Nighttime Weight Loss Formulas:</h3>
-	 <h2>A Lack of Research and Scientific Proof </h2>
-		<p>Far too many night time weight loss supplements out there use ingredients that lack the backing of real science and peer reviewed studies. Which means they may make you drowsy but they aren’t really helping you get deep sleep. Which means they really don’t work at all.</p>
+     <h3>3 Fatal Flaws With Men’s Health Formulas:</h3>
+	 <h2>A Lack of Research and Scientific Proof  </h2>
+ <p>Far too many supplements out there use ingredients that lack the backing of real science and peer reviewed studies. Which means you have no idea of knowing if they’ll  work.</p>
    
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconfreeff.svg">
 	<h5>Ineffective Dosages
 </h5>
- <p>A lot of supplements out there fail to use what’s known as the clinically effective dose of their active ingredients. What this means is that  they use less than what the studies have shown to be effective. And without proven dosages, it’s doubtful you’ll get the results you’re looking for.
-</p>
+ <p>A lot of supplements out there fail to use what’s known as the clinically effective dose of their active ingredients. What this means is that  they use less than what the studies have shown to be effective.
+ </p>
    </div>
    </div>
    
@@ -728,7 +730,7 @@ And when it comes to finding solutions -  something that not only helps you get 
 	<img src="/images/iconfreeff2.svg">
 	<h5>Added Fillers And Stimulants
 </h5>
-	<p>Too many companies out there add unnecessary and sometimes harmful fillers to their supplements and these fillers and additives can act like stimulants which is the last thing you need when trying to sleep. 
+ <p>Too many companies out there add unnecessary and sometimes harmful fillers to their supplements as well as stimulants designed to make you feel like it’s working when it’s really not.
 </p>
    </div>
    </div>
@@ -737,26 +739,27 @@ And when it comes to finding solutions -  something that not only helps you get 
    <div class="col-md-4">
     <div class="third-box">
 	<img src="/images/iconff3.png">
-	<h5>So… What Would The “Perfect” Night Time Weight Loss  Formula Look Like?
+	<h5>So… What Would The “Perfect” Male Optimization Formula Look Like?
 </h5>
 <p>
-A few short years ago, we launched a revolutionary weight loss supplement that focused on helping people improve the quality and quantity of their sleep.  Our formula was an instant success.
+A few short years ago, we launched a revolutionary new male optimization supplement that sent shock waves through the entire men’s health category.	
 </p><p>
-Since then, IGNITE PM has gone on to become one of the best selling night time weight loss  health supplements on the market and our #1 best selling night time formula 2 years in a row.
+Since then, MALE FACTOR  has gone on to become one of the best selling mens health supplements on the market and our #1 best selling men's formula 3 years in a row.
 </p><p>
-Countless men and women from all over the world have used IGNITE PM to restore their ability to sleep while optimizing their ability to burn fat.
+Countless men from all over the world have used MALE FACTOR to recharge, reinvigorate and reinvent themselves...
 </p><p>
-But at LIFERENU, our goal isn’t just to help people sleep better, wake up  feeling more refreshed,  regain their energy  and reclaim their day... We want to help people transform and optimize their metabolisms while they sleep and wake up leaner and healthier than ever before. So when it came to designing the new IGNITE PM formula, our mission was clear.	
+But at LIFERENU , our goal isn’t just to help men regain lost muscle, shed excess body fat, enhance their energy, restore their drive and reclaim their youth. We want to help men transform themselves and make their years after 40 the best years of their life. So when it came to designing  the new MALE FACTOR , our mission was clear.
 </p>
- <p> Create a stronger, bolder, more biologically active formula designed using the latest science. Not the old science and outdated way of looking at sleep aids, but the newer more cutting edge science that turns the tables on everything we thought we knew about the relationship between sleep and weight loss.</p>
+ <p> Create a stronger, bolder, more biologically active formula designed using the latest science. Not the old science and outdated way of looking at male hormones, but the newer more cutting edge science that turns the tables on everything we thought we knew. 
+ </p>
  <p>
-We painstakingly fortified and upgraded key components of our original formula by scouring the medical research and finding breakthrough science that made our formula better.	 
+We painstakingly fortified and upgraded key components of our original formula by scouring the medical research and finding breakthrough science that made our formula better.
  </p> 
  <p>
 We added even more ingredients backed by the most recent and most rigorous double-blind, placebo-controlled clinical studies. 
  </p>
  <p>
-	 And re-confirmed our dosages to match what scientists say is NOW the most clinically effective dose. That way, you know exactly what you’re getting and the scientifically proven reason why.
+And re-confirmed our dosages to match what scientists say is NOW the most clinically effective dose. That way, you know exactly what you’re getting and the scientifically proven reason why.
  </p>
  <p>
 You are guaranteed to get better sleep — without waking up feeling groggy — by using ingredients specifically designed to enhance your natural sleep cycle and support your primary fat burning organ so that you consistently wake up leaner. 
@@ -764,8 +767,13 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
  <p>
  We also included more of the best herbal and plant extracts available in the world, shown to help you achieve deeper,  more restful sleep and optimize the fat burning process for unbeatable results.
   </p>	    
- <p>Our goal was to create a high-quality, results driven supplement anyone looking to sleep better and lose weight faster could use to maximize their metabolism. And we did just that.</p>	    
-	    
+ <p>
+ MALE FACTORMale Factor is guaranteed to give you longer lasting energy — without stimulants— by using ingredients specifically designed to activate key molecules involved in the body’s primary energy pathways.
+ </p>	
+ <p>It also has more of the best herbal and plant extracts available in the world, shown to boost a man’s health and optimize his hormones for unbeatable results.
+</p>
+ <p>Our goal was to create a high-quality, results driven supplement any man approaching 40 and beyond could use to maximize his metabolism and reclaim his physique.. And we did just that.
+</p>
    </div>
    </div>
    </div>
@@ -777,24 +785,27 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
    <div class="container">
    <div class="col-md-8">
    <div class="forth-text">
-   <h3>IGNITE PM</h3>
-	   <p><strong>The Most-Advanced Night Time Sleep Optimizer And Metabolism  Booster On The Planet</strong></p>
+   <h3>MALE FACTOR</h3>
+	   <p><strong>The Most-Advanced Male Hormone Optimizer On The Planet</strong></p>
    <p>Welcome to a new era in weight loss. This is the most advanced science-backed nighttime sleep formula designed to safely restore healthy levels of deep sleep while optimizing  your metabolism. Resulting in you waking up feeling refreshed and ready to tackle the day and a faster and more efficient metabolism — at any age.
 </p>
    <p>
-Why night time? Because when it comes to losing weight, new research suggests that your fat burning metabolism is most active when you’re in a state of deep and restful sleep. 
+Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youth.
 	   </p>
-   <p>Recharge your battery and start everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your metabolism.
+   <p>Build lean, healthy muscle, lose fat, increase your focus and drive and get the most out of every aspect of your healthy lifestyle. 
 </p>
-   <p>Enhance your body’s ability to burn fat more efficiently and wake up feeling more refreshed, renewed and revitalized.  
+   <p>Enhance your body’s ability to make and use testosterone for a more efficient muscle growth and fat burning experience.  
 </p>
    <p>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
 </p>
    <p>Be part of the movement towards a better night’s sleep and a faster, more efficient metabolism. 
 </p>
-   <p>Reserve your 14 day sample of IGNITE PM Today.
+   <p>This is the groundbreaking formula specifically designed for men who still want to look and feel young, healthy, vibrant and in charge of their life --- and like the best is still yet to come. MALE FACTOR  is our flagship men’s formula and a testament to our determination and desire  to build  the world's best and most effective male optimization supplement. 
+
 </p>
-   
+ <p>Be part of the movement towards restoring men's health, vitality and youth.
+
+Reserve your 14 day sample of MALE FACTOR  Today.</p>
    
    
     </div>
@@ -818,9 +829,12 @@ Why night time? Because when it comes to losing weight, new research suggests th
     <div class="container">
     <h1>Unmatched Quality And Scientifically Validated Key Ingredients
 </h1>
-	    <p>We spent years selecting only the most scientifically proven ingredients at the right potency and dosage for a unique blend designed to improve your sleep and supercharge your metabolism. </p>
-   <h2>Valerian Root</h2>
- <p>Valerian Root helps to ease the stresses of the day and gently lulls you into sleep. It supports all key sleep stages including the most important - deep sleep.</p>
+ <p>We spent years selecting only the most scientifically proven ingredients at the right potency and dosage for a unique blend designed to empower the male metabolism.
+ </p>
+   <h2>Indole-3-carbinol (I3C), Chrysin and Resveratrol
+</h2>
+ <p>I3C helps convert the less-desirable or “feminizing” estrogens into neutral or even helpful estrogens such as 2-hydroxyestrone. 
+</p>
        <div class="col-md-6">
      <div class="fifth-img">
       <img src="/images/productfreeff.png">  
@@ -828,10 +842,11 @@ Why night time? Because when it comes to losing weight, new research suggests th
 </div>
 <div class="col-md-6">
      <div class="fifth-text">
-	     <h3>Griffonia Extract (5HTP)</h3>
-  <p>Griffonia seed comes from the Griffonia Simplicifolia plant. You’ll find Griffonia in west and central Africa. And you may hear it referred to as 5-HTP. .</p>
-  <h3>Velvet Seed Extract (Mucuna Pruriens)</h3>
-<p>Mucuna Pruriens increases something known as L-dopa, a growth hormone precursor. 
+	     <h3>Fenugreek</h3>
+  <p>Research suggests that Fenugreek naturally boosts testosterone by reducing the enzymes that convert testosterone into estrogen.</p>
+  <h3>Tribulus Terrestris</h3>
+<p>Unlike MOST of the ingredients you’ll find in many of the so-called “testosterone boosting” supplements...Tribulus Terrestris really DOES work to naturally boost your testosterone levels...It even has the research to back it up.
+ 
 </p>
 <!-- 		   <ul>
 		   <li>Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youthful glow. 
@@ -848,23 +863,58 @@ Why night time? Because when it comes to losing weight, new research suggests th
 		   </ul>
 		   <p>This groundbreaking formula was specifically designed for women who still want to look and feel sexy, healthy and vibrant and who still want to take charge of their life --- and who feel like the best is still yet to come. Female Factor is our flagship formula and a testament to our determination and desire to build the world's best and most effective female supplement. 
 </p> -->
-		   <h3>Acetyl-L-Carnitine</h3>
-	     <p>Acetyl-L-Carnitine also known as ALC helps improve nervous system function which allows for improved performance. It also helps transport fatty acids to the mitochondria where they’re burned for energy.</p>
-<h4>Acetyl-L-Carnitine</h4>
- <p>
- Acetyl-L-Carnitine also known as ALC helps improve nervous system function which allows for improved performance. It also helps transport fatty acids to the mitochondria where they’re burned for energy.
+		   <h3>Panax Ginseng</h3>
+	     <p> Panax Ginseng is an adaptogenic herb that lowers cortisol. And it does it by nourishing your adrenal glands which produce cortisol.
+</p>
+<h4>MALE FACTOR  Also Contains
+</h4>
+ <h4>Vitamin B6, B12 </h4>
+  <p>
+Vitamin B6 increases the amount of androgen in your body and tells your system to boost its production, which in turn boosts your testosterone.
+
+Vitamin B12 plays such a crucial role in nervous system health, higher energy levels, and positive moods. It also has a significant effect on testicular function, sperm motility, and concentration.
  </p>
  <h3>
-L-Tyrosine	 
+And Zinc
   </h3>	 
  <p>
- L-Tyrosine is essential when you’re under stress and as I mentioned earlier. Stress and cortisol are the enemies of both weight loss and deep sleep. 
+Zinc and testosterone have a close association and healthy zinc levels are associated with healthy levels of testosterone.
  </p>	
- <h3>Guggulsterones</h3>
-<p>Guggul is a fragrant resin produced by the Mukul myrrh tree and it’s found in India, Central Asia, and North Africa. One of its many benefits is its ability to trigger your fat burning metabolism.</p>	 
- <h3>Chamomile</h3>
-<p>Chamomile is great at melting away any remaining nervousness you may have before trying to sleep. </p>	 
- <h3>Na5t (Melatonin)</h3>
+ <h3>MALE FACTOR  Provides The “Keys”
+ To The Optimized Male Metabolism
+</h3>
+<p>"What man over 40 hasn’t secretly wished for the physique of his youth? I know I have. 
+ A time when you were stronger, leaner and more fit. When you had more energy and the drive and motivation to use it. I used to think that living an active healthy lifestyle and achieving the best shape of my life was impossible once I reached 40. I was wrong!”
+ <strong>- DC Fawcett
+</strong>
+ </p>	 
+ <h3>Men Over 40: It’s Time To Reinvent Yourself!
+</h3>
+<p>MALE FACTOR  is scientifically optimized to reignite a wide range of factors within the male metabolism, fight against aging, and transform your physique and your mind.
+ Packed with 7 core ingredients — this is more than “just a supplement.” MALE FACTOR  redefines what it means to be a man and has revolutionized the male health supplement  industry.
+ </p>	
+ <p>✓MALE FACTOR Is The Answer To A Fully Optimized Metabolism
+</p>
+   <p>✓Recharges your battery and reignites your life by fueling your passion, energy and drive 
+</p>
+   <p>✓Turns back the clock and floods your body with youthful energy
+ </p>
+   <p>✓Sheds unwanted belly fat
+  </p>	     
+    <p>✓Transcends your age and reclaims your physique
+   </p>	     
+ <p>✓Unmatched quality, potency and purity
+</p>
+ <p>Every man could use a little boost to his metabolism. Especially men over 40.
+</p>
+ <p>And with MALE FACTOR you can!
+</p>
+ <p>We are so confident in the science driven results behind MALE FACTOR, we want you to experience its life-changing benefits for the next 14 days without obligation.
+	 Ready to live your best life yet?
+
+</p>
+ <h3>EXCLUSIVE OFFER FOR TODAY ONLY!</h3>
+ <h4>Get Your 14 Day Sample Today!</h4>
 <p>And Na5t is the “GO-TO” sleep aid for millions of people all over the world.Your body naturally produces Na5t in the part of your brain called the Pineal Gland.</p>
 <h3>IGNITE  PM Provides The “Keys”
  To a Restful Night’s Sleep And An Optimized Fat Burning Metabolism</h3>	     
