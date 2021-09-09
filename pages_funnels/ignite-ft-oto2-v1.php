@@ -331,7 +331,7 @@ span.undervideo {
     padding-bottom: 75px;
 }
 .mob{display:none;}
-.vedio-section1{
+.vedio-section{
 	display:block;
 	width:85%;
 	margin:0 auto;
@@ -355,7 +355,8 @@ display:none;
 .mobss{
 display:block;
 }
-.vedio-section1{width:100%;
+.vedio-section{
+	display:none;
 }
 .desk {
     display: none;
@@ -418,7 +419,7 @@ width:100%;
                         <p>Click Play To Watch Video Then Follow <br>the Instructions Below of the Video</p>
                     </div>
                     <div class="up-on">
-                        <p>(Instructions Will Pop Up below the Video When Complete)</p>
+                        <p>(Instructions Will Pop Up below of the Video When Complete)</p>
                     </div>
                 </div>
                 <div class="mobss">
@@ -426,7 +427,7 @@ width:100%;
                         <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
                     </div>
                     <div class="up-on">
-                        <p>(Instructions Will Pop Up Under the Video When Complete)</p>
+                        <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
                     </div>
                 </div>
             </div>
@@ -434,9 +435,9 @@ width:100%;
     </div>
 
 
-    <div class="vedio-section1">
+    <div class="vedio-section">
 
-<div id="vidalytics_embed_MfOyxTSxK_ZhGSaI" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_uEbDiJV4SHZQWURW" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -446,11 +447,22 @@ width:100%;
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_MfOyxTSxK_ZhGSaI', 'https://quick.vidalytics.com/embeds/t4218U2g/MfOyxTSxK_ZhGSaI/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_uEbDiJV4SHZQWURW', 'https://quick.vidalytics.com/embeds/t4218U2g/uEbDiJV4SHZQWURW/');
 </script>
 
 
     </div>
+
+
+    <div class="mob">
+<div id="b68YpRapSOITf_yQ" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'b68YpRapSOITf_yQ', 'https://quick.vidalytics.com/embeds/t4218U2g/b68YpRapSOITf_yQ/player.settings.json');
+</script>
 
 
 </section>
@@ -494,7 +506,7 @@ width:100%;
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -523,7 +535,7 @@ width:100%;
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -558,7 +570,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
+                             <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -591,7 +603,7 @@ width:100%;
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
+                                 <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -620,7 +632,7 @@ width:100%;
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
+                               <a href="https://funnels.liferenu.com/news/627/igpm-ft-oc-v1">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -646,11 +658,9 @@ width:100%;
     </div>
 </div>
 <script>
-    var TIME_TO_SHOW_THINGS = 440; // in seconds
+    var TIME_TO_SHOW_THINGS = 600; // in seconds
     var HIDDEN_CONTENT_ID = 'tbl';
-	    var HIDDEN_CONTENT_ID4 = 'headeer';
-    var HIDDEN_CONTENT_ID5 = 'mny';
-    var EMBED_CODE_ID = 'vidalytics_embed_MfOyxTSxK_ZhGSaI';
+    var EMBED_CODE_ID = 'vidalytics_embed_uEbDiJV4SHZQWURW';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
     function checkVideoTime() {
@@ -677,7 +687,36 @@ width:100%;
 </script>
 
 
+<script>
+    var TIME_TO_SHOW_THINGS1 = 600; // in seconds
+    var HIDDEN_CONTENT_ID1 = 'tbl';
+    var HIDDEN_CONTENT_ID4 = 'headeer';
+    var HIDDEN_CONTENT_ID5 = 'mny';
+    var EMBED_CODE_ID1 = 'b68YpRapSOITf_yQ';
+    var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
+    function checkVideoTime1() {
+        var embeds = (_vidalytics || {}).embeds || {};
+        if (embeds[EMBED_CODE_ID1]) {
+            var player1 = embeds[EMBED_CODE_ID1].player || {};
+            if (player1.getCurrentVideoTime) {
+                var currentTime1 = player1.getCurrentVideoTime();
+                if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+                    showHiddenItem1();
+                    return;
+                }
+            }
+        }
+        setTimeout(checkVideoTime1, 1000);
+    }
+    checkVideoTime1();
+
+    function showHiddenItem1() {
+        document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+        $('#manframs').addClass('expand');
+    }
+
+</script>
 <script>
     $('#button-18449-101').click(function() {
         localStorage.setItem('tzoto2', "49.00");
