@@ -235,7 +235,7 @@ if(!isset($_SESSION['funnelFlow'])){
         }
 	
 	if($FunnelId == 627){
-        $funnelFlow = array('igpm-ft-oto1-6b-v1','ig-ft-oto2-v1','igpm-ft-oc-v1');
+        $funnelFlow = array('igpm-ft-oto1-6b-v1','ignite-ft-oto2-v1','igpm-ft-oc-v1');
         }
 	if($FunnelId == 628){
         $funnelFlow = array('mf-ft-oto1-6b-v1','igm-ft-oto2-v1','mf-ft-oc-v1');
