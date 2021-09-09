@@ -331,7 +331,7 @@ span.undervideo {
     padding-bottom: 75px;
 }
 .mob{display:none;}
-.vedio-section{
+.vedio-section1{
 	display:block;
 	width:85%;
 	margin:0 auto;
@@ -355,8 +355,8 @@ display:none;
 .mobss{
 display:block;
 }
-.vedio-section{
-	display:none;
+.vedio-section1{
+	width:95%;
 }
 .desk {
     display: none;
@@ -435,7 +435,7 @@ width:100%;
     </div>
 
 
-    <div class="vedio-section">
+    <div class="vedio-section1">
 
 <div id="vidalytics_embed_MfOyxTSxK_ZhGSaI" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
@@ -452,18 +452,6 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
     </div>
 
-
-    <div class="mob">
-<div id="b68YpRapSOITf_yQ" style="width: 100%; position:relative; padding-top: 175%;"></div>
-<script type="text/javascript">
-    (function (v, i, d, a, l, y, t, c, s) {
-        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'b68YpRapSOITf_yQ', 'https://quick.vidalytics.com/embeds/t4218U2g/b68YpRapSOITf_yQ/player.settings.json');
-</script>
-
-    </div>
 
 </section>
 
@@ -660,6 +648,8 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 <script>
     var TIME_TO_SHOW_THINGS = 600; // in seconds
     var HIDDEN_CONTENT_ID = 'tbl';
+	var HIDDEN_CONTENT_ID4 = 'headeer';
+    var HIDDEN_CONTENT_ID5 = 'mny';
     var EMBED_CODE_ID = 'vidalytics_embed_MfOyxTSxK_ZhGSaI';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
@@ -687,36 +677,6 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 </script>
 
 
-<script>
-    var TIME_TO_SHOW_THINGS1 = 600; // in seconds
-    var HIDDEN_CONTENT_ID1 = 'tbl';
-    var HIDDEN_CONTENT_ID4 = 'headeer';
-    var HIDDEN_CONTENT_ID5 = 'mny';
-    var EMBED_CODE_ID1 = 'b68YpRapSOITf_yQ';
-    var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
-
-    function checkVideoTime1() {
-        var embeds = (_vidalytics || {}).embeds || {};
-        if (embeds[EMBED_CODE_ID1]) {
-            var player1 = embeds[EMBED_CODE_ID1].player || {};
-            if (player1.getCurrentVideoTime) {
-                var currentTime1 = player1.getCurrentVideoTime();
-                if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
-                    showHiddenItem1();
-                    return;
-                }
-            }
-        }
-        setTimeout(checkVideoTime1, 1000);
-    }
-    checkVideoTime1();
-
-    function showHiddenItem1() {
-        document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
-        $('#manframs').addClass('expand');
-    }
-
-</script>
 <script>
     $('#button-18449-101').click(function() {
         localStorage.setItem('tzoto2', "49.00");
