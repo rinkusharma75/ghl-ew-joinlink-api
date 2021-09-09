@@ -487,6 +487,11 @@ width: 100%;
     background: url(/images/mobos.png);
 		background-size: cover;
 	}
+	.rev h1 {
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: bold;
+}
 	.hero-text a {
    font-size: 15px;
     width: 100%;
