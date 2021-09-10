@@ -30,7 +30,7 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
 }
 .hero-background {
     float: left;
-    background: url(/images/hero-bgfreeff.png);
+    background: url(/images/male-factor-bg.png);
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
 	width:100%;
@@ -708,8 +708,9 @@ And when it comes to finding solutions -  something that not only helps you get 
    
    <div class="col-md-5">
    <div class="sec-img">
-   <img src="/images/dc-img-mobile.png">
-   </div>
+  <img src="/images/dc-img-mobile.png">
+	     
+    </div>
    </div>
    </div>
    </div>
