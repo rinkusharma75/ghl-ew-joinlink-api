@@ -609,6 +609,19 @@ height: auto;}
 font-size: 23px;
 line-height: 36px;
 }
+reve {
+
+padding: 20px 0;
+}
+.reve h1 {
+text-align: center;
+line-height: 41px;
+font-size: 25px;
+}
+.promoted-products-box {
+display: none !important;
+}
+
 
 
 }
