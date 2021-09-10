@@ -30,7 +30,7 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
 }
 .hero-background {
     float: left;
-    background: url(/images/DC-bg-section-5.png);
+    background: url(/images/male-factor-bg.png);
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
 	width:100%;
@@ -177,7 +177,7 @@ background-size: cover;
 }
 
 .forth-sec {
-    background: url(/images/DC-Room-BG-IMG.png);
+    background: url(/images/DC-bg-section-5.png);
     float: left;
     background-size: cover;
 	margin: 60px 0 0 0;
