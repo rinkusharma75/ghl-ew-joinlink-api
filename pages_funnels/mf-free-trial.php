@@ -177,7 +177,7 @@ background-size: cover;
 }
 
 .forth-sec {
-    background: url(/images/male-factor-bg-3rd-section.png);
+    background: url(/images/DC-bg-section-5.png);
     float: left;
     background-size: cover;
 	margin: 60px 0 0 0;
