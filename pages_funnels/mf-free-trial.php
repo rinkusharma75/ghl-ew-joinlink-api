@@ -708,7 +708,7 @@ And when it comes to finding solutions -  something that not only helps you get 
    
    <div class="col-md-5">
    <div class="sec-img">
-   <img src="/image/dc-img-mobile.png">
+   <img src="/images/dc-img-mobile.png">
    </div>
    </div>
    </div>
