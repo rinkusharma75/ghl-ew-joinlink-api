@@ -177,7 +177,7 @@ background-size: cover;
 }
 
 .forth-sec {
-    background: url(/images/sarah-imgfreeff.png);
+    background: url(/images/DC-Room-BG-IMG.png);
     float: left;
     background-size: cover;
 	margin: 60px 0 0 0;
@@ -309,7 +309,7 @@ background-size: cover;
 
 
 .seven-sec {
-    background: url(/images/sarah-under-40-img.png);
+    background: url(/images/male-factor-bg.png);
     float: left;
     background-size: cover;
     padding: 40px 0 26px 0;
@@ -708,7 +708,7 @@ And when it comes to finding solutions -  something that not only helps you get 
    
    <div class="col-md-5">
    <div class="sec-img">
-   <img src="/images/sarahfreeff.png">
+   <img src="/image/dc-img-mobile.png">
    </div>
    </div>
    </div>
