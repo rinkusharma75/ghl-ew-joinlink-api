@@ -309,7 +309,7 @@ background-size: cover;
 
 
 .seven-sec {
-    background: url(/images/male-factor-bg.png);
+    background: url(/images/DC-Room-BG-IMG.png);
     float: left;
     background-size: cover;
     padding: 40px 0 26px 0;
