@@ -30,7 +30,7 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
 }
 .hero-background {
     float: left;
-    background: url(/images/male-factor-bg.png);
+    background: url(/images/DC-bg-section-5.png);
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
 	width:100%;
