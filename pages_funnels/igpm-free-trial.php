@@ -107,7 +107,7 @@ background-size: cover;
     padding: 0 0px 0 0;
 }
 .sec-text {
-    margin: 40px 20px 10px 20px;
+    margin: 80px 20px 10px 20px;
 }
 .sec-text h2 {
     color: #fff;
