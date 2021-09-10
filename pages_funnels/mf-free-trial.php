@@ -581,7 +581,7 @@ height: auto;}
     padding: 5px 0px 5px 0px;
 }
 	.seven-sec {
-    background: url(/images/sarah-mobile.png);
+    background: url(/images/dc-standing-img.png);
 		background-size:cover;
     color: #fff;
     margin-top: -7px;
