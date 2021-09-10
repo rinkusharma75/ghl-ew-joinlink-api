@@ -9,6 +9,16 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
     list-style: none;
     margin-right: 28px;
 }
+.sec-img img {
+width: 100%;
+}
+.sec-text {
+margin: 89px 20px 10px 20px;
+}
+
+	
+	
+	
 .bannerinr {
     margin-top: 70px;
 }
@@ -595,6 +605,12 @@ height: auto;}
 .lastform {
     width: 100%;
 }
+.forth-text h3 {
+font-size: 23px;
+line-height: 36px;
+}
+
+
 }
 </style>
 
