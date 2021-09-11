@@ -460,7 +460,7 @@ var getvalue = localStorage.getItem("tzoto2")
 	if(getvalue != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'ffftfMcrosssellOffer',
+ 'event': 'mfftfMcrosssellOffer',
  'price': getvalue
  });
 	 }
