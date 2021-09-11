@@ -629,7 +629,7 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'igpmfMCoreOffer',
+ 'event': 'igpmftfMCoreOffer',
  'firstorder': amount
  });  
  </script>
