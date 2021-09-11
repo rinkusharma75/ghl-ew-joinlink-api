@@ -612,7 +612,7 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'ffftfMCoreOffer',
+ 'event': 'mfftfMCoreOffer',
  'firstorder': amount
  });  
  </script>
