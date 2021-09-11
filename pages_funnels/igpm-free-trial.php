@@ -609,7 +609,7 @@ height: auto;}
     unset($_SESSION['cartcount']);
 
 
-$productnames=array('Female Factor Free Trial');
+$productnames=array('IGNITE PM Free Trial');
 $sku=array('IGNPM-FREE-TRIAL');
 $price=array(0);
 $qty=array(1);
