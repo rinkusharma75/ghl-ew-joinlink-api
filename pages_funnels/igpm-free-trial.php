@@ -1040,7 +1040,7 @@ Here's What Real People, Just Like You, <br/> Have To Say About IGNITE PM
 var fnames = document.getElementById('fname').value;
 var emails = document.getElementById('email').value;
 
-var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails;
+var fulls = 'type=igpmftlead&firstName='+fnames+'&emails='+emails;
  //alert('Data Saved!');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
