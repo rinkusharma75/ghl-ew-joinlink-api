@@ -1028,7 +1028,7 @@ data-image-url="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Section-6
 var fnames = document.getElementById('fname').value;
 var emails = document.getElementById('email').value;
 
-var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails;
+var fulls = 'type=mfftlead&firstName='+fnames+'&emails='+emails;
  //alert('Data Saved!');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
