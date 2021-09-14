@@ -1,7 +1,7 @@
 <style>
 	@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
 body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
-	p{font-size:16px;}
+	p{font-size:20px;}
 .hero-background li {
     color: #fff;
     float: left;
@@ -16,7 +16,9 @@ width: 100%;
 margin: 89px 20px 10px 20px;
 }
 
-	
+	.promoted-products-box {
+    display: none !important;
+}
 	
 	
 .bannerinr {
@@ -202,7 +204,7 @@ background-size: cover;
 }
 .two-box {
     border: 0px solid;
-    height: 300px;
+    height: 430px;
     width: 100%;
     background: #f5f5f5;
     border-radius: 10px;
@@ -222,8 +224,8 @@ background-size: cover;
 	 margin-left: 18px;
 }
 li {
-    font-size: 17px;
-    line-height: 27px;
+   font-size: 19px;
+line-height: 33px;
 }
 .sec-img img {
     width: 560px;
@@ -891,7 +893,7 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 Build lean, healthy muscle, lose fat, increase your focus and drive and get the most out of every aspect of your healthy lifestyle. 
 </li>
 </li>
-   Enhance your body’s ability to make and use testosterone for a more efficient muscle growth and fat burning experience.  
+ <li>  Enhance your body’s ability to make and use testosterone for a more efficient muscle growth and fat burning experience.  
 </li>
    <li>Enjoy the confidence of knowing we’ve left no stone unturned and our process adheres to the most rigorous and highest quality standards.
 </li>
