@@ -566,6 +566,10 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                         <div class="sale_prices">
                             <h2>Sale Price: $49.99</h2>
                         </div>
+						<div class="pros"><p>Regular Price: $89</p><br/>
+<p>Sale Price: $49.99 </p>
+<h3>Today's Savings: $39.01</h3></div>
+
                         <div class="yes-add">
                             <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
 
