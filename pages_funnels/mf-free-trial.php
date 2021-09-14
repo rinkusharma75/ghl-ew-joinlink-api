@@ -492,8 +492,20 @@ width: 100%;
     color: #fff;
     font-size: 15px;
 }
+.product-img {
+display:block;
+}
+.product-imgmob {
+    display:none;
+}
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+.product-img {
+display:none;
+}
+.product-imgmob {
+    display:block;
+}
 	.hero-background {
     background: url(/images/dc-hero-bg-mobile.png);
 		background-size: cover;
@@ -684,6 +696,11 @@ $ProdImg1 = CDN . '/images/sg8.png';
 We Took Our Breakthrough, #1-Selling Men’s Health Formula That Gives You More Muscle,
  Enhances Your Energy And Restores Your Drive — And Made It Work Even Better!
  </h2>
+ 
+ <div class="product-imgmob"> 
+   <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
+   </div>
+   
 	   <a href="#forms">CLaim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
@@ -1136,4 +1153,3 @@ $(document).ready(function(){
             </div>
         </div>
     </footer>
-  
