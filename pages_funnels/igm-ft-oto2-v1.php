@@ -522,15 +522,15 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                         <div class="bottle-img">
                             <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
                         </div>
-                        <div class="price">
-                            <h3>$29.99/Each</h3>
+                       <div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
+							
                         </div>
-                        <div class="price-red twored">
-                            <h3>$179.94</h3>
-                        </div>
-                        <div class="sale_prices">
-                            <h2>Sale Price: $179.94</h2>
-                        </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354.06</h3></div>
                         <div class="yes-add">
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
@@ -630,15 +630,19 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <div class="bottle-img">
                                 <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
                             </div>
-                            <div class="price">
-                                <h3>$29.99/Each</h3>
-                            </div>
-                            <div class="price-red twored">
-                                <h3>$179.94</h3>
-                            </div>
-                             <div class="sale_prices">
-                            <h2>Sale Price: $179.94</h2>
+                           						
+						
+						<div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
+							
                         </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354.06</h3></div>
+				   
+				   
                             <div class="yes-add">
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
@@ -659,15 +663,17 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <div class="bottle3-img">
                                 <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
                             </div>
-                            <div class="price">
-                                <h3>$34.99/Each</h3>
-                            </div>
-                            <div class="price-red thired">
-                                <h3>104.97</h3>
-                            </div>
-                             <div class="sale_prices">
-                            <h2>Sale Price: $104.97</h2>
+                            
+						<div class="sale_prices">
+                            <h2>$34.99/Bottle</h2>
+							
                         </div>
+						<div class="pros">
+						<p>Regular Price: $237</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $104.97 </p>
+                   <h3>Today's Savings: $162.03</h3></div>
+				   
                             <div class="yes-add">
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
