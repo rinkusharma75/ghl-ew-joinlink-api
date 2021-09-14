@@ -264,8 +264,8 @@ span.undervideo {
 .sale_prices h2 {
     text-align: center;
     font-size: 32px;
-    background-color: rgb(36, 36, 36);
-    color: rgb(92, 174, 39);
+    background-color:rgb(92, 174, 39);
+    color: #fff;
     padding: 9px 0px;
     font-weight: 600;
 }
