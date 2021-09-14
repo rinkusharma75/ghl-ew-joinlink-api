@@ -268,10 +268,10 @@ span.undervideo {
 
 .cut-line {
     position: absolute;
-    top: 19%;
-    left: 20%;
+    top: 16%;
+    left: 23%;
     border: 2px solid #0c78dd;
-    width: 61%;
+    width: 58%;
     transform: rotate(-4deg);
     text-align: center;
 }
@@ -284,6 +284,7 @@ span.undervideo {
 .pros h3 {
     font-size: 22px;
     font-weight: bold;
+    margin-bottom: 20px;
 }
 .bottle3-img img {
     width: 100%;
@@ -592,7 +593,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                         </div-->
                         <div class="sale_prices">
                             <h2>$49.99/Bottle</h2>
-							<div class="cut-line"></div>
+							
                         </div>
 						<div class="pros">
 						<p>Regular Price: $89</p> 
