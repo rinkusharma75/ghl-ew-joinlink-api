@@ -194,6 +194,7 @@ span.undervideo {
 }
 .table-box {
     box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
+	padding: 15px 0;
 
 }
 .firstbottle {
@@ -327,7 +328,7 @@ span.undervideo {
 }
 .table-boxs {
     box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
-    padding-bottom: 20px;
+    padding-bottom: 45px;
 }
 .bottle-img {
     padding: 0px 20px;
