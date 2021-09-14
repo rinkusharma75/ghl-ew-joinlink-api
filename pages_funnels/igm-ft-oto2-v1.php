@@ -551,9 +551,6 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                         <div class="bottle3-img">
                             <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
                         </div>
-                        <div class="price">
-                            <h3>$34.99/Each</h3>
-                        </div>
                         
 						<div class="sale_prices">
                             <h2>$34.99/Bottle</h2>
