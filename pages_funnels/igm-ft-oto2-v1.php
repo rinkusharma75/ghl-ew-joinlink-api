@@ -257,7 +257,7 @@ span.undervideo {
 .need-this {
     text-align: center;
 }
-.pros {text-align:center;}
+.pros {text-align:center;position:relative;}
 .pros p {
     color: #51a123;
     font-size: 20px;
@@ -265,7 +265,7 @@ span.undervideo {
     text-align: center;
     margin-bottom: 0;
 }
-.sale_prices{position:relative;}
+
 .cut-line {
     position: absolute;
     top: 19%;
@@ -594,9 +594,11 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <h2>$49.99/Bottle</h2>
 							<div class="cut-line"></div>
                         </div>
-						<div class="pros"><p>Regular Price: $89</p><br/>
-<p>Sale Price: $49.99 </p>
-<h3>Today's Savings: $39.01</h3></div>
+						<div class="pros">
+						<p>Regular Price: $89</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $49.99 </p>
+                   <h3>Today's Savings: $39.01</h3></div>
 
                         <div class="yes-add">
                             <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
