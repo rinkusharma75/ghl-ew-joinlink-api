@@ -486,6 +486,7 @@ width: 100%;
 @media only screen and (min-width: 320px) and (max-width: 940px) {
 	.product-img{display:none;}
 .product-imgmob{display:block;}
+.product-imgmob img{width:100%;}
 	.hero-background {
     background: url(/images/mobos.png);
 		background-size: cover;
