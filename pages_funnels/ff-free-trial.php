@@ -1,7 +1,7 @@
 <style>
 	@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
 body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
-	p{font-size:16px;}
+	p{font-size:20px;}
 .hero-background li {
     color: #fff;
     float: left;
@@ -219,8 +219,8 @@ background-size: cover;
 	 margin-left: 18px;
 }
 li {
-    font-size: 17px;
-    line-height: 27px;
+    font-size: 19px;
+    line-height: 33px;
 }
 .sec-img img {
     width: 560px;
@@ -481,8 +481,11 @@ width: 100%;
     color: #fff;
     font-size: 15px;
 }
-
+.product-img{display:block;}
+.product-imgmob{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+	.product-img{display:none;}
+.product-imgmob{display:block;}
 	.hero-background {
     background: url(/images/mobos.png);
 		background-size: cover;
@@ -654,6 +657,9 @@ $ProdImg1 = CDN . '/images/sg8.png';
      <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It
 	     Even Better!</strong>
 </h2>
+<div class="product-imgmob"> 
+   <img src="/images/productfreeff.png">
+   </div>
 	   <a href="#forms">Claim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Claim Free Bottle</button-->
 
