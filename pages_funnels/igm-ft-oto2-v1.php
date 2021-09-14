@@ -194,7 +194,7 @@ span.undervideo {
 }
 .table-box {
     box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
-    padding: 20px;
+
 }
 .firstbottle {
     margin-top: 30px;
@@ -257,17 +257,33 @@ span.undervideo {
 .need-this {
     text-align: center;
 }
+.pros {text-align:center;}
 .pros p {
     color: #51a123;
     font-size: 20px;
     font-weight: bold;
-	text-align: center;
+    text-align: center;
+    margin-bottom: 0;
+}
+.sale_prices{position:relative;}
+.cut-line {
+    position: absolute;
+    top: 19%;
+    left: 20%;
+    border: 2px solid #0c78dd;
+    width: 61%;
+    transform: rotate(-4deg);
+    text-align: center;
+}
+.price-cut {
+    position: relative;
 }
 .pros p:first-child {
     color: #f00;
 }
 .pros h3 {
-    font-size: 28px;
+    font-size: 22px;
+    font-weight: bold;
 }
 .bottle3-img img {
     width: 100%;
@@ -576,6 +592,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                         </div-->
                         <div class="sale_prices">
                             <h2>$49.99/Bottle</h2>
+							<div class="cut-line"></div>
                         </div>
 						<div class="pros"><p>Regular Price: $89</p><br/>
 <p>Sale Price: $49.99 </p>
