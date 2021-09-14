@@ -581,7 +581,7 @@ button {
     left: 0;
 }
 .two-box {
-height: auto;}
+height: auto !important;}
 .lasttext-part h4 {
     margin: 0 0 10px 0px;
     line-height: 26px;
