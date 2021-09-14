@@ -1,7 +1,7 @@
 <style>
 	@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
 body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
-	p{font-size:16px;}
+	p{font-size:20px;}
 .hero-background li {
     color: #fff;
     float: left;
@@ -219,8 +219,8 @@ background-size: cover;
 	 margin-left: 18px;
 }
 li {
-    font-size: 17px;
-    line-height: 27px;
+    font-size: 19px;
+    line-height: 33px;
 }
 .sec-img img {
     width: 560px;
@@ -482,7 +482,12 @@ width: 100%;
     font-size: 15px;
 }
 
+.product-img{display:block;}
+.product-imgmob{display:none;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+	.product-img{display:none;}
+.product-imgmob{display:block;}
+.product-imgmob img{width:100%;}
 	.hero-background {
     background: url(/images/mobos.png);
 		background-size: cover;
@@ -660,6 +665,9 @@ $ProdImg1 = CDN . '/images/sg8.png';
 	     Known For Its Ability To Accelerate Fat Loss While You Sleep - Allowing </br>
 	     You To Wake Up Leaner — And Made It Even Better!
  </h2>
+ <div class="product-imgmob"> 
+   <img src="/images/Single_Bottle_ignite-pm2.webp">
+   </div>
 	   <a href="#forms">Claim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
