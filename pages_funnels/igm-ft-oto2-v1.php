@@ -257,7 +257,18 @@ span.undervideo {
 .need-this {
     text-align: center;
 }
-
+.pros p {
+    color: #51a123;
+    font-size: 20px;
+    font-weight: bold;
+	text-align: center;
+}
+.pros p:first-child {
+    color: #f00;
+}
+.pros h3 {
+    font-size: 28px;
+}
 .bottle3-img img {
     width: 100%;
 }
