@@ -264,8 +264,8 @@ span.undervideo {
 .sale_prices h2 {
     text-align: center;
     font-size: 32px;
-    background-color: rgb(36, 36, 36);
-    color: rgb(92, 174, 39);
+    background-color: rgb(92, 174, 39;
+    color: #fff;
     padding: 9px 0px;
     font-weight: 600;
 }
@@ -560,11 +560,11 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                         <div class="bottle1-img">
                             <img class="intbpmss1" src="/images/Ignite-1-Bottle_pms.png">
                         </div>
-                        <div class="price oneprices">
+                        <!--div class="price oneprices">
                             <h3>$49.99</h3>
-                        </div>
+                        </div-->
                         <div class="sale_prices">
-                            <h2>Sale Price: $49.99</h2>
+                            <h2>$49.99/Bottle</h2>
                         </div>
 						<div class="pros"><p>Regular Price: $89</p><br/>
 <p>Sale Price: $49.99 </p>
