@@ -12,6 +12,9 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
 .bannerinr {
     margin-top: 70px;
 }
+	.promoted-products-box {
+    display: none !important;
+}
 	button {
     border: 0px solid;
     padding: 10px 50px 10px 50px;
