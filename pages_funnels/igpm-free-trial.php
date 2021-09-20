@@ -929,7 +929,7 @@ To a Restful Night’s Sleep And An Optimized Fat Burning Metabolism
 	<p>"What woman over 40 hasn’t secretly wished for the metabolism of her youth? I know I have. 
  A time when you were thinner, tighter, more toned and fit. When you had more energy and the drive and motivation to use it. I used to think that living an active healthy lifestyle and achieving the best shape of my life was impossible once I reached 40. I was wrong!”
 </p>
-	<p>- Sarah Fawcet</p>
+	<p>- Sarah Fawcett</p>
 	</div>
 	</div>
 	</div>
