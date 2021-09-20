@@ -662,7 +662,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="hero-text">
      <h2>
 	     We Took Our Game Changing, #1-Selling Nighttime Weight Loss Formula
-	     Known For Its Ability To Accelerate Fat Loss While You Sleep - Allowing </br>
+	     Known For Its Ability To Accelerate Fat Loss While You Sleep - Allowing
 	     You To Wake Up Leaner — And Made It Even Better!
  </h2>
  <div class="product-imgmob"> 
