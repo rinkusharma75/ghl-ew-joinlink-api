@@ -531,7 +531,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 						<p>Regular Price: $534</p> 
 						<div class="cut-line"></div>
                  <p>Sale Price: $179.94 </p>
-                   <h3>Today's Savings: $354.06</h3></div>
+                   <h3>Today's Savings: $354</h3></div>
                         <div class="yes-add">
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
@@ -561,7 +561,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 						<p>Regular Price: $237</p> 
 						<div class="cut-line"></div>
                  <p>Sale Price: $104.97 </p>
-                   <h3>Today's Savings: $162.03</h3></div>
+                   <h3>Today's Savings: $162</h3></div>
 				   
 				   
 				   
@@ -604,7 +604,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 						<p>Regular Price: $89</p> 
 						<div class="cut-line"></div>
                  <p>Sale Price: $49.99 </p>
-                   <h3>Today's Savings: $39.01</h3></div>
+                   <h3>Today's Savings: $39</h3></div>
 
                         <div class="yes-add">
                             <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
@@ -641,7 +641,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 						<p>Regular Price: $534</p> 
 						<div class="cut-line"></div>
                  <p>Sale Price: $179.94 </p>
-                   <h3>Today's Savings: $354.06</h3></div>
+                   <h3>Today's Savings: $354</h3></div>
 				   
 				   
                             <div class="yes-add">
@@ -673,7 +673,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 						<p>Regular Price: $237</p> 
 						<div class="cut-line"></div>
                  <p>Sale Price: $104.97 </p>
-                   <h3>Today's Savings: $162.03</h3></div>
+                   <h3>Today's Savings: $162</h3></div>
 				   
                             <div class="yes-add">
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
