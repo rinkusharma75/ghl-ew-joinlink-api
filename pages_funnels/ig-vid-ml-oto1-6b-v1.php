@@ -574,7 +574,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oto1-6b-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-ds-3b-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
