@@ -703,7 +703,7 @@ We Took Our Breakthrough, #1-Selling Men’s Health Formula That Gives You More 
    <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
    </div>
    
-	   <a href="#forms">CLaim Free Bottle</a>
+	   <a href="#forms">Claim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
 <br/>
