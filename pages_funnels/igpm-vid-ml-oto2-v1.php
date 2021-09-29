@@ -496,6 +496,197 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <p>6 Bottles</p>
                         </div>
                         <div class="bottle-img">
+                            <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
+                        </div>
+                       <div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
+                        <div class="yes-add">
+                            <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
+                        </div>
+                        <div class="need-this">
+                             <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-4 firstbottle">
+                    <div class="table-box">
+                        <div class="ignite-heading">
+                            <h3>IGNITE</h3>
+                        </div>
+                        <div class="ignite-text">
+                            <p>3 Bottles</p>
+                        </div>
+                        <div class="bottle3-img">
+                            <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
+                        </div>
+                        
+						<div class="sale_prices">
+                            <h2>$34.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $237</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $104.97 </p>
+                   <h3>Today's Savings: $162</h3></div>
+				   
+				   
+				   
+                        <div class="yes-add">
+                            <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
+                        </div>
+                        <div class="need-this">
+                            <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+
+
+            <div class="table-inner">
+                <div class="col-sm-4 firstbottle">
+                    <div class="table-box">
+                        <div class="ignite-heading">
+                            <h3>IGNITE</h3>
+                        </div>
+                        <div class="ignite-text">
+                            <p>1 Bottle</p>
+                        </div>
+                        <div class="bottle1-img">
+                            <img class="intbpmss1" src="/images/Ignite-1-Bottle_pms.png">
+                        </div>
+                        <!--div class="price oneprices">
+                            <h3>$49.99</h3>
+                        </div-->
+                        <div class="sale_prices">
+                            <h2>$49.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $89</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $49.99 </p>
+                   <h3>Today's Savings: $39</h3></div>
+
+                        <div class="yes-add">
+                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
+
+                        </div>
+                        <div class="need-this">
+                             <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="desk">
+                    <div class="col-sm-4">
+
+                        <div class="table-boxs">
+                            <div class="most-poplar">
+                                <h3>MOST POPULAR</h3>
+                            </div>
+                            <div class="ignite-heading">
+                                <h3>IGNITE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>6 Bottle</p>
+                            </div>
+                            <div class="bottle-img">
+                                <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
+                            </div>
+                           						
+						
+						<div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
+				   
+				   
+                            <div class="yes-add">
+                                <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
+                            </div>
+                            <div class="need-this">
+                                <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 firstbottle">
+                        <div class="table-box">
+                            <div class="ignite-heading">
+                                <h3>IGNITE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>3 Bottle</p>
+                            </div>
+                            <div class="bottle3-img">
+                                <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
+                            </div>
+                            
+						<div class="sale_prices">
+                            <h2>$34.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $237</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $104.97 </p>
+                   <h3>Today's Savings: $162</h3></div>
+				   
+                            <div class="yes-add">
+                                <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
+                            </div>
+                            <div class="need-this">
+                                <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+<section class="table-section" id="tbl" style="display:none;">
+    <div class="container">
+        <div class="row">
+
+            <div class="mobs">
+
+
+                <div class="col-sm-4">
+
+                    <div class="table-boxs">
+                        <div class="most-poplar">
+                            <h3>MOST POPULAR</h3>
+                        </div>
+                        <div class="ignite-heading">
+                            <h3>IGNITE</h3>
+                        </div>
+                        <div class="ignite-text">
+                            <p>6 Bottles</p>
+                        </div>
+                        <div class="bottle-img">
 <!--                             <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png"> -->
 			   <img class="intbpmss6" src="https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png">
 
