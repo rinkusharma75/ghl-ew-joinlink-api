@@ -81,7 +81,34 @@ $ShippingAS = 0;
     color: #fff;
     text-align: center;
 }
-
+.pros {
+    text-align: center;
+    position: relative;
+}
+.pros p:first-child {
+    color: #f00;
+}
+.cut-line {
+    position: absolute;
+    top: 16%;
+    left: 23%;
+    border: 2px solid #0c78dd;
+    width: 58%;
+    transform: rotate(-4deg);
+    text-align: center;
+}
+.pros p {
+    color: #51a123;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 0;
+}
+.pros h3 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
 .section-oto {
     padding-top: 40px;
     padding-bottom: 80px;
@@ -98,6 +125,23 @@ $ShippingAS = 0;
     color: #2f2f2f;
     text-align: center;
     font-weight: 600;
+}
+.bottle-img {
+    position: relative;
+	margin-top: 40px;
+}
+.top-left {
+    position: absolute;
+    top: -20px;
+    right: 37px;
+}
+.bottle1-img{
+    position: relative;
+	margin-top: 40px;
+}
+.bottle3-img {
+    position: relative;
+	margin-top: 40px;
 }
 span.undervideo {
     font-weight: 100;
@@ -267,12 +311,12 @@ width: 47% !important;
     width: 100%;
 }
 .sale_prices h2 {
-    text-align: center;
-    font-size: 32px;
-    background-color: rgb(36, 36, 36);
-    color: rgb(92, 174, 39);
-    padding: 9px 0px;
-    font-weight: 600;
+   text-align: center;
+font-size: 32px;
+background-color: rgb(92, 174, 39);
+color: #fff;
+padding: 9px 0px;
+font-weight: 600;
 }
 
 .sale_prices {
@@ -520,7 +564,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                 </div>
 
                 <div class="col-sm-4 firstbottle">
-                    <div class="table-box">
+                    <div class="table-boxs">
                         <div class="ignite-heading">
                             <h3>IGNITE</h3>
                         </div>
@@ -564,7 +608,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 
             <div class="table-inner">
                 <div class="col-sm-4 firstbottle">
-                    <div class="table-box">
+                    <div class="table-boxs">
                         <div class="ignite-heading">
                             <h3>IGNITE</h3>
                         </div>
@@ -641,7 +685,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                     </div>
 
                     <div class="col-sm-4 firstbottle">
-                        <div class="table-box">
+                        <div class="table-boxs">
                             <div class="ignite-heading">
                                 <h3>IGNITE</h3>
                             </div>
@@ -723,7 +767,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                 </div>
 
                 <div class="col-sm-4 firstbottle">
-                    <div class="table-box">
+                    <div class="table-boxs">
                         <div class="ignite-heading">
                             <h3>IGNITE</h3>
                         </div>
@@ -762,7 +806,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 
             <div class="table-inner">
                 <div class="col-sm-4 firstbottle">
-                    <div class="table-box">
+                    <div class="table-boxs">
                         <div class="ignite-heading">
                             <h3>IGNITE</h3>
                         </div>
@@ -827,7 +871,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                     </div>
 
                     <div class="col-sm-4 firstbottle">
-                        <div class="table-box">
+                        <div class="table-boxs">
                             <div class="ignite-heading">
                                 <h3>IGNITE</h3>
                             </div>
