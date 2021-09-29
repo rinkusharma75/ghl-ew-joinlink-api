@@ -539,7 +539,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <p>6 Bottles</p>
                         </div>
                         <div class="bottle-img">
-                            <img class="intbpmss6" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
+                            <img class="intbpmss6" src="https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png">
 							
                         </div>
                        <div class="sale_prices">
