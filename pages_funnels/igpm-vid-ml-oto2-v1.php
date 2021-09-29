@@ -496,7 +496,10 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <p>6 Bottles</p>
                         </div>
                         <div class="bottle-img">
-                            <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
+                            <img class="intbpmss6" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
+							<div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b1_606f1f1a-2ba6-420a-a991-95201b47b7cb.svg?v=1602861317">
+                                        </div>
                         </div>
                        <div class="sale_prices">
                             <h2>$29.99/Bottle</h2>
@@ -525,7 +528,10 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <p>3 Bottles</p>
                         </div>
                         <div class="bottle3-img">
-                            <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
+                            <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
+							<div class="top-left">                                            
+											<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b3.svg?v=1602861317">
+                                        </div>
                         </div>
                         
 						<div class="sale_prices">
@@ -566,7 +572,10 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <p>1 Bottle</p>
                         </div>
                         <div class="bottle1-img">
-                            <img class="intbpmss1" src="/images/Ignite-1-Bottle_pms.png">
+                            <img class="intbpmss1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
+							<div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b1_606f1f1a-2ba6-420a-a991-95201b47b7cb.svg?v=1602861317">
+                                        </div>
                         </div>
                         <!--div class="price oneprices">
                             <h3>$49.99</h3>
@@ -604,7 +613,10 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                                 <p>6 Bottle</p>
                             </div>
                             <div class="bottle-img">
-                                <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
+                                <img class="intbpmss6" src="https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png">
+								<div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b2.svg?v=1602861316">
+                                        </div>
                             </div>
                            						
 						
@@ -637,7 +649,10 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                                 <p>3 Bottle</p>
                             </div>
                             <div class="bottle3-img">
-                                <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
+                                <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
+								<div class="top-left">                                            
+											<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b3.svg?v=1602861317">
+                                        </div>
                             </div>
                             
 						<div class="sale_prices">
@@ -663,8 +678,6 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
         </div>
     </div>
 </section>
-
-
 
 
 <section class="table-section" id="tbl" style="display:none;">
