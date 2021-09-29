@@ -39,6 +39,9 @@ $ShippingAS = 0;
     padding-top: 30px;
     padding-bottom: 25px;
 }
+	.need-this a:hover {
+    text-decoration: none;
+}
 .stop-text {
     margin-bottom: 10px;
 }
