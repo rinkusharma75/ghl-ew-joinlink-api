@@ -61,9 +61,7 @@ $ShippingAS = 0;
 .vedio-watch {
     width: 100%;
 }
-.bottle1-img img {
-    width: 50%;
-}
+
 
 .stop-text p {
     font-family: 'Oswald', sans-serif;
@@ -264,7 +262,7 @@ width: 100%;
     text-align: center;
     font-size: 32px;
     margin-bottom: 5px;
-    color: #599039;
+    color: #0c78dd;
     line-height: 42px;
 }
 
@@ -311,7 +309,7 @@ width: 100%;
 .sale_prices h2 {
    text-align: center;
 font-size: 32px;
-background-color: rgb(92, 174, 39);
+background: linear-gradient(74.29deg, #0c78dd 5.84%, #0c78dd8f 53.81%, rgba(13, 120, 221, 0.49) 95.96%);
 color: #fff;
 padding: 9px 0px;
 font-weight: 600;
@@ -328,8 +326,10 @@ font-weight: 600;
 .thired h3 {
     display: none;
 }
-.firstbottle .bottle1-img img {
-    width: 100%;
+
+.intbpmss1 {
+    width: 47%;
+margin-top: -15px;
 }
 .bottle3-img {
     text-align: center;
@@ -712,187 +712,6 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
     </div>
 </section>
 
-
-<section class="table-section" id="tbl" style="display:none;">
-    <div class="container">
-        <div class="row">
-
-            <div class="mobs">
-
-
-                <div class="col-sm-4">
-
-                    <div class="table-boxs">
-                        <div class="most-poplar">
-                            <h3>MOST POPULAR</h3>
-                        </div>
-                        <div class="ignite-heading">
-                            <h3>IGNITE</h3>
-                        </div>
-                        <div class="ignite-text">
-                            <p>6 Bottles</p>
-                        </div>
-                        <div class="bottle-img">
-<!--                             <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png"> -->
-			   <img class="intbpmss6" src="https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png">
-
-                        </div>
-                        <div class="price">
-                            <h3>$29.99/Each</h3>
-                        </div>
-                        <div class="price-red twored">
-                            <h3>$179.94</h3>
-                        </div>
-                        <div class="sale_prices">
-                            <h2>Sale Price: $179.94</h2>
-                        </div>
-                        <div class="yes-add">
-                            <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
-                        </div>
-                        <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-sm-4 firstbottle">
-                    <div class="table-boxs">
-                        <div class="ignite-heading">
-                            <h3>IGNITE</h3>
-                        </div>
-                        <div class="ignite-text">
-                            <p>3 Bottles</p>
-                        </div>
-                        <div class="bottle3-img">
-<!--                             <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png"> -->
-				   <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
-
-                        </div>
-                        <div class="price">
-                            <h3>$34.99/Each</h3>
-                        </div>
-                        <div class="price-red thired">
-                            <h3>104.97</h3>
-                        </div>
-                        <div class="sale_prices">
-                            <h2>Sale Price: $104.97</h2>
-                        </div>
-                        <div class="yes-add">
-                            <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
-                        </div>
-                        <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
-                        </div>
-                    </div>
-                </div>
-
-
-
-
-
-            </div>
-
-
-            <div class="table-inner">
-                <div class="col-sm-4 firstbottle">
-                    <div class="table-boxs">
-                        <div class="ignite-heading">
-                            <h3>IGNITE</h3>
-                        </div>
-                        <div class="ignite-text">
-                            <p>1 Bottle</p>
-                        </div>
-                        <div class="bottle1-img">
-<!--                  <img class="intbpmss1" src="/images/Ignite-1-Bottle_pms.png">  -->
-                         <img class="intbpmss1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
- 
-                        </div>
-                        <div class="price oneprices">
-                            <h3>$49.99</h3>
-                        </div>
-                        <div class="sale_prices">
-                            <h2>Sale Price: $49.99</h2>
-                        </div>
-                        <div class="yes-add">
-                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
-
-                        </div>
-                        <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="desk">
-                    <div class="col-sm-4">
-
-                        <div class="table-boxs">
-                            <div class="most-poplar">
-                                <h3>MOST POPULAR</h3>
-                            </div>
-                            <div class="ignite-heading">
-                                <h3>IGNITE</h3>
-                            </div>
-                            <div class="ignite-text">
-                                <p>6 Bottle</p>
-                            </div>
-                            <div class="bottle-img">
-<!--                                 <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png"> -->
-   				  <img class="intbpmss6" src="https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png">
-
-
-                            </div>
-                            <div class="price">
-                                <h3>$29.99/Each</h3>
-                            </div>
-                            <div class="price-red twored">
-                                <h3>$179.94</h3>
-                            </div>
-                             <div class="sale_prices">
-                            <h2>Sale Price: $179.94</h2>
-                        </div>
-                            <div class="yes-add">
-                                <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
-                            </div>
-                            <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-sm-4 firstbottle">
-                        <div class="table-boxs">
-                            <div class="ignite-heading">
-                                <h3>IGNITE</h3>
-                            </div>
-                            <div class="ignite-text">
-                                <p>3 Bottle</p>
-                            </div>
-                            <div class="bottle3-img"> 
-<!-- 				    <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">  -->
- 				 <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
-                            </div>
-                            <div class="price">
-                                <h3>$34.99/Each</h3>
-                            </div>
-                            <div class="price-red thired">
-                                <h3>104.97</h3>
-                            </div>
-                             <div class="sale_prices">
-                            <h2>Sale Price: $104.97</h2>
-                        </div>
-                            <div class="yes-add">
-                                <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
-                            </div>
-                            <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
 
 
 <div class="fotter clearfix">
