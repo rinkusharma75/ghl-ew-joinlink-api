@@ -182,9 +182,7 @@ width: 100%;
     list-style: none;
     display: inline-block;
 }
-.firstbottle .bottle1-img img {
-width: 47% !important;
-}
+
 
 .termslist {
     text-align: center;
@@ -349,6 +347,7 @@ font-weight: 600;
 .table-boxs {
     box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
     padding-bottom: 20px;
+	padding-top:1px;
 }
 .bottle-img {
     padding: 0px 20px;
@@ -541,9 +540,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                         </div>
                         <div class="bottle-img">
                             <img class="intbpmss6" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
-							<div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b1_606f1f1a-2ba6-420a-a991-95201b47b7cb.svg?v=1602861317">
-                                        </div>
+							
                         </div>
                        <div class="sale_prices">
                             <h2>$29.99/Bottle</h2>
@@ -558,7 +555,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                             <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                             <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -573,9 +570,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                         </div>
                         <div class="bottle3-img">
                             <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
-							<div class="top-left">                                            
-											<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b3.svg?v=1602861317">
-                                        </div>
+							
                         </div>
                         
 						<div class="sale_prices">
@@ -594,7 +589,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -610,16 +605,14 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                 <div class="col-sm-4 firstbottle">
                     <div class="table-boxs">
                         <div class="ignite-heading">
-                            <h3>IGNITE</h3>
+                            <h3>IGNITE PM</h3>
                         </div>
                         <div class="ignite-text">
                             <p>1 Bottle</p>
                         </div>
                         <div class="bottle1-img">
                             <img class="intbpmss1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png">
-							<div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b1_606f1f1a-2ba6-420a-a991-95201b47b7cb.svg?v=1602861317">
-                                        </div>
+							
                         </div>
                         <!--div class="price oneprices">
                             <h3>$49.99</h3>
@@ -639,7 +632,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 
                         </div>
                         <div class="need-this">
-                             <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                             <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -651,16 +644,14 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                                 <h3>MOST POPULAR</h3>
                             </div>
                             <div class="ignite-heading">
-                                <h3>IGNITE</h3>
+                                <h3>IGNITE PM</h3>
                             </div>
                             <div class="ignite-text">
                                 <p>6 Bottle</p>
                             </div>
                             <div class="bottle-img">
                                 <img class="intbpmss6" src="https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png">
-								<div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b2.svg?v=1602861316">
-                                        </div>
+								
                             </div>
                            						
 						
@@ -679,7 +670,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -687,16 +678,14 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                     <div class="col-sm-4 firstbottle">
                         <div class="table-boxs">
                             <div class="ignite-heading">
-                                <h3>IGNITE</h3>
+                                <h3>IGNITE PM</h3>
                             </div>
                             <div class="ignite-text">
                                 <p>3 Bottle</p>
                             </div>
                             <div class="bottle3-img">
                                 <img class="intbpmss3" src="https://funnels.liferenu.com/images/3_Bottles_pm.png">
-								<div class="top-left">                                            
-											<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/b3.svg?v=1602861317">
-                                        </div>
+								
                             </div>
                             
 						<div class="sale_prices">
@@ -713,7 +702,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/628/mf-ft-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/622/ig-vid-ml-oc-v1">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
