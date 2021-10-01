@@ -392,7 +392,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-ml-co-v4';
 	</div>
 
 
-		<div id="offer-div" style="display:none" class="desktop-tables new">
+		<div id="offer-div3" style="display:none" class="desktop-tables new">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
@@ -804,8 +804,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-ml-co-v4';
 	
 
  <script>
-			var TIME_TO_SHOW_THINGS = 2610; // in seconds
-			var HIDDEN_CONTENT_ID = 'offer-div';
+			var TIME_TO_SHOW_THINGS = 120; // in seconds
+			var HIDDEN_CONTENT_ID = 'offer-div3';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
 			var EMBED_CODE_ID = 'vidalytics_embed_ZxahfM_TWkNY2fzW"';
@@ -836,7 +836,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-ml-co-v4';
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 2610; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 120; // in seconds
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
