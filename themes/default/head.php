@@ -137,7 +137,33 @@ return init(function(){});}));
             <?php } ?>
 
         </script>
+<!-- Clickcease.com tracking-->
+<script type='text/javascript'>var script = document.createElement('script');
+script.async = true; script.type = 'text/javascript';
+var target = 'https://www.clickcease.com/monitor/stat.js';
+script.src = target;var elem = document.head;elem.appendChild(script);
+</script>
+<noscript>
+<a href='
 
+' rel='nofollow'><img src='https://monitor.clickcease.com/stats/stats.aspx' alt='ClickCease'/></a>
+</noscript>
+<!-- Clickcease.com tracking-->
+
+<!-- Clickcease.com Conversion tracking-->
+<script type="text/javascript">
+ccConVal = 0;
+var script = document.createElement("script");
+script.async = true;
+script.type = "text/javascript";
+var target = 'https://www.clickcease.com/monitor/cccontrack.js';
+script.src = target; var elem = document.head; elem.appendChild(script);
+</script>
+<noscript>
+<a href="
+" rel="nofollow"><img src="https://monitor.clickcease.com/conversions/conversions.aspx?value=0" alt="ClickCease"/></a>
+</noscript>
+<!-- Clickcease.com Conversion tracking-->
 
     <?php if(HOTJAR != '') { ?>
         <!-- Hotjar -->
