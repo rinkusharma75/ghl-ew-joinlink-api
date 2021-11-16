@@ -46,7 +46,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-M4FNB6W');</script>
 <!-- End Google Tag Manager -->
-
+<script type="text/javascript" src="https://widget.wickedreports.com/v2/523/wr-044109892aeb49f22730301803d75dd6.js" async></script>
 <!--PROOF PIXEL--><script src="https://cdn.useproof.com/proof.js?acc=wT14FxTde8ZsIHNjG1yP5FkCk2P2" async></script><!--END PROOF PIXEL-->
 <!-- Global site tag (gtag.js) - Google Ads: 789145823 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-789145823"></script>
