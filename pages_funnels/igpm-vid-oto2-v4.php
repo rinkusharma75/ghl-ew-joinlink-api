@@ -663,7 +663,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		</div>
 	</div>
 	<script>
-		var TIME_TO_SHOW_THINGS = 600; // in seconds
+		var TIME_TO_SHOW_THINGS = 1110; // in seconds
 		var HIDDEN_CONTENT_ID = 'tbl';
 		var EMBED_CODE_ID = 'vidalytics_embed_bZetWEktxxcmuQ_s';
 		var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -693,7 +693,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 
 
 	<script>
-		var TIME_TO_SHOW_THINGS1 = 600; // in seconds
+		var TIME_TO_SHOW_THINGS1 = 1110; // in seconds
 		var HIDDEN_CONTENT_ID1 = 'tbl';
 		var HIDDEN_CONTENT_ID4 = 'headeer';
 		var HIDDEN_CONTENT_ID5 = 'mny';
