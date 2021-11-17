@@ -447,7 +447,7 @@ $monthly6=array(174);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png';
 
 $productnames1=array('IGNITE 1 Bottles');
-$sku1=array('IGN ');
+$sku1=array('IGN');
 $price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
