@@ -174,7 +174,7 @@ background:#51a122;
 		font-size: 22px;
 	}
 img.btlpm1 {
-    width: 38% !important;
+    width: 42% !important;
     margin-bottom: 21px;
     margin-top: 20px;
 }
@@ -492,7 +492,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 })(window, document, 'Vidalytics', 'HSItE4u_Jc_rTmbq', 'https://quick.vidalytics.com/embeds/t4218U2g/HSItE4u_Jc_rTmbq/player.settings.json');
 </script>
 
-
+</div>
 
 
 	</div>
