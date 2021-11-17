@@ -173,7 +173,7 @@ background:#51a122;
 		font-size: 22px;
 	}
 img.btlpm1 {
-    width: 38% !important;
+    width: 48% !important;
     margin-bottom: 21px;
     margin-top: 20px;
 }
@@ -202,10 +202,7 @@ img.btlpm3 {
 	}
 	.price-each {
     padding: 12px 0px;
-    background: linear-gradient(
-74.29deg
-, #0c78dd 5.84%, #0c78dd8f 53.81%, rgb(13 120 221 / 49%) 95.96%);
-}
+    background: linear-gradient(74.29deg, #0c78dd 5.84%, #0c78dd8f 53.81%, rgb(13 120 221 / 49%) 95.96%);}
 
 	.price-each h3 {
 		text-align: center;
