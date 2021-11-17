@@ -174,7 +174,7 @@ background:#51a122;
 		font-size: 22px;
 	}
 img.btlpm1 {
-    width: 42% !important;
+    width: 45% !important;
     margin-bottom: 21px;
     margin-top: 20px;
 }
