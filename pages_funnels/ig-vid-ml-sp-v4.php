@@ -428,8 +428,8 @@ img.btlpm3 {
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('IGNITE PM 3 Bottles ');
-$sku3=array('IGNPM');
+	$productnames3=array('IGNITE 3 Bottles ');
+$sku3=array('IGN');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
@@ -437,8 +437,8 @@ $subscription3=array(0);
 $monthly3=array(117);
 $ProdImg3 ='https://funnels.liferenu.com/images/3_Bottles_pm.png';
 
-	$productnames6=array('IGNITE PM 6 Bottles');
-$sku6=array('IGNPM');
+	$productnames6=array('IGNITE 6 Bottles');
+$sku6=array('IGN');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
@@ -446,8 +446,8 @@ $subscription6=array(0);
 $monthly6=array(174);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png';
 
-$productnames1=array('IGNITE PM 1 Bottles');
-$sku1=array('IGNPM');
+$productnames1=array('IGNITE 1 Bottles');
+$sku1=array('IGN');
 $price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
