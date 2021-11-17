@@ -886,7 +886,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 						</div>
 						<div class="col-sm-9">
 							<div class="grantee-text">
-								<p>Your Purchase of IGNITE PM is Backed by Our MONEY-BACK GUARANTEE for a Full 60 Days. If you're not totally and completely satisfied with this product, your results, or your experience in the first 60 days from your purchase simply let us know by calling our toll-free number or dropping us an email and we'll give you a full refund, NO QUESTIONS ASKED.</p>
+								<p>Your Purchase of IGNITE is Backed by Our MONEY-BACK GUARANTEE for a Full 60 Days. If you're not totally and completely satisfied with this product, your results, or your experience in the first 60 days from your purchase simply let us know by calling our toll-free number or dropping us an email and we'll give you a full refund, NO QUESTIONS ASKED.</p>
 							</div>
 						</div>
 					</div>
