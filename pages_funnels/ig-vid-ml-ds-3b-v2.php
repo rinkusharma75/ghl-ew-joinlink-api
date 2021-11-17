@@ -612,7 +612,7 @@ FOR 72% OFF </p>
 			</div>
 		</footer>
  <script>
-			var TIME_TO_SHOW_THINGS = 180; // in seconds
+			var TIME_TO_SHOW_THINGS = 75; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
 					var EMBED_CODE_ID = 'vidalytics_embed_88SLXSN12mvhLhcQ';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -641,7 +641,7 @@ FOR 72% OFF </p>
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 180; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 75; // in seconds
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
