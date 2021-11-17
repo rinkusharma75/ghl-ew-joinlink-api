@@ -941,7 +941,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 
 
  <script>
-			var TIME_TO_SHOW_THINGS = 2310; // in seconds
+			var TIME_TO_SHOW_THINGS = 30; // in seconds
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
