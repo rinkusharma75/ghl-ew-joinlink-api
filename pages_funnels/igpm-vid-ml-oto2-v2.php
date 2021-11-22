@@ -504,6 +504,22 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 			   <img class="intbpmss6" src="https://funnels.liferenu.com/images/6_Bottle_ignite_pm.png">
 
                         </div>
+						
+						
+						
+						 <div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
+						
+						
+						
+						
                         <div class="price">
                             <h3>$29.99/Each</h3>
                         </div>
