@@ -318,14 +318,7 @@ width: 47% !important;
 .bottle3-img img {
     width: 100%;
 }
-.sale_prices h2 {
-    text-align: center;
-    font-size: 32px;
-    background-color: rgb(36, 36, 36);
-    color: rgb(92, 174, 39);
-    padding: 9px 0px;
-    font-weight: 600;
-}
+
 
 .sale_prices {
     margin-bottom: 35px;
