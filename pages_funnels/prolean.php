@@ -1,1865 +1,18 @@
-		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
- 		<meta http-equiv="content-language" content="en-us">
- 		<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
  		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 		<link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@300;400;500;700&display=swap" rel="stylesheet">
 		<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet"> 
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
- 		<link rel="stylesheet" type="text/css" href="{{ 'animations.css' | asset_url }}">
+
+ 		<link rel="stylesheet" type="text/css" href="https://cdn.shopify.com/s/files/1/0013/0731/2174/t/11/assets/animations.css?v=18352284907840810835">
 		
-	    <link href="{{ 'KonexyBoldExpanded.woff2' | asset_url }}" rel="stylesheet"> 
-	    <link href="{{ 'KonexyBoldExpanded.woff' | asset_url }}" rel="stylesheet"> 
+	    <link href="{{ 'https://cdn.shopify.com/s/files/1/0013/0731/2174/t/11/assets/KonexyBoldExpanded.woff2' | asset_url }}" rel="stylesheet"> 
+	    <link href="{{ 'https://cdn.shopify.com/s/files/1/0013/0731/2174/t/11/assets/KonexyBoldExpanded.woff' | asset_url }}" rel="stylesheet"> 
 		
-
-<style>
-	/*animations*/
-
-/******************
-* Bounce in right *
-*******************/
-
-
-.animated { 
-    -webkit-animation-duration: 1s; 
-    animation-duration: 1s; 
-    -webkit-animation-fill-mode: both; 
-    animation-fill-mode: both; 
-} 
-.slow{
-     -webkit-animation-duration: 1.5s; 
-    animation-duration: 1.5s; 
-    -webkit-animation-fill-mode: both; 
-    animation-fill-mode: both; 
-}
-.slower{
-     -webkit-animation-duration: 2s; 
-    animation-duration: 2s; 
-    -webkit-animation-fill-mode: both; 
-    animation-fill-mode: both; 
-}
-.slowest{
-     -webkit-animation-duration: 3s; 
-    animation-duration: 3s; 
-    -webkit-animation-fill-mode: both; 
-    animation-fill-mode: both; 
-}
-
-/* Added by Andy Meetan */
-.delay-250 {
-    -webkit-animation-delay:0.25s;
-    -moz-animation-delay:0.25s;
-    -o-animation-delay:0.25s;
-    animation-delay:0.25s;
-}
-.delay-500 {
-    -webkit-animation-delay:0.5s;
-    -moz-animation-delay:0.5s;
-    -o-animation-delay:0.5s;
-    animation-delay:0.5s;
-}
-.delay-750 {
-    -webkit-animation-delay:0.75s;
-    -moz-animation-delay:0.75s;
-    -o-animation-delay:0.75s;
-    animation-delay:0.75s;
-}
-.delay-1000 {
-    -webkit-animation-delay:1.0s;
-    -moz-animation-delay:1.0s;
-    -o-animation-delay:1.0s;
-    animation-delay:1.0s;
-}
-.delay-1250 {
-    -webkit-animation-delay:1.25s;
-    -moz-animation-delay:1.25s;
-    -o-animation-delay:1.25s;
-    animation-delay:1.25s;
-}
-.delay-1500 {
-    -webkit-animation-delay:1.5s;
-    -moz-animation-delay:1.5s;
-    -o-animation-delay:1.5s;
-    animation-delay:1.5s;
-}
-.delay-1750 {
-    -webkit-animation-delay:1.75s;
-    -moz-animation-delay:1.75s;
-    -o-animation-delay:1.75s;
-    animation-delay:1.75s;
-}
-.delay-2000 {
-    -webkit-animation-delay:2.0s;
-    -moz-animation-delay:2.0s;
-    -o-animation-delay:2.0s;
-    animation-delay:2.0s;
-}
-.delay-2500 {
-    -webkit-animation-delay:2.5s;
-    -moz-animation-delay:2.5s;
-    -o-animation-delay:2.5s;
-    animation-delay:2.5s;
-}
-.delay-2000 {
-    -webkit-animation-delay:2.0s;
-    -moz-animation-delay:2.0s;
-    -o-animation-delay:2.0s;
-    animation-delay:2.0s;
-}
-.delay-2500 {
-    -webkit-animation-delay:2.5s;
-    -moz-animation-delay:2.5s;
-    -o-animation-delay:2.5s;
-    animation-delay:2.5s;
-}
-.delay-3000 {
-    -webkit-animation-delay:3.0s;
-    -moz-animation-delay:3.0s;
-    -o-animation-delay:3.0s;
-    animation-delay:3.0s;
-}
-.delay-3500 {
-    -webkit-animation-delay:3.5s;
-    -moz-animation-delay:3.5s;
-    -o-animation-delay:3.5s;
-    animation-delay:3.5s;
-}
-
-.bounceInRight, .bounceInLeft, .bounceInUp, .bounceInDown{
-    opacity:0;
-    -webkit-transform: translateX(400px); 
-    transform: translateX(400px); 
-}
-.fadeInRight, .fadeInLeft, .fadeInUp, .fadeInDown{
-    opacity:0;
-    -webkit-transform: translateX(400px); 
-    transform: translateX(400px); 
-}
-
-.flipInX, .flipInY, .rotateIn, .rotateInUpLeft, .rotateInUpRight, .rotateInDownLeft, .rotateDownUpRight, .rollIn{
-    opacity:0;
-}
-
-.lightSpeedInRight, .lightSpeedInLeft{
-    opacity:0;
-    -webkit-transform: translateX(400px); 
-    transform: translateX(400px); 
-}
-
-/***********
-* bounceIn *
-************/
-@-webkit-keyframes bounceIn { 
-    0% { 
-        opacity: 0; 
-        -webkit-transform: scale(.3); 
-    } 
-
-    50% { 
-        opacity: 1; 
-        -webkit-transform: scale(1.05); 
-    } 
-
-    70% { 
-        -webkit-transform: scale(.9); 
-    } 
-
-    100% { 
-         -webkit-transform: scale(1); 
-    } 
-} 
-
-@keyframes bounceIn { 
-    0% { 
-        opacity: 0; 
-        transform: scale(.3); 
-    } 
-
-    50% { 
-        opacity: 1; 
-        transform: scale(1.05); 
-    } 
-
-    70% { 
-        transform: scale(.9); 
-    } 
-
-    100% { 
-        transform: scale(1); 
-    } 
-} 
-
-.bounceIn.go { 
-    -webkit-animation-name: bounceIn; 
-    animation-name: bounceIn; 
-}
-
-/****************
-* bounceInRight *
-****************/
-
-@-webkit-keyframes bounceInRight { 
-    0% { 
-        opacity: 0; 
-        
-        -webkit-transform: translateX(400px); 
-    } 
-    60% { 
-        
-        -webkit-transform: translateX(-30px); 
-    } 
-    80% { 
-        -webkit-transform: translateX(10px); 
-    } 
-    100% {
-    opacity: 1;
-     
-        -webkit-transform: translateX(0); 
-    } 
-} 
-
-@keyframes bounceInRight { 
-    0% { 
-        opacity: 0; 
-        
-        transform: translateX(400px); 
-    } 
-    60% { 
-        
-        transform: translateX(-30px); 
-    } 
-    80% { 
-        transform: translateX(10px); 
-    } 
-    100% {
-    opacity: 1;
-     
-        transform: translateX(0); 
-    } 
-} 
-
-
-.bounceInRight.go { 
-    -webkit-animation-name: bounceInRight; 
-    animation-name: bounceInRight; 
-}
-
-/******************
-* Bounce in left *
-*******************/
-
-@-webkit-keyframes bounceInLeft { 
-    0% { 
-        opacity: 0; 
-        
-        -webkit-transform: translateX(-400px); 
-    } 
-    60% { 
-       
-        -webkit-transform: translateX(30px); 
-    } 
-    80% { 
-        -webkit-transform: translateX(-10px); 
-    } 
-    100% {
-        opacity: 1;
-         
-        -webkit-transform: translateX(0); 
-    } 
-} 
-
-@keyframes bounceInLeft { 
-    0% { 
-        opacity: 0; 
-        
-        transform: translateX(-400px); 
-    } 
-    60% { 
-       
-        transform: translateX(30px); 
-    } 
-    80% { 
-        transform: translateX(-10px); 
-    } 
-    100% {
-        opacity: 1;
-         
-        transform: translateX(0); 
-    } 
-} 
-
-.bounceInLeft.go { 
-    -webkit-animation-name: bounceInLeft; 
-    animation-name: bounceInLeft; 
-}
-
-/******************
-* Bounce in up *
-*******************/
-
-@-webkit-keyframes bounceInUp { 
-    0% { 
-        opacity: 0; 
-        
-        -webkit-transform: translateY(400px); 
-    } 
-    60% { 
-       
-        -webkit-transform: translateY(-30px); 
-    } 
-    80% { 
-        -webkit-transform: translateY(10px); 
-    } 
-    100% {
-        opacity: 1;
-         
-        -webkit-transform: translateY(0); 
-    } 
-} 
-
-@keyframes bounceInUp { 
-    0% { 
-        opacity: 0; 
-        
-        transform: translateY(400px); 
-    } 
-    60% { 
-       
-        transform: translateY(-30px); 
-    } 
-    80% { 
-        transform: translateY(10px); 
-    } 
-    100% {
-        opacity: 1;
-         
-        transform: translateY(0); 
-    } 
-} 
-
-.bounceInUp.go { 
-    -webkit-animation-name: bounceInUp; 
-    animation-name: bounceInUp; 
-}
-
-
-/******************
-* Bounce in down *
-*******************/
-
-@-webkit-keyframes bounceInDown { 
-    0% { 
-        opacity: 0; 
-        
-        -webkit-transform: translateY(-400px); 
-    } 
-    60% { 
-       
-        -webkit-transform: translateY(30px); 
-    } 
-    80% { 
-        -webkit-transform: translateY(-10px); 
-    } 
-    100% {
-        opacity: 1;
-         
-        -webkit-transform: translateY(0); 
-    } 
-} 
-
-@keyframes bounceInDown { 
-    0% { 
-        opacity: 0; 
-        
-        transform: translateY(-400px); 
-    } 
-    60% { 
-       
-        transform: translateY(30px); 
-    } 
-    80% { 
-        transform: translateY(-10px); 
-    } 
-    100% {
-        opacity: 1;
-         
-        transform: translateY(0); 
-    } 
-} 
-
-.bounceInDown.go { 
-    -webkit-animation-name: bounceInDown; 
-    animation-name: bounceInDown; 
-}
-
-
-/**********
-* Fade In *
-**********/ 
-@-webkit-keyframes fadeIn { 
-    0% {opacity: 0;} 
-    100% {opacity: 1;
-        display:block;} 
-} 
-@keyframes fadeIn { 
-    0% {opacity: 0;} 
-    100% {opacity: 1;
-        display:block;} 
-}
-.fadeIn{
-    opacity:0;
-}
-.fadeIn.go { 
-    -webkit-animation-name: fadeIn; 
-    animation-name: fadeIn; 
-}
-
-/**********
-* Grow in *
-***********/
-
-@-webkit-keyframes growIn { 
-    0% { 
-        -webkit-transform: scale(0.2); 
-        opacity:0;
-    } 
-    50% { 
-        -webkit-transform: scale(1.2); 
-        
-    } 
-    100% { 
-        -webkit-transform: scale(1); 
-        opacity:1;
-    } 
-} 
-@keyframes growIn { 
-    0% { 
-        transform: scale(0.2); 
-        opacity:0;
-    } 
-    50% { 
-        transform: scale(1.2); 
-        
-    } 
-    100% { 
-        transform: scale(1); 
-        opacity:1;
-    } 
-} 
-.growIn { 
-
-    -webkit-transform: scale(0.2);
-    transform: scale(0.2);
-    opacity:0;
-}
-.growIn.go{
-    -webkit-animation-name: growIn; 
-    animation-name: growIn; 
-}
-
-/********
-* Shake *
-********/
-@-webkit-keyframes shake { 
-    0%, 100% {-webkit-transform: translateX(0);} 
-    10%, 30%, 50%, 70%, 90% {-webkit-transform: translateX(-10px);} 
-    20%, 40%, 60%, 80% {-webkit-transform: translateX(10px);} 
-} 
-@keyframes shake { 
-    0%, 100% {transform: translateX(0);} 
-    10%, 30%, 50%, 70%, 90% {transform: translateX(-10px);} 
-    20%, 40%, 60%, 80% {transform: translateX(10px);} 
-} 
-.shake.go { 
-    -webkit-animation-name: shake; 
-    animation-name: shake; 
-}
-
-/********
-* ShakeUp *
-********/
-@-webkit-keyframes shakeUp { 
-    0%, 100% {-webkit-transform: translateY(0);} 
-    10%, 30%, 50%, 70%, 90% {-webkit-transform: translateY(-10px);} 
-    20%, 40%, 60%, 80% {-webkit-transform: translateY(10px);} 
-} 
-@keyframes shakeUp { 
-    0%, 100% {transform: translateY(0);} 
-    10%, 30%, 50%, 70%, 90% {transform: translateY(-10px);} 
-    20%, 40%, 60%, 80% {transform: translateY(10px);} 
-} 
-.shakeUp.go { 
-    -webkit-animation-name: shakeUp; 
-    animation-name: shakeUp; 
-}
-
-/*************
-* FadeInLeft *
-*************/
-
-@-webkit-keyframes fadeInLeft { 
-    0% { 
-        opacity: 0; 
-        -webkit-transform: translateX(-400px); 
-    } 
-    50%{
-       opacity: 0.3; 
-    }
-    100% { 
-        opacity: 1; 
-        -webkit-transform: translateX(0); 
-    } 
-} 
-@keyframes fadeInLeft { 
-    0% { 
-        opacity: 0; 
-        transform: translateX(-400px); 
-    } 
-    50%{
-       opacity: 0.3; 
-    }
-    100% { 
-        opacity: 1; 
-        transform: translateX(0); 
-    } 
-} 
-.fadeInLeft{ 
-    opacity: 0; 
-    -webkit-transform: translateX(-400px); 
-    transform: translateX(-400px);
-}
-.fadeInLeft.go { 
-    -webkit-animation-name: fadeInLeft; 
-    animation-name: fadeInLeft; 
-}
-
-
-/*************
-* FadeInRight *
-*************/
-
-@-webkit-keyframes fadeInRight { 
-    0% { 
-        opacity: 0; 
-        -webkit-transform: translateX(400px); 
-    } 
-    50%{
-       opacity: 0.3; 
-    }
-    100% { 
-        opacity: 1; 
-        -webkit-transform: translateX(0); 
-    } 
-} 
-@keyframes fadeInRight { 
-    0% { 
-        opacity: 0; 
-        transform: translateX(400px); 
-    } 
-    50%{
-       opacity: 0.3; 
-    }
-    100% { 
-        opacity: 1; 
-        transform: translateX(0); 
-    } 
-} 
-.fadeInRight{ 
-    opacity: 0; 
-    -webkit-transform: translateX(400px); 
-    transform: translateX(400px);
-}
-.fadeInRight.go { 
-    -webkit-animation-name: fadeInRight; 
-    animation-name: fadeInRight; 
-}
-
-/*************
-* FadeInUp *
-*************/
-
-@-webkit-keyframes fadeInUp { 
-    0% { 
-        opacity: 0; 
-        -webkit-transform: translateY(400px); 
-    } 
-    50%{
-       opacity: 0.3; 
-    }
-    100% { 
-        opacity: 1; 
-        -webkit-transform: translateY(0); 
-    } 
-} 
-@keyframes fadeInUp { 
-    0% { 
-        opacity: 0; 
-        transform: translateY(400px); 
-    } 
-    50%{
-       opacity: 0.3; 
-    }
-    100% { 
-        opacity: 1; 
-        transform: translateY(0); 
-    } 
-} 
-.fadeInUp{ 
-    opacity: 0; 
-    -webkit-transform: translateY(400px); 
-    transform: translateY(400px);
-}
-.fadeInUp.go { 
-    -webkit-animation-name: fadeInUp; 
-    animation-name: fadeInUp; 
-}
-
-/*************
-* FadeInDown *
-*************/
-
-@-webkit-keyframes fadeInDown { 
-    0% { 
-        opacity: 0; 
-        -webkit-transform: translateY(-400px); 
-    } 
-    50%{
-       opacity: 0.3; 
-    }
-    100% { 
-        opacity: 1; 
-        -webkit-transform: translateY(0); 
-    } 
-} 
-@keyframes fadeInDown { 
-    0% { 
-        opacity: 0; 
-        transform: translateY(-400px); 
-    } 
-    50%{
-       opacity: 0.3; 
-    }
-    100% { 
-        opacity: 1; 
-        transform: translateY(0); 
-    } 
-} 
-.fadeInDown{ 
-    opacity: 0; 
-    -webkit-transform: translateY(-400px); 
-    transform: translateY(-400px);
-}
-.fadeInDown.go { 
-    -webkit-animation-name: fadeInDown; 
-    animation-name: fadeInDown; 
-}
-
-/*****************
-* rotateIn *
-*****************/
-@-webkit-keyframes rotateIn { 
-    0% { 
-        -webkit-transform-origin: center center; 
-        -webkit-transform: rotate(-200deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        -webkit-transform-origin: center center; 
-        -webkit-transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-@keyframes rotateIn { 
-    0% { 
-        transform-origin: center center; 
-        transform: rotate(-200deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        transform-origin: center center; 
-        transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-.rotateIn.go { 
-    -webkit-animation-name: rotateIn; 
-    animation-name: rotateIn; 
-}
-
-/*****************
-* rotateInUpLeft *
-*****************/
-
-@-webkit-keyframes rotateInUpLeft { 
-    0% { 
-        -webkit-transform-origin: left bottom; 
-        -webkit-transform: rotate(90deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        -webkit-transform-origin: left bottom; 
-        -webkit-transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-@keyframes rotateInUpLeft { 
-    0% { 
-        transform-origin: left bottom; 
-        transform: rotate(90deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        transform-origin: left bottom; 
-        transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-.rotateInUpLeft.go { 
-    -webkit-animation-name: rotateInUpLeft; 
-    animation-name: rotateInUpLeft; 
-}
-
-/*******************
-* rotateInDownLeft *
-*******************/
-@-webkit-keyframes rotateInDownLeft { 
-    0% { 
-        -webkit-transform-origin: left bottom; 
-        -webkit-transform: rotate(-90deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        -webkit-transform-origin: left bottom; 
-        -webkit-transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-@keyframes rotateInDownLeft { 
-    0% { 
-        transform-origin: left bottom; 
-        transform: rotate(-90deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        transform-origin: left bottom; 
-        transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-.rotateInDownLeft.go { 
-    -webkit-animation-name: rotateInDownLeft; 
-    animation-name: rotateInDownLeft; 
-}
-
-/******************
-* rotateInUpRight *
-*******************/
-
-@-webkit-keyframes rotateInUpRight { 
-    0% { 
-        -webkit-transform-origin: right bottom; 
-        -webkit-transform: rotate(-90deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        -webkit-transform-origin: right bottom; 
-        -webkit-transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-@keyframes rotateInUpRight { 
-    0% { 
-        transform-origin: right bottom; 
-        transform: rotate(-90deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        transform-origin: right bottom; 
-        transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-.rotateInUpRight.go { 
-    -webkit-animation-name: rotateInUpRight; 
-    animation-name: rotateInUpRight; 
-}
-
-/********************
-* rotateInDownRight *
-********************/
-
-@-webkit-keyframes rotateInDownRight { 
-    0% { 
-        -webkit-transform-origin: right bottom; 
-        -webkit-transform: rotate(90deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        -webkit-transform-origin: right bottom; 
-        -webkit-transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-@keyframes rotateInDownRight { 
-    0% { 
-        transform-origin: right bottom; 
-        transform: rotate(90deg); 
-        opacity: 0; 
-    } 
-    100% { 
-        transform-origin: right bottom; 
-        transform: rotate(0); 
-        opacity: 1; 
-    } 
-} 
-.rotateInDownRight.go { 
-    -webkit-animation-name: rotateInDownRight; 
-    animation-name: rotateInDownRight; 
-}
-
-/*********
-* rollIn *
-**********/
-
-@-webkit-keyframes rollIn { 
-    0% { opacity: 0; -webkit-transform: translateX(-100%) rotate(-120deg); } 
-    100% { opacity: 1; -webkit-transform: translateX(0px) rotate(0deg); } 
-} 
-@keyframes rollIn { 
-    0% { opacity: 0; transform: translateX(-100%) rotate(-120deg); } 
-    100% { opacity: 1; transform: translateX(0px) rotate(0deg); } 
-} 
-.rollIn.go { 
-    -webkit-animation-name: rollIn; 
-    animation-name: rollIn; 
-}
-
-/*********
-* wiggle *
-**********/
-
-@-webkit-keyframes wiggle { 
-    0% { -webkit-transform: skewX(9deg); } 
-    10% { -webkit-transform: skewX(-8deg); } 
-    20% { -webkit-transform: skewX(7deg); } 
-    30% { -webkit-transform: skewX(-6deg); } 
-    40% { -webkit-transform: skewX(5deg); } 
-    50% { -webkit-transform: skewX(-4deg); } 
-    60% { -webkit-transform: skewX(3deg); } 
-    70% { -webkit-transform: skewX(-2deg); } 
-    80% { -webkit-transform: skewX(1deg); } 
-    90% { -webkit-transform: skewX(0deg); } 
-    100% { -webkit-transform: skewX(0deg); } 
-} 
-@keyframes wiggle { 
-    0% { transform: skewX(9deg); } 
-    10% { transform: skewX(-8deg); } 
-    20% { transform: skewX(7deg); } 
-    30% { transform: skewX(-6deg); } 
-    40% { transform: skewX(5deg); } 
-    50% { transform: skewX(-4deg); } 
-    60% { transform: skewX(3deg); } 
-    70% { transform: skewX(-2deg); } 
-    80% { transform: skewX(1deg); } 
-    90% { transform: skewX(0deg); } 
-    100% { transform: skewX(0deg); } 
-} 
-.wiggle.go { 
-    -webkit-animation-name: wiggle; 
-    animation-name: wiggle; 
-    -webkit-animation-timing-function: ease-in; 
-    animation-timing-function: ease-in; 
-} 
-
-/********
-* swing *
-*********/
-
-@-webkit-keyframes swing { 
-    20%, 40%, 60%, 80%, 100% { -webkit-transform-origin: top center; } 
-    20% { -webkit-transform: rotate(15deg); } 
-    40% { -webkit-transform: rotate(-10deg); } 
-    60% { -webkit-transform: rotate(5deg); } 
-    80% { -webkit-transform: rotate(-5deg); } 
-    100% { -webkit-transform: rotate(0deg); } 
-} 
-@keyframes swing { 
-    20% { transform: rotate(15deg); } 
-    40% { transform: rotate(-10deg); } 
-    60% { transform: rotate(5deg); } 
-    80% { transform: rotate(-5deg); } 
-    100% { transform: rotate(0deg); } 
-} 
-.swing.go { 
-    -webkit-transform-origin: top center; 
-    transform-origin: top center; 
-    -webkit-animation-name: swing; 
-    animation-name: swing; 
-}
-
-/*******
-* tada *
-********/
-
-@-webkit-keyframes tada { 
-    0% {-webkit-transform: scale(1);} 
-    10%, 20% {-webkit-transform: scale(0.9) rotate(-3deg);} 
-    30%, 50%, 70%, 90% {-webkit-transform: scale(1.1) rotate(3deg);} 
-    40%, 60%, 80% {-webkit-transform: scale(1.1) rotate(-3deg);} 
-    100% {-webkit-transform: scale(1) rotate(0);} 
-} 
-@keyframes tada { 
-    0% {transform: scale(1);} 
-    10%, 20% {transform: scale(0.9) rotate(-3deg);} 
-    30%, 50%, 70%, 90% {transform: scale(1.1) rotate(3deg);} 
-    40%, 60%, 80% {transform: scale(1.1) rotate(-3deg);} 
-    100% {transform: scale(1) rotate(0);} 
-} 
-.tada.go { 
-    -webkit-animation-name: tada; 
-    animation-name: tada; 
-}
-
-/*********
-* wobble *
-**********/
-
-@-webkit-keyframes wobble { 
-  0% { -webkit-transform: translateX(0%); } 
-  15% { -webkit-transform: translateX(-25%) rotate(-5deg); } 
-  30% { -webkit-transform: translateX(20%) rotate(3deg); } 
-  45% { -webkit-transform: translateX(-15%) rotate(-3deg); } 
-  60% { -webkit-transform: translateX(10%) rotate(2deg); } 
-  75% { -webkit-transform: translateX(-5%) rotate(-1deg); } 
-  100% { -webkit-transform: translateX(0%); } 
-} 
-@keyframes wobble { 
-  0% { transform: translateX(0%); } 
-  15% { transform: translateX(-25%) rotate(-5deg); } 
-  30% { transform: translateX(20%) rotate(3deg); } 
-  45% { transform: translateX(-15%) rotate(-3deg); } 
-  60% { transform: translateX(10%) rotate(2deg); } 
-  75% { transform: translateX(-5%) rotate(-1deg); } 
-  100% { transform: translateX(0%); } 
-} 
-.wobble.go { 
-    -webkit-animation-name: wobble; 
-    animation-name: wobble; 
-}
-
-/********
-* pulse *
-*********/
-
-@-webkit-keyframes pulse { 
-    0% { -webkit-transform: scale(1); } 
-    50% { -webkit-transform: scale(1.1); } 
-    100% { -webkit-transform: scale(1); } 
-} 
-@keyframes pulse { 
-    0% { transform: scale(1); } 
-    50% { transform: scale(1.1); } 
-    100% { transform: scale(1); } 
-} 
-.pulse.go { 
-    -webkit-animation-name: pulse; 
-    animation-name: pulse; 
-}
-
-/***************
-* lightSpeedInRight *
-****************/
-@-webkit-keyframes lightSpeedInRight { 
-   0% { -webkit-transform: translateX(100%) skewX(-30deg); opacity: 0; } 
-    60% { -webkit-transform: translateX(-20%) skewX(30deg); opacity: 1; } 
-    80% { -webkit-transform: translateX(0%) skewX(-15deg); opacity: 1; } 
-    100% { -webkit-transform: translateX(0%) skewX(0deg); opacity: 1; } 
-} 
-@keyframes lightSpeedInRight { 
-    0% { transform: translateX(100%) skewX(-30deg); opacity: 0; } 
-    60% { transform: translateX(-20%) skewX(30deg); opacity: 1; } 
-    80% { transform: translateX(0%) skewX(-15deg); opacity: 1; } 
-    100% { transform: translateX(0%) skewX(0deg); opacity: 1; } 
-} 
-.lightSpeedInRight.go { 
-    -webkit-animation-name: lightSpeedInRight; 
-    animation-name: lightSpeedInRight; 
-    -webkit-animation-timing-function: ease-out; 
-    animation-timing-function: ease-out; 
-} 
-
-/***************
-* lightSpeedInLeft *
-****************/
-@-webkit-keyframes lightSpeedInLeft { 
-   0% { -webkit-transform: translateX(-100%) skewX(30deg); opacity: 0; } 
-    60% { -webkit-transform: translateX(20%) skewX(-30deg); opacity: 1; } 
-    80% { -webkit-transform: translateX(0%) skewX(15deg); opacity: 1; } 
-    100% { -webkit-transform: translateX(0%) skewX(0deg); opacity: 1; } 
-} 
-@keyframes lightSpeedInLeft { 
-    0% { transform: translateX(-100%) skewX(30deg); opacity: 0; } 
-    60% { transform: translateX(20%) skewX(-30deg); opacity: 1; } 
-    80% { transform: translateX(0%) skewX(15deg); opacity: 1; } 
-    100% { transform: translateX(0%) skewX(0deg); opacity: 1; } 
-} 
-.lightSpeedInLeft.go { 
-    -webkit-animation-name: lightSpeedInLeft; 
-    animation-name: lightSpeedInLeft; 
-    -webkit-animation-timing-function: ease-out; 
-    animation-timing-function: ease-out; 
-} 
-
-
-/*******
-* Flip *
-*******/
-@-webkit-keyframes flip { 
-    0% { 
-        -webkit-transform: perspective(400px) rotateY(0); 
-        -webkit-animation-timing-function: ease-out; 
-    } 
-    40% { 
-        -webkit-transform: perspective(400px) translateZ(150px) rotateY(170deg); 
-        -webkit-animation-timing-function: ease-out; 
-    } 
-    50% { 
-        -webkit-transform: perspective(400px) translateZ(150px) rotateY(190deg) scale(1); 
-        -webkit-animation-timing-function: ease-in; 
-    } 
-    80% { 
-        -webkit-transform: perspective(400px) rotateY(360deg) scale(.95); 
-        -webkit-animation-timing-function: ease-in; 
-    } 
-    100% { 
-        -webkit-transform: perspective(400px) scale(1); 
-        -webkit-animation-timing-function: ease-in; 
-    } 
-}
-@keyframes flip { 
-    0% { 
-        transform: perspective(400px) rotateY(0); 
-        animation-timing-function: ease-out; 
-    } 
-    40% { 
-        transform: perspective(400px) translateZ(150px) rotateY(170deg); 
-        animation-timing-function: ease-out; 
-    } 
-    50% { 
-        transform: perspective(400px) translateZ(150px) rotateY(190deg) scale(1); 
-        animation-timing-function: ease-in; 
-    } 
-    80% { 
-        transform: perspective(400px) rotateY(360deg) scale(.95); 
-        animation-timing-function: ease-in; 
-    } 
-    100% { 
-        transform: perspective(400px) scale(1); 
-        animation-timing-function: ease-in; 
-    } 
-} 
-.flip.go { 
-    -webkit-backface-visibility: visible !important; 
-    -webkit-animation-name: flip; 
-    backface-visibility: visible !important; 
-    animation-name: flip; 
-}
-
-/**********
-* flipInX *
-**********/
-@-webkit-keyframes flipInX { 
-    0% { 
-        -webkit-transform: perspective(400px) rotateX(90deg); 
-        opacity: 0; 
-    } 
-    40% { 
-        -webkit-transform: perspective(400px) rotateX(-10deg); 
-    } 
-    70% { 
-        -webkit-transform: perspective(400px) rotateX(10deg); 
-    } 
-    100% { 
-        -webkit-transform: perspective(400px) rotateX(0deg); 
-        opacity: 1; 
-    } 
-} 
-@keyframes flipInX { 
-    0% { 
-        transform: perspective(400px) rotateX(90deg); 
-        opacity: 0; 
-    } 
-    40% { 
-        transform: perspective(400px) rotateX(-10deg); 
-    } 
-    70% { 
-        transform: perspective(400px) rotateX(10deg); 
-    } 
-    100% { 
-        transform: perspective(400px) rotateX(0deg); 
-        opacity: 1; 
-    } 
-} 
-.flipInX.go { 
-    -webkit-backface-visibility: visible !important; 
-    -webkit-animation-name: flipInX; 
-    backface-visibility: visible !important; 
-    animation-name: flipInX; 
-}
-
-/**********
-* flipInY *
-**********/
-
-@-webkit-keyframes flipInY { 
-    0% { 
-        -webkit-transform: perspective(400px) rotateY(90deg); 
-        opacity: 0; 
-    } 
-    40% { 
-        -webkit-transform: perspective(400px) rotateY(-10deg); 
-    } 
-    70% { 
-        -webkit-transform: perspective(400px) rotateY(10deg); 
-    } 
-    100% { 
-        -webkit-transform: perspective(400px) rotateY(0deg); 
-        opacity: 1; 
-    } 
-} 
-@keyframes flipInY { 
-    0% { 
-        transform: perspective(400px) rotateY(90deg); 
-        opacity: 0; 
-    } 
-    40% { 
-        transform: perspective(400px) rotateY(-10deg); 
-    } 
-    70% { 
-        transform: perspective(400px) rotateY(10deg); 
-    } 
-    100% { 
-        transform: perspective(400px) rotateY(0deg); 
-        opacity: 1; 
-    } 
-} 
-.flipInY.go { 
-    -webkit-backface-visibility: visible !important; 
-    -webkit-animation-name: flipInY; 
-    backface-visibility: visible !important; 
-    animation-name: flipInY; 
-}
-
-/*****************
-* Out animations *
-*****************/
-
-
-/************
-* bounceOut *
-*************/
-@-webkit-keyframes bounceOut { 
-    0% { 
-        -webkit-transform: scale(1); 
-    } 
-    25% { 
-        -webkit-transform: scale(.95); 
-    } 
-    50% { 
-        opacity: 1; 
-        -webkit-transform: scale(1.1); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: scale(.3); 
-    } 
-} 
-@keyframes bounceOut { 
-    0% { 
-        transform: scale(1); 
-    } 
-    25% { 
-        transform: scale(.95); 
-    } 
-    50% { 
-        opacity: 1; 
-        transform: scale(1.1); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: scale(.3); 
-    } 
-} 
-.bounceOut.goAway { 
-    -webkit-animation-name: bounceOut; 
-    animation-name: bounceOut; 
-}
-
-/************
-* bounceOutUp *
-*************/
-@-webkit-keyframes bounceOutUp { 
-    0% { 
-        -webkit-transform: translateY(0); 
-    } 
-    20% { 
-        opacity: 1; 
-        -webkit-transform: translateY(20px); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: translateY(-2000px); 
-    } 
-} 
-@keyframes bounceOutUp { 
-    0% { 
-        transform: translateY(0); 
-    } 
-    20% { 
-        opacity: 1; 
-        transform: translateY(20px); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: translateY(-2000px); 
-    } 
-} 
-.bounceOutUp.goAway { 
-    -webkit-animation-name: bounceOutUp; 
-    animation-name: bounceOutUp; 
-}
-
-/************
-* bounceOutDown *
-*************/
-@-webkit-keyframes bounceOutDown { 
-    0% { 
-        -webkit-transform: translateY(0); 
-    } 
-    20% { 
-        opacity: 1; 
-        -webkit-transform: translateY(-20px); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: translateY(2000px); 
-    } 
-} 
-@keyframes bounceOutDown { 
-    0% { 
-        transform: translateY(0); 
-    } 
-    20% { 
-        opacity: 1; 
-        transform: translateY(-20px); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: translateY(2000px); 
-    } 
-} 
-.bounceOutDown.goAway { 
-    -webkit-animation-name: bounceOutDown; 
-    animation-name: bounceOutDown; 
-}
-
-
-/************
-* bounceOutLeft *
-*************/
-@-webkit-keyframes bounceOutLeft { 
-    0% { 
-        -webkit-transform: translateX(0); 
-    } 
-    20% { 
-        opacity: 1; 
-        -webkit-transform: translateX(20px); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: translateX(-2000px); 
-    } 
-} 
-@keyframes bounceOutLeft { 
-    0% { 
-        transform: translateX(0); 
-    } 
-    20% { 
-        opacity: 1; 
-        transform: translateX(20px); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: translateX(-2000px); 
-    } 
-} 
-.bounceOutLeft.goAway { 
-    -webkit-animation-name: bounceOutLeft; 
-    animation-name: bounceOutLeft; 
-}
-
-/************
-* bounceOutRight *
-*************/
-@-webkit-keyframes bounceOutRight { 
-    0% { 
-        -webkit-transform: translateX(0); 
-    } 
-    20% { 
-        opacity: 1; 
-        -webkit-transform: translateX(-20px); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: translateX(2000px); 
-    } 
-} 
-@keyframes bounceOutRight { 
-    0% { 
-        transform: translateX(0); 
-    } 
-    20% { 
-        opacity: 1; 
-        transform: translateX(-20px); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: translateX(2000px); 
-    } 
-} 
-.bounceOutRight.goAway { 
-    -webkit-animation-name: bounceOutRight; 
-    animation-name: bounceOutRight; 
-}
-
-/************
-* fadeOut *
-*************/
-@-webkit-keyframes fadeOut { 
-    0% {opacity: 1;} 
-    100% {opacity: 0;} 
-} 
-@keyframes fadeOut { 
-    0% {opacity: 1;} 
-    100% {opacity: 0;} 
-} 
-.fadeOut.goAway { 
-    -webkit-animation-name: fadeOut; 
-    animation-name: fadeOut; 
-}
-
-/************
-* fadeOutUp *
-*************/
-@-webkit-keyframes fadeOutUp { 
-    0% { 
-        opacity: 1; 
-        -webkit-transform: translateY(0); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: translateY(-2000px); 
-    } 
-} 
-@keyframes fadeOutUp { 
-    0% { 
-        opacity: 1; 
-        transform: translateY(0); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: translateY(-2000px); 
-    } 
-} 
-.fadeOutUp.goAway { 
-    -webkit-animation-name: fadeOutUp; 
-    animation-name: fadeOutUp; 
-}
-
-/************
-* fadeOutDown *
-*************/
-@-webkit-keyframes fadeOutDown { 
-    0% { 
-        opacity: 1; 
-        -webkit-transform: translateY(0); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: translateY(2000px); 
-    } 
-} 
-@keyframes fadeOutDown { 
-    0% { 
-        opacity: 1; 
-        transform: translateY(0); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: translateY(2000px); 
-    } 
-} 
-.fadeOutDown.goAway { 
-    -webkit-animation-name: fadeOutDown; 
-    animation-name: fadeOutDown; 
-}
-
-/************
-* fadeOutLeft *
-*************/
-@-webkit-keyframes fadeOutLeft { 
-    0% { 
-        opacity: 1; 
-        -webkit-transform: translateX(0); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: translateX(-2000px); 
-    } 
-} 
-@keyframes fadeOutLeft { 
-    0% { 
-        opacity: 1; 
-        transform: translateX(0); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: translateX(-2000px); 
-    } 
-} 
-.fadeOutLeft.goAway { 
-    -webkit-animation-name: fadeOutLeft; 
-    animation-name: fadeOutLeft; 
-}
-
-/************
-* fadeOutRight *
-*************/
-@-webkit-keyframes fadeOutRight { 
-    0% { 
-        opacity: 1; 
-        -webkit-transform: translateX(0); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: translateX(2000px); 
-    } 
-} 
-@keyframes fadeOutRight { 
-    0% { 
-        opacity: 1; 
-        transform: translateX(0); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: translateX(2000px); 
-    } 
-} 
-.fadeOutRight.goAway { 
-    -webkit-animation-name: fadeOutRight; 
-    animation-name: fadeOutRight; 
-}
-/************
-* flipOutX *
-*************/
-@-webkit-keyframes flipOutX { 
-    0% { 
-        -webkit-transform: perspective(400px) rotateX(0deg); 
-        opacity: 1; 
-    } 
-    100% { 
-        -webkit-transform: perspective(400px) rotateX(90deg); 
-        opacity: 0; 
-    } 
-} 
-@keyframes flipOutX { 
-    0% { 
-        transform: perspective(400px) rotateX(0deg); 
-        opacity: 1; 
-    } 
-    100% { 
-        transform: perspective(400px) rotateX(90deg); 
-        opacity: 0; 
-    } 
-} 
-.flipOutX.goAway { 
-    -webkit-animation-name: flipOutX; 
-    -webkit-backface-visibility: visible !important; 
-    animation-name: flipOutX; 
-    backface-visibility: visible !important; 
-}
-
-/************
-* flipOutY *
-*************/
-@-webkit-keyframes flipOutY { 
-    0% { 
-        -webkit-transform: perspective(400px) rotateY(0deg); 
-        opacity: 1; 
-    } 
-    100% { 
-        -webkit-transform: perspective(400px) rotateY(90deg); 
-        opacity: 0; 
-    } 
-} 
-@keyframes flipOutY { 
-    0% { 
-        transform: perspective(400px) rotateY(0deg); 
-        opacity: 1; 
-    } 
-    100% { 
-        transform: perspective(400px) rotateY(90deg); 
-        opacity: 0; 
-    } 
-} 
-.flipOutY { 
-    -webkit-backface-visibility: visible !important; 
-    -webkit-animation-name: flipOutY; 
-    backface-visibility: visible !important; 
-    animation-name: flipOutY; 
-}
-
-/************
-* lightSpeedOutRight *
-*************/
-@-webkit-keyframes lightSpeedOutRight { 
-    0% { -webkit-transform: translateX(0%) skewX(0deg); opacity: 1; } 
-    100% { -webkit-transform: translateX(100%) skewX(-30deg); opacity: 0; } 
-} 
-@keyframes lightSpeedOutRight { 
-    0% { transform: translateX(0%) skewX(0deg); opacity: 1; } 
-    100% { transform: translateX(100%) skewX(-30deg); opacity: 0; } 
-} 
-.lightSpeedOutRight.goAway { 
-    -webkit-animation-name: lightSpeedOutRight; 
-    animation-name: lightSpeedOutRight; 
-    -webkit-animation-timing-function: ease-in; 
-    animation-timing-function: ease-in; 
-} 
-
-
-/************
-* lightSpeedOutLeft *
-*************/
-@-webkit-keyframes lightSpeedOutLeft { 
-    0% { -webkit-transform: translateX(0%) skewX(0deg); opacity: 1; } 
-    100% { -webkit-transform: translateX(-100%) skewX(30deg); opacity: 0; } 
-} 
-@keyframes lightSpeedOutLeft { 
-    0% { transform: translateX(0%) skewX(0deg); opacity: 1; } 
-    100% { transform: translateX(-100%) skewX(30deg); opacity: 0; } 
-} 
-.lightSpeedOutLeft.goAway { 
-    -webkit-animation-name: lightSpeedOutLeft; 
-    animation-name: lightSpeedOutLeft; 
-    -webkit-animation-timing-function: ease-in; 
-    animation-timing-function: ease-in; 
-
-} 
-
-/************
-* rotateOut *
-*************/
-@-webkit-keyframes rotateOut { 
-    0% { 
-        -webkit-transform-origin: center center; 
-        -webkit-transform: rotate(0); 
-        opacity: 1; 
-    } 
-    100% { 
-        -webkit-transform-origin: center center; 
-        -webkit-transform: rotate(200deg); 
-        opacity: 0; 
-    } 
-} 
-@keyframes rotateOut { 
-    0% { 
-        transform-origin: center center; 
-        transform: rotate(0); 
-        opacity: 1; 
-    } 
-    100% { 
-        transform-origin: center center; 
-        transform: rotate(200deg); 
-        opacity: 0; 
-    } 
-} 
-.rotateOut.goAway { 
-    -webkit-animation-name: rotateOut; 
-    animation-name: rotateOut; 
-}
-
-
-/************
-* rotateOutUpLeft *
-*************/
-@-webkit-keyframes rotateOutUpLeft { 
-    0% { 
-        -webkit-transform-origin: left bottom; 
-        -webkit-transform: rotate(0); 
-        opacity: 1; 
-    } 
-    100% { 
-        -webkit-transform-origin: left bottom; 
-        -webkit-transform: rotate(-90deg); 
-        opacity: 0; 
-    } 
-} 
-@keyframes rotateOutUpLeft { 
-    0% { 
-        transform-origin: left bottom; 
-        transform: rotate(0); 
-        opacity: 1; 
-    } 
-    100% { 
-        -transform-origin: left bottom; 
-        -transform: rotate(-90deg); 
-        opacity: 0; 
-    } 
-} 
-.rotateOutUpLeft.goAway { 
-    -webkit-animation-name: rotateOutUpLeft; 
-    animation-name: rotateOutUpLeft; 
-}
-
-/************
-* rotateOutDownLeft *
-*************/
-
-@-webkit-keyframes rotateOutDownLeft { 
-    0% { 
-        -webkit-transform-origin: left bottom; 
-        -webkit-transform: rotate(0); 
-        opacity: 1; 
-    } 
-    100% { 
-        -webkit-transform-origin: left bottom; 
-        -webkit-transform: rotate(90deg); 
-        opacity: 0; 
-    } 
-} 
-@keyframes rotateOutDownLeft { 
-    0% { 
-        transform-origin: left bottom; 
-        transform: rotate(0); 
-        opacity: 1; 
-    } 
-    100% { 
-        transform-origin: left bottom; 
-        transform: rotate(90deg); 
-        opacity: 0; 
-    } 
-} 
-.rotateOutDownLeft.goAway { 
-    -webkit-animation-name: rotateOutDownLeft; 
-    animation-name: rotateOutDownLeft; 
-}
-/************
-* rotateOutUpRight *
-*************/
-
-@-webkit-keyframes rotateOutUpRight { 
-    0% { 
-        -webkit-transform-origin: right bottom; 
-        -webkit-transform: rotate(0); 
-        opacity: 1; 
-    } 
-    100% { 
-        -webkit-transform-origin: right bottom; 
-        -webkit-transform: rotate(90deg); 
-        opacity: 0; 
-    } 
-} 
-@keyframes rotateOutUpRight { 
-    0% { 
-        transform-origin: right bottom; 
-        transform: rotate(0); 
-        opacity: 1; 
-    } 
-    100% { 
-        transform-origin: right bottom; 
-        transform: rotate(90deg); 
-        opacity: 0; 
-    } 
-} 
-.rotateOutUpRight.goAway { 
-    -webkit-animation-name: rotateOutUpRight; 
-    animation-name: rotateOutUpRight; 
-}
-
-/************
-* rollOut *
-*************/
-@-webkit-keyframes rollOut { 
-    0% { 
-        opacity: 1; 
-        -webkit-transform: translateX(0px) rotate(0deg); 
-    } 
-    100% { 
-        opacity: 0; 
-        -webkit-transform: translateX(100%) rotate(120deg); 
-    } 
-} 
-@keyframes rollOut { 
-    0% { 
-        opacity: 1; 
-        transform: translateX(0px) rotate(0deg); 
-    } 
-    100% { 
-        opacity: 0; 
-        transform: translateX(100%) rotate(120deg); 
-    } 
-} 
-.rollOut.goAway { 
-    -webkit-animation-name: rollOut; 
-    animation-name: rollOut; 
-}
-/*****************
-* Short Animations
-*******************/
-
-/*********************
-* fadeInUpShort
-*********************/
-@-webkit-keyframes fadeInUpShort { 
-    0% { 
-        opacity: 0; 
-        -webkit-transform: translateY(20px); 
-    } 
-    100% { 
-        opacity: 1; 
-        -webkit-transform: translateY(0); 
-    } 
-} 
-
-@keyframes fadeInUpShort { 
-    0% { 
-        opacity: 0; 
-        transform: translateY(20px); 
-    } 
-    100% { 
-        opacity: 1; 
-        transform: translateY(0); 
-    } 
-} 
-.fadeInUpShort{
-    opacity: 0; 
-    -webkit-transform: translateY(20px); 
-    transform: translateY(20px); 
-}
-.fadeInUpShort.go { 
-    -webkit-animation-name: fadeInUpShort; 
-    animation-name: fadeInUpShort; 
-}
-
-/*********************
-* fadeInDownShort
-*********************/
-@-webkit-keyframes fadeInDownShort { 
-    0% { 
-        opacity: 0; 
-        -webkit-transform: translateY(-20px); 
-    } 
-    100% { 
-        opacity: 1; 
-        -webkit-transform: translateY(0); 
-    } 
-} 
-
-@keyframes fadeInDownShort { 
-    0% { 
-        opacity: 0; 
-        transform: translateY(-20px); 
-    } 
-    100% { 
-        opacity: 1; 
-        transform: translateY(0); 
-    } 
-} 
-.fadeInDownShort{
-    opacity: 0; 
-    -webkit-transform: translateY(-20px); 
-    transform: translateY(-20px); 
-}
-.fadeInDownShort.go { 
-    -webkit-animation-name: fadeInDownShort; 
-    animation-name: fadeInDownShort; 
-}
-
-/*********************
-* fadeInRightShort 
-*********************/
-@-webkit-keyframes fadeInRightShort { 
-    0% { 
-        opacity: 0; 
-        -webkit-transform: translateX(20px); 
-    } 
-    100% { 
-        opacity: 1; 
-        -webkit-transform: translateX(0); 
-    } 
-} 
-@keyframes fadeInRightShort { 
-    0% { 
-        opacity: 0; 
-        transform: translateX(20px); 
-    } 
-    100% { 
-        opacity: 1; 
-        transform: translateX(0); 
-    } 
-} 
-.fadeInRightShort { 
-    opacity: 0; 
-    -webkit-transform: translateX(20px);  
-    transform: translateX(20px); 
-}
-.fadeInRightShort.go { 
-    -webkit-animation-name: fadeInRightShort; 
-    animation-name: fadeInRightShort; 
-}
-
-/*********************
-* fadeInLeftShort 
-*********************/
-@-webkit-keyframes fadeInLeftShort { 
-    0% { 
-        opacity: 0; 
-        -webkit-transform: translateX(-20px); 
-    } 
-    100% { 
-        opacity: 1; 
-        -webkit-transform: translateX(0); 
-    } 
-} 
-@keyframes fadeInLeftShort { 
-    0% { 
-        opacity: 0; 
-        transform: translateX(-20px); 
-    } 
-    100% { 
-        opacity: 1; 
-        transform: translateX(0); 
-    } 
-} 
-.fadeInLeftShort { 
-    opacity: 0; 
-    -webkit-transform: translateX(-20px);  
-    transform: translateX(-20px); 
-}
-.fadeInLeftShort.go { 
-    -webkit-animation-name: fadeInLeftShort; 
-    animation-name: fadeInLeftShort; 
-}
-
-	</style>
-
-
 
  		<style>
 		  @font-face {
 			font-family: 'Konexy';
-			src: url('{{ 'KonexyBoldExpanded.woff2' | asset_url }}') format('woff2'),
-				url('{{ 'KonexyBoldExpanded.woff' | asset_url }}') format('woff');
+			 src: url('https://cdn.shopify.com/s/files/1/0013/0731/2174/t/11/assets/KonexyBoldExpanded.woff2') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0013/0731/2174/t/11/assets/KonexyBoldExpanded.woff') format('woff');
 					font-weight: bold;
 				font-style: normal;
 				font-display: swap;
@@ -1886,8 +39,8 @@
 	} 
 @font-face {
     font-family: 'Konexy Bold Expanded';
-    src: url('{{ 'KonexyBoldExpanded.woff2' | asset_url }}') format('woff2'),
-        url('{{ 'KonexyBoldExpanded.woff' | asset_url }}') format('woff');
+    src: url('https://cdn.shopify.com/s/files/1/0013/0731/2174/t/11/assets/KonexyBoldExpanded.woff2') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0013/0731/2174/t/11/assets/KonexyBoldExpanded.woff') format('woff');
           	font-weight: bold;
 		font-style: normal;
 		font-display: swap;
@@ -4861,7 +3014,7 @@ img.product-single__thumbnail-image {
     height: 100% !important;
     border: 1px solid;
 }
-.sec1_down_lt.animated.fadeInLeftShort.go {
+.sec1_down_lt.animated1.fadeInLeftShort.go {
     padding: 0 15px 0 15px;
 }
 .bigtext {
@@ -5010,8 +3163,45 @@ p.togather {
 
 	
 		  </style>
-		</head>
-		<body cz-shortcut-listen="true">
+		
+<?php
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
+
+
+    $productnames3=array('THYROZINE 3 Bottles ');
+$sku3=array('THYROZINE');
+$price3=array(39.00);
+$qty3=array(3);
+$shipping3=array(0);
+$subscription3=array(0);
+$monthly3=array(117);
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
+
+    $productnames6=array('THYROZINE 6 Bottles');
+$sku6=array('THYROZINE');
+$price6=array(29.00);
+$qty6=array(6);
+$shipping6=array(0);
+$subscription6=array(0);
+$monthly6=array(117);
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
+
+$productnames1=array('THYROZINE 1 Bottles');
+$sku1=array('THYROZINE');
+$price1=array(49);
+$qty1=array(1);
+$shipping1=array(0);
+$subscription1=array(0);
+$monthly1=array(49);
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
+
+
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
+	
 
 		<main>
 
@@ -5020,7 +3210,7 @@ p.togather {
 		<section class="hero" id="overview">
 
 
-		<div class="hero_cont animatedParent">
+		<div class="hero_cont animated1Parent1">
 
 
 		<div class="hero_txt">
@@ -5081,14 +3271,14 @@ p.togather {
 		<div class="container">
 		<div class="sec1_up">
 		<div class="row">
-		<div class="col-md-5 animatedParent">
-		<div class="sec1_up_lt animated fadeInLeftShort">
+		<div class="col-md-5">
+		<div class="sec1_up_lt">
 
 		<div class="sec1_video" style="position:relative;"><img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/secondrights.png?v=1632922251"></div>
 		</div>
 		</div>
-		<div class="col-md-7 animatedParent">
-		<div class="sec1_up_rgt animated fadeInRight">
+		<div class="col-md-7 animated1Parent1">
+		<div class="sec1_up_rgt animated1 fadeInRight">
 		<p class="txt1 text-uppercase">Premium Protein = Premium Results</p>
 		<p class="txt2">Losing weight and building muscle doesn’t have to be complicated.
 		  In fact, when you follow the science it’s actually pretty simple.
@@ -5111,8 +3301,8 @@ p.togather {
 		</section>
 		<section class="sec3 ">
 		<div class="container text-center">
-		<div class="row justify-content-center animatedParent">
-		<div class="col-md-12 animated fadeInDownShort go">
+		<div class="row justify-content-center animated1Parent1">
+		<div class="col-md-12 animated1 fadeInDownShort go">
 		<p class="text-uppercase txt1">Here’s What People<br class="show_mob"><br> Are Saying!</p>
 		<p class="sbtxt">Dont just take our words for it.Hear it directly form our happy clients.</p>
 
@@ -5169,14 +3359,14 @@ p.togather {
 		</section>
 
 		<section class="blackbg">
-		<div class="container animatedParent">
+		<div class="container animated1Parent1">
 		<p class="txt1 text-uppercase text-center">
 		Fuel Your Workouts And Your Recovery With The Most Advanced Protein On The Market And Discover The Real Power Of Protein
 		</p>
 
 
 
-		<div class="row steps animated fadeInDownShort go">
+		<div class="row steps animated1 fadeInDownShort go">
 		<div class="col-md-6">
 		<img id="myImage" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/dcs.png?v=1632920656">
 
@@ -5209,8 +3399,8 @@ p.togather {
 		<div class="sec1_down_box">
 		<div class="container">
 		<div class="sec1_down">
-		<!--div class="row animatedParent">
-		  <div class="container animated fadeInDownShort go">
+		<!--div class="row animated1Parent1">
+		  <div class="container animated1 fadeInDownShort go">
 			<div class="col-md-7">
 			<p class="txt1 text-uppercase">Why Most Protein Sources Are Flawed
 		</p>
@@ -5218,8 +3408,8 @@ p.togather {
 			</div>
 			</div-->
 		<div class="row">
-		<div class="col-md-7 animatedParent">
-		<div class="sec1_down_lt animated fadeInLeftShort">
+		<div class="col-md-7 animated1Parent1">
+		<div class="sec1_down_lt animated1 fadeInLeftShort">
 		<p class="txt1 text-uppercase">Why Most Protein Sources Are Flawed
 		</p>
 		<p class="txt2">The majority of protein supplements on the market are pretty much worthless.
@@ -5233,7 +3423,7 @@ p.togather {
 		</p>
 		</div>
 		</div>
-		<div class="col-md-5 pr-0 text-right animatedParent ">
+		<div class="col-md-5 pr-0 text-right animated1Parent1 ">
 		<div class="sec1_down_rgt ">
 		<img alt="Mike Tyson" class="img-fluid d-block ml-auto lazy" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean-dc-img.png?v=1635344338">
 		</div>
@@ -5247,14 +3437,14 @@ p.togather {
 
 
 		<section class="sec2" id="benefits">
-		<div class="container animatedParent">
-		<p class="text-center text-uppercase txt1 animated fadeInDownShort">Introducing</p>
+		<div class="container animated1Parent1">
+		<p class="text-center text-uppercase txt1 animated1 fadeInDownShort">Introducing</p>
 		<p class="headngintro">ProLean</p>
 		<p class="bigtext">Premium Protein for people <br>who demand the best quality <br>for their money.
 		</p>
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3proline.png?v=1635157037">
 
-			<div class="row animatedParent">
+			<div class="row animated1Parent1">
 			
 			
 			<div class="col-md-4">
@@ -5347,8 +3537,8 @@ p.togather {
 
           <section class="sec30 ">
 		<div class="container text-center">
-		<div class="row justify-content-center animatedParent">
-		<div class="col-md-10 animated fadeInDownShort">
+		<div class="row justify-content-center animated1Parent1">
+		<div class="col-md-10 animated1 fadeInDownShort">
 		<p class="text-uppercase txt1">Why Prolean Is The Most <br class="show_mob"><br>Advanced Protein On The Market</p>
 		<p>ProLean is made with 100% all-natural ingredients and includes 5 powerful protein sources along with glutamine to provide a superior protein delivery system that gives your body the protein it needs to maximize weight loss, increase muscle growth, accelerate recovery and control your appetite. It was designed to provide extra fat burning and muscle-building power WITHOUT an ounce of extra work and WITHOUT starving yourself. 
 		</p>
@@ -5366,12 +3556,12 @@ p.togather {
 		</div>
 		</section>
 		<section class="prework">
-		<div class="container animated fadeInDownShort go">
+		<div class="container animated1 fadeInDownShort go">
 
 
 		<p class="textpro">Wondering if ProLean is a good for you?</p>
 		<p class="text3">“ProLean is for you if”...</p>
-		<div class="row prorow animatedParent">
+		<div class="row prorow animated1Parent1">
 		<div class="col-md-5">
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean.png?v=1635156857">
 		</div>
@@ -5389,14 +3579,14 @@ p.togather {
 
 
 		<section class="sec2" id="benefits">
-		<div class="container animatedParent">
-		<p class="text-center text-uppercase txt1 animated fadeInDownShort go">BENEFITS OF</p>
+		<div class="container animated1Parent1">
+		<p class="text-center text-uppercase txt1 animated1 fadeInDownShort go">BENEFITS OF</p>
 
 		<p class="headngintro">ProLean...</p>
 		<div class="sec2_cont">
 		<div class="row">
-		<div class="col-md-6 order-2 order-md-1 animatedParent">
-		<div class="sec2_lt animated fadeInDownShort go">
+		<div class="col-md-6 order-2 order-md-1 animated1Parent1">
+		<div class="sec2_lt animated1 fadeInDownShort go">
 		<p class="bigtextleft"> ProLean Was Specifically Designed To Accelerate Fat Loss, And Boost Muscle Growth While Enhancing Recovery…</p>
 		<p>It was designed to provide extra fat burning and muscle-building power WITHOUT an ounce of extra work and WITHOUT starving yourself. ProLean has become the go-to protein source for thousands of people across the country who demand the best quality for their money. 
 		There’s simply nothing more effective at melting body fat, building lean healthy muscle, and boosting your energy than ProLean.
@@ -5465,8 +3655,8 @@ p.togather {
 
 		<section class="sec3 ">
 		<div class="container text-center">
-		<div class="row justify-content-center animatedParent">
-		<div class="col-md-12 animated fadeInDownShort go">
+		<div class="row justify-content-center animated1Parent1">
+		<div class="col-md-12 animated1 fadeInDownShort go">
 		<p class="text-uppercase txt1">Here’s What People<br class="show_mob"><br> Are Saying!</p>
 		<p class="sbtxt">Dont just take our words for it.Hear it directly form our happy clients.</p>
 
@@ -5525,7 +3715,7 @@ p.togather {
 		</section>
 
 		<section class="blackbgsec">
-		<div class="container animated fadeInDownShort go">
+		<div class="container animated1 fadeInDownShort go">
 		<p class="txt1 text-uppercase text-center">
 		Every bottle of Pro Lean is made right <br>here in the United States in a <br>GMP-certified facility.   </p>
 
@@ -5566,8 +3756,8 @@ p.togather {
 
 		<section class="sec3 ">
 		<div class="container text-center">
-		<div class="row justify-content-center animatedParent">
-		<div class="col-md-12 animated fadeInDownShort go">
+		<div class="row justify-content-center animated1Parent1">
+		<div class="col-md-12 animated1 fadeInDownShort go">
 		<p class="text-uppercase txt1">Here’s What People<br class="show_mob"><br> Are Saying!</p>
 		<p class="sbtxt">Dont just take our words for it.Hear it directly form our happy clients.</p>
 
@@ -5625,7 +3815,7 @@ p.togather {
 		</section>
 		<section class="secblack">
 		<div class="container text-center">
-		<div class="row justify-content-center animatedParent">
+		<div class="row justify-content-center animated1Parent1">
 		<div class="col-md-11">
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Grey-Logo.png?v=1632920656">
 		<p class="text-uppercase txt1">Limited Supply...</p>
@@ -5653,8 +3843,8 @@ Don’t let another day go by without seeing how the difference ProLean can make
 
 		<section class="secgray">
 		<div class="container text-center">
-		<div class="row justify-content-center animatedParent">
-		<div class="col-md-10 animated fadeInDownShort">
+		<div class="row justify-content-center animated1Parent1">
+		<div class="col-md-10 animated1 fadeInDownShort">
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/100percent.png?v=1632920656">
 		<p class="text-uppercase txt1">You’re Going To Love ProLean We Guarantee It!
 
@@ -5818,12 +4008,192 @@ Don’t let another day go by without seeing how the difference ProLean can make
 
 		
 		  <div id="offer-divnew">
-		  {% section 'product-nitro' %}
+		    <div class="section6" id="table-section">
+        <div class="container">
+            <div class="row">
+                <div class="tabless-sections clearfix">
+                    <div id="offer-div" class="desktop-tables">
+                        <div class="table-section">
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>SAMPLER PACKAGE</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_e3e17529-f3ee-4932-9744-7961f62bd494.svg?v=1607087653" style="width:100%;">
+                                        <div class="centered">
+                                            <p>1 Bottle</p>
+                                            <h3>30 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img src="https://funnels.liferenu.com/images/1-Bottle.png">
+                                        <div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$89</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$49</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$49.00 EACH</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                       <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-sm-4 bestsller">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>BEST SELLER</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width:100%;">
+                                        <div class="centered">
+                                            <p>6 Bottle</p>
+                                            <h3>6 MONTH SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img src="/images/6-Bottles.png">
+                                        <div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
+                                        </div>
+                                    </div>
+                                                                        <div class="price-cut">
+                                        <h4>Regular Price:$534</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$174</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$29 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>MOST POPULAR</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b88f06f9-06b9-4bcc-9d5c-d65c8c55a92f.svg?v=1607088048" style="width:100%;">
+                                        <div class="centered">
+                                            <p>3 Bottle</p>
+                                            <h3>90 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img src="/images/3-Bottles.png">
+                                        <div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-2.svg?v=1606988442">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$267</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$117</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$39 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                       <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
+
 		  </div>
 	<section class="sec3 ">
 		<div class="container text-center">
-		<div class="row justify-content-center animatedParent">
-		<div class="col-md-12 animated fadeInDownShort go">
+		<div class="row justify-content-center animated1Parent1">
+		<div class="col-md-12 animated1 fadeInDownShort go">
 		<p class="text-uppercase txt1">Here’s What People<br class="show_mob"><br> Are Saying!</p>
 		<p class="sbtxt">Dont just take our words for it.Hear it directly form our happy clients.</p>
 
