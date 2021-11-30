@@ -557,7 +557,7 @@ div.rc_block__type {
 	.hero_cont_box ul {
 		margin-left: 37px;
 	}
-	.hero .fadeInDownShort{
+	.hero .fade1InDownShort{
 		opacity: 1;
 		-webkit-transform: none;
 		transform: none;
@@ -3014,7 +3014,7 @@ img.product-single__thumbnail-image {
     height: 100% !important;
     border: 1px solid;
 }
-.sec1_down_lt.animated1.fadeInLeftShort.go {
+.sec1_down_lt.animated1.fade1InLeftShort.go {
     padding: 0 15px 0 15px;
 }
 .bigtext {
@@ -3278,7 +3278,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		</div>
 		</div>
 		<div class="col-md-7 animated1Parent1">
-		<div class="sec1_up_rgt animated1 fadeInRight">
+		<div class="sec1_up_rgt animated1 fade1InRight1">
 		<p class="txt1 text-uppercase">Premium Protein = Premium Results</p>
 		<p class="txt2">Losing weight and building muscle doesn’t have to be complicated.
 		  In fact, when you follow the science it’s actually pretty simple.
@@ -3302,7 +3302,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<section class="sec3 ">
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
-		<div class="col-md-12 animated1 fadeInDownShort go">
+		<div class="col-md-12 animated1 fade1InDownShort go">
 		<p class="text-uppercase txt1">Here’s What People<br class="show_mob"><br> Are Saying!</p>
 		<p class="sbtxt">Dont just take our words for it.Hear it directly form our happy clients.</p>
 
@@ -3366,7 +3366,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 
 
-		<div class="row steps animated1 fadeInDownShort go">
+		<div class="row steps animated1 fade1InDownShort go">
 		<div class="col-md-6">
 		<img id="myImage" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/dcs.png?v=1632920656">
 
@@ -3400,7 +3400,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<div class="container">
 		<div class="sec1_down">
 		<!--div class="row animated1Parent1">
-		  <div class="container animated1 fadeInDownShort go">
+		  <div class="container animated1 fade1InDownShort go">
 			<div class="col-md-7">
 			<p class="txt1 text-uppercase">Why Most Protein Sources Are Flawed
 		</p>
@@ -3409,7 +3409,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 			</div-->
 		<div class="row">
 		<div class="col-md-7 animated1Parent1">
-		<div class="sec1_down_lt animated1 fadeInLeftShort">
+		<div class="sec1_down_lt animated1 fade1InLeftShort">
 		<p class="txt1 text-uppercase">Why Most Protein Sources Are Flawed
 		</p>
 		<p class="txt2">The majority of protein supplements on the market are pretty much worthless.
@@ -3438,7 +3438,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<section class="sec2" id="benefits">
 		<div class="container animated1Parent1">
-		<p class="text-center text-uppercase txt1 animated1 fadeInDownShort">Introducing</p>
+		<p class="text-center text-uppercase txt1 animated1 fade1InDownShort">Introducing</p>
 		<p class="headngintro">ProLean</p>
 		<p class="bigtext">Premium Protein for people <br>who demand the best quality <br>for their money.
 		</p>
@@ -3538,7 +3538,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
           <section class="sec30 ">
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
-		<div class="col-md-10 animated1 fadeInDownShort">
+		<div class="col-md-10 animated1 fade1InDownShort">
 		<p class="text-uppercase txt1">Why Prolean Is The Most <br class="show_mob"><br>Advanced Protein On The Market</p>
 		<p>ProLean is made with 100% all-natural ingredients and includes 5 powerful protein sources along with glutamine to provide a superior protein delivery system that gives your body the protein it needs to maximize weight loss, increase muscle growth, accelerate recovery and control your appetite. It was designed to provide extra fat burning and muscle-building power WITHOUT an ounce of extra work and WITHOUT starving yourself. 
 		</p>
@@ -3556,7 +3556,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		</div>
 		</section>
 		<section class="prework">
-		<div class="container animated1 fadeInDownShort go">
+		<div class="container animated1 fade1InDownShort go">
 
 
 		<p class="textpro">Wondering if ProLean is a good for you?</p>
@@ -3580,13 +3580,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<section class="sec2" id="benefits">
 		<div class="container animated1Parent1">
-		<p class="text-center text-uppercase txt1 animated1 fadeInDownShort go">BENEFITS OF</p>
+		<p class="text-center text-uppercase txt1 animated1 fade1InDownShort go">BENEFITS OF</p>
 
 		<p class="headngintro">ProLean...</p>
 		<div class="sec2_cont">
 		<div class="row">
 		<div class="col-md-6 order-2 order-md-1 animated1Parent1">
-		<div class="sec2_lt animated1 fadeInDownShort go">
+		<div class="sec2_lt animated1 fade1InDownShort go">
 		<p class="bigtextleft"> ProLean Was Specifically Designed To Accelerate Fat Loss, And Boost Muscle Growth While Enhancing Recovery…</p>
 		<p>It was designed to provide extra fat burning and muscle-building power WITHOUT an ounce of extra work and WITHOUT starving yourself. ProLean has become the go-to protein source for thousands of people across the country who demand the best quality for their money. 
 		There’s simply nothing more effective at melting body fat, building lean healthy muscle, and boosting your energy than ProLean.
@@ -3656,7 +3656,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<section class="sec3 ">
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
-		<div class="col-md-12 animated1 fadeInDownShort go">
+		<div class="col-md-12 animated1 fade1InDownShort go">
 		<p class="text-uppercase txt1">Here’s What People<br class="show_mob"><br> Are Saying!</p>
 		<p class="sbtxt">Dont just take our words for it.Hear it directly form our happy clients.</p>
 
@@ -3715,7 +3715,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		</section>
 
 		<section class="blackbgsec">
-		<div class="container animated1 fadeInDownShort go">
+		<div class="container animated1 fade1InDownShort go">
 		<p class="txt1 text-uppercase text-center">
 		Every bottle of Pro Lean is made right <br>here in the United States in a <br>GMP-certified facility.   </p>
 
@@ -3757,7 +3757,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<section class="sec3 ">
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
-		<div class="col-md-12 animated1 fadeInDownShort go">
+		<div class="col-md-12 animated1 fade1InDownShort go">
 		<p class="text-uppercase txt1">Here’s What People<br class="show_mob"><br> Are Saying!</p>
 		<p class="sbtxt">Dont just take our words for it.Hear it directly form our happy clients.</p>
 
@@ -3844,7 +3844,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
 		<section class="secgray">
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
-		<div class="col-md-10 animated1 fadeInDownShort">
+		<div class="col-md-10 animated1 fade1InDownShort">
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/100percent.png?v=1632920656">
 		<p class="text-uppercase txt1">You’re Going To Love ProLean We Guarantee It!
 
@@ -4193,7 +4193,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
 	<section class="sec3 ">
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
-		<div class="col-md-12 animated1 fadeInDownShort go">
+		<div class="col-md-12 animated1 fade1InDownShort go">
 		<p class="text-uppercase txt1">Here’s What People<br class="show_mob"><br> Are Saying!</p>
 		<p class="sbtxt">Dont just take our words for it.Hear it directly form our happy clients.</p>
 
