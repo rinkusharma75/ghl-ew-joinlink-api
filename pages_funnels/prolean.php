@@ -765,7 +765,7 @@ section.bgs p {
     min-height: 156px;
     padding: 12px 20px 12px 20px;
     border-radius: 3px;
-	margin-top:-45px;
+	margin-top:0px;
 }
 .bgs{background:url('https://cdn.shopify.com/s/files/1/0013/0731/2174/files/meet-the-team-ng.png?v=1632920656');    
 padding: 87px 0 80px 0;
@@ -3234,16 +3234,16 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		</p>
 		<ul class="list-unstyled prod_overview">
 		<li>
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/muscle_cb963039-75b1-4b0b-bbad-16e7b9562413.svg?v=1632920656" alt="Arrow" class="arw_img">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/muscle_cb963039-75b1-4b0b-bbad-16e7b9562413.svg?v=1632920656" alt="Arrow" class="arw_img">
 		<span class="text-uppercase1">5 unique protein sources to flood your body with highly absorbable protein</span>
 		</li>
 		<li>
 
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/male-gym.svg?v=1632920656" alt="Arrow" class="arw_img">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/male-gym.svg?v=1632920656" alt="Arrow" class="arw_img">
 		<span class="text-uppercase1">Enhances your workouts, fills you with usable and sustainable  energy and amplifies recovery</span>
 		</li>
 		<li>
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/lose-weight.svg?v=1632920656" alt="Arrow" class="arw_img">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/lose-weight.svg?v=1632920656" alt="Arrow" class="arw_img">
 
 		<span class="text-uppercase1">Maximizes weight loss, increases muscle growth, accelerates and controls your appetite</span>
 		</li>
@@ -3255,7 +3255,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<div class="col-md-5">
 		<div class="bnrimage">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793">
 		</div>
 		</div>
 
@@ -3274,7 +3274,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<div class="col-md-5">
 		<div class="sec1_up_lt">
 
-		<div class="sec1_video" style="position:relative;"><img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/secondrights.png?v=1632922251"></div>
+		<div class="sec1_video" style="position:relative;"><img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/secondrights.png?v=1632922251"></div>
 		</div>
 		</div>
 		<div class="col-md-7 animated1Parent1">
@@ -3309,7 +3309,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<div class="row testimonials">
 		<div class="col-md-4">
 	<div class="boxes">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3473-modified_ece1bc38-9fb2-4ff9-805d-918c5be0e75b.png?v=1634216951">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3473-modified_ece1bc38-9fb2-4ff9-805d-918c5be0e75b.png?v=1634216951">
 		<p>“Best protein I’ve ever used. You can really feel the difference. I  just feel healthier after I take it.”
       </p>
 		<br/>
@@ -3322,7 +3322,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<div class="col-md-4">
 		<div class="boxes">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3476-modified_30a10987-16a0-4f23-ad0d-79069a745985.png?v=1634216951">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3476-modified_30a10987-16a0-4f23-ad0d-79069a745985.png?v=1634216951">
 		<p>“This protein works. I’ve always taken protein but couldn’t really tell if  it was working. Yours is different, I can actually see and feel a huge difference in my body. ”
 </p>
 		<br/>
@@ -3332,7 +3332,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		</div>
 		<div class="col-md-4">
 	<div class="boxes">
-<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3475-modified_1_f9c52767-1921-4636-9deb-dcf322c8c09c.png?v=1634216951
+<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3475-modified_1_f9c52767-1921-4636-9deb-dcf322c8c09c.png?v=1634216951
 		">
  <p>
    “Tastes great, mixes easily and doesn’t make me feel bloated or gassy. That alone makes this a great protein, but I’m definitely leaner too which is awesome.”
@@ -3368,7 +3368,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<div class="row steps animated1 fade1InDownShort go">
 		<div class="col-md-6">
-		<img id="myImage" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/dcs.png?v=1632920656">
+		<img class="img-responsive"  id="myImage" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/dcs.png?v=1632920656">
 
 		</div>
 		<div class="col-md-6">
@@ -3425,7 +3425,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		</div>
 		<div class="col-md-5 pr-0 text-right animated1Parent1 ">
 		<div class="sec1_down_rgt ">
-		<img alt="Mike Tyson" class="img-fluid d-block ml-auto lazy" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean-dc-img.png?v=1635344338">
+		<img class="img-responsive"  alt="Mike Tyson" class="img-fluid d-block ml-auto lazy" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean-dc-img.png?v=1635344338">
 		</div>
 		</div>
 		</div>
@@ -3442,14 +3442,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<p class="headngintro">ProLean</p>
 		<p class="bigtext">Premium Protein for people <br>who demand the best quality <br>for their money.
 		</p>
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3proline.png?v=1635157037">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3proline.png?v=1635157037">
 
 			<div class="row animated1Parent1">
 			
 			
 			<div class="col-md-4">
 			<div class="innercol">
-<!-- 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/img1-testimonial.png?v=1632920656"> -->
+<!-- 		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/img1-testimonial.png?v=1632920656"> -->
 		<p>
 		3 sources of whey protein for short, medium and long term protein needs
 		</p>
@@ -3458,7 +3458,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		</div>	
 			<div class="col-md-4">
 			<div class="innercol">
-<!-- 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/img1-testimonial.png?v=1632920656"> -->
+<!-- 		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/img1-testimonial.png?v=1632920656"> -->
 		<p>Casein protein delivers amino acids to your body for up to 12 hours</p>
 
 		</div>
@@ -3467,7 +3467,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<div class="col-md-4">
 		<div class="innercol">
-<!-- 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/img1-testimonial.png?v=1632920656"> -->
+<!-- 		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/img1-testimonial.png?v=1632920656"> -->
 		<p>Glutamine to enhance nitrogen transport and aid in protein delivery</p>
 		</div>
 
@@ -3563,7 +3563,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<p class="text3">“ProLean is for you if”...</p>
 		<div class="row prorow animated1Parent1">
 		<div class="col-md-5">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean.png?v=1635156857">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean.png?v=1635156857">
 		</div>
 		<div class="col-md-7">
 		<ul>
@@ -3595,7 +3595,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<div class="burn">
 		<div class="title d-flex justify-content-between">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/LifeRenu_2.svg?v=1633522592">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/LifeRenu_2.svg?v=1633522592">
 
 		<p class="text-uppercase d-none d-md-block">Go longer & stronger </p>
 		</div>
@@ -3609,7 +3609,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		</div>
 		<div class="build">
 		<div class="title d-flex justify-content-between">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/LifeRenu_1.svg?v=1633522592">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/LifeRenu_1.svg?v=1633522592">
 		<p class="text-uppercase d-none d-md-block">Increase Performance</p>
 		</div>
 		<p class="text-uppercase d-block d-md-none">Increase Performance</p>
@@ -3622,7 +3622,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<div class="build">
 		<div class="title d-flex justify-content-between">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/LifeRenu.svg?v=1633522592">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/LifeRenu.svg?v=1633522592">
 		<p class="text-uppercase d-none d-md-block">Boost Performance </p>
 		</div>
 		<p class="text-uppercase d-block d-md-none">Boost Performance </p>
@@ -3634,15 +3634,15 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<div class="btntry">
 		<button onclick="myFunction();"class="cta_btn sec2_btn text-uppercase">Try It Today</button><br/>
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Under_Button_SSL.svg?v=1633522485" class="ssls">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Under_Button_SSL.svg?v=1633522485" class="ssls">
 		</div>
 		</div>
 		</div>
 		<div class="col-md-6 order-1 order-md-2">
 		<div class="sec2_rgt">
-		<img alt="Build Burn" class="img-fluid d-block ml-auto burn_build lazy" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/build_burn_white.png?v=1632922394">
+		<img class="img-responsive"  alt="Build Burn" class="img-fluid d-block ml-auto burn_build lazy" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/build_burn_white.png?v=1632922394">
 		<div class="sec2_canvas_block">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/plr.png?v=1635157317">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/plr.png?v=1635157317">
 		</div>
 
 		</div>
@@ -3723,7 +3723,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 		<div class="row steps">
 		<div class="col-md-6">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolenans.png?v=1635157072">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolenans.png?v=1635157072">
 
 		</div>
 		<div class="col-md-6">
@@ -3817,7 +3817,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
 		<div class="col-md-11">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Grey-Logo.png?v=1632920656">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Grey-Logo.png?v=1632920656">
 		<p class="text-uppercase txt1">Limited Supply...</p>
 		<!--p class="txt2">If you don’t see the 3 bottle or 6 bottle options below, that means we are running very low on inventory and we need to limit current orders of ProLEAN to just 1 bottle per customer.
 		 </p>
@@ -3845,7 +3845,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
 		<div class="col-md-10 animated1 fade1InDownShort">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/100percent.png?v=1632920656">
+		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/100percent.png?v=1632920656">
 		<p class="text-uppercase txt1">You’re Going To Love ProLean We Guarantee It!
 
 		</p>
@@ -4020,7 +4020,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                         <h3>SAMPLER PACKAGE</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_e3e17529-f3ee-4932-9744-7961f62bd494.svg?v=1607087653" style="width:100%;">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_e3e17529-f3ee-4932-9744-7961f62bd494.svg?v=1607087653" style="width:100%;">
                                         <div class="centered">
                                             <p>1 Bottle</p>
                                             <h3>30 DAY SUPPLY</h3>
@@ -4028,9 +4028,9 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="https://funnels.liferenu.com/images/1-Bottle.png">
+                                        <img class="img-responsive"  src="https://funnels.liferenu.com/images/1-Bottle.png">
                                         <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
+                                            <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
                                         </div>
                                     </div>
                                     
@@ -4046,7 +4046,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -4055,7 +4055,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -4067,7 +4067,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                        <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
                                     </div>
                                 </div>
                             </div>
@@ -4079,7 +4079,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                         <h3>BEST SELLER</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width:100%;">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width:100%;">
                                         <div class="centered">
                                             <p>6 Bottle</p>
                                             <h3>6 MONTH SUPPLY</h3>
@@ -4087,9 +4087,9 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="/images/6-Bottles.png">
+                                        <img class="img-responsive"  src="/images/6-Bottles.png">
                                         <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
+                                            <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
                                         </div>
                                     </div>
                                                                         <div class="price-cut">
@@ -4104,7 +4104,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -4113,7 +4113,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -4125,7 +4125,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                         <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
                                     </div>
                                 </div>
                             </div>
@@ -4137,7 +4137,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                         <h3>MOST POPULAR</h3>
                                     </div>
                                     <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b88f06f9-06b9-4bcc-9d5c-d65c8c55a92f.svg?v=1607088048" style="width:100%;">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b88f06f9-06b9-4bcc-9d5c-d65c8c55a92f.svg?v=1607088048" style="width:100%;">
                                         <div class="centered">
                                             <p>3 Bottle</p>
                                             <h3>90 DAY SUPPLY</h3>
@@ -4145,9 +4145,9 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     </div>
 
                                     <div class="bottle-img">
-                                        <img src="/images/3-Bottles.png">
+                                        <img class="img-responsive"  src="/images/3-Bottles.png">
                                         <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-2.svg?v=1606988442">
+                                            <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-2.svg?v=1606988442">
                                         </div>
                                     </div>
                                     
@@ -4163,7 +4163,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     <div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
                                             </div>
                                             <div class="free-text">
                                                 <p>FREE Shipping (USA Only)</p>
@@ -4172,7 +4172,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
 
                                         <div class="right-day">
                                             <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
                                             </div>
                                             <div class="free-text">
                                                 <p>60 Day Money Back Guarantee</p>
@@ -4184,7 +4184,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
                                     </div>
                                 </div>
                             </div>
