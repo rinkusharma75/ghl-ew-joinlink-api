@@ -10,6 +10,7 @@
 	    <link href="{{ 'KonexyBoldExpanded.woff2' | asset_url }}" rel="stylesheet"> 
 	    <link href="{{ 'KonexyBoldExpanded.woff' | asset_url }}" rel="stylesheet"> 
 		
+
 <style>
 	/*animations*/
 
