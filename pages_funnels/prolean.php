@@ -295,6 +295,64 @@ button .fa {
 		right: 0;
 		z-index: 99;
 	}
+	.free-shop {
+    margin-top: 20px !important;
+    width: 76%;
+    margin: 0 auto;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    margin-bottom: 30px;
+}
+.left-free {
+    width: 50%;
+    float: left;
+    text-align: center;
+}.free-text {
+    width: 85%;
+    margin: 0 auto;
+        margin-top: 0px;
+    margin-top: 11px;
+}
+.free-text {
+    width: 85%;
+    margin: 0 auto;
+        margin-top: 0px;
+    margin-top: 11px;
+}
+.free-text p {
+    font-weight: 600;
+}
+.right-day {
+    width: 50%;
+    float: left;
+    text-align: center;
+}
+.add-btns a {
+    background-color: #ff7900;
+    color: #fff;
+    padding: 9px 32px;
+    border-radius: 3px;
+    font-size: 21px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.add-btns a span {
+    margin-right: 10px;
+}
+.add-btns i {
+    color: #fff;
+    font-size: 20px;
+}
+.add-btns {
+    text-align: center;
+    margin: 18px 0px 30px;
+}
+.card-icons img {
+    width: 75%;
+}
+.card-icons {
+    text-align: center;
+}
 .product-single__meta {
     margin-top: 60px;
 }
@@ -823,9 +881,9 @@ padding: 87px 0 80px 0;
 	}
 
 	.sec2 .sec2_lt .sec2_txt{
-		color: #A7BEC3;
-		font-size: 1.1125rem;
-		line-height: 1.25rem;
+		color: #fff;
+font-size: 20px;
+line-height: 28px;
 		margin-top: 1.5rem;
 		font-family: 'Lato', sans-serif !important;
 	}
@@ -3168,8 +3226,8 @@ p.togather {
     unset($_SESSION['cartcount']);
 
 
-    $productnames3=array('PROLEAN 3 Bottles ');
-$sku3=array('prolean');
+    $productnames3=array('THYROZINE 3 Bottles ');
+$sku3=array('THYROZINE');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
@@ -3177,8 +3235,8 @@ $subscription3=array(0);
 $monthly3=array(117);
 $ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
-    $productnames6=array('PROLEAN 6 Bottles');
-$sku6=array('prolean');
+    $productnames6=array('THYROZINE 6 Bottles');
+$sku6=array('THYROZINE');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
@@ -3186,15 +3244,15 @@ $subscription6=array(0);
 $monthly6=array(117);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
 
-$productnames1=array('PROLEAN 1 Bottles');
-$sku1=array('prolean');
+$productnames1=array('THYROZINE 1 Bottles');
+$sku1=array('THYROZINE');
 $price1=array(49);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/prolean-co';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
