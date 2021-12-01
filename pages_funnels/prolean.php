@@ -251,9 +251,7 @@ button .fa {
 #benefits {
     position: relative;
 }
-.sec2_canvas_block img {
-    position: fixed;
-}
+
 .btntry {
     text-align: center;
 }
@@ -3563,7 +3561,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<p class="text3">“ProLean is for you if”...</p>
 		<div class="row prorow animated1Parent1">
 		<div class="col-md-5">
-		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean.png?v=1635156857">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean.png?v=1635156857">
 		</div>
 		<div class="col-md-7">
 		<ul>
@@ -3600,7 +3598,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<p class="text-uppercase d-none d-md-block">Go longer & stronger </p>
 		</div>
 		<p class="text-uppercase d-block d-md-none">Go longer & stronger </p>
-		<div class="content">
+		<div class="content1">
 		<p class="testup">Whey protein concentrate provides a more complete nutrient profile and maintains the natural presence of cofactors, amino acids and essential nutrients.</p>
 		<p class="sec2_txt">Micellar Casein contains a rich spread of amino acids and it breaks down much more slowly than whey. 
 		This means it can deliver amino acids to your body for up to 12 hours! Making it a perfect bedtime protein.
@@ -3613,7 +3611,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<p class="text-uppercase d-none d-md-block">Increase Performance</p>
 		</div>
 		<p class="text-uppercase d-block d-md-none">Increase Performance</p>
-		<div class="content">
+		<div class="content1">
 		<p class="testup">Whey protein isolate is lower in carbs, fat, and lactose than other forms of whey. It’s also the purest form of whey protein and it’s super easy to digest.</p>
 		<p class="sec2_txt">Calcium Caseinate is a slow digesting protein source that provides a steady release of amino acids which helps to optimize muscle recovery and growth.</p>
 		</div>
@@ -3626,7 +3624,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<p class="text-uppercase d-none d-md-block">Boost Performance </p>
 		</div>
 		<p class="text-uppercase d-block d-md-none">Boost Performance </p>
-		<div class="content">
+		<div class="content1">
 		<p class="testup">Whey protein hydrolysate is essentially pre-digested, making it easier to absorb. It also contains more of the important key factors associated with protein synthesis.</p>
 		<p class="sec2_txt">Glutamine is the single most abundant amino acid in the body and aids in nitrogen transport. It helps move protein into the muscle cells in order to aid in muscle growth and recovery.</p>
 		</div>
@@ -3817,7 +3815,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
 		<div class="col-md-11">
-		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Grey-Logo.png?v=1632920656">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Grey-Logo.png?v=1632920656">
 		<p class="text-uppercase txt1">Limited Supply...</p>
 		<!--p class="txt2">If you don’t see the 3 bottle or 6 bottle options below, that means we are running very low on inventory and we need to limit current orders of ProLEAN to just 1 bottle per customer.
 		 </p>
@@ -3845,7 +3843,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
 		<div class="col-md-10 animated1 fade1InDownShort">
-		<img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/100percent.png?v=1632920656">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/100percent.png?v=1632920656">
 		<p class="text-uppercase txt1">You’re Going To Love ProLean We Guarantee It!
 
 		</p>
@@ -4030,7 +4028,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     <div class="bottle-img">
                                         <img class="img-responsive"  src="https://funnels.liferenu.com/images/1-Bottle.png">
                                         <div class="top-left">
-                                            <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
+                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
                                         </div>
                                     </div>
                                     
@@ -4064,7 +4062,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                       <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
                                         <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
@@ -4122,7 +4120,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
                                         <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
@@ -4181,7 +4179,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                       <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                       <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
                                         <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
@@ -4190,6 +4188,7 @@ Don’t let another day go by without seeing how the difference ProLean can make
                             </div>
 
 		  </div>
+		   </div></div></div></div></div></div>
 	<section class="sec3 ">
 		<div class="container text-center">
 		<div class="row justify-content-center animated1Parent1">
