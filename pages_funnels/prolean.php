@@ -3561,7 +3561,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ml-co-v5';
 		<p class="text3">“ProLean is for you if”...</p>
 		<div class="row prorow animated1Parent1">
 		<div class="col-md-5">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean.png?v=1635156857">
+		<img class="img-responsive" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/prolean.png?v=1635156857">
 		</div>
 		<div class="col-md-7">
 		<ul>
