@@ -240,7 +240,7 @@ button .fa {
     display: none !important;
 }
 .btntry img {
-    width: 40%;
+    width: 45%;
     margin-top: 6px;
 }
 .sec2 .sec2_rgt {
@@ -3621,7 +3621,7 @@ Enhanced Recovery And Repair Between Workouts</p>
 <p class="text-uppercase d-none d-md-block">Go longer & stronger </p>
 </div>
 <p class="text-uppercase d-block d-md-none">Go longer & stronger </p>
-<div class="content">
+<div class="content1">
 <p class="testup">Boost Nitric Oxide Production With Arginine Nitrate (NO3T)</p>
 <p class="sec2_txt">L-Citrulline boosts Nitric oxide levels and enhances blood flow, so you can go longer and stronger during your workouts and up the intensity.</p>
 </div>
@@ -3632,7 +3632,7 @@ Enhanced Recovery And Repair Between Workouts</p>
 <p class="text-uppercase d-none d-md-block">Increase Performance</p>
 </div>
 <p class="text-uppercase d-block d-md-none">Increase Performance</p>
-<div class="content">
+<div class="content1">
 <p class="testup">Ramp Up Your Pre-Workout Motivation With NeuroFactor™</p>
 <p class="sec2_txt">Beta Alanine increases exercise performance and delays fatigue...so you don’t have to slow down during your workouts or quit early.</p>
 </div>
@@ -3645,7 +3645,7 @@ Enhanced Recovery And Repair Between Workouts</p>
 <p class="text-uppercase d-none d-md-block">Boost Performance </p>
 </div>
 <p class="text-uppercase d-block d-md-none">Boost Performance </p>
-<div class="content">
+<div class="content1">
 <p class="testup">Increase cardiovascular health, enhance blood flow and boost exercise performance with BetaPower®	</p>
 <p class="sec2_txt">Caffeine for a natural surge of quick energy to get your workout started off on the right foot.</p>
 </div>
@@ -4658,7 +4658,23 @@ I’ve tried dozens of pre-workouts and I can honestly say that your’s is the 
 </div>
 </section>
 
-<footer>
+
+ <div class="container">
+  <script type="text/javascript"> (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0, e.src="//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";var t=document.getElementsByTagName("script")[0]; t.parentNode.insertBefore(e,t)})(); </script>
+
+<div class="yotpo yotpo-main-widget"
+data-product-id="6699141038126"
+data-price="Product Price"
+data-currency="Price Currency"
+data-name="Product Title"
+data-url="The url of your product page"
+data-image-url="The product image url"> 
+
+</div>
+  </div>
+  
+  
+  <footer>
         <div class="container">
             <div class="row">
                 <div class="footer-logo">
@@ -4676,19 +4692,6 @@ I’ve tried dozens of pre-workouts and I can honestly say that your’s is the 
             </div>
         </div>
     </footer>
- <div class="container">
-  <script type="text/javascript"> (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0, e.src="//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";var t=document.getElementsByTagName("script")[0]; t.parentNode.insertBefore(e,t)})(); </script>
-
-<div class="yotpo yotpo-main-widget"
-data-product-id="6699141038126"
-data-price="Product Price"
-data-currency="Price Currency"
-data-name="Product Title"
-data-url="The url of your product page"
-data-image-url="The product image url"> 
-
-</div>
-  </div>
 <script>
 function openModals1(){
 $("#rc_shipping_interval_frequency select").val("60").change();
