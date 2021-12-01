@@ -243,6 +243,9 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 634){
         $funnelFlow = array('','','prolean-oc');
         }
+	if($FunnelId == 636){
+        $funnelFlow = array('','','nitrofuel-oc');
+        }
 	# End funnel flows  
 	########################
 	
