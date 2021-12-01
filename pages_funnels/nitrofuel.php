@@ -3218,8 +3218,44 @@ p.togather {
 
 	
 		  </style>
-</head>
-<body cz-shortcut-listen="true">
+<?php
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
+
+
+    $productnames3=array('NITROFUEL 3 Bottles ');
+$sku3=array('NITROFUEL');
+$price3=array(39.00);
+$qty3=array(3);
+$shipping3=array(0);
+$subscription3=array(0);
+$monthly3=array(117);
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
+
+    $productnames6=array('NITROFUEL 6 Bottles');
+$sku6=array('NITROFUEL');
+$price6=array(29.00);
+$qty6=array(6);
+$shipping6=array(0);
+$subscription6=array(0);
+$monthly6=array(117);
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
+
+$productnames1=array('NITROFUEL 1 Bottles');
+$sku1=array('NITROFUEL');
+$price1=array(49);
+$qty1=array(1);
+$shipping1=array(0);
+$subscription1=array(0);
+$monthly1=array(49);
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/nitrofuel';
+
+
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
+	
 
 <main>
 
@@ -4373,10 +4409,197 @@ And Calcium Caseinate, another slow-digesting protein source that provides a ste
 
 </div>			
 		</div-->
-  <div id="offer-divnew">
-  {% section 'product-nitro' %}
-  </div>
-<section class="sec3 ">
+<div id="offer-divnew">
+		    <div class="section6" id="table-section">
+        <div class="container">
+            <div class="row">
+                <div class="tabless-sections clearfix">
+                    <div id="offer-div" class="desktop-tables">
+                        <div class="table-section">
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>SAMPLER PACKAGE</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_e3e17529-f3ee-4932-9744-7961f62bd494.svg?v=1607087653" style="width:100%;">
+                                        <div class="centered">
+                                            <p>1 Bottle</p>
+                                            <h3>30 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img class="img-responsive"  src="https://funnels.liferenu.com/images/1-Bottle.png">
+                                        <div class="top-left">
+                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$89</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$49</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$49.00 EACH</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-sm-4 bestsller">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>BEST SELLER</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width:100%;">
+                                        <div class="centered">
+                                            <p>6 Bottle</p>
+                                            <h3>6 MONTH SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img class="img-responsive"  src="/images/6-Bottles.png">
+                                        <div class="top-left">
+                                            <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
+                                        </div>
+                                    </div>
+                                                                        <div class="price-cut">
+                                        <h4>Regular Price:$534</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$174</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$29 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>MOST POPULAR</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b88f06f9-06b9-4bcc-9d5c-d65c8c55a92f.svg?v=1607088048" style="width:100%;">
+                                        <div class="centered">
+                                            <p>3 Bottle</p>
+                                            <h3>90 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img class="img-responsive"  src="/images/3-Bottles.png">
+                                        <div class="top-left">
+                                            <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-2.svg?v=1606988442">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$267</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$117</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$39 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                       <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img class="img-responsive"  src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
+
+		  </div>
+		   </div>
+		   </div>
+		   </div>
+		   </div>
+		   </div>
+		   </div>
+
+		   <section class="sec3 ">
 <div class="container text-center">
 <div class="row justify-content-center animated1Parent">
 <div class="col-md-12 animated1 fade1InDownShort go">
@@ -4435,7 +4658,24 @@ I’ve tried dozens of pre-workouts and I can honestly say that your’s is the 
 </div>
 </section>
 
-</main>
+<footer>
+        <div class="container">
+            <div class="row">
+                <div class="footer-logo">
+                    <img src="/css/footerlogo.png">
+                </div>
+                <div class="copyright">
+                    <p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
+                </div>
+                <div class="terms-list">
+                    <ul>
+                        <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+                        <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policys</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
  <div class="container">
   <script type="text/javascript"> (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0, e.src="//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";var t=document.getElementsByTagName("script")[0]; t.parentNode.insertBefore(e,t)})(); </script>
 
