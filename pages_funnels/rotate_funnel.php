@@ -246,6 +246,9 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 636){
         $funnelFlow = array('','','nitrofuel-oc');
         }
+	if($FunnelId == 637){
+        $funnelFlow = array('','','ff-vip-bundle');
+        }
 	# End funnel flows  
 	########################
 	
