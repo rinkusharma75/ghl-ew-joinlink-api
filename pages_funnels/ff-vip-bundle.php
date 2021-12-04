@@ -406,45 +406,43 @@ background:#51a122;
 
 	</style>
 
+<?php
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
 
-	<?php
-	/*Clear Cart*/
-	unset($_SESSION['cart']);
-	unset($_SESSION['cartcount']);
 
-
-	$productnames3=array('FEMALE FACTOR 3 Bottles ');
-$sku3=array('FEMALE-FACTOR');
+    $productnames3=array('FEMALE VIP BUNDLE 3 Bottles ');
+$sku3=array('FEMALE-VIP-BUNDLE');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png';
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
-	$productnames6=array('FEMALE FACTOR 6 Bottles');
-$sku6=array('FEMALE-FACTOR');
+    $productnames6=array('FEMALE VIP BUNDLE 6 Bottles');
+$sku6=array('FEMALE-VIP-BUNDLE');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
-$monthly6=array(174);
-$ProdImg6 = 'https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png';
+$monthly6=array(117);
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
 
-$productnames1=array('FEMALE FACTOR 1 Bottles');
-$sku1=array('FEMALE-FACTOR');
-$price1=array(49.00);
+$productnames1=array('FEMALE VIP BUNDLE 1 Bottles');
+$sku1=array('FEMALE-VIP-BUNDLE');
+$price1=array(49);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 
 
-
-	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
-	?>
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
 
 
 		<header id="headeer">
@@ -484,388 +482,380 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 	</div>
 
 
-		<div id="offer-div" style="display:none" class="desktop-tables new">
-			<div class="table-section">
-				<div class="container">
-					<div class="row">
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>SAMPLER PACKAGE</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
-									<div class="centered">
-										<p>1 Bottle</p>
-										<h3>30 DAY SUPPLY</h3>
-									</div>
-								</div>
+		 <div class="section6" id="table-section">
+        <div class="container">
+            <div class="row">
+                <div class="tabless-sections clearfix">
+                    <div id="offer-div" class="desktop-tables">
+                        <div class="table-section">
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>SAMPLER PACKAGE</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/box1.svg?v=1608111674" style="width:100%;">
+                                        <div class="centered">
+                                            <p>1 Bottle</p>
+                                            <h3>30 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
 
-								<div class="bottle-img">
-<!-- 									<img class="btlss1" src="/images/1-gluco.png"> -->
-									<img class="btlss1" src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png">
-									<div class="top-left">
-										<img src="/images/gsave40.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$49.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$49.00 PER BOTTLE</h3>
-								</div>
+                                    <div class="bottle-img">
+                                        <img src="https://funnels.liferenu.com/images/1-Bottle.png">
+                                        <div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
+                                        </div>
+                                    </div>
+                                        <div class="price-cut">
+                                        <h4>Regular Price:$89</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$49</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$49.00 EACH</h3>
+                                    </div>
 
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
 
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-								<div class="add-btns clearfix">
-							
-										<a href="javascript:;"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
 
-
-						<div class="col-sm-4 bestsller">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>BEST SELLER</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
-									<div class="centered">
-										<p>6 Bottle</p>
-										<h3>6 MONTH SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-                                                                 <!-- <img src="/images/6-gluco.png"> -->
-		                                                     <img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">
-
-									<div class="top-left">
-										<img src="/images/gsave360.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$174.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$29.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
+                                    <div class="add-btns clearfix">
+                                        
+										<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
 
 
+                            <div class="col-sm-4 bestsller">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>BEST SELLER</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/box2_bg.svg?v=1608111674" style="width:100%;">
+                                        <div class="centered">
+                                            <p>6 Bottle</p>
+                                            <h3>6 MONTH SUPPLY</h3>
+                                        </div>
+                                    </div>
 
-								<div class="add-btns clearfix">
-<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
+                                    <div class="bottle-img">
+                                        <img src="/images/6-Bottles.png">
+                                        <div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
+                                        </div>
+                                    </div>
+                                   
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$534</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$174</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$29 PER BOTTLE</h3>
+                                    </div>
 
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
 
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>MOST POPULAR</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
-									<div class="centered">
-										<p>3 Bottle</p>
-										<h3>90 DAY SUPPLY</h3>
-									</div>
-								</div>
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
 
-								<div class="bottle-img">
-							<!--<img src="/images/3-gluco.png">-->
-						         <img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
-
-									<div class="top-left">
-										<img src="/images/gsave150.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$117.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$39.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-
-								<div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-									
-								
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-
-					</div>
-				</div>
-			</div>
-		</div>
+                                    <div class="add-btns clearfix">
+                                      										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
 
 
-		<div id="offer-div2" style="display:none" class="mobile-tables">
-			<div class="table-section">
-				<div class="container">
-					<div class="row">
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>MOST POPULAR</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/box_3_bg.svg?v=1608111674" style="width:100%;">
+                                        <div class="centered">
+                                            <p>3 Bottle</p>
+                                            <h3>90 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
 
-						<div class="col-sm-4 bestsller">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>BEST SELLER</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
-									<div class="centered">
-										<p>6 Bottle</p>
-										<h3>6 MONTH SUPPLY</h3>
-									</div>
-								</div>
+                                    <div class="bottle-img">
+                                        <img src="/images/3-Bottles.png">
+                                        <div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-2.svg?v=1606988442">
+                                        </div>
+                                    </div>
+                                   
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$267</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$117</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$39 PER BOTTLE</h3>
+                                    </div>
 
-								<div class="bottle-img">
-									<!--<img src="/images/6-gluco.png">-->
-									<img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">				  
-									<div class="top-left">
-										<img src="/images/gsave360.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$174.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$29.00 PER BOTTLE</h3>
-								</div>
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
 
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
 
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-								<div class="add-btns clearfix">
-										<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
+                                    <div class="add-btns clearfix">
+                                       <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
 
 
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>MOST POPULAR</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
-									<div class="centered">
-										<p>3 Bottle</p>
-										<h3>90 DAY SUPPLY</h3>
-									</div>
-								</div>
+                    <div id="offer-div2" class="mobile-tables">
+                        <div class="table-section">
 
-								<div class="bottle-img">
-								<!--<img src="/images/3-gluco.png">--->
-									<img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
-									<div class="top-left">
-										<img src="/images/gsave150.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$117.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$39.00 PER BOTTLE</h3>
-								</div>
+                            <div class="col-sm-4 bestsller">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>BEST SELLER</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width:100%;">
+                                        <div class="centered">
+                                            <p>6 Bottle</p>
+                                            <h3>6 MONTH SUPPLY</h3>
+                                        </div>
+                                    </div>
 
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
+                                    <div class="bottle-img">
+                                        <img src="/images/6-Bottles.png">
+                                        <div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/discount-box-2.svg?v=1600077055">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$534</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$179.94</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$29.99 PER BOTTLE</h3>
+                                    </div>
 
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
 
-								<div class="add-btns clearfix">
-										<a href="javascript:;"  onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
 
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>SAMPLER PACKAGE</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
-									<div class="centered">
-										<p>1 Bottle</p>
-										<h3>30 DAY SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-                                                                  <!--<img class="btlss1" src="https://funnels.liferenu.com/images/1-gluco.png"> -->
-									<img class="btlss1" src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png"> 									 
-									<div class="top-left">
-										<img src="/images/gsave40.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$49.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$49.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
-
-								<div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-
-								</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
 
 
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>MOST POPULAR</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width:100%;">
+                                        <div class="centered">
+                                            <p>3 Bottle</p>
+                                            <h3>90 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img src="/images/3-Bottles.png">
+                                        <div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/discount-box-3.svg?v=1600077058">
+                                        </div>
+                                    </div>
+                                  
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$267</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$119.97</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$39.99 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                        <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-4 fistbottle">
+                                <div class="price-box">
+                                    <div class="tb-name">
+                                        <h3>SAMPLER PACKAGE</h3>
+                                    </div>
+                                    <div class="boder-img">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width:100%;">
+                                        <div class="centered">
+                                            <p>1 Bottle</p>
+                                            <h3>30 DAY SUPPLY</h3>
+                                        </div>
+                                    </div>
+
+                                    <div class="bottle-img">
+                                        <img src="https://funnels.liferenu.com/images/1-Bottle.png">
+                                        <div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/discount-box-1.svg?v=1600077057">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="price-cut">
+                                        <h4>Regular Price:$89</h4>
+                                        <div class="cut-line"></div>
+                                        <h3>Sale Price:$49</h3>
+                                    </div>
+                                    <div class="price-each">
+                                        <h3>$49.00 PER BOTTLE</h3>
+                                    </div>
+
+                                    <div class="free-shop clearfix">
+                                        <div class="left-free">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>FREE Shipping (USA Only)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="right-day">
+                                            <div class="freeimg">
+                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
+                                            </div>
+                                            <div class="free-text">
+                                                <p>60 Day Money Back Guarantee</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                       <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+	
+	
 		<div class="money-section" id="mny">
 			<div class="container">
 				<div class="row">
