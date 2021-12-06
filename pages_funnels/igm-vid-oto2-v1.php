@@ -102,6 +102,30 @@ $ShippingAS = 0;
 span.undervideo {
     font-weight: 100;
 }
+	.pros p:first-child {
+    color: #f00;
+}
+.pros p {
+    color: #51a123;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 0;
+}.cut-line {
+    position: absolute;
+    top: 16%;
+    left: 23%;
+    border: 2px solid #0c78dd;
+    width: 58%;
+    transform: rotate( -4deg);
+    text-align: center;
+}
+
+.pros h3 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
 .up-on p {
     font-size: 24px;
     color: #2f2f2f;
