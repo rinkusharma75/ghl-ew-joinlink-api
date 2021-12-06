@@ -1,5 +1,5 @@
 <?php $Ouibounce = true; ?>
-<div id="ouibounce-modal">
+<!--div id="ouibounce-modal">
 <div class="underlay"></div>
 <div class="ouibounce-modal">
 <div class="row">
@@ -19,7 +19,7 @@
 </div>
 </div>
 </div>
-</div>
+</div-->
 <script>
 	$("#grn").click(function(){
  $('#ouibounce-modal').hide();
