@@ -521,15 +521,15 @@ width:100%;
                         <div class="bottle-img">
                             <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
                         </div>
-                       <div class="sale_prices">
-                            <h2>$49.99/Bottle</h2>
+                        <div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
 							
                         </div>
 						<div class="pros">
-						<p>Regular Price: $89</p> 
+						<p>Regular Price: $534</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $49.99 </p>
-                   <h3>Today's Savings: $39</h3></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
                         <div class="yes-add">
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
@@ -551,14 +551,14 @@ width:100%;
                             <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
                         </div>
                      	<div class="sale_prices">
-                            <h2>$29.99/Bottle</h2>
+                            <h2>$34.99/Bottle</h2>
 							
                         </div>
 						<div class="pros">
-						<p>Regular Price: $534</p> 
+						<p>Regular Price: $267</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $179.94 </p>
-                   <h3>Today's Savings: $354</h3></div>
+                 <p>Sale Price: $104.97.00 </p>
+                   <h3>Today's Savings: $162</h3></div>
                         <div class="yes-add">
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
@@ -655,7 +655,7 @@ width:100%;
 							
                         </div>
 						<div class="pros">
-						<p>Regular Price: $237</p> 
+						<p>Regular Price: $267</p> 
 						<div class="cut-line"></div>
                  <p>Sale Price: $104.97 </p>
                    <h3>Today's Savings: $162</h3></div>
