@@ -120,11 +120,14 @@ span.undervideo {
     transform: rotate( -4deg);
     text-align: center;
 }
-
+.pros {
+    position: relative;
+}
 .pros h3 {
     font-size: 22px;
     font-weight: bold;
     margin-bottom: 20px;
+	text-align: center;
 }
 .up-on p {
     font-size: 24px;
