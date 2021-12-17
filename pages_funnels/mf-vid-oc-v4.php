@@ -10,6 +10,7 @@
     background: #ffff;
     text-align: center;
     padding: 20px 15px 35px 15px;
+	min-height: 530px;
 }
 .prods h3 {
     margin-bottom: 29px;
@@ -404,25 +405,25 @@
 		<h1>Checkout our other best selling products</h1>
 		<div class="col-md-4 col-sm-4">
 	<div class="prods">
-	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
-	<h3>Thyrozine</h3>
-	<a href="https://store.liferenu.com/products/thyrozine">Buy Now</a>
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Ignite_1_Bottle.png" class="img-responsive">
+	<h3>Ignite</h3>
+	<a href="https://store.liferenu.com/products/ignite">Buy Now</a>
 	</div>
 	</div>
 
 		<div class="col-md-4 col-sm-4">
 		<div class="prods">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
-		<h3>Glucozine</h3>
-		<a href="https://store.liferenu.com/products/glucozine">Buy Now</a>
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793" class="img-responsive">
+		<h3>Prolean</h3>
+		<a href="https://store.liferenu.com/products/prolean">Buy Now</a>
 		</div>
 		</div>
 
 		<div class="col-md-4 col-sm-4">
 		<div class="prods">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_ignite-pm2.png?v=1602827873" class="img-responsive">
-		<h3>Ignite Pm</h3>
-		<a href="https://store.liferenu.com/products/ignite-pm">Buy Now</a>
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/madeinusa.png?v=1632920656" class="img-responsive">
+		<h3>Nitrofuel</h3>
+		<a href="https://store.liferenu.com/products/nitrofuel">Buy Now</a>
 		</div>
 		</div>
 		</div>
