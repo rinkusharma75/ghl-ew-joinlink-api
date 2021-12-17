@@ -648,7 +648,7 @@ localStorage.setItem('tzoto1' , "147.00" );
 
 
  <script>
-			var TIME_TO_SHOW_THINGS = 380; // in seconds
+			var TIME_TO_SHOW_THINGS = 510; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
 					var EMBED_CODE_ID = 'vidalytics_embed_7WyRJg9qfIALFtG_';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -677,7 +677,7 @@ localStorage.setItem('tzoto1' , "147.00" );
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 380; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 510; // in seconds
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
