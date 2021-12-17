@@ -404,7 +404,7 @@
 		<h1>Checkout our other best selling products</h1>
 		<div class="col-md-4 col-sm-4">
 	<div class="prods">
-	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Layer_1_1.png?v=1606988408" class="img-responsive">
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Ignite_1_Bottle.png" class="img-responsive">
 	<h3>Ignite</h3>
 	<a href="https://store.liferenu.com/products/ignite">Buy Now</a>
 	</div>
@@ -420,7 +420,7 @@
 
 		<div class="col-md-4 col-sm-4">
 		<div class="prods">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group16.png?v=1632920656" class="img-responsive">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/madeinusa.png?v=1632920656" class="img-responsive">
 		<h3>Nitrofuel</h3>
 		<a href="https://store.liferenu.com/products/nitrofuel">Buy Now</a>
 		</div>
