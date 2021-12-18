@@ -628,7 +628,7 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'igpmMlCoreOffer',
+ 'event': 'mfmLCoreOffer',
  'firstorder': amount
  });  
  </script>
