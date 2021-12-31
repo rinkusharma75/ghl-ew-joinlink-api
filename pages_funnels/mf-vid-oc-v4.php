@@ -397,7 +397,7 @@
 					</div>
 				</div>
 			</div>
-				<div class="row latrs">
+				<!--div class="row latrs">
 
 		<div class="container">
 
@@ -424,6 +424,37 @@
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/madeinusa.png?v=1632920656" class="img-responsive">
 		<h3>Nitrofuel</h3>
 		<a href="https://store.liferenu.com/products/nitrofuel">Buy Now</a>
+		</div>
+		</div>
+		</div>
+		</div-->
+		<div class="row latrs">
+
+		<div class="container">
+
+		<h3>Customers Also Bought</h3>
+		<h1>Checkout our other best selling products</h1>
+		<div class="col-md-4 col-sm-4">
+	<div class="prods">
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
+	<h3>Thyrozine</h3>
+	<a href="https://store.liferenu.com/products/thyrozine">Buy Now</a>
+	</div>
+	</div>
+
+		<div class="col-md-4 col-sm-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
+		<h3>Glucozine</h3>
+		<a href="https://store.liferenu.com/products/glucozine">Buy Now</a>
+		</div>
+		</div>
+
+		<div class="col-md-4 col-sm-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_ignite-pm2.png?v=1602827873" class="img-responsive">
+		<h3>Ignite Pm</h3>
+		<a href="https://store.liferenu.com/products/ignite-pm">Buy Now</a>
 		</div>
 		</div>
 		</div>
