@@ -12,6 +12,13 @@ body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
 	.promoted-products-box {
     display: none !important;
 }
+	.sectionvid {
+    clear: left;
+    padding-top: 65px;
+    margin-top: 71px;
+    text-align: center;
+    padding-bottom: 27px;
+}
 	.yotpors {
     padding-top: 40px;
     float: left;
