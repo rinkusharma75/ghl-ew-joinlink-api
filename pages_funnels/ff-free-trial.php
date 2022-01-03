@@ -712,9 +712,9 @@ $ProdImg1 = CDN . '/images/sg8.png';
    </div>
    </div>
 
-   <div class="section">
+   <div class="sectionvid">
 	   <div class="container">
-	   <iframe width="560" height="315" src="https://www.youtube.com/embed/tLEwTPE9F1M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	   <iframe width="800" height="450" src="https://www.youtube.com/embed/tLEwTPE9F1M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 	   </div>
 	   </div>
    
