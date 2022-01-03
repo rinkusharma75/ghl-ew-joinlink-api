@@ -490,7 +490,17 @@ width: 100%;
 }
 .product-img{display:block;}
 .product-imgmob{display:none;}
+	.sectionvidmob{display:none;}
+	.sectionvid{display:block;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+	.sectionvidmob{display:block;
+	clear: left;
+    padding-top: 65px;
+    margin-top: 71px;
+    text-align: center;
+    padding-bottom: 27px;
+	}
+	.sectionvid{display:none;}
 	.product-img{display:none;}
 .product-imgmob{display:block;}
 .product-imgmob img{width:100%;}
@@ -725,7 +735,11 @@ $ProdImg1 = CDN . '/images/sg8.png';
 	   </div>
 	   </div>
    
-   
+   <div class="sectionvidmob">
+	   <div class="container">
+	   <iframe width="100%" height="100%" src="https://www.youtube.com/embed/tLEwTPE9F1M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	   </div>
+	   </div>
 
     <div class="third-sec">
 	<div class="container">
