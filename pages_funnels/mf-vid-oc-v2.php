@@ -397,7 +397,7 @@
 					</div>
 				</div>
 			</div>
-				<!--div class="row latrs">
+				<div class="row latrs">
 
 		<div class="container">
 
@@ -427,7 +427,7 @@
 		</div>
 		</div>
 		</div>
-		</div!-->
+		</div>
 		
 		<div class="row latrs">
 
