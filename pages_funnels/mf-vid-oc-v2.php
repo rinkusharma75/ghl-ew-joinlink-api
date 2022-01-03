@@ -401,8 +401,7 @@
 
 		<div class="container">
 
-		<h3>Customers Also Bought</h3>
-		<h1>Checkout our other best selling products</h1>
+		
 		<div class="col-md-4 col-sm-4">
 	<div class="prods">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Ignite_1_Bottle.png" class="img-responsive">
