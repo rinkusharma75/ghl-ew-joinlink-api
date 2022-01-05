@@ -2358,7 +2358,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                     <img src="/images/f5footerlogo.png">
                 </div>
                 <div class="copyright">
-                    <p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
+                    <p>Copyright © 2022 LifeRenu - All Rights Reserved</p>
                 </div>
                 <div class="terms-list">
                     <ul>
