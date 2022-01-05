@@ -651,7 +651,7 @@
 			<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
 		</div>
 		<div class="copyright">
-			<p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
+			<p>Copyright © 2022 LifeRenu - All Rights Reserved</p>
 		</div>
 		<div class="termslist">
 			<ul>
