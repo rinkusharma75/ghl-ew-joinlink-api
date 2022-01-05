@@ -428,6 +428,34 @@
 		</div>
 		</div>
 		</div>
+			<div class="row latrs">
+
+		<div class="container">
+		<div class="col-md-4 col-sm-4">
+	<div class="prods">
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
+	<h3>Glucozine</h3>
+	<a href="https://store.liferenu.com/products/glucozine">Buy Now</a>
+	</div>
+	</div>
+
+		<div class="col-md-4 col-sm-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793" class="img-responsive">
+		<h3>Prolean</h3>
+		<a href="https://store.liferenu.com/products/prolean">Buy Now</a>
+		</div>
+		</div>
+
+		<div class="col-md-4 col-sm-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/madeinusa.png?v=1632920656" class="img-responsive">
+		<h3>Nitrofuel</h3>
+		<a href="https://store.liferenu.com/products/nitrofuel">Buy Now</a>
+		</div>
+		</div>
+		</div>
+		</div>
 </section>
 
 
@@ -436,7 +464,7 @@
 				<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
 			</div>
 			<div class="copyright">
-				<p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
+				<p>Copyright © 2022 LifeRenu - All Rights Reserved</p>
 			</div>
 			<div class="termslist">
 				<ul>
