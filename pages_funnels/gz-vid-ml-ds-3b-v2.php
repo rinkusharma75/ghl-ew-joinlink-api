@@ -588,7 +588,7 @@ FOR 72% OFF </p>
 						<img src="https://funnels.liferenu.com/images/footerlogo.png">
 					</div>
 					<div class="copyright">
-						<p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
+						<p>Copyright © 2022 LifeRenu - All Rights Reserved</p>
 					</div>
 					<div class="terms-list">
 						<ul>
