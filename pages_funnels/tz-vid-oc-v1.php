@@ -10,6 +10,7 @@
     background: #ffff;
     text-align: center;
     padding: 20px 15px 35px 15px;
+	min-height:530px;
 }
 .prods h3 {
     margin-bottom: 29px;
