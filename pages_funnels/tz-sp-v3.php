@@ -9669,7 +9669,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-co-v3';
                     <img src="/images/footerlogo.png">
                 </div>
                 <div class="copyright">
-                    <p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
+                    <p>Copyright © 2022 LifeRenu - All Rights Reserved</p>
                 </div>
                 <div class="terms-list">
                     <ul>
