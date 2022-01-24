@@ -855,6 +855,7 @@ function klaviyoFrontEndOrderListAdd($email, $listId, $first_name='', $last_name
                 'first_name' => $first_name,
                 'last_name' => $last_name,
                 'phone_number' => $phone_number,
+				'sms_consent': 'True'
                 'sms_consent' => $sms_consent,
                 'gender' => $gender,
 		'order' => $order,
