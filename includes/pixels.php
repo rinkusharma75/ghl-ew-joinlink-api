@@ -20,7 +20,7 @@
         $response = getProfile($_SESSION['ContactId']);
         $response = json_decode($response, true);
         $_SESSION['contactEmail'] = $response['value']['Email'];
-        $firstName = $response['value']['FirstName'];
+        $firstName = 'Test';
         $lastName = $response['value']['LastName'];
         $phone = $response['value']['Phone'];
         $billingZip = $response['value']['BillingZip'];
