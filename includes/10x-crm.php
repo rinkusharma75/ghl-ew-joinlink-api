@@ -864,7 +864,7 @@ function klaviyoFrontEndOrderListAdd($email, $listId, $first_name='', $last_name
                 'city' => $city,
                 'region' => $region,
                 'zip' => $zip,
-                'country' => $country,
+                'country' => $const,
 		'const' => $const  
             )
         )
