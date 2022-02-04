@@ -499,24 +499,24 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                             <div class="col-sm-6 bestsller">
                                 <div class="price-box">
                                     <div class="tb-name">
-                                        <h3>BEST SELLER</h3>
+                                        <h3>Get Your Vip Bundle</h3>
                                     </div>
                                    
 
                                     <div class="bottle-img">
                                         <img src="/images/6-Bottles.png">
-                                        <div class="top-left">
+                                        <!--div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
-                                        </div>
+                                        </div-->
                                     </div>
                                    
                                     <div class="price-cut">
-                                        <h4>Regular Price:$534</h4>
+                                        <h4>Regular Price:$445</h4>
                                         <div class="cut-line"></div>
-                                        <h3>Sale Price:$174</h3>
+                                        <h3>Sale Price:$149</h3>
                                     </div>
                                     <div class="price-each">
-                                        <h3>$29 PER BOTTLE</h3>
+                                        <h3>$29.8 PER BOTTLE</h3>
                                     </div>
 
                                     <div class="free-shop clearfix">
