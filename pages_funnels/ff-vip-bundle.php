@@ -454,6 +454,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 			</div>
 		</header>
 
+		<div class="headtop">
+		
+		<h1>Vip Bundle Subscription</h1>
+		</div>
 		<div class="video-setion" id="video-setion">
 <div id="vidalytics_embed_f39CUJFcmYtVbUgD" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
