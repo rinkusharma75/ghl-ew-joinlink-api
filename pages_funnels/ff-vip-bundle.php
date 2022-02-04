@@ -503,7 +503,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
         <div class="container">
             <div class="row">
                 <div class="tabless-sections clearfix">
-                    <div id="offer-div" class="desktop-tables">
+                    <div id="offer-div" style="display:none" class="desktop-tables">
                         <div class="table-section">
                             <div class="col-sm-3 fistbottle">
                                
