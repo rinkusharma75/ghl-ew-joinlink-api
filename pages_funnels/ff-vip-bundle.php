@@ -62,6 +62,10 @@
     line-height: 34px !important;
 }
 	
+	.tabless-sections {
+  float: left;
+  width: 100%;
+}
 .btrn a {
 color: #fff;
     padding: 13px 30px 14px 30px;
@@ -103,8 +107,7 @@ background:#51a122;
 		font-family: 'Lato', sans-serif;
 	}
 	.price-box {
-		background: linear-gradient(90.64deg, rgba(244, 244, 244, 0.99) 0.3%, rgba(223, 223, 223, 0.82) 53.3%, #E8E8E8 103.09%);
-		border: 1px solid #E0E0E0;
+		
 		box-sizing: border-box;
 		padding-bottom: 30px;
 	}
@@ -488,23 +491,17 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                 <div class="tabless-sections clearfix">
                     <div id="offer-div" class="desktop-tables">
                         <div class="table-section">
-                            <div class="col-sm-4 fistbottle">
+                            <div class="col-sm-3 fistbottle">
                                
                             </div>
 
 
-                            <div class="col-sm-4 bestsller">
+                            <div class="col-sm-6 bestsller">
                                 <div class="price-box">
                                     <div class="tb-name">
                                         <h3>BEST SELLER</h3>
                                     </div>
-                                    <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/box2_bg.svg?v=1608111674" style="width:100%;">
-                                        <div class="centered">
-                                            <p>6 Bottle</p>
-                                            <h3>6 MONTH SUPPLY</h3>
-                                        </div>
-                                    </div>
+                                   
 
                                     <div class="bottle-img">
                                         <img src="/images/6-Bottles.png">
@@ -552,7 +549,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                             </div>
 
 
-                            <div class="col-sm-4 fistbottle">
+                            <div class="col-sm-3 fistbottle">
                                 
                                     
 
