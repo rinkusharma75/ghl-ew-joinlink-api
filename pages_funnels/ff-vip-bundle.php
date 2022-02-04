@@ -488,63 +488,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                 <div class="tabless-sections clearfix">
                     <div id="offer-div" class="desktop-tables">
                         <div class="table-section">
-                            <div class="col-sm-4 fistbottle">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>SAMPLER PACKAGE</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/box1.svg?v=1608111674" style="width:100%;">
-                                        <div class="centered">
-                                            <p>1 Bottle</p>
-                                            <h3>30 DAY SUPPLY</h3>
-                                        </div>
-                                    </div>
-
-                                    <div class="bottle-img">
-                                        <img src="https://funnels.liferenu.com/images/1-Bottle.png">
-                                        <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16.svg?v=1606988442">
-                                        </div>
-                                    </div>
-                                        <div class="price-cut">
-                                        <h4>Regular Price:$89</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$49</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$49.00 EACH</h3>
-                                    </div>
-
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="add-btns clearfix">
-                                        
-										<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
-                                    </div>
-                                </div>
-                            </div>
+                            
 
 
                             <div class="col-sm-4 bestsller">
@@ -606,63 +550,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                             </div>
 
 
-                            <div class="col-sm-4 fistbottle">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>MOST POPULAR</h3>
-                                    </div>
-                                    <div class="boder-img">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/box_3_bg.svg?v=1608111674" style="width:100%;">
-                                        <div class="centered">
-                                            <p>3 Bottle</p>
-                                            <h3>90 DAY SUPPLY</h3>
-                                        </div>
-                                    </div>
-
-                                    <div class="bottle-img">
-                                        <img src="/images/3-Bottles.png">
-                                        <div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-2.svg?v=1606988442">
-                                        </div>
-                                    </div>
-                                   
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$267</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$117</h3>
-                                    </div>
-                                    <div class="price-each">
-                                        <h3>$39 PER BOTTLE</h3>
-                                    </div>
-
-                                    <div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="add-btns clearfix">
-                                       <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
-                                    </div>
-                                </div>
-                            </div>
 
                         </div>
                     </div>
