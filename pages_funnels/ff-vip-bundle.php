@@ -488,7 +488,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                 <div class="tabless-sections clearfix">
                     <div id="offer-div" class="desktop-tables">
                         <div class="table-section">
-                            
+                            <div class="col-sm-4 fistbottle">
+                               
+                            </div>
 
 
                             <div class="col-sm-4 bestsller">
@@ -541,7 +543,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                                     </div>
 
                                     <div class="add-btns clearfix">
-                                      										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                      										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
                                         <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
@@ -550,6 +552,18 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                             </div>
 
 
+                            <div class="col-sm-4 fistbottle">
+                                
+                                    </div>
+
+                                    <div class="add-btns clearfix">
+                                       <a href="javascript:;" onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
+                                    </div>
+                                    <div class="card-icons">
+                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
+                                    </div>
+                                </div>
+                            </div>
 
                         </div>
                     </div>
