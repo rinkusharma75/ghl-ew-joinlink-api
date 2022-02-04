@@ -158,7 +158,17 @@ background:#51a122;
 	.top-left img {
 		width: 80%;
 	}
-
+.headtop h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #E6118E;
+}
+.headtop {
+  text-align: center;
+  font-weight: bold;
+  padding: 18px 0 21px 0px;
+  text-transform: uppercase;
+}
 	.centered {
 		position: absolute;
 		top: 33%;
