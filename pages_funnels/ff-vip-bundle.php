@@ -200,9 +200,8 @@ background:#51a122;
 
 	.tb-name h3 {
 		margin: 0;
-		font-size: 24px;
-		color: #fff;
-		font-weight: 600;
+		
+		font-weight: bold;
 	}
 	.price-each {
     padding: 12px 0px;
@@ -228,7 +227,7 @@ background:#51a122;
 		color: #51a123;
 		text-align: center;
 		font-weight: 600;
-		font-size: 24px;
+		font-size: 30px;
 		margin-top: 10px;
 	}
 
@@ -236,7 +235,7 @@ background:#51a122;
 		color: #929292;
 		text-align: center;
 		font-weight: 600;
-		font-size: 20px;
+		font-size: 30px;
 		margin-bottom: 0;
 		
 	}
@@ -284,12 +283,12 @@ background:#51a122;
 	}
 	.add-btns a {
 		background-color: #e6118e;
-		color: #fff;
-		padding: 9px 32px;
-		border-radius: 3px;
-		font-size: 21px;
-		font-weight: 600;
-		text-decoration: none;
+color: #fff;
+padding: 13px 32px;
+border-radius: 3px;
+font-size: 30px;
+font-weight: 600;
+text-decoration: none;
 	}
 	.video-setion-mobile {
     padding: 0;
@@ -520,7 +519,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                                     <div class="price-cut">
                                         <h4>Regular Price:$445</h4>
                                         <div class="cut-line"></div>
-                                        <h3>Sale Price:$149</h3>
+                                        <!--h3>Sale Price:$149</h3-->
                                     </div>
                                     <div class="price-each">
                                         <h3>$29.8 PER BOTTLE</h3>
