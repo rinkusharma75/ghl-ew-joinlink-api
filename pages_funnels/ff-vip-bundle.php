@@ -177,7 +177,10 @@ background:#51a122;
 		text-align: center;
 		width: 100%;
 	}
-
+.tb-name h3 {
+  color: #000;
+  font-size: 50px;
+}
 	.centered h3 {margin-top: 0;color: #fff;font-size: 22px;font-weight: 600;}
 
 	.tb-name h3 {
@@ -191,7 +194,7 @@ background:#51a122;
 	}
 
 	.tb-name {
-		background-color: #000;
+		
 		padding: 13px 0px;
 	}
 
@@ -296,9 +299,7 @@ background:#51a122;
 	.add-btns a span {
 		margin-right: 10px;
 	}
-	.bestsller .tb-name {
-		background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
-	}
+	
 	.add-btns {
 		text-align: center;
 		margin: 18px 0px 30px;
@@ -516,14 +517,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                                         <h3>Get Your Vip Bundle</h3>
                                     </div>
                                    
-
-                                    <div class="bottle-img">
-                                        <img src="/images/product-1.png">
-                                        <!--div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
-                                        </div-->
-                                    </div>
-                                   
                                     <div class="price-cut">
                                         <h4>Regular Price:$445</h4>
                                         <div class="cut-line"></div>
@@ -532,8 +525,16 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                                     <div class="price-each">
                                         <h3>$29.8 PER BOTTLE</h3>
                                     </div>
+                                    <div class="bottle-img">
+                                        <img src="/images/product-1.png">
+                                        <!--div class="top-left">
+                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
+                                        </div-->
+                                    </div>
+                                   
+                                   
 
-                                    <div class="free-shop clearfix">
+                                    <!--div class="free-shop clearfix">
                                         <div class="left-free">
                                             <div class="freeimg">
                                                 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
@@ -551,7 +552,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                                                 <p>60 Day Money Back Guarantee</p>
                                             </div>
                                         </div>
-                                    </div>
+                                    </div-->
 
                                     <div class="add-btns clearfix">
                                       										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
