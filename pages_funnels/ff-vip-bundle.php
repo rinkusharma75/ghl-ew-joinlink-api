@@ -518,7 +518,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                                    
 
                                     <div class="bottle-img">
-                                        <img src="/images/6-Bottles.png">
+                                        <img src="/images/product-1.png">
                                         <!--div class="top-left">
                                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
                                         </div-->
