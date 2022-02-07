@@ -1,6 +1,6 @@
 	<style>
 	.second {
-  background: url('blckbg.png');
+  background: url('/images/blckbg.png');
     background-size: auto;
   background-size: cover;
   padding: 40px 0 40px 0;
@@ -10,12 +10,12 @@
   background: #f5f5f5;
 }
 .eight {
-  background: url(protein.png);
+  background: url('/images/protein.png');
   color: #fff;
   text-align: center;
 }
 .third {
-  background: url('bgsthrd.png');
+  background: url('/images/bgsthrd.png');
     background-size: auto;
   background-size: cover !important;
   padding: 70px 0 80px 0;
