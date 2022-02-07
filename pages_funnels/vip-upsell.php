@@ -1,4 +1,9 @@
+	<link href="https://fonts.googleapis.com/css2?family=Lato&family=Montserrat&display=swap" rel="stylesheet"> 
 	<style>
+	h1,h2,h3,h4,h5{
+	font-family: 'Montserrat', sans-serif;
+	}
+	p,li,a{font-family: 'Lato', sans-serif;}
 	.second {
   background: url('/images/blckbg.png');
     background-size: auto;
