@@ -277,7 +277,9 @@ background:#51a122;
 	.card-icons {
 		text-align: center;
 	}
-
+.card-icons img {
+  width: 30%;
+}
 	.card-icons img {
 		width: 75%;
 	}
