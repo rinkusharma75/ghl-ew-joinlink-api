@@ -350,7 +350,6 @@
 
 	<div class="container">
 	<div class="row">
-	<h2 class="text-center"> There are 3 additional things you need to consider. </h2>
 	
 	<div class="col-md-1">
 
