@@ -519,11 +519,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                                     <div class="price-cut">
                                         <h4>Regular Price:$445</h4>
                                         <div class="cut-line"></div>
-                                        <!--h3>Sale Price:$149</h3-->
+                                        <h3>Sale Price:$149</h3>
                                     </div>
-                                    <div class="price-each">
+                                    <!--div class="price-each">
                                         <h3>$29.8 PER BOTTLE</h3>
-                                    </div>
+                                    </div-->
                                     <div class="bottle-img">
                                         <img src="/images/product-1.png">
                                         <!--div class="top-left">
