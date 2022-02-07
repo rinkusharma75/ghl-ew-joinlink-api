@@ -501,12 +501,12 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                 <div class="tabless-sections clearfix">
                     <div id="offer-div" class="desktop-tables">
                         <div class="table-section">
-                            <div class="col-sm-3 fistbottle">
+                            <div class="col-sm-2 fistbottle">
                                
                             </div>
 
 
-                            <div class="col-sm-6 bestsller">
+                            <div class="col-sm-8 bestsller">
                                 <div class="price-box">
                                     <div class="tb-name">
                                         <h3>Get Your Vip Bundle Today!</h3>
@@ -559,7 +559,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                             </div>
 
 
-                            <div class="col-sm-3 fistbottle">
+                            <div class="col-sm-2 fistbottle">
                                 
                                     
 
