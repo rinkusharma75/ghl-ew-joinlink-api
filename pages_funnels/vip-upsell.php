@@ -223,7 +223,7 @@ font-size: 13px;
 <div class="col-md-1">
 </div>
 <div class="col-md-5 text-right">
-<img "/images/"picgt1.gif">
+<img src="/images/picgt1.gif">
 </div>    
 <div class="col-md-5">
 <p><b>Bingo. You did it.  </b></p>
@@ -348,7 +348,7 @@ And save a LOT of money while you’re at it.</p>
 </div>
 <div class="col-md-5">
 
-<img "/images/"sunds.png">
+<img src="/images/sunds.png">
 </div>
 <div class="col-md-5">
 
@@ -375,7 +375,7 @@ And save a LOT of money while you’re at it.</p>
 </p>
 </div>
 <div class="col-md-5">
-<img "/images/"blucaps.png">
+<img src="/images/blucaps.png">
 </div>
 <div class="col-md-1">
 
@@ -387,7 +387,7 @@ And save a LOT of money while you’re at it.</p>
 </div>
 <div class="col-md-5">
 
-<img "/images/"redtbg.png">
+<img src="/images/redtbg.png">
 </div>
 <div class="col-md-5">
 
@@ -440,7 +440,7 @@ In fact, virtually every age related health problem can all be linked back to po
 <div class="row">
 <div class="container">
 <div class="col-md-6">
-<img "/images/"pspinrg.png">
+<img src="/images/pspinrg.png">
 </div>
 
 <div class="col-md-6 text-left">
@@ -476,7 +476,7 @@ And it controls the rate of  recovery and repair due to its influence on stem ce
 <div class="container">
 <div class="row">
 <div class="col-md-6">
-<img "/images/"frnt3.png">
+<img src="/images/frnt3.png">
 
 </div>
 <div class="col-md-6">
@@ -524,7 +524,7 @@ Otherwise you’re just wasting your money.</p></div>
 <br/><br/>
 
 <div class="col-md-6 text-right">
-<img "/images/"https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793">
+<img src="/images/https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793">
 </div>
 <div class="col-md-6">
 <p>
@@ -567,7 +567,7 @@ It also gives you the ability to pursue the things you love most without “payi
 <div class="row">
 <h2 class="text-center">Which is why we created LIFE AMINOS</h2>
 <div class="col-md-6">
-<img "/images/"liframino.png">
+<img src="/images/liframino.png">
 </div>
 <div class="col-md-6">
 <p>
@@ -605,7 +605,7 @@ You have the most powerful workout stack on the planet. You have the most powerf
 <p>And when you choose the monthly subscription, you’ll save even more. Bringing the price down to just $99 per month and you can cancel at any time.</p>
 <p>That’s 75% off the retail price.</p>
 <br/>
-<img "/images/"thrtd.png">
+<img src="/images/thrtd.png">
 </div>
 <div class="col-md-2">
 </div>
@@ -620,7 +620,7 @@ You have the most powerful workout stack on the planet. You have the most powerf
 <div class="col-md-1">
 </div>
 <div class="col-md-10 text-center">
-<img "/images/"https://funnels.liferenu.com/images/moneyback.png">
+<img src="/images/https://funnels.liferenu.com/images/moneyback.png">
 <h2>100% GUARANTEED</h2>
 <p>
 And what's better, it's completely guaranteed. Try this out on our dime. Try the LIFE RENU Workout Stack for a full 30 days. See and feel the difference this powerful stack makes in your workouts, your recovery, your energy and your body. </p>
@@ -659,7 +659,7 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img "/images/"https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
+                                            <img src="/images/https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -667,9 +667,9 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img "/images/"https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group16.png?v=1632920656">
+                                            <img src="/images/https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group16.png?v=1632920656">
                                             <div class="top-left">
-                                                <img "/images/"https://funnels.liferenu.com/images/discount-box-1.svg">
+                                                <img src="/images/https://funnels.liferenu.com/images/discount-box-1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -684,7 +684,7 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img "/images/"https://funnels.liferenu.com/images/icon-box-1.svg">
+                                                    <img src="/images/https://funnels.liferenu.com/images/icon-box-1.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -693,7 +693,7 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img "/images/"https://funnels.liferenu.com/images/Gurtantee.svg">
+                                                    <img src="/images/https://funnels.liferenu.com/images/Gurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -704,7 +704,7 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
                                         <div class="add-btns clearfix">
 <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>                                        </div>
                                         <div class="card-icons">
-                                            <img "/images/"https://funnels.liferenu.com/images/cc-box-1.svg">
+                                            <img src="/images/https://funnels.liferenu.com/images/cc-box-1.svg">
                                         </div>
                                     </div>
                                 </div><div class="col-sm-4 fistbottle">
@@ -713,7 +713,7 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
                                             <h3>SAMPLER PACKAGE</h3>
                                         </div>
                                         <div class="boder-img">
-                                            <img "/images/"https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
+                                            <img src="/images/https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
                                             <div class="centered">
                                                 <p>1 Bottle</p>
                                                 <h3>30 DAY SUPPLY</h3>
@@ -721,9 +721,9 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
                                         </div>
 
                                         <div class="bottle-img">
-                                            <img "/images/"https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group16.png?v=1632920656">
+                                            <img src="/images/https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group16.png?v=1632920656">
                                             <div class="top-left">
-                                                <img "/images/"https://funnels.liferenu.com/images/discount-box-1.svg">
+                                                <img src="/images/https://funnels.liferenu.com/images/discount-box-1.svg">
                                             </div>
                                         </div>
                                         <div class="price-cut">
@@ -738,7 +738,7 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
                                         <div class="free-shop clearfix">
                                             <div class="left-free">
                                                 <div class="freeimg">
-                                                    <img "/images/"https://funnels.liferenu.com/images/icon-box-1.svg">
+                                                    <img src="/images/https://funnels.liferenu.com/images/icon-box-1.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>FREE Shipping (USA Only)</p>
@@ -747,7 +747,7 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
 
                                             <div class="right-day">
                                                 <div class="freeimg">
-                                                    <img "/images/"https://funnels.liferenu.com/images/Gurtantee.svg">
+                                                    <img src="/images/https://funnels.liferenu.com/images/Gurtantee.svg">
                                                 </div>
                                                 <div class="free-text">
                                                     <p>60 Day Money Back Guarantee</p>
@@ -758,7 +758,7 @@ Hit the button now and lock in the lowest price ever on the LIFE RENU Workout St
                                         <div class="add-btns clearfix">
 <a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')" "=""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>                                        </div>
                                         <div class="card-icons">
-                                            <img "/images/"https://funnels.liferenu.com/images/cc-box-1.svg">
+                                            <img src="/images/https://funnels.liferenu.com/images/cc-box-1.svg">
                                         </div>
                                     </div>
                                 </div>
