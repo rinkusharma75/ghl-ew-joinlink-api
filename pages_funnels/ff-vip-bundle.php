@@ -280,9 +280,7 @@ background:#51a122;
 .card-icons img {
   width: 30%;
 }
-	.card-icons img {
-		width: 75%;
-	}
+	
 	.add-btns a {
 		background-color: #e6118e;
 color: #fff;
