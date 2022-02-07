@@ -11,6 +11,10 @@
 	  padding: 40px 0 40px 0;
 	  color: #fff;
 	}
+	.text-center {
+  text-align: center;
+  width: 100%;
+}
 	.seven {
 	  background: #f5f5f5;
 	}
@@ -577,6 +581,7 @@
 	<h2 class="text-center">Which is why we created LIFE AMINOS</h2>
 	</div>
 	</div>
+	<br/>
 	<div class="container">
 	<div class="row">
 	
