@@ -790,7 +790,8 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $pho
         'email' => $email,
         'first_name' => $firstName,
         'last_name' => $lastName,
-	    'phone' => $phone
+	    'phone' => $phone,
+	    '$consent' => ['sms']
     );
     if($firstName != '') {
         $fields['first_name'] = $firstName;
