@@ -337,6 +337,9 @@ h2 {
 .footer-logo img {
   width: 64%;
 }
+.frst {
+  padding-top: 20px;
+}
 	}
 	</style>
 		
