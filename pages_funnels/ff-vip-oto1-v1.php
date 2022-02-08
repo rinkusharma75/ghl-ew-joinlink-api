@@ -91,6 +91,33 @@ $ShippingAS = 0;
 	p {
 	  font-size: 18px;
 	}
+			footer {
+  background-color: #000000;
+  padding: 35px 18px 30px;
+}
+
+.footer-logo {
+  text-align: center;
+  margin-bottom: 23px;
+  width: 100%;
+}
+.copyright {
+  font-size: 92%;
+  width: 100%;
+}
+.copyright p {
+  font-size: 17px;
+  text-align: center;
+  color: #ffff;
+}
+.terms-list {
+  text-align: center;
+  width: 100%;
+}
+.terms-list ul li {
+  display: inline-block;
+  padding: 0px 10px;
+}
 	.fifth .row {
 	  margin-top: 38px;
 	  margin-bottom: 27px;
@@ -846,6 +873,25 @@ line-height: 10px;
 	</div>
 	</div>
 </section>	
+		
+		<footer>
+			<div class="container">
+				<div class="row">
+					<div class="footer-logo">
+						<img src="https://funnels.liferenu.com/images/footerlogo.png">
+					</div>
+					<div class="copyright">
+						<p>Copyright © 2022 LifeRenu - All Rights Reserved</p>
+					</div>
+					<div class="terms-list">
+						<ul>
+							<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+							<li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+						</ul>
+					</div>
+				</div> 
+			</div>
+		</footer>
 		
 		
 <script>
