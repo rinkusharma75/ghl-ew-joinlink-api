@@ -805,7 +805,7 @@ h2 {
 											<div class="bottle-img">
 												<img src="/images/liferenu-product.png">
 												<div class="top-left">
-													<img src="https://funnels.liferenu.com/images/discount-box-1.svg">
+													<img src="/images/dso.png">
 												</div>
 											</div>
 											<div class="price-cut">
@@ -863,7 +863,7 @@ h2 {
 											<div class="bottle-img">
 												<img src="/images/liferenu-product.png">
 												<div class="top-left">
-													<img src="https://funnels.liferenu.com/images/discount-box-1.svg">
+													<img src="/images/ds1.png">
 												</div>
 											</div>
 											<div class="price-cut">
