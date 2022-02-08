@@ -327,6 +327,9 @@ h2 {
   background: #ddd;
    
 }
+.fistbottle {
+  margin-bottom: 35px;
+}
 .freeimg img {
     width: 39%;
     margin-bottom: 0;
