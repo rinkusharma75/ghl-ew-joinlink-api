@@ -860,7 +860,7 @@ line-height: 10px;
 
 											<div class="add-btns clearfix">
 							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a-->                            
-	<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$SubReg?>)"> <span>
+	<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>                                       </div>
 											<div class="card-icons">
 												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
