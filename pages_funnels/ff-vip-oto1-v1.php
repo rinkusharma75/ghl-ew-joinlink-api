@@ -52,9 +52,7 @@ $ShippingAS = 0;
   text-align: center;
   width: 100%;
 }
-body img {
-    width: 100%;
-}
+
 .free-shop {
   margin-top: 16px;
 }
