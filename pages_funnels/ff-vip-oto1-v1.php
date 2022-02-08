@@ -299,7 +299,7 @@ line-height: 10px;
 		width:auto !important;
 		
 	}
-	@media screen and (min-width: 800px) {
+	@media screen and (max-width: 800px) {
 		
 		.frst h3 {
     color: red;
