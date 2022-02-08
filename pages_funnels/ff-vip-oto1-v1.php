@@ -88,6 +88,10 @@ $ShippingAS = 0;
 	  font-weight: bold;
 	  line-height: 35px;
 	}
+			.terms-list ul li a {
+  color: #fff;
+  text-decoration: none;
+}
 	p {
 	  font-size: 18px;
 	}
