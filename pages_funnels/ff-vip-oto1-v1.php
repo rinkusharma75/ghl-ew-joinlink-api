@@ -52,6 +52,9 @@ $ShippingAS = 0;
   text-align: center;
   width: 100%;
 }
+body img {
+    width: 100%;
+}
 .free-shop {
   margin-top: 16px;
 }
@@ -294,6 +297,33 @@ line-height: 10px;
 	.card-icons img {
 	  width: 75%;
 	}	
+	
+	@media screen and (min-width: 800px) {
+		
+		.frst h3 {
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 35px;
+}
+h2 {
+    font-size: 24px;
+}
+		body img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+.ninth img {
+    width: 100%;
+}
+.elevn img {
+    width: 53%;
+}
+.freeimg img {
+    width: 39%;
+    margin-bottom: 0;
+}	
+	}
 	</style>
 		
 		
@@ -766,7 +796,7 @@ line-height: 10px;
 											</div>
 
 											<div class="bottle-img">
-												<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group16.png?v=1632920656">
+												<img src="/images/liferenu-product.png">
 												<div class="top-left">
 													<img src="https://funnels.liferenu.com/images/discount-box-1.svg">
 												</div>
@@ -824,7 +854,7 @@ line-height: 10px;
 											</div>
 
 											<div class="bottle-img">
-												<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group16.png?v=1632920656">
+												<img src="/images/liferenu-product.png">
 												<div class="top-left">
 													<img src="https://funnels.liferenu.com/images/discount-box-1.svg">
 												</div>
