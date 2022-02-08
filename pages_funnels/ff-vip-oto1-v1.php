@@ -201,6 +201,7 @@ line-height: 10px;
 	  text-align: center;
 	  position: relative;
 	  margin-top: 6px;
+	padding: 37px 0 0 1px;
 	}
 
 	.price-cut {
@@ -213,13 +214,14 @@ line-height: 10px;
 	  width: 100%;
 	}
 	.top-left {
-	  position: absolute;
-	  top: -20px;
-	  right: 37px;
+	      position: absolute;
+    top: -20px;
+    right: 0;
 	}
 	.top-left img {
-	  width: 80%;
-	}
+    width: 21%;
+    float: right;
+}
 	.price-cut h4 {
 	  color: #929292;
 	  text-align: center;
