@@ -434,7 +434,7 @@ $subscription3=array(0);
 $monthly3=array(117);
 $ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
-    $productnames6=array('FEMALE VIP BUNDLE 6 Bottles');
+    $productnames6=array('FEMALE VIP BUNDLE 5 Bottles');
 $sku6=array('FEMALE-VIP-BUNDLE');
 $price6=array(29.80);
 $qty6=array(5);
