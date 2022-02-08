@@ -686,13 +686,13 @@
 	<div class="col-sm-4 fistbottle">
 										<div class="price-box">
 											<div class="tb-name">
-												<h3>SAMPLER PACKAGE</h3>
+												<h3>ONE-TIME</h3>
 											</div>
 											<div class="boder-img">
 												<img src="https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
 												<div class="centered">
-													<p>1 Bottle</p>
-													<h3>30 DAY SUPPLY</h3>
+													<p>3 Bottle</p>
+													<h3>ONE-TIME</h3>
 												</div>
 											</div>
 
@@ -703,12 +703,12 @@
 												</div>
 											</div>
 											<div class="price-cut">
-												<h4>Regular Price:$89</h4>
+												<h4>Regular Price:$147</h4>
 												<div class="cut-line"></div>
-												<h3>Sale Price:$49.00</h3>
+												<h3>Sale Price:$137.00</h3>
 											</div>
 											<div class="price-each">
-												<h3>$49.00 PER BOTTLE</h3>
+												<h3>$45.66 PER BOTTLE</h3>
 											</div>
 
 											<div class="free-shop clearfix">
@@ -740,13 +740,14 @@
 									</div><div class="col-sm-4 fistbottle">
 										<div class="price-box">
 											<div class="tb-name">
-												<h3>SAMPLER PACKAGE</h3>
+												<h3>Subscription</h3>
 											</div>
 											<div class="boder-img">
 												<img src="https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
 												<div class="centered">
-													<p>1 Bottle</p>
-													<h3>30 DAY SUPPLY</h3>
+													<p>3 Bottle</p>
+													<h3>AUTO-SHIPPED</h3>
+													<h3>EVERY MONTH</h3>
 												</div>
 											</div>
 
@@ -757,12 +758,12 @@
 												</div>
 											</div>
 											<div class="price-cut">
-												<h4>Regular Price:$89</h4>
+												<h4>Regular Price:$145</h4>
 												<div class="cut-line"></div>
-												<h3>Sale Price:$49.00</h3>
+												<h3>Sale Price:$99/MO</h3>
 											</div>
 											<div class="price-each">
-												<h3>$49.00 PER BOTTLE</h3>
+												<h3>$33.00 PER BOTTLE</h3>
 											</div>
 
 											<div class="free-shop clearfix">
