@@ -15,11 +15,19 @@
   text-align: center;
   width: 100%;
 }
+.free-shop {
+  margin-top: 16px;
+}
 	.seven {
 	  background: #f5f5f5;
 	}
 	.eight {
 	  background: url('/images/protein.png');
+	  color: #fff;
+	  text-align: center;
+	}
+	.eightnext {
+	  background: url('/images/amino-acids.png');
 	  color: #fff;
 	  text-align: center;
 	}
@@ -532,9 +540,12 @@
 	<section class="ninth">
 	<div class="container">
 	<div class="row">
-	<h2 class="text-center">That’s why we created ProLean.</h2>
+	<h2 class="text-center">That’s why we created ProLean</h2>
 	<br/><br/>
-
+	</div>
+	</div>
+	<div class="container">
+	<div class="row">
 	<div class="col-md-6 text-right">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793">
 	</div>
@@ -557,10 +568,10 @@
 	</section>
 
 
-	<section class="eight">
+	<section class="eightnext">
 	<div class="row">
 	<div class="container">
-	<h2>Essential Amino Acids.</h2>
+	<h2>Essential Amino Acids</h2>
 	<p>You see, as you age, your ability to break down protein from the foods you eat becomes compromised. When that happens you develop a usable protein deficiency. 
 	 </p>
 	<p>
