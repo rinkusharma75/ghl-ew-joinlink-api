@@ -787,7 +787,7 @@ line-height: 10px;
 
 											<div class="add-btns clearfix">
 								<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyGood?>)"> <span>
-		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Yes, Add To My Cart Now &gt;</a>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
 	<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a-->                                        </div>
 											<div class="card-icons">
