@@ -143,6 +143,7 @@ $ShippingAS = 0;
 	  color: red;
 	  font-size: 32px;
 	  font-weight: bold;
+	  line-height: 44px;
 	}
 	.frst b {
 	  font-size: 18px;
