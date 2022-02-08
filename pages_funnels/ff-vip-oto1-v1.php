@@ -5,7 +5,7 @@ unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
 $Sku = 'FF-VIP-UPSELL';
-$ProdName = 'FF-VIP-UPSELL';
+$ProdName = 'FF VIP BUNDLE UPSELL';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 3;
@@ -34,7 +34,7 @@ $ShippingAS = 0;
 <?php
 
 
-$productnames=array('FF-VIP-UPSELL');
+$productnames=array('FF VIP BUNDLE UPSELL');
 $sku=array('FF-VIP-UPSELL');
 $price=array(99);
 $qty=array(1);
