@@ -334,6 +334,9 @@ h2 {
     width: 39%;
     margin-bottom: 0;
 }	
+.footer-logo img {
+  width: 64%;
+}
 	}
 	</style>
 		
