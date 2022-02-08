@@ -296,7 +296,7 @@ line-height: 10px;
 	  width: 75%;
 	}	
 	body img {
-		width:auto;
+		width:auto !important;
 		
 	}
 	@media screen and (min-width: 800px) {
