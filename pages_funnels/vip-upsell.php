@@ -1,5 +1,8 @@
 		<link href="https://fonts.googleapis.com/css2?family=Lato&family=Montserrat&display=swap" rel="stylesheet"> 
 		<style>
+		body {
+  overflow-x: hidden;
+}
 		h1,h2,h3,h4,h5{
 		font-family: 'Montserrat', sans-serif;
 		}
@@ -123,9 +126,10 @@
 	}
 	.centered h3 {
 	  margin-top: 0;
-	  color: #fff;
-	  font-size: 22px;
-	  font-weight: 800;
+color: #fff;
+font-size: 14px;
+font-weight: 800;
+line-height: 10px;
 	}
 	.bottle-img {
 	  text-align: center;
