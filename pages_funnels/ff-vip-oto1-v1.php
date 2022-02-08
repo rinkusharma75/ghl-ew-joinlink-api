@@ -320,6 +320,10 @@ h2 {
 .elevn img {
     width: 53%;
 }
+.third {
+  background: #ddd;
+   
+}
 .freeimg img {
     width: 39%;
     margin-bottom: 0;
@@ -337,6 +341,7 @@ h2 {
 	<h3 class="text-center">Please Do Not Hit the Back Button or Close This Page<br/> Because That May Cause You to be Double Charged.</h3>
 	<br/><br/>
 	<div class="row">
+	<div class="container">
 	<div class="col-md-1">
 	</div>
 	<div class="col-md-5 text-right">
@@ -352,6 +357,7 @@ h2 {
 	</div>
 	<div class="col-md-1">
 	</div>
+		</div>
 		</div>
 		</div>
 		</div>
@@ -408,7 +414,7 @@ h2 {
 	</div>
 	</div>
 	</div>
-	</div>
+
 	</section>
 
 
@@ -449,7 +455,7 @@ h2 {
 	<div class="col-md-2"></div>
 	</div>
 	</div>
-	</div>
+
 	</section>
 
 
