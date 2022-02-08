@@ -295,7 +295,10 @@ line-height: 10px;
 	.card-icons img {
 	  width: 75%;
 	}	
-	
+	body img {
+		width:auto;
+		
+	}
 	@media screen and (min-width: 800px) {
 		
 		.frst h3 {
