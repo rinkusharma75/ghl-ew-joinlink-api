@@ -9,16 +9,16 @@ $ProdName = 'FF VIP BUNDLE UPSELL';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 3;
-$QtyReg = 6;
+$QtyReg = 3;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
 $PriceASBest = '44.96';
 $PriceASGood = '45.66';
-$PriceASReg = '24.50';
+$PriceASReg = '33.00';
 $PriceBest = '49.95';
-$PriceGood = '59.95';
-$PriceReg = '24.50';
+$PriceGood = '45.66';
+$PriceReg = '33.00';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -27,7 +27,7 @@ $SaveGood = 14;
 $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
-$SubReg = 28;
+$SubReg = 14;
 $Shipping = 0;
 $ShippingAS = 0;
 ?>
@@ -947,7 +947,7 @@ h2 {
 		</footer>
 		
 		
-<script>
+<!--script>
     localStorage.removeItem('otodown');
 var x = document.cookie; 
 	 
@@ -959,35 +959,29 @@ var x = document.cookie;
 //alert(amount);
    //var g = getCookie("my_order_value2"); 
    //var amount = d.substring(4, 7);
-
   //$('input[name=custom_type]').val(amount1);
   console.log(amount);
  //console.log(sto);
-</script>
+</script-->
 
-<script>
 
-</script>
-
-<script>
+<!--script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'TZORDERFORM',
  'firstorder': amount
  });  
  </script>
-
 <script>
   $('#tmp_button-66320').click(function(){
 localStorage.setItem('tzoto1' , "147.00" );
 });
   </script>
-
 <script>
   $('#button-92757').click(function(){
 localStorage.setItem('tzoto1' , "147.00" );
 });
-  </script>
+  </script-->
 
 
   
@@ -1151,11 +1145,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
                 }
                 break;
-        }
+       
+ }
     }
 </script>
-
-
-
-		
-		
