@@ -29,3 +29,6 @@ klaviyoListAdd($_SESSION['contactEmail'],XAsLZz);
 if($upsellSku == 'IGNPM') {
 klaviyoListAdd($_SESSION['contactEmail'],VzZ8hi);
 }
+if($upsellSku == 'FF-VIP-UPSELL') {
+klaviyoListAdd($_SESSION['contactEmail'],SyZfZQ);
+}
