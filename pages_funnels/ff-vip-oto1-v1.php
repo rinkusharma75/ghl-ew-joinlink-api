@@ -27,8 +27,8 @@ $SaveGood = 14;
 $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
-$SubReg = 14;
-$Shipping = 1;
+$SubReg = 28;
+$Shipping = 0;
 $ShippingAS = 0;
 ?>
 
@@ -947,7 +947,7 @@ h2 {
 		</footer>
 		
 		
-<!--script>
+<script>
     localStorage.removeItem('otodown');
 var x = document.cookie; 
 	 
@@ -963,10 +963,13 @@ var x = document.cookie;
   //$('input[name=custom_type]').val(amount1);
   console.log(amount);
  //console.log(sto);
-</script-->
+</script>
 
+<script>
 
-<!--script>
+</script>
+
+<script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'TZORDERFORM',
@@ -984,7 +987,7 @@ localStorage.setItem('tzoto1' , "147.00" );
   $('#button-92757').click(function(){
 localStorage.setItem('tzoto1' , "147.00" );
 });
-  </script-->
+  </script>
 
 
   
