@@ -243,6 +243,9 @@ $data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'], 'X9sWJN', $firstNam
 			   			   				    elseif($FunnelId == 613) {
 $data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'], 'T9sTYS', $firstName, $lastName, $phone, true, 'F',  $billingOrderid, $billingExtsku, $salesurl, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
         }
+			   			   				    elseif($FunnelId == 637) {
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'], 'VPUKLC', $firstName, $lastName, $phone, true, 'F',  $billingOrderid, $billingExtsku, $salesurl, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
+        }				   
 	 else {
             $data=activeCampaignAdd($Email);
         }
