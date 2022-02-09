@@ -966,7 +966,7 @@ var x = document.cookie;
 </script-->
 
 
-<script>
+<!--script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'TZORDERFORM',
@@ -984,7 +984,7 @@ localStorage.setItem('tzoto1' , "147.00" );
   $('#button-92757').click(function(){
 localStorage.setItem('tzoto1' , "147.00" );
 });
-  </script>
+  </script-->
 
 
   
