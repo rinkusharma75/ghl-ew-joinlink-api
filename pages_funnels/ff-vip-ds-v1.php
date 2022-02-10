@@ -6,7 +6,7 @@ unset($_SESSION['cartcount']);
 $headingText = 'Month Supply';
 $Sku = 'prolean';
 $ProdName = 'Prolean';
-$ProdType = '';
+$ProdType = 'Package';
 $QtyBest = 4;
 $QtyGood = 3;
 $QtyReg = 1;
