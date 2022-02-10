@@ -377,6 +377,9 @@ text-decoration: none;
 	/*.desktop-tables {
 		display: none !important;
 	}*/
+		.headtop h1 {
+  font-size: 30px;
+		}
 	.video-setion{
 		display:none;
 	}
