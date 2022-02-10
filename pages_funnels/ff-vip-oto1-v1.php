@@ -6,7 +6,7 @@ unset($_SESSION['cartcount']);
 $headingText = 'Month Supply';
 $Sku = 'LR-WORKOUT-STACK';
 $ProdName = 'LifeRenu Workout Stack';
-$ProdType = '';
+$ProdType = 'Package';
 $QtyBest = 4;
 $QtyGood = 3;
 $QtyReg = 1;
