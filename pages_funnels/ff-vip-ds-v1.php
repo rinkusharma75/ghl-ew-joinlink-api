@@ -48,6 +48,13 @@
     margin-bottom: 16px;
     margin-top: 20px;
 }
+	.nolinks a {
+  background: #D83D89;
+  color: #fff;
+  padding: 13px 20px 13px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
 	.ouibounce-modal {
     text-align: center;
     padding: 19px 20px 50px 30px;
@@ -377,6 +384,9 @@ text-decoration: none;
 	.desktop-tables {
 		display: none !important;
 	}
+		.nolinks a {
+  display:block;
+}
 	.video-setion{
 		display:none;
 	}
@@ -597,7 +607,21 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 				</div>
 			</div>
 		</div-->
-
+<section class="nolinks">
+			<div class="row">
+				<div class="container">
+					<div class="col-md-4">
+						
+						</div>
+					<div class="col-md-6">
+					<a href="https://funnels.liferenu.com/news/637/vip-ff-vid-oc-v1">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
+						</div>
+					<div class="col-md-4">
+						
+						</div>
+					</div>
+				</div>
+			</section>
 		<footer>
 			<div class="container">
 				<div class="row">
