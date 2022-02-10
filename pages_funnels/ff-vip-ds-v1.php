@@ -6,7 +6,7 @@ unset($_SESSION['cartcount']);
 $headingText = 'Month Supply';
 $Sku = 'prolean';
 $ProdName = 'Prolean';
-$ProdType = 'Package';
+$ProdType = '';
 $QtyBest = 4;
 $QtyGood = 3;
 $QtyReg = 1;
@@ -885,7 +885,7 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 		
 
 				
-<!--script>
+<script>
     localStorage.removeItem('otodown');
 var x = document.cookie; 
 	 
