@@ -374,12 +374,27 @@ text-decoration: none;
 	}
 
 	@media only screen and (min-width: 320px) and (max-width: 940px) {
-	.desktop-tables {
+	/*.desktop-tables {
 		display: none !important;
-	}
+	}*/
 	.video-setion{
 		display:none;
 	}
+		.tb-name h3 {
+  color: #000;
+  font-size: 36px;
+}
+		.price-cut h4 {
+  
+  font-size: 25px;
+  margin-bottom: 0;
+}
+		.price-cut h3 {
+  font-size: 24px;
+		}
+		.card-icons img {
+  width: 56%;
+}
 	.video-setion-mobile{
 		display:block;
 	}
