@@ -84,6 +84,7 @@ $ShippingAS = 0;
 	  background: url('https://funnels.liferenu.com/images/protein.png');
 	  color: #fff;
 	  text-align: center;
+	  background-size:cover;
 	}
 	.eightnext {
 	  background: url('/images/amino-acids.png');
@@ -356,12 +357,28 @@ line-height: 10px;
     font-weight: bold;
     line-height: 35px;
 }
+.logo img {
+  width: 53%;
+}
+header {
+  
+  padding: 10px 0px 0px;
+}
 h2 {
     font-size: 24px;
 }
 		body img {
     width: 100%;
     margin-bottom: 20px;
+}
+.boxes img {
+  width: 39%;
+}
+.boxes {
+  margin-bottom: 25px;
+}
+.tens {
+  padding-top: 0;
 }
 .ninth img {
     width: 100%;
