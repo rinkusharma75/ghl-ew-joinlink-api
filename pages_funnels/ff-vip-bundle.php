@@ -458,11 +458,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
     ?>
 
 
-		<header id="headeer">
+		<!--header id="headeer">
 			<div class="logo">
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
 			</div>
-		</header>
+		</header-->
+		<div class="headtop">
+		<h1>SPECIAL VIP OFFER </h1>
+		</div>
 
 		<div class="video-setion" id="video-setion">
 <div id="vidalytics_embed_f39CUJFcmYtVbUgD" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
@@ -521,10 +524,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                                         <h3>$29.8 PER BOTTLE</h3>
                                     </div-->
                                     <div class="bottle-img">
-                                        <img src="/images/product-1.png">
-                                        <!--div class="top-left">
-                                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_16-1.svg?v=1606988442">
-                                        </div-->
+                                        <img src="/images/product-bundle-sales.png">
+                                        <div class="top-left">
+                                            <img src="/images/save-346.png">
+                                        </div>
                                     </div>
                                    
                                    
@@ -578,7 +581,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
     </div>
 	
 	
-		<div class="money-section" id="mny">
+		<!--div class="money-section" id="mny">
 			<div class="container">
 				<div class="row">
 					<div class="col-sm-3">
@@ -593,7 +596,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 					</div>
 				</div>
 			</div>
-		</div>
+		</div-->
 
 		<footer>
 			<div class="container">
