@@ -48,6 +48,10 @@ $ShippingAS = 0;
 	  padding: 40px 0 40px 0;
 	  color: #fff;
 	}
+			.nolinks {
+  padding-top: 0;
+}
+			
 			header {
   background-color: #000000;
   padding: 20px 0px 25px;
@@ -318,7 +322,9 @@ line-height: 10px;
 		
 	}
 	@media screen and (max-width: 800px) {
-		
+		.last {
+  padding-bottom: 0;
+}
 		.frst h3 {
     color: red;
     font-size: 24px;
