@@ -283,6 +283,10 @@ line-height: 10px;
 	  float: left;
 	  text-align: center;
 	}
+	.third h2 {
+  margin-bottom: 37px;
+  color: #000;
+}
 	.add-btns a {
 	  background-color: #76D139;
 	  color: #fff;
@@ -295,6 +299,9 @@ line-height: 10px;
 	.add-btns a span {
 	  margin-right: 10px;
 	}
+	.ninth h2 {
+  margin-bottom: 44px;
+}
 	.card-icons {
 	  text-align: center;
 	}
@@ -394,10 +401,10 @@ But I’m here to make sure that a few dollars don’t get in between you and th
 		<section class="second">
 		<div class="row ">
 	<div class="container">
-	<div class="col-md-3">
+	<div class="col-md-2">
 	
 	</div>
-	<div class="col-md-6 text-center">
+	<div class="col-md-8 text-center">
 	<h2>So Here’s What I’m Going To Do For You</h2>
 	<p>You see, here at Life Renu our entire mission revolves around helping people like you look and feel their best at any age.</p>
 <p>
@@ -412,7 +419,7 @@ You see, there’s one nutrient that can boost muscle growth, while enhancing re
 While at the same time curb your appetite and slash your cravings.
 </p>
 	</div>
-	<div class="col-md-3">
+	<div class="col-md-2">
 	
 	</div>
 	</div>
@@ -422,10 +429,10 @@ While at the same time curb your appetite and slash your cravings.
 	<section class="eight text-center">
 	<div class="row">
 	<div class="container">
-	<div class="col-md-2">
+	<div class="col-md-1">
 	</div>
 	
-	<div class="col-md-8">
+	<div class="col-md-10">
 	<h2>LET'S TALK ABOUT THE ELEPHANT IN THE ROOM "PROTEIN"</h2>
 	<P>I’m talking about protein.</P>
 <P>
@@ -444,7 +451,7 @@ But if you want to use protein to help you lose weight, build muscle, improve yo
 Then you need to make sure it's the RIGHT KIND of protein. Otherwise you’re just wasting your money.
 </p>
 </div>
-<div class="col-md-2">
+<div class="col-md-1">
 	</div>
 	</div>
 	</div>
@@ -505,7 +512,7 @@ We wanted to create something different that worked better and was absorbed and 
 <p>For the past month I’ve had  the best workouts of my life. I’ve lost more weight and blasted through more personal records than ever. This is by far the BEST pre-workout I’ve ever used.
 </p>
 <br>
-<p>Thomas W.</p>
+<p><b>Thomas W.</b></p>
 
 </div>
 
@@ -518,7 +525,7 @@ We wanted to create something different that worked better and was absorbed and 
 
 </p>
 <br>
-<p>Olivia N.</p>
+<p><b>Olivia N.</b></p>
 
 </div>
 
@@ -532,7 +539,7 @@ I’ve tried dozens of pre-workouts and I can honestly say that your’s is the 
 
 </p>
 <br>
-<p>Mercy P.</p>
+<p><b>Mercy P.</b></p>
 
 
 </div>
@@ -557,7 +564,7 @@ I’ve tried dozens of pre-workouts and I can honestly say that your’s is the 
 	<section class="ninth">
 	<div class="container">
 	<div class="row">
-	<h2 class="text-center">Bottom line...nothing helps you keep your energy levels more stable throughout the day than high quality protein.</h2>
+	<h2 class="text-center">Bottom line...nothing helps you keep your energy levels<br/> more stable throughout the day than high quality protein.</h2>
 	<br/><br/>
 	</div>
 	</div>
