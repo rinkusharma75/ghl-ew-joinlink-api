@@ -151,8 +151,8 @@ background:#51a122;
 
 	.top-left {
 		position: absolute;
-		top: -20px;
-		right: 37px;
+top: -31px;
+right: 19%;
 	}
 
 	.top-left img {
