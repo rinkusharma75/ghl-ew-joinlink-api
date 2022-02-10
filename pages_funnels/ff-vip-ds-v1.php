@@ -1,622 +1,864 @@
-<?php $Ouibounce = true; ?>
-<!--div id="ouibounce-modal">
-<div class="underlay"></div>
-<div class="ouibounce-modal">
-<div class="row">
-<div class="container">
-<h1>WAIT!</h1><br/>
-<p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
-	<div class="prt">
-<p>Click <a href="#" id="grn2">Watch Video</a> to continue watching</p>
-<p>Click<a href="https://funnels.liferenu.com/news/587/ff-sp-v1"> Read Transcript</a> to read about the opportunity </p>
-		</div>
-<div class="row">
-	<div class="btrn">
-<div class="col-md-6"><a href="#" class="grn" id="grn">Watch Video</a></div>
-<div class="col-md-6"><a href="https://funnels.liferenu.com/news/587/ff-sp-v1" class="pnk">Read Transcript</a></div>
-		</div>
-</div>
-</div>
-</div>
-</div>
-</div-->
-<script>
-	$("#grn").click(function(){
- $('#ouibounce-modal').hide();
-});
-	$("#grn2").click(function(){
- $('#ouibounce-modal').hide();
-});
-	
-	</script>
-<!-- OuiBounce Modal -->
+<?php
+/*Clear Cart*/
+unset($_SESSION['cart']);
+unset($_SESSION['cartcount']);
 
-<style>
-	.pnk:hover {
-    background: #ff0096;
+$headingText = 'Month Supply';
+$Sku = 'prolean';
+$ProdName = 'Prolean';
+$ProdType = 'Package';
+$QtyBest = 4;
+$QtyGood = 3;
+$QtyReg = 1;
+$ProdImgBest = CDN . '/images/10x-btl4.png';
+$ProdImgGood = CDN . '/images/10x-btl2.png';
+$ProdImgReg = CDN . '/images/6-Bottles.png';
+$PriceASBest = '44.96';
+$PriceASGood = '16.34';
+$PriceASReg = '39.00';
+$PriceBest = '49.95';
+$PriceGood = '16.34';
+$PriceReg = '39.00';
+$SaveASBest = 36;
+$SaveASGood = 23;
+$SaveASReg = 10;
+$SaveBest = 29;
+$SaveGood = 14;
+$SaveReg = 0;
+$SubBest = 30;
+$SubGood = 29;
+$SubReg = 13;
+$Shipping = 0;
+$ShippingAS = 0;
+?>
+<link href="https://fonts.googleapis.com/css2?family=Lato&family=Montserrat&display=swap" rel="stylesheet"> 
+		<style>
+		body {
+  overflow-x: hidden;
 }
-	#grn {
-    margin-bottom: 8px;
+.frst img {
+  width: 100%;
 }
-	.grn:hover{
-	background:#4fd004;
+		h1,h2,h3,h4,h5{
+		font-family: 'Montserrat', sans-serif;
+		}
+		p,li,a{font-family: 'Lato', sans-serif;}
+		.second {
+	 
+	  padding: 40px 0 40px 0;
+	  
 	}
-		.prt {
-    margin-top: 55px;
+	.text-center {
+  text-align: center;
+
 }
-	.prt p {
-    margin-bottom: 16px;
-    margin-top: 20px;
+.third {
+  padding-bottom: 0;
 }
-	.nolinks a {
+.sec3 {
+  max-width: 100%;
+  background: #f5f5f5;
+  padding-top:20px;
+}
+.boxes {
+  box-shadow: 1px 0 9px 3px #ddd;
+  min-height: 397px;
+  padding: 33px 10px 15px 10px;
+  background:#fff;
+}
+.boxes img {
+  margin-bottom: 13px;
+}
+.boxes p {
+  font-size: 18px;
+  line-height: 26px;
+}
+
+.free-shop {
+  margin-top: 16px;
+}
+	.seven {
+	  background: #f5f5f5;
+	}
+	.eight {
+	  background: url('https://funnels.liferenu.com/images/protein.png');
+	  color: #fff;
+	  text-align: center;
+	  background-size:cover;
+	}
+	.eightnext {
+	  background: url('/images/amino-acids.png');
+	  color: #fff;
+	  text-align: center;
+	}
+	.testimonials {
+  margin-top: 52px;
+}
+	.third {
+	  background: #f5f5f5;
+	  background-size: cover !important;
+	  padding: 70px 0 80px 0;
+	}
+	.fifth {
+	  background: #f5f5f5;
+	}
+	.fifth .row:first-child {
+	  margin-top: 0;
+	}
+	section {
+	  padding: 50px 0 50px 0;
+	}
+	h2 {
+	  font-size: 30px;
+	  font-weight: bold;
+	  line-height: 35px;
+	}
+			.terms-list ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+	p {
+	  font-size: 18px;
+	}
+			footer {
+  background-color: #000000;
+  padding: 35px 18px 30px;
+}
+
+.footer-logo {
+  text-align: center;
+  margin-bottom: 23px;
+  width: 100%;
+}
+.copyright {
+  font-size: 92%;
+  width: 100%;
+}
+.copyright p {
+  font-size: 17px;
+  text-align: center;
+  color: #ffff;
+}
+.terms-list {
+  text-align: center;
+  width: 100%;
+}
+.terms-list ul li {
+  display: inline-block;
+  padding: 0px 10px;
+}
+	.fifth .row {
+	  margin-top: 38px;
+	  margin-bottom: 27px;
+	}
+	.fifth img {
+	  width: 100%;
+	  padding: 0px 20px 0 20px;
+	}
+	.frst {
+  padding-bottom: 0;
+}
+	li {
+	  font-size: 17px;
+	  margin-bottom: 12px;
+	  margin-top: 21px;
+	}
+	ul {
+	  padding-left: 18px;
+	}
+			.nolinks {
+  padding-top: 0;
+}
+		
+			.nolinks a {
   background: #D83D89;
   color: #fff;
   padding: 13px 20px 13px 20px;
   border-radius: 8px;
   text-decoration: none;
+				text-align:center;
 }
-	.ouibounce-modal {
-    text-align: center;
-    padding: 19px 20px 50px 30px;
-}
-.ouibounce-modal h1{
-    font-size: 64px;
-    font-weight: bold;
-    color: #f00;
-}
-.ouibounce-modal {
-    font-size: 20px;
-    line-height: 34px !important;
-}
-	
-	.tabless-sections {
-  float: left;
-  width: 100%;
-}
-.btrn a {
-color: #fff;
-    padding: 13px 30px 14px 30px;
-  border-radius: 4px;
-	width: 100% !important;
-display: block;
-	
-}
-.grn {
-background:#51a122;
-	 border-color: rgba(0,0,0,0.2);
-    box-shadow: inset 0 2px 0 rgba(255,255,255,0.0125),0px 2px 2px rgba(0,0,0,0.05);
-    border-top-width: .0625rem;
-    border-bottom-width: 0.3rem;
-    border-style: solid;
+	.frst h3 {
+	  color: red;
+	  font-size: 32px;
+	  font-weight: bold;
+	  line-height: 44px;
 	}
-.pnk {
-    background: #e6118e;
-    border-color: rgba(0,0,0,0.2);
-    box-shadow: inset 0 2px 0 rgba(255,255,255,0.0125),0px 2px 2px rgba(0,0,0,0.05);
-    border-top-width: .0625rem;
-    border-bottom-width: 0.3rem;
-    border-style: solid;
-}
-
-.btrn {
-    width: 100%;
-    margin-top: 6%;
-}
-
-		h1,
-	h2,
-	h3,
-	h4 {
-		font-family: 'Montserrat', sans-serif;
+	.frst b {
+	  font-size: 18px;
 	}
-
-	p,a {
-		font-family: 'Lato', sans-serif;
+	.ninth img {
+	  width: 66%;
+	}
+	.ninthtwl {
+	  background: #f5f5f5;
+	}
+	.elevn {
+	  background: #f5f5f5;
 	}
 	.price-box {
-		
-		box-sizing: border-box;
-		padding-bottom: 30px;
+	  background: linear-gradient(90.64deg, rgba(244, 244, 244, 0.99) 0.3%, rgba(223, 223, 223, 0.82) 53.3%, #E8E8E8 103.09%);
+	  border: 1px solid #E0E0E0;
+	  box-sizing: border-box;
+	  padding-bottom: 30px;
 	}
-	div#mny {
-		display: none;
+	.tb-name {
+	  background-color: #292929;
+	  padding: 13px 0px;
 	}
-	#headeer {
-		display: none;
-	}
-	.bottle-img img {
-		width: 100%;
-	}
-	.cut-line {
-		position: absolute;
-		top: 19%;
-		left: 20%;
-		border: 2px solid #51a123;
-		width: 61%;
-		transform: rotate(-4deg);
-		text-align: center;
-	}
-	
-	.video-setion {
-    width: 86%;
-    margin: 0 auto;
-}
-	.price-cut {
-		position: relative;
-	}
-	.bottle-img {
-		text-align: center;
-		position: relative;
-		margin-top: 6px;
-	}
-	.bestsller .bottle-img {
-		margin-top: 30px;
+	.tb-name h3 {
+	  margin: 0;
+	  font-size: 24px;
+	  color: #fff;
+	  font-weight: 800;
+	  text-align:center;
 	}
 	.boder-img {
-		position: relative;
+	  position: relative;
 	}
-
-	.top-left {
-		position: absolute;
-		top: -20px;
-		right: 37px;
-	}
-
-	.top-left img {
-		width: 80%;
-	}
-.headtop h1 {
-  font-size: 40px;
-  font-weight: bold;
-  color: #E6118E;
-}
-.headtop {
-  text-align: center;
-  font-weight: bold;
-  padding: 18px 0 21px 0px;
-  text-transform: uppercase;
-}
 	.centered {
-		position: absolute;
-		top: 33%;
-		left: 50%;
-		transform: translate(-50%, -50%);
-		text-align: center;
-		width: 100%;
+	  position: absolute;
+	  top: 33%;
+	  left: 50%;
+	  transform: translate(-50%, -50%);
+	  text-align: center;
+	  width: 100%;
 	}
-.tb-name h3 {
-  color: #000;
-  font-size: 50px;
-}
-	.centered h3 {margin-top: 0;color: #fff;font-size: 22px;font-weight: 600;}
-
-	.tb-name h3 {
-		text-align: center;
-	}
-
 	.centered p {
-		margin-bottom: 6px;
-		color: #fff;
-		font-size: 22px;
+	  margin-bottom: 6px;
+	  color: #fff;
+	  font-size: 22px;
+	  font-weight: 700;
 	}
-
-	.tb-name {
-		
-		padding: 13px 0px;
+	.centered h3 {
+	  margin-top: 0;
+color: #fff;
+font-size: 14px;
+font-weight: 800;
+line-height: 10px;
 	}
-
-	.tb-name h3 {
-		margin: 0;
-		
-		font-weight: bold;
-	}
-	.price-each {
-    padding: 12px 0px;
-    background: #51a122;
-}
-
-	.price-each h3 {
-		text-align: center;
-		color: #fff;
-		font-weight: 600;
-		margin: 0;
-	}
-	.footer-logo {
-		text-align: center;
-		margin-bottom: 23px;
-		width:100%;
-	}
-	footer {
-	   border:none !important;
-		margin: 0 !important;
-		}
-	.price-cut h3 {
-		color: #51a123;
-		text-align: center;
-		font-weight: 600;
-		font-size: 30px;
-		margin-top: 10px;
-	}
-
-	.price-cut h4 {
-		color: #929292;
-		text-align: center;
-		font-weight: 600;
-		font-size: 30px;
-		margin-bottom: 0;
-		
+	.bottle-img {
+	  text-align: center;
+	  position: relative;
+	  margin-top: 6px;
+	padding: 37px 0 0 1px;
 	}
 
 	.price-cut {
-		margin-bottom: 15px;
+	  margin-bottom: 15px;
 	}
-
+	.price-cut {
+	  position: relative;
+	}
+	.bottle-img img {
+	  width: 100%;
+	}
+.top-left {
+  position: absolute;
+  top: 0;
+  right: 18px;
+}
+	.top-left img {
+  width: 73%;
+  float: left;
+}
+	.price-cut h4 {
+	  color: #929292;
+	  text-align: center;
+	  font-weight: 800;
+	  font-size: 20px;
+	  margin-bottom: 0;
+	}
+	.cut-line {
+	  position: absolute;
+	  top: 19%;
+	  left: 20%;
+	  border: 2px solid #db5999;
+	  width: 61%;
+	  transform: rotate(-4deg);
+	  text-align: center;
+	}
+	.price-cut h3 {
+	  color: #DE5C9C;
+	  text-align: center;
+	  font-weight: 800;
+	  font-size: 24px;
+	  margin-top: 10px;
+	}
+	.price-each {
+	  background: linear-gradient(74.29deg, #D83D89 5.84%, rgba(216, 61, 137, 0.82) 53.81%, rgba(216, 61, 137, 0.85) 95.96%);
+	  padding: 12px 0px;
+	}
+	.price-each h3 {
+	  text-align: center;
+	  color: #fff;
+	  font-weight: 800;
+	  margin: 0;
+	}
 	.left-free {
-		width: 50%;
-		float: left;
-		text-align: center;
-	}
-
-	.right-day {
-		width: 50%;
-		float: left;
-		text-align: center;
-	}
-
-	.free-shop {
-		margin-top: 20px !important;
-		width: 76%;
-		margin: 0 auto;
-	}
-
-	.free-text p {
-		font-weight: 600;
-	}
-
-	.free-text {
-		width: 75%;
-		margin: 0 auto;
-		margin-top: 11px;
-	}
-	.fistbottle {
-		margin-top: 25px;
-	}
-	.card-icons {
-		text-align: center;
-	}
-.card-icons img {
-  width: 30%;
-}
-	
-	.add-btns a {
-		background-color: #e6118e;
-color: #fff;
-padding: 13px 32px;
-border-radius: 3px;
-font-size: 30px;
-font-weight: 600;
-text-decoration: none;
-	}
-	.video-setion-mobile {
-    padding: 0;
-    margin-top: -5px;
-    margin-bottom: -7px;
-}
-	.add-btns a span {
-		margin-right: 10px;
-	}
-	
-	.add-btns {
-		text-align: center;
-		margin: 18px 0px 30px;
-	}
-	.money-section {
-	background: linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
-	
-	padding: 30px 0px;}
-
-	.grantee-text p {
-		font-size: 16px;
-		color: #fff;
-		line-height: 27px;
-	}
-
-	.moneyleft img {
-		width: 67%;
-	}
-	.table-section {
-		margin-bottom: 50px;
-	}
-	.moneyleft {
-		text-align: right;
-	}
-
-	.grantee-text {
-		margin-top: 6px;
-	}
-
-	.money-section .col-sm-9 {
-		width: 63%;
-	}
-	footer {
-		background-color: #000000;
-		padding: 35px 18px 30px;
+	  width: 50%;
+	  float: left;
+	  text-align: center;
 	}
 	header {
-		background-color: #000000;
-		padding: 20px 0px 25px;
-	}
-	.logo {
-		text-align: center;
-	}
-	.copyright {
-		font-size: 92%;
-		width: 100%;
-	}
-	.copyright p {
-		font-size: 17px;
-		text-align: center;
-		color: #ffff;
-	}
-
-	.terms-list ul li {
-		display: inline-block;
-		padding: 0px 10px;
-	}
-
-	.terms-list {
-		text-align: center;
-		width:100%;
-	}
-
-	.terms-list ul li a {
-		color: #fff;
-		font-size: 15px;
-	}
-	.video-setion-mobile{
-		display:none;
-	}
-	.video-setion{
-		display:block;
-	}
-
-	@media only screen and (min-width: 320px) and (max-width: 940px) {
-	.desktop-tables {
-		display: none !important;
-	}
-		.nolinks a {
-  display:block;
+  background-color: #000000;
+  padding: 20px 0px 25px;
 }
-	.video-setion{
-		display:none;
+.logo {
+  text-align: center;
+}
+	.free-text {
+	  width: 75%;
+	  margin: 0 auto;
+		margin-top: 0px;
+	  margin-top: 11px;
 	}
-	.video-setion-mobile{
-		display:block;
+	.tens img {
+  width: 100%;
+}
+	.add-btns {
+	  text-align: center;
+	  margin: 18px 0px 30px;
 	}
-	 .moneyleft {
-		text-align: center;
+	.free-text p {
+	  font-weight: 600;
+	font-size: 13px;
 	}
-	.moneyleft img {
-		width: 40%;
+	.right-day {
+	  width: 50%;
+	  float: left;
+	  text-align: center;
 	}
-	.money-section .col-sm-9 {
-		width: 100%;
-		padding: 0px 30px;
+	.third h2 {
+  margin-bottom: 37px;
+  color: #000;
+}
+	.add-btns a {
+	  background-color: #76D139;
+	  color: #fff;
+	  padding: 9px 32px;
+	  border-radius: 3px;
+	  font-size: 21px;
+	  font-weight: 600;
+	  text-decoration: none;
 	}
-	 .grantee-text p {
-		text-align: center;
+	.add-btns a span {
+	  margin-right: 10px;
 	}
-	.copyright p {
-		font-size: 15px;
-	   
+	.ninth .text-center {
+  width: 100%;
+}
+	.ninth h2 {
+  margin-bottom: 44px;
+}
+	.card-icons {
+	  text-align: center;
 	}
-	 .mobile-tables .table-section .col-sm-4 {
-		padding-left: 0px;
-		padding-right: 0;
-	}   
+	.card-icons img {
+	  width: 75%;
+	}	
+	body img {
+		width:auto;
+		
 	}
-
-
-	@media only screen and (min-width: 941px) and (max-width: 2940px) {
-	.mobile-tables {
-		display: none !important;
+	@media screen and (max-width: 800px) {
+		
+		.frst h3 {
+    color: red;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 35px;
+}
+.logo img {
+  width: 53%;
+}
+header {
+  
+  padding: 10px 0px 0px;
+}
+		.nolinks a {display:block;}
+		.last{
+		padding-bottom:0;} 
+h2 {
+    font-size: 24px;
+}
+		body img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+.boxes img {
+  width: 39%;
+}
+.boxes {
+  margin-bottom: 25px;
+}
+.tens {
+  padding-top: 0;
+}
+.ninth img {
+    width: 100%;
+}
+.elevn img {
+    width: 53%;
+}
+.third {
+  background: #ddd;
+   
+}
+.fistbottle {
+  margin-bottom: 35px;
+}
+.freeimg img {
+    width: 39%;
+    margin-bottom: 0;
+}	
+.footer-logo img {
+  width: 64%;
+}
+.frst {
+  padding-top: 20px;
+}
 	}
-	 .desktop-tables {
-		margin-top: 50px;
-	}   
-	}
-
-
 	</style>
+		
+		
 
-<?php
-    /*Clear Cart*/
-    unset($_SESSION['cart']);
-    unset($_SESSION['cartcount']);
-
-
-    $productnames3=array('LIfeRenu VIP Bundle 3 Bottles ');
-$sku3=array('FEMALE-VIP-BUNDLE');
-$price3=array(39.00);
-$qty3=array(3);
-$shipping3=array(0);
-$subscription3=array(0);
-$monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
-
-    $productnames6=array('LIfeRenu VIP Bundle 5 Bottles');
-$sku6=array('FEMALE-VIP-BUNDLE');
-$price6=array(29.80);
-$qty6=array(5);
-$shipping6=array(0);
-$subscription6=array(0);
-$monthly6=array(117);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
-
-$productnames1=array('LIfeRenu VIP Bundle 1 Bottles');
-$sku1=array('FEMALE-VIP-BUNDLE');
-$price1=array(49);
-$qty1=array(1);
-$shipping1=array(0);
-$subscription1=array(0);
-$monthly1=array(49);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
-
-
-    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
-    ?>
-
-
-		<!--header id="headeer">
+	<header id="headeer">
 			<div class="logo">
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
 			</div>
-		</header-->
-		<div class="headtop">
-		<h1>SPECIAL VIP OFFER </h1>
+		</header>
+	<section class="frst">
+	<div class="row">
+	<div class="container">
+	<h3 class="text-center">
+	Wait! Discover The One Simple Nutrient <br/> That Burns Twice The Fat In Half The Time…</h3>
+	<br/><br/>
+	<div class="row">
+	<div class="container">
+	<div class="col-md-1">
+	</div>
+	<div class="col-md-5 text-right">
+	<img src="/images/giphy.gif">
+	</div>    
+	<div class="col-md-5">
+<p>You Just Clicked The “No Thanks” Link…
+
+<p>...Which means you just said no to ramping up your workouts and maximizing your recovery.</p>
+
+<p>...which means you said no to better and faster results.</p>
+<p>
+And Maybe You Didn’t Want To Say No.</p>
+<p>
+But you don't have a choice, sometimes things get in the way of saying yes.</p>
+<p>
+I suspect this time, 3 additional products were just too much and there’s nothing wrong with that.</p>
+<p>
+But I’m here to make sure that a few dollars don’t get in between you and the best results possible.
+</p>
+	  
+	</div>
+	<div class="col-md-1">
+	</div>
 		</div>
-
-		<div class="video-setion" id="video-setion">
-<div id="vidalytics_embed_f39CUJFcmYtVbUgD" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
-<script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_f39CUJFcmYtVbUgD', 'https://quick.vidalytics.com/embeds/t4218U2g/f39CUJFcmYtVbUgD/');
-</script>
-
-
 		</div>
-		<div class="video-setion-mobile">
-<div id="ejHGl9gkjC6YWgSQ" style="width: 100%; position:relative; padding-top: 125%;"></div>
-<script type="text/javascript">
-    (function (v, i, d, a, l, y, t, c, s) {
-        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'ejHGl9gkjC6YWgSQ', 'https://quick.vidalytics.com/embeds/t4218U2g/ejHGl9gkjC6YWgSQ/player.settings.json');
-</script>
+		</div>
+		</div>
+		
+		</section>
+		<section class="second">
+		<div class="row ">
+	<div class="container">
+	<div class="col-md-2">
+	
+	</div>
+	<div class="col-md-8 text-center">
+	<h2>So Here’s What I’m Going To Do For You</h2>
+	<p>You see, here at Life Renu our entire mission revolves around helping people like you look and feel their best at any age.</p>
+<p>
+You’re part of the family now and I just couldn’t live with myself if I didn’t do something to help my family.</p>
+<p>
+That’s why I wanted to give you another option.</p>
+<p>
+Something that will still help you reach your goals, while at the same time take some of the pressure off of your wallet.</p>
+<p>
+You see, there’s one nutrient that can boost muscle growth, while enhancing recovery and repair…</p>
+<p>
+While at the same time curb your appetite and slash your cravings.
+</p>
+	</div>
+	<div class="col-md-2">
+	
+	</div>
+	</div>
+	</div>	
+	</section>
+
+	<section class="eight text-center">
+	<div class="row">
+	<div class="container">
+	<div class="col-md-1">
+	</div>
+	
+	<div class="col-md-10">
+	<h2>LET'S TALK ABOUT THE ELEPHANT IN THE ROOM "PROTEIN"</h2>
+	<P>I’m talking about protein.</P>
+<P>
+And it’s no secret that just about every top athlete, bodybuilder and fitness expert agrees that protein is the King of nutrients. </P>
+<P>
+Just look at all the protein powders, bars, drinks and supplements out there. Grocery store shelves are crammed with hundreds if not thousands of different types of protein products. </P>
+<p>
+<b>The majority of protein supplements on the market are pretty much worthless.</b> And there’s a reason for that. You see, the protein sources used by these large manufacturers are very poor in quality. And if that weren’t bad enough, these protein sources are almost impossible for your body to absorb.</p>
+<p>
+<b>The fact is most of the big suppliers in the protein supplement industry are owned by BIG FOOD </b>and just like their parent companies they’re driven by one thing…Money.
+</p>
+<p>	Put simply, they are looking for the cheapest, most profitable way to deliver protein so that they can maintain their HEFTY profit margins.</p>
+<p>
+But if you want to use protein to help you lose weight, build muscle, improve your energy, balance your blood sugar AND fight off cravings…</p>
+<P>
+Then you need to make sure it's the RIGHT KIND of protein. Otherwise you’re just wasting your money.
+</p>
+</div>
+<div class="col-md-1">
+	</div>
+	</div>
+	</div>
+	</section>
+
+
+	<section class="third">
+	<div class="row text-center">
+	<div class="container">
+	<h2>That's why we created Prolean</h2>
+</div>
+</div>
+
+		<div class="row ">
+	<div class="container">
+	<div class="col-md-6">
+	<img src="/images/double-chocolate.png">
+	</div>
+	<div class="col-md-6">
+	<p><b>ProLean contains…</b></p>
+<ul><li>
+3 sources of whey protein for short, medium and long term protein needs.</li>
+<li>
+Casein protein delivers amino acids to your body for up to 12 hours.
+</li>
+<li>And Glutamine to enhance nitrogen transport and aid in protein delivery.
+</li>
+	</ul>
+	<p>According to the European Food Information Council, protein is by far the most effective nutrient for preventing hunger. 
+</p>
+<p>
+Protein also supports healthy blood sugar which keeps you from going through those energy highs and lows throughout the day and it helps you fight off sugar cravings.
+</p>
+<p>
+We wanted to create something different that worked better and was absorbed and utilized by your body much more easily.
+</p>
+<p>And people love it.
+</p>
+<p>Just look at what a few of our customers had to say about Prolean.
+</p>
+	</div>
+	</div>
+	</div>
+
+	</section>
+
+<section class="sec3 ">
+<div class="container text-center">
+<div class="row justify-content-center animatedParent">
+<div class="col-md-12 animated fadeInDownShort go">
+<h2 class="text-uppercase txt1">Here’s What People Are Saying!</h2>
+<p class="sbtxt">Dont just take our words for it.Hear it directly form our happy clients.</p>
+
+<div class="row testimonials">
+<div class="col-md-4">
+<div class="boxes">
+<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3473-modified_ece1bc38-9fb2-4ff9-805d-918c5be0e75b.png?v=1634216951">
+<p>For the past month I’ve had  the best workouts of my life. I’ve lost more weight and blasted through more personal records than ever. This is by far the BEST pre-workout I’ve ever used.
+</p>
+<br>
+<p><b>Thomas W.</b></p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+<div class="boxes">
+<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3476-modified_30a10987-16a0-4f23-ad0d-79069a745985.png?v=1634216951">
+<p>I have no idea how this  works, but I can tell you one thing...it does! I’ve been using your pre-workout for 6 weeks and my training partner can’t keep up. I can’t believe the difference. It almost feels illegal! 
+
+</p>
+<br>
+<p><b>Olivia N.</b></p>
+
+</div>
+
+</div>
+<div class="col-md-4">
+<div class="boxes">
+<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3475-modified_1_f9c52767-1921-4636-9deb-dcf322c8c09c.png?v=1634216951">
+<p>
+I’ve tried dozens of pre-workouts and I can honestly say that your’s is the best. My workouts have been on fire and my recovery between workouts is off the hook. Oh and by the way, it’s delicious too!
+
+
+</p>
+<br>
+<p><b>Mercy P.</b></p>
+
+
+</div>
+
+</div>
 
 
 
+</div>
+
+
+
+
+</div>
+</div>
+</div>
+</section>
+
+
+	
+	
+	<section class="ninth">
+	<div class="container">
+	<div class="row">
+	<h2 class="text-center">Bottom line...nothing helps you keep your energy levels<br/> more stable throughout the day than high quality protein.</h2>
+	<br/><br/>
+	</div>
+	</div>
+	<div class="container">
+	<div class="row">
+	<div class="col-md-6 text-right">
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793">
+	</div>
+	<div class="col-md-6">
+	<p><b>DID YOU KNOW PROTEIN HELPS BURNS MORE CALORIES</b></p>
+	<p>
+	Yes, eating more protein burns more calories too. That’s because protein requires more energy for your body to digest than both carbohydrates and fat. 
+</p> 
+	<p>
+	In fact, your body uses a full 20%-30% of the total calories in protein just to digest it. What that means is that by simply upping your protein intake, you have the potential to burn up to three times as many calories!
+</p>
+	<p>
+Which means you lose more weight, faster.
+</p>
+	<p>
+	In one recent study published in The American Journal of Clinical Nutrition, researchers confirmed that eating more protein significantly enhances the fat-burning effect. 
+</p>
+	</div>
+	</div>
+	</div>
+	</section>
+
+
+	
+	
+	<section class="tens">
+	<div class="container">
+	<div class="row">
+	<div class="col-md-1">
+
+	</div>
+	<div class="col-md-10 text-center">
+	<h2>With the Right Protein, Like the Blend You’ll Find in Prolean You Can Burn EVEN More Fat….Up to 3X more.
+</h2>
+	<p>As someone who just invested in the VIP Bundle, I know that you’re someone who is serious about your health. And because you’ve passed on the Workout Stack, I didn’t want you to miss out on what using a premium protein can do for you both in terms of results and in the way you feel.
+
+	</p>
+	
+	<br/>
+	<img src="https://funnels.liferenu.com/images/prolean-product-grps.png">
+	</div>
+	<div class="col-md-1">
+	</div>
+	</div>
+	</div>
+	</section>
+		
+		
+	<section class="elevn">
+	<div class="container">
+	<div class="row">
+	<div class="col-md-1">
+	</div>
+	<div class="col-md-10 text-center">
+	<img src="https://funnels.liferenu.com/images/moneyback.png">
+	<h2>100% GUARANTEED</h2>
+	<p>	That’s why right now, you can try ProLean 100% Risk-Free. Try it for 30 days and watch what happens. </p>
+	<p>Notice how much easier it is to lose weight, Experience the increase in muscle size and strength, the boost in endurance and the speedy recovery between workouts. </p>
+	<p>Notice how the cravings disappear. your appetite diminishes and your energy skyrockets.
+ </p>
+	<p>If not… </p>
+	<p>	Simply call or email us and we’ll refund every penny. No questions asked. </p>
+	<p>	You can cancel at any time.	</p>
+	<p>	Now, you can always try ProLean later.</p>
+	<p>But using it along with your new VIP Bundle will give you the best results.</p>
+	<p>
+	So what I recommend is this, if you're interested, or even just curious to try 
+ProLean for yourself, and see how well it works, and how quickly you see and feel the difference.
+</p>
+<p>Don't try and decide if ProLean is right for you now, instead go ahead and take advantage of this RISK-FREE opportunity to try it right now.</p>
+<p>Remember, you have a full 30 days to try it before you decide whether you want to keep it or not.
+</p>
+<p>Make your selection below.
+</p>
+	<div>
+	<div class="col-md-1">
+	</div>
+	</div>
+	</div>
+	</section>	
+		
+		
+	<section class="last">
+	<div class="row">
+	<div class="container">
+	<div class="col-md-2">
+	</div>
+	<div class="col-sm-4 fistbottle">
+										<div class="price-box">
+											<div class="tb-name">
+												<h3>ONE-TIME</h3>
+											</div>
+											<div class="boder-img">
+												<img src="https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
+												<div class="centered">
+													<p>1 Bottle</p>
+													<h3>ONE-TIME</h3>
+												</div>
+											</div>
+
+											<div class="bottle-img">
+												<img src="/images/double-chocolate.png">
+												<div class="top-left">
+													<img src="/images/prolean10.svg">
+												</div>
+											</div>
+											<div class="price-cut">
+												<h4>Regular Price:$59</h4>
+												<div class="cut-line"></div>
+												<h3>Sale Price:$49</h3>
+											</div>
+											<div class="price-each">
+												<h3>17% SAVINGS </h3>
+											</div>
+
+											<div class="free-shop clearfix">
+												<div class="left-free">
+													<div class="freeimg">
+														<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+													</div>
+													<div class="free-text">
+														<p>FREE Shipping (USA Only)</p>
+													</div>
+												</div>
+
+												<div class="right-day">
+													<div class="freeimg">
+														<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+													</div>
+													<div class="free-text">
+														<p>60 Day Money Back Guarantee</p>
+													</div>
+												</div>
+											</div>
+
+											<div class="add-btns clearfix">
+								<a id="button-92757" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
+	                                       </div>
+											<div class="card-icons">
+												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+											</div>
+										</div>
+									</div><div class="col-sm-4 fistbottle">
+										<div class="price-box">
+											<div class="tb-name">
+												<h3>Subscription</h3>
+											</div>
+											<div class="boder-img">
+												<img src="https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
+												<div class="centered">
+													<p>1 Bottle</p>
+													<h3>AUTO-SHIPPED</h3>
+													<h3>EVERY MONTH</h3>
+												</div>
+											</div>
+
+											<div class="bottle-img">
+												<img src="/images/double-chocolate.png">
+												<div class="top-left">
+													<img src="/images/prolean13.svg">
+												</div>
+											</div>
+											<div class="price-cut">
+												<h4>Regular Price:$59</h4>
+												<div class="cut-line"></div>
+												<h3>Sale Price:$39/MO</h3>
+											</div>
+											<div class="price-each">
+												<h3>25% SAVINGS</h3>
+											</div>
+
+											<div class="free-shop clearfix">
+												<div class="left-free">
+													<div class="freeimg">
+														<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+													</div>
+													<div class="free-text">
+														<p>FREE Shipping (USA Only)</p>
+													</div>
+												</div>
+
+												<div class="right-day">
+													<div class="freeimg">
+														<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+													</div>
+													<div class="free-text">
+														<p>60 Day Money Back Guarantee</p>
+													</div>
+												</div>
+											</div>
+
+											<div class="add-btns clearfix">
+							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a-->                            
+	<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>                                       </div>
+											<div class="card-icons">
+												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+											</div>
+										</div>
+									</div>
+									</div>
+									</div>
+
+	<div class="col-md-2">
 	</div>
 
 
-		 <div class="section6" id="table-section">
-        <div class="container">
-            <div class="row">
-                <div class="tabless-sections clearfix">
-                    <div id="offer-div" class="desktop-tables">
-                        <div class="table-section">
-                            <div class="col-sm-2 fistbottle">
-                               
-                            </div>
-
-
-                            <div class="col-sm-8 bestsller">
-                                <div class="price-box">
-                                    <div class="tb-name">
-                                        <h3>Get Your Vip Bundle Today!</h3>
-                                    </div>
-                                   
-                                    <div class="price-cut">
-                                        <h4>Regular Price:$495</h4>
-                                        <div class="cut-line"></div>
-                                        <h3>Sale Price:$149</h3>
-                                    </div>
-                                    <!--div class="price-each">
-                                        <h3>$29.8 PER BOTTLE</h3>
-                                    </div-->
-                                    <div class="bottle-img">
-                                        <img src="/images/product-bundle-sales.png">
-                                        <div class="top-left">
-                                            <img src="/images/save-346.jpg">
-                                        </div>
-                                    </div>
-                                   
-                                   
-
-                                    <!--div class="free-shop clearfix">
-                                        <div class="left-free">
-                                            <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/icon-box-1.svg?v=1600077181">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>FREE Shipping (USA Only)</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="right-day">
-                                            <div class="freeimg">
-                                                <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Gurtantee.svg?v=1600078695">
-                                            </div>
-                                            <div class="free-text">
-                                                <p>60 Day Money Back Guarantee</p>
-                                            </div>
-                                        </div>
-                                    </div-->
-
-                                    <div class="add-btns clearfix">
-                                      										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
-                                    </div>
-                                    <div class="card-icons">
-                                        <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
-                                    </div>
-                                </div>
-                            </div>
-
-
-                            <div class="col-sm-2 fistbottle">
-                                
-                                    
-
-                                    
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-
-                 
-                </div>
-            </div>
-        </div>
-    </div>
-	
-	
-		<!--div class="money-section" id="mny">
-			<div class="container">
-				<div class="row">
-					<div class="col-sm-3">
-						<div class="moneyleft">
-							<img src="https://funnels.liferenu.com/images/SilverMoneyBackGauranteeSeal1.png">
-						</div>
-					</div>
-					<div class="col-sm-9">
-						<div class="grantee-text">
-							<p>LifeRenu Vip Bundle is backed by money back guarantee for 60 full days from your original purchase. If you're not totally and completely satisfied with this product, your results or your experience in the first 60 days from your purchase simply let us know by calling our toll free number or dropping us an email and we'll give you a full refund within 48 hours of the product being returned. That's right, simply return the product, even empty bottles, anytime within 60 days of your purchase and you'll receive a full, no questions asked refund (less shipping and handling).</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div-->
-<section class="nolinks">
+	</div>
+	</div>
+</section>	
+		<section class="nolinks">
 			<div class="row">
 				<div class="container">
-					<div class="col-md-4">
+					<div class="col-md-3">
 						
 						</div>
 					<div class="col-md-6">
-					<a href="https://funnels.liferenu.com/news/637/vip-ff-vid-oc-v1">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
+					<a href="https://funnels.liferenu.com/news/637/ff-vip-ds-v1">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
 						</div>
-					<div class="col-md-4">
+					<div class="col-md-3">
 						
 						</div>
 					</div>
@@ -640,81 +882,208 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 				</div> 
 			</div>
 		</footer>
-	<div class="modal fade" id="ouibounce-modal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-body">
-        Place your marketing message here!
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-primary" data-dismiss="modal">No thanks</button>
-      </div>
-    </div>
-  </div>
-</div>
-
-
- <script>
-			var TIME_TO_SHOW_THINGS = 600; // in seconds
-			var HIDDEN_CONTENT_ID = 'offer-div';
-			var HIDDEN_CONTENT_ID2 = 'headeer';
-			var HIDDEN_CONTENT_ID3 = 'mny';
-			var EMBED_CODE_ID = 'vidalytics_embed_f39CUJFcmYtVbUgD';
-			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
-
-			function checkVideoTime() {
-				var embeds = (_vidalytics || {}).embeds || {};
-				if (embeds[EMBED_CODE_ID]) {
-					var player = embeds[EMBED_CODE_ID].player || {};
-					if (player.getCurrentVideoTime) {
-						var currentTime = player.getCurrentVideoTime();
-						if (currentTime >= TIME_TO_SHOW_THINGS) {
-							showHiddenItem();
-							return;
-						}
-					}
-				}
-				setTimeout(checkVideoTime, 1000);
-			}
-			checkVideoTime();
-
-			function showHiddenItem() {
-					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-                            document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
-							 document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
-			}
-		</script>
-
-
- <script>
-			var TIME_TO_SHOW_THINGS1 = 120; // in seconds
-          var HIDDEN_CONTENT_ID1 = 'offer-div';
-		  	var HIDDEN_CONTENT_ID4 = 'headeer';
-			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'ejHGl9gkjC6YWgSQ';
-			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
-
-			function checkVideoTime1() {
-				var embeds = (_vidalytics || {}).embeds || {};
-				if (embeds[EMBED_CODE_ID1]) {
-					var player1 = embeds[EMBED_CODE_ID1].player || {};
-					if (player1.getCurrentVideoTime) {
-						var currentTime1 = player1.getCurrentVideoTime();
-						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
-							showHiddenItem1();
-							return;
-						}
-					}
-				}
-				setTimeout(checkVideoTime1, 1000);
-			}
-			checkVideoTime1();
-
-			function showHiddenItem1() {
-                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
-							 document.getElementById(HIDDEN_CONTENT_ID4).style.display = 'block';
-							  document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
-			}
-		</script>
-
 		
+
+				
+<!--script>
+    localStorage.removeItem('otodown');
+var x = document.cookie; 
+	 
+  var amount = <?php echo $_SESSION['Total'];?>;
+  //alert(x);
+//var amount = Cookies.get('my_order_value3');
+//var amount1 = parseFloat(amount)
+//amount = amount.replace("$","");
+//alert(amount);
+   //var g = getCookie("my_order_value2"); 
+   //var amount = d.substring(4, 7);
+  //$('input[name=custom_type]').val(amount1);
+  console.log(amount);
+ //console.log(sto);
+</script-->
+
+
+<!--script>
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'TZORDERFORM',
+ 'firstorder': amount
+ });  
+ </script>
+<script>
+  $('#tmp_button-66320').click(function(){
+localStorage.setItem('tzoto1' , "147.00" );
+});
+  </script>
+<script>
+  $('#button-92757').click(function(){
+localStorage.setItem('tzoto1' , "147.00" );
+});
+  </script-->
+
+
+  
+<?php
+# Just add this php code to create the buy button
+# Shipping and everything after is not required, unless you want to change default values
+# ButtonUpsale(NextUrl, ProductName, Sku, Price, Shipping, $Qty, $Subscription, $Monthly);
+ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, 1, 1, 0, 0);
+?>
+
+<script type="text/javascript">
+    //show and hide pricing grid options
+    jQuery('.widget-product-radio-standard').click(function(){
+        jQuery(this).addClass('widget-product-radio-selected');
+        jQuery(this).parent().prev('.widget-product-radio-wrapper').children('.widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
+        jQuery(this).parent().siblings('.widget-product-radio-wrapper .widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
+        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').hide();
+        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').show();
+        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'hidden');
+    });
+    jQuery('.widget-product-radio-autorefill').click(function(){
+        jQuery(this).addClass('widget-product-radio-selected');
+        jQuery(this).parent().next('.widget-product-radio-wrapper').children('.widget-product-radio-standard').removeClass('widget-product-radio-selected');
+        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').hide();
+        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').show();
+        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'visible');
+    });
+
+    //mobile options
+    jQuery('#mobile-offer-autoship').click(function() {
+        jQuery('.mobile-order-option-standard, .mobile-offer-stdsave, .buy-standard').hide();
+        jQuery('.mobile-order-option-autoship, .buy-autoship').show();
+        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
+        //reposition the qty 1 radio option because we have no third line
+        jQuery('#mobile-one-container').addClass('mobile-qty-option-save-totals');
+        <?php } ?>
+    });
+    jQuery('#mobile-offer-standard').click(function() {
+        jQuery('.mobile-order-option-autoship, .buy-autoship').hide();
+        jQuery('.mobile-order-option-standard, .buy-standard').show();
+        jQuery('.mobile-offer-stdsave').css('display', 'inline-block');
+        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
+        //reposition the qty 1 radio option because we have no third line
+        jQuery('#mobile-one-container').removeClass('mobile-qty-option-save-totals');
+        <?php } ?>
+    });
+    jQuery('.mobile-qty-option, .mobile-qty-option-total-price').change(function() {
+        jQuery('.mobile-order-option-qty').removeClass('mobile-option-active');
+        jQuery(this).parent().addClass('mobile-option-active');
+    });
+    jQuery('.mobile-offer-ship-option').change(function() {
+        jQuery('.mobile-order-option-ship').removeClass('mobile-option-active');
+        jQuery(this).parent().addClass('mobile-option-active');
+    });
+    jQuery('.buymobile').click(function() {
+        let orderQty = jQuery('input[name="mobile-quantity"]:checked').val();
+        orderQty = parseInt(orderQty);
+        let orderShip = jQuery('input[name="mobile-shipping"]:checked').val();
+        if (orderShip == 1) {
+            buySubscribe(orderQty);
+        }
+        else {
+            buyStandard(orderQty);
+        }
+    });
+
+    function buyStandard(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyReg?>:
+                // Regular count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceReg?>, <?=$Shipping?>, <?=$QtyReg?>, 0, 0);
+                }
+
+                break;
+            case <?=$QtyGood?>:
+                // Good count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceGood?>, <?=$Shipping?>, <?=$QtyGood?>, 0, 0);
+                }
+                break;
+            case <?=$QtyBest?>:
+                // Best count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyBest?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceBest?>, <?=$Shipping?>, <?=$QtyBest?>, 0, 0);
+                }
+                break;
+        }
+    }
+
+    function buySubscribe(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyReg?>:
+                // Regular count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                }
+                break;
+            case <?=$QtyGood?>:
+                // Good count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
+                }
+                break;
+            case <?=$QtyBest?>:
+                // Best count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
+ 
+                  if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
+                }
+                break;
+       
+ }
+    }
+</script>
