@@ -48,6 +48,13 @@ $ShippingAS = 0;
 	  padding: 40px 0 40px 0;
 	  color: #fff;
 	}
+			header {
+  background-color: #000000;
+  padding: 20px 0px 25px;
+}
+			.logo {
+  text-align: center;
+}
 	.text-center {
   text-align: center;
   width: 100%;
@@ -347,6 +354,11 @@ h2 {
 		
 	</head>
 	<body>
+		<header id="headeer">
+			<div class="logo">
+				<img src="https://funnels.liferenu.com/images/footerlogo.png">
+			</div>
+		</header>
 	<section class="frst">
 	<div class="row">
 	<div class="container">
