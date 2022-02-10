@@ -364,7 +364,7 @@ h2 {
 	<div class="col-md-1">
 	</div>
 	<div class="col-md-5 text-right">
-	<img src="images/giphy.gif">
+	<img src="/images/giphy.gif">
 	</div>    
 	<div class="col-md-5">
 <p>You Just Clicked The “No Thanks” Link…
@@ -461,7 +461,7 @@ Then you need to make sure it's the RIGHT KIND of protein. Otherwise you’re ju
 		<div class="row ">
 	<div class="container">
 	<div class="col-md-6">
-	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793">
+	<img src="/images/double-chocolate.png">
 	</div>
 	<div class="col-md-6">
 	<p><b>ProLean contains…</b></p>
