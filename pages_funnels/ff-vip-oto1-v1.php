@@ -52,6 +52,14 @@ $ShippingAS = 0;
   background-color: #000000;
   padding: 20px 0px 25px;
 }
+			.nolinks a {
+  background: #D83D89;
+  color: #fff;
+  padding: 13px 20px 13px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+				text-align:center;
+}
 			.logo {
   text-align: center;
 }
@@ -340,6 +348,10 @@ h2 {
 .third {
   background: #ddd;
    
+}
+		.nolinks a {
+   display: block;
+  text-align: center;
 }
 .fistbottle {
   margin-bottom: 35px;
