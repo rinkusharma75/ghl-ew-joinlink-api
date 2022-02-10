@@ -948,13 +948,13 @@ h2 {
 		<section class="nolinks">
 			<div class="row">
 				<div class="container">
-					<div class="col-md-4">
+					<div class="col-md-3">
 						
 						</div>
-					<div class="col-md-4">
+					<div class="col-md-6">
 					<a href="https://funnels.liferenu.com/news/637/ff-vip-ds-v1">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
 						</div>
-					<div class="col-md-4">
+					<div class="col-md-3">
 						
 						</div>
 					</div>
