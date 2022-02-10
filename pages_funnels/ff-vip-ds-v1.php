@@ -856,7 +856,7 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 						
 						</div>
 					<div class="col-md-6">
-					<a href="https://funnels.liferenu.com/news/637/ff-vip-ds-v1">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
+					<a href="https://funnels.liferenu.com/news/637/vip-ff-vid-oc-v1">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
 						</div>
 					<div class="col-md-3">
 						
