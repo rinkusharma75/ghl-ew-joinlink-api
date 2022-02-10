@@ -299,6 +299,9 @@ line-height: 10px;
 	.add-btns a span {
 	  margin-right: 10px;
 	}
+	.ninth .text-center {
+  width: 100%;
+}
 	.ninth h2 {
   margin-bottom: 44px;
 }
@@ -598,10 +601,10 @@ Which means you lose more weight, faster.
 	<section class="tens">
 	<div class="container">
 	<div class="row">
-	<div class="col-md-2">
+	<div class="col-md-1">
 
 	</div>
-	<div class="col-md-8 text-center">
+	<div class="col-md-10 text-center">
 	<h2>With the Right Protein, Like the Blend You’ll Find in Prolean You Can Burn EVEN More Fat….Up to 3X more.
 </h2>
 	<p>As someone who just invested in the VIP Bundle, I know that you’re someone who is serious about your health. And because you’ve passed on the Workout Stack, I didn’t want you to miss out on what using a premium protein can do for you both in terms of results and in the way you feel.
@@ -611,7 +614,7 @@ Which means you lose more weight, faster.
 	<br/>
 	<img src="https://funnels.liferenu.com/images/prolean-product-grps.png">
 	</div>
-	<div class="col-md-2">
+	<div class="col-md-1">
 	</div>
 	</div>
 	</div>
@@ -665,7 +668,7 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											<div class="boder-img">
 												<img src="https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
 												<div class="centered">
-													<p>3 Bottle</p>
+													<p>1 Bottle</p>
 													<h3>ONE-TIME</h3>
 												</div>
 											</div>
@@ -673,16 +676,16 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											<div class="bottle-img">
 												<img src="/images/double-chocolate.png">
 												<div class="top-left">
-													<img src="/images/dso.png">
+													<img src="/images/prolean10.svg">
 												</div>
 											</div>
 											<div class="price-cut">
-												<h4>Regular Price:$147</h4>
+												<h4>Regular Price:$59</h4>
 												<div class="cut-line"></div>
-												<h3>Sale Price:$137.00</h3>
+												<h3>Sale Price:$49</h3>
 											</div>
 											<div class="price-each">
-												<h3>$45.66 PER BOTTLE</h3>
+												<h3>17% SAVINGS </h3>
 											</div>
 
 											<div class="free-shop clearfix">
@@ -721,7 +724,7 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											<div class="boder-img">
 												<img src="https://funnels.liferenu.com/images/Arrow-box-1.svg" style="width:100%;">
 												<div class="centered">
-													<p>3 Bottle</p>
+													<p>1 Bottle</p>
 													<h3>AUTO-SHIPPED</h3>
 													<h3>EVERY MONTH</h3>
 												</div>
@@ -730,16 +733,16 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											<div class="bottle-img">
 												<img src="/images/double-chocolate.png">
 												<div class="top-left">
-													<img src="/images/ds1.png">
+													<img src="/images/prolean13.svg">
 												</div>
 											</div>
 											<div class="price-cut">
-												<h4>Regular Price:$145</h4>
+												<h4>Regular Price:$59</h4>
 												<div class="cut-line"></div>
-												<h3>Sale Price:$99/MO</h3>
+												<h3>Sale Price:$39/MO</h3>
 											</div>
 											<div class="price-each">
-												<h3>$33.00 PER BOTTLE</h3>
+												<h3>25% SAVINGS</h3>
 											</div>
 
 											<div class="free-shop clearfix">
