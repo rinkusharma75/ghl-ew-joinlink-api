@@ -4,8 +4,8 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'FF-VIP-UPSELL';
-$ProdName = 'FF VIP BUNDLE UPSELL';
+$Sku = 'LR-WORKOUT-STACK';
+$ProdName = 'LifeRenu Workout Stack';
 $ProdType = 'Package';
 $QtyBest = 4;
 $QtyGood = 3;
@@ -27,7 +27,7 @@ $SaveGood = 14;
 $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
-$SubReg = 14;
+$SubReg = 15;
 $Shipping = 0;
 $ShippingAS = 0;
 ?>
