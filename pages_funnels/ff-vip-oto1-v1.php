@@ -317,6 +317,13 @@ line-height: 10px;
     font-weight: bold;
     line-height: 35px;
 }
+		.logo img {
+  width: 53%;
+}
+header {
+  
+  padding: 10px 0px 0px;
+}
 h2 {
     font-size: 24px;
 }
