@@ -1,3 +1,36 @@
+<?php
+/*Clear Cart*/
+unset($_SESSION['cart']);
+unset($_SESSION['cartcount']);
+
+$headingText = 'Month Supply';
+$Sku = 'prolean';
+$ProdName = 'Prolean';
+$ProdType = 'Package';
+$QtyBest = 4;
+$QtyGood = 3;
+$QtyReg = 1;
+$ProdImgBest = CDN . '/images/10x-btl4.png';
+$ProdImgGood = CDN . '/images/10x-btl2.png';
+$ProdImgReg = CDN . '/images/6-Bottles.png';
+$PriceASBest = '44.96';
+$PriceASGood = '16.34';
+$PriceASReg = '39.00';
+$PriceBest = '49.95';
+$PriceGood = '16.34';
+$PriceReg = '39.00';
+$SaveASBest = 36;
+$SaveASGood = 23;
+$SaveASReg = 10;
+$SaveBest = 29;
+$SaveGood = 14;
+$SaveReg = 0;
+$SubBest = 30;
+$SubGood = 29;
+$SubReg = 13;
+$Shipping = 0;
+$ShippingAS = 0;
+?>
 <link href="https://fonts.googleapis.com/css2?family=Lato&family=Montserrat&display=swap" rel="stylesheet"> 
 		<style>
 		body {
@@ -207,14 +240,14 @@ line-height: 10px;
 	.bottle-img img {
 	  width: 100%;
 	}
-	.top-left {
-	      position: absolute;
-    top: -20px;
-    right: 0;
-	}
+.top-left {
+  position: absolute;
+  top: 0;
+  right: 18px;
+}
 	.top-left img {
-    width: 21%;
-    float: right;
+  width: 73%;
+  float: left;
 }
 	.price-cut h4 {
 	  color: #929292;
@@ -804,3 +837,207 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 			</div>
 		</footer>
 		
+
+				
+<!--script>
+    localStorage.removeItem('otodown');
+var x = document.cookie; 
+	 
+  var amount = <?php echo $_SESSION['Total'];?>;
+  //alert(x);
+//var amount = Cookies.get('my_order_value3');
+//var amount1 = parseFloat(amount)
+//amount = amount.replace("$","");
+//alert(amount);
+   //var g = getCookie("my_order_value2"); 
+   //var amount = d.substring(4, 7);
+  //$('input[name=custom_type]').val(amount1);
+  console.log(amount);
+ //console.log(sto);
+</script-->
+
+
+<!--script>
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'TZORDERFORM',
+ 'firstorder': amount
+ });  
+ </script>
+<script>
+  $('#tmp_button-66320').click(function(){
+localStorage.setItem('tzoto1' , "147.00" );
+});
+  </script>
+<script>
+  $('#button-92757').click(function(){
+localStorage.setItem('tzoto1' , "147.00" );
+});
+  </script-->
+
+
+  
+<?php
+# Just add this php code to create the buy button
+# Shipping and everything after is not required, unless you want to change default values
+# ButtonUpsale(NextUrl, ProductName, Sku, Price, Shipping, $Qty, $Subscription, $Monthly);
+ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')', $Sku, $PriceReg, 1, 1, 0, 0);
+?>
+
+<script type="text/javascript">
+    //show and hide pricing grid options
+    jQuery('.widget-product-radio-standard').click(function(){
+        jQuery(this).addClass('widget-product-radio-selected');
+        jQuery(this).parent().prev('.widget-product-radio-wrapper').children('.widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
+        jQuery(this).parent().siblings('.widget-product-radio-wrapper .widget-product-radio-autorefill').removeClass('widget-product-radio-selected');
+        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').hide();
+        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').show();
+        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'hidden');
+    });
+    jQuery('.widget-product-radio-autorefill').click(function(){
+        jQuery(this).addClass('widget-product-radio-selected');
+        jQuery(this).parent().next('.widget-product-radio-wrapper').children('.widget-product-radio-standard').removeClass('widget-product-radio-selected');
+        jQuery(this).parent().parent().siblings('.widget-product-standard-wrapper').hide();
+        jQuery(this).parent().parent().siblings('.widget-product-autorefill-wrapper').show();
+        jQuery(this).parent().parent().siblings('.widget-product-modal-link').css('visibility', 'visible');
+    });
+
+    //mobile options
+    jQuery('#mobile-offer-autoship').click(function() {
+        jQuery('.mobile-order-option-standard, .mobile-offer-stdsave, .buy-standard').hide();
+        jQuery('.mobile-order-option-autoship, .buy-autoship').show();
+        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
+        //reposition the qty 1 radio option because we have no third line
+        jQuery('#mobile-one-container').addClass('mobile-qty-option-save-totals');
+        <?php } ?>
+    });
+    jQuery('#mobile-offer-standard').click(function() {
+        jQuery('.mobile-order-option-autoship, .buy-autoship').hide();
+        jQuery('.mobile-order-option-standard, .buy-standard').show();
+        jQuery('.mobile-offer-stdsave').css('display', 'inline-block');
+        <?php if($showGridSaveTotals && $SaveTotalReg == '') { ?>
+        //reposition the qty 1 radio option because we have no third line
+        jQuery('#mobile-one-container').removeClass('mobile-qty-option-save-totals');
+        <?php } ?>
+    });
+    jQuery('.mobile-qty-option, .mobile-qty-option-total-price').change(function() {
+        jQuery('.mobile-order-option-qty').removeClass('mobile-option-active');
+        jQuery(this).parent().addClass('mobile-option-active');
+    });
+    jQuery('.mobile-offer-ship-option').change(function() {
+        jQuery('.mobile-order-option-ship').removeClass('mobile-option-active');
+        jQuery(this).parent().addClass('mobile-option-active');
+    });
+    jQuery('.buymobile').click(function() {
+        let orderQty = jQuery('input[name="mobile-quantity"]:checked').val();
+        orderQty = parseInt(orderQty);
+        let orderShip = jQuery('input[name="mobile-shipping"]:checked').val();
+        if (orderShip == 1) {
+            buySubscribe(orderQty);
+        }
+        else {
+            buyStandard(orderQty);
+        }
+    });
+
+    function buyStandard(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyReg?>:
+                // Regular count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceReg?>, <?=$Shipping?>, <?=$QtyReg?>, 0, 0);
+                }
+
+                break;
+            case <?=$QtyGood?>:
+                // Good count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceGood?>, <?=$Shipping?>, <?=$QtyGood?>, 0, 0);
+                }
+                break;
+            case <?=$QtyBest?>:
+                // Best count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyBest?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceBest?>, <?=$Shipping?>, <?=$QtyBest?>, 0, 0);
+                }
+                break;
+        }
+    }
+
+    function buySubscribe(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyReg?>:
+                // Regular count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                }
+                break;
+            case <?=$QtyGood?>:
+                // Good count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
+                }
+                break;
+            case <?=$QtyBest?>:
+                // Best count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
+ 
+                  if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
+                }
+                break;
+       
+ }
+    }
+</script>
