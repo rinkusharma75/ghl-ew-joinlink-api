@@ -93,7 +93,7 @@ $ShippingAS = 0;
 	  text-align: center;
 	}
 	.third {
-	  background: url('/images/bgsthrd.png');
+	  background: url('/images/full-width-banner-3.jpg');
 		background-size: auto;
 	  background-size: cover !important;
 	  padding: 70px 0 80px 0;
