@@ -51,6 +51,9 @@ $ShippingAS = 0;
 			.nolinks {
   padding-top: 0;
 }
+.frstrght {
+  margin-top: 45px;
+}
 			
 			header {
   background-color: #000000;
@@ -104,9 +107,9 @@ $ShippingAS = 0;
 	  padding: 50px 0 50px 0;
 	}
 	h2 {
-	  font-size: 30px;
-	  font-weight: bold;
-	  line-height: 35px;
+	 font-size: 27px;
+font-weight: bold;
+line-height: 38px;
 	}
 			.terms-list ul li a {
   color: #fff;
@@ -124,6 +127,10 @@ $ShippingAS = 0;
   text-align: center;
   margin-bottom: 23px;
   width: 100%;
+}
+.frstrght h3 {
+  color: #000;
+  font-size: 25px;
 }
 .copyright {
   font-size: 92%;
@@ -148,7 +155,7 @@ $ShippingAS = 0;
 	}
 	.fifth img {
 	  width: 100%;
-	  padding: 0px 20px 0 20px;
+	  padding: 0px 10px 0 10px;
 	}
 	li {
 	  font-size: 17px;
@@ -182,6 +189,16 @@ $ShippingAS = 0;
 	  box-sizing: border-box;
 	  padding-bottom: 30px;
 	}
+	.rghtmh {
+  margin-top: 0px;
+}
+.bldf img {
+  width: 85%;
+  float: right;
+}	
+.ninth h2 {
+  margin-bottom: 31px;
+}
 	.tb-name {
 	  background-color: #292929;
 	  padding: 13px 0px;
@@ -398,7 +415,7 @@ h2 {
 	</div>    
 	<div class="col-md-5">
 	<div class="frstrght">
-	<p><b>Bingo. You did it.  </b></p>
+	<h3>Bingo. You did it. </h3>
 	<p> <b>You just made the smartest move of your life </b> and you didn’t even know it, aren't you lucky!</p>
 	<p>This page is short. Please read it till the very end.</p>
 	<p>Yes, you're lucky, as well as smart. </p>
@@ -562,8 +579,9 @@ h2 {
 
 	</div>
 	<div class="col-md-5">
-
+<div class="rghtmh">
 	<img src="/images/redtbg.png">
+	</div>
 	</div>
 	<div class="col-md-5">
 <div class="thrdimg">
@@ -841,7 +859,7 @@ h2 {
 	This isn't a hard decision. This is going to make sure you actually get all the  results you want. So take a good look at the button below. Realize what it means. Your optimal health, your dream life and your dream body.</p>
 	<p>
 	Hit the button now and lock in the lowest price ever on the LIFE RENU Workout Stack right now.</p>
-	<div>
+	</div>
 	<div class="col-md-1">
 	</div>
 	</div>
