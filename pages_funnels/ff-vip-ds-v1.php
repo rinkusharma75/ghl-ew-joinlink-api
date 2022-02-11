@@ -774,7 +774,7 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											</div>
 
 											<div class="add-btns clearfix">
-								<a id="button-92757" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+								<a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
 	                                       </div>
 											<div class="card-icons">
@@ -832,7 +832,7 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 
 											<div class="add-btns clearfix">
 							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a-->                            
-	<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
+	<a id="button-7727" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>                                       </div>
 											<div class="card-icons">
 												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
