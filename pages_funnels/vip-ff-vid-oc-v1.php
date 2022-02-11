@@ -322,7 +322,7 @@
 					echo '</div>';
 
 					echo '<div class="col-md-8">';
-					echo '<div id="titls">' . $productTitle . '</div>';
+					echo '<h3 id="titls">' . $productTitle . '</h3>';
 					echo '<p>' . $productText . '</p>';
 					/*if ($productPdf != '') {
 						echo '<p><strong>Your Downloads:</strong></p>';
@@ -502,7 +502,7 @@ console.log(getotodown);
   }
   </script>
 	<script>
-		let myString = document.getElementById("titls").innerHTML;
+		let myString = document.getElementById("titls")[0].innerHTML;
 
 myString = myString.split(' ')
 myString = myString.splice(myString.length-5,2)
