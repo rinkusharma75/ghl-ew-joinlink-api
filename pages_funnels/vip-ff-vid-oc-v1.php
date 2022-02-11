@@ -322,7 +322,7 @@
 					echo '</div>';
 
 					echo '<div class="col-md-8">';
-					echo '<h3>' . $productTitle . '</h3>';
+					echo '<h3 id="titls">' . $productTitle . '</h3>';
 					echo '<p>' . $productText . '</p>';
 					/*if ($productPdf != '') {
 						echo '<p><strong>Your Downloads:</strong></p>';
