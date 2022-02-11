@@ -502,6 +502,13 @@ console.log(getotodown);
   }
   </script>
 	<script>
+		let myString = document.getElementById("titls");
+
+myString = myString.split(' ')
+myString = myString.splice(myString.length-5,2)
+myString = myString.join(' ')
+
+console.log(myString)
 		// dynamically change the page title.
 		jQuery(document).prop('title', 'Thank You');
 	</script>
