@@ -504,7 +504,7 @@ console.log(getotodown);
 	<script>
 		let myString = document.getElementsByClassName("titls")[1].innerHTML;
 myString = myString.slice(0, -6);
-$('titls')[1].InnerHTML = myString;
+$('.titls')[1].InnerHTML = myString;
 
 console.log(myString)
 		// dynamically change the page title.
