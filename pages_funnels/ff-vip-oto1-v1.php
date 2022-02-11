@@ -987,7 +987,7 @@ h2 {
 
 											<div class="add-btns clearfix">
 							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a-->                            
-	<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
+	<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>                                       </div>
 											<div class="card-icons">
 												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -1058,13 +1058,13 @@ var x = document.cookie;
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('tzoto1' , "99.00" );
 });
   </script>
 
 <script>
   $('#button-92757').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('tzoto1' , "137.00" );
 });
   </script>
 
