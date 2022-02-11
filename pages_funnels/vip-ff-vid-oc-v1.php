@@ -505,7 +505,7 @@ console.log(getotodown);
 		let myString = document.getElementsByClassName("titls")[1].innerHTML;
 
 myString = myString.split(' ')
-myString = myString.splice(myString.length-5,2)
+myString = myString.splice(myString.length-2,2)
 myString = myString.join(' ')
 
 console.log(myString)
