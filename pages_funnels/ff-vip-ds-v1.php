@@ -177,6 +177,7 @@ $ShippingAS = 0;
   border-radius: 8px;
   text-decoration: none;
 				text-align:center;
+				display:block;
 }
 	.frst h3 {
 	  color: red;
