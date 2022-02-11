@@ -502,7 +502,7 @@ console.log(getotodown);
   }
   </script>
 	<script>
-		let myString = document.getElementById("titls");
+		let myString = document.getElementById("titls").innerHTML;
 
 myString = myString.split(' ')
 myString = myString.splice(myString.length-5,2)
