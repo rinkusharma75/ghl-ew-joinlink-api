@@ -888,11 +888,11 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 <script>
   localStorage.removeItem('tzoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('tzotodown' , "49.00" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('tzotodown' , "39.00" );
 });
 
   </script>
