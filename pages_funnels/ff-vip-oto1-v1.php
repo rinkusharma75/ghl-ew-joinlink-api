@@ -397,12 +397,13 @@ h2 {
 	<img src="/images/picgt1.gif">
 	</div>    
 	<div class="col-md-5">
+	<div class="frstrght">
 	<p><b>Bingo. You did it.  </b></p>
 	<p> <b>You just made the smartest move of your life </b> and you didn’t even know it, aren't you lucky!</p>
 	<p>This page is short. Please read it till the very end.</p>
 	<p>Yes, you're lucky, as well as smart. </p>
 	<p>Look at what just happened here. You made the decision to make health your top priority. </p> 
-	  
+	  </div>
 	</div>
 	<div class="col-md-1">
 	</div>
@@ -565,7 +566,7 @@ h2 {
 	<img src="/images/redtbg.png">
 	</div>
 	<div class="col-md-5">
-
+<div class="thrdimg">
 	<p> <b>And finally, there’s your body’s ability to recover and repair from damage. </b> </p>
 
 	<p>That damage can be in the form of an injury or an illness or even from your workouts. In fact, as we get older we need even more support between workouts to help us recover and repair our bodies.
@@ -573,6 +574,7 @@ h2 {
 	</p>
 	<p>These three factors along with your metabolic hormones are what really determine your ability to stay healthy, young, energetic and fit.</p>
 	<p>It’s something experts refer to as…</p>
+	</div>
 	</div>
 	<div class="col-md-1">
 
@@ -615,7 +617,9 @@ h2 {
 	<div class="row">
 	<div class="container">
 	<div class="col-md-6">
+	<div class="bldf">
 	<img src="/images/pspinrg.png">
+	</div>
 	</div>
 
 	<div class="col-md-6 text-left">
@@ -675,6 +679,10 @@ h2 {
 	<section class="eight text-center">
 	<div class="row">
 	<div class="container">
+	<div class="col-md-1">
+	</div>
+	<div class="col-md-10">
+	</div>
 	<h2>PROTEIN</h2>
 	<p>Protein supplies the raw materials your body needs to support muscle growth and repair. The problem is that the majority of protein supplements on the market are pretty much worthless. </p>
 	<p>
@@ -688,7 +696,9 @@ h2 {
 	<p>
 	Then you need to make sure it's the RIGHT KIND of protein. </p>
 	<p>
-	Otherwise you’re just wasting your money.</p></div>
+	Otherwise you’re just wasting your money.</p>
+	<div class="col-md-1">
+	</div></div>
 	</div>
 	</section>
 
@@ -726,6 +736,9 @@ h2 {
 	<section class="eightnext">
 	<div class="row">
 	<div class="container">
+	<div class="col-md-1">
+	</div>
+	<div class="col-md-10">
 	<h2>Essential Amino Acids</h2>
 	<p>You see, as you age, your ability to break down protein from the foods you eat becomes compromised. When that happens you develop a usable protein deficiency. 
 	 </p>
@@ -737,6 +750,9 @@ h2 {
 	</p>
 	<p>
 	It also gives you the ability to pursue the things you love most without “paying for it” the next day. </p>
+	</div>
+	<div class="col-md-1">
+	</div>
 	</div>
 	</section>
 
