@@ -42,7 +42,7 @@ $ShippingAS = 0;
 		}
 		p,li,a{font-family: 'Lato', sans-serif;}
 		.second {
-	  background: url('/images/blckbg.png');
+	  background: url('/images/full-width-banner-1st.jpg');
 		background-size: auto;
 	  background-size: cover;
 	  padding: 40px 0 40px 0;
