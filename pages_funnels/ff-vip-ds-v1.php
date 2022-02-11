@@ -886,40 +886,16 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 
 				
 <script>
-    localStorage.removeItem('otodown');
-var x = document.cookie; 
-	 
-  var amount = <?php echo $_SESSION['Total'];?>;
-  //alert(x);
-//var amount = Cookies.get('my_order_value3');
-//var amount1 = parseFloat(amount)
-//amount = amount.replace("$","");
-//alert(amount);
-   //var g = getCookie("my_order_value2"); 
-   //var amount = d.substring(4, 7);
-  //$('input[name=custom_type]').val(amount1);
-  console.log(amount);
- //console.log(sto);
-</script-->
-
-
-<!--script>
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'TZORDERFORM',
- 'firstorder': amount
- });  
- </script>
-<script>
-  $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+  localStorage.removeItem('tzoto1');
+  $('#tmp_button-66320-161').click(function(){
+localStorage.setItem('tzotodown' , "73.50" );
 });
+  
+    $('#button-77279').click(function(){
+localStorage.setItem('tzotodown' , "73.50" );
+});
+
   </script>
-<script>
-  $('#button-92757').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
-});
-  </script-->
 
 
   
