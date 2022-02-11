@@ -52,7 +52,7 @@ $ShippingAS = 0;
   padding-top: 0;
 }
 .frstrght {
-  margin-top: 45px;
+  margin-top: 29px;
 }
 			
 			header {
@@ -117,8 +117,9 @@ line-height: 38px;
   text-decoration: none;
 }
 	p {
-	  font-size: 18px;
-	}
+  font-size: 18px;
+  line-height: 28px;
+}
 			footer {
   background-color: #000000;
   padding: 35px 18px 30px;
@@ -130,8 +131,8 @@ line-height: 38px;
   width: 100%;
 }
 .frstrght h3 {
-  color: #000;
-  font-size: 25px;
+  color: #000 !important;
+  font-size: 25px !important;
 }
 .copyright {
   font-size: 92%;
@@ -156,7 +157,7 @@ line-height: 38px;
 	}
 	.fifth img {
 	  width: 100%;
-	  padding: 0px 10px 0 10px;
+	  padding: 9px 10px 0 10px;
 	}
 	li {
 	  font-size: 17px;
@@ -199,6 +200,7 @@ line-height: 38px;
 }	
 .ninth h2 {
   margin-bottom: 31px;
+  font-size:20px;
 }
 	.tb-name {
 	  background-color: #292929;
@@ -342,6 +344,10 @@ line-height: 10px;
 	@media screen and (max-width: 800px) {
 		.last {
   padding-bottom: 0;
+}
+.bldf img {
+  width: 100%;
+  float: right;
 }
 		.frst h3 {
     color: red;
