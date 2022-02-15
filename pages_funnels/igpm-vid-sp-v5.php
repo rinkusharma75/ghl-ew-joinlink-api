@@ -1073,6 +1073,12 @@ li p {
 .logo {
     text-align: center;
 } 
+.masterswit-head p {
+  margin-right: 0;
+}
+.sensitiveby-section {
+  padding: 20px 10px 15px;
+}
  .manylogo img {
     width: 30% !important;
 }   
@@ -1115,7 +1121,7 @@ li p {
 }
 .heronew {
     background-image: url(/images/igzmobilbg4.png) !important;
-    padding-top: 50px;
+    padding-top: 0px;
     padding-bottom: 50px;
 }
 
