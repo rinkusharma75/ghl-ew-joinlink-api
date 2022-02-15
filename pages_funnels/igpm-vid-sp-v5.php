@@ -1801,9 +1801,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                    <div class="packagesecure-parts">
                        <h5>Simply, select your package and then click the Add To Cart button to proceed to our 256 bit secure order page...</h5>
                        <p>Next, fill in your order information and confirm your order on our 100% safe and secure order form and we’ll get your package sent directly to your door, right away.</p>
-                       <p>And because we’re so confident that you’ll experience a faster more efficient metabolism leading to the most profound, life changing results you’ve ever experienced - We’re not just promising the results - We’re going to completely guarantee them. That’s because GLUCOZINE is backed by a 60 day, no questions asked</p>
+                       <p>And because we’re so confident that you’ll experience a faster more efficient metabolism leading to the most profound, life changing results you’ve ever experienced - We’re not just promising the results - We’re going to completely guarantee them. That’s because Ignite Pm is backed by a 60 day, no questions asked</p>
                        <h4>100% money back guarantee</h4>
-                       <p>If taking GLUCOZINE doesn’t turn out to be one of the best decisions of your life, or if you change your mind for any reason whatsoever, just let us know anytime in the next 60 days and we’ll refund quickly and easily refund the purchase price right away.</p>
+                       <p>If taking Ignite Pm doesn’t turn out to be one of the best decisions of your life, or if you change your mind for any reason whatsoever, just let us know anytime in the next 60 days and we’ll refund quickly and easily refund the purchase price right away.</p>
                        <p>Our team is extremely easy to get a hold of and we’re always here to help.</p>
                      </div> 
               </div>
