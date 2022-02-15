@@ -1730,7 +1730,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/igpm-vid-co-v5';
                                <div class="call-glucozibe">
                                    <div class="callgl-head">
                                        <h3>We call it  <span class="bolderf">IGNITE PM.</span></h3>
-                                       <h5>Blood Suger And Metabolism Support Formula</h5>
+                                       <h5>Nighttime Weight Loss Support Formula</h5>
                                    </div>
                                </div>
                                 <div class="mobileimgdf">
