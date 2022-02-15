@@ -1468,7 +1468,21 @@ main#MainContent {
 } 
  }
 @media only screen and (min-width: 500px) and (max-width: 940px) {
-	
+	p, h2,h3,h5 {
+  text-align: center;
+}
+li p {
+  text-align: left;
+}
+.tabless-sections {
+  margin-left: 10px;
+}
+.masterswit-head p {
+  margin-right: 0;
+}
+.sensitiveby-section {
+  padding: 20px 10px 15px;
+}
    .singlebottles img {
     width: 24% !IMPORTANT;
 }
