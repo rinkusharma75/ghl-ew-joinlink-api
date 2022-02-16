@@ -361,7 +361,7 @@
 				$itemAmount = $item['Amount'];
 				$itemQty = $item['Qty'];
 				echo "<tr class='ty-summary-tr'>";
-				echo '<td>'.$item['ItemTitle'].'</td>';
+				echo '<td class="prtitl">'.$item['ItemTitle'].'</td>';
 				echo '<td>$'.number_format(($itemAmount.' x '. $itemQty),2).'</td>';
 				echo '<td>$'.number_format(($itemAmount * $itemQty),2).'</td>';
 				echo '</tr>';
@@ -506,7 +506,11 @@ console.log(getotodown);
 myString4 = myString.slice(0, -5);
 document.getElementsByClassName("titls")[1].innerHTML = myString4;
 
-console.log(myString)
+let myStringn = document.getElementsByClassName("prtitl")[1].innerHTML;
+myString4 = myStringn.slice(0, -5);
+document.getElementsByClassName("prtitl")[1].innerHTML = myString4;
+
+//console.log(myString)
 		// dynamically change the page title.
 		jQuery(document).prop('title', 'Thank You');
 	</script>
