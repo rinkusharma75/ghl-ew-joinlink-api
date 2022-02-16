@@ -5,19 +5,23 @@ unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
 $Sku = 'prolean';
+$Sku1 = 'PROLEAN-FruityCereal';
 $ProdName = 'Prolean';
 $ProdType = '';
 $QtyBest = 4;
 $QtyGood = 3;
+$QtyGoodNew = 3;
 $QtyReg = 1;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
 $PriceASBest = '44.96';
 $PriceASGood = '16.34';
+$PriceASGoodNew = '16.34';
 $PriceASReg = '39.00';
 $PriceBest = '49.95';
 $PriceGood = '16.34';
+$PriceGoodNew = '16.34';
 $PriceReg = '39.00';
 $SaveASBest = 36;
 $SaveASGood = 23;
@@ -775,8 +779,17 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											</div>
 
 											<div class="add-btns clearfix">
+											
 								<a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
+		
+		<a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
+		
+		<a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
+		
+		
 	                                       </div>
 											<div class="card-icons">
 												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
