@@ -779,17 +779,32 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											</div>
 
 											<div class="add-btns clearfix">
-											
-								<a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
-		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
+											<select onchange="displayDivDemo('hideValuesOnSelect', this)">
+<option value="0">Java</option>
+<option value="1">Javascript</option>
+<option value="2">Javascript</option>
+</select>
+								<div id="hideValuesOnSelect0"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
-		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
+		<div id="hideValuesOnSelect1" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a><div id="hideValuesOnSelect1">
 		
-		<a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
-		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
+		<div id="hideValuesOnSelect2" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a><div id="hideValuesOnSelect0">
 		
-		
+		<script>
+   function displayDivDemo(id, elementValue) {
+      
+	  if(elementValue.value == 1){
+		  document.getElementById(hideValuesOnSelect1).style.display = 'block';
+		  	  }
+	else if(elementValue.value == 1){
+		  document.getElementById(hideValuesOnSelect2).style.display = 'block';
+		  	  }		  
+	  
+   }
+</script>
 	                                       </div>
 											<div class="card-icons">
 												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
