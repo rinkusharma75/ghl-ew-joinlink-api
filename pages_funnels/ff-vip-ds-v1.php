@@ -779,27 +779,26 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											</div>
 
 											<div class="add-btns clearfix">
-											<select onchange="displayDivDemo('hideValuesOnSelect', this)">
+											<select id="colorselector">
 
-											<option value="0">Double Chocolate</option>
-<option value="1">Chocolate Peanut Butter</option>
-<option value="2">Vanilla</option>
-<option value="3">Fruity Cereal</option>
+											<option value="hideValuesOnSelect0">Double Chocolate</option>
+<option value="hideValuesOnSelect1">Chocolate Peanut Butter</option>
+<option value="hideValuesOnSelect2">Vanilla</option>
+<option value="hideValuesOnSelect3">Fruity Cereal</option>
 
 </select>
-								<div id="hideValuesOnSelect0"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+								<div id="hideValuesOnSelect0" class="hideValuesOnSelect"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect1" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect1" class="hideValuesOnSelect" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect2" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect2" class="hideValuesOnSelect"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect3" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect3" class="hideValuesOnSelect"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-
 	                                       </div>
 											<div class="card-icons">
 												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -921,25 +920,14 @@ localStorage.setItem('tzotodown' , "39.00" );
 
   </script>
 		<script>
-   function displayDivDemo(id, elementValue) {
-      
-	  if(elementValue.value == 1){
-		  document.getElementById('hideValuesOnSelect1').style.display = 'block';
-		  document.getElementById('hideValuesOnSelect1').style.display = 'none';
-		  	  }
-	else if(elementValue.value == 2){
-		  document.getElementById('hideValuesOnSelect2').style.display = 'block';
-		    document.getElementById('hideValuesOnSelect1').style.display = 'none';
-		  	  }
-	else if(elementValue.value == 3){
-	document.getElementById('hideValuesOnSelect3').style.display = 'block';
-		    document.getElementById('hideValuesOnSelect1').style.display = 'none';
-}
-else{
-	
-}			  
-	  
-   }
+ $(function() {
+        $('#colorselector').change(function(){
+            $('.hideValuesOnSelect').hide();
+            $('#' + $(this).val()).show();
+        });
+    });
+		
+		</script>
 </script>
 
   
