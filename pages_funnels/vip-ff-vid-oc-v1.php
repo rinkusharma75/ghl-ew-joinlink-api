@@ -503,7 +503,7 @@ console.log(getotodown);
   </script>
 	<script>
 		let myString = document.getElementsByClassName("titls")[1].innerHTML;
-myString4 = myString.slice(0, -6);
+myString4 = myString.slice(0, -5);
 document.getElementsByClassName("titls")[1].innerHTML = myString4;
 
 console.log(myString)
