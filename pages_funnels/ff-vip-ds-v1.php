@@ -73,9 +73,14 @@ $ShippingAS = 0;
   padding: 33px 10px 15px 10px;
   background:#fff;
 }
+.add-btns p {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
 #colorselector {
   width: 81%;
-  margin-bottom: 25px;
+  margin-bottom: 15px;
   height: 40px;
   background: #fff;
   border: 1px solid #ddd;
@@ -83,7 +88,7 @@ $ShippingAS = 0;
 }
 #colorselectorsubs {
   width: 81%;
-  margin-bottom: 25px;
+  margin-bottom: 15px;
   height: 40px;
   background: #fff;
   border: 1px solid #ddd;
