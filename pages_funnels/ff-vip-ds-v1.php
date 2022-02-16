@@ -797,10 +797,10 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
    function displayDivDemo(id, elementValue) {
       
 	  if(elementValue.value == 1){
-		  document.getElementById(hideValuesOnSelect1).style.display = 'block';
+		  document.getElementById('hideValuesOnSelect1').style.display = 'block';
 		  	  }
 	else if(elementValue.value == 1){
-		  document.getElementById(hideValuesOnSelect2).style.display = 'block';
+		  document.getElementById('hideValuesOnSelect2').style.display = 'block';
 		  	  }		  
 	  
    }
