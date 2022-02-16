@@ -31,7 +31,10 @@ $SaveGood = 14;
 $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
-$SubReg = 13;
+$SubReg = 16;
+$SubReg1 = 18;
+$SubReg2 = 17;
+$SubReg3 = 19;
 $Shipping = 0;
 $ShippingAS = 0;
 ?>
@@ -1221,7 +1224,7 @@ function buyStandaerpebu(amount) {
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);
                 }
                 break;
              case <?=$QtyBest?>:
@@ -1257,7 +1260,7 @@ function buyStandaerpebu(amount) {
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg2?>, <?=$PriceASReg?>);
                 }
                 break;
              case <?=$QtyBest?>:
@@ -1294,7 +1297,7 @@ function buyStandaerpebu(amount) {
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku3?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku3?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg3?>, <?=$PriceASReg?>);
                 }
                 break;
              case <?=$QtyBest?>:
