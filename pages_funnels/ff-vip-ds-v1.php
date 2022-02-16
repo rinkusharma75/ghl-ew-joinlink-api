@@ -790,7 +790,7 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 								<div id="hideValuesOnSelect0" class="hideValuesOnSelect"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect1" class="hideValuesOnSelect" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect1" class="hideValuesOnSelect" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGoodNew?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
 		<div id="hideValuesOnSelect2" class="hideValuesOnSelect"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
@@ -1039,6 +1039,20 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 else {
                     //Upsell Order
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceBest?>, <?=$Shipping?>, <?=$QtyBest?>, 0, 0);
+                }
+                break;
+				case <?=$QtyGoodNew?>:
+                // Best count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyGoodNew?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGoodNew?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceGoodNew?>, <?=$Shipping?>, <?=$QtyGoodNew?>, 0, 0);
                 }
                 break;
         }
