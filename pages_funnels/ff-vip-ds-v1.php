@@ -854,7 +854,25 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											</div>
 
 											<div class="add-btns clearfix">
-							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a-->                            
+							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a-->                            <select id="colorselectorsubs">
+
+											<option value="hideValuesOnSelect5">Double Chocolate</option>
+<option value="hideValuesOnSelect6">Fruity Cereal</option>
+<option value="hideValuesOnSelect7">Chocolate Peanut Butter</option>
+<option value="hideValuesOnSelect8">Vanilla</option>
+
+</select>
+								<div id="hideValuesOnSelect5" class="hideValuesOnSelectbuy"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
+		
+		<div id="hideValuesOnSelect6" class="hideValuesOnSelectbuy" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribecerl(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
+		
+		<div id="hideValuesOnSelect7" class="hideValuesOnSelectbuy"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribepebu(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
+		
+		<div id="hideValuesOnSelect8" class="hideValuesOnSelectbuy"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribevan(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 	<a id="button-7727" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>                                       </div>
 											<div class="card-icons">
@@ -923,6 +941,12 @@ localStorage.setItem('tzotodown' , "39.00" );
  $(function() {
         $('#colorselector').change(function(){
             $('.hideValuesOnSelect').hide();
+            $('#' + $(this).val()).show();
+        });
+    });
+	$(function() {
+        $('#colorselectorsubs').change(function(){
+            $('.hideValuesOnSelectbuy').hide();
             $('#' + $(this).val()).show();
         });
     });
@@ -1162,21 +1186,7 @@ function buyStandaerpebu(amount) {
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
                 }
                 break;
-            case <?=$QtyGood?>:
-                // Good count, subscription
-                if(offerType == 'front') {
-                    //FE Order
-                    addItem('jsondataAS<?=$QtyGood?>', skipEmailModal);
-                    if(!skipEmailModal) {
-                        openModal('vsl_optin_ns.php')
-                    }
-                }
-                else {
-                    //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
-                }
-                break;
-            case <?=$QtyBest?>:
+             case <?=$QtyBest?>:
                 // Best count, subscription
                 if(offerType == 'front') {
                     //FE Order
@@ -1189,6 +1199,117 @@ function buyStandaerpebu(amount) {
                 else {
                     //Upsell Order
                     ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
+                }
+                break;
+       
+ }
+    }
+
+
+    function buySubscribecerl(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyReg?>:
+                // Regular count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                }
+                break;
+             case <?=$QtyBest?>:
+                // Best count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
+ 
+                  if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
+                }
+                break;
+       
+ }
+    }
+	function buySubscribepebu(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyReg?>:
+                // Regular count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                }
+                break;
+             case <?=$QtyBest?>:
+                // Best count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
+ 
+                  if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
+                }
+                break;
+       
+ }
+    }
+	
+	function buySubscribevan(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyReg?>:
+                // Regular count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyReg?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku3?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                }
+                break;
+             case <?=$QtyBest?>:
+                // Best count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
+ 
+                  if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku3?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
                 }
                 break;
        
