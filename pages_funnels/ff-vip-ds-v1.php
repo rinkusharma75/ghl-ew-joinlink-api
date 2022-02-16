@@ -73,6 +73,22 @@ $ShippingAS = 0;
   padding: 33px 10px 15px 10px;
   background:#fff;
 }
+#colorselector {
+  width: 81%;
+  margin-bottom: 25px;
+  height: 40px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0 6px 0 8px;
+}
+#colorselectorsubs {
+  width: 81%;
+  margin-bottom: 25px;
+  height: 40px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0 6px 0 8px;
+}
 .boxes img {
   margin-bottom: 13px;
 }
@@ -782,6 +798,7 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											</div>
 
 											<div class="add-btns clearfix">
+											<p>Select Flavor</p>
 											<select id="colorselector">
 
 											<option value="hideValuesOnSelect0">Double Chocolate</option>
@@ -857,7 +874,8 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											</div>
 
 											<div class="add-btns clearfix">
-							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a-->                            <select id="colorselectorsubs">
+							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a--><p>Select Flavor</p>                            
+							<select id="colorselectorsubs">
 
 											<option value="hideValuesOnSelect5">Double Chocolate</option>
 <option value="hideValuesOnSelect6">Fruity Cereal</option>
