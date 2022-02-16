@@ -4,8 +4,10 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'prolean';
+$Sku = 'PROLEAN-Chocolate';
 $Sku1 = 'PROLEAN-FruityCereal';
+$Sku2 = 'PROLEAN-ChocolatePeanutButter';
+$Sku3 = 'PROLEAN-Vanilla';
 $ProdName = 'Prolean';
 $ProdType = '';
 $QtyBest = 3;
@@ -15,11 +17,11 @@ $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
 $PriceASBest = '44.96';
-$PriceASGood = '16.34';
+$PriceASGood = '49.00';
 $PriceASGoodNew = '49.00';
 $PriceASReg = '39.00';
 $PriceBest = '49.95';
-$PriceGood = '16.34';
+$PriceGood = '49.00';
 $PriceReg = '39.00';
 $SaveASBest = 36;
 $SaveASGood = 23;
@@ -780,21 +782,21 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 											<select id="colorselector">
 
 											<option value="hideValuesOnSelect0">Double Chocolate</option>
-<option value="hideValuesOnSelect1">Chocolate Peanut Butter</option>
-<option value="hideValuesOnSelect2">Vanilla</option>
-<option value="hideValuesOnSelect3">Fruity Cereal</option>
+<option value="hideValuesOnSelect1">Fruity Cereal</option>
+<option value="hideValuesOnSelect2">Chocolate Peanut Butter</option>
+<option value="hideValuesOnSelect3">Vanilla</option>
 
 </select>
 								<div id="hideValuesOnSelect0" class="hideValuesOnSelect"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect1" class="hideValuesOnSelect" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandardcpb(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect1" class="hideValuesOnSelect" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandardscerl(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect2" class="hideValuesOnSelect"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect2" class="hideValuesOnSelect"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandaerpebu(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect3" class="hideValuesOnSelect"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect3" class="hideValuesOnSelect"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandardvan(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
 	                                       </div>
@@ -1027,9 +1029,8 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 break;
             	}
     }
-	
-	
-function buyStandardcpb(amount) {
+
+function buyStandardscerl(amount) {
         let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
         let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
         switch(amount) {
@@ -1065,6 +1066,83 @@ function buyStandardcpb(amount) {
            
 				}
     }
+function buyStandaerpebu(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyBest?>:
+                // Regular count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyBest?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>)', '<?=$Sku2?>', <?=$PriceBest?>, <?=$Shipping?>, <?=$QtyBest?>, 0, 0);
+                }
+
+                break;
+            case <?=$QtyGood?>:
+                // Good count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceGood?>, <?=$Shipping?>, <?=$QtyGood?>, 0, 0);
+                }
+                break;
+           
+				}
+    }
+
+	
+	function buyStandardvan(amount) {
+        let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
+        let skipEmailModal = <?=isset($skipEmailModal) ? $skipEmailModal : 1?>;
+        switch(amount) {
+            case <?=$QtyBest?>:
+                // Regular count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyBest?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>)', '<?=$Sku3?>', <?=$PriceBest?>, <?=$Shipping?>, <?=$QtyBest?>, 0, 0);
+                }
+
+                break;
+            case <?=$QtyGood?>:
+                // Good count
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondata<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku3?>', <?=$PriceGood?>, <?=$Shipping?>, <?=$QtyGood?>, 0, 0);
+                }
+                break;
+           
+				}
+    }
+
+	
+	
 
     function buySubscribe(amount) {
         let offerType = '<?=isset($OfferType) ? $OfferType : "upsell"?>';
