@@ -862,19 +862,19 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 <option value="hideValuesOnSelect8">Vanilla</option>
 
 </select>
-								<div id="hideValuesOnSelect5" class="hideValuesOnSelectbuy"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyGood?>)"> <span>
+								<div id="hideValuesOnSelect5" class="hideValuesOnSelectbuy"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect6" class="hideValuesOnSelectbuy" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribecerl(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect6" class="hideValuesOnSelectbuy" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribecerl(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect7" class="hideValuesOnSelectbuy"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribepebu(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect7" class="hideValuesOnSelectbuy"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribepebu(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
-		<div id="hideValuesOnSelect8" class="hideValuesOnSelectbuy"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribevan(<?=$QtyGood?>)"> <span>
+		<div id="hideValuesOnSelect8" class="hideValuesOnSelectbuy"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribevan(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
-	<a id="button-7727" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
-		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>                                       </div>
+	<!--a id="button-7727" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a-->                                       </div>
 											<div class="card-icons">
 												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
 											</div>
