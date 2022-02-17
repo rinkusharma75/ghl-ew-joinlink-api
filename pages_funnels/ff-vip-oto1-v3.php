@@ -1011,7 +1011,7 @@ h2 {
 						
 						</div>
 					<div class="col-md-6">
-					<a href="https://funnels.liferenu.com/news/637/ff-vip-ds-v1">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
+					<a href="https://funnels.liferenu.com/news/645/ff-vip-ds-v3">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
 						</div>
 					<div class="col-md-3">
 						
