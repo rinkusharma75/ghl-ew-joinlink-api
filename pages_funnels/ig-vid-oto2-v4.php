@@ -262,12 +262,47 @@ span.undervideo {
     width: 100%;
 }
 .sale_prices h2 {
-    text-align: center;
-    font-size: 32px;
-    background-color: rgb(36, 36, 36);
-    color: rgb(92, 174, 39);
-    padding: 9px 0px;
-    font-weight: 600;
+  text-align: center;
+  font-size: 32px;
+  background: linear-gradient( 74.29deg, #0c78dd 5.84%, #0c78dd8f 53.81%, rgba(13, 120, 221, 0.49) 95.96%);
+  color: #fff;
+  padding: 9px 0px;
+  font-weight: 600;
+}
+.pros {
+  position: relative;
+}
+.pros p:first-child {
+  color: #f00;
+}
+.pros p {
+  color: #51a123;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 0;
+}
+.cut-line {
+  position: absolute;
+  top: 16%;
+  left: 23%;
+  border: 2px solid #0c78dd;
+  width: 58%;
+  transform: rotate( -4deg);
+  text-align: center;
+}
+.pros p {
+  color: #51a123;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 0;
+}
+.pros h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
 }
 
 .sale_prices {
