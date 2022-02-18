@@ -262,6 +262,23 @@ span.undervideo {
     width: 100%;
 }
 
+.sale_prices h2 {
+  text-align: center;
+  font-size: 32px;
+  background: linear-gradient( 74.29deg, #0c78dd 5.84%, #0c78dd8f 53.81%, rgba(13, 120, 221, 0.49) 95.96%);
+  color: #fff;
+  padding: 9px 0px;
+  font-weight: 600;
+}
+.pros {
+  position: relative;
+}
+.pros p:first-child {
+  color: #f00;
+}
+.pros p {
+  color: #51a123;
+  font-size: 20px;
   font-weight: bold;
   text-align: center;
   margin-bottom: 0;
