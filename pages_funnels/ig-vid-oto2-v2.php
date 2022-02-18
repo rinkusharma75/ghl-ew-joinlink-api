@@ -792,7 +792,7 @@ width:100%;
     if (getoto1 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'igpmfMupsellOffer',
+            'event': 'fffMupsellOffer',
             'otoprice': getoto1
         });
     }
@@ -803,7 +803,7 @@ width:100%;
     if (getotodown != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'igpmfMdownsellOffer',
+            'event': 'fffMdownsellOffer',
             'downprice': getotodown
         });
     }
