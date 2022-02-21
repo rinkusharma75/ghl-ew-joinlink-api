@@ -487,7 +487,7 @@ display:block;
         
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
-              <div class="man-video clearfix">
+                <div class="man-video clearfix">
 <div id="vidalytics_embed_QVneXe_dqpwxmZx6" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
@@ -501,8 +501,16 @@ display:block;
 })(window, document, 'Vidalytics', 'vidalytics_embed_QVneXe_dqpwxmZx6', 'https://quick.vidalytics.com/embeds/t4218U2g/QVneXe_dqpwxmZx6/');
 </script>
 
+
+
+
+
+
+
                 </div>
-			<div class="mob">
+				
+				
+				<div class="mob">
 <div id="95_4fImGfCDPcaU_" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
@@ -513,8 +521,7 @@ display:block;
 </script>
 
 
-</div>			
-						
+</div>				
             </div>
           
             
@@ -568,7 +575,7 @@ display:block;
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/605/ff-vid-ds-3b-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/614/ff-vid-ds-3b-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -623,7 +630,7 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'gzCoreOffer',
+ 'event': 'fffMCoreOffer',
  'firstorder': amount
  });  
  </script>
@@ -645,9 +652,7 @@ localStorage.setItem('tzoto1' , "147.00" );
  <script>
 			var TIME_TO_SHOW_THINGS = 495000; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-	 var HIDDEN_CONTENT_ID4 = 'headeer';
-			var HIDDEN_CONTENT_ID5= 'mny';
-			 var EMBED_CODE_ID = 'vidalytics_embed_gyQvXc7osyJIYGVB';
+			 var EMBED_CODE_ID = 'vidalytics_embed_QVneXe_dqpwxmZx6';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -673,7 +678,35 @@ localStorage.setItem('tzoto1' , "147.00" );
 		</script>
 
 
+ <script>
+			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+          var HIDDEN_CONTENT_ID1 = 'rght';
+		  	var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
+			var EMBED_CODE_ID1 = '95_4fImGfCDPcaU_';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
+			function checkVideoTime1() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID1]) {
+					var player1 = embeds[EMBED_CODE_ID1].player || {};
+					if (player1.getCurrentVideoTime) {
+						var currentTime1 = player1.getCurrentVideoTime();
+						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+							showHiddenItem1();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime1, 1000);
+			}
+			checkVideoTime1();
+
+			function showHiddenItem1() {
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+						 $('#manframs').addClass('expand');
+			}
+		</script>
   
 <?php
 # Just add this php code to create the buy button
