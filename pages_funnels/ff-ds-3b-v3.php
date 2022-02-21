@@ -84,7 +84,10 @@ p {
     outline: none;
     background-color: rgb(244, 244, 244);
 }
-
+.mobss {
+  display: none;
+  margin-top: 22px;
+}
 .vedio-watch {
     padding: 34px;
     margin: 0px;
