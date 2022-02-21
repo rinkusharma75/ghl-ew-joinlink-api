@@ -24,7 +24,8 @@ footer {
     background-color: #292929;
     padding: 35px 18px 30px;
 }
-.footer-logo {
+
+	 .footer-logo {
     width: 100%;
 }
 .footer-logo {
