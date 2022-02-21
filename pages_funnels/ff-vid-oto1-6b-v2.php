@@ -135,6 +135,9 @@ footer {
     margin: 0 auto;
     padding: 3px 0px;
 }
+.mobss {
+  margin-top: 22px;
+}
 
 .specail-off p {
     text-align: center;
@@ -502,6 +505,11 @@ display:block;
 </script>
 
 
+
+
+
+
+
                 </div>
 				
 				
@@ -570,7 +578,7 @@ display:block;
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/606/ff-vid-ds-3b-v2">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/616/ff-vid-ds-3b-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
