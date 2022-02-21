@@ -135,6 +135,9 @@ footer {
     margin: 0 auto;
     padding: 3px 0px;
 }
+.mobss {
+  margin-top: 22px;
+}
 
 .specail-off p {
     text-align: center;
@@ -505,6 +508,8 @@ display:block;
 
 
 
+
+
                 </div>
 				
 				
@@ -517,8 +522,6 @@ display:block;
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
     })(window, document, 'Vidalytics', '95_4fImGfCDPcaU_', 'https://quick.vidalytics.com/embeds/t4218U2g/95_4fImGfCDPcaU_/player.settings.json');
 </script>
-
-
 
 
 </div>				
@@ -575,7 +578,7 @@ display:block;
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/607/ff-vid-ds-3b-v3">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/617/ff-vid-ds-3b-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
