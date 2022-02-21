@@ -10,7 +10,7 @@
     background: #ffff;
     text-align: center;
     padding: 20px 15px 35px 15px;
-	height:530px;
+	min-height: 530px;
 }
 .prods h3 {
     margin-bottom: 29px;
@@ -432,6 +432,7 @@
 
 		<div class="container">
 
+		
 		<div class="col-md-4 col-sm-4">
 	<div class="prods">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Ignite_1_Bottle.png" class="img-responsive">
@@ -489,7 +490,7 @@ var getvalue = localStorage.getItem("tzoto2")
 	if(getvalue != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'gzcrosssellOffer',
+ 'event': 'fffMcrosssellOffer',
  'price': getvalue
  });
 	 }
