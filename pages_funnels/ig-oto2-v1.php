@@ -261,13 +261,49 @@ span.undervideo {
 .bottle3-img img {
     width: 100%;
 }
+
 .sale_prices h2 {
-    text-align: center;
-    font-size: 32px;
-    background-color: rgb(36, 36, 36);
-    color: rgb(92, 174, 39);
-    padding: 9px 0px;
-    font-weight: 600;
+  text-align: center;
+  font-size: 32px;
+  background: linear-gradient( 74.29deg, #0c78dd 5.84%, #0c78dd8f 53.81%, rgba(13, 120, 221, 0.49) 95.96%);
+  color: #fff;
+  padding: 9px 0px;
+  font-weight: 600;
+}
+.pros {
+  position: relative;
+}
+.pros p:first-child {
+  color: #f00;
+}
+.pros p {
+  color: #51a123;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 0;
+}
+.cut-line {
+  position: absolute;
+  top: 16%;
+  left: 23%;
+  border: 2px solid #0c78dd;
+  width: 58%;
+  transform: rotate( -4deg);
+  text-align: center;
+}
+.pros p {
+  color: #51a123;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 0;
+}
+.pros h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
 }
 
 .sale_prices {
@@ -437,31 +473,33 @@ width:100%;
 
     <div class="vedio-section">
 
-<div id="vidalytics_embed_MfOyxTSxK_ZhGSaI" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_7o2OcL39yMOVB6IK" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
-y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-if (!vsl){vsl=function(u,cb){
-if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-i.getElementsByTagName("head")[0].appendChild(s);
-};}
-vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_MfOyxTSxK_ZhGSaI', 'https://quick.vidalytics.com/embeds/t4218U2g/MfOyxTSxK_ZhGSaI/');
+    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+    if (!vsl){vsl=function(u,cb){
+        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+        i.getElementsByTagName("head")[0].appendChild(s);
+    };}
+    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+})(window, document, 'Vidalytics', 'vidalytics_embed_7o2OcL39yMOVB6IK', 'https://quick.vidalytics.com/embeds/t4218U2g/7o2OcL39yMOVB6IK/');
 </script>
 
-    </div>
+
+  </div>
 
 
     <div class="mob">
-<div id="b68YpRapSOITf_yQ" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="XTjMCTcJ7egjF1ZV" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'b68YpRapSOITf_yQ', 'https://quick.vidalytics.com/embeds/t4218U2g/b68YpRapSOITf_yQ/player.settings.json');
+    })(window, document, 'Vidalytics', 'XTjMCTcJ7egjF1ZV', 'https://quick.vidalytics.com/embeds/t4218U2g/XTjMCTcJ7egjF1ZV/player.settings.json');
 </script>
+
 
     </div>
 
@@ -493,20 +531,19 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                         <div class="bottle-img">
                             <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
                         </div>
-                        <div class="price">
-                            <h3>$29.99/Each</h3>
+                       <div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
                         </div>
-                        <div class="price-red twored">
-                            <h3>$179.94</h3>
-                        </div>
-                        <div class="sale_prices">
-                            <h2>Sale Price: $179.94</h2>
-                        </div>
+                           <div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
                         <div class="yes-add">
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/614/ff-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -522,20 +559,19 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                         <div class="bottle3-img">
                             <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
                         </div>
-                        <div class="price">
-                            <h3>$34.99/Each</h3>
+                     <div class="sale_prices">
+                            <h2>$34.99/Bottle</h2>
                         </div>
-                        <div class="price-red thired">
-                            <h3>104.97</h3>
-                        </div>
-                        <div class="sale_prices">
-                            <h2>Sale Price: $104.97</h2>
-                        </div>
+                            <div class="pros">
+						<p>Regular Price: $267</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $104.97 </p>
+                   <h3>Today's Savings: $162</h3></div>
                         <div class="yes-add">
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/614/ff-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -559,18 +595,21 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                         <div class="bottle1-img">
                             <img class="intbpmss1" src="/images/Ignite-1-Bottle_pms.png">
                         </div>
-                        <div class="price oneprices">
-                            <h3>$49.99</h3>
+						<div class="sale_prices">
+                            <h2>$49.99/Bottle</h2>
+							
                         </div>
-                        <div class="sale_prices">
-                            <h2>Sale Price: $49.99</h2>
-                        </div>
+                       <div class="pros">
+						<p>Regular Price: $89</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $49.99 </p>
+                   <h3>Today's Savings: $39</h3></div>
                         <div class="yes-add">
                             <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/614/ff-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -590,20 +629,19 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <div class="bottle-img">
                                 <img class="intbpmss6" src="/images/Ignite-6-Bottles_pms.png">
                             </div>
-                            <div class="price">
-                                <h3>$29.99/Each</h3>
-                            </div>
-                            <div class="price-red twored">
-                                <h3>$179.94</h3>
-                            </div>
-                             <div class="sale_prices">
-                            <h2>Sale Price: $179.94</h2>
+							<div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
                         </div>
+                           <div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
                             <div class="yes-add">
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/614/ff-oc-v1">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -619,20 +657,19 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <div class="bottle3-img">
                                 <img class="intbpmss3" src="/images/Ignite-3-Bottles_pms.png">
                             </div>
-                            <div class="price">
-                                <h3>$34.99/Each</h3>
-                            </div>
-                            <div class="price-red thired">
-                                <h3>104.97</h3>
-                            </div>
-                             <div class="sale_prices">
-                            <h2>Sale Price: $104.97</h2>
+							<div class="sale_prices">
+                            <h2>$34.99/Bottle</h2>
                         </div>
+                            <div class="pros">
+						<p>Regular Price: $267</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $104.97 </p>
+                   <h3>Today's Savings: $162</h3></div>
                             <div class="yes-add">
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/614/ff-oc-v1">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -660,7 +697,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 <script>
     var TIME_TO_SHOW_THINGS = 600; // in seconds
     var HIDDEN_CONTENT_ID = 'tbl';
-    var EMBED_CODE_ID = 'vidalytics_embed_MfOyxTSxK_ZhGSaI';
+    var EMBED_CODE_ID = 'vidalytics_embed_7o2OcL39yMOVB6IK';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
     function checkVideoTime() {
@@ -692,7 +729,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
     var HIDDEN_CONTENT_ID1 = 'tbl';
     var HIDDEN_CONTENT_ID4 = 'headeer';
     var HIDDEN_CONTENT_ID5 = 'mny';
-    var EMBED_CODE_ID1 = 'b68YpRapSOITf_yQ';
+    var EMBED_CODE_ID1 = 'XTjMCTcJ7egjF1ZV';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
     function checkVideoTime1() {
@@ -752,7 +789,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
     if (getoto1 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'igpmfMupsellOffer',
+            'event': 'fffMupsellOffer',
             'otoprice': getoto1
         });
     }
@@ -763,7 +800,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
     if (getotodown != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'igpmfMdownsellOffer',
+            'event': 'fffMdownsellOffer',
             'downprice': getotodown
         });
     }
