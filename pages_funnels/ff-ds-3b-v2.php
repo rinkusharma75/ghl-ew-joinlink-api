@@ -227,7 +227,10 @@ footer {
     width: 90%;
     margin: 0 auto;
 }
-
+.mobss {
+  display: none;
+  margin-top: 22px;
+}
 .retail-price p {
     text-align: center;
     font-size: 18px;
