@@ -135,6 +135,9 @@ footer {
     margin: 0 auto;
     padding: 3px 0px;
 }
+.mobss {
+  margin-top: 22px;
+}
 
 .specail-off p {
     text-align: center;
