@@ -10,7 +10,7 @@
     background: #ffff;
     text-align: center;
     padding: 20px 15px 35px 15px;
-	height:530px;
+	min-height: 530px;
 }
 .prods h3 {
     margin-bottom: 29px;
@@ -397,8 +397,9 @@
 					</div>
 				</div>
 			</div>
-			 <div class="row latrs">
- 		<div class="container">
+					<div class="row latrs">
+
+		<div class="container">
 
 		<h3>Customers Also Bought</h3>
 		<h1>Checkout our other best selling products</h1>
@@ -431,6 +432,7 @@
 
 		<div class="container">
 
+		
 		<div class="col-md-4 col-sm-4">
 	<div class="prods">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Ignite_1_Bottle.png" class="img-responsive">
@@ -458,7 +460,10 @@
 		</div>
 		</section>
 
- 		<div class="fotter clearfix">
+
+
+
+		<div class="fotter clearfix">
 			<div class="liferenu-logo">
 				<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/footerlogo.png?15910037161964103850">
 			</div>
@@ -485,7 +490,7 @@ var getvalue = localStorage.getItem("tzoto2")
 	if(getvalue != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'gzcrosssellOffer',
+ 'event': 'fffMcrosssellOffer',
  'price': getvalue
  });
 	 }
