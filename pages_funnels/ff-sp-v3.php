@@ -10021,7 +10021,7 @@ p.line-btm {
 }
 
 .payments-img3 img {
-    width: 70%;
+    width: 92%;
     margin-bottom: 52px;
 }
 .payments-box:hover {
