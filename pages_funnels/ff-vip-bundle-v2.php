@@ -655,7 +655,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v2';
 			var HIDDEN_CONTENT_ID = 'table-section';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
-			var EMBED_CODE_ID = 'vidalytics_embed_f39CUJFcmYtVbUgD';
+			var EMBED_CODE_ID = 'vidalytics_embed_2tuL3wxy7n_YjBMJ';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -687,7 +687,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v2';
           var HIDDEN_CONTENT_ID1 = 'table-section';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'ejHGl9gkjC6YWgSQ';
+			var EMBED_CODE_ID1 = 'l_K9jYZfewjZDtF1';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
