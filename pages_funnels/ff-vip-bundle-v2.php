@@ -458,7 +458,7 @@ $price6=array(179.00);
 $qty6=array(1);
 $shipping6=array(0);
 $subscription6=array(20);
-$monthly6=array(149);
+$monthly6=array(179);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
 
 $productnames1=array('LIfeRenu VIP Bundle 1 Bottles');
@@ -469,7 +469,7 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v2';
 
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
@@ -518,7 +518,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 	</div>
 
 
-		 <div class="section6" id="table-section">
+		 <div class="section6" id="table-section" style="display:none;">
         <div class="container">
             <div class="row">
                 <div class="tabless-sections clearfix">
