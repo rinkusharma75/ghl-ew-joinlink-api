@@ -3594,7 +3594,7 @@ p.line-btm {
     width: 45%;
     margin: 0 auto !important;
 }
-.payments-img1 img {width: 45%;margin-bottom: 39px;}
+.payments-img1 img {width: 100%;margin-bottom: 39px;}
 
 .payments-img2 img {
     width: 95%;
@@ -3602,7 +3602,7 @@ p.line-btm {
 }
 
 .payments-img3 img {
-    width: 70%;
+    width: 92%;
     margin-bottom: 52px;
 }
 .payments-box:hover {
