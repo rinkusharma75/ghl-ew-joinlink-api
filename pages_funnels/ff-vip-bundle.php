@@ -650,7 +650,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 
  <script>
 			var TIME_TO_SHOW_THINGS = 60; // in seconds
-			var HIDDEN_CONTENT_ID = 'offer-div';
+			var HIDDEN_CONTENT_ID = 'table-section';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
 			var EMBED_CODE_ID = 'vidalytics_embed_f39CUJFcmYtVbUgD';
@@ -682,7 +682,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 
  <script>
 			var TIME_TO_SHOW_THINGS1 = 120; // in seconds
-          var HIDDEN_CONTENT_ID1 = 'offer-div';
+          var HIDDEN_CONTENT_ID1 = 'table-section';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
 			var EMBED_CODE_ID1 = 'ejHGl9gkjC6YWgSQ';
