@@ -136,7 +136,7 @@ sapn.watch {
 .hero {
   display: table;
   position: relative;
-  background-image: url(https://www.liferenu.co/hosted/images/fc/213365c4a949ea81bae57a9c00315e/484.png);
+  background-image: url('/images/1stbgs.png');
   background-size: cover;
   padding: 50px 0  0;
   width: 100%;
@@ -9479,7 +9479,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="rightnow-section clearfix">
                         <div class="col-sm-5">
                             <div class="rightnowimg">
-                                <img src="https://www.liferenu.co/hosted/images/c8/09a491799b449896c1c67dd3b52375/8585.png">
+                                <img src="/images/ff-1btl.png">
                             </div>
 
                         </div>
@@ -9568,7 +9568,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                                     <div class="centered"> 6 MONTH SUPPLY </div>
                                 </div>
                                 <div class="payments-img2">
-                                    <img src="https://www.liferenu.co/hosted/images/54/e82b12e3ce40c0ac9955795747df47/6-bottles-copy.png">
+                                    <img src="/images/ff-6btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -9610,7 +9610,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                                     <div class="centered">90 DAY SUPPLY</div>
                                 </div>
                                 <div class="payments-img3">
-                                    <img src="https://www.liferenu.co/hosted/images/f8/e2133d664b42d087cea8151fbc0350/3-bottles-copy.png">
+                                    <img src="/images/ff-3btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -9748,7 +9748,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                                 </div>
                                 <div class="payments-img1">
-                                    <img src="https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png">
+                                    <img src="/images/ff-1btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -9819,4 +9819,3 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 </body>
 
 </html>
-s
