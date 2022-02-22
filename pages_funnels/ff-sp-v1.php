@@ -9526,7 +9526,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                                 </div>
                                 <div class="payments-img1">
-                                    <img src="https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png">
+                                    <img src="/images/ff-1btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -9572,7 +9572,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
-                                        <p>$22</p>
+                                        <p>$29</p>
                                     </div>
                                     <div class="payments-each">
                                         <p class="zero">.00</p>
@@ -9667,7 +9667,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
-                                        <p>$22</p>
+                                        <p>$29</p>
                                     </div>
                                     <div class="payments-each">
                                         <p class="zero">.00</p>
