@@ -556,7 +556,7 @@ h2 {
 
 	<p> Now, if you don’t know telomeres are the end caps on your DNA. Maybe you’ve heard the term before. Well, as they shorten and eventually erode away to almost nothing, errors begin to creep into your cells. These errors can lead to faulty cell replication, a decrease in cell function and ultimately cell death. And that’s no good.
 	</p>
-	<p>The second thing you need to consider is the health of your mitochondria. 
+	<p> 
 	</p>
 	</div>
 	<div class="col-md-1">
@@ -808,7 +808,7 @@ h2 {
 	<p>
 	And when you combine the Nitric Oxide boosting power of NitroFuel and the protein delivery and absorbability of ProLean with the regenerative power of Life Aminos…</p>
 	<p>
-	You have the most powerful workout stack on the planet. You have the most powerful workout stack on the planet.</p>
+	You have the most powerful workout stack on the planet.</p>
 	<p>Look, if you’re as serious as I think you are about getting your health dialed in and turning back the clock on aging…</p>
 	<p>Then you need to try the LIFE RENU Workout Stack.</p>
 	</div>
