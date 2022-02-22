@@ -454,11 +454,11 @@ $ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
 
     $productnames6=array('LIfeRenu VIP Bundle 5 Bottles');
 $sku6=array('FEMALE-VIP-BUNDLE');
-$price6=array(39.80);
-$qty6=array(5);
+$price6=array(199.00);
+$qty6=array(1);
 $shipping6=array(0);
-$subscription6=array(0);
-$monthly6=array(117);
+$subscription6=array(20);
+$monthly6=array(199);
 $ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
 
 $productnames1=array('LIfeRenu VIP Bundle 1 Bottles');
@@ -476,11 +476,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v3';
     ?>
 
 
-		<!--header id="headeer">
+		<header id="headeer">
 			<div class="logo">
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
 			</div>
-		</header-->
+		</header>
 		<div class="headtop">
 		<h1>SPECIAL VIP OFFER </h1>
 		</div>
@@ -600,7 +600,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v3';
     </div>
 	
 	
-		<!--div class="money-section" id="mny">
+		<div class="money-section" id="mny">
 			<div class="container">
 				<div class="row">
 					<div class="col-sm-3">
@@ -615,7 +615,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v3';
 					</div>
 				</div>
 			</div>
-		</div-->
+		</div>
 
 		<footer>
 			<div class="container">
@@ -651,10 +651,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v3';
 
  <script>
 			var TIME_TO_SHOW_THINGS = 600; // in seconds
-			var HIDDEN_CONTENT_ID = 'offer-div';
+			var HIDDEN_CONTENT_ID = 'table-section';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
-			var EMBED_CODE_ID = 'vidalytics_embed_f39CUJFcmYtVbUgD';
+			var EMBED_CODE_ID = 'vidalytics_embed_rGt7alkscnhfkAH8';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -683,10 +683,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v3';
 
  <script>
 			var TIME_TO_SHOW_THINGS1 = 120; // in seconds
-          var HIDDEN_CONTENT_ID1 = 'offer-div';
+          var HIDDEN_CONTENT_ID1 = 'table-section';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'ejHGl9gkjC6YWgSQ';
+			var EMBED_CODE_ID1 = 'NfVhG2ktsRp1eCa8';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
