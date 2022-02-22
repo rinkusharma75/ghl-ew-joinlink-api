@@ -8557,7 +8557,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                         </div>
                         <div class="col-sm-6">
                             <div class="females-right">
-                                <img src="/images/66262-ffv1.png">
+                                <img src="/images/ff-3btl.png">
                             </div>
                         </div>
                     </div>
@@ -8714,7 +8714,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                             </div>
                             <div class="col-sm-6">
                                 <div class="mentioned-right">
-                                    <img src="/images/Female-ffv1.png">
+                                    <img src="/images/ff-6btl.png">
                                 </div>
                             </div>
                         </div>
@@ -8930,7 +8930,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                             <p>And 6 bottles if you really want to see long-term changes…</p>
                         </div>
                         <div class="recommend-img">
-                            <img src="/images/Female-ffv1.png">
+                            <img src="/images/ff-6btl.png">
                         </div>
                         <div class="recommend-text">
                             <p><span class="trust-me"><b>Trust me,</b></span> if you want to stay looking and feeling great…</p>
@@ -9118,7 +9118,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
 
                         <div class="col-sm-4">
                             <div class="somesort-left1">
-                                <img src="https://www.liferenu.co/hosted/images/ee/05ef9e5eb141dd82796335d5b07e5d/liferenu.png">
+                                <img src="/images/ff-3btl.png">
                             </div>
                         </div>
                     </div>
@@ -9141,7 +9141,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-co-v1';
                     <div class="bottlesof-section clearfix">
                         <div class="col-sm-5">
                             <div class="bottlesof-left">
-                                <img src="https://www.liferenu.co/hosted/images/f1/4df78027a341e6be060cfba9fcfb7a/Female.png">
+                                <img src="/images/ff-6btl.png">
                             </div>
 
                         </div>
