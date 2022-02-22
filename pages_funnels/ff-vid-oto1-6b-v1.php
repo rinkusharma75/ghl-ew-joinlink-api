@@ -549,10 +549,10 @@ display:block;
                     </div>
                     <div class="timelines"></div>
                     <div class="retail-price">
-                        <p>(72% Off the Retail Price of $89 Each!)</p>
+                        <p>(85% Off the Retail Price of $159 Each!)</p>
                     </div>
                     <div class="regulard">
-                        <p>Regularly: $534.00</p>
+                        <p>Regularly: $954.00</p>
                     </div>
                     <div class="today-only">
                         <p>TODAY ONLY: $147</p>
