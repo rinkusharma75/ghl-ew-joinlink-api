@@ -663,7 +663,7 @@ We wanted to create something different that worked better and was absorbed and 
 	<section class="ninth">
 	<div class="container">
 	<div class="row">
-	<h2 class="text-center">Bottom line...nothing helps you keep your energy levels<br/> more stable throughout the day than high quality protein.</h2>
+	<h2 class="text-center">Bottom line... nothing helps you keep your energy levels<br/> more stable throughout the day than high quality protein.</h2>
 	<br/><br/>
 	</div>
 	</div>
