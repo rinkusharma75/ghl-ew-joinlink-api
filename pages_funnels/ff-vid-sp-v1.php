@@ -119,12 +119,12 @@ background:#51a122;
 	}
 	.cut-line {
 		position: absolute;
-		top: 19%;
-		left: 20%;
-		border: 2px solid #51a123;
-		width: 61%;
-		transform: rotate(-4deg);
-		text-align: center;
+top: 19%;
+left: 20%;
+border: 1px solid #d90000;
+width: 61%;
+transform: rotate(-4deg);
+text-align: center;
 	}
 	
 	.video-setion {
@@ -413,7 +413,7 @@ background:#51a122;
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('FEMALE FACTOR 3 Bottles ');
+	$productnames3=array('FEMALE FACTOR 3 Bottless ');
 $sku3=array('FEMALE-FACTOR');
 $price3=array(39.00);
 $qty3=array(3);
@@ -422,7 +422,7 @@ $subscription3=array(0);
 $monthly3=array(117);
 $ProdImg3 ='https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png';
 
-	$productnames6=array('FEMALE FACTOR 6 Bottles');
+	$productnames6=array('FEMALE FACTOR 6 Bottless');
 $sku6=array('FEMALE-FACTOR');
 $price6=array(29.00);
 $qty6=array(6);
@@ -497,7 +497,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
 									<div class="centered">
 										<p>1 Bottle</p>
-										<h3>30 DAY SUPPLY</h3>
+										<h3>1 Month Supply</h3>
 									</div>
 								</div>
 
@@ -509,7 +509,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
+									<h4>Regular Price:$159</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$49.00</h3>
 								</div>
@@ -556,7 +556,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 								<div class="boder-img">
 									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
 									<div class="centered">
-										<p>6 Bottle</p>
+										<p>6 Bottles</p>
 										<h3>6 MONTH SUPPLY</h3>
 									</div>
 								</div>
@@ -570,7 +570,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
+									<h4>Regular Price:$954</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$174.00</h3>
 								</div>
@@ -618,8 +618,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 								<div class="boder-img">
 									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
 									<div class="centered">
-										<p>3 Bottle</p>
-										<h3>90 DAY SUPPLY</h3>
+										<p>3 Bottles</p>
+										<h3>3 Month Supply</h3>
 									</div>
 								</div>
 
@@ -632,7 +632,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
+									<h4>Regular Price:$477</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$117.00</h3>
 								</div>
@@ -691,7 +691,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 								<div class="boder-img">
 									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
 									<div class="centered">
-										<p>6 Bottle</p>
+										<p>6 Bottles</p>
 										<h3>6 MONTH SUPPLY</h3>
 									</div>
 								</div>
@@ -704,7 +704,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
+									<h4>Regular Price:$954</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$174.00</h3>
 								</div>
@@ -750,8 +750,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 								<div class="boder-img">
 									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
 									<div class="centered">
-										<p>3 Bottle</p>
-										<h3>90 DAY SUPPLY</h3>
+										<p>3 Bottles</p>
+										<h3>3 Month Supply</h3>
 									</div>
 								</div>
 
@@ -763,7 +763,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
+									<h4>Regular Price:$477</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$117.00</h3>
 								</div>
@@ -810,7 +810,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
 									<div class="centered">
 										<p>1 Bottle</p>
-										<h3>30 DAY SUPPLY</h3>
+										<h3>1 Month Supply</h3>
 									</div>
 								</div>
 
@@ -822,7 +822,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v1';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
+									<h4>Regular Price:$159</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$49.00</h3>
 								</div>
