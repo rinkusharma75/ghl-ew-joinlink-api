@@ -448,7 +448,7 @@ text-decoration: none;
 
 $productnames=array('LIfeRenu VIP Bundle');
 $sku=array('FEMALE-VIP-BUNDLE');
-$price=array(0);
+$price=array(149);
 $qty=array(1);
 $shipping=array(0);
 $subscription=array(20);
