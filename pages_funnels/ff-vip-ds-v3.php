@@ -152,7 +152,9 @@ $ShippingAS = 0;
   background-color: #000000;
   padding: 35px 18px 30px;
 }
-
+.ninth h2 {
+  text-transform: capitalize;
+}
 .footer-logo {
   text-align: center;
   margin-bottom: 23px;
@@ -530,7 +532,7 @@ While at the same time curb your appetite and slash your cravings.
 	</div>
 	
 	<div class="col-md-10">
-	<h2>LET'S TALK ABOUT THE ELEPHANT IN THE ROOM "PROTEIN"</h2>
+	<!--h2>LET'S TALK ABOUT THE ELEPHANT IN THE ROOM "PROTEIN"</h2-->
 	<P>I’m talking about protein.</P>
 <P>
 And it’s no secret that just about every top athlete, bodybuilder and fitness expert agrees that protein is the King of nutrients. </P>
@@ -606,7 +608,7 @@ We wanted to create something different that worked better and was absorbed and 
 <div class="col-md-4">
 <div class="boxes">
 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3473-modified_ece1bc38-9fb2-4ff9-805d-918c5be0e75b.png?v=1634216951">
-<p>For the past month I’ve had  the best workouts of my life. I’ve lost more weight and blasted through more personal records than ever. This is by far the BEST pre-workout I’ve ever used.
+<p>“Best protein I’ve ever used. You can really feel the difference. I just feel healthier after I take it.” 
 </p>
 <br>
 <p><b>Thomas W.</b></p>
@@ -618,7 +620,7 @@ We wanted to create something different that worked better and was absorbed and 
 <div class="col-md-4">
 <div class="boxes">
 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3476-modified_30a10987-16a0-4f23-ad0d-79069a745985.png?v=1634216951">
-<p>I have no idea how this  works, but I can tell you one thing...it does! I’ve been using your pre-workout for 6 weeks and my training partner can’t keep up. I can’t believe the difference. It almost feels illegal! 
+<p>“This protein works. I’ve always taken protein but couldn’t really tell if it was working. Yours is different, I can actually see and feel a huge difference in my body. ” 
 
 </p>
 <br>
@@ -631,7 +633,7 @@ We wanted to create something different that worked better and was absorbed and 
 <div class="boxes">
 <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/IMG_3475-modified_1_f9c52767-1921-4636-9deb-dcf322c8c09c.png?v=1634216951">
 <p>
-I’ve tried dozens of pre-workouts and I can honestly say that your’s is the best. My workouts have been on fire and my recovery between workouts is off the hook. Oh and by the way, it’s delicious too!
+ “Tastes great, mixes easily and doesn’t make me feel bloated or gassy. That alone makes this a great protein, but I’m definitely leaner too which is awesome.” 
 
 
 </p>
@@ -661,7 +663,7 @@ I’ve tried dozens of pre-workouts and I can honestly say that your’s is the 
 	<section class="ninth">
 	<div class="container">
 	<div class="row">
-	<h2 class="text-center">Bottom line...nothing helps you keep your energy levels<br/> more stable throughout the day than high quality protein.</h2>
+	<h2 class="text-center">Bottom line... nothing helps you keep your energy levels<br/> more stable throughout the day than high quality protein.</h2>
 	<br/><br/>
 	</div>
 	</div>
@@ -671,7 +673,7 @@ I’ve tried dozens of pre-workouts and I can honestly say that your’s is the 
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793">
 	</div>
 	<div class="col-md-6">
-	<p><b>DID YOU KNOW PROTEIN HELPS BURNS MORE CALORIES</b></p>
+	<p><b>DID YOU KNOW PROTEIN HELPS BURNS MORE CALORIES?</b></p>
 	<p>
 	Yes, eating more protein burns more calories too. That’s because protein requires more energy for your body to digest than both carbohydrates and fat. 
 </p> 
@@ -923,7 +925,7 @@ ProLean for yourself, and see how well it works, and how quickly you see and fee
 						
 						</div>
 					<div class="col-md-6">
-					<a href="https://funnels.liferenu.com/news/645/vip-ff-vid-oc-v3">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
+					<a href="https://funnels.liferenu.com/news/645/vip-ff-vid-oc-v1">No, Thanks I’m Going To Pass on This Special One TIme Offer.</a>
 						</div>
 					<div class="col-md-3">
 						
