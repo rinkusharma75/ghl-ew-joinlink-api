@@ -614,7 +614,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 					</div>
 				</div>
 			</div>
-		</div-->
+		</div>
 
 		<footer>
 			<div class="container">
