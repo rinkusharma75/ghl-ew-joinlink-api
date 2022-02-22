@@ -437,30 +437,45 @@ text-decoration: none;
 
 	</style>
 
-
-
 <?php
-
     /*Clear Cart*/
     unset($_SESSION['cart']);
     unset($_SESSION['cartcount']);
 
 
-$productnames=array('LIfeRenu VIP Bundle');
-$sku=array('FEMALE-VIP-BUNDLE');
-$price=array(149);
-$qty=array(1);
-$shipping=array(0);
-$subscription=array(20);
-$monthly=array(149);
-$override=array(0);
-$ProdImg = CDN . '/images/sg8.png';
-$ProdImg1 = CDN . '/images/sg8.png';
+    $productnames3=array('LIfeRenu VIP Bundle 3 Bottles ');
+$sku3=array('FEMALE-VIP-BUNDLE');
+$price3=array(39.00);
+$qty3=array(3);
+$shipping3=array(0);
+$subscription3=array(0);
+$monthly3=array(117);
+$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
+
+    $productnames6=array('LIfeRenu VIP Bundle');
+$sku6=array('FEMALE-VIP-BUNDLE');
+$price6=array(149.00);
+$qty6=array(1);
+$shipping6=array(0);
+$subscription6=array(20);
+$monthly6=array(149);
+$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
+
+$productnames1=array('LIfeRenu VIP Bundle 1 Bottles');
+$sku1=array('FEMALE-VIP-BUNDLE');
+$price1=array(49);
+$qty1=array(1);
+$shipping1=array(0);
+$subscription1=array(0);
+$monthly1=array(49);
+$ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
+
+
 		<header id="headeer">
 			<div class="logo">
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
@@ -556,8 +571,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
                                     </div-->
 
                                     <div class="add-btns clearfix">
-                                      										<!--a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a-->
-										<a href="javascript:;" onclick="addItem('jsondata6', 6); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>    
+                                      										<a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>
                                     </div>
                                     <div class="card-icons">
                                         <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
