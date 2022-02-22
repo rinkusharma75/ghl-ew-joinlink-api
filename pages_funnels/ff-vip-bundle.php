@@ -437,33 +437,7 @@ text-decoration: none;
 
 	</style>
 
-<?php
-    /*Clear Cart
-    unset($_SESSION['cart']);
-    unset($_SESSION['cartcount']);
 
-
-    $productnames3=array('LIfeRenu VIP Bundle 3 Bottles ');
-$sku3=array('FEMALE-VIP-BUNDLE');
-$price3=array(39.00);
-$qty3=array(3);
-$shipping3=array(0);
-$subscription3=array(0);
-$monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-Bottles.png';
-
-    $productnames6=array('LIfeRenu VIP Bundle 5 Bottles');
-$sku6=array('FEMALE-VIP-BUNDLE');
-$price6=array(29.80);
-$qty6=array(5);
-$shipping6=array(0);
-$subscription6=array(0);
-$monthly6=array(117);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-Bottles.png';
-
-    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
-   
-*/   ?>
 
 <?php
 
@@ -583,7 +557,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
 
                                     <div class="add-btns clearfix">
                                       										<!--a href="javascript:;" onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a-->
-																			<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>    
+																			<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a>    
                                     </div>
                                     <div class="card-icons">
                                         <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
