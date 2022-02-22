@@ -476,11 +476,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
     ?>
 
 
-		<!--header id="headeer">
+		<header id="headeer">
 			<div class="logo">
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
 			</div>
-		</header-->
+		</header>
 		<div class="headtop">
 		<h1>SPECIAL VIP OFFER </h1>
 		</div>
@@ -599,7 +599,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vip-co-v1';
     </div>
 	
 	
-		<!--div class="money-section" id="mny">
+		<div class="money-section" id="mny">
 			<div class="container">
 				<div class="row">
 					<div class="col-sm-3">
