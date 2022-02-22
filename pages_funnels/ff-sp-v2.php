@@ -7490,7 +7490,7 @@ It’s time to make a decision.</br></p>
 
                                 </div>
                                 <div class="payments-img1">
-                                    <img src="https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/ff-1btl.png">
+                                    <img src="/images/ff-1btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -7532,7 +7532,7 @@ It’s time to make a decision.</br></p>
                                     <div class="centered"> 6 MONTH SUPPLY </div>
                                 </div>
                                 <div class="payments-img2">
-                                    <img src="https://www.liferenu.co/hosted/images/54/e82b12e3ce40c0ac9955795747df47/ff-6btl.png">
+                                    <img src="/images/ff-6btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -7574,7 +7574,7 @@ It’s time to make a decision.</br></p>
                                     <div class="centered">90 DAY SUPPLY</div>
                                 </div>
                                 <div class="payments-img3">
-                                    <img src="https://www.liferenu.co/hosted/images/f8/e2133d664b42d087cea8151fbc0350/ff-3btl.png">
+                                    <img src="/images/ff-3btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -7627,7 +7627,7 @@ It’s time to make a decision.</br></p>
                                     <div class="centered"> 6 MONTH SUPPLY </div>
                                 </div>
                                 <div class="payments-img2">
-                                    <img src="https://www.liferenu.co/hosted/images/54/e82b12e3ce40c0ac9955795747df47/ff-6btl.png">
+                                    <img src="/images/ff-6btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -7669,7 +7669,7 @@ It’s time to make a decision.</br></p>
                                     <div class="centered">90 DAY SUPPLY</div>
                                 </div>
                                 <div class="payments-img3">
-                                    <img src="https://www.liferenu.co/hosted/images/f8/e2133d664b42d087cea8151fbc0350/ff-3btl.png">
+                                    <img src="/images/ff-3btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
@@ -7712,7 +7712,7 @@ It’s time to make a decision.</br></p>
 
                                 </div>
                                 <div class="payments-img1">
-                                    <img src="https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/ff-1btl.png">
+                                    <img src="/images/ff-1btl.png">
                                 </div>
                                 <div class="payments-number clearfix">
                                     <div class="payments-value">
