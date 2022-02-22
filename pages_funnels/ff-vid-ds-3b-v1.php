@@ -547,13 +547,13 @@ display:block;
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES OF FEMALE FACTOR<br>
-FOR 72% OFF </p>
+FOR 85% OFF </p>
                     </div>
                     
                     <div class="timelines"></div>
                     
                     <div class="regulard">
-                        <p>Regularly: $267.00</p>
+                        <p>Regularly: $477.00</p>
                     </div>
                     <div class="today-only">
                         <p>TODAY ONLY: $73.50</p>
