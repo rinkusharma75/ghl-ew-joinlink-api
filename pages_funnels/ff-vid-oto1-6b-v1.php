@@ -5,14 +5,14 @@ unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
 $Sku = 'FEMALE-FACTOR';
-$ProdName = 'FEMALE FACTOR 3 Bottle';
+$ProdName = 'FEMALE FACTOR 6 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
-$QtyReg = 3;
-$ProdImgBest = CDN . '/images/13-Bottles.png';
-$ProdImgGood = CDN . '/images/3-Bottles.png';
-$ProdImgReg = CDN . '/images/3-Bottles.png';
+$QtyReg = 6;
+$ProdImgBest = CDN . '/images/10x-btl4.png';
+$ProdImgGood = CDN . '/images/10x-btl2.png';
+$ProdImgReg = CDN . '/images/6-Bottles.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
 $PriceASReg = '24.50';
@@ -32,7 +32,6 @@ $Shipping = 1;
 $ShippingAS = 0;
 ?>
 
-
 	<style>
 	  .header-oto {
     background-color: rgb(0, 0, 0);
@@ -42,13 +41,6 @@ $ShippingAS = 0;
 .stop-text p b {
     color: rgb(237, 56, 51);
 }
-p {
-    font-family: 'Lato', sans-serif !important;
-}
-.oto-icons {
-    text-align: center;
-    margin-bottom: 40px;
-} 
 .oto-icons {
     text-align: center;
     margin-bottom: 40px;
@@ -61,6 +53,9 @@ p {
 }
 .back-button {
     width: 100%;
+}
+p {
+    font-family: 'Lato', sans-serif;
 }
  .stop-text p {
    font-family: 'Oswald', sans-serif;
@@ -97,7 +92,7 @@ p {
     font-size: 32px;
     color: #484848;
     text-align: center;
-    font-family: 'Ubuntu', sans-serif;
+    font-family:  'Lato', sans-serif;
     font-weight: 600;
 }
 
@@ -122,14 +117,17 @@ footer {
     font-size: 17px;
     color: #484848;
     text-align: center;
-    font-family: 'Ubuntu', sans-serif;
+    font-family:  'Lato', sans-serif;
     font-style: italic;
     font-weight: 300;
 }
 .specail-time {
     border: 10px solid #E6118E;
     background-color: #fff;
-    padding: 0 0 20px 0;
+    padding: 0 0 4% 0;
+}
+.bottle-for img {
+    width: 96%;
 }
 .specail-off {
     width: 100%;
@@ -172,33 +170,17 @@ footer {
     border: 1px solid rgba(0,0,0,0.2);
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
     padding: 10px 0px;
-    font-family:  'Lato', sans-serif !important;
+    font-family:  'Lato', sans-serif;
     text-decoration: none;
     border-radius: 6px;
 }
 
-.bottle-for img {
-    width: 100%;
-}
+
 .my-carts {
     width: 70%;
     margin: 0 auto;
 }
 
-.my-carts img {
-    width: 39%;
-    margin-top: 15px;
-}
-.my-carts {
-    text-align: center;
-}
-.donts-need img {
-    width: 28%;
-    margin-top: 15px;
-}
-.donts-need {
-    text-align: center;
-}
 .my-carts a:hover {
     box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
     transform: translateY(-10px);
@@ -232,7 +214,7 @@ footer {
     text-align: center;
     font-size: 18px;
     font-style: italic;
-    font-family:  'Lato', sans-serif !important;
+    font-family: 'Lato', sans-serif;
     margin-top: 5px;
 }
 
@@ -254,7 +236,7 @@ footer {
 }
 
 .will-naver p {
-    font-family:  'Lato', sans-serif !important;
+    font-family:  'Lato', sans-serif;
     text-align: center;
     font-style: italic;
     font-size: 22px;
@@ -262,7 +244,7 @@ footer {
 }
 
 .leav-whens p {
-    font-family:  'Lato', sans-serif !important;
+    font-family:  'Lato', sans-serif;
     text-align: center;
     font-style: italic;
     font-size: 16px;
@@ -270,7 +252,7 @@ footer {
 }
 
 .ask-moneys p {
-    font-family:  'Lato', sans-serif !important;
+    font-family:  'Lato', sans-serif;
     text-align: center;
     font-style: italic;
     font-size: 17px;
@@ -296,7 +278,7 @@ footer {
     font-size: 15px;
 }
 .choice-so p {
-    font-family:  'Lato', sans-serif !important;
+    font-family:  'Lato', sans-serif;
     text-align: center;
     font-size: 24px;
     font-weight: 700;
@@ -327,7 +309,26 @@ footer {
 div#manframs {
     margin-bottom: 30px;
 }
+.my-carts img {
+    width: 39%;
+    margin-top: 15px;
+}
+.donts-need img {
+    width: 28%;
+    margin-top: 15px;
+}
+.my-carts img {
+    width: 39%;
+    margin-top: 15px;
+}
+.my-carts {
+    text-align: center;
+}
+.donts-need {
+    text-align: center;
+}
 #rght{display:none;}
+
 .man-video{display:block;}
 .mob{display:none;}
 .deskt{
@@ -342,9 +343,6 @@ display:none;
 }
 .mobss{
 display:block;
-}
-.my-carts {
-    width: 93%;
 }
   .expand {
     width: 100%;
@@ -387,14 +385,13 @@ display:block;
  .specail-off p {
     font-size: 25px;
 }   
-.bottle-for img {
-    width: 100%;
-}
+
+
 .you-save img {
     width: 100%;
 }    
 .my-carts {
-    width: 100%;
+    width: 90%;
 }    
 .my-carts a {
     font-size: 16px;
@@ -426,11 +423,12 @@ display:block;
 .ask-moneys p {
     font-size: 15px;
 }    
-    .vedio-watch{padding:0;}
+    .vedio-watch {
+    padding: 0;
+}
     
 }
 </style>
-
 <?php if(!isset($_GET['nofade'])) { ?>
     <style>
         .salescopy .hideit		{ display:none}
@@ -469,10 +467,8 @@ display:block;
 <div class="section-oto clearfix">
 <div class="container">
     <div class="row">
-	
             <div class="vedio-watch">
-			
-			<div class="deskt">
+       			<div class="deskt">
         <div class="click-play">
             <p>Click Play To Watch Video Then Follow <br>the Instructions On The Right Side of the Video</p>
         </div>
@@ -482,17 +478,17 @@ display:block;
 		</div>
 		<div class="mobss">
         <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions Under of the Video</p>
+            <p>Click Play To Watch Video Then Follow <br>the Instructions Under the Video</p>
         </div>
         <div class="up-on">
-            <p>(Instructions Will Pop Up Under of the Video When Complete)</p>
+            <p>(Instructions Will Pop Up Under the Video When Complete)</p>
         </div>
 		</div>
         
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
-<div id="vidalytics_embed_KB3AU9jR9Ze8cvmN" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_QVneXe_dqpwxmZx6" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -502,30 +498,30 @@ display:block;
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_KB3AU9jR9Ze8cvmN', 'https://quick.vidalytics.com/embeds/t4218U2g/KB3AU9jR9Ze8cvmN/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_QVneXe_dqpwxmZx6', 'https://quick.vidalytics.com/embeds/t4218U2g/QVneXe_dqpwxmZx6/');
 </script>
 
 
 
-	
- </div>
+
+
+
+
+                </div>
+				
 				
 				<div class="mob">
-<div id="w7fQcxDrzoFu9xoR" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="95_4fImGfCDPcaU_" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'w7fQcxDrzoFu9xoR', 'https://quick.vidalytics.com/embeds/t4218U2g/w7fQcxDrzoFu9xoR/player.settings.json');
+    })(window, document, 'Vidalytics', '95_4fImGfCDPcaU_', 'https://quick.vidalytics.com/embeds/t4218U2g/95_4fImGfCDPcaU_/player.settings.json');
 </script>
 
 
-
-</div>
-				
-				
-				
+</div>				
             </div>
           
             
@@ -534,29 +530,32 @@ display:block;
                     <div class="specail-off">
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
-                   <div class="bottle-for">
+                    <div class="bottle-for">
                         <img src="/images/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-                       <!--- <img src="/images/3-gluco-new.png">--->
-                       <img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
+<!--                         <img src="/images/6-gluco.png"> -->
+			    <img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">
                     </div>
                     <div class="my-carts">
-										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										<img src="https://funnels.liferenu.com/images/grnt.png">
+										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+											<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
                     <div class="three-get">
-                        <p>GET 3 BOTTLES OF FEMALE FACTOR<br>
-FOR 85% OFF </p>
+                        <p>GET 3 BOTTLES FREE</p>
                     </div>
-                    
+                    <div class="three-get1">
+                        <p>Buy 3, Get 3 Free Special One Time Offer</p>
+                    </div>
                     <div class="timelines"></div>
-                    
+                    <div class="retail-price">
+                        <p>(85% Off the Retail Price of $159 Each!)</p>
+                    </div>
                     <div class="regulard">
-                        <p>Regularly: $477.00</p>
+                        <p>Regularly: $954.00</p>
                     </div>
                     <div class="today-only">
-                        <p>TODAY ONLY: $73.50</p>
+                        <p>TODAY ONLY: $147</p>
                     </div>
                     <div class="will-naver">
                         <p>You Will Never See This Offer Anywhere Other<br> Than This Page, Right Now!</p>
@@ -572,11 +571,11 @@ FOR 85% OFF </p>
                     </div>
                     <div class="my-carts">
                        
-										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										
+										<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/605/ig-vid-oto2-v2">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/605/ff-vid-ds-3b-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -587,7 +586,6 @@ FOR 85% OFF </p>
     </div>
 </div>
 </div>
- </div>
 <footer>
 			<div class="container">
 				<div class="row">
@@ -606,10 +604,55 @@ FOR 85% OFF </p>
 				</div>
 			</div>
 		</footer>
+
+<script>
+    localStorage.removeItem('otodown');
+var x = document.cookie; 
+	 
+  var amount = <?php echo $_SESSION['Total'];?>;
+  //alert(x);
+//var amount = Cookies.get('my_order_value3');
+//var amount1 = parseFloat(amount)
+//amount = amount.replace("$","");
+//alert(amount);
+   //var g = getCookie("my_order_value2"); 
+   //var amount = d.substring(4, 7);
+
+  //$('input[name=custom_type]').val(amount1);
+  console.log(amount);
+ //console.log(sto);
+</script>
+
+<script>
+
+</script>
+
+<script>
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'fffMCoreOffer',
+ 'firstorder': amount
+ });  
+ </script>
+
+<script>
+  $('#tmp_button-66320').click(function(){
+localStorage.setItem('tzoto1' , "147.00" );
+});
+  </script>
+
+<script>
+  $('#button-92757').click(function(){
+localStorage.setItem('tzoto1' , "147.00" );
+});
+  </script>
+
+
+
  <script>
-			var TIME_TO_SHOW_THINGS = 60; // in seconds
+			var TIME_TO_SHOW_THINGS = 495000; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-			 var EMBED_CODE_ID = 'vidalytics_embed_KB3AU9jR9Ze8cvmN';
+			 var EMBED_CODE_ID = 'vidalytics_embed_QVneXe_dqpwxmZx6';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -640,7 +683,7 @@ FOR 85% OFF </p>
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'w7fQcxDrzoFu9xoR';
+			var EMBED_CODE_ID1 = '95_4fImGfCDPcaU_';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
@@ -664,18 +707,6 @@ FOR 85% OFF </p>
 						 $('#manframs').addClass('expand');
 			}
 		</script>
-
-<script>
-  localStorage.removeItem('tzoto1');
-  $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
-});
-  
-    $('#button-77279').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
-});
-
-  </script>
   
 <?php
 # Just add this php code to create the buy button
@@ -839,3 +870,4 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
         }
     }
 </script>
+
