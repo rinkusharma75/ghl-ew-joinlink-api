@@ -491,7 +491,7 @@ display:block;
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
-<div id="vidalytics_embed_QVneXe_dqpwxmZx6" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+div id="vidalytics_embed_QVneXe_dqpwxmZx6" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -503,7 +503,6 @@ display:block;
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
 })(window, document, 'Vidalytics', 'vidalytics_embed_QVneXe_dqpwxmZx6', 'https://quick.vidalytics.com/embeds/t4218U2g/QVneXe_dqpwxmZx6/');
 </script>
-
 
 
 
@@ -534,7 +533,7 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                     <div class="bottle-for">
-                        <img src="/images/OTO1-CTA-b.svg">
+                        <img src="/images/OTO1-CTA-updated.svg">
                     </div>
                     <div class="you-save">
 <!--                         <img src="/images/6-gluco.png"> -->
@@ -552,10 +551,10 @@ display:block;
                     </div>
                     <div class="timelines"></div>
                     <div class="retail-price">
-                        <p>(72% Off the Retail Price of $89 Each!)</p>
+                        <p>(85% Off the Retail Price of $159 Each!)</p>
                     </div>
                     <div class="regulard">
-                        <p>Regularly: $534.00</p>
+                        <p>Regularly: $954.00</p>
                     </div>
                     <div class="today-only">
                         <p>TODAY ONLY: $147</p>
@@ -653,7 +652,7 @@ localStorage.setItem('tzoto1' , "147.00" );
 
 
  <script>
-			var TIME_TO_SHOW_THINGS = 495000; // in seconds
+			var TIME_TO_SHOW_THINGS = 420; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
 			 var EMBED_CODE_ID = 'vidalytics_embed_QVneXe_dqpwxmZx6';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -682,7 +681,7 @@ localStorage.setItem('tzoto1' , "147.00" );
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 420; // in seconds
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
