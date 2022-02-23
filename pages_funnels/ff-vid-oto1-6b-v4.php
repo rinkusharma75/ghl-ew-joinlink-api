@@ -526,15 +526,15 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                     <div class="bottle-for">
-                        <img src="/images/OTO1-CTA-b.svg">
+                        <img src="/OTO1-CTA-updated.svg">
                     </div>
                     <div class="you-save">
 <!--                         <img src="/images/6-gluco.png"> -->
-			    <img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">
+			    <img src="/images/ff-6tbl.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-											<img src="https://funnels.liferenu.com/images/grnt.png">
+											<img src="/images/grnt.png">
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES FREE</p>
@@ -544,10 +544,10 @@ display:block;
                     </div>
                     <div class="timelines"></div>
                     <div class="retail-price">
-                        <p>(72% Off the Retail Price of $89 Each!)</p>
+                        <p>(85% Off the Retail Price of $159 Each!)</p>
                     </div>
                     <div class="regulard">
-                        <p>Regularly: $534.00</p>
+                        <p>Regularly: $954.00</p>
                     </div>
                     <div class="today-only">
                         <p>TODAY ONLY: $147</p>
@@ -572,7 +572,7 @@ display:block;
                     <div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/608/ff-vid-ds-3b-v4">No I don't Need this!</a>
 						<br/>
-						<img src="https://funnels.liferenu.com/images/grnt.png">
+						<img src="/images/grnt.png">
                     </div>
                 </div>
             </div>
@@ -585,7 +585,7 @@ display:block;
 			<div class="container">
 				<div class="row">
 					<div class="footer-logo">
-						<img src="https://funnels.liferenu.com/images/footerlogo.png">
+						<img src="/images/footerlogo.png">
 					</div>
 					<div class="copyright">
 						<p>Copyright © 2022 LifeRenu - All Rights Reserved</p>
