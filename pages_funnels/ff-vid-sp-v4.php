@@ -153,7 +153,7 @@ background:#51a122;
 	}
 
 	.top-left img {
-		width: 80%;
+		width: 82px;
 	}
 
 	.centered {
@@ -506,7 +506,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 <!-- 									<img class="btlss1" src="/images/1-gluco.png"> -->
 									<img class="btlss1" src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png">
 									<div class="top-left">
-										<img src="/images/gsave40.svg">
+										<img src="/images/gsave110up.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -567,7 +567,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 		                                                     <img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">
 
 									<div class="top-left">
-										<img src="/images/gsave360.svg">
+										<img src="/images/gsave780.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -629,7 +629,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 						         <img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
 
 									<div class="top-left">
-										<img src="/images/gsave150.svg">
+										<img src="/images/gsave360.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -701,7 +701,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									<!--<img src="/images/6-gluco.png">-->
 									<img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">				  
 									<div class="top-left">
-										<img src="/images/gsave360.svg">
+										<img src="/images/gsave780.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -760,7 +760,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 								<!--<img src="/images/3-gluco.png">--->
 									<img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
 									<div class="top-left">
-										<img src="/images/gsave150.svg">
+										<img src="/images/gsave360.svg">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -819,7 +819,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
                                                                   <!--<img class="btlss1" src="/images/1-gluco.png"> -->
 									<img class="btlss1" src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png"> 									 
 									<div class="top-left">
-										<img src="/images/gsave40.svg">
+										<img src="/images/gsave110up.svg">
 									</div>
 								</div>
 								<div class="price-cut">
