@@ -543,7 +543,7 @@ width:100%;
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/614/ff-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -571,7 +571,7 @@ width:100%;
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/614/ff-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -609,7 +609,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/614/ff-oc-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -641,7 +641,7 @@ width:100%;
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/614/ff-oc-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/605/ff-vid-oc-v1">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -695,7 +695,7 @@ width:100%;
     </div>
 </div>
 <script>
-    var TIME_TO_SHOW_THINGS = 600; // in seconds
+    var TIME_TO_SHOW_THINGS = 585; // in seconds
     var HIDDEN_CONTENT_ID = 'tbl';
     var EMBED_CODE_ID = 'vidalytics_embed_7o2OcL39yMOVB6IK';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -725,7 +725,7 @@ width:100%;
 
 
 <script>
-    var TIME_TO_SHOW_THINGS1 = 600; // in seconds
+    var TIME_TO_SHOW_THINGS1 = 585; // in seconds
     var HIDDEN_CONTENT_ID1 = 'tbl';
     var HIDDEN_CONTENT_ID4 = 'headeer';
     var HIDDEN_CONTENT_ID5 = 'mny';
