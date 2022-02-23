@@ -535,11 +535,11 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                    <div class="bottle-for">
-                        <img src="/images/OTO1-CTA-b.svg">
+                        <img src="/images/oto-ds-dis.svg">
                     </div>
                     <div class="you-save">
                        <!--- <img src="/images/3-gluco-new.png">--->
-                       <img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
+                       <img src="/images/ff-3btl.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
