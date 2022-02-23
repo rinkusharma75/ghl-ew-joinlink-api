@@ -431,7 +431,7 @@ $subscription6=array(0);
 $monthly6=array(174);
 $ProdImg6 = 'https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png';
 
-$productnames1=array('FEMALE FACTOR 1 Bottles');
+$productnames1=array('FEMALE FACTOR 1 Bottle');
 $sku1=array('FEMALE-FACTOR');
 $price1=array(49.00);
 $qty1=array(1);
@@ -449,7 +449,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 
 		<header id="headeer">
 			<div class="logo">
-				<img src="https://funnels.liferenu.com/images/footerlogo.png">
+				<img src="/images/footerlogo.png">
 			</div>
 		</header>
 
@@ -495,7 +495,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									<h3>SAMPLER PACKAGE</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
+									<img src="/images/tabledons1.svg" style="width:100%;">
 									<div class="centered">
 										<p>1 Bottle</p>
 										<h3>30 DAY SUPPLY</h3>
@@ -510,7 +510,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
+									<h4>Regular Price:$159</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$49.00</h3>
 								</div>
@@ -521,7 +521,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 								<div class="free-shop clearfix">
 									<div class="left-free">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+											<img src="/images/icon-box-1.svg">
 										</div>
 										<div class="free-text">
 											<p>FREE Shipping (USA Only)</p>
@@ -530,7 +530,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 
 									<div class="right-day">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+											<img src="/images/Gurtantee.svg">
 										</div>
 										<div class="free-text">
 											<p>60 Day Money Back Guarantee</p>
@@ -543,7 +543,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 										<a href="javascript:;"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+									<img src="/images/cc-box-1.svg">
 								</div>
 							</div>
 						</div>
@@ -555,9 +555,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									<h3>BEST SELLER</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
+									<img src="/images/tabledons2.svg" style="width:100%;">
 									<div class="centered">
-										<p>6 Bottle</p>
+										<p>6 Bottles</p>
 										<h3>6 MONTH SUPPLY</h3>
 									</div>
 								</div>
@@ -571,7 +571,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
+									<h4>Regular Price:$954</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$174.00</h3>
 								</div>
@@ -582,7 +582,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 								<div class="free-shop clearfix">
 									<div class="left-free">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+											<img src="/images/icon-box-1.svg">
 										</div>
 										<div class="free-text">
 											<p>FREE Shipping (USA Only)</p>
@@ -591,7 +591,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 
 									<div class="right-day">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+											<img src="/images/Gurtantee.svg">
 										</div>
 										<div class="free-text">
 											<p>60 Day Money Back Guarantee</p>
@@ -605,7 +605,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 <a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+									<img src="/images/cc-box-1.svg">
 								</div>
 							</div>
 						</div>
@@ -617,9 +617,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									<h3>MOST POPULAR</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
+									<img src="/images/tabledons3.svg" style="width:100%;">
 									<div class="centered">
-										<p>3 Bottle</p>
+										<p>3 Bottles</p>
 										<h3>90 DAY SUPPLY</h3>
 									</div>
 								</div>
@@ -633,7 +633,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
+									<h4>Regular Price:$477</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$117.00</h3>
 								</div>
@@ -644,7 +644,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 								<div class="free-shop clearfix">
 									<div class="left-free">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+											<img src="/images/icon-box-1.svg">
 										</div>
 										<div class="free-text">
 											<p>FREE Shipping (USA Only)</p>
@@ -653,7 +653,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 
 									<div class="right-day">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+											<img src="/images/Gurtantee.svg">
 										</div>
 										<div class="free-text">
 											<p>60 Day Money Back Guarantee</p>
@@ -668,7 +668,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									
 								
 								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+									<img src="/images/cc-box-1.svg">
 								</div>
 							</div>
 						</div>
@@ -690,9 +690,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									<h3>BEST SELLER</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons2.svg" style="width:100%;">
+									<img src="/images/tabledons2.svg" style="width:100%;">
 									<div class="centered">
-										<p>6 Bottle</p>
+										<p>6 Bottles</p>
 										<h3>6 MONTH SUPPLY</h3>
 									</div>
 								</div>
@@ -705,7 +705,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
+									<h4>Regular Price:$954</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$174.00</h3>
 								</div>
@@ -716,7 +716,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 								<div class="free-shop clearfix">
 									<div class="left-free">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+											<img src="/images/icon-box-1.svg">
 										</div>
 										<div class="free-text">
 											<p>FREE Shipping (USA Only)</p>
@@ -725,7 +725,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 
 									<div class="right-day">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+											<img src="/images/Gurtantee.svg">
 										</div>
 										<div class="free-text">
 											<p>60 Day Money Back Guarantee</p>
@@ -737,7 +737,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 										<a href="javascript:;"  onclick="addItem('jsondata6', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+									<img src="/images/cc-box-1.svg">
 								</div>
 							</div>
 						</div>
@@ -749,9 +749,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									<h3>MOST POPULAR</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons3.svg" style="width:100%;">
+									<img src="/images/tabledons3.svg" style="width:100%;">
 									<div class="centered">
-										<p>3 Bottle</p>
+										<p>3 Bottles</p>
 										<h3>90 DAY SUPPLY</h3>
 									</div>
 								</div>
@@ -764,7 +764,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
+									<h4>Regular Price:$477</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$117.00</h3>
 								</div>
@@ -775,7 +775,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 								<div class="free-shop clearfix">
 									<div class="left-free">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+											<img src="/images/icon-box-1.svg">
 										</div>
 										<div class="free-text">
 											<p>FREE Shipping (USA Only)</p>
@@ -784,7 +784,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 
 									<div class="right-day">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+											<img src="/images/Gurtantee.svg">
 										</div>
 										<div class="free-text">
 											<p>60 Day Money Back Guarantee</p>
@@ -797,7 +797,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 										<a href="javascript:;"  onclick="addItem('jsondata3', 1); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+									<img src="/images/cc-box-1.svg">
 								</div>
 							</div>
 						</div>
@@ -808,7 +808,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 									<h3>SAMPLER PACKAGE</h3>
 								</div>
 								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/tabledons1.svg" style="width:100%;">
+									<img src="/images/tabledons1.svg" style="width:100%;">
 									<div class="centered">
 										<p>1 Bottle</p>
 										<h3>30 DAY SUPPLY</h3>
@@ -816,14 +816,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 								</div>
 
 								<div class="bottle-img">
-                                                                  <!--<img class="btlss1" src="https://funnels.liferenu.com/images/1-gluco.png"> -->
+                                                                  <!--<img class="btlss1" src="/images/1-gluco.png"> -->
 									<img class="btlss1" src="https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png"> 									 
 									<div class="top-left">
 										<img src="/images/gsave40.svg">
 									</div>
 								</div>
 								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
+									<h4>Regular Price:$159</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$49.00</h3>
 								</div>
@@ -834,7 +834,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 								<div class="free-shop clearfix">
 									<div class="left-free">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
+											<img src="/images/icon-box-1.svg">
 										</div>
 										<div class="free-text">
 											<p>FREE Shipping (USA Only)</p>
@@ -843,7 +843,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 
 									<div class="right-day">
 										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
+											<img src="/images/Gurtantee.svg">
 										</div>
 										<div class="free-text">
 											<p>60 Day Money Back Guarantee</p>
@@ -857,7 +857,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 
 								</div>
 								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+									<img src="/images/cc-box-1.svg">
 								</div>
 							</div>
 						</div>
@@ -872,7 +872,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 				<div class="row">
 					<div class="col-sm-3">
 						<div class="moneyleft">
-							<img src="https://funnels.liferenu.com/images/SilverMoneyBackGauranteeSeal1.png">
+							<img src="/images/SilverMoneyBackGauranteeSeal1.png">
 						</div>
 					</div>
 					<div class="col-sm-9">
@@ -888,7 +888,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v4';
 			<div class="container">
 				<div class="row">
 					<div class="footer-logo">
-						<img src="https://funnels.liferenu.com/images/footerlogo.png">
+						<img src="/images/footerlogo.png">
 					</div>
 					<div class="copyright">
 						<p>Copyright © 2022 LifeRenu - All Rights Reserved</p>
