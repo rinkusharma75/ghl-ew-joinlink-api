@@ -534,25 +534,25 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                    <div class="bottle-for">
-                        <img src="/images/OTO1-CTA-b.svg">
+                        <img src="/images/oto-ds-dis.svg">
                     </div>
                     <div class="you-save">
                        <!--- <img src="/images/3-gluco-new.png">--->
-                       <img src="https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png">
+                       <img src="/images/ff-3btl.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										<img src="https://funnels.liferenu.com/images/grnt.png">
+										<img src="/images/grnt.png">
                     </div>
                     <div class="three-get">
                         <p>GET 3 BOTTLES OF FEMALE FACTOR<br>
-FOR 72% OFF </p>
+FOR 85% OFF </p>
                     </div>
                     
                     <div class="timelines"></div>
                     
                     <div class="regulard">
-                        <p>Regularly: $267.00</p>
+                        <p>Regularly: $477.00</p>
                     </div>
                     <div class="today-only">
                         <p>TODAY ONLY: $73.50</p>
@@ -577,7 +577,7 @@ FOR 72% OFF </p>
                     <div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/608/ig-vid-oto2-v4">No I don't Need this!</a>
 						<br/>
-						<img src="https://funnels.liferenu.com/images/grnt.png">
+						<img src="/images/grnt.png">
                     </div>
                 </div>
             </div>
@@ -591,7 +591,7 @@ FOR 72% OFF </p>
 			<div class="container">
 				<div class="row">
 					<div class="footer-logo">
-						<img src="https://funnels.liferenu.com/images/footerlogo.png">
+						<img src="/images/footerlogo.png">
 					</div>
 					<div class="copyright">
 						<p>Copyright © 2022 LifeRenu - All Rights Reserved</p>
