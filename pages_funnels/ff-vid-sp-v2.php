@@ -505,7 +505,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v2';
 <!-- 									<img class="btlss1" src="/images/1-gluco.png"> -->
 									<img class="btlss1" src="/images/ff-1btl.png">
 									<div class="top-left">
-										<img src="/images/gsave110up.svg">
+										<img src="/images/updatesdisone.png">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -566,7 +566,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v2';
 		                        <img src="/images/ff-6btl.png">
 
 									<div class="top-left">
-										<img src="/images/gsave780.svg">
+										<img src="/images/updatesdissix.png">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -700,7 +700,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v2';
 									<!--<img src="/images/6-gluco.png">-->
 									<img src="/images/ff-6btl.png">				  
 									<div class="top-left">
-										<img src="/images/gsave780.svg">
+										<img src="/images/updatesdissix.png">
 									</div>
 								</div>
 								<div class="price-cut">
@@ -818,7 +818,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-vid-co-v2';
                                                                   <!--<img class="btlss1" src="/images/1-gluco.png"> -->
 									<img class="btlss1" src="/images/ff-1btl.png"> 									 
 									<div class="top-left">
-										<img src="/images/gsave110up.svg">
+										<img src="/images/updatesdisone.png">
 									</div>
 								</div>
 								<div class="price-cut">
