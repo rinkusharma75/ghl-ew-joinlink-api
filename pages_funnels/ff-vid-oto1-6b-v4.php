@@ -526,11 +526,11 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                     <div class="bottle-for">
-                        <img src="/OTO1-CTA-updated.svg">
+                        <img src="/images/OTO1-CTA-updated.svg">
                     </div>
                     <div class="you-save">
 <!--                         <img src="/images/6-gluco.png"> -->
-			    <img src="/images/ff-6tbl.png">
+			    <img src="/images/ff-6btl.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
