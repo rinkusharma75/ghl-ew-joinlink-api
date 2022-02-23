@@ -153,7 +153,7 @@ text-align: center;
 	}
 
 	.top-left img {
-		width: 80%;
+		width: 82px;
 	}
 
 	.centered {
