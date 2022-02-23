@@ -118,13 +118,13 @@ background:#51a122;
 		width: 100%;
 	}
 	.cut-line {
-		position: absolute;
-		top: 19%;
-		left: 20%;
-		border: 2px solid #51a123;
-		width: 61%;
-		transform: rotate(-4deg);
-		text-align: center;
+	position: absolute;
+top: 19%;
+left: 20%;
+border: 1px solid #b00909;
+width: 61%;
+transform: rotate(-4deg);
+text-align: center;	
 	}
 	
 	.video-setion {
