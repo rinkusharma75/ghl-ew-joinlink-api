@@ -672,8 +672,9 @@ $ProdImg1 = CDN . '/images/sg8.png';
    
    <div class="col-md-7">
    <div class="hero-text">
-     <h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It
-	     Even Better!</strong>
+     <!--h2>We Took Our Revolutionary,<br/> #1-Selling Women’s Health Formula That Provides Faster Fat Loss, Enhanced Energy And Builds Sexy Muscle — <strong>And Made It
+	     Even Better!</strong-->
+	     LIMITED TIME ONLY:<br/> Get a FREE Bottle of The Breakthrough Metabolism Enhancer that Doubles Fat Loss And Triples Energy While Boosting Lean, Sexy Muscle 
 </h2>
 <div class="product-imgmob"> 
    <img src="/images/productfreeff.png">
