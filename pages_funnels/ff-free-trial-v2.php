@@ -673,7 +673,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="col-md-7">
    <div class="hero-text">
      <h2>
-	     LIMITED TIME ONLY:<br/> Get a FREE Bottle of The Breakthrough Metabolism Enhancer that Doubles Fat Loss And Triples Energy While Boosting Lean, Sexy Muscle 
+	     LIMITED TIME ONLY:<br/> Get a FREE Bottle of The Breakthrough Metabolism Enhancer that Doubles Fat Loss And Triples Energy While Boosting Lean, Sexy Muscle <span>($89.00 Value) </span>
 </h2>
 <div class="product-imgmob"> 
    <img src="/images/productfreeff.png">
@@ -1071,7 +1071,7 @@ var fulls = 'type=mfftlead&firstName='+fnames+'&emails='+emails;
 
 $abc = "<script>document.getElementById('fname').value</script>";
 $ccc = "<script>document.getElementById('email').value</script>";
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-ft-co-v2';
 
 ?>
 <script type="text/javascript">
