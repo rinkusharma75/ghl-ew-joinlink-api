@@ -673,7 +673,8 @@ $ProdImg1 = CDN . '/images/sg8.png';
    <div class="col-md-7">
    <div class="hero-text">
      <h2>
-	     LIMITED TIME ONLY:<br/> Get a FREE Bottle of The Breakthrough Metabolism Enhancer that Doubles Fat Loss And Triples Energy While Boosting Lean, Sexy Muscle <span>($89.00 Value) </span>
+	     LIMITED TIME ONLY:<br/> Get a FREE Bottle of The Breakthrough Metabolism Enhancer that Doubles Fat Loss And Triples Energy While Boosting Lean, Sexy Muscle <span style="color: #ff008d;
+font-weight: bold;">($89.00 Value) </span>
 </h2>
 <div class="product-imgmob"> 
    <img src="/images/productfreeff.png">
