@@ -932,7 +932,7 @@ h2 {
 											</div>
 
 											<div class="add-btns clearfix">
-											<select id="colorselector">
+											
 <div class="nitro">
 					<select id="colorselectornitro">							
 <option value="hideValuesOnSelect0">Orange Crush</option>
@@ -956,10 +956,11 @@ h2 {
 <option value="hideValuesOnSelect2">CherryLime</option>
 <option value="hideValuesOnSelect3">StrawberryKiwi</option>
 </script>
-</div>
 
 
 </select>
+</div>
+
 								<a id="button-92757" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
 	
