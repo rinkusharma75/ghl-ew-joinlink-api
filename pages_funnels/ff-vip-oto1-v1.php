@@ -929,6 +929,14 @@ h2 {
 											</div>
 
 											<div class="add-btns clearfix">
+											<select id="colorselector">
+
+											<option value="hideValuesOnSelect0">Double Chocolate</option>
+<option value="hideValuesOnSelect1">Fruity Cereal</option>
+<option value="hideValuesOnSelect2">Chocolate Peanut Butter</option>
+<option value="hideValuesOnSelect3">Vanilla</option>
+
+</select>
 								<a id="button-92757" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
 	<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span>
@@ -987,7 +995,14 @@ h2 {
 											</div>
 
 											<div class="add-btns clearfix">
-							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a-->                            
+							<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a-->                            <select id="colorselector">
+
+											<option value="hideValuesOnSelect0">Double Chocolate</option>
+<option value="hideValuesOnSelect1">Fruity Cereal</option>
+<option value="hideValuesOnSelect2">Chocolate Peanut Butter</option>
+<option value="hideValuesOnSelect3">Vanilla</option>
+
+</select>
 	<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>                                       </div>
 											<div class="card-icons">
