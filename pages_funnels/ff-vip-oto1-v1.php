@@ -1042,6 +1042,7 @@ h2 {
 <option value="hideValuesOnSelect3">Vanilla</option>
 
 </select>
+<br/>
 	<a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>                                       </div>
 											<div class="card-icons">
