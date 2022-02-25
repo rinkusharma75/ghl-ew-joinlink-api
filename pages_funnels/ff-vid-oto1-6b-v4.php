@@ -526,7 +526,7 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                     <div class="bottle-for">
-                        <img src="/images/OTO1-CTA-updated.svg">
+                        <img src="/images/OTO1-CTA-b-2.png">
                     </div>
                     <div class="you-save">
 <!--                         <img src="/images/6-gluco.png"> -->
