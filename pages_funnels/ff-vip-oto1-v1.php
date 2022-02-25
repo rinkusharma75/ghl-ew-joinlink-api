@@ -964,7 +964,7 @@ h2 {
 								<a id="button-92757" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
 	
-<div id="hideValuesOnSelect0" class="hideValuesOnSelect"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+<div id="hideValuesOnSelect0" class="hideValuesOnSelect" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
 		
 		<div id="hideValuesOnSelect1" class="hideValuesOnSelect" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandardscerl(<?=$QtyGood?>)"> <span>
