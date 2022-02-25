@@ -5,7 +5,10 @@ unset($_SESSION['cartcount']);
 
 
 $headingText = 'Month Supply';
-$Sku = 'LR-WORKOUT-STACK';
+$Sku = 'PROLEAN-Chocolate';
+$Sku1 = 'PROLEAN-FruityCereal';
+$Sku2 = 'PROLEAN-ChocolatePeanutButter';
+$Sku3 = 'PROLEAN-Vanilla';
 $ProdName = 'LifeRenu Workout Stack';
 $ProdType = '';
 $QtyBest = 4;
@@ -930,17 +933,47 @@ h2 {
 
 											<div class="add-btns clearfix">
 											<select id="colorselector">
-
-											<option value="hideValuesOnSelect0">Double Chocolate</option>
+<div class="nitro">
+												
+<option value="hideValuesOnSelect0">Orange Crush</option>
+<option value="hideValuesOnSelect1">Watermelon</option>
+<option value="hideValuesOnSelect2">CherryLime</option>
+<option value="hideValuesOnSelect3">BlueRaspberry</option>
+</div>
+<div class="prolean">
+<option value="hideValuesOnSelect0">Double Chocolate</option>
 <option value="hideValuesOnSelect1">Fruity Cereal</option>
 <option value="hideValuesOnSelect2">Chocolate Peanut Butter</option>
 <option value="hideValuesOnSelect3">Vanilla</option>
+</div>
+<div class="amino">
+<option value="hideValuesOnSelect0">Blueberry Lemonade</option>
+<option value="hideValuesOnSelect1">Watermelon</option>
+<option value="hideValuesOnSelect2">CherryLime</option>
+<option value="hideValuesOnSelect3">StrawberryKiwi</option>
+</div>
+
 
 </select>
 								<a id="button-92757" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
 		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a>
-	<!--a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"><span>
-		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart &gt;</a-->                                        </div>
+	
+<div id="hideValuesOnSelect0" class="hideValuesOnSelect"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandard(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
+		
+		<div id="hideValuesOnSelect1" class="hideValuesOnSelect" style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandardscerl(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
+		
+		<div id="hideValuesOnSelect2" class="hideValuesOnSelect"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandaerpebu(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
+		
+		<div id="hideValuesOnSelect3" class="hideValuesOnSelect"style="display:none;"><a id="tmp_button-66320-161" href="javascript:;" onclick="buyStandardvan(<?=$QtyGood?>)"> <span>
+		<i class="fa fa-shopping-cart" aria-hidden="true"></i></span>  Add To Cart Now &gt;</a></div>
+		
+
+
+
+	</div>
 											<div class="card-icons">
 												<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
 											</div>
