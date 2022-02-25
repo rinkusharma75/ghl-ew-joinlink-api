@@ -934,23 +934,28 @@ h2 {
 											<div class="add-btns clearfix">
 											<select id="colorselector">
 <div class="nitro">
-												
+					<select id="colorselectornitro">							
 <option value="hideValuesOnSelect0">Orange Crush</option>
 <option value="hideValuesOnSelect1">Watermelon</option>
 <option value="hideValuesOnSelect2">CherryLime</option>
 <option value="hideValuesOnSelect3">BlueRaspberry</option>
+</select>
 </div>
 <div class="prolean">
+<select id="colorselectorprolean">
 <option value="hideValuesOnSelect0">Double Chocolate</option>
 <option value="hideValuesOnSelect1">Fruity Cereal</option>
 <option value="hideValuesOnSelect2">Chocolate Peanut Butter</option>
 <option value="hideValuesOnSelect3">Vanilla</option>
+</select>
 </div>
 <div class="amino">
+<select id="colorselectoramino">
 <option value="hideValuesOnSelect0">Blueberry Lemonade</option>
 <option value="hideValuesOnSelect1">Watermelon</option>
 <option value="hideValuesOnSelect2">CherryLime</option>
 <option value="hideValuesOnSelect3">StrawberryKiwi</option>
+</script>
 </div>
 
 
