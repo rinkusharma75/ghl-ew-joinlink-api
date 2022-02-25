@@ -58,6 +58,14 @@ $ShippingAS = 0;
 .frstrght {
   margin-top: 29px;
 }
+.add-btns select {
+  margin-bottom: 15px;
+  height: 40px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0 6px 0 8px;
+  width: 81%;
+}
 			
 			header {
   background-color: #000000;
