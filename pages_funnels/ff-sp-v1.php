@@ -6342,7 +6342,7 @@ $ProdImg6 = 'https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf7210
 $my_url = $_SERVER['REQUEST_URI'];
 $utmvar = substr($my_url, strrpos($my_url, '?' )+1)."\n";
 $secureurl = 'https://secure.liferenu.com/ff-co-v1/?';
-$_SESSION['secureUrl'] = $secureurl.$utmvar;
+$_SESSION['secureUrl'] = $secureurl;
 
 
 
