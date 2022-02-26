@@ -137,7 +137,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
 		
 
 
-		function addItemredirect(dataname = "jsondata1", formData) {
+		function addItemredirect(dataname = "jsondata1", utmData) {
            		if (dataname == "jsondata1") {
                 var jsondata = "<?=$jsondata1?>";
             }
@@ -196,7 +196,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
                             var n = msg.includes("success");
                             console.log("function() ajaxPost : " + status);
                            
-                               var url = "<?=$_SESSION['secureUrl']?>?" + formData;
+                               var url = "<?=$_SESSION['secureUrl']?>?" + utmData;
                                window.open(url, '_blank');
 
                             
