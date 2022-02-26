@@ -1,9 +1,8 @@
 <?php
 $my_url = $_SERVER['REQUEST_URI'];
-echo substr($my_url, strrpos($my_url, '/' )+1)."\n";
+echo substr($my_url, strrpos($my_url, '?' )+1)."\n";
 ?>
 
-hlo
 
 <style type="text/css">
 
