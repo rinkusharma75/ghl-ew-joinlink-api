@@ -6340,6 +6340,7 @@ $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png';
 $uturl = $_SERVER['REQUEST_URI'];
+
 $utmvar = substr($uturl, strrpos($uturl, '?' )+1)."\n";
 $secureurl = 'https://secure.liferenu.com/ff-co-v1';
 $_SESSION['secureUrl'] = $secureurl;
@@ -9594,7 +9595,7 @@ $_SESSION['secureUrl'] = $secureurl;
                                 </div>
                                 <div class="payments-btns">
 <!--                        <a href="#"><i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
-       <a href="javascript:;" onclick="addItemredirect('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+       <a href="javascript:;" onclick="addItemredirect('jsondata6', <?= urlencode($utmvar)?>); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
 
                                 </div>
                                 <div class="card-icons">
@@ -9636,7 +9637,7 @@ $_SESSION['secureUrl'] = $secureurl;
                                 </div>
                                 <div class="payments-btns">
 <!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
-                <a href="javascript:;" onclick="addItemredirect('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+                <a href="javascript:;" onclick="addItemredirect('jsondata3', <?= urlencode($utmvar)?>); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
 
                                 </div>
                                 <div class="card-icons">
@@ -9689,7 +9690,7 @@ $_SESSION['secureUrl'] = $secureurl;
                                 </div>
                                 <div class="payments-btns">
 <!--                        <a href="#"><i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
-       <a href="javascript:;" onclick="addItemredirect('jsondata6', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+       <a href="javascript:;" onclick="addItemredirect('jsondata6', <?= urlencode($utmvar)?>); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
 
                                 </div>
                                 <div class="card-icons">
@@ -9731,7 +9732,7 @@ $_SESSION['secureUrl'] = $secureurl;
                                 </div>
                                 <div class="payments-btns">
 <!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
-                <a href="javascript:;" onclick="addItemredirect('jsondata3', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+                <a href="javascript:;" onclick="addItemredirect('jsondata3', <?= urlencode($utmvar)?>); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
 
                                 </div>
                                 <div class="card-icons">
@@ -9774,7 +9775,7 @@ $_SESSION['secureUrl'] = $secureurl;
                                 </div>
                                 <div class="payments-btns">
 <!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
-   <a href="javascript:;" onclick="addItemredirect('jsondata1', 1); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
+   <a href="javascript:;" onclick="addItemredirect('jsondata1', <?= urlencode($utmvar)?>); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart </a>
 
                                 </div>
                                 <div class="card-icons">
