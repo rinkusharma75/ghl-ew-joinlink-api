@@ -6341,7 +6341,6 @@ $monthly1=array(49);
 $ProdImg6 = 'https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png';
 $uturl = $_SERVER['REQUEST_URI'];
 $utmvar = substr($uturl, strrpos($uturl, '?' )+1)."\n";
-$decod = htmlspecialchars($utmvar);
 $secureurl = 'https://secure.liferenu.com/ff-co-v1';
 $_SESSION['secureUrl'] = $secureurl;
 
@@ -9553,7 +9552,7 @@ $_SESSION['secureUrl'] = $secureurl;
                                 </div>
                                 <div class="payments-btns">
 <!--                                     <a href="#"> <i class="fa fa_prepended fas fa-cart-arrow-down"></i> ADD TO CART</a> -->
-   <a href="javascript:;" onclick="addItemredirect('jsondata1', '<?= htmlspecialchars_decode($utmvar)?>'); openModal('vsl_optin_ns.php')"> Add to cart </a>
+   <a href="javascript:;" onclick="addItemredirect('jsondata1', '<?= htmlspecialchars($utmvar)?>'); openModal('vsl_optin_ns.php')"> Add to cart </a>
 
                                 </div>
                                 <div class="card-icons">
