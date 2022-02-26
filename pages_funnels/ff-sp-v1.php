@@ -1,4 +1,11 @@
- <style type="text/css">
+<?php
+$my_url = $_SERVER['REQUEST_URI'];
+echo substr($my_url, strrpos($my_url, '/' )+1)."\n";
+?>
+
+
+
+<style type="text/css">
 
 .right-ring img {
     width: 80%;
