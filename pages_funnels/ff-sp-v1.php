@@ -6341,7 +6341,13 @@ $monthly1=array(49);
 $ProdImg6 = 'https://www.liferenu.co/hosted/images/b8/a25b4ef15144b0a789b7bf721061ac/Single-Bottle-1-copy.png';
 $uturl = $_SERVER['REQUEST_URI'];
 
-$utmvar = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+if(strpos($utmvarurl, 'utm_campaign') !== false){
+    $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}
 $secureurl = 'https://secure.liferenu.com/ff-co-v1';
 $_SESSION['secureUrl'] = $secureurl;
 
