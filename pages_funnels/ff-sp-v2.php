@@ -4370,7 +4370,7 @@ if(strpos($utmvarurl, 'utm_campaign') !== false){
 } else{
     $utmvar = '1';
 }
-$secureurl = 'https://secure.liferenu.com/ff-co-v1';
+$secureurl = 'https://secure.liferenu.com/ff-co-v2';
 $_SESSION['secureUrl'] = $secureurl;
 
 		require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
