@@ -4,11 +4,14 @@ $uturl = $_SERVER['REQUEST_URI'];
 
 $utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
 
-if(strpos($utmvarurl, 'utm_campaign') !== false){
-    $utmvar = $utmvarurl;
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
 } else{
     $utmvar = '1';
 }
+
+
 ?>
 <div id="ouibounce-modal">
 <div class="underlay"></div>
