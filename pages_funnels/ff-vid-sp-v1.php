@@ -1,4 +1,15 @@
-<?php $Ouibounce = true; ?>
+<?php $Ouibounce = true; 
+
+$uturl = $_SERVER['REQUEST_URI'];
+
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+if(strpos($utmvarurl, 'utm_campaign') !== false){
+    $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}
+?>
 <div id="ouibounce-modal">
 <div class="underlay"></div>
 <div class="ouibounce-modal">
@@ -439,15 +450,7 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png';
-$uturl = $_SERVER['REQUEST_URI'];
 
-$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
-
-if(strpos($utmvarurl, 'utm_campaign') !== false){
-    $utmvar = $utmvarurl;
-} else{
-    $utmvar = '1';
-}
 $secureurl = 'https://secure.liferenu.com/ff-vid-co-v1';
 $_SESSION['secureUrl'] = $secureurl;
 
