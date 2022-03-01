@@ -350,11 +350,13 @@ $uturl = $_SERVER['REQUEST_URI'];
 
 $utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
 
-if(strpos($utmvarurl, 'utm_campaign') !== false){
-    $utmvar = $utmvarurl;
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
 } else{
     $utmvar = '1';
 }
+
 $secureurl = 'https://secure.liferenu.com/tz-vid-co-v2';
 $_SESSION['secureUrl'] = $secureurl;
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
