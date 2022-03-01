@@ -5429,6 +5429,7 @@ if(strpos($uturl, '?') !== false){
 
 
 
+
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
 	?>
 
@@ -8073,7 +8074,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-                                          <a href="javascript:;" onclick="addItemredirect('jsondata1', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                                          <a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
                                         </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
@@ -8131,7 +8132,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata6', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -8251,7 +8252,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -8364,7 +8365,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -8482,7 +8483,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -8539,7 +8540,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -8659,7 +8660,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -8772,7 +8773,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -8863,7 +8864,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -8920,7 +8921,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -9040,7 +9041,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -9153,7 +9154,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -9409,7 +9410,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -9466,7 +9467,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -9586,7 +9587,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
@@ -9699,7 +9700,7 @@ if(strpos($uturl, '?') !== false){
                                         </div>
 
                                         <div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
+<a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>                                        </div>
                                         <div class="card-icons">
                                             <img src="/images/cc-box-1.svg">
                                         </div>
