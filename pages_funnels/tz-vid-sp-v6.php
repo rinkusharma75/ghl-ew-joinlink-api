@@ -1,4 +1,17 @@
-<?php $Ouibounce = true; ?>
+<?php $Ouibounce = true;
+$uturl = $_SERVER['REQUEST_URI'];
+
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}
+
+
+ ?>
 <div id="ouibounce-modal">
 <div class="underlay"></div>
 <div class="ouibounce-modal">
@@ -8,12 +21,12 @@
 <p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
 	<div class="prt">
 <p>Click <a href="#" id="grn2">Watch Video</a> to continue watching</p>
-<p>Click<a href="https://funnels.liferenu.com/news/558/tz-sp-v4"> Read Transcript</a> to read about the opportunity </p>
+<p>Click<a href="https://funnels.liferenu.com/news/558/tz-sp-v4?<?php echo $utmvar;?>"> Read Transcript</a> to read about the opportunity </p>
 		</div>
 <div class="row">
 	<div class="btrn">
 <div class="col-md-6"><a href="#" class="grn" id="grn">Watch Video</a></div>
-<div class="col-md-6"><a href="https://funnels.liferenu.com/news/558/tz-sp-v4" class="pnk">Read Transcript</a></div>
+<div class="col-md-6"><a href="https://funnels.liferenu.com/news/558/tz-sp-v4?<?php echo $utmvar;?>" class="pnk">Read Transcript</a></div>
 		</div>
 </div>
 </div>
@@ -435,17 +448,6 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
-$uturl = $_SERVER['REQUEST_URI'];
-
-$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
-
-
-if(strpos($uturl, '?') !== false){
- $utmvar = $utmvarurl;
-} else{
-    $utmvar = '1';
-}
-
 $secureurl = 'https://secure.liferenu.com/tz-vid-co-v6';
 $_SESSION['secureUrl'] = $secureurl;
 
