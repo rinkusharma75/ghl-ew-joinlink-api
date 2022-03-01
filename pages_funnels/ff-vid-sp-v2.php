@@ -24,7 +24,7 @@ if(strpos($utmvarurl, 'utm_campaign') !== false){
 <div class="row">
 	<div class="btrn">
 <div class="col-md-6"><a href="#" class="grn" id="grn">Watch Video</a></div>
-<div class="col-md-6"><a href="https://funnels.liferenu.com/news/614/ff-sp-v1<?php echo $utmvar;?>" class="pnk">Read Transcript</a></div>
+<div class="col-md-6"><a href="https://funnels.liferenu.com/news/614/ff-sp-v1?<?php echo $utmvar;?>" class="pnk">Read Transcript</a></div>
 		</div>
 </div>
 </div>
