@@ -13,6 +13,7 @@ if(strpos($uturl, '?') !== false){
 
 
 ?>
+<div id="ouibounce-modal">
 <div class="underlay"></div>
 <div class="ouibounce-modal">
 <div class="row">
