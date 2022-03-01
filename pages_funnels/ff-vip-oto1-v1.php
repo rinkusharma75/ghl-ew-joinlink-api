@@ -940,7 +940,7 @@ h2 {
 											</div>
 
 											<div class="add-btns clearfix">
-											
+											<p>Select Flavor</p>
 <div class="nitro">
 					<select id="colorselectornitro">
 						
