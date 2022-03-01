@@ -4,12 +4,13 @@ $uturl = $_SERVER['REQUEST_URI'];
 
 $utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
 echo $utmvarurl;
-if(empty($utmvarurl)){
- $utmvar = '1';
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
 }
-else{
-   $utmvar = $utmvarurl;
-}
+
 
 ?>
 <div id="ouibounce-modal">
