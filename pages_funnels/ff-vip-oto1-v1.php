@@ -942,7 +942,9 @@ h2 {
 											<div class="add-btns clearfix">
 											
 <div class="nitro">
-					<select id="colorselectornitro">							
+					<select id="colorselectornitro">
+						
+						<option value="0">Select NitroFuel Flavour </option>
 <option value="hideValuesOnSelect0">Orange Crush</option>
 <option value="hideValuesOnSelect1">Watermelon</option>
 <option value="hideValuesOnSelect2">CherryLime</option>
@@ -951,6 +953,7 @@ h2 {
 </div>
 <div class="prolean">
 <select id="colorselectorprolean">
+	<option value="0">Select Prolean Flavour  </option>
 <option value="hideValuesOnSelect0">Double Chocolate</option>
 <option value="hideValuesOnSelect1">Fruity Cereal</option>
 <option value="hideValuesOnSelect2">Chocolate Peanut Butter</option>
@@ -959,6 +962,7 @@ h2 {
 </div>
 <div class="amino">
 <select id="colorselectoramino">
+	<option value="0">Select LifeAminos Flavour </option>
 <option value="hideValuesOnSelect0">Blueberry Lemonade</option>
 <option value="hideValuesOnSelect1">Watermelon</option>
 <option value="hideValuesOnSelect2">CherryLime</option>
