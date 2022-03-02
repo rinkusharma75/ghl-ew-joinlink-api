@@ -1300,7 +1300,16 @@ $override=array(1);
 $ProdImg = CDN . '/images/g8.png';
 $ProdImg1 = CDN . '/images/g8.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
+$uturl = $_SERVER['REQUEST_URI'];
 
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
 
@@ -1363,7 +1372,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                        
                         <div class="my-cart" id="crtt">
 						
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
+                            <button type="button"  onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
 							
                         </div>
                     </div>
@@ -1551,7 +1560,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                         
                         <div class="my-cart" id="crtt">
 						
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
+                            <button type="button"  onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
 							
                         </div>
                     </div>
@@ -1732,7 +1741,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-cm-ml-co-1';
                    
                         <div class="my-cart" id="crtt">
 						
-                            <button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
+                            <button type="button"  onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"> YES! Add to My Cart for $1</button>
 							
                         </div>
                     <div class="frqualy-head">
