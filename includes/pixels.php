@@ -16,7 +16,7 @@
         $response = json_decode($response, true);
         $Email = $response['Order'][$OrderId]['Email'];
         $_SESSION['contactEmail'] = $Email;
-
+        
         $response = getProfile($_SESSION['ContactId']);
         $response = json_decode($response, true);
         $_SESSION['contactEmail'] = $response['value']['Email'];
@@ -28,8 +28,8 @@
         $billingCountry = $response['value']['BillingCountry'];
         $billingState = $response['value']['BillingState'];
         $billingCity = $response['value']['BillingCity'];
-		$tid = $response['value']['tid'];
-		$cid = $response['value']['cid'];
+		$tid = $_SESSION['tid'] ;
+		$cid = $_SESSION['cid'] ;
 	$billingOrderid = $_SESSION['OrderId'];
 	$billingOrderdate = date("Y-m-d");
 	$billingExtsku = $_SESSION['Sku'];
