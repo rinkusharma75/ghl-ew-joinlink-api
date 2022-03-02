@@ -44,7 +44,7 @@ $salesurl = $ur.''.$flw;
 					   
 					   
         if($FunnelId == 547) {
-$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],'Vn97hQ', $firstName, $lastName, $phone, true, 'F',  $billingOrderid, $billingExtsku, $salesurl, $billingAddress1, $tid, $cid, $billingCity, $billingState, $billingZip, $billingCountry);		       
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],'Vn97hQ', $firstName, $lastName, $phone, true, 'F',  $billingOrderid, $billingExtsku, $salesurl, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry, $tid, $cid);		       
 	}
 		elseif($FunnelId == 553) {
            
