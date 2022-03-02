@@ -510,7 +510,16 @@ $override=array(1);
 $ProdImg = CDN . '/images/g8.png';
 $ProdImg1 = CDN . '/images/g8.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-3';
+$uturl = $_SERVER['REQUEST_URI'];
 
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
     ?>
 
@@ -565,7 +574,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-3';
 
 						  </div>
 <div class="lernmore" id="lrn"> 
-<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
+<a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
 
                             </div>
                         </div>
@@ -686,7 +695,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/fs-co-3';
                                 <p>We’ll Send You Our GUT HEALTH STACK to give you a jumpstart to getting into the best version of yourself. </p>
                             </div>
 							<div class="lernmore"> 
-<a href="javascript:;" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
+<a href="javascript:;" onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')">GET STARTED TODAY</a>                            
 
                             </div>
                         </div>
@@ -819,7 +828,7 @@ jQuery(document).prop('title', 'FITSQUAD ELITE');
                 <div class="terms-list">
                     <ul>
                         <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
-                        <li><a href=https://store.liferenu.com/pages/privacy-policy">Privacy Policys</a></li>
+                        <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policys</a></li>
                     </ul>
                 </div>
             </div>
