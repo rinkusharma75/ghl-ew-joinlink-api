@@ -348,7 +348,16 @@ $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/1-Bottle.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-vid-ml-co-v4';
 
+$uturl = $_SERVER['REQUEST_URI'];
 
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}
 
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
 	?>
