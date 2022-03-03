@@ -202,6 +202,12 @@ background-size: cover;
     color: #fff;
     font-family: 'Montserrat';
 }
+
+.four-box {
+	margin: 0px;
+	padding: 0px;
+}
+
 .two-box {
     border: 0px solid;
     height: auto;
