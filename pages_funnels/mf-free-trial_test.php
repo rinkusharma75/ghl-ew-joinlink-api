@@ -466,6 +466,14 @@ input#email {
     font-family: 'Montserrat';
     font-weight: bold;
 }
+
+.two-box {
+    margin: 0px 0px 35px 0px;
+    padding: 10px 15px 10px 15px;
+
+}
+
+
 footer {
     background-color: #292929;
 padding: 35px 18px 30px;
