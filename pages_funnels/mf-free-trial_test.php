@@ -206,6 +206,8 @@ background-size: cover;
 .four-box {
 	margin: 0px;
 	padding: 0px;
+	display: -webkit-flex;   
+    display: flex;
 }
 
 .two-box {
@@ -216,6 +218,9 @@ background-size: cover;
     border-radius: 10px;
 	padding: 10px !important;
 	margin: auto;
+	-webkit-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
 
 }
 .two-box h5 {
