@@ -501,7 +501,7 @@ display:block;
     display:none;
 }
 
-@media only screen and (min-width: 361px) and (max-width: 940px) {
+@media only screen and (min-width: 400px) and (max-width: 940px) {
 .product-img {
 display:none;
 }
