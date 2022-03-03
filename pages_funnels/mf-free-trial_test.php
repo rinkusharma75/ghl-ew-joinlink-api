@@ -208,15 +208,14 @@ background-size: cover;
     width: 100%;
     background: #f5f5f5;
     border-radius: 10px;
+	padding: 0px !important;
+	margin: auto;
 }
 .two-box h5 {
     font-family: 'Montserrat';
     font-weight: 600;
     padding: 15px 0px 0px 0px;
     font-size: 18px;
-}
-.two-box {
-    text-align: center;
 }
 
 .fifth-text ul {
@@ -319,9 +318,9 @@ line-height: 33px;
 .sixt-list {
     list-style: none;
     background: #f5f5f5;
-    width: 90%;
-    margin: 4px;
-    padding: 4px;
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
     border-radius: 5px;
 }
 
