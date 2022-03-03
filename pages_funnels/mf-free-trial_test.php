@@ -545,7 +545,7 @@ display:none;
 .four-box {
 	margin: 0px;
 	padding: 0px;
-	 display: flex !important;
+	isplay: flex !important;
 	align-items: stretch !important;
 }
 
@@ -556,7 +556,7 @@ display:none;
     border-radius: 10px;
 	padding: 10px !important;
 	margin: auto;
-	min-height: 100% !important;
+    height: 100% !important;
 
 }
 
