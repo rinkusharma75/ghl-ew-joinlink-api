@@ -545,7 +545,7 @@ display:none;
 .four-box {
 	margin: 0px;
 	padding: 0px;
-	isplay: flex !important;
+	display: flex !important;
 	align-items: stretch !important;
 }
 
