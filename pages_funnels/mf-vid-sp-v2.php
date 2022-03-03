@@ -375,7 +375,7 @@ img.btlpm3 {
 		display:block;
 	}
 
-	@media only screen and (min-width: 0px) and (max-width: 400px) {
+	@media only screen and (min-width: 320px) and (max-width: 940px) {
 	.desktop-tables {
 		display: none !important;
 	}
@@ -409,7 +409,7 @@ img.btlpm3 {
 	}
 
 
-	@media only screen and (min-width: 401px) and (max-width: 2940px) {
+	@media only screen and (min-width: 941px) and (max-width: 2940px) {
 	.mobile-tables {
 		display: none !important;
 	}
