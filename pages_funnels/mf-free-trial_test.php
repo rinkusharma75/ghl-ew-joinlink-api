@@ -519,7 +519,7 @@ display:block;
     display:none;
 }
 
-@media only screen and (min-width: 400px) and (max-width: 940px) {
+@media only screen and (min-width: 400px){
 .product-img {
 display:none;
 }
@@ -542,7 +542,23 @@ display:none;
     padding: 0;
 }
 
+.four-box {
+	margin: 0px;
+	padding: 0px;
+	isplay: flex !important;
+	align-items: stretch !important;
+}
 
+.two-box {
+    border: 0px solid;
+    width: 100%;
+    background: #f5f5f5;
+    border-radius: 10px;
+	padding: 10px !important;
+	margin: auto;
+    height: 100% !important;
+
+}
 
 
 .heroinr li {
@@ -980,7 +996,7 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
 	
 	</div>
 	
-	<div class="col-md-6">
+	<div class="col-md-4">
 	<div class="two-box">
 	<h5>Vitamin B6, B12 </h5>
 	<p>Vitamin B6 increases the amount of androgen in your body and tells your system to boost its production, which in turn boosts your testosterone.
@@ -990,7 +1006,7 @@ Vitamin B12 plays such a crucial role in nervous system health, higher energy le
 	</div>
 	</div>
 	
-	<div class="col-md-6">
+	<div class="col-md-4">
 	<div class="two-box">
 	<h5>Zinc</h5>
 	<p>Zinc and testosterone have a close association and healthy zinc levels are associated with healthy levels of testosterone.</p>
