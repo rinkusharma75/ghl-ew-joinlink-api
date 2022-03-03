@@ -375,7 +375,7 @@ img.btlpm3 {
 		display:block;
 	}
 
-	@media only screen and (min-width: 320px) and (max-width: 940px) {
+	@media only screen and (min-width: 400px) and (max-width: 940px) {
 	.desktop-tables {
 		display: none !important;
 	}
