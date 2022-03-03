@@ -283,7 +283,7 @@ line-height: 33px;
     background: url(/images/chemical-bgfreeff.png);
     float: left;
 	width:100%;
-	padding:40px 0;
+	padding:10px;
 	background-repeat: no-repeat;
 background-size: cover;
 }
@@ -319,9 +319,9 @@ background-size: cover;
 .sixt-list {
     list-style: none;
     background: #f5f5f5;
-    width: 75%;
-    margin: 45px auto;
-    padding: 20px 33px 10px 0;
+    width: 90%;
+    margin: 10pxpx auto;
+    padding: 10px;
     border-radius: 5px;
 }
 
