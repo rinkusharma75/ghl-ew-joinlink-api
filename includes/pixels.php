@@ -28,8 +28,6 @@
         $billingCountry = $response['value']['BillingCountry'];
         $billingState = $response['value']['BillingState'];
         $billingCity = $response['value']['BillingCity'];
-		$tid = $_SESSION['tid'] ;
-		$cid = $_SESSION['cid'] ;
 	$billingOrderid = $_SESSION['OrderId'];
 	$billingOrderdate = date("Y-m-d");
 	$billingExtsku = $_SESSION['Sku'];
@@ -44,7 +42,7 @@ $salesurl = $ur.''.$flw;
 					   
 					   
         if($FunnelId == 547) {
-$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],'Vn97hQ', $firstName, $lastName, $phone, true, 'F',  $billingOrderid, $billingExtsku, $salesurl, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry, $tid, $cid);		       
+$data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'],'Vn97hQ', $firstName, $lastName, $phone, true, 'F',  $billingOrderid, $billingExtsku, $salesurl, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
 	}
 		elseif($FunnelId == 553) {
            
