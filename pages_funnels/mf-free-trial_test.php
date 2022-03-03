@@ -114,7 +114,7 @@ background-size: cover;
     background: gray;
     float: left;
     width: 100%;
-    padding: 0 0px 0 0;
+    padding: 0px 0px 0px 0px;
 }
 .sec-text {
     margin: 40px 20px 10px 20px;
@@ -588,7 +588,7 @@ button {
     margin-left: 0;
 }
 .sixt-sec1 h2 {
-    font-size: 30px;
+    font-size: 24px;
 }
 .sixt-list {
     width: 100%;
@@ -954,7 +954,7 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
 	</ul>
 	
 	</div>
-	<div class="alone-text"
+	<div class="alone-text">
 	<p>MALE FACTOR Also Contains</p>
 	</div>
 	<div class="col-md-12">
