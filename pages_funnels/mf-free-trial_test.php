@@ -80,7 +80,7 @@ background-size: cover;
     font-family: 'Montserrat';
     margin: 0 0 25px 0;
     line-height: 53px;
-    font-size: 35px;
+    font-size: 24px;
 }
 .hero-text a {
     border: 0px solid;
