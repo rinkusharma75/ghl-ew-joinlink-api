@@ -79,8 +79,8 @@ background-size: cover;
     font-style: italic;
     font-family: 'Montserrat';
     margin: 0 0 25px 0;
-    line-height: 53px;
-    font-size: 35px;
+    line-height: 30px;
+    font-size: 24px;
 }
 .hero-text a {
     border: 0px solid;
@@ -114,7 +114,7 @@ background-size: cover;
     background: gray;
     float: left;
     width: 100%;
-    padding: 0 0px 0 0;
+    padding: 0px 0px 0px 0px;
 }
 .sec-text {
     margin: 40px 20px 10px 20px;
@@ -202,21 +202,27 @@ background-size: cover;
     color: #fff;
     font-family: 'Montserrat';
 }
+
+.four-box {
+	margin: 0px;
+	padding: 0px;
+}
+
 .two-box {
     border: 0px solid;
-    height: 430px;
     width: 100%;
     background: #f5f5f5;
     border-radius: 10px;
+	padding: 10px !important;
+	margin: auto;
+	height: auto;
 }
+
 .two-box h5 {
     font-family: 'Montserrat';
     font-weight: 600;
-    padding: 15px 0 0 0;
+    padding: 15px 0px 0px 0px;
     font-size: 18px;
-}
-.two-box {
-    text-align: center;
 }
 
 .fifth-text ul {
@@ -231,10 +237,14 @@ line-height: 33px;
     width: 560px;
 }
 .fifth-sec {
-    padding: 40px 0 40px 0;
-    float: left;
+    padding: 40px 0 40px 0;;
     width: 100%;
 }
+
+.fifth-img img {
+    width: 100%;
+}
+	
 .fifth-sec h4 {
     font-weight: 700;
     font-family: 'Montserrat';
@@ -258,13 +268,16 @@ line-height: 33px;
     text-align: center;
 }
 .fifth-sec h1 {
-    margin: 25px 0 0 135px;
-    font-size: 50px;
+    margin: 25px;
+    font-size: 40px;
     font-weight: 700;
     font-family: 'Montserrat';
+	position: relative;
+	top: 20px;
+	
 }
 .fifth-sec h2 {
-    margin: 10px 0 20px 135px;
+    margin: 10px;
     font-style: italic;
     font-family: 'Montserrat';
 }
@@ -274,11 +287,10 @@ line-height: 33px;
 
 .sixt-sec {
     background: url(/images/chemical-bgfreeff.png);
-    float: left;
 	width:100%;
-	padding:40px 0;
+	padding:10px;
 	background-repeat: no-repeat;
-background-size: cover;
+	background-size: cover;
 }
 .sixt-sec1 h2 {
     text-align: center;
@@ -299,22 +311,23 @@ background-size: cover;
     content: "";
     position: absolute;
     height: 1px;
-    left: 18px;
+    left: 0px;
     bottom: 7px;
 }
 .sixt-list ul {
     list-style: none;
+	padding: 5px !important;
 }
 .sixt-list li {
-    padding: 10px 12px 23px 31px;
+    padding: 10px;
 	position:relative;
 }
 .sixt-list {
     list-style: none;
     background: #f5f5f5;
-    width: 75%;
-    margin: 45px auto;
-    padding: 20px 33px 10px 0;
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
     border-radius: 5px;
 }
 
@@ -367,8 +380,9 @@ background-size: cover;
 }
 
 .lastform {
-    width: 82%;
+    width: 100%;
     margin: 0 auto;
+	padding: 0px;
 }
 
 .form-group {
@@ -393,7 +407,7 @@ line-height: 55px;}
     background: #fff;
     width: 100%;
     margin: 50px 0 0 0;
-    padding: 20px 20px 35px 20px;
+    padding: 20px 10px 35px 10px;
 }
 input.btn {
     margin: 10px 0 0px 0px;
@@ -442,21 +456,25 @@ input#email {
     margin-bottom: 30px;
 }
 .lasttext-part p {
-    padding: 5px 50px 5px 70px;
+    padding: 5px 10px 5px 10px;
     color: #fff;
     font-family: 'Montserrat';
 }
-.two-box {
-    margin: 0px 0 35px 0px;
-    padding: 10px 15px 10px 15px;
 
-}
 .lasttext-part h4 {
     color: #fff;
-    margin: 0 0 10px 70px;
+    margin: 10px;
     font-family: 'Montserrat';
     font-weight: bold;
 }
+
+.two-box {
+    margin: 0px 0px 35px 0px;
+    padding: 10px 15px 10px 15px;
+
+}
+
+
 footer {
     background-color: #292929;
 padding: 35px 18px 30px;
@@ -501,7 +519,7 @@ display:block;
     display:none;
 }
 
-@media only screen and (min-width: 320px) and (max-width: 940px) {
+@media only screen and (min-width: 400px){
 .product-img {
 display:none;
 }
@@ -523,6 +541,27 @@ display:none;
 	.heroinr .col-xs-3 {
     padding: 0;
 }
+
+.four-box {
+	margin: 0px;
+	padding: 0px;
+	display: flex !important;
+	align-items: stretch !important;
+}
+
+.two-box {
+    border: 0px solid;
+    width: 100%;
+    background: #f5f5f5;
+    border-radius: 10px;
+	padding: 10px !important;
+	margin: auto;
+    min-height: 100% !important;
+
+
+}
+
+
 .heroinr li {
     float: left;
 }
@@ -581,7 +620,7 @@ button {
     margin-left: 0;
 }
 .sixt-sec1 h2 {
-    font-size: 30px;
+    font-size: 24px;
 }
 .sixt-list {
     width: 100%;
@@ -596,7 +635,9 @@ button {
     left: 0;
 }
 .two-box {
-height: auto;}
+height: auto;
+}
+
 .lasttext-part h4 {
     margin: 0 0 10px 0px;
     line-height: 26px;
@@ -872,6 +913,7 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 
    <div class="fifth-sec">
     <div class="container">
+	<br><br>
    <h1>Male Factor</h1>
    <h2>The Most-Advanced Male Hormone Optimizer On The Planet
 
@@ -946,7 +988,7 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
 	</ul>
 	
 	</div>
-	<div class="alone-text"
+	<div class="alone-text">
 	<p>MALE FACTOR Also Contains</p>
 	</div>
 	<div class="col-md-12">
