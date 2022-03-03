@@ -281,7 +281,6 @@ line-height: 33px;
 
 .sixt-sec {
     background: url(/images/chemical-bgfreeff.png);
-    float: left;
 	width:100%;
 	padding:10px;
 	background-repeat: no-repeat;
@@ -313,14 +312,14 @@ background-size: cover;
     list-style: none;
 }
 .sixt-list li {
-    padding: 10px 12px 23px 31px;
+    padding: 10px;
 	position:relative;
 }
 .sixt-list {
     list-style: none;
     background: #f5f5f5;
     width: 90%;
-    margin: 10pxpx auto;
+    margin: 10px;
     padding: 10px;
     border-radius: 5px;
 }
