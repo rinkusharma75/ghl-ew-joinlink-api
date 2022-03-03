@@ -990,13 +990,13 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
 	<div class="alone-text">
 	<p>MALE FACTOR Also Contains</p>
 	</div>
-	<div>
+	<div class="col-md-12">
 	<div class="four-box">
 	<div class="col-md-2">
 	
 	</div>
 	
-<div>
+	<div class="col-md-4">
 	<div class="two-box">
 	<h5>Vitamin B6, B12 </h5>
 	<p>Vitamin B6 increases the amount of androgen in your body and tells your system to boost its production, which in turn boosts your testosterone.
@@ -1006,7 +1006,7 @@ Vitamin B12 plays such a crucial role in nervous system health, higher energy le
 	</div>
 	</div>
 	
-	<div>
+	<div class="col-md-4">
 	<div class="two-box">
 	<h5>Zinc</h5>
 	<p>Zinc and testosterone have a close association and healthy zinc levels are associated with healthy levels of testosterone.</p>
