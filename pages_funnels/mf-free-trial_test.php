@@ -455,18 +455,14 @@ input#email {
     margin-bottom: 30px;
 }
 .lasttext-part p {
-    padding: 5px 50px 5px 70px;
+    padding: 5px 10px 5px 10px;
     color: #fff;
     font-family: 'Montserrat';
 }
-.two-box {
-    margin: 0px 0px 35px 0px;
-    padding: 10px 15px 10px 15px;
 
-}
 .lasttext-part h4 {
     color: #fff;
-    margin: 0 0 10px 70px;
+    margin: 10px;
     font-family: 'Montserrat';
     font-weight: bold;
 }
