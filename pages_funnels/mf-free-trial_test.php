@@ -310,6 +310,7 @@ line-height: 33px;
 }
 .sixt-list ul {
     list-style: none;
+	padding: 5px !important;
 }
 .sixt-list li {
     padding: 10px;
