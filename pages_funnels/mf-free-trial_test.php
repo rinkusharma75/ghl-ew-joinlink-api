@@ -380,8 +380,9 @@ background-size: cover;
 }
 
 .lastform {
-    width: 82%;
+    width: 100%;
     margin: 0 auto;
+	padding: 0px;
 }
 
 .form-group {
@@ -406,7 +407,7 @@ line-height: 55px;}
     background: #fff;
     width: 100%;
     margin: 50px 0 0 0;
-    padding: 20px 5px 35px 5px;
+    padding: 20px 10px 35px 10px;
 }
 input.btn {
     margin: 10px 0 0px 0px;
