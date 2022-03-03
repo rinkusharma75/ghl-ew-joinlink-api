@@ -262,13 +262,13 @@ line-height: 33px;
     text-align: center;
 }
 .fifth-sec h1 {
-    margin: 25px 0 0 135px;
+    margin: 25px;
     font-size: 40px;
     font-weight: 700;
     font-family: 'Montserrat';
 }
 .fifth-sec h2 {
-    margin: 10px 0 20px 135px;
+    margin: 10px;
     font-style: italic;
     font-family: 'Montserrat';
 }
