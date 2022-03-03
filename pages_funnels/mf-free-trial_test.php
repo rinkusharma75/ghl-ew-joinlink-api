@@ -303,9 +303,9 @@ line-height: 33px;
     width: 100%;
     background: #a9a;
     content: "";
-    position: absolute;
+    position: relative;
     height: 1px;
-    left: 18px;
+    left: 4px;
     bottom: 7px;
 }
 .sixt-list ul {
