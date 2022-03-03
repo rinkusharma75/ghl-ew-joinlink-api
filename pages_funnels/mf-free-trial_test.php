@@ -284,7 +284,7 @@ line-height: 33px;
 	width:100%;
 	padding:10px;
 	background-repeat: no-repeat;
-background-size: cover;
+	background-size: cover;
 }
 .sixt-sec1 h2 {
     text-align: center;
@@ -305,7 +305,7 @@ background-size: cover;
     content: "";
     position: absolute;
     height: 1px;
-    left: 18px;
+
     bottom: 7px;
 }
 .sixt-list ul {
@@ -319,8 +319,8 @@ background-size: cover;
     list-style: none;
     background: #f5f5f5;
     width: 90%;
-    margin: 10px;
-    padding: 10px;
+    margin: 4px;
+    padding: 4px;
     border-radius: 5px;
 }
 
