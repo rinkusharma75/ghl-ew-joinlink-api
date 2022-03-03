@@ -204,7 +204,7 @@ background-size: cover;
 }
 .two-box {
     border: 0px solid;
-    height: 430px;
+    height: auto;
     width: 100%;
     background: #f5f5f5;
     border-radius: 10px;
@@ -212,7 +212,7 @@ background-size: cover;
 .two-box h5 {
     font-family: 'Montserrat';
     font-weight: 600;
-    padding: 15px 0 0 0;
+    padding: 15px 0px 0px 0px;
     font-size: 18px;
 }
 .two-box {
@@ -454,7 +454,7 @@ input#email {
     font-family: 'Montserrat';
 }
 .two-box {
-    margin: 0px 0 35px 0px;
+    margin: 0px 0px 35px 0px;
     padding: 10px 15px 10px 15px;
 
 }
@@ -603,7 +603,9 @@ button {
     left: 0;
 }
 .two-box {
-height: auto;}
+height: auto;
+}
+
 .lasttext-part h4 {
     margin: 0 0 10px 0px;
     line-height: 26px;
