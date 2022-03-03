@@ -303,7 +303,7 @@ line-height: 33px;
     width: 100%;
     background: #a9a;
     content: "";
-    position: relative;
+    position: absolute;
     height: 1px;
     left: 4px;
     bottom: 7px;
