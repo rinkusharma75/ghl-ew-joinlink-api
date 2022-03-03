@@ -266,6 +266,8 @@ line-height: 33px;
     font-size: 40px;
     font-weight: 700;
     font-family: 'Montserrat';
+	position: relative;
+	top: 20px;
 	
 }
 .fifth-sec h2 {
