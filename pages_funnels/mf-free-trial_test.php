@@ -406,7 +406,7 @@ line-height: 55px;}
     background: #fff;
     width: 100%;
     margin: 50px 0 0 0;
-    padding: 20px 20px 35px 20px;
+    padding: 20px 5px 35px 5px;
 }
 input.btn {
     margin: 10px 0 0px 0px;
