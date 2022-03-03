@@ -216,6 +216,7 @@ background-size: cover;
     border-radius: 10px;
 	padding: 10px !important;
 	margin: auto;
+	display: flex;
 }
 .two-box h5 {
     font-family: 'Montserrat';
