@@ -542,23 +542,7 @@ display:none;
     padding: 0;
 }
 
-.four-box {
-	margin: 0px;
-	padding: 0px;
-	isplay: flex !important;
-	align-items: stretch !important;
-}
 
-.two-box {
-    border: 0px solid;
-    width: 100%;
-    background: #f5f5f5;
-    border-radius: 10px;
-	padding: 10px !important;
-	margin: auto;
-    height: 100% !important;
-
-}
 
 
 .heroinr li {
