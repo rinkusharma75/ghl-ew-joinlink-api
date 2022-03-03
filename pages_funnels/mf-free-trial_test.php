@@ -208,7 +208,7 @@ background-size: cover;
     width: 100%;
     background: #f5f5f5;
     border-radius: 10px;
-	padding: 0px !important;
+	padding: 10px !important;
 	margin: auto;
 }
 .two-box h5 {
