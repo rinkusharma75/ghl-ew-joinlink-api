@@ -79,7 +79,7 @@ background-size: cover;
     font-style: italic;
     font-family: 'Montserrat';
     margin: 0 0 25px 0;
-    line-height: 53px;
+    line-height: 30px;
     font-size: 24px;
 }
 .hero-text a {
@@ -232,8 +232,8 @@ line-height: 33px;
 }
 .fifth-sec {
     padding: 40px 0 40px 0;
-    float: left;
-    width: 100%;
+	padding: 10px;
+    width: 90%;
 }
 .fifth-sec h4 {
     font-weight: 700;
@@ -259,7 +259,7 @@ line-height: 33px;
 }
 .fifth-sec h1 {
     margin: 25px 0 0 135px;
-    font-size: 50px;
+    font-size: 40px;
     font-weight: 700;
     font-family: 'Montserrat';
 }
