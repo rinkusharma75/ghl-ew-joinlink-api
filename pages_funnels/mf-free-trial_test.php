@@ -557,7 +557,6 @@ display:none;
 	padding: 10px !important;
 	margin: auto;
     height: 100% !important;
-	display: none;
 
 }
 
