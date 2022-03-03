@@ -206,18 +206,18 @@ background-size: cover;
 .four-box {
 	margin: 0px;
 	padding: 0px;
-	display: flex;
+	 display: flex;
+	align-items: stretch;
 }
 
 .two-box {
     border: 0px solid;
-    height: auto;
     width: 100%;
     background: #f5f5f5;
     border-radius: 10px;
 	padding: 10px !important;
 	margin: auto;
-	flex: 1;
+	min-height: 100%;
 
 }
 .two-box h5 {
