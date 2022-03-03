@@ -231,10 +231,14 @@ line-height: 33px;
     width: 560px;
 }
 .fifth-sec {
-    padding: 40px 0 40px 0;
-	padding: 10px;
-    width: 90%;
+    padding: 40px 0 40px 0;;
+    width: 100%;
 }
+
+.fifth-img img {
+    width: 100%;
+}
+	
 .fifth-sec h4 {
     font-weight: 700;
     font-family: 'Montserrat';
