@@ -556,8 +556,8 @@ display:none;
     border-radius: 10px;
 	padding: 10px !important;
 	margin: auto;
-    height: 100% !important;
-	display: none;
+    min-height: 100% !important;
+
 
 }
 
