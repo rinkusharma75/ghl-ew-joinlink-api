@@ -206,8 +206,6 @@ background-size: cover;
 .four-box {
 	margin: 0px;
 	padding: 0px;
-	 display: flex;
-	align-items: stretch;
 }
 
 .two-box {
@@ -217,9 +215,9 @@ background-size: cover;
     border-radius: 10px;
 	padding: 10px !important;
 	margin: auto;
-	min-height: 100%;
-
+	height: auto;
 }
+
 .two-box h5 {
     font-family: 'Montserrat';
     font-weight: 600;
@@ -538,6 +536,26 @@ display:none;
 	.heroinr .col-xs-3 {
     padding: 0;
 }
+
+.four-box {
+	margin: 0px;
+	padding: 0px;
+	 display: flex;
+	align-items: stretch;
+}
+
+.two-box {
+    border: 0px solid;
+    width: 100%;
+    background: #f5f5f5;
+    border-radius: 10px;
+	padding: 10px !important;
+	margin: auto;
+	min-height: 100%;
+
+}
+
+
 .heroinr li {
     float: left;
 }
