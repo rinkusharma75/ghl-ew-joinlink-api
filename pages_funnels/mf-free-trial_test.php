@@ -540,8 +540,8 @@ display:none;
 .four-box {
 	margin: 0px;
 	padding: 0px;
-	 display: flex;
-	align-items: stretch;
+	 display: flex !important;
+	align-items: stretch !important;
 }
 
 .two-box {
@@ -551,7 +551,7 @@ display:none;
     border-radius: 10px;
 	padding: 10px !important;
 	margin: auto;
-	min-height: 100%;
+	min-height: 100% !important;
 
 }
 
