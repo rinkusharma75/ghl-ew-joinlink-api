@@ -990,7 +990,7 @@ Reserve your 14 day sample of MALE FACTOR Today.</h4>
 	<div class="alone-text">
 	<p>MALE FACTOR Also Contains</p>
 	</div>
-	<div class="col-md-12">
+	<div>
 	<div class="four-box">
 	<div class="col-md-2">
 	
