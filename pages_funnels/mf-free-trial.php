@@ -477,7 +477,7 @@ input#email {
 .two-box {
     margin: 0px 0px 35px 0px;
     padding: 10px 15px 10px 15px;
-min-height: 443px;
+min-height: 483px;
 }
 
 
@@ -1007,8 +1007,8 @@ Build lean, healthy muscle, lose fat, increase your focus and drive and get the 
 	<div class="col-md-12">
 	<div class="four-box">
 	
-	
-	<div class="col-md-6">
+	<div class="row">
+	<div class="col-md-6 col-xs-12">
 	<div class="two-box">
 	<h5>Vitamin B6, B12 </h5>
 	<p>Vitamin B6 increases the amount of androgen in your body and tells your system to boost its production, which in turn boosts your testosterone.
@@ -1018,13 +1018,13 @@ Vitamin B12 plays such a crucial role in nervous system health, higher energy le
 	</div>
 	</div>
 	
-	<div class="col-md-6">
+	<div class="col-md-6 col-xs-12">
 	<div class="two-box">
 	<h5>Zinc</h5>
 	<p>Zinc and testosterone have a close association and healthy zinc levels are associated with healthy levels of testosterone.</p>
 	</div>
 	</div>
-	
+	</div>
 	
 	</div>
 	</div>
