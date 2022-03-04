@@ -204,8 +204,9 @@ background-size: cover;
 }
 
 .four-box {
-	margin: 0px;
 	padding: 0px;
+margin: 0 auto;
+width: 60%;;
 }
 
 .two-box {
@@ -294,6 +295,8 @@ line-height: 33px;
 	padding:10px;
 	background-repeat: no-repeat;
 	background-size: cover;
+	float: left;
+padding-top: 65px;
 }
 .sixt-sec1 h2 {
     text-align: center;
@@ -474,7 +477,7 @@ input#email {
 .two-box {
     margin: 0px 0px 35px 0px;
     padding: 10px 15px 10px 15px;
-
+min-height: 443px;
 }
 
 
@@ -525,6 +528,10 @@ display:block;
 @media only screen and (max-width: 768px){
 .product-img {
 display:none;
+}
+.topfifth {
+  width: 100%;
+  margin-left: 0;
 }
 .product-imgmob {
     display:block;
@@ -999,11 +1006,9 @@ Build lean, healthy muscle, lose fat, increase your focus and drive and get the 
 	</div>
 	<div class="col-md-12">
 	<div class="four-box">
-	<div class="col-md-2">
 	
-	</div>
 	
-	<div class="col-md-4">
+	<div class="col-md-6">
 	<div class="two-box">
 	<h5>Vitamin B6, B12 </h5>
 	<p>Vitamin B6 increases the amount of androgen in your body and tells your system to boost its production, which in turn boosts your testosterone.
@@ -1013,15 +1018,13 @@ Vitamin B12 plays such a crucial role in nervous system health, higher energy le
 	</div>
 	</div>
 	
-	<div class="col-md-4">
+	<div class="col-md-6">
 	<div class="two-box">
 	<h5>Zinc</h5>
 	<p>Zinc and testosterone have a close association and healthy zinc levels are associated with healthy levels of testosterone.</p>
 	</div>
 	</div>
-	<div class="col-md-2">
 	
-	</div>
 	
 	</div>
 	</div>
