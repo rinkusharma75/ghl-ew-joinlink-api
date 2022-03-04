@@ -245,7 +245,10 @@ line-height: 33px;
 .fifth-img img {
     width: 100%;
 }
-	
+	.topfifth {
+  width: 51%;
+  margin-left: 10%;
+}
 .fifth-sec h4 {
     font-weight: 700;
     font-family: 'Montserrat';
@@ -952,12 +955,13 @@ Build lean, healthy muscle, lose fat, increase your focus and drive and get the 
  <h4>Be part of the movement towards restoring men's health, vitality and youth. Reserve your 14 day sample of MALE FACTOR Today.</h4> 	   	     
 </div>
 </div>
+</div>
            <div class="link-text">
 		   <a href="#forms">Claim Free Bottle</a>
            
 		<!--button type="button"  onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')">Reserve your 14 day sample of Female Factor Today.</button-->
 
-			 </div>
+			 
 </div>
 </div>
 </div>
