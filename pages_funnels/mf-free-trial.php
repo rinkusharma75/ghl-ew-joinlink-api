@@ -529,6 +529,16 @@ display:block;
 .product-img {
 display:none;
 }
+.boxf {
+  margin-bottom: 15px;
+}
+.product-imgmob img {
+  width: 100%;
+}
+.eight-sec h2 {
+  line-height: 36px;
+  font-size: 20px;
+}
 .topfifth {
   width: 100%;
   margin-left: 0;
@@ -555,8 +565,8 @@ display:none;
 .four-box {
 	margin: 0px;
 	padding: 0px;
-	display: flex !important;
-	align-items: stretch !important;
+width:100%;
+
 }
 
 .two-box {
@@ -577,6 +587,7 @@ display:none;
 }
 	.hero-img img {
 		width: 100%;
+		margin:0;
 	}
 .hero-background li {
     margin-right: 0;
