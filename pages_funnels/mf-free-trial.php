@@ -862,14 +862,18 @@ Too many companies out there add unnecessary and sometimes harmful fillers to th
  <p> 
    	
 A few short years ago, we launched a revolutionary new male optimization supplement that sent shock waves through the entire men’s health category.	
-</p><p>
+</p>
+<p>
 Since then, MALE FACTOR  has gone on to become one of the best selling mens health supplements on the market and our #1 best selling men's formula 3 years in a row.
-</p><p>
+</p>
+<p>
 Countless men from all over the world have used MALE FACTOR to recharge, reinvigorate and reinvent themselves...
-</p><p>
+</p>
+<p>
 But at LIFERENU , our goal isn’t just to help men regain lost muscle, shed excess body fat, enhance their energy, restore their drive and reclaim their youth. We want to help men transform themselves and make their years after 40 the best years of their life. So when it came to designing  the new MALE FACTOR , our mission was clear.
 </p>
- <p> Create a stronger, bolder, more biologically active formula designed using the latest science. Not the old science and outdated way of looking at male hormones, but the newer more cutting edge science that turns the tables on everything we thought we knew. 
+<p>Create a stronger, bolder, more biologically active formula designed using the latest science. Not the old science and outdated way of looking at male
+  hormones, but the newer more cutting edge science that turns the tables on everything we thought we knew. 
  </p>
  <p>
 We painstakingly fortified and upgraded key components of our original formula by scouring the medical research and finding breakthrough science that made our formula better.
@@ -913,11 +917,9 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 
    <div class="fifth-sec">
     <div class="container">
-	<br><br>
+	<br/><br/>
    <h1>Male Factor</h1>
-   <h2>The Most-Advanced Male Hormone Optimizer On The Planet
-
-</h2>
+   <h2>The Most-Advanced Male Hormone Optimizer On The Planet</h2>
 
        <div class="col-md-6">
      <div class="fifth-img">
@@ -927,7 +929,10 @@ You are guaranteed to get better sleep — without waking up feeling groggy — 
 <div class="col-md-6">
      <div class="fifth-text">
 	
-<p>Welcome to a new era in weight loss. This is the most advanced science-backed nighttime sleep formula designed to safely restore healthy levels of deep sleep while optimizing  your metabolism. Resulting in you waking up feeling refreshed and ready to tackle the day and a faster and more efficient metabolism — at any age.
+<p>Welcome to a new era in weight loss. This is the most advanced science-backed nighttime sleep formula designed to safely restore healthy levels of deep  
+sleep while optimizing  your metabolism. Resulting in you waking up feeling refreshed and ready to tackle the day and a faster and more efficient metabolism
+ — at any age.
+ 
 </p>
     <ul><li>Recharge your battery and live everyday with more drive, endurance and motivation. Look and feel younger, reverse the aging process and reclaim your youth.
 </li>
@@ -941,13 +946,9 @@ Build lean, healthy muscle, lose fat, increase your focus and drive and get the 
 </li>
 </ul>
    
-   <p>This is the groundbreaking formula specifically designed for men who still want to look and feel young, healthy, vibrant and in charge of their life --- and like the best is still yet to come. MALE FACTOR is our flagship men’s formula and a testament to our determination and desire  to build  the world's best and most effective male optimization supplement. 
-</p>
-
-</p>
- <h4>Be part of the movement towards restoring men's health, vitality and youth.
-
-Reserve your 14 day sample of MALE FACTOR Today.</h4> 	   	     
+<p>This is the groundbreaking formula specifically designed for men who still want to look and feel young, healthy, vibrant and in charge of their life and like the best is still yet to come. MALE FACTOR is our flagship men’s formula and a testament to our determination and desire  to build  the world's best and most effective male optimization supplement.
+ </p>
+ <h4>Be part of the movement towards restoring men's health, vitality and youth. Reserve your 14 day sample of MALE FACTOR Today.</h4> 	   	     
 </div>
 </div>
            <div class="link-text">
