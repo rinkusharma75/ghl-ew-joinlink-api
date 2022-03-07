@@ -119,7 +119,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
                             var n = msg.includes("success");
                             console.log("function() ajaxPost : " + status);
                            
-                               var url = "<?=$_SESSION['secureUrl']?>?" + decodeURIComponent(formData);
+                               var url = "<?=$_SESSION['secureUrl']?>?" + formData;
                                window.open(url, '_blank');
 
                             
