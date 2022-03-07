@@ -462,9 +462,7 @@ width: 100%;
 .copyright {
     font-size: 92%;
 }
-.hero-background li:last-child {
-  display: none;
-}
+
 .copyright {
     width: 100%;
 }
@@ -503,6 +501,9 @@ width: 100%;
     line-height: 26px;
     font-weight: bold;
 }
+.hero-background li:last-child {
+  display: none;
+}
 	.hero-text a {
    font-size: 15px;
     width: 100%;
@@ -523,7 +524,7 @@ width: 100%;
 	}
 	.hero-background ul {
   float: left;
-  padding: 0;
+
 }
 .hero-background li {
        float: left;
