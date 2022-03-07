@@ -1,15 +1,3 @@
-
-<?php
-$uturl = $_SERVER['REQUEST_URI'];
-
-$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
-
-if(strpos($uturl, '?') !== false){
- $utmvar = $utmvarurl;
-} else{
-    $utmvar = '1';
-}
-?>
 <style>
 	@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
 body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
@@ -1087,7 +1075,7 @@ Here's What Real People, Just Like You, <br/> Have To Say About IGNITE PM
 var fnames = document.getElementById('fname').value;
 var emails = document.getElementById('email').value;
 
-var fulls = 'type=igpmftlead&firstName='+fnames+'&emails='+emails+'&'+ <?php echo urlencode($utmvar);?>;
+var fulls = 'type=igpmftlead&firstName='+fnames+'&emails='+emails;
  //alert('Data Saved!');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
@@ -1148,3 +1136,4 @@ $(document).ready(function(){
             </div>
         </div>
     </footer>
+  
