@@ -504,6 +504,11 @@ width: 100%;
 .hero-background li:last-child {
   display: none;
 }
+.sec-text h2 {
+  color: #fff;
+  font-size: 25px;
+  line-height: 36px;
+}
 	.hero-text a {
    font-size: 15px;
     width: 100%;
