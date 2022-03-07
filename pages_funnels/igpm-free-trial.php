@@ -1073,7 +1073,7 @@ if(strpos($uturl, '?') !== false){
  $utmvar = $utmvarurl;
 } else{
     $utmvar = '1';
-
+}
 ?>
 <script>
  function saveData() {
