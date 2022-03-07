@@ -516,19 +516,28 @@ width: 100%;
 }
 	.hero-img img {
 		width: 100%;
+		margin:0;
 	}
+	.hero-background ul {
+  float: left;
+  padding: 0;
+}
 .hero-background li {
     margin-right: 0;
     float: left;
     font-size: 8px;
+	margin-right: 10px;
 	}
+	.bannerinr {
+  margin-top: 15px;
+}
 .hero-text {
     margin: 8px 0px 0 0px;
     text-align: center;
 }
 .hero-text h2 {
-    line-height: 40px;
-    font-size: 25px;
+  line-height: 32px;
+font-size: 20px;
 }
 button {
     width: 100%;
@@ -668,13 +677,14 @@ $ProdImg1 = CDN . '/images/sg8.png';
 LIMITED TIME ONLY: Get a FREE Bottle of Our Game Changing, #1-Selling Nighttime Weight Loss Formula Known For Its Ability To Accelerate Fat Loss While You Sleep - Allowing You To Wake Up Leaner! 
  </h2>
  <div class="product-imgmob"> 
+ <a href="#forms" class="hidden-lg hidden-sm hidden-xl hidden-md">Claim Free Bottle</a>
    <img src="/images/Single_Bottle_ignite-pm2.webp">
    </div>
-	   <a href="#forms">Claim Free Bottle</a>
+	   <a href="#forms" class="hidden-xs">Claim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
 <br/>
-<div class="btm">
+<div class="btm hidden-xs">
 	
 
 <p>Use IGNITE PM for more:</p>
