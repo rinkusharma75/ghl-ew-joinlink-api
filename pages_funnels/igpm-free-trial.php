@@ -1073,7 +1073,7 @@ if(strpos($uturl, '?') !== false){
  $utmvar = $utmvarurl;
 } else{
     $utmvar = '1';
-}
+
 ?>
 <script>
  function saveData() {
@@ -1085,7 +1085,7 @@ if(strpos($uturl, '?') !== false){
 var fnames = document.getElementById('fname').value;
 var emails = document.getElementById('email').value;
 
-var fulls = 'type=igpmftlead&firstName='+fnames+'&emails='+emails+'&'+<?php echo urlencode($utmvar);?>;
+var fulls = 'type=igpmftlead&firstName='+fnames+'&emails='+emails+'&'+ <?php echo urlencode($utmvar);?>;
  //alert('Data Saved!');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
