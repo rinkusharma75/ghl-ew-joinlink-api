@@ -462,6 +462,9 @@ width: 100%;
 .copyright {
     font-size: 92%;
 }
+.hero-background li:last-child {
+  display: none;
+}
 .copyright {
     width: 100%;
 }
@@ -516,19 +519,21 @@ width: 100%;
 }
 	.hero-img img {
 		width: 100%;
-		margin:0;
+		
 	}
 	.hero-background ul {
   float: left;
   padding: 0;
 }
 .hero-background li {
-    margin-right: 0;
-    float: left;
-    font-size: 8px;
+       float: left;
+    font-size: 9px;
 	margin-right: 10px;
 	}
 	.bannerinr {
+  margin-top: 15px;
+}
+.product-imgmob img {
   margin-top: 15px;
 }
 .hero-text {
