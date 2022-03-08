@@ -1183,7 +1183,7 @@ And with MALE FACTOR you can!</h2>
 var fnames = document.getElementById('fname').value;
 var emails = document.getElementById('email').value;
 var utls = '<?= urlencode($utmvar)?>';
-var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;;
+var fulls = 'type=mfftlead&firstName='+fnames+'&emails='+emails+'&'+utls;;
  //alert('Data Saved!');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
