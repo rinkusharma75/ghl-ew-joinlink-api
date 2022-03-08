@@ -82,7 +82,6 @@ background-size: cover;
   line-height: 47px;
   font-size: 28px;
 }
-}
 .hero-text a {
     border: 0px solid;
     padding: 10px 50px 10px 50px;
