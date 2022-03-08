@@ -232,8 +232,9 @@ width: 60%;;
 	 margin-left: 18px;
 }
 li {
-   font-size: 19px;
-line-height: 33px;
+font-size: 17px;
+line-height: 27px;
+font-weight: normal;
 }
 .sec-img img {
     width: 560px;
