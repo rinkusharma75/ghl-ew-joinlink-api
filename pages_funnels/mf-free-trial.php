@@ -604,6 +604,7 @@ width:100%;
 .hero-text h2 {
     line-height: 34px;
     font-size: 22px;
+    margin: 6px 0px;
 }
 button {
     width: 100%;
