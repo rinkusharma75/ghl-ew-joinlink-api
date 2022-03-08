@@ -75,12 +75,13 @@ background-size: cover;
     font-weight: 800;
 }
 .hero-text h2 {
- color: #fff;
-    font-style: italic;
-    font-family: 'Montserrat';
-    margin: 0 0 5px 0;
-    line-height: 30px;
-    font-size: 24px;
+  color: #fff;
+  font-style: italic;
+  font-family: 'Montserrat';
+  margin: 0px 0 48px 0;
+  line-height: 47px;
+  font-size: 28px;
+}
 }
 .hero-text a {
     border: 0px solid;
