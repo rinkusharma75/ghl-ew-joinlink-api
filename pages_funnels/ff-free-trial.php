@@ -676,6 +676,12 @@ $ProdImg1 = CDN . '/images/sg8.png';
 	     Even Better!</strong>
 </h2>
 <div class="product-imgmob"> 
+  <a href="#forms" class="hidden-lg hidden-md- hidden-sm">Claim Free Bottle</a>
+<div class="btm hidden-lg hidden-md- hidden-sm">
+<p>Use Female Factor for more:</p>
+<h5>Fat Loss // Youthful Energy // Drive</h5>
+</div>
+
    <img src="/images/productfreeff.png">
    </div>
 	   <a href="#forms">Claim Free Bottle</a>
