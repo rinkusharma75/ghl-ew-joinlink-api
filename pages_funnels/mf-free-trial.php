@@ -1,7 +1,8 @@
 <style>
 	@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
 body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
-	p{font-size:20px;}
+	p{font-size:20px;
+	font-weight: normal;}
 .hero-background li {
     color: #fff;
     float: left;
@@ -529,6 +530,9 @@ display:block;
 .product-img {
 display:none;
 }
+.hero-background li:last-child {
+  display: none;
+}
 	.bannerinr {
     margin-top: 18px;
 }
@@ -595,7 +599,7 @@ width:100%;
 .hero-background li {
     margin-right: 0;
     float: left;
-    font-size: 8px;
+    font-size: 10px;
 	}
 .hero-text {
     margin: 8px 0px 0 0px;
@@ -605,6 +609,10 @@ width:100%;
     line-height: 34px;
     font-size: 22px;
     margin: 6px 0px;
+}
+.sec-text h2 {
+  color: #fff;
+  font-size: 28px;
 }
 button {
     width: 100%;
@@ -689,7 +697,7 @@ height: auto;
 font-size: 23px;
 line-height: 36px;
 }
-reve {
+.reve {
 
 padding: 20px 0;
 }
@@ -765,6 +773,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
  <div class="product-imgmob"> 
  <div class="btm hidden-lg hidden-sm hidden-md">
  <a href="#forms">Claim Free Bottle</a>
+ <br/>
  <p>Use MALE FACTOR Factor for more:</p>
 <h5>Healthy Muscle // Focused Energy // Drive & Motivation
 </h5>
@@ -776,7 +785,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
 <br/>
-<div class="btm" class="hidden-xs">
+<div class="btm hidden-xs">
 	
 
 <p>Use MALE FACTOR Factor for more:</p>
