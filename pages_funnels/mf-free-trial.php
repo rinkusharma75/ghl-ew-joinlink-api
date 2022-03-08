@@ -22,7 +22,7 @@ margin: 89px 20px 10px 20px;
 	
 	
 .bannerinr {
-    margin-top: 18px;
+    margin-top: 70px;
 }
 	button {
     border: 0px solid;
@@ -528,6 +528,9 @@ display:block;
 @media only screen and (max-width: 768px){
 .product-img {
 display:none;
+}
+	.bannerinr {
+    margin-top: 18px;
 }
 .boxf {
   margin-bottom: 15px;
