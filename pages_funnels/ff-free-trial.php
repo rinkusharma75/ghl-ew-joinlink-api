@@ -500,6 +500,9 @@ width: 100%;
     text-align: center;
     padding-bottom: 27px;
 	}
+	.heroinr li:last-child {
+  display: none;
+}
 	.sectionvid{display:none;}
 	.product-img{display:none;}
 .product-imgmob{display:block;}
@@ -528,8 +531,11 @@ width: 100%;
 .hero-background li {
     margin-right: 0;
     float: left;
-    font-size: 8px;
+    font-size: 11px;
 	}
+	.bannerinr {
+  margin-top: 40px;
+}
 .hero-text {
     margin: 8px 0px 0 0px;
     text-align: center;
@@ -684,11 +690,11 @@ $ProdImg1 = CDN . '/images/sg8.png';
 
    <img src="/images/productfreeff.png">
    </div>
-	   <a href="#forms">Claim Free Bottle</a>
+	   <a href="#forms" class="hidden-xs">Claim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Claim Free Bottle</button-->
 
 <br/>
-<div class="btm">
+<div class="btm hidden-xs">
 <p>Use Female Factor for more:</p>
 <h5>Fat Loss // Youthful Energy // Drive</h5>
 </div>
