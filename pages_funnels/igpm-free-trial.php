@@ -1085,7 +1085,7 @@ Here's What Real People, Just Like You, <br/> Have To Say About IGNITE PM
   document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
 var fnames = document.getElementById('fname').value;
 var emails = document.getElementById('email').value;
-var utls = <?php echo $utmvar;?>
+var utls = '<?php echo $utmvar;?>';
 
 var fulls = 'type=igpmftlead&firstName='+fnames+'&emails='+emails+'&'+utls;
  //alert('Data Saved!');
