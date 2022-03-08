@@ -759,10 +759,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
    
    <div class="col-md-7">
    <div class="hero-text">
-     <h2>
-We Took Our Breakthrough, #1-Selling Men’s Health Formula That Gives You More Muscle,
- Enhances Your Energy And Restores Your Drive — And Made It Work Even Better!
- </h2>
+     <h2><strong>LIMITED TIME ONLY:<strong> Get a FREE Bottle of Our Breakthrough, #1-Selling Men’s Health Formula That Gives You More Muscle, Enhances Your Energy and Restores Your Drive!</h2>
  
  <div class="product-imgmob"> 
    <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
