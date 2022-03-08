@@ -22,7 +22,7 @@ margin: 89px 20px 10px 20px;
 	
 	
 .bannerinr {
-    margin-top: 70px;
+    margin-top: 18px;
 }
 	button {
     border: 0px solid;
