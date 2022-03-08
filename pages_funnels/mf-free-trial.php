@@ -763,14 +763,20 @@ $ProdImg1 = CDN . '/images/sg8.png';
      <h2><strong>LIMITED TIME ONLY:<strong> Get a FREE Bottle of Our Breakthrough, #1-Selling Men’s Health Formula That Gives You More Muscle, Enhances Your Energy and Restores Your Drive!</h2>
  
  <div class="product-imgmob"> 
+ <div class="btm hidden-lg hidden-sm hidden-md">
+ <a href="#forms">Claim Free Bottle</a>
+ <p>Use MALE FACTOR Factor for more:</p>
+<h5>Healthy Muscle // Focused Energy // Drive & Motivation
+</h5>
+</div>
    <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
    </div>
    
-	   <a href="#forms">Claim Free Bottle</a>
+	   <a href="#forms" class="hidden-xs">Claim Free Bottle</a>
 	 <!--button type="button" id="formbtn" onclick="addItem('jsondata1', 1); openModal('vsl_optin_ns.php')"> Click Here To Claim a Sample</button-->
 
 <br/>
-<div class="btm">
+<div class="btm" class="hidden-xs">
 	
 
 <p>Use MALE FACTOR Factor for more:</p>
