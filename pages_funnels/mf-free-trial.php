@@ -1,3 +1,14 @@
+<?php 
+$uturl = $_SERVER['REQUEST_URI'];
+
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}?>
 <style>
 	@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap');
 body{font-family: 'Montserrat', sans-serif;margin-top: -16px;font-weight:300;}
@@ -1171,8 +1182,8 @@ And with MALE FACTOR you can!</h2>
   document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
 var fnames = document.getElementById('fname').value;
 var emails = document.getElementById('email').value;
-
-var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails;
+var utls = '<?= urlencode($utmvar)?>';
+var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;;
  //alert('Data Saved!');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
