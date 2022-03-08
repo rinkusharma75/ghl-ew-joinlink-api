@@ -500,6 +500,9 @@ width: 100%;
     text-align: center;
     padding-bottom: 27px;
 	}
+	.heroinr li:last-child {
+  display: none;
+}
 	.sectionvid{display:none;}
 	.product-img{display:none;}
 .product-imgmob{display:block;}
@@ -528,8 +531,11 @@ width: 100%;
 .hero-background li {
     margin-right: 0;
     float: left;
-    font-size: 8px;
+    font-size: 11px;
 	}
+	.bannerinr {
+  margin-top: 35px;
+}
 .hero-text {
     margin: 8px 0px 0 0px;
     text-align: center;
