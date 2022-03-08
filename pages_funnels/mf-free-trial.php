@@ -78,7 +78,7 @@ background-size: cover;
  color: #fff;
     font-style: italic;
     font-family: 'Montserrat';
-    margin: 0 0 25px 0;
+    margin: 0 0 5px 0;
     line-height: 30px;
     font-size: 24px;
 }
@@ -599,8 +599,8 @@ width:100%;
     text-align: center;
 }
 .hero-text h2 {
-    line-height: 40px;
-    font-size: 25px;
+    line-height: 34px;
+    font-size: 22px;
 }
 button {
     width: 100%;
