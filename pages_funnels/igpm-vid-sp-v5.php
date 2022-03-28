@@ -54,7 +54,7 @@ img.btlpm3 {
     line-height: 26px;
     color: #6d6d6d;
 }
-
+igpm-vid-sp-v5
 .panel-body h4 {
     font-size: 24px;
     line-height: 30px;
@@ -63,7 +63,9 @@ img.btlpm3 {
     margin-top: 24px;
     margin-bottom: 18px;
 }
-
+.metabolics-section img {
+  width: 100%;
+}
 .panel-body ul li {
     font-size: 18px;
     line-height: 26px;
