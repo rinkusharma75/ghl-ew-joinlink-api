@@ -1,3 +1,772 @@
+<style>
+    
+
+p {
+    font-size: 20px;
+}
+
+a:focus, a:hover {
+    color: #fff!important;
+    text-decoration: none !important;
+}
+.hero-background li {
+    color: #fff;
+    float: left;
+    font-size: 14px;
+    list-style: none;
+    margin-right: 28px;
+}
+
+.promoted-products-box {
+    display: none !important;
+}
+
+.sectionvid {
+    clear: left;
+    padding-top: 65px;
+    margin-top: 71px;
+    text-align: center;
+    padding-bottom: 27px;
+}
+
+.yotpors {
+    padding-top: 40px;
+    float: left;
+    width: 100%;
+    padding-bottom: 20px;
+}
+
+.bannerinr {
+    margin-top: 70px;
+}
+
+button {
+    border: 0px solid;
+    padding: 10px 50px 10px 50px;
+    background: #57c457;
+    margin: 0px 0 0px 3px;
+    width: 87%;
+    float: left;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.heroinr li {
+    float: right;
+}
+
+.hero-background {
+    float: left;
+    background: url(../images/hero-banner.png);
+    padding: 40px 0 30px 0;
+    margin: 0px 0 0 0;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.third-sec {
+    float: left;
+    width: 100%;
+    padding: 40px 0;
+}
+
+.product-img img {
+    width: 100%;
+}
+
+.product-img {
+    text-align: center;
+}
+
+.hero-img img {
+    width: 45%;
+    margin: 0px 0 6px 30px;
+}
+
+.btm {
+    width: 89%;
+    float: left;
+}
+
+.hero-text {
+    margin: 8px 40px 0 40px;
+}
+
+    .hero-text h2 strong {
+        font-weight: 800;
+    }
+
+    .hero-text h2 {
+        color: #fff;
+        font-style: italic;
+        font-family: 'Montserrat';
+        margin: 0 0 25px 0;
+        line-height: 53px;
+        font-size: 35px;
+    }
+
+    .hero-text a {
+        border: 0px solid;
+        padding: 10px 50px 10px 50px;
+        background: #57c457;
+        margin: 0px 0 0px 3px;
+        width: 87%;
+        float: left;
+        color: #fff;
+        text-align: center;
+        font-weight: bold;
+        font-size: 18px;
+        text-decoration: none;
+        text-transform:uppercase;
+    }
+
+    .hero-text p {
+        text-align: center;
+        color: #fff;
+        margin: 20px 0 0 0;
+        font-family: 'Montserrat';
+    }
+
+    .hero-text h5 {
+        text-align: center;
+        font-family: 'Montserrat';
+        color: #fff;
+        font-size: 16px;
+    }
+
+/* second */
+.sixt-list li:last-child:after {
+    display: none;
+}
+
+.second-sec {
+    background: gray;
+    float: left;
+    width: 100%;
+    padding: 0 0px 0 0;
+}
+
+.sec-text {
+    margin: 40px 20px 10px 20px;
+}
+
+    .sec-text h2 {
+        color: #fff;
+        font-size: 34px;
+    }
+
+.geybg {
+    background: #000;
+    opacity: 0.5;
+    width: 100%;
+    padding: 14px 0 14px 18px;
+    color: #fff;
+    line-height: 26px;
+    border-radius: 5px;
+    margin-top: 20PX;
+}
+
+.sec-text h4 {
+    font-family: 'Montserrat';
+    color: #b6b6ff;
+    margin: 20px 0 17px 0;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.sec-text p {
+    font-family: 'Montserrat';
+    color: #fff;
+    line-height: 26px;
+}
+
+.third-box {
+    border: 0px solid;
+    background: #f7f8fd;
+    box-shadow: 0px 0px 25px 18px #f5f5f5;
+    margin: 35px 0 0 0;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.third-sec h2 {
+    font-family: 'Montserrat';
+    text-align: center;
+    font-style: italic;
+    font-weight: 800;
+    font-size: 40px;
+}
+
+.third-sec h3 {
+    text-align: center;
+    margin: 0px 0 0 0;
+    font-family: 'Montserrat';
+    font-size: 40px;
+}
+
+.third-box img {
+    width: 20%;
+}
+
+.third-box h5 {
+    margin: 10px 0 10px 0px;
+    font-weight: 600;
+    font-family: 'Montserrat';
+    font-size: 18px;
+}
+
+.third-box p {
+    font-family: 'Montserrat';
+}
+
+.forth-text h3 {
+    font-size: 35px;
+    line-height: 49px;
+    margin-bottom: 35px;
+}
+
+.forth-sec {
+    background: url(../images/bg_2.png);
+    float: left;
+    background-size: cover;
+    margin: 60px 0 0 0;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.forth-text {
+    padding: 40px 0 20px 25px;
+    color: #fff;
+    font-family: 'Montserrat';
+}
+
+.two-box {
+    border: 0px solid;
+    height: 184px;
+    width: 100%;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+    .two-box h5 {
+        font-family: 'Montserrat';
+        font-weight: 600;
+        padding: 15px 0 0 0;
+        font-size: 18px;
+    }
+
+.two-box {
+    text-align: center;
+}
+
+.fifth-text ul {
+    margin-top: 26px;
+    margin-left: 18px;
+}
+
+li {
+    font-size: 19px;
+    line-height: 33px;
+}
+
+.sec-img img {
+    width: 560px;
+}
+
+.fifth-sec {
+    padding: 40px 0 40px 0;
+    float: left;
+    width: 100%;
+}
+
+    .fifth-sec h4 {
+        font-weight: 700;
+        font-family: 'Montserrat';
+        margin: 0 0 30px 0;
+        line-height: 30px;
+    }
+
+.link-text a {
+    border: 0px solid;
+    padding: 12px 50px 12px 50px;
+    background: #57c457;
+    margin: 0px 0 0px 3px;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.link-text {
+    text-align: center;
+}
+
+.fifth-sec h1 {
+    margin: 25px 0 0 135px;
+    font-size: 50px;
+    font-weight: 700;
+    font-family: 'Montserrat';
+}
+
+.fifth-sec h2 {
+    margin: 10px 0 20px 135px;
+    font-style: italic;
+    font-family: 'Montserrat';
+}
+
+
+
+
+.sixt-sec {
+    background: url(../images/bg_3.png);
+    float: left;
+    width: 100%;
+    padding: 40px 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.sixt-sec1 h2 {
+    text-align: center;
+    margin: 0px 0px 25px 0;
+    font-size: 50px;
+    font-family: 'Montserrat';
+    color: #fff;
+}
+
+.sixt-sec1 p {
+    text-align: center;
+    font-size: 18px;
+    color: #fff;
+    font-family: 'Montserrat';
+}
+
+.sixt-list li:after {
+    width: 100%;
+    background: #a9a;
+    content: "";
+    position: absolute;
+    height: 1px;
+    left: 18px;
+    bottom: 7px;
+}
+
+.sixt-list ul {
+    list-style: none;
+}
+
+.sixt-list li {
+    padding: 10px 12px 23px 31px;
+    position: relative;
+}
+
+.sixt-list {
+    list-style: none;
+    background: #f5f5f5;
+    width: 75%;
+    margin: 45px auto;
+    padding: 20px 33px 10px 0;
+    border-radius: 5px;
+}
+
+.seven-sec {
+    background: url(../images/bg_4.png);
+    float: left;
+    background-size: cover;
+    padding: 40px 0 26px 0;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+    .seven-sec h2 {
+        font-family: 'Montserrat';
+        margin: 50px 0 0 0px;
+        font-weight: 600;
+        font-size: 40px;
+    }
+
+    .seven-sec p {
+        margin: 20px 0 15px 0px;
+    }
+
+    .seven-sec ul {
+        list-style: none;
+        margin: 0 0 0 11px;
+        font-family: 'Montserrat';
+    }
+
+    .seven-sec li {
+        padding: 0px 0 10px 0;
+    }
+
+.eight-sec {
+    float: left;
+    background: #f5f5f5;
+    width: 100%;
+    padding: 40px 0;
+}
+
+    .eight-sec h2 {
+        text-align: center;
+        font-family: 'Montserrat';
+        padding: 0px 0 0 0;
+        font-weight: 600;
+        margin-bottom: 27px;
+    }
+
+    .eight-sec p {
+        text-align: center;
+        font-family: 'Montserrat';
+    }
+
+.lastform {
+    width: 82%;
+    margin: 0 auto;
+}
+
+.form-group {
+    width: 100%;
+    margin: 0 0 20px 0px;
+}
+
+    .form-group input {
+        height: 55px;
+        margin-bottom: 18px;
+        border-radius: 4px;
+    }
+
+.formff {
+    border-radius: 4px;
+    background: #fff;
+    width: 100%;
+    margin: 50px 0 0 0;
+    padding: 20px 20px 35px 20px;
+}
+
+input.btn {
+    margin: 10px 0 0px 0px;
+    padding: 10px 10px 10px 10px;
+    background: #56c14e;
+    width: 100%;
+    color: #fff;
+    height: 50px;
+    font-weight: bold;
+}
+
+.formff p {
+    text-align: left;
+    font-family: 'Montserrat';
+    margin: 14px 0 10px 0px;
+}
+
+.formff h5 {
+    margin: 0 0 0 0px;
+    font-weight: 700;
+    font-family: 'Montserrat';
+    font-size: 19px;
+}
+
+input#text {
+    background: #f5f5f5;
+}
+
+input#email {
+    background: #f5f5f5;
+}
+
+.boximages {
+    text-align: right;
+    margin: 53px 0 0 0px;
+}
+
+    .boximages img {
+        width: 100%;
+    }
+
+.lasttext-part {
+    float: left;
+    margin-top: 25px;
+}
+
+.alone-text {
+    text-align: center;
+    font-size: 20px;
+    color: #fff;
+    font-family: 'Montserrat';
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.lasttext-part p {
+    padding: 5px 50px 5px 70px;
+    color: #fff;
+    font-family: 'Montserrat';
+}
+
+.two-box {
+    margin: 0px 0 35px 0px;
+    padding: 10px 15px 10px 15px;
+    height: 182px !important;
+}
+
+.lasttext-part h4 {
+    color: #fff;
+    margin: 0 0 10px 70px;
+    font-family: 'Montserrat';
+    font-weight: bold;
+}
+
+footer {
+    background-color: #292929 !important;
+    padding: 35px 18px 30px !important;
+    float: left!important;
+    width: 100%!important;
+    margin-top: 0!important;
+}
+
+.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+    width: 100%;
+}
+
+.copyright {
+    font-size: 92%;
+}
+
+.copyright {
+    width: 100%;
+}
+
+    .copyright p {
+        text-align: center;
+        color: rgba(255, 255, 255, 0.42);
+        font-size: 16px;
+    }
+
+.terms-list {
+    text-align: center;
+}
+
+.terms-list {
+    width: 100%;
+}
+
+    .terms-list ul li {
+        display: inline-block;
+        padding: 0px 10px;
+    }
+
+        .terms-list ul li a {
+            color: #fff;
+            font-size: 15px;
+        }
+
+.product-img {
+    display: block;
+}
+
+.product-imgmob {
+    display: none;
+}
+
+.sectionvidmob {
+    display: none;
+}
+
+.sectionvid {
+    display: block;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+    .sectionvidmob {
+        display: block;
+        clear: left;
+        padding-top: 65px;
+        margin-top: 71px;
+        text-align: center;
+        padding-bottom: 27px;
+    }
+
+    .heroinr li:last-child {
+        display: none;
+    }
+
+    .sectionvid {
+        display: none;
+    }
+
+    .product-img {
+        display: none;
+    }
+
+    .product-imgmob {
+        display: block;
+    }
+
+        .product-imgmob img {
+            width: 100%;
+        }
+
+    .hero-background {
+        background: url(https://funnels.liferenu.com/images/mobos.png);
+        background-size: cover;
+    }
+
+    .hero-text a {
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .link-text a {
+        font-size: 15px;
+    }
+
+    .heroinr .col-xs-3 {
+        padding: 0;
+    }
+
+    .heroinr li {
+        float: left;
+    }
+
+    .hero-img img {
+        width: 100%;
+    }
+
+    .hero-background li {
+        margin-right: 0;
+        float: left;
+        font-size: 11px;
+    }
+
+    .bannerinr {
+        margin-top: 40px;
+    }
+
+    .hero-text {
+        margin: 8px 0px 0 0px;
+        text-align: center;
+    }
+
+        .hero-text h2 {
+            line-height: 40px;
+            font-size: 25px;
+        }
+
+    button {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .btm {
+        width: 100%;
+        float: left;
+    }
+
+    .sec-text {
+        margin: 40px 0 10px 0;
+    }
+
+    .sec-img img {
+        width: 100%;
+    }
+
+    .third-sec h3 {
+        font-size: 30px;
+    }
+
+    .third-sec h2 {
+        font-size: 30px;
+    }
+
+    .forth-sec {
+        margin: 0;
+    }
+
+    .forth-text {
+        padding: 40px 0 20px 0;
+    }
+
+    .fifth-sec h1 {
+        margin: 15px 0 0 0;
+        font-size: 40px;
+    }
+
+    .fifth-sec h2 {
+        margin: 10px 0 20px 0;
+    }
+
+    .fifth-img img {
+        width: 100%;
+    }
+
+    .fifth-text ul {
+        margin-left: 0;
+    }
+
+    .sixt-sec1 h2 {
+        font-size: 30px;
+    }
+
+    .sixt-list {
+        width: 100%;
+    }
+
+        .sixt-list li {
+            padding: 10px 5px 23px 1px;
+        }
+
+        .sixt-list ul {
+            padding-left: 16px;
+        }
+
+        .sixt-list li::after {
+            left: 0;
+        }
+
+    .two-box {
+        height: auto !important;
+    }
+
+    .lasttext-part h4 {
+        margin: 0 0 10px 0px;
+        line-height: 26px;
+    }
+
+    .lasttext-part p {
+        padding: 5px 0px 5px 0px;
+    }
+
+    .seven-sec {
+        background: url(https://funnels.liferenu.com/images/sarah-mobile.png);
+        background-size: cover;
+        color: #fff;
+        margin-top: -7px;
+    }
+
+        .seven-sec h2 {
+            margin: 0px 0 0 0px;
+        }
+
+        .seven-sec ul {
+            padding-left: 0;
+        }
+
+    .lastform {
+        width: 100%;
+    }
+}
+
+
+    </style>
 <div class="container1 white1">
     <div class="salescopy1">
         <div class="full">
