@@ -1,4 +1,22 @@
+<style>
+   
+p {
+    font-size: 20px;
+}
 
+a:focus, a:hover {
+    color: #fff!important;
+    text-decoration: none !important;
+}
+.hero-background li {
+    color: #fff;
+    float: left;
+    font-size: 14px;
+    list-style: none;
+    margin-right: 28px;
+}
+
+.promoted-products-box {
     display: none !important;
 }
 
