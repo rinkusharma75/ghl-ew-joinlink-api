@@ -1,3 +1,15 @@
+
+<?php 
+$uturl = $_SERVER['REQUEST_URI'];
+
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}?>
 <style>
    
 p {
@@ -766,6 +778,32 @@ footer {
 
 
     </style>
+
+	
+<?php
+
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
+
+
+$productnames=array('Female Factor Free Trial');
+$sku=array('FEMALE-FACTOR-FREE-TRIAL');
+$price=array(0);
+$qty=array(1);
+$shipping=array(4.99);
+$subscription=array(10);
+$monthly=array(49);
+$override=array(0);
+$ProdImg = CDN . '/images/sg8.png';
+$ProdImg1 = CDN . '/images/sg8.png';
+
+
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
+
+
+
 <div class="container1 white1">
     <div class="salescopy1">
         <div class="full">
@@ -1159,3 +1197,78 @@ footer {
                 </div>
             </div>
         </div>
+       
+       <script>
+ function saveData() {
+ 
+ var date = new Date();
+    date.setTime(date.getTime()+(1*24*60*60*1000));
+  document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
+  document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
+var fnames = document.getElementById('fname').value;
+var emails = document.getElementById('email').value;
+var utls = '<?= urlencode($utmvar)?>';
+var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;
+ //alert('Data Saved!');
+ addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
+}
+ //alert('SAVED DATA: '+document.cookie);
+</script>
+<?php 
+
+
+$abc = "<script>document.getElementById('fname').value</script>";
+$ccc = "<script>document.getElementById('email').value</script>";
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ft-co-v1';
+
+?>
+<script type="text/javascript">
+// dynamically change the page title.
+jQuery(document).prop('title', 'LIFERENU FEMALE FACTOR');
+</script>
+<script>
+$(document).ready(function(){
+  // Add smooth scrolling to all links
+  $("a").on('click', function(event) {
+
+    // Make sure this.hash has a value before overriding default behavior
+    if (this.hash !== "") {
+      // Prevent default anchor click behavior
+      event.preventDefault();
+
+      // Store hash
+      var hash = this.hash;
+
+      // Using jQuery's animate() method to add smooth page scroll
+      // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+      $('html, body').animate({
+        scrollTop: $(hash).offset().top
+      }, 800, function(){
+   
+        // Add hash (#) to URL when done scrolling (default click behavior)
+        window.location.hash = hash;
+      });
+    } // End if
+  });
+});
+</script>
+<footer>
+        <div class="container">
+            <div class="row">
+                <div class="footer-logo">
+                    <img src="/images/footerlogo.png">
+                </div>
+                <div class="copyright">
+                    <p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
+                </div>
+                <div class="terms-list">
+                    <ul>
+<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+                            <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+  
+
