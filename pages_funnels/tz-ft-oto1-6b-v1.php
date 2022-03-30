@@ -4,8 +4,8 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'FEMALE-FACTOR';
-$ProdName = 'FEMALE FACTOR 6 Bottle';
+$Sku = 'THYROZINE';
+$ProdName = 'THYROZINE 6 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
@@ -487,23 +487,39 @@ display:block;
         
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
-                <div class="man-video1 clearfix">
-<div id="vidalytics_embed_gyQvXc7osyJIYGVB" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+                <div class="man-video clearfix">
+  <div id="vidalytics_embed_yNCdqJ5uUG87p7Rc" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
-y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-if (!vsl){vsl=function(u,cb){
-if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-i.getElementsByTagName("head")[0].appendChild(s);
-};}
-vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_gyQvXc7osyJIYGVB', 'https://quick.vidalytics.com/embeds/t4218U2g/gyQvXc7osyJIYGVB/');
+    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+    if (!vsl){vsl=function(u,cb){
+        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+        i.getElementsByTagName("head")[0].appendChild(s);
+    };}
+    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+})(window, document, 'Vidalytics', 'vidalytics_embed_yNCdqJ5uUG87p7Rc', 'https://quick.vidalytics.com/embeds/t4218U2g/yNCdqJ5uUG87p7Rc/');
 </script>
 
-     </div>
+
+                </div>
 				
-							
+				
+				<div class="mob">
+
+<div id="vidalytics_embed_C9vsao7GYTILBUxQ" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'vidalytics_embed_C9vsao7GYTILBUxQ', 'https://quick.vidalytics.com/embeds/t4218U2g/C9vsao7GYTILBUxQ/player.settings.json');
+</script>
+
+
+
+
+</div>				
             </div>
           
             
@@ -516,8 +532,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                         <img src="/images/OTO1-CTA-b.svg">
                     </div>
                     <div class="you-save">
-<!--                         <img src="/images/6-gluco.png"> -->
-			    <img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">
+                        <img src="/images/6-Bottles2.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
@@ -557,7 +572,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/626/ff-ft-ds-3b-v1">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/547/tz-vid-ds-3b-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -612,7 +627,7 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'mfftfMCoreOffer',
+ 'event': 'TZORDERFORM',
  'firstorder': amount
  });  
  </script>
@@ -632,11 +647,9 @@ localStorage.setItem('tzoto1' , "147.00" );
 
 
  <script>
-			var TIME_TO_SHOW_THINGS = 450; // in seconds
+			var TIME_TO_SHOW_THINGS = 420; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-			var HIDDEN_CONTENT_ID4 = 'headeer';
-			var HIDDEN_CONTENT_ID5= 'mny';
-			 var EMBED_CODE_ID = 'vidalytics_embed_gyQvXc7osyJIYGVB';
+					var EMBED_CODE_ID = 'vidalytics_embed_yNCdqJ5uUG87p7Rc';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -662,7 +675,35 @@ localStorage.setItem('tzoto1' , "147.00" );
 		</script>
 
 
+ <script>
+			var TIME_TO_SHOW_THINGS1 = 420; // in seconds
+          var HIDDEN_CONTENT_ID1 = 'rght';
+		  	var HIDDEN_CONTENT_ID4 = 'headeer';
+			var HIDDEN_CONTENT_ID5= 'mny';
+			var EMBED_CODE_ID1 = 'vidalytics_embed_C9vsao7GYTILBUxQ';
+			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
+			function checkVideoTime1() {
+				var embeds = (_vidalytics || {}).embeds || {};
+				if (embeds[EMBED_CODE_ID1]) {
+					var player1 = embeds[EMBED_CODE_ID1].player || {};
+					if (player1.getCurrentVideoTime) {
+						var currentTime1 = player1.getCurrentVideoTime();
+						if (currentTime1 >= TIME_TO_SHOW_THINGS1) {
+							showHiddenItem1();
+							return;
+						}
+					}
+				}
+				setTimeout(checkVideoTime1, 1000);
+			}
+			checkVideoTime1();
+
+			function showHiddenItem1() {
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+						 $('#manframs').addClass('expand');
+			}
+		</script>
   
 <?php
 # Just add this php code to create the buy button
