@@ -787,8 +787,8 @@ footer {
     unset($_SESSION['cartcount']);
 
 
-$productnames=array('Female Factor Free Trial');
-$sku=array('FEMALE-FACTOR-FREE-TRIAL');
+$productnames=array('THRYOZINE Free Trial');
+$sku=array('THRYOZINE-FREE-TRIAL');
 $price=array(0);
 $qty=array(1);
 $shipping=array(4.99);
