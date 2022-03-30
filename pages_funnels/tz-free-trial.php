@@ -1,23 +1,4 @@
-<style>
-    
 
-p {
-    font-size: 20px;
-}
-
-a:focus, a:hover {
-    color: #fff!important;
-    text-decoration: none !important;
-}
-.hero-background li {
-    color: #fff;
-    float: left;
-    font-size: 14px;
-    list-style: none;
-    margin-right: 28px;
-}
-
-.promoted-products-box {
     display: none !important;
 }
 
@@ -60,7 +41,7 @@ button {
 
 .hero-background {
     float: left;
-    background: url(../images/hero-banner.png);
+    background: url(/images/hero-banner.png);
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
     width: 100%;
@@ -230,7 +211,7 @@ button {
 }
 
 .forth-sec {
-    background: url(../images/bg_2.png);
+    background: url(/images/bg_2.png);
     float: left;
     background-size: cover;
     margin: 60px 0 0 0;
@@ -324,7 +305,7 @@ li {
 
 
 .sixt-sec {
-    background: url(../images/bg_3.png);
+    background: url(/images/bg_3.png);
     float: left;
     width: 100%;
     padding: 40px 0;
@@ -376,7 +357,7 @@ li {
 }
 
 .seven-sec {
-    background: url(../images/bg_4.png);
+    background: url(/images/bg_4.png);
     float: left;
     background-size: cover;
     padding: 40px 0 26px 0;
@@ -889,7 +870,7 @@ footer {
 
                     <div class="col-md-5">
                         <div class="sec-img">
-                            <img src="images/side-img.png" />
+                            <img src="/images/side-img-tz.png" />
                         </div>
                     </div>
                 </div>
@@ -1015,7 +996,7 @@ footer {
                     <div class="col-md-6">
                         <div class="fifth-img">
                             <br /><br />
-                            <img src="images/THYROZINE.png" />
+                            <img src="/images/THYROZINE-tz.png" />
                         </div>
                     </div>
                     <div class="col-md-6">
@@ -1136,7 +1117,7 @@ footer {
                     <div class="lastform">
                         <div class="col-md-6">
                             <div class="boximages">
-                                <img src="images/THYROZINE.png" />
+                                <img src="/images/THYROZINE-tz.png" />
                             </div>
                         </div>
                         <div class="col-md-6">
