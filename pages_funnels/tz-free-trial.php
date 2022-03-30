@@ -59,7 +59,7 @@ button {
 
 .hero-background {
     float: left;
-    background: url(/images/hero-banner.png);
+    background: url(/images/hero-banner-tz.png);
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
     width: 100%;
@@ -229,7 +229,7 @@ button {
 }
 
 .forth-sec {
-    background: url(/images/bg_2.png);
+    background: url(/images/bg_2-tz.png);
     float: left;
     background-size: cover;
     margin: 60px 0 0 0;
@@ -323,7 +323,7 @@ li {
 
 
 .sixt-sec {
-    background: url(/images/bg_3.png);
+    background: url(/images/bg_3-tz.png);
     float: left;
     width: 100%;
     padding: 40px 0;
@@ -375,7 +375,7 @@ li {
 }
 
 .seven-sec {
-    background: url(/images/bg_4.png);
+    background: url(/images/bg_4-tz.png);
     float: left;
     background-size: cover;
     padding: 40px 0 26px 0;
