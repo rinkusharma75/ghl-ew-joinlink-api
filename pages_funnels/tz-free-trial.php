@@ -76,7 +76,7 @@ button {
 
 .hero-background {
     float: left;
-    background: url(/images//hero-banner.png);
+    background: url(/images/hero-banner-tz.png);
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
     width: 100%;
@@ -162,7 +162,7 @@ button {
 .second-sec {
     /*background: gray;
     float: left;*/
-    background-image: url(/images//sec-2-bg.png);
+    background-image: url(/images/sec-2-bg-tz.png);
     width: 100%;
     padding: 15px 0px 50px 0;
     background-position: center center;
@@ -356,7 +356,7 @@ li {
 
 
 .sixt-sec {
-    background: url(/images//bg_3.png);
+    background: url(/images/bg_3-tz.png);
     float: left;
     width: 100%;
     padding: 40px 0;
@@ -410,7 +410,7 @@ li {
 }
 
 .seven-sec {
-    background: url(/images//bg_4.png);
+    background: url(/images/bg_4-tz.png);
     float: left;
     background-size: cover;
     padding: 40px 0 26px 0;
