@@ -12,6 +12,10 @@ if(strpos($uturl, '?') !== false){
 }?>
 <style>
    
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&amp;display=swap');
+
+
+
 p {
     font-size: 20px;
 }
@@ -20,6 +24,7 @@ a:focus, a:hover {
     color: #fff!important;
     text-decoration: none !important;
 }
+
 .hero-background li {
     color: #fff;
     float: left;
@@ -71,7 +76,7 @@ button {
 
 .hero-background {
     float: left;
-    background: url(/images/hero-banner-tz.png);
+    background: url(/images//hero-banner.png);
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
     width: 100%;
@@ -82,7 +87,7 @@ button {
 .third-sec {
     float: left;
     width: 100%;
-    padding: 40px 0;
+    padding: 80px 0;
 }
 
 .product-img img {
@@ -132,7 +137,7 @@ button {
         font-weight: bold;
         font-size: 18px;
         text-decoration: none;
-        text-transform:uppercase;
+        text-transform: uppercase;
     }
 
     .hero-text p {
@@ -155,10 +160,13 @@ button {
 }
 
 .second-sec {
-    background: gray;
-    float: left;
+    /*background: gray;
+    float: left;*/
+    background-image: url(/images//sec-2-bg.png);
     width: 100%;
-    padding: 0 0px 0 0;
+    padding: 15px 0px 50px 0;
+    background-position: center center;
+    background-size: cover;
 }
 
 .sec-text {
@@ -168,6 +176,8 @@ button {
     .sec-text h2 {
         color: #fff;
         font-size: 34px;
+        font-weight: 400;
+        line-height: 1.3;
     }
 
 .geybg {
@@ -214,9 +224,10 @@ button {
 
 .third-sec h3 {
     text-align: center;
-    margin: 0px 0 0 0;
+    margin: 0px 100px 0px 100px;
     font-family: 'Montserrat';
     font-size: 40px;
+    font-weight: 300;
 }
 
 .third-box img {
@@ -235,23 +246,31 @@ button {
 }
 
 .forth-text h3 {
-    font-size: 35px;
-    line-height: 49px;
-    margin-bottom: 35px;
+    font-size: 40px;
+    line-height: 1.3;
+    font-weight: 400;
+    color: #000;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.forth-text p {
+    color: #000;
 }
 
 .forth-sec {
-    background: url(/images/bg_2-tz.png);
+    background-color: #F4F4F4;
     float: left;
     background-size: cover;
-    margin: 60px 0 0 0;
+    /*margin: 60px 0 0 0;*/
     width: 100%;
     background-repeat: no-repeat;
     background-size: cover;
+    padding: 40px 0;
 }
 
 .forth-text {
-    padding: 40px 0 20px 25px;
+    /*padding: 40px 0 20px 25px;*/
     color: #fff;
     font-family: 'Montserrat';
 }
@@ -320,8 +339,8 @@ li {
 
 .fifth-sec h1 {
     margin: 25px 0 0 135px;
-    font-size: 50px;
-    font-weight: 700;
+    font-size: 40px;
+    font-weight: bold;
     font-family: 'Montserrat';
 }
 
@@ -329,13 +348,15 @@ li {
     margin: 10px 0 20px 135px;
     font-style: italic;
     font-family: 'Montserrat';
+    font-size: 40px;
+    line-height: 1.3;
 }
 
 
 
 
 .sixt-sec {
-    background: url(/images/bg_3-tz.png);
+    background: url(/images//bg_3.png);
     float: left;
     width: 100%;
     padding: 40px 0;
@@ -346,9 +367,11 @@ li {
 .sixt-sec1 h2 {
     text-align: center;
     margin: 0px 0px 25px 0;
-    font-size: 50px;
+    font-size: 40px;
     font-family: 'Montserrat';
     color: #fff;
+    font-weight: 300;
+    line-height: 1.3;
 }
 
 .sixt-sec1 p {
@@ -387,7 +410,7 @@ li {
 }
 
 .seven-sec {
-    background: url(/images/bg_4-tz.png);
+    background: url(/images//bg_4.png);
     float: left;
     background-size: cover;
     padding: 40px 0 26px 0;
@@ -398,24 +421,26 @@ li {
 
     .seven-sec h2 {
         font-family: 'Montserrat';
-        margin: 50px 0 0 0px;
-        font-weight: 600;
-        font-size: 40px;
+        margin: 50px 0px 0 0px;
+        font-weight: 400;
+        font-size: 35px;
+        line-height: 1.3;
     }
 
     .seven-sec p {
-        margin: 20px 0 15px 0px;
+        margin: 10px 0 10px 0px;
     }
 
     .seven-sec ul {
-        list-style: none;
-        margin: 0 0 0 11px;
-        font-family: 'Montserrat';
+       list-style: none;
+    margin: 0;
+    font-family: 'Montserrat';
+    padding: 0;
     }
 
-    .seven-sec li {
+    /*.seven-sec li {
         padding: 0px 0 10px 0;
-    }
+    }*/
 
 .eight-sec {
     float: left;
@@ -428,7 +453,7 @@ li {
         text-align: center;
         font-family: 'Montserrat';
         padding: 0px 0 0 0;
-        font-weight: 600;
+        font-weight: 400;
         margin-bottom: 27px;
     }
 
@@ -491,7 +516,10 @@ input#text {
 input#email {
     background: #f5f5f5;
 }
+input#fname { 
+    background: #f5f5f5;
 
+}
 .boximages {
     text-align: right;
     margin: 53px 0 0 0px;
@@ -597,6 +625,21 @@ footer {
 }
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
+    .one-sec .sec-text h2 {
+            margin-bottom: 30px;
+    }
+    .one-sec {
+        margin-bottom: 30px;
+}
+    .spc-div {
+        height: 0 !important;
+    }
+
+    .fifth-img {
+        margin-top: 0!important;
+        margin-bottom: 30px!important;
+    }
+
     .sectionvidmob {
         display: block;
         clear: left;
@@ -634,10 +677,11 @@ footer {
     .hero-text a {
         font-size: 15px;
         width: 100%;
+            padding: 10px 30px 10px 30px;
     }
 
     .link-text a {
-        font-size: 15px;
+        font-size: 8px;
     }
 
     .heroinr .col-xs-3 {
@@ -692,6 +736,7 @@ footer {
 
     .third-sec h3 {
         font-size: 30px;
+        margin: 0;
     }
 
     .third-sec h2 {
@@ -777,6 +822,52 @@ footer {
 }
 
 
+.imgg-text p {
+    font-family: 'Montserrat';
+    color: #fff;
+    line-height: 26px;
+}
+
+.spc-div {
+    height: 460px;
+}
+
+.fifth-img {
+    margin-top: 150px;
+}
+
+.four-head {
+    /*padding: 40px 0 20px 0px;*/
+}
+
+.one-sec .sec-text h2 {
+    color: #000;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.one-sec .sec-text p {
+    font-family: 'Montserrat';
+    color: #000;
+    line-height: 26px;
+    font-weight: 400;
+}
+
+.f-imgg img {
+    width: 100%;
+}
+.arrow-cir-icon {
+    font-size:48px;
+    color:#d78823;
+}
+.icon-para {
+    display:flex;
+}
+    .icon-para i {
+        padding-right:10px;
+        padding-top:3px;
+    }
     </style>
 
 	
@@ -811,12 +902,12 @@ $ProdImg1 = CDN . '/images/sg8.png';
                 <div class="container">
                     <div class="heroinr">
                         <div class="row">
-                            <div class="col-md-5 col-xs-4">
+                            <div class="">
                                 <div class="hero-img">
-                                    <!--   <img src="https://funnels.liferenu.com/images/logofree.svg">-->
+                                    <!--<img src="https://funnels.liferenu.com/images/logofree.svg">-->
                                 </div>
                             </div>
-                            <div class="col-md-7 col-xs-8">
+                            <div class="col-md-12 col-xs-12">
                                 <ul>
                                     <li>
                                         <img src="https://funnels.liferenu.com/images/customer-serviceff.png">
@@ -837,7 +928,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
                                 <div class="col-md-7">
                                     <div class="hero-text">
                                         <h2>LIMITED TIME ONLY: Get a FREE Bottle of Our 
-                   <br />
+                                               <br />
                                             <font style="font-weight: 300; font-size: 32px;"> #1-Selling Thyroid Formula Known For Its Ability To Maximize Your Metabolism And Remove The BioChemical  Blockages That’s Keeping You From Losing Weight  ($89.00 Value)</font></h2>
 
                                         <div class="product-imgmob">
@@ -866,20 +957,36 @@ $ProdImg1 = CDN . '/images/sg8.png';
                 </div>
             </div>
 
-            <div class="second-sec">
+            <div class="one-sec">
                 <div class="container">
-                    <div class="col-md-7">
+                    <div class="col-md-6">
+                        <div class="sec-img">
+                            <img src="/images/every-img-tz.png" />
+                        </div>
+                    </div>
+                    <div class="col-md-6">
                         <div class="sec-text">
                             <h2>Could Everyday Chemicals Be Keeping You From Losing Weight?</h2>
-
-                            <div class="geybg">
-                                <p>
-                                    Experts agree that healthy thyroid hormones are vital for weight loss.
-        But what happens when you’re making plenty of thyroid hormones and your body can’t use them?
+                            <div class="">
+                                <p class="icon-para">
+                                   <i class="fa fa-arrow-circle-right arrow-cir-icon"></i> Experts agree that healthy thyroid hormones are vital for weight loss.
+                            But what happens when you’re making plenty of thyroid hormones and your body can’t use them?
                                 </p>
-                                <p>So what is a Biochemical Blockage?</p>
-
+                                <p class="icon-para">
+                                   <i class="fa fa-arrow-circle-right arrow-cir-icon"></i>So what is a Biochemical Blockage?</p>
                             </div>
+                           
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="second-sec">
+                <div class="container">
+                    <div class="col-md-12">
+                        <div class="sec-text">
+                            
                             <h4>You gain weight. </h4>
                             <p>
                             </p>
@@ -906,10 +1013,9 @@ $ProdImg1 = CDN . '/images/sg8.png';
              Luckily, new research suggests that there is a simple and easy way to protect your thyroid hormones and your metabolism. 
 
              <p>
-                 A way to block these rouge chemicals, enhance thyroid function and boost your metabolism. 
-
-     <p>
-         Using nothing more than a few unique and highly potent herbs.
+                 A way to block these rouge chemicals, enhance thyroid function and boost your metabolism. </p>
+                             <p>
+                                    Using nothing more than a few unique and highly potent herbs.
 
     <p>
         Here at LIFERENU, we’ve taken that science to heart…
@@ -920,15 +1026,21 @@ $ProdImg1 = CDN . '/images/sg8.png';
   <p>
       We call it THYROZINE.<p>
 
-                            <p>And it works by supporting healthy thyroid hormone function while at the same time blocking the actions of these thyroid disrupting chemicals. </p>
+                                <p>And it works by supporting healthy thyroid hormone function while at the same time blocking the actions of these thyroid disrupting chemicals. </p>
+
+    
                         </div>
                     </div>
 
-                    <div class="col-md-5">
+                   <!-- <div class="col-md-5">
                         <div class="sec-img">
-                            <img src="/images/side-img-tz.png" />
+                         
+
+                            <div class="imgg-text">
+                               
+                            </div>
                         </div>
-                    </div>
+                    </div>-->
                 </div>
             </div>
 
@@ -972,9 +1084,15 @@ $ProdImg1 = CDN . '/images/sg8.png';
 
             <div class="forth-sec">
                 <div class="container">
-                    <div class="col-md-8">
-                        <div class="forth-text">
+                    <div class="row align-items-center">
+                    <div class="col-md-12">
+                        <div class="forth-text four-head">
                             <h3>So… What Would The “Perfect” Thyroid And Metabolism Support Formula Look Like?</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-6 ">
+                        <div class="forth-text">
+                            <!--  <h3>So… What Would The “Perfect” Thyroid And Metabolism Support Formula Look Like?</h3>-->
 
                             <p>
                                 Last year we launched a revolutionary thyroid supplement that sent shockwaves through the fitness and healthcare industry. 
@@ -1003,6 +1121,27 @@ $ProdImg1 = CDN . '/images/sg8.png';
       that turns the tables on everything we thought we knew.
                             </p>
 
+                          
+
+                        </div>
+                    </div>
+                    <div class="col-md-6 ">
+                        <div class="f-imgg">
+                            <img src="/images/four-side-1-tz.png" />
+                        </div>
+                        </div>
+                        </div>
+                     <div class="row align-items-center mt-5">
+                        <div class="col-md-6 ">
+                        <div class="f-imgg">
+                            <img src="/images/four-side-1-tz.png" />
+                        </div>
+                        </div>
+                       <div class="col-md-6 ">
+                        <div class="forth-text">
+                            <!--  <h3>So… What Would The “Perfect” Thyroid And Metabolism Support Formula Look Like?</h3>-->
+
+                           
                             <p>
                                 We painstakingly fortified and upgraded key components of our original formula by scouring the 
     medical research and finding breakthrough science that made our formula better.
@@ -1012,8 +1151,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
                                 We also added new and more powerful ingredients backed by the most recent and most rigorous double-blind, placebo-controlled 
     clinical studies in existence.
                             </p>
-
-                            <p>
+                              <p>
                                 Reconfirming our dosages to match what scientists say is NOW the most clinically effective dose. 
     That way, you know exactly what you’re getting and the scientifically proven reason why.
                             </p>
@@ -1036,22 +1174,25 @@ $ProdImg1 = CDN . '/images/sg8.png';
                             </p>
                             <p>…and we did just that.</p>
 
+
                         </div>
                     </div>
-                    <div class="col-md-4">
-                        <div class="forth-text">
-                        </div>
-                    </div>
+                    
+                      
+                     </div> 
                 </div>
             </div>
 
             <div class="fifth-sec">
                 <div class="container">
                     <h1>THYROZINE</h1>
-                    <h2>The Most-Advanced Thyroid Support And <br />Hormone Protection Supplement On The Planet</h2>
+                    <h2>The Most-Advanced Thyroid Support And
+                        <br />
+                        Hormone Protection Supplement On The Planet</h2>
                     <div class="col-md-6">
                         <div class="fifth-img">
-                            <br /><br />
+                            <br />
+                            <br />
                             <img src="/images/THYROZINE-tz.png" />
                         </div>
                     </div>
@@ -1126,7 +1267,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
 
             <div class="seven-sec">
                 <div class="container">
-                    <div class="col-md-6">
+                    <div class="col-md-8">
                         <h2>It’s Time To Lose Weight And Feel Your Best By Protecting Your Thyroid And Optimizing Your Metabolism</h2>
                         <p>
                             THYROZINE is scientifically optimized to protect you from Biochemical Blockages and make your metabolism faster and more efficient.
@@ -1197,6 +1338,76 @@ $ProdImg1 = CDN . '/images/sg8.png';
                 </div>
             </div>
         </div>
+
+
+        <script>
+            function saveData() {
+ 
+                var date = new Date();
+                date.setTime(date.getTime()+(1*24*60*60*1000));
+                document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
+                document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
+                var fnames = document.getElementById('fname').value;
+                var emails = document.getElementById('email').value;
+                var utls = '1';
+                var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;
+                //alert('Data Saved!');
+                addItemform('jsondata1', fulls );  openModal('https://funnels.liferenu.com/news/626/vsl_optin_ns.php');
+            }
+            //alert('SAVED DATA: '+document.cookie);
+        </script>
+        <script type="text/javascript">
+            // dynamically change the page title.
+            jQuery(document).prop('title', 'LIFERENU FEMALE FACTOR');
+        </script>
+        <script>
+            $(document).ready(function(){
+                // Add smooth scrolling to all links
+                $("a").on('click', function(event) {
+
+                    // Make sure this.hash has a value before overriding default behavior
+                    if (this.hash !== "") {
+                        // Prevent default anchor click behavior
+                        event.preventDefault();
+
+                        // Store hash
+                        var hash = this.hash;
+
+                        // Using jQuery's animate() method to add smooth page scroll
+                        // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+                        $('html, body').animate({
+                            scrollTop: $(hash).offset().top
+                        }, 800, function(){
+   
+                            // Add hash (#) to URL when done scrolling (default click behavior)
+                            window.location.hash = hash;
+                        });
+                    } // End if
+                });
+            });
+        </script>
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="footer-logo">
+                        <img src="https://funnels.liferenu.com/images/footerlogo.png">
+                    </div>
+                    <div class="copyright">
+                        <p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
+                    </div>
+                    <div class="terms-list">
+                        <ul>
+                            <li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>
+                            |
+                            <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+</div>
        
        <script>
  function saveData() {
@@ -1252,7 +1463,7 @@ $(document).ready(function(){
   });
 });
 </script>
-<footer>
+<!--footer>
         <div class="container">
             <div class="row">
                 <div class="footer-logo">
@@ -1269,6 +1480,6 @@ $(document).ready(function(){
                 </div>
             </div>
         </div>
-    </footer>
+    </footer-->
   
 
