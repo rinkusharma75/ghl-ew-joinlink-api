@@ -14,7 +14,9 @@ if(strpos($uturl, '?') !== false){
    
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&amp;display=swap');
 
-
+p,li,a,h1,h2,h3,h4,h5,h6{
+font-family: 'Montserrat';
+}
 
 p {
     font-size: 20px;
