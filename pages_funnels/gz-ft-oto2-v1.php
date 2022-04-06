@@ -119,7 +119,45 @@ span.undervideo {
     outline: none;
     background-color: rgb(27, 30, 36);
 }
-
+.sale_prices {
+  margin-bottom: 35px;
+}
+.sale_prices h2 {
+  text-align: center;
+  font-size: 32px;
+  background: linear-gradient( 74.29deg, #0c78dd 5.84%, #0c78dd8f 53.81%, rgba(13, 120, 221, 0.49) 95.96%);
+  color: #fff;
+  padding: 9px 0px;
+  font-weight: 600;
+}
+.pros {
+  position: relative;
+}
+.pros p:first-child {
+  color: #f00;
+}
+.pros p {
+  color: #51a123;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 0;
+}
+.cut-line {
+  position: absolute;
+  top: 16%;
+  left: 23%;
+  border: 2px solid #0c78dd;
+  width: 58%;
+  transform: rotate( -4deg);
+  text-align: center;
+}
+.pros h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
 .liferenu-logo {
     text-align: center;
     margin-bottom: 20px;
@@ -497,7 +535,7 @@ width:100%;
                          <div class="bottle-img">
                              <img src="/images/gl6.png">
                          </div>
-                         <div class="price">
+                         <!--div class="price">
                              <h3>$29.99/Each</h3>
                          </div>
                           <div class="price-red twored">
@@ -506,8 +544,15 @@ width:100%;
                          
                          <div class="sale_price">
                            <h3>Sale Price: $179.94</h3>  
-                         </div>
-                         
+                         </div-->
+                         <div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
                         <div class="yes-add">
 				<button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
@@ -528,7 +573,7 @@ width:100%;
                          <div class="bottle3-img">
                              <img src="/images/gl3.png">
                          </div>
-                         <div class="price">
+                         <!--div class="price">
                              <h3>$34.99/Each</h3>
                          </div>
                            <div class="price-red thired">
@@ -536,8 +581,15 @@ width:100%;
                          </div>
                            <div class="sale_price">
                            <h3>Sale Price: $104.97</h3>  
-                         </div>
-                         
+                         </div-->
+                         <div class="sale_prices">
+                            <h2>$34.99/Bottle</h2>
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $267</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $104.97 </p>
+                   <h3>Today's Savings: $162</h3></div>
                         <div class="yes-add">
 										<button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
@@ -566,12 +618,24 @@ width:100%;
                          <div class="bottle1-img">
                              <img src="/images/gl1.png">
                          </div>
-                         <div class="price oneprices">
+                         <!--div class="price oneprices">
                              <h3>$49.99</h3>
                          </div>
                             <div class="sale_price">
                            <h3>Sale Price: $49.99</h3>  
-                         </div>
+                         </div-->
+						 
+						 <div class="sale_prices">
+                            <h2>$49.99/Bottle</h2>
+							
+                        </div>
+						
+						<div class="pros">
+						<p>Regular Price: $89</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $49.99 </p>
+                   <h3>Today's Savings: $39</h3></div>
+				   
                         <div class="yes-add">
 						                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
 
@@ -597,7 +661,7 @@ width:100%;
                          <div class="bottle-img">
                              <img src="/images/gl6.png">
                          </div>
-                         <div class="price">
+                         <!--div class="price">
                              <h3>$29.99/Each</h3>
                          </div>
                           <div class="price-red twored">
@@ -605,7 +669,16 @@ width:100%;
                          </div>
                             <div class="sale_price">
                            <h3>Sale Price: $179.94</h3>  
-                         </div>
+                         </div-->
+						 
+						 <div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
                         <div class="yes-add">
 				<button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
@@ -626,7 +699,7 @@ width:100%;
                          <div class="bottle3-img">
                              <img src="/images/gl3.png">
                          </div>
-                         <div class="price">
+                         <!--div class="price">
                              <h3>$34.99/Each</h3>
                          </div>
                            <div class="price-red thired">
@@ -634,7 +707,16 @@ width:100%;
                          </div>
                           <div class="sale_price">
                            <h3>Sale Price: $104.97</h3>  
-                         </div>
+                         </div-->
+						 
+						 <div class="sale_prices">
+                            <h2>$34.99/Bottle</h2>
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $267</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $104.97 </p>
+                   <h3>Today's Savings: $162</h3></div>
                         <div class="yes-add">
 										<button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
