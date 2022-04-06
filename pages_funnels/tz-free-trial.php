@@ -1129,7 +1129,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
                     </div>
                     <div class="col-md-6 ">
                         <div class="f-imgg">
-                            <img src="/images/four-side-1-tz.png" />
+                            <img src="/images/lfdrte.png" />
                         </div>
                         </div>
                         </div>
