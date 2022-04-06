@@ -860,8 +860,11 @@ footer {
     width: 100%;
 }
 .arrow-cir-icon {
-    font-size:48px;
+  
     color:#d78823;
+	font-size: 26px;
+
+margin-top: -2px;
 }
 .icon-para {
     display:flex;
