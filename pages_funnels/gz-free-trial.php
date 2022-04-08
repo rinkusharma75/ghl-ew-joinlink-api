@@ -911,8 +911,8 @@ footer {
     unset($_SESSION['cartcount']);
 
 
-$productnames=array('THRYOZINE Free Trial');
-$sku=array('THRYOZINE-FREE-TRIAL');
+$productnames=array('GLUCOZINE FREE TRIAL');
+$sku=array('GLUCOZINE-FREE-TRIAL');
 $price=array(0);
 $qty=array(1);
 $shipping=array(4.99);
@@ -1489,7 +1489,7 @@ var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;
 
 $abc = "<script>document.getElementById('fname').value</script>";
 $ccc = "<script>document.getElementById('email').value</script>";
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ft-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-ft-co-v1';
 
 ?>
 <script type="text/javascript">
