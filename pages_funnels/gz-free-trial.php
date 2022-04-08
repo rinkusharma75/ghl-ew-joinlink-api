@@ -999,7 +999,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
                     <div class="row align-items-center">
                         <div class="col-md-6">
                             <div class="sec-img">
-                                <img src="images/every-img.png" />
+                                <img src="/images/every-img-gx.png" />
                             </div>
                         </div>
                         <div class="col-md-6">
