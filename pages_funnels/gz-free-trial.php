@@ -540,7 +540,7 @@ input#fname {
     font-weight: 600;
     margin-bottom: 30px;
 }
-
+.one-sec{clear:both;}
 .lasttext-part p {
     padding: 5px 50px 5px 70px;
     color: #fff;
@@ -633,6 +633,7 @@ footer {
     }
     .one-sec {
         margin-bottom: 30px;
+		
 }
     .spc-div {
         height: 0 !important;
@@ -999,7 +1000,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
                     <div class="row align-items-center">
                         <div class="col-md-6">
                             <div class="sec-img">
-                                <img src="/images/every-img-gx.png" />
+                                <img src="/images/every-img-gz.png" />
                             </div>
                         </div>
                         <div class="col-md-6">
