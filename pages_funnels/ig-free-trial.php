@@ -61,7 +61,7 @@ button {
 
 .hero-background {
     float: left;
-    background: url(../images/ig-hero-banner.png);
+    background: url(/images/ig-hero-banner.png);
     padding: 40px 0 30px 0;
     margin: 0px 0 0 0;
     width: 100%;
@@ -147,7 +147,7 @@ button {
 .second-sec {
     /*background: gray;
     float: left;*/
-    background-image: url(../images/ig-sec-2-bg.png);
+    background-image: url(/images/ig-sec-2-bg.png);
     width: 100%;
     padding: 15px 0px 50px 0;
     background-position: center center;
@@ -341,7 +341,7 @@ li {
 
 
 .sixt-sec {
-    background: url(../images/ig-bg_3.png);
+    background: url(/images/ig-bg_3.png);
     float: left;
     width: 100%;
     padding: 40px 0;
@@ -395,7 +395,7 @@ li {
 }
 
 .seven-sec {
-    background: url(../images/ig-bg_4.png);
+    background: url(/images/ig-bg_4.png);
     float: left;
     background-size: cover;
     padding: 40px 0 26px 0;
@@ -939,7 +939,7 @@ footer {
                     <div class="row align-items-center">
                     <div class="col-md-6">
                         <div class="sec-img">
-                            <img src="images/ig-every-img.png" />
+                            <img src="/images/ig-every-img.png" />
                         </div>
                     </div>
                     <div class="col-md-6">
@@ -1076,14 +1076,14 @@ footer {
                     </div>
                     <div class="col-md-6 ">
                         <div class="f-imgg">
-                            <img src="images/ig-four-side-1.png" />
+                            <img src="/images/ig-four-side-1.png" />
                         </div>
                         </div>
                         </div>
                      <div class="row align-items-center mt-5">
                         <div class="col-md-6 ">
                         <div class="f-imgg">
-                            <img src="images/ig-four-side-2.png" />
+                            <img src="/images/ig-four-side-2.png" />
                         </div>
                         </div>
                        <div class="col-md-6 ">
@@ -1134,7 +1134,7 @@ footer {
                         <div class="fifth-img">
                             <br />
                             <br />
-                            <img src="images/ig-IGNITE.png" />
+                            <img src="/images/ig-IGNITE.png" />
                         </div>
                     </div>
                     <div class="col-md-6">
@@ -1245,7 +1245,7 @@ footer {
                     <div class="lastform">
                         <div class="col-md-6">
                             <div class="boximages">
-                                <img src="images/ig-IGNITE.png" />
+                                <img src="/images/ig-IGNITE.png" />
                             </div>
                         </div>
                         <div class="col-md-6">
