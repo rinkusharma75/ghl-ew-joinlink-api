@@ -261,6 +261,9 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 648){
         $funnelFlow = array('tz-ft-oto1-6b-v1','gz-ft-oto2-v1','tz-ft-oc-v1');
         }
+	if($FunnelId == 652){
+        $funnelFlow = array('ig-ft-oto1-6b-v1','igpm-igft-oto2-v1','ig-ft-oc-v1');
+        }
 	# End funnel flows  
 	########################
 	
