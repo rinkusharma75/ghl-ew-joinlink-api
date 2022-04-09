@@ -573,7 +573,7 @@ width:100%;
                         <div class="bottle-img">
                             <img src="/images/6-Bottles-thyrozine.png">
                         </div>
-                        <div class="price">
+                        <!--div class="price">
                             <h3>$29.99/Each</h3>
                         </div>
                         <div class="price-red twored">
@@ -581,7 +581,15 @@ width:100%;
                         </div>
                         <div class="sale_prices">
                             <h2>Sale Price: $179.94</h2>
+                        </div-->
+						<div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
                         </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
                         <div class="yes-add">
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
@@ -602,7 +610,7 @@ width:100%;
                         <div class="bottle3-img">
                             <img src="/images/3-Bottles-thyrozine.png">
                         </div>
-                        <div class="price">
+                        <!--div class="price">
                             <h3>$34.99/Each</h3>
                         </div>
                         <div class="price-red thired">
@@ -610,7 +618,16 @@ width:100%;
                         </div>
                         <div class="sale_prices">
                             <h2>Sale Price: $104.97</h2>
+                        </div-->
+						
+						<div class="sale_prices">
+                            <h2>$34.99/Bottle</h2>
                         </div>
+						<div class="pros">
+						<p>Regular Price: $267</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $104.97 </p>
+                   <h3>Today's Savings: $162</h3></div>
                         <div class="yes-add">
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
@@ -639,12 +656,22 @@ width:100%;
                         <div class="bottle1-img">
                             <img src="/images/1-Bottles-thyrozine.png">
                         </div>
-                        <div class="price oneprices">
+                        <!--div class="price oneprices">
                             <h3>$49.99</h3>
                         </div>
                         <div class="sale_prices">
                             <h2>Sale Price: $49.99</h2>
+                        </div-->
+						
+						<div class="sale_prices">
+                            <h2>$49.99/Bottle</h2>
+							
                         </div>
+						<div class="pros">
+						<p>Regular Price: $89</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $49.99 </p>
+                   <h3>Today's Savings: $39</h3></div>
                         <div class="yes-add">
                             <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
 
@@ -670,7 +697,7 @@ width:100%;
                             <div class="bottle-img">
                                 <img src="/images/6-Bottles-thyrozine.png">
                             </div>
-                            <div class="price">
+                            <!--div class="price">
                                 <h3>$29.99/Each</h3>
                             </div>
                             <div class="price-red twored">
@@ -678,7 +705,15 @@ width:100%;
                             </div>
                              <div class="sale_prices">
                             <h2>Sale Price: $179.94</h2>
+                        </div-->
+						<div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
                         </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
                             <div class="yes-add">
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
@@ -699,7 +734,7 @@ width:100%;
                             <div class="bottle3-img">
                                 <img src="/images/3-Bottles-thyrozine.png">
                             </div>
-                            <div class="price">
+                            <!--div class="price">
                                 <h3>$34.99/Each</h3>
                             </div>
                             <div class="price-red thired">
@@ -707,7 +742,16 @@ width:100%;
                             </div>
                              <div class="sale_prices">
                             <h2>Sale Price: $104.97</h2>
+                        </div-->
+						
+						<div class="sale_prices">
+                            <h2>$34.99/Bottle</h2>
                         </div>
+						<div class="pros">
+						<p>Regular Price: $267</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $104.97 </p>
+                   <h3>Today's Savings: $162</h3></div>
                             <div class="yes-add">
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
