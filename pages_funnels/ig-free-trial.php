@@ -1,3 +1,14 @@
+<?php 
+$uturl = $_SERVER['REQUEST_URI'];
+
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}?>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300&amp;display=swap');
 
@@ -873,6 +884,28 @@ footer {
     text-align:center;
 }
 </style>
+<?php
+
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
+
+
+$productnames=array('Ignite Free Trial');
+$sku=array('IGNITE-FREE-TRIAL');
+$price=array(0);
+$qty=array(1);
+$shipping=array(4.99);
+$subscription=array(21);
+$monthly=array(49);
+$override=array(0);
+$ProdImg = CDN . '/images/sg8.png';
+$ProdImg1 = CDN . '/images/sg8.png';
+
+
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
+
 <div class="container1 white1">
     <div class="salescopy1">
         <div class="full">
@@ -1271,53 +1304,62 @@ footer {
         </div>
 
 
-        <script>
-            function saveData() {
+       <script>
+ function saveData() {
  
-                var date = new Date();
-                date.setTime(date.getTime()+(1*24*60*60*1000));
-                document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
-                document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
-                var fnames = document.getElementById('fname').value;
-                var emails = document.getElementById('email').value;
-                var utls = '1';
-                var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;
-                //alert('Data Saved!');
-                addItemform('jsondata1', fulls );  openModal('https://funnels.liferenu.com/news/626/vsl_optin_ns.php');
-            }
-            //alert('SAVED DATA: '+document.cookie);
-        </script>
-        <script type="text/javascript">
-            // dynamically change the page title.
-            jQuery(document).prop('title', 'LIFERENU FEMALE FACTOR');
-        </script>
-        <script>
-            $(document).ready(function(){
-                // Add smooth scrolling to all links
-                $("a").on('click', function(event) {
+ var date = new Date();
+    date.setTime(date.getTime()+(1*24*60*60*1000));
+  document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
+  document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
 
-                    // Make sure this.hash has a value before overriding default behavior
-                    if (this.hash !== "") {
-                        // Prevent default anchor click behavior
-                        event.preventDefault();
+var fnames = document.getElementById('fname').value;
+var emails = document.getElementById('email').value;
+var utls = '<?= urlencode($utmvar)?>';
+var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;
+ //alert('Data Saved!');
+ addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
+}
+ //alert('SAVED DATA: '+document.cookie);
+</script>
+<?php 
 
-                        // Store hash
-                        var hash = this.hash;
 
-                        // Using jQuery's animate() method to add smooth page scroll
-                        // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
-                        $('html, body').animate({
-                            scrollTop: $(hash).offset().top
-                        }, 800, function(){
+$abc = "<script>document.getElementById('fname').value</script>";
+$ccc = "<script>document.getElementById('email').value</script>";
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/ig-ft-co-v1';
+
+?>
+<script type="text/javascript">
+// dynamically change the page title.
+jQuery(document).prop('title', 'LIFERENU IGNITE');
+</script>
+<script>
+$(document).ready(function(){
+  // Add smooth scrolling to all links
+  $("a").on('click', function(event) {
+
+    // Make sure this.hash has a value before overriding default behavior
+    if (this.hash !== "") {
+      // Prevent default anchor click behavior
+      event.preventDefault();
+
+      // Store hash
+      var hash = this.hash;
+
+      // Using jQuery's animate() method to add smooth page scroll
+      // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+      $('html, body').animate({
+        scrollTop: $(hash).offset().top
+      }, 800, function(){
    
-                            // Add hash (#) to URL when done scrolling (default click behavior)
-                            window.location.hash = hash;
-                        });
-                    } // End if
-                });
-            });
-        </script>
-        <footer>
+        // Add hash (#) to URL when done scrolling (default click behavior)
+        window.location.hash = hash;
+      });
+    } // End if
+  });
+});
+</script>
+ <footer>
             <div class="container">
                 <div class="row">
                  <div class="checkout-cls">
@@ -1337,6 +1379,26 @@ footer {
                 </div>
            </div>
         </footer>
+<footer>
+        <div class="container">
+            <div class="row">
+                <div class="footer-logo">
+                    <img src="/images/footerlogo.png">
+                </div>
+                <div class="copyright">
+                    <p>Copyright © 2021 LifeRenu - All Rights Reserved</p>
+                </div>
+                <div class="terms-list">
+                    <ul>
+<li><a href="https://store.liferenu.com/pages/terms-of-service">Terms and conditions</a></li>|
+                            <li><a href="https://store.liferenu.com/pages/privacy-policy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+       
 
     </div>
 </div>
