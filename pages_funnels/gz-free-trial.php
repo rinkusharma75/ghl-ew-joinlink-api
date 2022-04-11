@@ -981,7 +981,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
                                             <div class="btm hidden-lg hidden-md- hidden-sm">
                                                 <p>Use GLUCOZINE to:</p>
                                                 <h5>Balance Blood Sugar // Improve Insulin Sensitivity
-                                                    <br />
+                                                  
                                                     // Enhance Fat Burning</h5>
                                             </div>
 
