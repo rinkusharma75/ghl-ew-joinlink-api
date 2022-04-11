@@ -939,8 +939,10 @@ $ProdImg1 = CDN . '/images/sg8.png';
                                         <div class="product-imgmob">
                                             <a href="#forms" class="hidden-lg hidden-md- hidden-sm">Click Here To Claim a Sample</a>
                                             <div class="btm hidden-lg hidden-md- hidden-sm">
-                                                <p>Use Female Factor for more:</p>
-                                                <h5>Fat Loss // Youthful Energy // Drive</h5>
+                                                <p>Use THYROZINE to:</p>
+                                                <h5>Boost Thyroid Function // Block Fat Causing
+               <br />
+                                                Chemicals // Supercharge Your Metabolism</h5>
                                             </div>
 
                                             <img src="https://funnels.liferenu.com/images/THYROZINE-tz.png">
