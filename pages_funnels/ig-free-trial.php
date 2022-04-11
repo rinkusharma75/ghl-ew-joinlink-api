@@ -883,6 +883,15 @@ footer {
     color:#fff;
     text-align:center;
 }
+ @media (max-width: 850px)
+  {
+footer {
+    font-size: 90%;
+    padding: 10px 0;
+    border-radius: 0 0 0 0;
+    margin: 15px 0 0px;
+}
+ }
 </style>
 <?php
 
