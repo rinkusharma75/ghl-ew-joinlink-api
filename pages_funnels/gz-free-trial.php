@@ -976,7 +976,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
                                                     // Enhance Fat Burning</h5>
                                             </div>
 
-                                            <img src="https://funnels.liferenu.com/images/productfreeff.png">
+                                            <img src="https://funnels.liferenu.com/images/GLUCOZINE-gz.png">
                                         </div>
                                         <a href="#forms" class="hidden-xs">Click Here To Claim a Sample</a>
 
