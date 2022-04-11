@@ -943,7 +943,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
                                                 <h5>Fat Loss // Youthful Energy // Drive</h5>
                                             </div>
 
-                                            <img src="https://funnels.liferenu.com/images/productfreeff.png">
+                                            <img src="https://funnels.liferenu.com/images/THYROZINE-tz.png">
                                         </div>
                                         <a href="#forms" class="hidden-xs">Click Here To Claim a Sample</a>
 
