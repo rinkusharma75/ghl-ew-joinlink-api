@@ -88,7 +88,10 @@ $ShippingAS = 0;
     outline: none;
     background-color: rgb(244, 244, 244);
 }
-
+.table-inner {
+  float: left;
+  width: 100%;
+}
 .vedio-watch {
     margin: 0px;
     outline: none;
