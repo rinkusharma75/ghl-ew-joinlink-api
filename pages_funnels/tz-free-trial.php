@@ -941,7 +941,7 @@ $ProdImg1 = CDN . '/images/sg8.png';
                                             <div class="btm hidden-lg hidden-md- hidden-sm">
                                                 <p>Use THYROZINE to:</p>
                                                 <h5>Boost Thyroid Function // Block Fat Causing
-               <br />
+               
                                                 Chemicals // Supercharge Your Metabolism</h5>
                                             </div>
 
