@@ -1440,7 +1440,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/tz-ft-co-v1';
 ?>
 <script type="text/javascript">
 // dynamically change the page title.
-jQuery(document).prop('title', 'LIFERENU FEMALE FACTOR');
+jQuery(document).prop('title', 'LIFERENU THYROZINE');
 </script>
 <script>
 $(document).ready(function(){
