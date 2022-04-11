@@ -124,7 +124,10 @@ span.undervideo {
     text-align: center;
     margin-bottom: 20px;
 }
-
+.table-inner {
+  float: left;
+  width: 100%;
+}
 .copyright p {
     text-align: center;
     color: rgba(255, 255, 255, 0.42);
