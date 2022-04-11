@@ -909,7 +909,7 @@ footer {
     font-size: 90%;
     padding: 10px 0px;
     border-radius: 0px 0px 0px 0px;
-    margin: 15px 0 0px;
+    margin: 15px 0 0px !important;
 }
 </style>
 <?php
