@@ -11,9 +11,9 @@ $ProdType = 'bottle';
 $QtyBest = 6;
 $QtyGood = 3;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/gl6.png';
-$ProdImgGood = CDN . '/images/gl3.png';
-$ProdImgReg = CDN . '/images/gl1.png';
+$ProdImgBest = CDN . '/images/gl-6-354.png';
+$ProdImgGood = CDN . '/images/gl3-162.png';
+$ProdImgReg = CDN . '/images/gl-1-39.png';
 $PriceASBest = '29.99';
 $PriceASGood = '34.99';
 $PriceASReg = '49.99';
@@ -533,7 +533,7 @@ width:100%;
                              <p>6 Bottle</p>
                          </div>
                          <div class="bottle-img">
-                             <img src="/images/gl6.png">
+                             <img src="/images/gl-6-354.png">
                          </div>
                          <!--div class="price">
                              <h3>$29.99/Each</h3>
@@ -571,7 +571,7 @@ width:100%;
                               <p>3 Bottle</p>
                          </div>
                          <div class="bottle3-img">
-                             <img src="/images/gl3.png">
+                             <img src="/images/gl3-162.png">
                          </div>
                          <!--div class="price">
                              <h3>$34.99/Each</h3>
@@ -616,7 +616,7 @@ width:100%;
                              <p>1 Bottle</p>
                          </div>
                          <div class="bottle1-img">
-                             <img src="/images/gl1.png">
+                             <img src="/images/gl-1-39.png">
                          </div>
                          <!--div class="price oneprices">
                              <h3>$49.99</h3>
@@ -659,7 +659,7 @@ width:100%;
                              <p>6 Bottle</p>
                          </div>
                          <div class="bottle-img">
-                             <img src="/images/gl6.png">
+                             <img src="/images/gl-6-354.png">
                          </div>
                          <!--div class="price">
                              <h3>$29.99/Each</h3>
@@ -697,7 +697,7 @@ width:100%;
                               <p>3 Bottle</p>
                          </div>
                          <div class="bottle3-img">
-                             <img src="/images/gl3.png">
+                             <img src="/images/gl3-162.png">
                          </div>
                          <!--div class="price">
                              <h3>$34.99/Each</h3>
