@@ -11,9 +11,9 @@ $ProdType = 'bottle';
 $QtyBest = 6;
 $QtyGood = 3;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/6-Bottles-thyrozine.png';
-$ProdImgGood = CDN . '/images/3-Bottles-thyrozine.png';
-$ProdImgReg = CDN . '/images/1-Bottles-thyrozine.png';
+$ProdImgBest = CDN . '/images/6-Bottles-thyrozine-354.png';
+$ProdImgGood = CDN . '/images/3-Bottles-thyrozine-162.png';
+$ProdImgReg = CDN . '/images/1-Bottles-thyrozine-39.png';
 $PriceASBest = '29.99';
 $PriceASGood = '34.99';
 $PriceASReg = '49.99';
@@ -609,7 +609,7 @@ width:100%;
                             <p>6 Bottle</p>
                         </div>
                         <div class="bottle-img">
-                            <img src="/images/6-Bottles-thyrozine.png">
+                            <img src="/images/6-Bottles-thyrozine-354.png">
                         </div>
                         <!--div class="price">
                             <h3>$29.99/Each</h3>
@@ -646,7 +646,7 @@ width:100%;
                             <p>3 Bottle</p>
                         </div>
                         <div class="bottle3-img">
-                            <img src="/images/3-Bottles-thyrozine.png">
+                            <img src="/images/3-Bottles-thyrozine-162.png">
                         </div>
                         <!--div class="price">
                             <h3>$34.99/Each</h3>
@@ -692,7 +692,7 @@ width:100%;
                             <p>1 Bottle</p>
                         </div>
                         <div class="bottle1-img">
-                            <img src="/images/1-Bottles-thyrozine.png">
+                            <img src="/images/1-Bottles-thyrozine-39.png">
                         </div>
                         <!--div class="price oneprices">
                             <h3>$49.99</h3>
@@ -733,7 +733,7 @@ width:100%;
                                 <p>6 Bottle</p>
                             </div>
                             <div class="bottle-img">
-                                <img src="/images/6-Bottles-thyrozine.png">
+                                <img src="/images/6-Bottles-thyrozine-354.png">
                             </div>
                             <!--div class="price">
                                 <h3>$29.99/Each</h3>
@@ -770,7 +770,7 @@ width:100%;
                                 <p>3 Bottle</p>
                             </div>
                             <div class="bottle3-img">
-                                <img src="/images/3-Bottles-thyrozine.png">
+                                <img src="/images/3-Bottles-thyrozine-162.png">
                             </div>
                             <!--div class="price">
                                 <h3>$34.99/Each</h3>
