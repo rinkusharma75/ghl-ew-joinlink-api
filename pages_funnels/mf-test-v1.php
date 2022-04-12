@@ -92,5 +92,13 @@ $_SESSION['secureUrl'] = $secureurl;
 									</div>
 								</div>
 
+			<div class="add-btns clearfix">
+<a href="javascript:;" onclick="addItemredirect('jsondata1', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 
+								</div>
+								<div class="card-icons">
+									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
+								</div>
+							</div>
+						</div>
 </div>
