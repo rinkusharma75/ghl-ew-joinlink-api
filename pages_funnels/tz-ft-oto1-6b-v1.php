@@ -627,7 +627,7 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'TZORDERFORM',
+ 'event': 'tzftfMCoreOffer',
  'firstorder': amount
  });  
  </script>
