@@ -841,7 +841,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		if (getoto1 != null) {
 			window.dataLayer = window.dataLayer || [];
 			window.dataLayer.push({
-				'event': 'igfMupsellOffer',
+				'event': 'igftfMupsellOffer',
 				'otoprice': getoto1
 			});
 		}
@@ -852,7 +852,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		if (getotodown != null) {
 			window.dataLayer = window.dataLayer || [];
 			window.dataLayer.push({
-				'event': 'igfMdownsellOffer',
+				'event': 'igftfMdownsellOffer',
 				'downprice': getotodown
 			});
 		}
