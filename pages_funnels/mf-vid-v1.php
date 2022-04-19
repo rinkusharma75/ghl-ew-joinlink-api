@@ -387,7 +387,53 @@ img.btlpm3 {
 
 
 	</style>
+<?php
+	/*Clear Cart*/
+	unset($_SESSION['cart']);
+	unset($_SESSION['cartcount']);
 
+
+	$productnames3=array('Male Factor 3 Bottles ');
+$sku3=array('Male_factor_test');
+$price3=array(39.00);
+$qty3=array(3);
+$shipping3=array(0);
+$subscription3=array(0);
+$monthly3=array(117);
+$ProdImg3 ='https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png';
+
+	$productnames6=array('Male Factor 6 Bottles');
+$sku6=array('Male_factor_test');
+$price6=array(29.00);
+$qty6=array(6);
+$shipping6=array(0);
+$subscription6=array(0);
+$monthly6=array(174);
+$ProdImg6 = 'https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png';
+
+$productnames1=array('Male Factor 1 Bottles');
+$sku1=array('Male_factor_test');
+$price1=array(49.00);
+$qty1=array(1);
+$shipping1=array(0);
+$subscription1=array(0);
+$monthly1=array(49);
+$ProdImg6 = 'https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487g';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-co-v1';
+
+$uturl = $_SERVER['REQUEST_URI'];
+
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}
+
+	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+	?>
 <header id="headeer">
 			<div class="logo">
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
