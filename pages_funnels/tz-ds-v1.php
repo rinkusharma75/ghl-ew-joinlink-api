@@ -3,6 +3,7 @@
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
+
 $headingText = 'Month Supply';
 $Sku = 'THYROZINE';
 $ProdName = 'THYROZINE 3 Bottle';
