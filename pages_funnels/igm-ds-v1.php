@@ -4,7 +4,7 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'IGN';
+$Sku = 'IGNITE-FREE-TRIAL';
 $ProdName = 'Ignite 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
@@ -27,7 +27,7 @@ $SaveGood = 14;
 $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
-$SubReg = 28;
+$SubReg = 21;
 $Shipping = 1;
 $ShippingAS = 0;
 ?>
@@ -574,7 +574,7 @@ FOR 72% OFF </p>
                     </div>
                     <div class="my-carts">
                        
-										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+							<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 										
                     </div>
                     <div class="donts-need">
