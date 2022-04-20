@@ -4,8 +4,8 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'MALE-FACTOR';
-$ProdName = 'MALE FACTOR 3 Bottle';
+$Sku = 'IGN';
+$ProdName = 'Ignite 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
