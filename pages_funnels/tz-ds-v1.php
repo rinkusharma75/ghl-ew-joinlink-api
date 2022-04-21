@@ -19,7 +19,7 @@ $PriceASGood = '53.96';
 $PriceASReg = '0.00';
 $PriceBest = '49.95';
 $PriceGood = '59.95';
-$PriceReg = '0.00';
+$PriceReg = '39.50';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -817,7 +817,7 @@ background: #f5f5f5;
 
                   <div class="my-carts">
                        
-										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+					<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 										
                     </div>
                     <div class="donts-need">
