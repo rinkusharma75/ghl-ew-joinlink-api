@@ -543,7 +543,7 @@ $ShippingAS = 0;
     }
 
     .details-sec {
-        background-image: url(grDcpink_bg.png);
+        background-image: url(/images/grDcpink_bg.png);
         background-size: 100% 100%;
         background-position: center center;
         padding: 40px 0;
