@@ -14,12 +14,12 @@ $QtyReg = 1;
 $ProdImgBest = CDN . '/images/6-Bottles-thyrozine.png';
 $ProdImgGood = CDN . '/images/3-Bottles-thyrozine.png';
 $ProdImgReg = CDN . '/images/1-Bottles-thyrozine.png';
-$PriceASBest = '29.99';
-$PriceASGood = '34.99';
-$PriceASReg = '49.99';
-$PriceBest = '29.99';
-$PriceGood = '34.99';
-$PriceReg = '49.99';
+$PriceASBest = '25.50';
+$PriceASGood = '34.50';
+$PriceASReg = '39.50';
+$PriceBest = '25.50';
+$PriceGood = '34.50';
+$PriceReg = '39.50';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -545,13 +545,13 @@ width:100%;
 								</div-->
 								
 								<div class="sale_prices">
-                            <h2>$29.99/Bottle</h2>
+                            <h2>$25.50/Bottle</h2>
 							
                         </div>
 						<div class="pros">
 						<p>Regular Price: $534</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $179.94 </p>
+                 <p>Sale Price: $153.00 </p>
                    <h3>Today's Savings: $354</h3></div>
                         <div class="yes-add">
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
@@ -584,13 +584,13 @@ width:100%;
                         </div-->
 						
 						<div class="sale_prices">
-                            <h2>$34.99/Bottle</h2>
+                            <h2>$34.50/Bottle</h2>
 							
                         </div>
 						<div class="pros">
 						<p>Regular Price: $267</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $104.97 </p>
+                 <p>Sale Price: $103.50 </p>
                    <h3>Today's Savings: $162</h3></div>
                         <div class="yes-add">
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
@@ -627,15 +627,15 @@ width:100%;
                             <h2>Sale Price: $49.99</h2>
                         </div-->
 						<div class="sale_prices">
-                            <h2>$49.99/Bottle</h2>
+                            <h2>$39.50/Bottle</h2>
 							
                         </div>
 						
 						<div class="pros">
 						<p>Regular Price: $89</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $49.99 </p>
-                   <h3>Today's Savings: $39</h3></div>
+                 <p>Sale Price: $39.50 </p>
+                   <h3>Today's Savings: $50</h3></div>
 								
                         <div class="yes-add">
                             <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
@@ -673,13 +673,13 @@ width:100%;
                         </div-->
 						
 						<div class="sale_prices">
-                            <h2>$29.99/Bottle</h2>
+                            <h2>$25.50/Bottle</h2>
 							
                         </div>
 						<div class="pros">
 						<p>Regular Price: $534</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $179.94 </p>
+                 <p>Sale Price: $153.00 </p>
                    <h3>Today's Savings: $354</h3></div>
                             <div class="yes-add">
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
@@ -703,13 +703,13 @@ width:100%;
                             </div>
                           
 						<div class="sale_prices">
-                            <h2>$34.99/Bottle</h2>
+                            <h2>$34.50/Bottle</h2>
 							
                         </div>
 						<div class="pros">
 						<p>Regular Price: $267</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $104.97 </p>
+                 <p>Sale Price: $103.50 </p>
                    <h3>Today's Savings: $162</h3></div>
                             <div class="yes-add">
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
