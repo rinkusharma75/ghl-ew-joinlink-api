@@ -542,7 +542,7 @@ width:100%;
                         <div class="sale_prices">
                             <h2>Sale Price: $179.94</h2>
                         </div-->
-						<div class="price-cut">
+						<!--div class="price-cut">
 									<h4>Regular Price:$534</h4>
 									<div class="cut-line"></div>
 									<h3>Sale Price:$174.00</h3>
@@ -550,7 +550,17 @@ width:100%;
 								
 								<div class="price-each">
 									<h3>$29.00 PER BOTTLE</h3>
-								</div>
+								</div-->
+								
+								<div class="sale_prices">
+                            <h2>$29.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $179.94 </p>
+                   <h3>Today's Savings: $354</h3></div>
                         <div class="yes-add">
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
