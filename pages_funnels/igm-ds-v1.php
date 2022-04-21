@@ -544,8 +544,8 @@ $ShippingAS = 0;
 
     .details-sec {
         background-image: url(/images/grDcpink_bg.png);
-        background-size: 100% 100%;
-        background-position: center center;
+        background-size: cover;
+        background-position: top center;
         padding: 40px 0;
     }
 
@@ -564,6 +564,7 @@ $ShippingAS = 0;
         background: #fff;
         color: #000 !important;
         padding: 10px 40px;
+		border-radius: 4px;
     }
 
     .product-sec h2 {
@@ -609,8 +610,9 @@ $ShippingAS = 0;
     }
 
     .pro-info {
-        text-align: center;
-        padding: 50px 85px;
+       text-align: center;
+padding: 50px 44px;
+background: #f5f5f5;
     }
 
         .pro-info p {
@@ -796,14 +798,23 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
                     </div>
                    <div class="col-md-6">
                     <div class="pro-info">
-                        <h5>
+                        <h3>
                             EXCLUSIVE OFFER FOR TODAY ONLY!
 
-                        </h5>
-                        <p>Get Your 14 Day Sample Today!</p>
+                        </h3>
+                        <p><b>Get Your 14 Day Sample Today!</b></p>
                         <p>Here's What People Just Like<br /> You Have To Say About IGNITE</p>
 
-                        <input type="submit" class="btn btn-cls" value="Yes I want to Cart" />
+                     <div class="my-carts">
+                       
+							<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										
+                    </div>
+                    <div class="donts-need">
+                        <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
+						<br/>
+						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>
                     </div>
                     </div>
                 </div>
