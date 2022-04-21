@@ -127,6 +127,7 @@ $ShippingAS = 0;
         footer {
             background-color: #000000;
             padding: 35px 18px 30px;
+			margin-top:0px;
         }
 
         .footer-logo {
@@ -806,10 +807,10 @@ background: #f5f5f5;
                     </div>
                    <div class="col-md-6">
                     <div class="pro-info">
-                        <h5>
+                        <h3>
                             EXCLUSIVE OFFER FOR TODAY ONLY!
 
-                        </h5>
+                        </h3>
                         <p>Get Your 14 Day Sample Today!</p>
                         <p>Here's What People Just Like<br /> You Have To Say About THYROZINE
 </p>
