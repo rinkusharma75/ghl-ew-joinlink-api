@@ -278,7 +278,7 @@ span.undervideo {
 
 .yes-add button {
     color: rgb(255, 255, 255);
-    background-color: rgb(215, 19, 138);
+    background-color: #599039;
     font-size: 25px;
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
     border-radius: 4px;
@@ -298,14 +298,6 @@ span.undervideo {
 
 .bottle3-img img {
     width: 100%;
-}
-.sale_prices h2 {
-    text-align: center;
-    font-size: 32px;
-    background-color: rgb(36, 36, 36);
-    color: rgb(92, 174, 39);
-    padding: 9px 0px;
-    font-weight: 600;
 }
 
 .sale_prices {
@@ -354,7 +346,7 @@ span.undervideo {
     margin-bottom: 72px;
 }
 .yes-add button:hover {
-    background-color: #b21072;
+    background-color: #599039;
 }
 .thired {
     margin-bottom: 69px;
