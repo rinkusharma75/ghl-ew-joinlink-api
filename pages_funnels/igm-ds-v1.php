@@ -34,408 +34,615 @@ $ShippingAS = 0;
 
 
 	<style>
-		
-		
-		.container {
-			width:85%;
-    max-width: 85%;
-}
-	  .header-oto {
-    background-color: rgb(0, 0, 0);
-    padding-top: 30px;
-    padding-bottom: 25px;
-}
-.stop-text p b {
-    color: rgb(237, 56, 51);
-}
-p {
-    font-family: 'Lato', sans-serif !important;
-}
-.oto-icons {
-    text-align: center;
-    margin-bottom: 40px;
-} 
-.oto-icons {
-    text-align: center;
-    margin-bottom: 40px;
-} 
-.oto-icons {
-    width: 100%;
-}
-.stop-text{
-    width: 100%;
-}
-.back-button {
-    width: 100%;
-}
- .stop-text p {
-   font-family: 'Oswald', sans-serif;
-    font-size: 50px;
-    color: #fff;
-    text-align: center;
-     margin-bottom: 0;
-}   
-.stop-text p i {
-    color: rgb(237, 56, 51);
-}
-.back-button p {
-    font-size: 30px;
-    color: #fff;
-    text-align: center;
-}
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
 
-.section-oto {
-    padding-top: 40px;
-    padding-bottom: 80px;
-    outline: none;
-    background-color: rgb(244, 244, 244);
-}
 
-.vedio-watch {
-    padding: 34px;
-    margin: 0px;
-    outline: none;
-    background-color: rgb(255, 255, 255);
-    width: 100%;
-}
+        .container {
+            width: 85%;
+            max-width: 85%;
+        }
 
-.click-play p {
-    font-size: 32px;
-    color: #484848;
-    text-align: center;
-    font-family: 'Ubuntu', sans-serif;
-    font-weight: 600;
-}
+        .header-oto {
+            background-color: rgb(0, 0, 0);
+            padding-top: 30px;
+            padding-bottom: 25px;
+        }
 
-footer {
-    background-color: #000000;
-    padding: 35px 18px 30px;
-}
-.footer-logo {
-    text-align: center;
-    margin-bottom: 23px;
-    width: 100%;
-}
-.copyright {
-    font-size: 92%;
-    width: 100%;
-}
-.terms-list {
-    text-align: center;
-    width: 100%;
-}
-.up-on p {
-    font-size: 17px;
-    color: #484848;
-    text-align: center;
-    font-family: 'Ubuntu', sans-serif;
-    font-style: italic;
-    font-weight: 300;
-}
-.specail-time {
-    border: 10px solid #5cae26;
-    background-color: #fff;
-    padding: 0 0 20px 0;
-}
-.specail-off {
-    width: 100%;
-    background: #5cae26;
-    margin: 0 auto;
-    padding: 3px 0px;
-}
+        .stop-text p b {
+            color: rgb(237, 56, 51);
+        }
 
-.specail-off p {
-    text-align: center;
-    color: rgb(255, 255, 255);
-    font-size: 30px;
-    font-family: 'Oswald', sans-serif;
-    font-weight: 600;
-    margin-bottom: 0;
-}
+        p {
+            font-family: 'Lato', sans-serif !important;
+        }
 
-.bottle-for {
-    text-align: center;
-    margin-top: 30px;
-}
+        .oto-icons {
+            text-align: center;
+            margin-bottom: 40px;
+        }
 
-.you-save {
-    text-align: center;
-    margin-top: 20px;
-    margin-bottom: 30px;
-}
+        .oto-icons {
+            text-align: center;
+            margin-bottom: 40px;
+        }
 
-.you-save img {
-    width: 92%;
-}
+        .oto-icons {
+            width: 100%;
+        }
 
-.my-carts a {
-    font-weight: 600;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
-    font-size: 24px;
-    text-align: center;
-    display: block;
-    color: rgb(255, 255, 255);
-    border: 1px solid rgba(0,0,0,0.2);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
-    padding: 10px 0px;
-    font-family:  'Lato', sans-serif !important;
-    text-decoration: none;
-    border-radius: 6px;
-}
+        .stop-text {
+            width: 100%;
+        }
 
-.bottle-for img {
-    width: 100%;
-}
-.my-carts {
-    width: 70%;
-    margin: 0 auto;
-}
+        .back-button {
+            width: 100%;
+        }
 
-.my-carts img {
-    width: 39%;
-    margin-top: 15px;
-}
-.my-carts {
-    text-align: center;
-}
-.donts-need img {
-    width: 28%;
-    margin-top: 15px;
-}
-.donts-need {
-    text-align: center;
-}
-.my-carts a:hover {
-    box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
-    transform: translateY(-10px);
-}
+        .stop-text p {
+            font-family: 'Oswald', sans-serif;
+            font-size: 50px;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 0;
+        }
 
-.three-get p {
-    color: #5cae26;
-    font-size: 32px;
-    font-family: 'Oswald', sans-serif;
-    font-weight: 500;
-    text-align: center;
-    margin-top: 20px;
-    margin-bottom: 0;
-}
-.three-get1 p {
-    text-align: center;
-    font-size: 24px;
-    color: rgba(47, 47, 47, 0.88);
-    font-family:  'Lato', sans-serif !important;
-    font-weight: 600;
-}
-.timelines {
-    border-color: rgb(191, 191, 191);
-    border-top-width: 1px;
-    border-top-style: solid;
-    width: 90%;
-    margin: 0 auto;
-}
+            .stop-text p i {
+                color: rgb(237, 56, 51);
+            }
 
-.retail-price p {
-    text-align: center;
-    font-size: 18px;
-    font-style: italic;
-    font-family:  'Lato', sans-serif !important;
-    margin-top: 5px;
-}
+        .back-button p {
+            font-size: 30px;
+            color: #fff;
+            text-align: center;
+        }
 
-.regulard p {
-    text-align: center;
-    font-size: 36px;
-    font-family: 'Oswald', sans-serif;
-    color: #6d6d6d;
-    text-decoration: line-through;
-    margin-bottom: 0;
-}
+        .section-oto {
+            padding-top: 40px;
+            padding-bottom: 80px;
+            outline: none;
+            background-color: rgb(244, 244, 244);
+        }
 
-.today-only p {
-    text-align: center;
-    font-size: 46px;
-    font-family: 'Oswald', sans-serif;
-    color: rgb(228, 59, 44);
-    font-weight: 700;
-}
+        .vedio-watch {
+            padding: 34px;
+            margin: 0px;
+            outline: none;
+            background-color: rgb(255, 255, 255);
+            width: 100%;
+        }
 
-.will-naver p {
-    font-family:  'Lato', sans-serif !important;
-    text-align: center;
-    font-style: italic;
-    font-size: 22px;
-    font-weight: 400;
-}
+        .click-play p {
+            font-size: 32px;
+            color: #484848;
+            text-align: center;
+            font-family: 'Ubuntu', sans-serif;
+            font-weight: 600;
+        }
 
-.leav-whens p {
-    font-family:  'Lato', sans-serif !important;
-    text-align: center;
-    font-style: italic;
-    font-size: 16px;
-    font-weight: 400;
-}
+        footer {
+            background-color: #000000;
+            padding: 35px 18px 30px;
+        }
 
-.ask-moneys p {
-    font-family:  'Lato', sans-serif !important;
-    text-align: center;
-    font-style: italic;
-    font-size: 17px;
-    font-weight: 700;
-    margin-bottom: 15px;
-}
+        .footer-logo {
+            text-align: center;
+            margin-bottom: 23px;
+            width: 100%;
+        }
 
-.copyright p {
-    font-size: 17px;
+        .copyright {
+            font-size: 92%;
+            width: 100%;
+        }
+
+        .terms-list {
+            text-align: center;
+            width: 100%;
+        }
+
+        .up-on p {
+            font-size: 17px;
+            color: #484848;
+            text-align: center;
+            font-family: 'Ubuntu', sans-serif;
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        .specail-time {
+            border: 10px solid #5cae26;
+            background-color: #fff;
+            padding: 0 0 20px 0;
+        }
+
+        .specail-off {
+            width: 100%;
+            background: #5cae26;
+            margin: 0 auto;
+            padding: 3px 0px;
+        }
+
+            .specail-off p {
+                text-align: center;
+                color: rgb(255, 255, 255);
+                font-size: 30px;
+                font-family: 'Oswald', sans-serif;
+                font-weight: 600;
+                margin-bottom: 0;
+            }
+
+        .bottle-for {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .you-save {
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+
+            .you-save img {
+                width: 92%;
+            }
+
+        .my-carts a {
+            font-weight: 600;
+            background: linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+            font-size: 24px;
+            text-align: center;
+            display: block;
+            color: rgb(255, 255, 255);
+            border: 1px solid rgba(0,0,0,0.2);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
+            padding: 10px 0px;
+            font-family: 'Lato', sans-serif !important;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .bottle-for img {
+            width: 100%;
+        }
+
+        .my-carts {
+            width: 70%;
+            margin: 0 auto;
+        }
+
+            .my-carts img {
+                width: 39%;
+                margin-top: 15px;
+            }
+
+        .my-carts {
+            text-align: center;
+        }
+
+        .donts-need img {
+            width: 28%;
+            margin-top: 15px;
+        }
+
+        .donts-need {
+            text-align: center;
+        }
+
+        .my-carts a:hover {
+            box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
+            transform: translateY(-10px);
+        }
+
+        .three-get p {
+            color: #5cae26;
+            font-size: 32px;
+            font-family: 'Oswald', sans-serif;
+            font-weight: 500;
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 0;
+        }
+
+        .three-get1 p {
+            text-align: center;
+            font-size: 24px;
+            color: rgba(47, 47, 47, 0.88);
+            font-family: 'Lato', sans-serif !important;
+            font-weight: 600;
+        }
+
+        .timelines {
+            border-color: rgb(191, 191, 191);
+            border-top-width: 1px;
+            border-top-style: solid;
+            width: 90%;
+            margin: 0 auto;
+        }
+
+        .retail-price p {
+            text-align: center;
+            font-size: 18px;
+            font-style: italic;
+            font-family: 'Lato', sans-serif !important;
+            margin-top: 5px;
+        }
+
+        .regulard p {
+            text-align: center;
+            font-size: 36px;
+            font-family: 'Oswald', sans-serif;
+            color: #6d6d6d;
+            text-decoration: line-through;
+            margin-bottom: 0;
+        }
+
+        .today-only p {
+            text-align: center;
+            font-size: 46px;
+            font-family: 'Oswald', sans-serif;
+            color: rgb(228, 59, 44);
+            font-weight: 700;
+        }
+
+        .will-naver p {
+            font-family: 'Lato', sans-serif !important;
+            text-align: center;
+            font-style: italic;
+            font-size: 22px;
+            font-weight: 400;
+        }
+
+        .leav-whens p {
+            font-family: 'Lato', sans-serif !important;
+            text-align: center;
+            font-style: italic;
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .ask-moneys p {
+            font-family: 'Lato', sans-serif !important;
+            text-align: center;
+            font-style: italic;
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .copyright p {
+            font-size: 17px;
+            text-align: center;
+            color: #ffff;
+        }
+
+        .terms-list {
+            text-align: center;
+            width: 100%;
+        }
+
+            .terms-list ul li {
+                display: inline-block;
+                padding: 0px 10px;
+            }
+
+                .terms-list ul li a {
+                    color: #fff;
+                    font-size: 15px;
+                }
+
+        .choice-so p {
+            font-family: 'Lato', sans-serif !important;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .man-video img {
+            width: 100%;
+        }
+
+        .donts-need a {
+            color: rgb(54,108,204);
+            font-family: 'Open Sans', sans-serif;
+            font-size: 18px;
+        }
+
+        .viedo-offer {
+            margin-top: 50px;
+        }
+
+        .donts-need {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .col-sm-6.downsell {
+            float: right;
+        }
+
+        .expand {
+            width: 50%;
+            transition: all 0.5s ease;
+        }
+
+        div#manframs {
+            margin-bottom: 30px;
+        }
+
+        #rght {
+            display: none;
+        }
+
+        .man-video {
+            display: block;
+        }
+
+        .mob {
+            display: none;
+        }
+
+        .deskt {
+            display: block;
+        }
+
+        .mobss {
+            display: none;
+        }
+
+        @media only screen and (min-width: 320px) and (max-width: 940px) {
+            .product-sec .one {
+                padding: 0 20px !important;
+                text-align: center;
+            }
+            .product-sec .two {
+                padding:0!important;
+            }
+            .pro-image img {
+                 padding:0!important;
+            }
+            .pro-info {
     text-align: center;
-    color: #ffff;
+    padding: 60px 15px!important;
 }
-.terms-list {
-    text-align: center;
-    width: 100%;
-}
-.terms-list ul li {
-    display: inline-block;
-    padding: 0px 10px;
-}
-.terms-list ul li a {
-    color: #fff;
-    font-size: 15px;
-}
-.choice-so p {
-    font-family:  'Lato', sans-serif !important;
-    text-align: center;
-    font-size: 24px;
-    font-weight: 700;
-    margin-bottom: 15px;
-}
-.man-video img {
-    width: 100%;
-}
-.donts-need a {
-    color: rgb(54,108,204);
-    font-family: 'Open Sans', sans-serif;
-    font-size: 18px;
-}
-.viedo-offer {
-    margin-top: 50px;
-}
-.donts-need {
-    text-align: center;
-    margin-top: 15px;
-}
-.col-sm-6.downsell {
-    float: right;
-}
-.expand {
-    width: 50%;
-    transition: all 0.5s ease;
-}
-div#manframs {
-    margin-bottom: 30px;
-}
-#rght{display:none;}
-.man-video{display:block;}
-.mob{display:none;}
-.deskt{
-display:block;
-}
-.mobss{
-display:none;
-}
-@media only screen and (min-width: 320px) and (max-width: 940px) {
-.deskt{
-display:none;
-}
-.mobss{
-display:block;
-}
-.my-carts {
-    width: 93%;
-}
-  .expand {
-    width: 100%;
-}  
-.man-video{display:none;}
-.mob{display:block;}
-.header-oto {
-    padding-left: 15px;
-    padding-right: 15px;
-}
-.stop-text p {
-    font-size: 26px;
+            .deskt {
+                display: none;
+            }
+
+            .mobss {
+                display: block;
+            }
+
+            .my-carts {
+                width: 93%;
+            }
+
+            .expand {
+                width: 100%;
+            }
+
+            .man-video {
+                display: none;
+            }
+
+            .mob {
+                display: block;
+            }
+
+            .header-oto {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .stop-text p {
+                font-size: 26px;
+            }
+
+            .back-button p {
+                font-size: 15px;
+                margin-top: 10px;
+            }
+
+            .click-play p {
+                font-size: 19px;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+                .click-play p br {
+                    display: none;
+                }
+
+            .up-on p {
+                font-weight: 400;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .viedo-offer {
+                margin-top: 30px;
+            }
+
+            .man-video {
+                margin-bottom: 40px;
+            }
+
+            .specail-off {
+                width: 100%;
+            }
+
+                .specail-off p {
+                    font-size: 25px;
+                }
+
+            .bottle-for img {
+                width: 100%;
+            }
+
+            .you-save img {
+                width: 100%;
+            }
+
+            .my-carts {
+                width: 100%;
+            }
+
+                .my-carts a {
+                    font-size: 16px;
+                }
+
+            .three-get1 p {
+                font-size: 21px;
+                font-weight: 700;
+                margin-top: 10px;
+            }
+
+            .three-get p {
+                font-size: 35px;
+                font-weight: 700;
+            }
+
+            .retail-price p {
+                font-size: 16px;
+            }
+
+            .regulard p {
+                font-size: 16px;
+            }
+
+            .today-only p {
+                font-size: 39px;
+            }
+
+            .will-naver p {
+                font-size: 14px;
+            }
+
+                .will-naver p br {
+                    display: none;
+                }
+
+            .ask-moneys p {
+                font-size: 15px;
+            }
+
+            .vedio-watch {
+                padding: 0;
+            }
+        }
+		 .widget-product-image-reg {
+        width: 88px;
     }
-  .back-button p {
-    font-size: 15px;
-    margin-top: 10px;
-}  
-.click-play p {
-    font-size: 19px;
-    padding-left: 15px;
-    padding-right: 15px;
-}    
-.click-play p br{
-   display: none;
-}     
- .up-on p {
-    font-weight: 400;
-    padding-left: 15px;
-    padding-right: 15px;
-}   
-.viedo-offer {
-    margin-top: 30px;
-}
- .man-video {
-    margin-bottom: 40px;
-}   
-.specail-off {
-    width: 100%;
-}    
- .specail-off p {
-    font-size: 25px;
-}   
-.bottle-for img {
-    width: 100%;
-}
-.you-save img {
-    width: 100%;
-}    
-.my-carts {
-    width: 100%;
-}    
-.my-carts a {
-    font-size: 16px;
-}    
- .three-get1 p {
-    font-size: 21px;
-    font-weight: 700;
-    margin-top: 10px;
-}   
-.three-get p {
-    font-size: 35px;
-    font-weight: 700;
-}    
- .retail-price p {
-    font-size: 16px;
-}   
-.regulard p {
-    font-size: 16px;
-}    
-.today-only p {
-    font-size: 39px;
-}    
- .will-naver p {
-    font-size: 14px;
-}   
-.will-naver p br{
-   display: none;
-}
-.ask-moneys p {
-    font-size: 15px;
-}    
-    .vedio-watch{padding:0;}
-    
-}
-</style>
+
+    .widget-product-image-good {
+        width: 177px;
+    }
+
+    .details-sec {
+        background-image: url(grDcpink_bg.png);
+        background-size: 100% 100%;
+        background-position: center center;
+        padding: 40px 0;
+    }
+
+        .details-sec p {
+            text-align: center;
+            font-family: 'Montserrat';
+            color: #fff;
+            margin-bottom: 25px;
+        }
+
+    p {
+        font-size: 20px;
+    }
+
+    .white-bg-para {
+        background: #fff;
+        color: #000 !important;
+        padding: 10px 40px;
+    }
+
+    .product-sec h2 {
+        text-align: center;
+        font-family: 'Montserrat';
+        padding: 0px 0 0 0;
+        font-weight: 600;
+        margin-bottom: 27px;
+    }
+
+    .product-sec .one {
+        padding: 0 265px;
+        text-align: center;
+    }
+
+    .product-sec .two {
+        padding: 0 150px;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .pro-image img {
+        width: 100%;
+        padding: 70px;
+    }
+
+    .pro-info h5 {
+        font-weight: 700;
+        font-family: 'Montserrat';
+        font-size: 19px;
+    }
+
+    .btn-cls {
+        margin: 10px 0 0px 0px;
+        padding: 10px 10px 10px 10px;
+        background: #5CAE26;
+        width: 100%;
+        color: #fff !important;
+        height: 50px;
+        font-weight: 500;
+        font-size: 20px;
+        text-transform: capitalize;
+    }
+
+    .pro-info {
+        text-align: center;
+        padding: 50px 85px;
+    }
+
+        .pro-info p {
+            margin-bottom: 30px;
+            margin-top: 30px;
+        }
+
+    .term-checkout-sec {
+        background-color: #5CAE26;
+        padding: 30px 0;
+    }
+
+        .term-checkout-sec p {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+    .footer-botom {
+        margin-top: 0 !important;
+    }
+
+    .term-checkout-sec h3 {
+        color: #fff;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .product-sec {
+        margin: 60px 0;
+    }
+    </style>
 
 <?php if(!isset($_GET['nofade'])) { ?>
     <style>
@@ -462,7 +669,7 @@ display:block;
                     </div>
              
                     <div class="stop-text">
-                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>STOP!</b> YOUR ORDER IS NOT COMPLETE !</p>
+                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>Wait!</b> Activate Your BioThermal Switch For Free! ($89 Value)</p>
                     </div>
                     <div class="back-button">
                         <p>**Do Not Hit the Back Button Or Exit This Page or<br>You Could Be Double Charged**</p>
@@ -471,6 +678,7 @@ display:block;
             </div>
         </div>
     </div>
+
 
 <div class="section-oto clearfix">
 <div class="container">
@@ -494,103 +702,130 @@ display:block;
             <p>(Instructions Will Pop Up Under the Video When Complete)</p>
         </div>
 		</div>
-        
-        <div class="viedo-offer clearfix">
-            <div class="col-sm-12" id="manframs">
-                <div class="man-video clearfix">
-<div id="vidalytics_embed_JrfdxdD4YnRS2kpK" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
-<script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_JrfdxdD4YnRS2kpK', 'https://quick.vidalytics.com/embeds/t4218U2g/JrfdxdD4YnRS2kpK/');
-</script>
+
+                <div class="viedo-offer clearfix">
+                    <div class="col-sm-12" id="manframs">
+                        <div class="man-video clearfix">
+                            <div id="vidalytics_embed_JrfdxdD4YnRS2kpK" style="width: 100%; position: relative; padding-top: 56.25%;"></div>
+                            <script type="text/javascript">
+                                (function (v, i, d, a, l, y, t, c, s) {
+                                    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+                                    if (!vsl){vsl=function(u,cb){
+                                        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+                                        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+                                        i.getElementsByTagName("head")[0].appendChild(s);
+                                    };}
+                                    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+                                })(window, document, 'Vidalytics', 'vidalytics_embed_JrfdxdD4YnRS2kpK', 'https://quick.vidalytics.com/embeds/t4218U2g/JrfdxdD4YnRS2kpK/');
+                            </script>
 
 
-  </div>
-				
-				<div class="mob">
-<div id="iAAemEoiQt_Xru93" style="width: 100%; position:relative; padding-top: 175%;"></div>
-<script type="text/javascript">
-    (function (v, i, d, a, l, y, t, c, s) {
-        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
-        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
-        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'iAAemEoiQt_Xru93', 'https://quick.vidalytics.com/embeds/t4218U2g/iAAemEoiQt_Xru93/player.settings.json');
-</script>
+                        </div>
 
+                        <div class="mob">
+                            <div id="iAAemEoiQt_Xru93" style="width: 100%; position: relative; padding-top: 175%;"></div>
+                            <script type="text/javascript">
+                                (function (v, i, d, a, l, y, t, c, s) {
+                                    y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+                                    t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+                                    s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+                                })(window, document, 'Vidalytics', 'iAAemEoiQt_Xru93', 'https://quick.vidalytics.com/embeds/t4218U2g/iAAemEoiQt_Xru93/player.settings.json');
+                            </script>
 
-
-</div>
-				
-				
-				
+                        </div>
+                    </div>
+                </div>
+                
             </div>
-          
-            
-            <div class="col-sm-6 downsell" id="rght">
-                    <div class="specail-time clearfix">
-                    <div class="specail-off">
-                        <p>SPECIAL ONE TIME OFFER</p>
+
+
+    </div>
+    
+</div>
+</div>
+ <div class="details-sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7">
+                   <p>
+                    DC here and look I get it…Adding 3 or 6 bottles of IGNITE
+               to your order may seem like a bit much. But I don’t want you to miss out.
+                </p>
+
+                <p class="white-bg-para">
+                    You see, activating your BioThermal Switch changes the way you use stored fat, making 
+       it the preferred source of energy. And it doesn’t just target one place either. When turned on, 
+       the Biothermal Switch changes the way your ENTIRE body eliminates stored fat.
+                </p>
+
+                <p>
+                    Which means that once the BioThermal Switch is activated and the process begins, you’ll
+       start burning more unhealthy fat from EVERYWHERE in your body all at once.
+                </p>
+
+                <p>And nothing powers up your BioThermal Switch Like IGNITE. And today you can try it for FREE. </p>
                     </div>
-                   <div class="bottle-for">
-                        <img src="/images/OTO1-CTA-b.svg">
-                    </div>
-                    <div class="you-save">
-                          <img src="https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png">
-                    </div>
-                    <div class="my-carts">
-										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										<img src="https://funnels.liferenu.com/images/grnt.png">
-                    </div>
-                    <div class="three-get">
-                        <p>GET 3 BOTTLES<br>
-FOR 72% OFF </p>
-                    </div>
-                    
-                    <div class="timelines"></div>
-                    
-                    <div class="regulard">
-                        <p>Regularly: $267.00</p>
-                    </div>
-                    <div class="today-only">
-                        <p>TODAY ONLY: $73.50</p>
-                    </div>
-                    <div class="will-naver">
-                        <p>You Will Never See This Offer Anywhere Other<br> Than This Page, Right Now!</p>
-                    </div>
-                    <div class="leav-whens">
-                        <p>When You Leave This Page, <br>This Deal is Expired! </p>
-                    </div>
-                    <div class="ask-moneys">
-                        <p>This Offer Is Covered by Our 60 Day No Questions Asked Money Back Guarantee. If It’s Not For You For Any Reason, Simply <br>Email or Call Us for a Full Refund</p>
-                    </div>
-                    <div class="choice-so">
-                        <p>So the choice is yours...</p>
-                    </div>
-                    <div class="my-carts">
-                       
-							<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										
-                    </div>
-                    <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
-						<br/>
-						<img src="https://funnels.liferenu.com/images/grnt.png">
-                    </div>
+            </div>
+        </div>
+     
+    </div>
+
+    <div class="product-sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>STOP The Weight Loss Struggle.</h2>
+                    <p class="one">IGNITE is scientifically optimized to activate your BioThermal Switch and <strong> turn your metabolism into a fat burning machine.</strong>
+
+</p>
+                    <p class="two">
+                        
+Packed with 7 fat burning ingredients — this is more than “just a weight loss supplement.” IGNITE is THE weight loss supplement. Redefining what it means to have a fast, efficient and healthy fat burning metabolism. 
+                    </p>
                 </div>
             </div>
         </div>
     </div>
+     <div class="product-sec-image">
+         <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="pro-image">
+                        <img src="https://funnels.liferenu.com/images/ignits-bottle1.png" />
+                    </div>
+                    </div>
+                   <div class="col-md-6">
+                    <div class="pro-info">
+                        <h5>
+                            EXCLUSIVE OFFER FOR TODAY ONLY!
+
+                        </h5>
+                        <p>Get Your 14 Day Sample Today!</p>
+                        <p>Here's What People Just Like<br /> You Have To Say About IGNITE</p>
+
+                        <input type="submit" class="btn btn-cls" value="Yes I want to Cart" />
+                    </div>
+                    </div>
+                </div>
+             </div>
+         </div>
+
+    <div class="term-checkout-sec">
+        <div class="container">
+            <div class="row">
+             <div class="col-md-12">
+                <h3>Terms for Checkout Page: </h3>
+
+            <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never 
+                go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
+   <p>You'll receive a 1 month supply of IGNITE every month after your subscription has been activated for only $39.99 plus $4.99 shipping and processing.</p>
+   <p>You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.</p>
+                </div>
+            </div>
+        </div>
     </div>
-</div>
-</div>
-<footer>
+    
+    <footer class="footer-botom">
 			<div class="container">
 				<div class="row">
 					<div class="footer-logo">
