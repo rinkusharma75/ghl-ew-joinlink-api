@@ -802,7 +802,7 @@ background: #f5f5f5;
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="pro-image">
-                        <img src="https://funnels.liferenu.com/images/1-Bottle.png" />
+                        <img src="https://funnels.liferenu.com/images/thy1.png" />
                     </div>
                     </div>
                    <div class="col-md-6">
