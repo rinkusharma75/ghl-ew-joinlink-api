@@ -10,16 +10,16 @@ $ProdName = 'THYROZINE 3 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
-$QtyReg = 3;
+$QtyReg = 1;
 $ProdImgBest = CDN . '/images/13-Bottles.png';
 $ProdImgGood = CDN . '/images/3-Bottles.png';
 $ProdImgReg = CDN . '/images/3-Bottles.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
-$PriceASReg = '24.50';
+$PriceASReg = '39.50';
 $PriceBest = '49.95';
 $PriceGood = '59.95';
-$PriceReg = '24.50';
+$PriceReg = '39.50';
 $SaveASBest = 36;
 $SaveASGood = 23;
 $SaveASReg = 10;
@@ -29,8 +29,8 @@ $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
 $SubReg = 22;
-$Shipping = 1;
-$ShippingAS = 0;
+$Shipping = 4.95;
+$ShippingAS = 4.95;
 ?>
 
 
