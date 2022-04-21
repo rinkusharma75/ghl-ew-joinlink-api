@@ -6,7 +6,7 @@ unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
 $Sku = 'THRYOZINE-FREE-TRIAL';
-$ProdName = 'THYROZINE 3 Bottle';
+$ProdName = 'THYROZINE 1 Bottle Free Trial';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
@@ -29,7 +29,7 @@ $SaveReg = 0;
 $SubBest = 30;
 $SubGood = 29;
 $SubReg = 22;
-$Shipping = 4.95;
+$Shipping = 1;
 $ShippingAS = 4.95;
 ?>
 
