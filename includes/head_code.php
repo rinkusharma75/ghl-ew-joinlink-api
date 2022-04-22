@@ -30,7 +30,7 @@ else {
 if (!isset($_GET['o']) && (strpos($_SERVER['REQUEST_URI'], 'news/') !== false)) {
 
     //If funnel ID equals this we want to start a split test
-    if($_GET['fid'] == '1311'){
+    if($_GET['fid'] == '100'){
 
         //store the funnel ID we're splitting for use in the mod cookie
         $moddedFunnelId = 'moddedFunnelId' . $_GET['fid'];
@@ -39,11 +39,11 @@ if (!isset($_GET['o']) && (strpos($_SERVER['REQUEST_URI'], 'news/') !== false)) 
         if(!isset($_COOKIE[$moddedFunnelId])) {
 
             //generate a random number to choose the test path
-            $randomNumber = rand(1, 100);
+            $randomNumber = rand(1, 656);
 
             //send 50% of visitors to 1327
-            if ($randomNumber <= 70){
-                $FunnelId = 1334;
+            if ($randomNumber <= 50){
+                $FunnelId = 658;
             }
 
             //store the new funnel ID in a cookie, we'll store the initial funnel ID if it wasn't changed by the random number
