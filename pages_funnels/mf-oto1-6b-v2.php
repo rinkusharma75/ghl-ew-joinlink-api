@@ -157,7 +157,10 @@ $ShippingAS = 0;
             background-color: #fff;
             padding: 0 0 20px 0;
         }
-
+.product-sec-image {
+  padding-top: 38px;
+  padding-bottom: 44px;
+}
         .specail-off {
             width: 100%;
             background: #5cae26;
