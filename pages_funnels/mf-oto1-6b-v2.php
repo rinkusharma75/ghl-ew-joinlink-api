@@ -557,7 +557,7 @@ $ShippingAS = 0;
     }
 
     .details-sec {
-        background-image: url(grDcpink_bg.png);
+        background-image: url(/images/grDcpink_bg.png);
         background-size: 100% 100%;
         background-position: center center;
         padding: 20px 0;
@@ -744,7 +744,7 @@ $ShippingAS = 0;
 
    .hero1 {
     position: relative;
-    background-image: url(section-ng-img.png);
+    background-image: url(/images/section-ng-img.png);
     background-size: cover;
     padding: 30px 0 30px;
     color: #fff;
@@ -1266,7 +1266,7 @@ $ShippingAS = 0;
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="pro-image">
-                        <img src="https://funnels.liferenu.com/images/ignits-bottle1.png" />
+                        <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png" />
                     </div>
                     </div>
                    <div class="col-md-6">
