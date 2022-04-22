@@ -191,7 +191,7 @@ $ShippingAS = 0;
 
         .my-carts a {
             font-weight: 600;
-            background: linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+            background:#5CAE26;
             font-size: 24px;
             text-align: center;
             display: block;
@@ -203,13 +203,16 @@ $ShippingAS = 0;
             text-decoration: none;
             border-radius: 6px;
         }
-
+.donts-need a {
+  background: unset;
+  border: unset;
+}
         .bottle-for img {
             width: 100%;
         }
 
         .my-carts {
-            width: 70%;
+            width: 40%;
             margin: 0 auto;
         }
 
@@ -1873,20 +1876,21 @@ border-radius: 4px;
                         </div>
                     </div>
                 </div>
-<div class="row">
+
+              
+            </div>
+			<div class="row">
 					<div class="my-carts">
                        
 		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-											
-                    </div>
-                    <div class="donts-need">
+						<div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>					
                     </div>
+                    
 					</div>
-              
-            </div>
         </div>
     </div>
 
@@ -1950,13 +1954,13 @@ border-radius: 4px;
 					<div class="my-carts">
                        
 		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-											
-                    </div>
-                    <div class="donts-need">
+					 <div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>						
                     </div>
+                   
 					</div>
         </div>
     </div>
