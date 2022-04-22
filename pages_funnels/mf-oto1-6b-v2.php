@@ -1793,6 +1793,13 @@ border-radius: 4px;
                         </div>
                     </div>
 
+					
+					
+					
+                </div>
+              
+            </div>
+			
                     <div class="row">
 					<div class="my-carts">
                        
@@ -1805,12 +1812,6 @@ border-radius: 4px;
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
 					</div>
-					
-					
-					
-                </div>
-              
-            </div>
         </div>
     </div>
 
