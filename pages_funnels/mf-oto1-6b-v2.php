@@ -651,7 +651,7 @@ $ShippingAS = 0;
 
     .product-sec {
         padding: 60px 0;
-        background-image: url(man_squat.png);
+        background-image: url(/images/man_squat.png);
         background-size: 100% 100%;
         background-position: center center;
     }
@@ -823,7 +823,7 @@ $ShippingAS = 0;
     font-weight: 700;
 }
    .hero9 {
-    background-image: url(menlifes-sec-bg.png);
+    background-image: url(/images/menlifes-sec-bg.png);
     background-size: cover;
     padding: 50px 0 30px;
     color: #fff;
@@ -1738,7 +1738,7 @@ $ShippingAS = 0;
 
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="https://funnels.liferenu.com/images/ignits-bottle1.png">
+                            <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
                         </div>
                     </div>
                 </div>
@@ -1748,7 +1748,7 @@ $ShippingAS = 0;
                 <div class="plastic-section clearfix">
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="https://funnels.liferenu.com/images/ignits-bottle1.png">
+                            <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
                                <input type="submit" class="btn btn-cls" value="Yes, Add To Order right now…"  />
                         </div>
                     </div>
@@ -1911,7 +1911,7 @@ $ShippingAS = 0;
                     </div>
                     
                     <div class="beingsaidimg">
-                       <img src=" https://funnels.liferenu.com/images/ignits-bottle1.png" />
+                       <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png" />
                          
                     </div>
                   
@@ -1921,21 +1921,7 @@ $ShippingAS = 0;
         </div>
     </div>
 
-    <div class="term-checkout-sec">
-        <div class="container">
-            <div class="row">
-             <div class="col-md-12">
-                <h3>Terms for Checkout Page: </h3>
 
-            <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never 
-                go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
-   <p>You'll receive a 1 month supply of IGNITE every month after your subscription has been activated for only $39.99 plus $4.99 shipping and processing.</p>
-   <p>You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-    
     
     <footer class="footer-botom">
 			<div class="container">
