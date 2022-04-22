@@ -1807,13 +1807,13 @@ border-radius: 4px;
 					<div class="my-carts">
                        
 		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-											
-                    </div>
-                    <div class="donts-need">
+					 <div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>						
                     </div>
+                   
 					</div>
         </div>
     </div>
@@ -1885,8 +1885,7 @@ border-radius: 4px;
 		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 						<div class="donts-need">
                         <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
-						<br/>
-						<img src="https://funnels.liferenu.com/images/grnt.png">
+						
                     </div>					
                     </div>
                     
