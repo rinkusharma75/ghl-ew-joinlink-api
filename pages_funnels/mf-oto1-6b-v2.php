@@ -662,14 +662,16 @@ $ShippingAS = 0;
     }
 
     .data-bg-color {
-        margin: 10px 0 0px 0px;
-        padding: 10px 10px 10px 10px;
-        background: #5CAE26;
-        width: 100%;
-        color: #fff !important;
-        height: 50px;
-        font-weight: 500;
-        font-size: 20px;
+     margin: 10px 0 0px 0px;
+padding: 13px 33px 13px 33px;
+background: #5CAE26;
+width: 100%;
+color: #fff !important;
+height: 50px;
+font-weight: 500;
+font-size: 25px;
+text-align: center;
+border-radius: 4px;
     }
 
     .content-section {
@@ -741,7 +743,9 @@ $ShippingAS = 0;
     padding-top:60px;
     margin-bottom: 20px;
 }
-
+.dc-img img {
+  width: 100%;
+}
    .hero1 {
     position: relative;
     background-image: url(/images/section-ng-img.png);
@@ -1749,7 +1753,6 @@ $ShippingAS = 0;
                     <div class="col-sm-5">
                         <div class="plastic-img1">
                             <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
-                               <input type="submit" class="btn btn-cls" value="Yes, Add To Order right now…"  />
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -1790,7 +1793,21 @@ $ShippingAS = 0;
                         </div>
                     </div>
 
-                    
+                    <div class="row">
+					<div class="my-carts">
+                       
+		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+											
+                    </div>
+                    <div class="donts-need">
+                        <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
+						<br/>
+						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>
+					</div>
+					
+					
+					
                 </div>
               
             </div>
@@ -1811,7 +1828,7 @@ $ShippingAS = 0;
                     <div class="col-sm-5">
                         <div class="stress-tooleft">
                             <img src="/css/stress.png">
-                             <input type="submit" class="btn btn-cls" value="Yes, Add To Order right now…">
+
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -1855,7 +1872,18 @@ $ShippingAS = 0;
                         </div>
                     </div>
                 </div>
-
+<div class="row">
+					<div class="my-carts">
+                       
+		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+											
+                    </div>
+                    <div class="donts-need">
+                        <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
+						<br/>
+						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>
+					</div>
               
             </div>
         </div>
@@ -1905,9 +1933,7 @@ $ShippingAS = 0;
                         <p>Just click the big Yes, Add To Order button you see below.</p>
 
                         <p>And I can’t wait for you to hit me up on Instagram or FB to share your experience with Male Factor!</p>
-                        <div style="text-align:center;">
-                         <input type="submit" class="btn btn-cls btn-with" value="Yes, Add To Order right now…">
-                            </div>
+                       
                     </div>
                     
                     <div class="beingsaidimg">
@@ -1918,6 +1944,19 @@ $ShippingAS = 0;
                  
                 </div>
             </div>
+			
+			<div class="row">
+					<div class="my-carts">
+                       
+		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+											
+                    </div>
+                    <div class="donts-need">
+                        <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
+						<br/>
+						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>
+					</div>
         </div>
     </div>
 
