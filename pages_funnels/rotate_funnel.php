@@ -2,6 +2,7 @@
 # NUMER FOR SPLIT TESTING 
 $num = rand(1, 100);
 
+
 if(!isset($_SESSION['funnelFlow'])){
 	$_SESSION['Place'] = 0;
 	
