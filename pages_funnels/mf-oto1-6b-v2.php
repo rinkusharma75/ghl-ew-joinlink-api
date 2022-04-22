@@ -1172,7 +1172,7 @@ $ShippingAS = 0;
             <div class="row">
                  <div class="col-md-6">
                 <div class="dc-img">
-                    <img src="LifeRenu-Fitness-Health-Nutritions.png" />
+                    <img src="/images/dcmalefc.png" />
                 </div>
                      </div>
                 <div class="col-md-6">
