@@ -1,3 +1,4 @@
+
 <?php
 /*Clear Cart*/
 unset($_SESSION['cart']);
@@ -209,7 +210,10 @@ footer {
     box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
     transform: translateY(-10px);
 }
-
+.product-sec-image {
+  padding-top: 38px;
+  padding-bottom: 44px;
+}
 .three-get p {
     color: #5cae26;
     font-size: 32px;
