@@ -482,27 +482,27 @@
 		
 <script>
 
-var getvalue = localStorage.getItem("tzoto2")
+var getvaluecrs = localStorage.getItem("tzoto2")
 
 
-  console.log(getvalue);
+  console.log(getvaluecrs);
 
 
-	if(getvalue != null){
+	if(getvaluecrs != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfmLcrosssellOffer',
- 'price': getvalue
+ 'price': getvaluecrs
  });
 	 }
 	
-	  var getotodown = localStorage.getItem("down2price")
-    console.log(getotodown);
+	  var getotodownnew = localStorage.getItem("down2price")
+    console.log(getotodownnew);
     if (getotodown != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
             'event': 'mfmLdownsell2Offer',
-            'downprice': getotodown
+            'downprice': getotodownnew
         });
     }
 
