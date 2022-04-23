@@ -560,7 +560,7 @@ $ShippingAS = 0;
     }
 
     .details-sec {
-        background-image: url(grdc_bg-image.png);
+        background-image: url(/images/grdc_bg-image.png);
         background-size: 100% 100%;
         background-position: center center;
         padding: 20px 0;
@@ -654,7 +654,7 @@ $ShippingAS = 0;
 
     .product-sec {
         padding: 60px 0;
-        background-image: url(man_squat.png);
+        background-image: url(/images/man_squat.png);
         background-size: 100% 100%;
         background-position: center center;
     }
@@ -754,7 +754,7 @@ $ShippingAS = 0;
 
     .hero1 {
         position: relative;
-        background-image: url(section-ng-img.png);
+        background-image: url(/images/section-ng-img.png);
         background-size: cover;
         padding: 30px 0 30px;
         color: #fff;
@@ -844,7 +844,7 @@ $ShippingAS = 0;
     }
 
     .hero9 {
-        background-image: url(menlifes-sec-bg.png);
+        background-image: url(/images/menlifes-sec-bg.png);
         background-size: cover;
         padding: 50px 0 30px;
         color: #fff;
@@ -1201,7 +1201,7 @@ $ShippingAS = 0;
             <div class="row align-items-center">
                  <div class="col-md-6">
                 <div class="dc-img">
-                    <img src="LifeRenu-Fitness-Health-Nutritions.png" />
+                    <img src="/images/LifeRenu-Fitness-Health-Nutritions.png" />
                 </div>
                      </div>
                 <div class="col-md-6">
@@ -1270,7 +1270,7 @@ $ShippingAS = 0;
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="pro-image">
-                        <img src="3-male-Bottles-2nd-variation.png" />
+                        <img src="/images/3-male-Bottles-2nd-variation.png" />
                       
                     </div>
                 </div>
@@ -1345,7 +1345,7 @@ $ShippingAS = 0;
                 <div class="plastic-section clearfix">
                     <div class="col-sm-6">
                         <div class="plastic-img1">
-                            <img src="3-male-Bottles-2nd-variation.png" />
+                            <img src="/images/3-male-Bottles-2nd-variation.png" />
                         </div>
                     </div>
                     <div class="col-sm-6">
