@@ -491,7 +491,7 @@ var getvalue = localStorage.getItem("oto3price")
 	if(getvalue != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'mfmLdownsell2Offer',
+ 'event': 'mfmLcrosssellOffer',
  'price': getvalue
  });
 	 }
