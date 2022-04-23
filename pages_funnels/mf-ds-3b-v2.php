@@ -210,6 +210,10 @@ $ShippingAS = 0;
         .bottle-for img {
             width: 100%;
         }
+		.donts-need a {
+  background: unset;
+  border: unset;
+}
 
         .my-carts {
             width: 38%;
