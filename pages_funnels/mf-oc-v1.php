@@ -482,19 +482,30 @@
 		
 <script>
 
-var getvalue = localStorage.getItem("oto3price")
+var getvaluecrs = localStorage.getItem("tzoto2")
 
 
-  console.log(getvalue);
+  console.log(getvaluecrs);
 
 
-	if(getvalue != null){
+	if(getvaluecrs != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfmLcrosssellOffer',
- 'price': getvalue
+ 'price': getvaluecrs
  });
 	 }
+	
+	  var getotodownnew = localStorage.getItem("down2price")
+    console.log(getotodownnew);
+    if (getotodown != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'mfmLdownsell2Offer',
+            'downprice': getotodownnew
+        });
+    }
+
   </script>
 	<script>
 		// dynamically change the page title.
