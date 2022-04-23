@@ -36,409 +36,1064 @@ $ShippingAS = 0;
 
 	<style>
 		
-		
-		.container {
-			width:85%;
-    max-width: 85%;
-}
-	  .header-oto {
-    background-color: rgb(0, 0, 0);
-    padding-top: 30px;
-    padding-bottom: 25px;
-}
-.stop-text p b {
-    color: rgb(237, 56, 51);
-}
-p {
-    font-family: 'Lato', sans-serif !important;
-}
-.oto-icons {
-    text-align: center;
-    margin-bottom: 40px;
-} 
-.oto-icons {
-    text-align: center;
-    margin-bottom: 40px;
-} 
-.oto-icons {
-    width: 100%;
-}
-.stop-text{
-    width: 100%;
-}
-.back-button {
-    width: 100%;
-}
- .stop-text p {
-   font-family: 'Oswald', sans-serif;
-    font-size: 50px;
-    color: #fff;
-    text-align: center;
-     margin-bottom: 0;
-}   
-.stop-text p i {
-    color: rgb(237, 56, 51);
-}
-.back-button p {
-    font-size: 30px;
-    color: #fff;
-    text-align: center;
-}
+ * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
 
-.section-oto {
-    padding-top: 40px;
-    padding-bottom: 80px;
-    outline: none;
-    background-color: rgb(244, 244, 244);
-}
 
-.vedio-watch {
-    padding: 34px;
-    margin: 0px;
-    outline: none;
-    background-color: rgb(255, 255, 255);
-    width: 100%;
-}
+        .container {
+            width: 85%;
+            max-width: 85%;
+        }
 
-.click-play p {
-    font-size: 32px;
-    color: #484848;
-    text-align: center;
-    font-family: 'Ubuntu', sans-serif;
-    font-weight: 600;
-}
+        .header-oto {
+            background-color: rgb(0, 0, 0);
+            padding-top: 30px;
+            padding-bottom: 25px;
+        }
 
-footer {
-    background-color: #000000;
-    padding: 35px 18px 30px;
-}
-.footer-logo {
-    text-align: center;
-    margin-bottom: 23px;
-    width: 100%;
-}
-.copyright {
-    font-size: 92%;
-    width: 100%;
-}
-.terms-list {
-    text-align: center;
-    width: 100%;
-}
-.up-on p {
-    font-size: 17px;
-    color: #484848;
-    text-align: center;
-    font-family: 'Ubuntu', sans-serif;
-    font-style: italic;
-    font-weight: 300;
-}
-.specail-time {
-    border: 10px solid #5cae26;
-    background-color: #fff;
-    padding: 0 0 20px 0;
-}
-.specail-off {
-    width: 100%;
-    background: #5cae26;
-    margin: 0 auto;
-    padding: 3px 0px;
-}
+        .stop-text p b {
+            color: rgb(237, 56, 51);
+        }
 
-.specail-off p {
-    text-align: center;
-    color: rgb(255, 255, 255);
-    font-size: 30px;
-    font-family: 'Oswald', sans-serif;
-    font-weight: 600;
-    margin-bottom: 0;
-}
+        p {
+            font-family: 'Lato', sans-serif !important;
+        }
 
-.bottle-for {
-    text-align: center;
-    margin-top: 30px;
-}
+        .oto-icons {
+            text-align: center;
+            margin-bottom: 40px;
+        }
 
-.you-save {
-    text-align: center;
-    margin-top: 20px;
-    margin-bottom: 30px;
-}
+        .oto-icons {
+            text-align: center;
+            margin-bottom: 40px;
+        }
 
-.you-save img {
-    width: 92%;
-}
+        .oto-icons {
+            width: 100%;
+        }
 
-.my-carts a {
-    font-weight: 600;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
-    font-size: 24px;
-    text-align: center;
-    display: block;
-    color: rgb(255, 255, 255);
-    border: 1px solid rgba(0,0,0,0.2);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
-    padding: 10px 0px;
-    font-family:  'Lato', sans-serif !important;
-    text-decoration: none;
-    border-radius: 6px;
-}
+        .stop-text {
+            width: 100%;
+        }
 
-.bottle-for img {
-    width: 100%;
-}
-.my-carts {
-    width: 70%;
-    margin: 0 auto;
-}
+        .back-button {
+            width: 100%;
+        }
 
-.my-carts img {
-    width: 39%;
-    margin-top: 15px;
-}
-.my-carts {
-    text-align: center;
-}
-.donts-need img {
-    width: 28%;
-    margin-top: 15px;
-}
-.donts-need {
-    text-align: center;
-}
-.my-carts a:hover {
-    box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
-    transform: translateY(-10px);
-}
-.product-sec-image {
-  padding-top: 38px;
-  padding-bottom: 44px;
-}
-.three-get p {
-    color: #5cae26;
-    font-size: 32px;
-    font-family: 'Oswald', sans-serif;
-    font-weight: 500;
-    text-align: center;
-    margin-top: 20px;
-    margin-bottom: 0;
-}
-.three-get1 p {
-    text-align: center;
-    font-size: 24px;
-    color: rgba(47, 47, 47, 0.88);
-    font-family:  'Lato', sans-serif !important;
-    font-weight: 600;
-}
-.timelines {
-    border-color: rgb(191, 191, 191);
-    border-top-width: 1px;
-    border-top-style: solid;
-    width: 90%;
-    margin: 0 auto;
-}
+        .stop-text p {
+            font-family: 'Oswald', sans-serif;
+            font-size: 45px;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 0;
+        }
 
-.retail-price p {
-    text-align: center;
-    font-size: 18px;
-    font-style: italic;
-    font-family:  'Lato', sans-serif !important;
-    margin-top: 5px;
-}
+            .stop-text p i {
+                color: rgb(237, 56, 51);
+            }
 
-.regulard p {
-    text-align: center;
-    font-size: 36px;
-    font-family: 'Oswald', sans-serif;
-    color: #6d6d6d;
-    text-decoration: line-through;
-    margin-bottom: 0;
-}
+        .back-button p {
+            font-size: 30px;
+            color: #fff;
+            text-align: center;
+        }
 
-.today-only p {
-    text-align: center;
-    font-size: 46px;
-    font-family: 'Oswald', sans-serif;
-    color: rgb(228, 59, 44);
-    font-weight: 700;
-}
+        .section-oto {
+            padding-top: 40px;
+            padding-bottom: 0px;
+            outline: none;
+            background-color: #fff;
+        }
 
-.will-naver p {
-    font-family:  'Lato', sans-serif !important;
-    text-align: center;
-    font-style: italic;
-    font-size: 22px;
-    font-weight: 400;
-}
+        .vedio-watch {
+            padding: 34px;
+            margin: 0px;
+            outline: none;
+            background-color: rgb(255, 255, 255);
+            width: 100%;
+        }
 
-.leav-whens p {
-    font-family:  'Lato', sans-serif !important;
-    text-align: center;
-    font-style: italic;
-    font-size: 16px;
-    font-weight: 400;
-}
+        .click-play p {
+            font-size: 32px;
+            color: #484848;
+            text-align: center;
+            font-family: 'Ubuntu', sans-serif;
+            font-weight: 600;
+        }
 
-.ask-moneys p {
-    font-family:  'Lato', sans-serif !important;
-    text-align: center;
-    font-style: italic;
-    font-size: 17px;
-    font-weight: 700;
-    margin-bottom: 15px;
-}
+        footer {
+            background-color: #000000;
+            padding: 35px 18px 30px;
+        }
 
-.copyright p {
-    font-size: 17px;
-    text-align: center;
-    color: #ffff;
-}
-.terms-list {
-    text-align: center;
-    width: 100%;
-}
-.terms-list ul li {
-    display: inline-block;
-    padding: 0px 10px;
-}
-.terms-list ul li a {
-    color: #fff;
-    font-size: 15px;
-}
-.choice-so p {
-    font-family:  'Lato', sans-serif !important;
-    text-align: center;
-    font-size: 24px;
-    font-weight: 700;
-    margin-bottom: 15px;
-}
-.man-video img {
-    width: 100%;
-}
-.donts-need a {
-    color: rgb(54,108,204);
-    font-family: 'Open Sans', sans-serif;
-    font-size: 18px;
-}
-.viedo-offer {
-    margin-top: 50px;
-}
-.donts-need {
-    text-align: center;
-    margin-top: 15px;
-}
-.col-sm-6.downsell {
-    float: right;
-}
-.expand {
-    width: 50%;
-    transition: all 0.5s ease;
-}
-div#manframs {
-    margin-bottom: 30px;
-}
-#rght{display:none;}
-.man-video{display:block;}
-.mob{display:none;}
-.deskt{
-display:block;
-}
-.mobss{
-display:none;
-}
-@media only screen and (min-width: 320px) and (max-width: 940px) {
-.deskt{
-display:none;
-}
-.mobss{
-display:block;
-}
-.my-carts {
-    width: 93%;
-}
-  .expand {
-    width: 100%;
-}  
-.man-video{display:none;}
-.mob{display:block;}
-.header-oto {
-    padding-left: 15px;
-    padding-right: 15px;
-}
-.stop-text p {
-    font-size: 26px;
+        .footer-logo {
+            text-align: center;
+            margin-bottom: 23px;
+            width: 100%;
+        }
+
+        .copyright {
+            font-size: 92%;
+            width: 100%;
+        }
+
+        .terms-list {
+            text-align: center;
+            width: 100%;
+        }
+
+        .up-on p {
+            font-size: 17px;
+            color: #484848;
+            text-align: center;
+            font-family: 'Ubuntu', sans-serif;
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        .specail-time {
+            border: 10px solid #5cae26;
+            background-color: #fff;
+            padding: 0 0 20px 0;
+        }
+
+        .specail-off {
+            width: 100%;
+            background: #5cae26;
+            margin: 0 auto;
+            padding: 3px 0px;
+        }
+
+            .specail-off p {
+                text-align: center;
+                color: rgb(255, 255, 255);
+                font-size: 30px;
+                font-family: 'Oswald', sans-serif;
+                font-weight: 600;
+                margin-bottom: 0;
+            }
+
+        .bottle-for {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .you-save {
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+
+            .you-save img {
+                width: 92%;
+            }
+
+        .my-carts a {
+            font-weight: 600;
+            background: linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+            font-size: 24px;
+            text-align: center;
+            display: block;
+            color: rgb(255, 255, 255);
+            border: 1px solid rgba(0,0,0,0.2);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
+            padding: 10px 0px;
+            font-family: 'Lato', sans-serif !important;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .bottle-for img {
+            width: 100%;
+        }
+
+        .my-carts {
+            width: 70%;
+            margin: 0 auto;
+        }
+
+            .my-carts img {
+                width: 39%;
+                margin-top: 15px;
+            }
+
+        .my-carts {
+            text-align: center;
+        }
+
+        .donts-need img {
+            width: 28%;
+            margin-top: 15px;
+        }
+
+        .donts-need {
+            text-align: center;
+        }
+
+        .my-carts a:hover {
+            box-shadow: inset 0 2px 2px 0 rgba(255,255,255,0.22), 0 233px 233px 0 rgba(255,255,255,0.12) inset;
+            transform: translateY(-10px);
+        }
+
+        .three-get p {
+            color: #5cae26;
+            font-size: 32px;
+            font-family: 'Oswald', sans-serif;
+            font-weight: 500;
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 0;
+        }
+
+        .three-get1 p {
+            text-align: center;
+            font-size: 24px;
+            color: rgba(47, 47, 47, 0.88);
+            font-family: 'Lato', sans-serif !important;
+            font-weight: 600;
+        }
+
+        .timelines {
+            border-color: rgb(191, 191, 191);
+            border-top-width: 1px;
+            border-top-style: solid;
+            width: 90%;
+            margin: 0 auto;
+        }
+
+        .retail-price p {
+            text-align: center;
+            font-size: 18px;
+            font-style: italic;
+            font-family: 'Lato', sans-serif !important;
+            margin-top: 5px;
+        }
+
+        .regulard p {
+            text-align: center;
+            font-size: 36px;
+            font-family: 'Oswald', sans-serif;
+            color: #6d6d6d;
+            text-decoration: line-through;
+            margin-bottom: 0;
+        }
+
+        .today-only p {
+            text-align: center;
+            font-size: 46px;
+            font-family: 'Oswald', sans-serif;
+            color: rgb(228, 59, 44);
+            font-weight: 700;
+        }
+
+        .will-naver p {
+            font-family: 'Lato', sans-serif !important;
+            text-align: center;
+            font-style: italic;
+            font-size: 22px;
+            font-weight: 400;
+        }
+
+        .leav-whens p {
+            font-family: 'Lato', sans-serif !important;
+            text-align: center;
+            font-style: italic;
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .ask-moneys p {
+            font-family: 'Lato', sans-serif !important;
+            text-align: center;
+            font-style: italic;
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .copyright p {
+            font-size: 17px;
+            text-align: center;
+            color: #ffff;
+        }
+
+        .terms-list {
+            text-align: center;
+            width: 100%;
+        }
+
+            .terms-list ul li {
+                display: inline-block;
+                padding: 0px 10px;
+            }
+
+                .terms-list ul li a {
+                    color: #fff;
+                    font-size: 15px;
+                }
+
+        .choice-so p {
+            font-family: 'Lato', sans-serif !important;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .man-video img {
+            width: 100%;
+        }
+
+        .donts-need a {
+            color: rgb(54,108,204);
+            font-family: 'Open Sans', sans-serif;
+            font-size: 18px;
+        }
+
+        .viedo-offer {
+            margin-top: 50px;
+        }
+
+        .donts-need {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .col-sm-6.downsell {
+            float: right;
+        }
+
+        .expand {
+            width: 50%;
+            transition: all 0.5s ease;
+        }
+
+        div#manframs {
+            margin-bottom: 30px;
+        }
+
+        #rght {
+            display: none;
+        }
+
+        .man-video {
+            display: block;
+        }
+
+        .mob {
+            display: none;
+        }
+
+        .deskt {
+            display: block;
+        }
+
+        .mobss {
+            display: none;
+        }
+
+        @media only screen and (min-width: 320px) and (max-width: 940px) {
+            .plastic-img1 img {
+                margin-top: 50px!important;
+            }
+
+            .width-bttt {
+                width: 100%!important;
+            }
+
+            .product-sec .one {
+                padding: 0 20px !important;
+                text-align: center;
+            }
+
+            .product-sec .two {
+                padding: 0!important;
+            }
+
+            .pro-image img {
+                padding: 0!important;
+                margin-top: 50px;
+            }
+            .data-bg-color {
+                font-size:14px!important;
+            }
+            .pro-info {
+                text-align: center;
+                padding: 60px 15px!important;
+            }
+
+            .deskt {
+                display: none;
+            }
+
+            .mobss {
+                display: block;
+            }
+
+            .my-carts {
+                width: 93%;
+            }
+
+            .expand {
+                width: 100%;
+            }
+
+            .man-video {
+                display: none;
+            }
+
+            .mob {
+                display: block;
+            }
+
+            .header-oto {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .stop-text p {
+                font-size: 26px;
+            }
+
+            .back-button p {
+                font-size: 15px;
+                margin-top: 10px;
+            }
+
+            .click-play p {
+                font-size: 19px;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+                .click-play p br {
+                    display: none;
+                }
+
+            .up-on p {
+                font-weight: 400;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .viedo-offer {
+                margin-top: 30px;
+            }
+
+            .man-video {
+                margin-bottom: 40px;
+            }
+
+            .specail-off {
+                width: 100%;
+            }
+
+                .specail-off p {
+                    font-size: 25px;
+                }
+
+            .bottle-for img {
+                width: 100%;
+            }
+
+            .you-save img {
+                width: 100%;
+            }
+
+            .my-carts {
+                width: 100%;
+            }
+
+                .my-carts a {
+                    font-size: 16px;
+                }
+
+            .three-get1 p {
+                font-size: 21px;
+                font-weight: 700;
+                margin-top: 10px;
+            }
+
+            .three-get p {
+                font-size: 35px;
+                font-weight: 700;
+            }
+
+            .retail-price p {
+                font-size: 16px;
+            }
+
+            .regulard p {
+                font-size: 16px;
+            }
+
+            .today-only p {
+                font-size: 39px;
+            }
+
+            .will-naver p {
+                font-size: 14px;
+            }
+
+                .will-naver p br {
+                    display: none;
+                }
+
+            .ask-moneys p {
+                font-size: 15px;
+            }
+
+            .vedio-watch {
+                padding: 0;
+            }
+        }
+ .widget-product-image-reg {
+        width: 88px;
     }
-  .back-button p {
-    font-size: 15px;
-    margin-top: 10px;
-}  
-.click-play p {
-    font-size: 19px;
-    padding-left: 15px;
-    padding-right: 15px;
-}    
-.click-play p br{
-   display: none;
-}     
- .up-on p {
-    font-weight: 400;
-    padding-left: 15px;
-    padding-right: 15px;
-}   
-.viedo-offer {
-    margin-top: 30px;
-}
- .man-video {
-    margin-bottom: 40px;
-}   
-.specail-off {
-    width: 100%;
-}    
- .specail-off p {
-    font-size: 25px;
-}   
-.bottle-for img {
-    width: 100%;
-}
-.you-save img {
-    width: 100%;
-}    
-.my-carts {
-    width: 100%;
-}    
-.my-carts a {
-    font-size: 16px;
-}    
- .three-get1 p {
-    font-size: 21px;
-    font-weight: 700;
-    margin-top: 10px;
-}   
-.three-get p {
-    font-size: 35px;
-    font-weight: 700;
-}    
- .retail-price p {
-    font-size: 16px;
-}   
-.regulard p {
-    font-size: 16px;
-}    
-.today-only p {
-    font-size: 39px;
-}    
- .will-naver p {
-    font-size: 14px;
-}   
-.will-naver p br{
-   display: none;
-}
-.ask-moneys p {
-    font-size: 15px;
-}    
-    .vedio-watch{padding:0;}
-    
-}
+
+    .widget-product-image-good {
+        width: 177px;
+    }
+
+    .details-sec {
+        background-image: url(grdc_bg-image.png);
+        background-size: 100% 100%;
+        background-position: center center;
+        padding: 20px 0;
+    }
+
+        .details-sec p {
+            font-family: 'Montserrat';
+            color: #fff;
+            margin-bottom: 25px;
+        }
+
+    p {
+        font-size: 20px;
+    }
+
+    .white-bg-para {
+        background: #fff;
+        color: #000 !important;
+        padding: 10px 40px;
+    }
+
+    .product-sec h2 {
+        text-align: center;
+        font-family: 'Montserrat';
+        padding: 0px 0 0 0;
+        font-weight: 600;
+        margin-bottom: 27px;
+    }
+
+    .product-sec .one {
+        padding: 0 265px;
+        text-align: center;
+    }
+
+    .product-sec .two {
+        padding: 0 150px;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .pro-image img {
+        width: 100%;
+        padding: 70px;
+    }
+
+    .pro-info h5 {
+        font-weight: 700;
+        font-family: 'Montserrat';
+        font-size: 19px;
+    }
+
+    .btn-cls {
+        margin: 10px 0 0px 0px;
+        padding: 10px 10px 10px 10px;
+        background: #5CAE26;
+        width: 100%;
+        color: #fff !important;
+        height: 50px;
+        font-weight: 500;
+        font-size: 20px;
+        text-transform: capitalize;
+    }
+
+    .pro-info {
+        text-align: center;
+        /*padding: 50px 85px;*/
+    }
+
+
+
+    .term-checkout-sec {
+        background-color: #5CAE26;
+        padding: 30px 0;
+    }
+
+        .term-checkout-sec p {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+    .footer-botom {
+        margin-top: 0 !important;
+    }
+
+    .term-checkout-sec h3 {
+        color: #fff;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .product-sec {
+        padding: 60px 0;
+        background-image: url(man_squat.png);
+        background-size: 100% 100%;
+        background-position: center center;
+    }
+
+    .details-grey-sec {
+        background-color: rgb(244, 244, 244);
+        padding: 70px 0;
+    }
+
+    .data-bg-color {
+        margin: 10px 0 0px 0px;
+        padding: 10px 10px 10px 10px;
+        background: #5CAE26;
+        width: 100%;
+        color: #fff !important;
+        height: 50px;
+        font-weight: 500;
+        font-size: 20px;
+    }
+
+    .content-section {
+        margin: 70px 0 40px 0;
+        text-align: center;
+    }
+
+    .m-btm {
+        margin-bottom: 40px;
+    }
+
+    .details-sec h3 {
+        color: #fff;
+        margin-bottom: 35px;
+    }
+
+    .light-boxx {
+        background-color: #ffffffdb;
+    }
+
+        .light-boxx h3 {
+            background: #5CAE26;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 0px;
+        }
+
+    .box-info-para {
+        padding: 30px 60px;
+    }
+
+    .dysfunctional-box {
+        box-shadow: 0px 4px 6px #bbb7b7;
+        background-color: #fff;
+        margin-bottom: 55px;
+    }
+
+    .dysfunctional-heading h5 {
+        background-color: #f7f7f7;
+        color: #5CAE26;
+        padding: 20px 10px;
+        font-size: 28px;
+        font-weight: 600;
+        text-align: center;
+        margin: 0;
+        line-height: 40px;
+        border: 2px solid #5CAE26;
+    }
+
+    .dysfunctional-pink h5 {
+        background-color: #5CAE26;
+        color: #fff;
+        padding: 20px 10px;
+        font-size: 28px;
+        font-weight: 600;
+        text-align: center;
+        margin-top: 0;
+        text-transform: capitalize;
+    }
+
+    .dysfunctional-text {
+        padding: 20px 33px 7px;
+    }
+
+    .tsl-textc p {
+        font-size: 20px;
+        color: #292929;
+        text-align: center;
+        line-height: 28px;
+        margin-bottom: 20px;
+        font-weight: 100 !important;
+    }
+
+    .section12 {
+        padding-top: 60px;
+        margin-bottom: 20px;
+    }
+
+    .hero1 {
+        position: relative;
+        background-image: url(section-ng-img.png);
+        background-size: cover;
+        padding: 30px 0 30px;
+        color: #fff;
+        width: 100%;
+    }
+
+    .tsl-heading1 h4 {
+        font-size: 28px;
+        line-height: 40px;
+        color: #fffffff0;
+        text-transform: capitalize;
+    }
+
+    .tsl-headingss h4 {
+        font-size: 28px;
+        line-height: 40px;
+        color: #fffffff0;
+        text-transform: uppercase;
+    }
+
+    .tsl-text1 p {
+        color: #fff;
+        font-size: 16px;
+        margin-bottom: 20px;
+        line-height: 25px;
+        font-weight: 100 !important;
+    }
+
+    sapn.crass {
+        margin-right: 5px;
+    }
+
+        sapn.crass img {
+            width: 4%;
+            display: none;
+        }
+
+    .fitnes-list ul li {
+        margin-bottom: 18px;
+        font-size: 16px;
+        list-style: none;
+        font-weight: 100 !important;
+        text-align: center;
+    }
+
+    .section54 {
+        background-color: #fff;
+        padding: 50px 0px 50px;
+    }
+
+    .tsl-text p {
+        font-size: 20px;
+        color: #292929;
+        text-align: left;
+        line-height: 28px;
+        margin-bottom: 20px;
+        font-weight: 100 !important;
+    }
+
+    .tsl-text h3 {
+        font-size: 25px;
+        color: #292929;
+        margin-bottom: 25px;
+        line-height: 40px;
+        text-transform: capitalize;
+        font-weight: 600;
+    }
+
+    .backed-section {
+        background-color: #f7f7f7;
+        border-color: #5CAE26;
+        border-width: 2px;
+        border-style: dashed;
+        padding: 40px 35px 30px;
+        margin: 0 auto;
+        margin-bottom: 70px;
+    }
+
+    .backed-moeny h5 {
+        font-size: 25px;
+        color: #292929;
+        text-align: center;
+        margin-bottom: 25px;
+        line-height: 40px;
+        text-transform: capitalize;
+        font-weight: 700;
+    }
+
+    .hero9 {
+        background-image: url(menlifes-sec-bg.png);
+        background-size: cover;
+        padding: 50px 0 30px;
+        color: #fff;
+        width: 100%;
+        background-position: center top;
+    }
+
+    .knew-heading h5 {
+        font-size: 28px;
+        color: #292929;
+        text-align: center;
+        margin-bottom: 25px;
+        line-height: 42px;
+        text-transform: capitalize;
+        font-weight: 600;
+    }
+
+    .sectionss7 {
+        padding-top: 65px;
+        padding-bottom: 80px;
+    }
+
+    .many-class {
+        box-shadow: 0 0 15px #bbb7b7;
+        background-color: #fff;
+        border-radius: 10px;
+        width: 80%;
+        margin: 0 auto;
+        margin-top: 15px;
+    }
+
+    .many-header h4 {
+        color: #ffffff;
+        text-align: center;
+        font-size: 30px;
+        font-weight: 800;
+        margin-bottom: 24px;
+        line-height: 40px;
+        background-color: #75a25e;
+        margin: 0;
+        padding: 25px 79px;
+        border-radius: 10px 10px 0px 0px;
+        text-transform: capitalize;
+    }
+
+    .many-list {
+        padding: 40px 20px 0px 95px;
+    }
+
+        .many-list ul li {
+            font-size: 20px;
+            color: #292929;
+            text-align: left;
+            line-height: 28px;
+            margin-bottom: 20px;
+            list-style: none;
+            font-weight: 100 !important;
+        }
+
+            .many-list ul li:before {
+                content: '';
+                width: 30px;
+                height: 30px;
+                position: absolute;
+                background-image: url(https://funnels.liferenu.com/css/ticks.svg);
+                background-size: cover;
+                background-position: center;
+                margin-left: -45px;
+            }
+
+    .hero5 {
+        position: relative;
+        background: #5CAE26;
+        background-size: cover;
+        padding: 25px 0 8px;
+        color: #fff;
+        width: 100%;
+        background-position: center top;
+    }
+
+    .householed {
+        margin-bottom: 25px;
+    }
+
+        .householed h5 {
+            color: #fff;
+            font-size: 24px;
+            font-weight: 600;
+            text-align: center;
+            margin-top: 0;
+            text-transform: capitalize;
+            margin-bottom: 15px;
+        }
+
+        .householed h3 {
+            background-color: #ffffff;
+            color: #5CAE26;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 27px;
+            font-weight: 800;
+            text-align: center;
+            margin-top: 0;
+            line-height: 38px;
+            width: 75%;
+            margin: 0 auto;
+        }
+
+    .householed-ineer {
+        text-align: center;
+    }
+
+    .householed-ineer {
+        width: 100%;
+    }
+
+    .householed {
+        margin-bottom: 25px;
+    }
+
+    .householed {
+        width: 100%;
+    }
+
+    .unfortunatly.clearfix {
+        width: 100%;
+    }
+
+    .unfortunatly-text {
+        margin-top: 10px;
+        margin-bottom: 30px;
+    }
+
+        .unfortunatly-text p {
+            font-size: 23px;
+            color: #292929;
+            text-align: center;
+        }
+
+    .plastic-img1 img {
+        width: 100%;
+        margin-top: 160px;
+    }
+
+    .unfortunatly-text h2 {
+        font-weight: 600;
+    }
+
+    .section15 {
+        background-color: #f7f7f7;
+        padding: 32px 0px 12px;
+    }
+
+    .stress-excess {
+        width: 100%;
+    }
+
+    .not-all {
+        width: 38%;
+        margin: 0 auto;
+    }
+
+        .not-all h6 {
+            font-size: 25px;
+            color: #292929;
+            text-align: center;
+            margin-bottom: 4px;
+            font-weight: 700;
+            line-height: 35px;
+            text-transform: capitalize;
+        }
+
+    .stress-tooleft img {
+        width: 100%;
+    }
+
+    .section44 {
+        background-color: #fff;
+        padding-top: 30px;
+        position: relative;
+        padding-bottom: 40px;
+    }
+
+    .beingsaid-section {
+        width: 100%;
+    }
+
+    .powerful-heading h5 {
+        font-size: 28px;
+        color: #292929;
+        text-align: center;
+        margin-bottom: 25px;
+        line-height: 42px;
+        text-transform: capitalize;
+    }
+
+    span.pinkbg {
+        background-color: #5CAE26;
+        color: #fff;
+        padding: 5px 10px;
+        border-radius: 4px;
+        font-size: 28px;
+        font-weight: 700;
+        text-align: center;
+        margin-top: 0;
+        text-transform: capitalize;
+    }
+
+    .beingsaid-texts p {
+        font-size: 20px;
+        color: #292929;
+        text-align: center;
+        line-height: 28px;
+        margin-bottom: 20px;
+        font-weight: 100 !important;
+    }
+
+    .beingsaidimg img {
+        width: 40%;
+    }
+
+    .beingsaidimg {
+        text-align: center;
+        margin: 30px 0px 25px;
+    }
+
+    .btn-with {
+        width: 50%;
+    }
+
+    .section19 {
+        margin: 20px 0 60px 0;
+    }
+
+    .new-text p {
+        text-align: center;
+    }
+
+    .width-bttt {
+        width: 50%;
+    }
+
+    .new-text {
+        font-size: 22px !important;
+    }
+
+    .dc-img img {
+        width: 100% !important;
+    }
 </style>
 
 <?php if(!isset($_GET['nofade'])) { ?>
@@ -466,7 +1121,7 @@ display:block;
                     </div>
              
                     <div class="stop-text">
-                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>STOP!</b> YOUR ORDER IS NOT COMPLETE !</p>
+                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>Wait!</b> Is 6 Bottles Too Much?</p>
                     </div>
                     <div class="back-button">
                         <p>**Do Not Hit the Back Button Or Exit This Page or<br>You Could Be Double Charged**</p>
@@ -535,48 +1190,187 @@ display:block;
 				
             </div>
           
-            
-            <div class="col-sm-6 downsell" id="rght">
-                    <div class="specail-time clearfix">
-                    <div class="specail-off">
-                        <p>SPECIAL ONE TIME OFFER</p>
+
+        </div>
+    </div>
+    </div>
+</div>
+</div>
+ <div class="details-grey-sec">
+        <div class="container">
+            <div class="row align-items-center">
+                 <div class="col-md-6">
+                <div class="dc-img">
+                    <img src="LifeRenu-Fitness-Health-Nutritions.png" />
+                </div>
+                     </div>
+                <div class="col-md-6">
+                <p> Hey DC here again…</p>
+          <p>And I understand that getting an additional 6 bottles of Male Factor may seem like a bit much…</p>
+           <p> <strong>Even IF they are deeply discounted... </strong> </p>
+       <p>Money may be a little tight right now…</p>
+           <p>Or maybe you just don’t want all those bottles taking up space in your cupboard.</p>
+         <p> Whatever the reason, I get it.</p>
+        <p>But I still want to make sure you get all of the estrogen lowering and testosterone boosting benefits 
+            that our premium grade supplement Male Factor can provide.</p>               
+
+                </div>
+            </div>
+        </div>
+     
+    </div>
+    <div class="content-section">
+         <div class="container">
+            <div class="row">
+                 <div class="col-md-12">
+                     <div class="m-btm">
+                         <span class="data-bg-color">Which is why I made this short page.
+                         </span>
+
+                     </div>
+                     <p>See, I want you to succeed.</p>
+                     <p>And while I know it may feel like I’m being a bit pushy, I know EXACTLY what you’re about to experience.</p>
+                     <p>I mean who doesn’t like the idea of looking and feeling like they did in their 20’s?</p>
+                     <p>I know I do…</p>
+                     <p>And I also know you’re going to love it.</p>
+                     <p>My whole life’s mission revolves around helping guys achieve more at home, at work, in the gym and in their life...</p>
+                     <p>And… if I had just ONE secret weapon I could get into every guy’s hand…</p>
+                     <p>Especially with ALL of its additional health benefits.</p>
+                 </div>
+                </div>
+             </div>
+      
+    </div>
+
+    <div class="details-sec">
+        <div class="container">
+            <div class="row">
+                  <div class="col-md-6">
+                      </div>
+                <div class="col-md-6">
+                    <h3>It would be Male Factor… </h3>
+
+                    <p>Because besides helping you shed excess body fat and build healthy muscle...</p>
+                    <p>It does so much more...</p>
+                    <p>It is by far the ONE supplement I think every guy over 30 should take.</p>
+                    <p>It just does so much.</p>
+                    <p>And I truly want Male Factor working for you long term just like the rest of our lifetime customers.</p>
+                    <p>That’s why I’m going to do something I NEVER do.</p>
+
+
+                </div>
+            </div>
+        </div>
+     
+    </div>
+
+    
+    <div class="product-sec-image">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="pro-image">
+                        <img src="3-male-Bottles-2nd-variation.png" />
+                      
                     </div>
-                   <div class="bottle-for">
-                        <img src="/images/OTO1-CTA-b.svg">
+                </div>
+                <div class="col-md-6">
+                    <div class="pro-info">
+                        <h5>I’m going to offer you 3 bottles of Male Factor at a deep...deep...discount.
+
+                        </h5>
+                        <p>My accountant does NOT like me offering this discount… </p>
+                        <p></p>
+                        <p>But after explaining to him how confident I am that you’ll LOVE it and that once you experience it…</p>
+                        <p>You’ll come back for more.</p>
+                        <p>He ran the numbers and gave me his reluctant approval. </p>
+                        <p>Look, I don’t want anything to stand in your way of becoming the man you used to be and the man you COULD become….</p>
+
                     </div>
-                    <div class="you-save">
-                          <img src="https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png">
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+
+    <div class="section2 hero1">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-5">
+
+                </div>
+                <div class="col-sm-7">
+                    <div class="first-came">
+                       
+                        <div class="fitnes-list">
+                            <ul>
+                                <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg"></sapn> Especially when I could have done something about it.
+                                </li>
+                                 <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>So… this is your very last chance to get this massive “New Client” discount… </li>
+                                 <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>On what is guaranteed to become your most effective health and fitness tool ever.</li>
+                                 <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>Oh sure, you’ll still be able to order Male Factor on our website… at the full retail price.</li>
+                                 <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>But you’ll never ever see this “New Client” discount ever again.</li>
+                                 <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>Right now… I want you to think about why you placed that FIRST order of Male Factor... </li>
+                                  <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>You did it because you wanted to turn back the clock on your manhood and feel the power of supercharged testosterone levels...</li>
+                                  <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>You ordered because you’ve started to gain weight...lose muscle and lose your drive.</li>
+                                  <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>Now all that struggle is behind you and I want it to stay behind you.</li>
+                                 <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>I also want you to think about the fact that you’ll have a full 60 day guarantee on this and any future orders…</li>
+                                    <li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>It’s that simple. </li>
+                               
+                            </ul>
+                        </div>
                     </div>
-                    <div class="my-carts">
-										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										<img src="https://funnels.liferenu.com/images/grnt.png">
+                </div>
+                <div class="col-sm-6"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="section19">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="plastic-section clearfix">
+                    <div class="col-sm-6">
+                        <div class="plastic-img1">
+                            <img src="3-male-Bottles-2nd-variation.png" />
+                        </div>
                     </div>
-                    <div class="three-get">
-                        <p>GET 3 BOTTLES<br>
-FOR 72% OFF </p>
+                    <div class="col-sm-6">
+                        <div class="plastic-left">
+
+                            <div class="plastic-water">
+                                <div class="tsl-text text-center  new-text">
+                                    <h3>I guarantee you WILL see a measurable change in both how you look and how you feel.</h3>
+
+                                    <p>You’ll watch as unhealthy, unsightly fat melts away.</p>
+                                    <p>You’ll experience a noticeable increase in muscle mass…</p>
+                                    <p>And a significant increase in your motivation and drive.</p>
+                                    <p>But… if for any reason you decide it’s not for you… you haven’t risked a penny… </p>
+                                    <p>Just a few months from now… your future self will be thanking you… </p>
+                                    <p>For simply saying yes to this incredible one-time offer to stack the benefits of Male FACTOR for MULTIPLE months in a row.</p>
+                                    <p>Simply click the YES button below… and I’ll get those 3 bottles added to your order.</p>
+                                  
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    
-                    <div class="timelines"></div>
-                    
-                    <div class="regulard">
-                        <p>Regularly: $267.00</p>
-                    </div>
-                    <div class="today-only">
-                        <p>TODAY ONLY: $73.50</p>
-                    </div>
-                    <div class="will-naver">
-                        <p>You Will Never See This Offer Anywhere Other<br> Than This Page, Right Now!</p>
-                    </div>
-                    <div class="leav-whens">
-                        <p>When You Leave This Page, <br>This Deal is Expired! </p>
-                    </div>
-                    <div class="ask-moneys">
-                        <p>This Offer Is Covered by Our 60 Day No Questions Asked Money Back Guarantee. If It’s Not For You For Any Reason, Simply <br>Email or Call Us for a Full Refund</p>
-                    </div>
-                    <div class="choice-so">
-                        <p>So the choice is yours...</p>
-                    </div>
-                    <div class="my-carts">
+                </div>
+            </div>
+			
+			<div class="my-carts">
                        
 										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 										
@@ -586,14 +1380,13 @@ FOR 72% OFF </p>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
-                </div>
-            </div>
         </div>
     </div>
-    </div>
-</div>
-</div>
-<footer>
+
+
+    
+    
+    <footer class="footer-botom">
 			<div class="container">
 				<div class="row">
 					<div class="footer-logo">
@@ -611,6 +1404,7 @@ FOR 72% OFF </p>
 				</div>
 			</div>
 		</footer>
+
  <script>
 			var TIME_TO_SHOW_THINGS = 75; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
@@ -635,7 +1429,7 @@ FOR 72% OFF </p>
 
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-                           $('#manframs').addClass('expand');
+                           //$('#manframs').addClass('expand');
 			}
 		</script>
 
