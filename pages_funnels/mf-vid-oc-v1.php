@@ -495,6 +495,17 @@ var getvalue = localStorage.getItem("tzoto2")
  'price': getvalue
  });
 	 }
+	
+	  var getotodown = localStorage.getItem("down2price")
+    console.log(getotodown);
+    if (getotodown != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'mfmLdownsell2Offer',
+            'downprice': getotodown
+        });
+    }
+
   </script>
 	<script>
 		// dynamically change the page title.
