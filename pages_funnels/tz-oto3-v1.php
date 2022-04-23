@@ -832,24 +832,24 @@ width:100%;
 
 </script>
 <script>
-    var getoto1 = localStorage.getItem("tzoto1")
-    console.log(getoto1);
+    var getoto3 = localStorage.getItem("tzoto1")
+    console.log(getoto3);
     if (getoto1 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'gzupsellOffer',
-            'otoprice': getoto1
+            'event': 'mfmLoto3Offer',
+            'otoprice': getoto3
         });
     }
 
 
-    var getotodown = localStorage.getItem("tzotodown")
-    console.log(getotodown);
-    if (getotodown != null) {
+    var getotodown1 = localStorage.getItem("tzotodown")
+    console.log(getotodown1);
+    if (getotodown1 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'gzdownsellOffer',
-            'downprice': getotodown
+            'event': 'mfmLdownsell2Offer',
+            'downprice': getotodown1
         });
     }
 
