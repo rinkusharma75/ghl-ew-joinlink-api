@@ -482,7 +482,7 @@
 		
 <script>
 
-var getvalue = localStorage.getItem("tzoto2")
+var getvalue = localStorage.getItem("oto3price")
 
 
   console.log(getvalue);
@@ -491,7 +491,7 @@ var getvalue = localStorage.getItem("tzoto2")
 	if(getvalue != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'mfmLcrosssellOffer',
+ 'event': 'mfmLdownsell2Offer',
  'price': getvalue
  });
 	 }
