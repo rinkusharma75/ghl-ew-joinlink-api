@@ -809,25 +809,25 @@ width:100%;
 
 <script>
     $('#button-61375-139').click(function() {
-        localStorage.setItem('tzoto2', "179.94");
+        localStorage.setItem('oto3price', "179.94");
     });
 
 </script>
 <script>
     $('#button-61375-1391').click(function() {
-        localStorage.setItem('tzoto2', "179.94");
+        localStorage.setItem('oto3price', "179.94");
     });
 
 </script>
 <script>
     $('#button-96581-171').click(function() {
-        localStorage.setItem('tzoto2', "104.97");
+        localStorage.setItem('oto3price', "104.97");
     });
 
 </script>
 <script>
     $('#button-96581-1721').click(function() {
-        localStorage.setItem('tzoto2', "104.97");
+        localStorage.setItem('oto3price', "104.97");
     });
 
 </script>
