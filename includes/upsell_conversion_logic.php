@@ -32,3 +32,9 @@ klaviyoListAdd($_SESSION['contactEmail'],VzZ8hi);
 if($upsellSku == 'FF-VIP-UPSELL') {
 klaviyoListAdd($_SESSION['contactEmail'],SyZfZQ);
 }
+if($upsellSku == 'IGNITE-FREE-TRIAL') {
+klaviyoListAdd($_SESSION['contactEmail'],Xrw7wB);
+}
+if($upsellSku == 'THRYOZINE-FREE-TRIAL') {
+klaviyoListAdd($_SESSION['contactEmail'],VZhX6X);
+}
