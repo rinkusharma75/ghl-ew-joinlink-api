@@ -26,7 +26,7 @@ $SubBest = 30;
 $SubGood = 29;
 $SubReg = 22;
 $Shipping = 1;
-$ShippingAS = 4.95;
+$ShippingAS = 4.99;
 ?>
 
 
