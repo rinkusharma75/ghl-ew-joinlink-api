@@ -400,6 +400,13 @@ $ShippingAS = 0;
         }
 
         @media only screen and (min-width: 320px) and (max-width: 940px) {
+		.light-boxx h3{
+			padding: 15px 10px !important;
+		}
+		..plastic-img1 img
+		{
+			margin-top: 30px!important;
+		}
 		.box-info-para {
     padding: 20px 20px!important;
 }
