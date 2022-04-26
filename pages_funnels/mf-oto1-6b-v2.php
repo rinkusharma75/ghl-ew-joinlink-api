@@ -405,7 +405,7 @@ $ShippingAS = 0;
     margin: 0 auto;
     margin-bottom: 20px;
 }
-		.span.pinkbg
+		span.pinkbg
 		{
 			font-size: 8px!important;
 		}
