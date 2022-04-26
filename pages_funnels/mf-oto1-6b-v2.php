@@ -400,6 +400,15 @@ $ShippingAS = 0;
         }
 
         @media only screen and (min-width: 320px) and (max-width: 940px) {
+		.not-all {
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+		.span.pinkbg
+		{
+			font-size: 8px!important;
+		}
 		.many-list {
     padding: 30px 22px 0px 70px!important;
 }
