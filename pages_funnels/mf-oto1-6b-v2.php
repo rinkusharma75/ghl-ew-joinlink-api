@@ -400,6 +400,12 @@ $ShippingAS = 0;
         }
 
         @media only screen and (min-width: 320px) and (max-width: 940px) {
+		.many-header h4 {
+   
+    font-size: 22px!important;
+    
+    padding: 25px 20px!important;
+		}
 		.data-bg-color {
            padding: 13px 10px 13px 10px!important;
            font-size: 12px!important;
