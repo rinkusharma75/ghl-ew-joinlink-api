@@ -400,7 +400,9 @@ $ShippingAS = 0;
         }
 
         @media only screen and (min-width: 320px) and (max-width: 940px) {
-		
+		.many-list {
+    padding: 30px 22px 0px 70px!important;
+}
 		.many-header h4 {
    line-height: 30px!important;
     font-size: 22px!important;
