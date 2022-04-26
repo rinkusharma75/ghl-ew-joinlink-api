@@ -400,6 +400,9 @@ $ShippingAS = 0;
         }
 
         @media only screen and (min-width: 320px) and (max-width: 940px) {
+		.beingsaidimg img {
+                width: 100% !important;
+           }
 		.plastic-img1 img
 		{
 		margin-top:40px !important;
