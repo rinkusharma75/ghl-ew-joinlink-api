@@ -401,8 +401,8 @@ $ShippingAS = 0;
 
         @media only screen and (min-width: 320px) and (max-width: 940px) {
 		.data-bg-color {
-           padding: 13px 10px 13px 10px;
-           font-size: 12px;
+           padding: 13px 10px 13px 10px!important;
+           font-size: 12px!important;
 		}
             .product-sec .one {
                 padding: 0 20px !important;
