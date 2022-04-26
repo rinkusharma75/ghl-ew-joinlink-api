@@ -400,10 +400,13 @@ $ShippingAS = 0;
         }
 
         @media only screen and (min-width: 320px) and (max-width: 940px) {
+		.box-info-para {
+    padding: 20px 20px!important;
+}
 		.not-all {
-    width: 100%;
+    width: 100% !important;
     margin: 0 auto;
-    margin-bottom: 20px;
+    margin-bottom: 20px!important;
 }
 		span.pinkbg
 		{
