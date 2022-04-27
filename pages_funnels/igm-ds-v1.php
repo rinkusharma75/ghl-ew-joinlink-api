@@ -89,7 +89,9 @@ $ShippingAS = 4.95;
             text-align: center;
             margin-bottom: 0;
         }
-
+.promoted-products-box {
+  display: none !important;
+}
             .stop-text p i {
                 color: rgb(237, 56, 51);
             }
@@ -828,6 +830,7 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
          </div>
 <section class="yotpos">
 <div class="row text-center">
+	<div class="container">
 	  <h1>Here's What People Just Like<br /> You Have To Say About IGNITE</h1>
 	<script type="text/javascript"> (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0, e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0]; t.parentNode.insertBefore(e,t)})(); </script>
 <!--<div id='yotpo-testimonials-custom-tab'></div>-->
@@ -836,7 +839,7 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
 		
 		
 	</div>
-	
+	</div>
 	</section>
     <div class="term-checkout-sec">
         <div class="container">
