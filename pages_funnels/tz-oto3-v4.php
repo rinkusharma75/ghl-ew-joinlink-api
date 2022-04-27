@@ -312,7 +312,7 @@ span.undervideo {
     display: none;
 }
 .firstbottle .bottle1-img img {
-    width: 196px;
+    width: 169px;
 }
 .bottle3-img {
     text-align: center;
