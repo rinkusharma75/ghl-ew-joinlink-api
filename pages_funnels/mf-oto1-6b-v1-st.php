@@ -1854,7 +1854,7 @@ border-radius: 4px;
                        
 		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 					 <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/658/mf-ds-3b-v2">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/658/mf-ds-3b-v2-st">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>						
