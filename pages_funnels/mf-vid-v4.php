@@ -393,7 +393,7 @@ img.btlpm3 {
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('Male Factor 3 Bottles ');
+$productnames3=array('Male Factor 3 Bottles ');
 $sku3=array('MALE-FACTOR');
 $price3=array(39.00);
 $qty3=array(3);
@@ -419,7 +419,7 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487g';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-co-v2';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-co-v4';
 
 $uturl = $_SERVER['REQUEST_URI'];
 
