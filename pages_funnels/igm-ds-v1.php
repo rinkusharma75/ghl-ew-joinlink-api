@@ -831,7 +831,7 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
 <section class="yotpos">
 <div class="row text-center">
 	<div class="container">
-	  <h1>Here's What People Just Like<br /> You Have To Say About IGNITE</h1>
+	  <h2>Here's What People Just Like<br /> You Have To Say About IGNITE</h2>
 	<script type="text/javascript"> (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0, e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0]; t.parentNode.insertBefore(e,t)})(); </script>
 <!--<div id='yotpo-testimonials-custom-tab'></div>-->
 	<div class="yotpo yotpo-main-widget" data-product-id="IGN" data-price="49" data-currency="USD" data-name="IGN"
