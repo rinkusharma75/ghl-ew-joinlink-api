@@ -846,7 +846,7 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
         <div class="container">
             <div class="row">
              <div class="col-md-12">
-                <h3>Terms for Checkout Page: </h3>
+                <h3>Terms </h3>
 
             <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never 
                 go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
