@@ -803,7 +803,7 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
 
                         </h3>
                         <p><b>Get Your 14 Day Sample Today!</b></p>
-                        <p>Here's What People Just Like<br /> You Have To Say About IGNITE</p>
+                      
 
                      <div class="my-carts">
                        
@@ -820,7 +820,13 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
                 </div>
              </div>
          </div>
-
+<section class="yotpos">
+<div class="row text-center">
+	  <h1>Here's What People Just Like<br /> You Have To Say About IGNITE</h1>
+	
+	</div>
+	
+	</section>
     <div class="term-checkout-sec">
         <div class="container">
             <div class="row">
