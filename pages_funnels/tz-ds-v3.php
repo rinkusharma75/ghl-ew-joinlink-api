@@ -817,7 +817,7 @@ background: #f5f5f5;
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/659/mf-oc-v2">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/662/mf-oc-v3">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
