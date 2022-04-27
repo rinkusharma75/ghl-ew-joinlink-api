@@ -106,7 +106,13 @@ $ShippingAS = 4.95;
             outline: none;
             background-color: rgb(244, 244, 244);
         }
-
+.yotpos h1 {
+  text-align: center;
+  width: 100%;
+}
+		.yotpos {
+  width: 100%;
+}
         .vedio-watch {
             padding: 34px;
             margin: 0px;
