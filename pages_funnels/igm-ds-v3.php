@@ -934,14 +934,15 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
 			}
 		</script>
 
+
 <script>
   localStorage.removeItem('tzoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('tzotodown2' , "0.00" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('tzotodown2' , "00.00" );
 });
 
   </script>
