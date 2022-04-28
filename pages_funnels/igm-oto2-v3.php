@@ -1,32 +1,3 @@
-
-Skip to content
-Pull requests
-Issues
-Marketplace
-Explore
-@rinkusharma75
-PrimalHealthLP /
-funnels.liferenu.com
-Private
-
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-
-    Settings
-
-funnels.liferenu.com/pages_funnels/igm-oto2-v4.php /
-@rinkusharma75
-rinkusharma75 Create igm-oto2-v4.php
-Latest commit 2af6a6c 2 hours ago
-History
-1 contributor
-967 lines (863 sloc) 28.9 KB
 <?php
 /*Clear Cart*/
 unset($_SESSION['cart']);
@@ -564,7 +535,7 @@ width:100%;
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/656/igm-ds-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/662/igm-ds-v3">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -593,7 +564,7 @@ width:100%;
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/656/igm-ds-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/662/igm-ds-v3">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -631,7 +602,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/656/igm-ds-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/662/igm-ds-v3">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -664,7 +635,7 @@ width:100%;
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/656/igm-ds-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/662/igm-ds-v3">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -693,7 +664,7 @@ width:100%;
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/656/igm-ds-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/662/igm-ds-v3">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -994,18 +965,3 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
     }
 
 </script>
-
-    © 2022 GitHub, Inc.
-
-    Terms
-    Privacy
-    Security
-    Status
-    Docs
-    Contact GitHub
-    Pricing
-    API
-    Training
-    Blog
-    About
-
