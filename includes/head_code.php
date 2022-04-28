@@ -26,11 +26,11 @@ else {
 
 ### MODIFY FUNNEL ID FOR SPLIT TESTING ###
 //make sure we're on a front end offer page
-/*
+
 if (!isset($_GET['o']) && (strpos($_SERVER['REQUEST_URI'], 'news/') !== false)) {
 
     //If funnel ID equals this we want to start a split test
-    if($_GET['fid'] == '100'){
+    if($_GET['fid'] == '656'){
 
         //store the funnel ID we're splitting for use in the mod cookie
         $moddedFunnelId = 'moddedFunnelId' . $_GET['fid'];
@@ -62,7 +62,7 @@ if (!isset($_GET['o']) && (strpos($_SERVER['REQUEST_URI'], 'news/') !== false)) 
 
     //Add next test funnel here
 }
-*/
+
 ### END MODIFY FUNNEL ID FOR SPLIT TESTING ###
 
 # we store the cat and t_id for the leadsource
