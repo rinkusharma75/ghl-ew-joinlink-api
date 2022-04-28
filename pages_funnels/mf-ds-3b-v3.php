@@ -1,33 +1,3 @@
-
-Skip to content
-Pull requests
-Issues
-Marketplace
-Explore
-@rinkusharma75
-PrimalHealthLP /
-funnels.liferenu.com
-Private
-
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-
-    Settings
-
-funnels.liferenu.com/pages_funnels/mf-ds-3b-v4.php /
-@rinkusharma75
-rinkusharma75 Create mf-ds-3b-v4.php
-Latest commit 3bb6f69 1 hour ago
-History
-1 contributor
-846 lines (782 sloc) 24.1 KB
-
 <?php
 /*Clear Cart*/
 unset($_SESSION['cart']);
@@ -873,18 +843,3 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
         }
     }
 </script>
-
-    © 2022 GitHub, Inc.
-
-    Terms
-    Privacy
-    Security
-    Status
-    Docs
-    Contact GitHub
-    Pricing
-    API
-    Training
-    Blog
-    About
-
