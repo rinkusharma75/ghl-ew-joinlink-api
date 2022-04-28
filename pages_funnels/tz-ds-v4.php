@@ -924,16 +924,17 @@ background: #f5f5f5;
 		</script>
 
 <script>
-  localStorage.removeItem('tzoto1');
+  localStorage.removeItem('tzoto1','oto3price');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('down2price' , "73.50" );
+localStorage.setItem('down2price' , "00.00" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('down2price' , "73.50" );
+localStorage.setItem('down2price' , "00.00" );
 });
 
   </script>
+  
   
 <?php
 # Just add this php code to create the buy button
