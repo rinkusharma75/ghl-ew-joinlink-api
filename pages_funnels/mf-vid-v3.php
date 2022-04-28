@@ -9,24 +9,6 @@ PrimalHealthLP /
 funnels.liferenu.com
 Private
 
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-
-    Settings
-
-funnels.liferenu.com/pages_funnels/mf-vid-v3.php /
-@rinkusharma75
-rinkusharma75 Update mf-vid-v3.php
-Latest commit 24eeb2c 5 minutes ago
-History
-1 contributor
-992 lines (867 sloc) 25.9 KB
 <style>
 	
 	.pnk:hover {
@@ -1003,32 +985,3 @@ if(strpos($uturl, '?') !== false){
 
 		
 </div>
-
-    © 2022 GitHub, Inc.
-
-    Terms
-    Privacy
-    Security
-    Status
-    Docs
-    Contact GitHub
-    Pricing
-    API
-    Training
-    Blog
-    About
-
-    © 2022 GitHub, Inc.
-
-    Terms
-    Privacy
-    Security
-    Status
-    Docs
-    Contact GitHub
-    Pricing
-    API
-    Training
-    Blog
-    About
-
