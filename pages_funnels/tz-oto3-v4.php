@@ -802,7 +802,7 @@ width:100%;
 </script>
 <script>
     $('#button-18449-101').click(function() {
-        localStorage.setItem('tzoto2', "49.00");
+        localStorage.setItem('oto3price', "49.00");
     });
 
 </script>
@@ -832,24 +832,24 @@ width:100%;
 
 </script>
 <script>
-    var getoto3 = localStorage.getItem("tzoto1")
+    var getoto3 = localStorage.getItem("tzoto2")
     console.log(getoto3);
-    if (getoto1 != null) {
+    if (getoto3 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
             'event': 'mfmLoto3Offer',
-            'otoprice': getoto3
+            'price': getoto3
         });
     }
 
 
-    var getotodown1 = localStorage.getItem("tzotodown")
+    var getotodown1 = localStorage.getItem("tzotodown2")
     console.log(getotodown1);
     if (getotodown1 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
             'event': 'mfmLdownsell2Offer',
-            'downprice': getotodown1
+            'down2price': getotodown1
         });
     }
 
