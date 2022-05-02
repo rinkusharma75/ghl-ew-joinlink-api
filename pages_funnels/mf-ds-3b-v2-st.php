@@ -3,7 +3,6 @@
 /*Clear Cart*/
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
-
 $headingText = 'Month Supply';
 $Sku = 'MALE-FACTOR';
 $ProdName = 'MALE FACTOR 3 Bottle';
@@ -1380,7 +1379,7 @@ $ShippingAS = 0;
                        
 										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 							<div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/658/igm-oto2-v2-st">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/664/igm-oto2-v2-st">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>			
