@@ -403,6 +403,11 @@ $ShippingAS = 0;
 		.beingsaidimg img {
                 width: 100% !important;
            }
+		
+		.above-offer h3 {
+                line-height: 137%;
+                font-size: 19px;
+                }
 		.plastic-img1 img
 		{
 		margin-top:40px !important;
