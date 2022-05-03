@@ -808,6 +808,8 @@ background: #f5f5f5;
 
                         </h3>
                         <p>Get Your 14 Day Sample Today!</p>
+			
+			<h4>Price: 1st Bottle FREE + $4.99 S&H/h4>
                         
 </p>
 			   
