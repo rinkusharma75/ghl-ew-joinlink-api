@@ -811,7 +811,25 @@ background: #f5f5f5;
                         
 </p>
 			   
-			   <div class="reviews-widget"> 
+			   
+
+                  <div class="my-carts">
+                       
+					<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
+										
+                    </div>
+                    <div class="donts-need">
+                        <a href="https://funnels.liferenu.com/news/656/mf-oc-v1">No I don't Need this!</a>
+						<br/>
+						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>
+                    </div>
+                    </div>
+                </div>
+             </div>
+         </div>
+
+<div class="reviews-widget"> 
 			   <div class="container">
 
 <script type="text/javascript">
@@ -829,29 +847,13 @@ t.parentNode.insertBefore(e, t)
 
 </div>
 </div>
-
-                  <div class="my-carts">
-                       
-					<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										
-                    </div>
-                    <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/656/mf-oc-v1">No I don't Need this!</a>
-						<br/>
-						<img src="https://funnels.liferenu.com/images/grnt.png">
-                    </div>
-                    </div>
-                    </div>
-                </div>
-             </div>
-         </div>
 		 
 		 
 		  <div class="term-checkout-sec">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
-                    <h3>Terms for Checkout Page:</h3>
+                    <h3>Terms & Conditions</h3>
 
                     <p>Today you can get a 14-day supply of THYROZINE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never go a day without THYROZINE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
                     <p>
