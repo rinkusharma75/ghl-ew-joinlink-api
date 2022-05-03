@@ -219,7 +219,7 @@ $ShippingAS = 4.95;
 
         .my-carts {
             width: 70%;
-            margin: 0 auto;
+            margin: 10px auto;
         }
 
             .my-carts img {
