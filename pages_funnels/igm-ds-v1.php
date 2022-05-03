@@ -59,6 +59,11 @@ $ShippingAS = 4.95;
         p {
             font-family: 'Lato', sans-serif !important;
         }
+		
+	.pro-info h4 {
+         color: red;
+        }
+
 
         .oto-icons {
             text-align: center;
