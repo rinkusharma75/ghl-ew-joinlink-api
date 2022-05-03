@@ -1076,6 +1076,9 @@ border-radius: 4px;
     .section19 {
             margin: 20px 0 60px 0;
     }
+	.above-offer {
+        text-align: center;
+    }
 </style>
 <?php if(!isset($_GET['nofade'])) { ?>
     <style>
