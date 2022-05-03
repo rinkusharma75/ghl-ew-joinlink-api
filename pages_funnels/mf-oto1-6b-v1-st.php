@@ -1079,6 +1079,13 @@ border-radius: 4px;
 	.above-offer {
         text-align: center;
     }
+	
+.above-offer h4 {
+    color: red;
+    margin-top: 17px;
+    margin-bottom: 15px;
+}
+	
 </style>
 <?php if(!isset($_GET['nofade'])) { ?>
     <style>
