@@ -1099,6 +1099,16 @@ $ShippingAS = 0;
     .dc-img img {
         width: 100% !important;
     }
+		
+    .above-offer-2 {
+        text-align: center;
+    }
+
+.above-offer-2 h4 {
+    color: red;
+    margin-top: 17px;
+    margin-bottom: 15px;
+}
 </style>
 
 <?php if(!isset($_GET['nofade'])) { ?>
@@ -1375,6 +1385,14 @@ $ShippingAS = 0;
                 </div>
             </div>
 			
+		<div class="above-offer-2">
+
+                <h3>Special One Time Offer: Get 3 Bottles of Male Factor for 50% Off</h3>
+                <h4>Only $24.50 Each ($73.50)</h4>
+                <p>100% Money Back Guarantee</p>
+		
+		</div>
+		
 			<div class="my-carts">
                        
 										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
