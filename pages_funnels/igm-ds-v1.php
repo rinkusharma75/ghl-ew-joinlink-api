@@ -811,6 +811,8 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
 
                         </h3>
                         <p><b>Get Your 14 Day Sample Today!</b></p>
+			    
+			<h4>Price: 1st Bottle FREE + $4.99 S&H</h>
                       
 
                      <div class="my-carts">
