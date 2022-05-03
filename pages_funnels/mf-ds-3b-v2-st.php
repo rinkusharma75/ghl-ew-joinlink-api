@@ -405,6 +405,11 @@ $ShippingAS = 0;
             .plastic-img1 img {
                 margin-top: 50px!important;
             }
+		
+	.above-offer-2 h3 {
+             line-height: 137%;
+             font-size: 19px;
+	    }
 
             .width-bttt {
                 width: 100%!important;
