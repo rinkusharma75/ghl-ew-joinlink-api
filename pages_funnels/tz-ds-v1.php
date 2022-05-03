@@ -48,6 +48,10 @@ $ShippingAS = 4.99;
             padding-top: 30px;
             padding-bottom: 25px;
         }
+		
+	.pro-info h4 {
+   	 color: red;
+	}
 
         .stop-text p b {
             color: rgb(237, 56, 51);
@@ -209,7 +213,7 @@ $ShippingAS = 4.99;
 
         .my-carts {
             width: 70%;
-            margin: 0 auto;
+            margin: 10px auto;
         }
 
             .my-carts img {
@@ -809,7 +813,7 @@ background: #f5f5f5;
                         </h3>
                         <p>Get Your 14 Day Sample Today!</p>
 			
-			<h4>Price: 1st Bottle FREE + $4.99 S&H/h4>
+			<h4>Price: 1st Bottle FREE + $4.99 S&H</h4>
                         
 </p>
 			   
