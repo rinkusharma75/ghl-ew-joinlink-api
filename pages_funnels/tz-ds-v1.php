@@ -610,7 +610,7 @@ FOR 72% OFF </p>
  <script>
 			var TIME_TO_SHOW_THINGS = 75; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-					var EMBED_CODE_ID = 'vidalytics_embed_hw24tnCc9QjFVR7K';
+                        var EMBED_CODE_ID = 'vidalytics_embed_VllxRxoGtbSMNXgv';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
