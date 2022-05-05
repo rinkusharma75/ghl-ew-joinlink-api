@@ -547,41 +547,7 @@ display:block;
 										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 										<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
-                    <div class="three-get">
-                        <p>GET 3 BOTTLES<br>
-FOR 72% OFF </p>
-                    </div>
                     
-                    <div class="timelines"></div>
-                    
-                    <div class="regulard">
-                        <p>Regularly: $267.00</p>
-                    </div>
-                    <div class="today-only">
-                        <p>TODAY ONLY: $73.50</p>
-                    </div>
-                    <div class="will-naver">
-                        <p>You Will Never See This Offer Anywhere Other<br> Than This Page, Right Now!</p>
-                    </div>
-                    <div class="leav-whens">
-                        <p>When You Leave This Page, <br>This Deal is Expired! </p>
-                    </div>
-                    <div class="ask-moneys">
-                        <p>This Offer Is Covered by Our 60 Day No Questions Asked Money Back Guarantee. If It’s Not For You For Any Reason, Simply <br>Email or Call Us for a Full Refund</p>
-                    </div>
-                    <div class="choice-so">
-                        <p>So the choice is yours...</p>
-                    </div>
-                    <div class="my-carts">
-                       
-										<a id="tmp_button-66320-161" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-										
-                    </div>
-                    <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/656/igm-oto2-v1">No I don't Need this!</a>
-						<br/>
-						<img src="https://funnels.liferenu.com/images/grnt.png">
-                    </div>
                 </div>
             </div>
         </div>
