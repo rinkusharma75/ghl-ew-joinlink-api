@@ -538,10 +538,10 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                    <div class="bottle-for">
-                        <img src="/images/OTO1-CTA-b.svg">
+                        <img src="/images/thyrozine-downsell-offer-img.svg">
                     </div>
                     <div class="you-save">
-                          <img src="https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png">
+                          <img src="/images/single%20bottle_thyrozine-oto3.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-77279" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
