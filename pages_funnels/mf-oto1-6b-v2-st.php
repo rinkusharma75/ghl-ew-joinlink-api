@@ -39,6 +39,23 @@ $ShippingAS = 0;
             box-sizing: border-box;
         }
 
+		
+		.above-offer {
+                    text-align: center;
+                }
+
+                .above-offer h4 {
+                    color: red;
+                    margin-top: 17px;
+                    margin-bottom: 15px;
+                }
+
+
+                .above-offer h3 {
+                    line-height: 137%;
+                    font-size: 19px;
+                    }
+
 
         .container {
             width: 85%;
@@ -418,6 +435,12 @@ $ShippingAS = 0;
 		{
 			margin-top: 30px!important;
 		}
+		
+		 .above-offer h3 {
+                        line-height: 137%;
+                        font-size: 19px;
+                        }
+		
 		.box-info-para {
     padding: 20px 20px!important;
 }
@@ -1848,6 +1871,15 @@ border-radius: 4px;
                 </div>
               
             </div>
+		
+		 <div class="above-offer"> 
+
+            <h3>Special One Time Offer: Get 6 Bottles of Male Factor for 50% Off</h3>
+            <h4>Only $24.50 Each ($147)</h4>
+            <p>100% Money Back Guarantee</p>
+
+        </div>
+
 			
                     <div class="row">
 					<div class="my-carts">
