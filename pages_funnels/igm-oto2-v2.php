@@ -481,13 +481,13 @@ width:100%;
 
 
     <div class="mob">
-<div id="Bty5HoaAbSdlD1Tn" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="Loz7V65hLYxCozkD" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'Bty5HoaAbSdlD1Tn', 'https://quick.vidalytics.com/embeds/t4218U2g/Bty5HoaAbSdlD1Tn/player.settings.json');
+    })(window, document, 'Vidalytics', 'Loz7V65hLYxCozkD', 'https://quick.vidalytics.com/embeds/t4218U2g/Loz7V65hLYxCozkD/player.settings.json');
 </script>
 
 
