@@ -174,6 +174,10 @@ $ShippingAS = 4.95;
             margin: 0 auto;
             padding: 3px 0px;
         }
+		
+		.pro-info h4 {
+         color: red;
+        }
 
             .specail-off p {
                 text-align: center;
