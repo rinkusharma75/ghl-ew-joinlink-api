@@ -546,7 +546,7 @@ display:block;
                         <img src="/images/thyrozine-downsell-offer-img.svg">
                     </div>
                     <div class="you-save">
-                          <img src="/images/ignite-1botl.png">
+                          <img src="ignite-single-bottle-oto.png">
                     </div>
                     <div class="my-carts">
 			    
