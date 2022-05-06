@@ -715,7 +715,7 @@ width:100%;
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/656/tz-ds-v3">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/662/tz-ds-v3">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
