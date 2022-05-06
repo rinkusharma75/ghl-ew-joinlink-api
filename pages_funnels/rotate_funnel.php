@@ -284,13 +284,13 @@ if(!isset($_SESSION['funnelFlow'])){
         $funnelFlow = array('mf-oto1-6b-v3','igm-oto2-v3','tz-oto3-v3','mf-oc-v3');
         }
 	if($FunnelId == 664){
-        $funnelFlow = array('mf-oto1-6b-v2-st','igm-oto2-v2-st','tz-oto3-v2','mf-oc-v2');
+        $funnelFlow = array('mf-oto1-6b-v2-st','igm-oto2-v2-st','tz-oto3-v2-st','mf-oc-v2-st');
         }
 	if($FunnelId == 665){
-        $funnelFlow = array('mf-oto1-6b-v3-st','igm-oto2-v3-st','tz-oto3-v3','mf-oc-v3');
+        $funnelFlow = array('mf-oto1-6b-v3-st','igm-oto2-v3-st','tz-oto3-v3-st','mf-oc-v3-st');
         }
 	if($FunnelId == 666){
-        $funnelFlow = array('mf-oto1-6b-v4-st','igm-oto2-v4-st','tz-oto3-v4','mf-oc-v4');
+        $funnelFlow = array('mf-oto1-6b-v4-st','igm-oto2-v4-st','tz-oto3-v4-st','mf-oc-v4-st');
         }
 
 
