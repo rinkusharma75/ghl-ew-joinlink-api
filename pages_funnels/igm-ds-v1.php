@@ -589,7 +589,7 @@ display:block;
 <script>
 			var TIME_TO_SHOW_THINGS = 20; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-					var EMBED_CODE_ID = 'vidalytics_embed_VllxRxoGtbSMNXgv';
+					var EMBED_CODE_ID = 'vidalytics_embed_JrfdxdD4YnRS2kpK';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -620,7 +620,7 @@ display:block;
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'JJV6oV76w4ypEBIr';
+			var EMBED_CODE_ID1 = 'iAAemEoiQt_Xru93';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
