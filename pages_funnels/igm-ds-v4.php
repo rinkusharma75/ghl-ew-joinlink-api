@@ -589,7 +589,7 @@ display:block;
 </div>
 </div>
 
- <div class="term-checkout-sec" id="checkout-terms">
+ <div class="term-checkout-sec" id="chkterm">
         <div class="container">
             <div class="row">
              <div class="col-md-12">
@@ -658,7 +658,7 @@ display:block;
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-	 		var HIDDEN_CONTENT_ID6= 'checkout-terms';
+	 		var HIDDEN_CONTENT_ID6= 'chkterm';
 			var EMBED_CODE_ID1 = 'iAAemEoiQt_Xru93';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
