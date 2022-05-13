@@ -543,7 +543,7 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                    <div class="bottle-for">
-                        <img src="/images/thyrozine-downsell-offer-img.svg">
+                        <img src="/images/igm-downsell-offer-img.svg">
                     </div>
                     <div class="you-save">
                           <img src="/images/ignite-single-bottle-oto.png">
