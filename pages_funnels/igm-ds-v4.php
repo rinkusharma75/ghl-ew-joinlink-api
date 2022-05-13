@@ -658,6 +658,7 @@ display:block;
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
+	 		var HIDDEN_CONTENT_ID6= 'checkout-terms';
 			var EMBED_CODE_ID1 = 'iAAemEoiQt_Xru93';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
