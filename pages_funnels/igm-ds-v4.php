@@ -589,7 +589,7 @@ display:block;
 </div>
 </div>
 
- <div class="term-checkout-sec">
+ <div class="term-checkout-sec" id="checkout-terms">
         <div class="container">
             <div class="row">
              <div class="col-md-12">
