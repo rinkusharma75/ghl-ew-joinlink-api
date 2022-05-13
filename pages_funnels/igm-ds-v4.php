@@ -357,6 +357,7 @@ div#manframs {
     margin-bottom: 30px;
 }
 #rght{display:none;}
+#chkterm{display:none;}
 .man-video{display:block;}
 .mob{display:none;}
 .deskt{
