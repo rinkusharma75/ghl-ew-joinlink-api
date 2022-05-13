@@ -111,6 +111,7 @@ p {
 footer {
     background-color: #000000;
     padding: 35px 18px 30px;
+    margin-top: 0px;
 }
 .footer-logo {
     text-align: center;
@@ -171,7 +172,7 @@ footer {
 
 .my-carts a {
     font-weight: 600;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    background: linear-gradient(74.29deg, #8bc34a 5.84%, #8bc34a 50.9%, #8bc34a 95.96%);
     font-size: 24px;
     text-align: center;
     display: block;
@@ -237,6 +238,24 @@ footer {
     width: 90%;
     margin: 0 auto;
 }
+		
+		.term-checkout-sec {
+        background-color: #5CAE26;
+        padding: 30px 0;
+    }
+
+        .term-checkout-sec p {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 15px;
+	    font-size: 20px;
+        }
+
+    .term-checkout-sec h3 {
+        color: #fff;
+        text-align: center;
+        margin-bottom: 20px;
+    }
 
 .retail-price p {
     text-align: center;
@@ -338,6 +357,7 @@ div#manframs {
     margin-bottom: 30px;
 }
 #rght{display:none;}
+#chkterm{display:none;}
 .man-video{display:block;}
 .mob{display:none;}
 .deskt{
@@ -356,6 +376,7 @@ display:block;
 .my-carts {
     width: 93%;
 }
+	
   .expand {
     width: 100%;
 }  
@@ -543,7 +564,7 @@ display:block;
                         <p>SPECIAL ONE TIME OFFER</p>
                     </div>
                    <div class="bottle-for">
-                        <img src="/images/thyrozine-downsell-offer-img.svg">
+                        <img src="/images/igm-downsell-offer-img.svg">
                     </div>
                     <div class="you-save">
                           <img src="/images/ignite-single-bottle-oto.png">
@@ -556,7 +577,7 @@ display:block;
                     </div>
 			    
 			    				<div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/662/tz-oto3-v3">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/661/tz-oto3-v4">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -568,6 +589,24 @@ display:block;
     </div>
 </div>
 </div>
+
+ <div class="term-checkout-sec" id="chkterm">
+        <div class="container">
+            <div class="row">
+             <div class="col-md-12">
+
+            <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never 
+                go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
+   <p>You'll receive a 1 month supply of IGNITE every month after your subscription has been activated for only $39.99 plus $4.99 shipping and processing.</p>
+   <p>You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
 <footer>
 			<div class="container">
 				<div class="row">
@@ -587,8 +626,9 @@ display:block;
 			</div>
 		</footer>
 <script>
-			var TIME_TO_SHOW_THINGS = 20; // in seconds
+			var TIME_TO_SHOW_THINGS = 60; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
+            var HIDDEN_CONTENT_ID2= 'chkterm';
 					var EMBED_CODE_ID = 'vidalytics_embed_JrfdxdD4YnRS2kpK';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
@@ -610,16 +650,18 @@ display:block;
 
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+                    document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
                            $('#manframs').addClass('expand');
 			}
 		</script>
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 20; // in seconds
-          var HIDDEN_CONTENT_ID1 = 'rght';
+			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+            var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
+	 		var HIDDEN_CONTENT_ID6= 'chkterm';
 			var EMBED_CODE_ID1 = 'iAAemEoiQt_Xru93';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
@@ -641,6 +683,8 @@ display:block;
 
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID6).style.display = 'block';
+                            
 						 $('#manframs').addClass('expand');
 			}
 		</script>
