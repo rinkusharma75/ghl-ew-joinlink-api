@@ -356,6 +356,27 @@ display:block;
 .my-carts {
     width: 93%;
 }
+	.term-checkout-sec {
+        background-color: #5CAE26;
+        padding: 30px 0;
+    }
+
+        .term-checkout-sec p {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+    .footer-botom {
+        margin-top: 0 !important;
+    }
+
+    .term-checkout-sec h3 {
+        color: #fff;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+	
   .expand {
     width: 100%;
 }  
