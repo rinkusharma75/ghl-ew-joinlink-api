@@ -649,6 +649,7 @@ display:block;
 
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+                    document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
                            $('#manframs').addClass('expand');
 			}
 		</script>
