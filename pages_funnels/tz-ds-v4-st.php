@@ -75,14 +75,6 @@ $ShippingAS = 4.99;
             width: 100%;
         }
 
-        .container h2 {
-        text-align: center;
-        font-family: 'Lato';
-        line-height: 140%;
-        font-weight: 600;
-        font-size: 40px;
-    }
-
         .stop-text {
             width: 100%;
         }
@@ -421,9 +413,6 @@ $ShippingAS = 4.99;
 }
             .deskt {
                 display: none;
-            }
-            .container h2 {
-            font-size: 24px;
             }
 
             .mobss {
