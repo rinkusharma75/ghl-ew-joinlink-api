@@ -64,6 +64,14 @@ $ShippingAS = 4.95;
          color: red;
         }
 
+    .container h2 {
+    text-align: center;
+    font-family: 'Lato';
+    line-height: 140%;
+    font-weight: 600;
+    font-size: 40px;
+    }
+
 
         .oto-icons {
             text-align: center;
@@ -837,6 +845,8 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
          </div>
 
 <div class="container">
+
+ <h2>Here's What People Just Like<br>You Have To Say About IGNITE</h2>                               
 
 <script type="text/javascript">
 (function e() {
