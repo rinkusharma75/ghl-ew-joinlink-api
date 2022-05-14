@@ -579,7 +579,7 @@ display:block;
 </div>
 </div>
 
-<div class="reviews-widget" id=reviews> 
+<div class="reviews-widget" id="reviews"> 
     <div class="container">
             <h2>Here's What People Just Like<br>You Have To Say About IGNITE</h2>                               
         <script type="text/javascript">
@@ -652,7 +652,7 @@ display:block;
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-            var HIDDEN_CONTENT_ID6= 'reviews';
+            var HIDDEN_CONTENT_ID6= 'reviews'; 
 			var EMBED_CODE_ID1 = 'JJV6oV76w4ypEBIr';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
