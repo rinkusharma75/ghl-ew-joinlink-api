@@ -66,6 +66,14 @@ $ShippingAS = 4.99;
             margin-bottom: 40px;
         }
 
+        .container h2 {
+        text-align: center;
+        font-family: 'Lato';
+        line-height: 140%;
+        font-weight: 600;
+        font-size: 40px;
+        }
+
         .oto-icons {
             text-align: center;
             margin-bottom: 40px;
@@ -413,6 +421,10 @@ $ShippingAS = 4.99;
 }
             .deskt {
                 display: none;
+            }
+
+            .container h2 {
+            font-size: 24px;
             }
 
             .mobss {
@@ -874,8 +886,8 @@ t.parentNode.insertBefore(e, t)
                 </div>
             </div>
         </div>
-    </div>
-<footer> -->
+    </div> -->
+<footer>
 			<div class="container">
 				<div class="row">
 					<div class="footer-logo">
