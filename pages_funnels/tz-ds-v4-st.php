@@ -622,7 +622,7 @@ background: #f5f5f5;
             margin-top: 30px;
         }
 
-    .term-checkout-sec {
+    /* .term-checkout-sec {
         background-color: #5CAE26;
         padding: 30px 0;
     }
@@ -631,17 +631,17 @@ background: #f5f5f5;
             color: #fff;
             text-align: center;
             margin-bottom: 15px;
-        }
+        } */
 
     .footer-botom {
         margin-top: 0 !important;
     }
 
-    .term-checkout-sec h3 {
+    /* .term-checkout-sec h3 {
         color: #fff;
         text-align: center;
         margin-bottom: 20px;
-    }
+    } */
 
     .product-sec {
         margin: 60px 0;
@@ -836,7 +836,9 @@ background: #f5f5f5;
          </div>
 
 <div class="reviews-widget"> 
-			   <div class="container">
+<div class="container">
+
+<h2>Here's What People Just Like<br>You Have To Say About IGNITE</h2>                               
 
 <script type="text/javascript">
 (function e() {
@@ -855,7 +857,7 @@ t.parentNode.insertBefore(e, t)
 </div>
 		 
 		 
-		  <div class="term-checkout-sec">
+		  <!-- <div class="term-checkout-sec">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -873,7 +875,7 @@ t.parentNode.insertBefore(e, t)
             </div>
         </div>
     </div>
-<footer>
+<footer> -->
 			<div class="container">
 				<div class="row">
 					<div class="footer-logo">
