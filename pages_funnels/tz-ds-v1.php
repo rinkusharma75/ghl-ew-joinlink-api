@@ -45,7 +45,7 @@ $ShippingAS = 4.99;
         font-weight: 600;
         font-size: 40px;
         }
-        .reviews-widget {
+        #reviews {
     display: none;
 }
 
