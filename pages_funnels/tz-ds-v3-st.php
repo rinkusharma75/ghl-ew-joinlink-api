@@ -66,6 +66,14 @@ $ShippingAS = 4.99;
             margin-bottom: 40px;
         }
 
+        .container h2 {
+        text-align: center;
+        font-family: 'Lato';
+        line-height: 140%;
+        font-weight: 600;
+        font-size: 40px;
+        }
+
         .oto-icons {
             text-align: center;
             margin-bottom: 40px;
@@ -415,6 +423,10 @@ $ShippingAS = 4.99;
                 display: none;
             }
 
+            .container h2 {
+            font-size: 24px;
+            }
+
             .mobss {
                 display: block;
             }
@@ -622,7 +634,7 @@ background: #f5f5f5;
             margin-top: 30px;
         }
 
-    .term-checkout-sec {
+    /* .term-checkout-sec {
         background-color: #5CAE26;
         padding: 30px 0;
     }
@@ -631,17 +643,17 @@ background: #f5f5f5;
             color: #fff;
             text-align: center;
             margin-bottom: 15px;
-        }
+        } */
 
     .footer-botom {
         margin-top: 0 !important;
     }
 
-    .term-checkout-sec h3 {
+    /* .term-checkout-sec h3 {
         color: #fff;
         text-align: center;
         margin-bottom: 20px;
-    }
+    } */
 
     .product-sec {
         margin: 60px 0;
@@ -825,7 +837,7 @@ background: #f5f5f5;
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/665/mf-oc-v3-st">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/666/mf-oc-v4-st">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -836,7 +848,9 @@ background: #f5f5f5;
          </div>
 
 <div class="reviews-widget"> 
-			   <div class="container">
+<div class="container">
+
+<h2>Here's What People Just Like<br>You Have To Say About IGNITE</h2>                               
 
 <script type="text/javascript">
 (function e() {
@@ -855,7 +869,7 @@ t.parentNode.insertBefore(e, t)
 </div>
 		 
 		 
-		  <div class="term-checkout-sec">
+		  <!-- <div class="term-checkout-sec">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -872,7 +886,7 @@ t.parentNode.insertBefore(e, t)
                 </div>
             </div>
         </div>
-    </div>
+    </div> -->
 <footer>
 			<div class="container">
 				<div class="row">
