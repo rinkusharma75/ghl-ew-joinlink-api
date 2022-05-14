@@ -426,6 +426,9 @@ $ShippingAS = 4.95;
             .pro-image img {
                  padding:0!important;
             }
+            .container h2 {
+            font-size: 24px;
+            }
             .pro-info {
     text-align: center;
     padding: 60px 15px!important;
