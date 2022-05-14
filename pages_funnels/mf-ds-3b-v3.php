@@ -170,7 +170,7 @@ footer {
 
 .my-carts a {
     font-weight: 600;
-    background:linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+    background: linear-gradient(74.29deg, #8bc34a 5.84%, #8bc34a 50.9%, #8bc34a 95.96%);
     font-size: 24px;
     text-align: center;
     display: block;
