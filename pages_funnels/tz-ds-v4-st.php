@@ -848,24 +848,22 @@ background: #f5f5f5;
          </div>
 
 <div class="reviews-widget"> 
-<div class="container">
+    <div class="container">
+            <h2>Here's What People Just Like<br>You Have To Say About IGNITE</h2>                               
+        <script type="text/javascript">
+            (function e() {
+            var e = document.createElement("script");
+            e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
+            var t = document.getElementsByTagName("script")[0];
+            t.parentNode.insertBefore(e, t)
+            })();
+        </script>
 
-<h2>Here's What People Just Like<br>You Have To Say About IGNITE</h2>                               
-
-<script type="text/javascript">
-(function e() {
-var e = document.createElement("script");
-e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
-var t = document.getElementsByTagName("script")[0];
-t.parentNode.insertBefore(e, t)
-})();
-
-</script>
 <!--<div id='yotpo-testimonials-custom-tab'></div>-->
 
-<div class="yotpo yotpo-main-widget" data-product-id="4646519439406" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url">
+        <div class="yotpo yotpo-main-widget" data-product-id="4646519439406" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url"></div>
 
-</div>
+    </div>
 </div>
 		 
 		 
