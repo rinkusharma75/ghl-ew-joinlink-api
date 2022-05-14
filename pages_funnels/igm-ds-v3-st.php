@@ -205,7 +205,7 @@ $ShippingAS = 4.95;
 
         .my-carts a {
             font-weight: 600;
-            background: linear-gradient(74.29deg, #5CAE26 5.84%, rgba(131, 193, 89, 0.82) 50.9%, rgba(85, 255, 70, 0.85) 95.96%);
+            background: linear-gradient(74.29deg, #8bc34a 5.84%, #8bc34a 50.9%, #8bc34a 95.96%);
             font-size: 24px;
             text-align: center;
             display: block;
@@ -633,7 +633,7 @@ background: #f5f5f5;
             margin-top: 30px;
         }
 
-    .term-checkout-sec {
+    /* .term-checkout-sec {
         background-color: #5CAE26;
         padding: 30px 0;
     }
@@ -642,17 +642,17 @@ background: #f5f5f5;
             color: #fff;
             text-align: center;
             margin-bottom: 15px;
-        }
+        } */
 
     .footer-botom {
         margin-top: 0 !important;
     }
 
-    .term-checkout-sec h3 {
+    /* .term-checkout-sec h3 {
         color: #fff;
         text-align: center;
         margin-bottom: 20px;
-    }
+    } */
 
     .product-sec {
         margin: 60px 0;
@@ -826,7 +826,7 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/665/tz-oto3-v3-st">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/666/tz-oto3-v4-st">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -855,25 +855,11 @@ t.parentNode.insertBefore(e, t)
 
 </div>
 
-<section class="yotpos">
-<div class="row text-center">
-	<div class="container">
-	  <h2>Here's What People Just Like<br /> You Have To Say About IGNITE</h2>
-	<script type="text/javascript"> (function e(){var e=document.createElement("script");e.type="text/javascript",e.async=!0, e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0]; t.parentNode.insertBefore(e,t)})(); </script>
-<!--<div id='yotpo-testimonials-custom-tab'></div>-->
-	<div class="yotpo yotpo-main-widget" data-product-id="IGN" data-price="49" data-currency="USD" data-name="IGN"
-	     data-url="https://funnels.liferenu.com/news/656/igm-ds-v1" data-image-url="https://funnels.liferenu.com/images/ignits-bottle1.png">
-		
-		
-	</div>
-	</div>
-	</section>
-    <div class="term-checkout-sec">
+
+    <!-- <div class="term-checkout-sec">
         <div class="container">
             <div class="row">
              <div class="col-md-12">
-                <h3>Terms </h3>
-
             <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never 
                 go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
    <p>You'll receive a 1 month supply of IGNITE every month after your subscription has been activated for only $39.99 plus $4.99 shipping and processing.</p>
@@ -881,7 +867,7 @@ t.parentNode.insertBefore(e, t)
                 </div>
             </div>
         </div>
-    </div>
+    </div> -->
     
     <footer class="footer-botom">
 			<div class="container">
