@@ -151,6 +151,11 @@ footer {
     padding: 3px 0px;
 }
 
+.promoted-products-box {
+    display: none !important;
+}
+
+
 .specail-off p {
     text-align: center;
     color: rgb(255, 255, 255);
