@@ -239,7 +239,7 @@ footer {
     margin: 0 auto;
 }
 		
-		/* .term-checkout-sec {
+		.term-checkout-sec {
         background-color: #5CAE26;
         padding: 30px 0;
     }
@@ -255,7 +255,7 @@ footer {
         color: #fff;
         text-align: center;
         margin-bottom: 20px;
-    } */
+    }
 
 .retail-price p {
     text-align: center;
@@ -590,7 +590,7 @@ display:block;
 </div>
 </div>
 
- <!-- <div class="term-checkout-sec" id="chkterm">
+ <div class="term-checkout-sec" id="chkterm">
         <div class="container">
             <div class="row">
              <div class="col-md-12">
@@ -602,7 +602,7 @@ display:block;
                 </div>
             </div>
         </div>
-    </div> -->
+    </div>
 
 
 
