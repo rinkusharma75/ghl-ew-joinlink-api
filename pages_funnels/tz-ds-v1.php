@@ -77,6 +77,25 @@ p {
 .back-button {
     width: 100%;
 }
+
+.term-checkout-sec {
+        background-color: #5CAE26;
+        padding: 30px 0;
+    }
+
+        .term-checkout-sec p {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 15px;
+	    font-size: 20px;
+        }
+
+    .term-checkout-sec h3 {
+        color: #fff;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
  .stop-text p {
    font-family: 'Oswald', sans-serif;
     font-size: 50px;
@@ -592,7 +611,7 @@ display:block;
 </div>
 </div>
 
-<div class="reviews-widget" id="reviews"> 
+<div class="reviews-widget" id=reviews">
     <div class="container">
             <h2>Here's What People Just Like<br>You Have To Say About THYROZINE</h2>                               
         <script type="text/javascript">
@@ -610,6 +629,20 @@ display:block;
 
     </div>
 </div>
+
+<div class="term-checkout-sec" id="chkterm">
+        <div class="container">
+            <div class="row">
+             <div class="col-md-12">
+
+            <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never 
+                go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
+   <p>You'll receive a 1 month supply of IGNITE every month after your subscription has been activated for only $39.99 plus $4.99 shipping and processing.</p>
+   <p>You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
 <footer>
 			<div class="container">
