@@ -612,8 +612,8 @@ display:block;
 </div>
 </div>
 
-<div class="reviews-widget">
-    <div class="container" id="revs">
+<div class="reviews-widget" id="revs">
+    <div class="container">
             <h2>Here's What People Just Like<br>You Have To Say About THYROZINE</h2>                               
         <script type="text/javascript">
             (function e() {
