@@ -612,7 +612,7 @@ display:block;
 </div>
 </div>
 
-<div class="reviews-widget" id=reviews">
+<div class="reviews-widget" id="reviews">
     <div class="container">
             <h2>Here's What People Just Like<br>You Have To Say About THYROZINE</h2>                               
         <script type="text/javascript">
