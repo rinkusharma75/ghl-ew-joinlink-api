@@ -671,9 +671,10 @@ display:block;
 			</div>
 		</footer>
 <script>
-			var TIME_TO_SHOW_THINGS = 60; // in seconds
+			var TIME_TO_SHOW_THINGS = 10; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
             var HIDDEN_CONTENT_ID2= 'chkterm';
+            var HIDDEN_CONTENT_ID3= 'reviews';
 					var EMBED_CODE_ID = 'vidalytics_embed_JrfdxdD4YnRS2kpK';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
@@ -696,17 +697,19 @@ display:block;
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
                     document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
+                    document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
                            $('#manframs').addClass('expand');
 			}
 		</script>
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 10; // in seconds
             var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
 	 		var HIDDEN_CONTENT_ID6= 'chkterm';
+             var HIDDEN_CONTENT_ID7= 'reviews';
 			var EMBED_CODE_ID1 = 'iAAemEoiQt_Xru93';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
@@ -729,6 +732,7 @@ display:block;
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
                             document.getElementById(HIDDEN_CONTENT_ID6).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID7).style.display = 'block';
                             
 						 $('#manframs').addClass('expand');
 			}
