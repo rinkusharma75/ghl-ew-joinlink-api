@@ -63,6 +63,14 @@ p {
 .oto-icons {
     width: 100%;
 }
+
+.container h2 {
+    text-align: center;
+    font-family: 'Lato';
+    line-height: 140%;
+    font-weight: 600;
+    font-size: 40px;
+    }
 .stop-text{
     width: 100%;
 }
@@ -388,6 +396,10 @@ display:block;
 .my-carts {
     width: 93%;
 }
+
+.container h2 {
+            font-size: 24px;
+            }
 	
   .expand {
     width: 100%;
