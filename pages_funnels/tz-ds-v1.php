@@ -151,9 +151,17 @@ footer {
     padding: 3px 0px;
 }
 
+/* -------- START >> Yotpo Reviews Widget CSS --- Hide the Top Rated Products & line under it */
+
 .promoted-products-box {
     display: none !important;
 }
+
+.yotpo .yotpo-label-container {
+    border: none;
+}
+
+/* -------- END >> Yotpo Reviews Widget CSS --- Hide the Top Rated Products & line under it */
 
 
 .specail-off p {
