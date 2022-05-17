@@ -493,12 +493,12 @@ var getvaluecrs = localStorage.getItem("oto3price")
  window.dataLayer.push({
  'event': 'mfmLoto3Offer',
  'oto3price': getvaluecrs
- });
+ });	
 	 }
 	
-	  var getotodownnew = localStorage.getItem("down2price")
+	  var getotodownnew = localStorage.getItem("down3price")
     console.log(getotodownnew);
-    if (getotodown != null) {
+    if (getotodownnew != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
             'event': 'mfmLdownsell3Offer',
