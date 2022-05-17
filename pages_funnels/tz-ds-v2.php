@@ -137,6 +137,10 @@ p {
 }
 
 footer {
+    margin-top: 0;
+}
+
+footer {
     background-color: #000000;
     padding: 35px 18px 30px;
 }
