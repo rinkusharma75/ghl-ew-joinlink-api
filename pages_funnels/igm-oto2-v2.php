@@ -752,6 +752,7 @@ width:100%;
     }
 
 </script>
+
 <script>
     $('#button-18449-101').click(function() {
         localStorage.setItem('tzoto2', "49.00");

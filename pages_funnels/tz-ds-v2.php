@@ -668,7 +668,7 @@ display:block;
 			</div>
 		</footer>
 <script>
-			var TIME_TO_SHOW_THINGS = 10; // in seconds
+			var TIME_TO_SHOW_THINGS = 70; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
             var HIDDEN_CONTENT_ID2 = 'chkterm';
             var HIDDEN_CONTENT_ID3 = 'reviews';
@@ -701,7 +701,7 @@ display:block;
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 10; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 70; // in seconds
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
@@ -735,13 +735,13 @@ display:block;
 		</script>
 
 <script>
-  localStorage.removeItem('tzoto1');
+  localStorage.removeItem('tzoto2');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('down2price' , "73.50" );
+localStorage.setItem('down3price' , "4.99" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('down2price' , "73.50" );
+localStorage.setItem('down3price' , "4.99" );
 });
 
   </script>

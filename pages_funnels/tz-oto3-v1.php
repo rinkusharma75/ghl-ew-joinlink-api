@@ -741,7 +741,7 @@ width:100%;
     </div>
 </div>
 <script>
-    var TIME_TO_SHOW_THINGS = 60; // in seconds
+    var TIME_TO_SHOW_THINGS = 795; // in seconds
     var HIDDEN_CONTENT_ID = 'tbl';
     var EMBED_CODE_ID = 'vidalytics_embed_UEdRFp7_6BbMo6fq';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -771,7 +771,7 @@ width:100%;
 
 
 <script>
-    var TIME_TO_SHOW_THINGS1 = 60; // in seconds
+    var TIME_TO_SHOW_THINGS1 = 795; // in seconds
     var HIDDEN_CONTENT_ID1 = 'tbl';
     var HIDDEN_CONTENT_ID4 = 'headeer';
     var HIDDEN_CONTENT_ID5 = 'mny';
@@ -802,54 +802,54 @@ width:100%;
 </script>
 <script>
     $('#button-18449-101').click(function() {
-        localStorage.setItem('oto3price', "49.00");
+        localStorage.setItem('oto3price', "39.50");
     });
 
 </script>
 
 <script>
     $('#button-61375-139').click(function() {
-        localStorage.setItem('oto3price', "179.94");
+        localStorage.setItem('oto3price', "153.00");
     });
 
 </script>
 <script>
     $('#button-61375-1391').click(function() {
-        localStorage.setItem('oto3price', "179.94");
+        localStorage.setItem('oto3price', "153.00");
     });
 
 </script>
 <script>
     $('#button-96581-171').click(function() {
-        localStorage.setItem('oto3price', "104.97");
+        localStorage.setItem('oto3price', "103.50");
     });
 
 </script>
 <script>
     $('#button-96581-1721').click(function() {
-        localStorage.setItem('oto3price', "104.97");
+        localStorage.setItem('oto3price', "103.50");
     });
 
 </script>
 <script>
-    var getoto3 = localStorage.getItem("tzoto2")
-    console.log(getoto3);
-    if (getoto3 != null) {
+    var getoto2 = localStorage.getItem("tzoto2")
+    console.log(getoto2);
+    if (getoto2 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'mfmLoto3Offer',
-            'price': getoto3
+            'event': 'mfmLcrosssellOffer',
+            'price': getoto2
         });
     }
 
 
-    var getotodown1 = localStorage.getItem("tzotodown2")
-    console.log(getotodown1);
-    if (getotodown1 != null) {
+    var getotodown2 = localStorage.getItem("down2price")
+    console.log(getotodown2);
+    if (getotodown2 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
             'event': 'mfmLdownsell2Offer',
-            'down2price': getotodown1
+            'down2price': getotodown2
         });
     }
 

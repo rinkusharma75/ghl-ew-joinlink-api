@@ -1,5 +1,5 @@
 
-Skip to content
+<!-- Skip to content
 Pull requests
 Issues
 Marketplace
@@ -7,7 +7,7 @@ Explore
 @rinkusharma75
 PrimalHealthLP /
 funnels.liferenu.com
-Private
+Private -->
 
 <style>
 	
