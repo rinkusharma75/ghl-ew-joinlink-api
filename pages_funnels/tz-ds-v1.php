@@ -47,8 +47,8 @@ $ShippingAS = 4.99;
         }
         
         
-#revs {display: none;}
-#chkterm {display: none;}
+        #reviews{display: none;}
+        #chkterm {display: none;}
 
 	  .header-oto {
     background-color: rgb(0, 0, 0);
@@ -612,7 +612,7 @@ display:block;
 </div>
 </div>
 
-<div class="reviews-widget" id="revs">
+<div class="reviews-widget" id="reviews">
     <div class="container">
             <h2>Here's What People Just Like<br>You Have To Say About THYROZINE</h2>                               
         <script type="text/javascript">
@@ -666,8 +666,8 @@ display:block;
 <script>
 			var TIME_TO_SHOW_THINGS = 10; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-            var HIDDEN_CONTENT_ID1 = 'revs';
             var HIDDEN_CONTENT_ID2 = 'chkterm';
+            var HIDDEN_CONTENT_ID3 = 'reviews';
 					var EMBED_CODE_ID = 'vidalytics_embed_VllxRxoGtbSMNXgv';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
@@ -689,8 +689,8 @@ display:block;
 
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-                    document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
                     document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
+                    document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
                            $('#manframs').addClass('expand');
 			}
 		</script>
@@ -701,8 +701,8 @@ display:block;
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-            var HIDDEN_CONTENT_ID6= 'revs';
             var HIDDEN_CONTENT_ID7= 'chkterm';
+            var HIDDEN_CONTENT_ID8= 'reviews';
 			var EMBED_CODE_ID1 = 'JJV6oV76w4ypEBIr';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
@@ -725,7 +725,7 @@ display:block;
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
                             document.getElementById(HIDDEN_CONTENT_ID6).style.display = 'block';
-                            document.getElementById(HIDDEN_CONTENT_ID7).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID8).style.display = 'block';
 						 $('#manframs').addClass('expand');
 			}
 		</script>
