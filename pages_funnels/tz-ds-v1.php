@@ -48,6 +48,7 @@ $ShippingAS = 4.99;
         
         
 #reviews {display: none;}
+#chkterm {display: none;}
 
 	  .header-oto {
     background-color: rgb(0, 0, 0);
