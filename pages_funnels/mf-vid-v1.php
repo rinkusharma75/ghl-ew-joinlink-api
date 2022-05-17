@@ -273,7 +273,7 @@ img.btlpm3 {
 		margin: 18px 0px 30px;
 	}
 	.money-section {
-	background: linear-gradient(74.29deg, #E6118E 5.84%, rgba(245, 55, 167, 0.82) 50.9%, rgba(230, 17, 142, 0.85) 95.96%);
+	    background: linear-gradient(74.29deg, #6fb221 5.84%, #70c30f 50.9%, #4c8b03 95.96%);
 	
 	padding: 30px 0px;}
 
