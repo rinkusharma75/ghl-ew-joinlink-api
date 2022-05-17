@@ -45,7 +45,10 @@ $ShippingAS = 4.99;
         font-weight: 600;
         font-size: 40px;
         }
+        
+        
         #reviews{display: none;}
+        #chkterm {display: none;}
 
 	  .header-oto {
     background-color: rgb(0, 0, 0);
@@ -75,6 +78,25 @@ p {
 .back-button {
     width: 100%;
 }
+
+.term-checkout-sec {
+        background-color: #5CAE26;
+        padding: 30px 0;
+    }
+
+        .term-checkout-sec p {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 15px;
+	    font-size: 20px;
+        }
+
+    .term-checkout-sec h3 {
+        color: #fff;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
  .stop-text p {
    font-family: 'Oswald', sans-serif;
     font-size: 50px;
@@ -105,24 +127,6 @@ p {
     background-color: rgb(255, 255, 255);
     width: 100%;
 }
-
-.term-checkout-sec {
-        background-color: #5CAE26;
-        padding: 30px 0;
-    }
-
-        .term-checkout-sec p {
-            color: #fff;
-            text-align: center;
-            margin-bottom: 15px;
-	    font-size: 20px;
-        }
-
-    .term-checkout-sec h3 {
-        color: #fff;
-        text-align: center;
-        margin-bottom: 20px;
-    }
 
 .click-play p {
     font-size: 32px;
@@ -168,6 +172,19 @@ footer {
     margin: 0 auto;
     padding: 3px 0px;
 }
+
+/* -------- START >> Yotpo Reviews Widget CSS --- Hide the Top Rated Products & line under it */
+
+.promoted-products-box {
+    display: none !important;
+}
+
+.yotpo .yotpo-label-container {
+    border: none;
+}
+
+/* -------- END >> Yotpo Reviews Widget CSS --- Hide the Top Rated Products & line under it */
+
 
 .specail-off p {
     text-align: center;
@@ -595,9 +612,9 @@ display:block;
 </div>
 </div>
 
-<div class="reviews-widget" id="reviews"> 
+<div class="reviews-widget" id="reviews">
     <div class="container">
-            <h2>Here's What People Just Like<br>You Have To Say About IGNITE</h2>                               
+            <h2>Here's What People Just Like<br>You Have To Say About THYROZINE</h2>                               
         <script type="text/javascript">
             (function e() {
             var e = document.createElement("script");
@@ -614,7 +631,7 @@ display:block;
     </div>
 </div>
 
- <div class="term-checkout-sec" id="chkterm">
+<div class="term-checkout-sec" id="chkterm">
         <div class="container">
             <div class="row">
              <div class="col-md-12">
@@ -647,9 +664,10 @@ display:block;
 			</div>
 		</footer>
 <script>
-			var TIME_TO_SHOW_THINGS = 20; // in seconds
+			var TIME_TO_SHOW_THINGS = 10; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-            var HIDDEN_CONTENT_ID1 = 'reviews';
+            var HIDDEN_CONTENT_ID2 = 'chkterm';
+            var HIDDEN_CONTENT_ID3 = 'reviews';
 					var EMBED_CODE_ID = 'vidalytics_embed_VllxRxoGtbSMNXgv';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
@@ -671,18 +689,20 @@ display:block;
 
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-                    document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+                    document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
+                    document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
                            $('#manframs').addClass('expand');
 			}
 		</script>
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 20; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 10; // in seconds
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-            var HIDDEN_CONTENT_ID6= 'reviews'; 
+            var HIDDEN_CONTENT_ID7= 'chkterm';
+            var HIDDEN_CONTENT_ID8= 'reviews';
 			var EMBED_CODE_ID1 = 'JJV6oV76w4ypEBIr';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
@@ -705,6 +725,7 @@ display:block;
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
                             document.getElementById(HIDDEN_CONTENT_ID6).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID8).style.display = 'block';
 						 $('#manframs').addClass('expand');
 			}
 		</script>
