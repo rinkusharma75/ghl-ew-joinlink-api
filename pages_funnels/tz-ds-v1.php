@@ -2,14 +2,14 @@
 
 $headingText = 'Month Supply';
 $Sku = 'THRYOZINE-FREE-TRIAL';
-$ProdName = 'THYROZINE 1 Bottle Free Trial';
+$ProdName = 'Thyrozine FREE Trial (Speial Offer)';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/13-Bottles.png';
-$ProdImgGood = CDN . '/images/3-Bottles.png';
-$ProdImgReg = CDN . '/images/3-Bottles.png';
+$ProdImgBest = CDN . '/images/1-Bottle.png';
+$ProdImgGood = CDN . '/images/1-Bottle.png';
+$ProdImgReg = CDN . '/images/1-Bottle.png';
 $PriceASBest = '44.96';
 $PriceASGood = '53.96';
 $PriceASReg = '0.00';
