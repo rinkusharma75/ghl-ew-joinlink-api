@@ -372,8 +372,9 @@ img.btlpm3 {
 	 .mobile-tables .table-section .col-sm-4 {
 		padding-left: 0px;
 		padding-right: 0;
-	} 
+	}   
 
+	}
 
 	@media only screen and (min-width: 401px) and (max-width: 2940px) {
 	/* .mobile-tables {
@@ -478,7 +479,7 @@ if(strpos($uturl, '?') !== false){
 	</div>
 
 
-		<div id="offer-div" style="display:none" class="desktop-tables new">
+		<div id="offer-div" class="desktop-tables new">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
