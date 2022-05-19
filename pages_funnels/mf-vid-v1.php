@@ -381,7 +381,7 @@ img.btlpm3 {
 		display: none !important;
 	} */
 
-	/* #offer-div2{display:none}; */
+	#offer-div2{display:none};
 
 
 	 .desktop-tables {
