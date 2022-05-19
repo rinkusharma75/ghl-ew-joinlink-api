@@ -381,6 +381,8 @@ img.btlpm3 {
 	/* .mobile-tables {
 		display: none !important;
 	} */
+	#offer-div2{display:none};
+	
 	 .desktop-tables {
 		margin-top: 50px;
 	}   
