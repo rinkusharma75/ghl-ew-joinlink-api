@@ -372,9 +372,7 @@ img.btlpm3 {
 	 .mobile-tables .table-section .col-sm-4 {
 		padding-left: 0px;
 		padding-right: 0;
-	}   
-	#offer-div2{display:none};
-	}
+	} 
 
 
 	@media only screen and (min-width: 401px) and (max-width: 2940px) {
@@ -382,7 +380,7 @@ img.btlpm3 {
 		display: none !important;
 	} */
 	#offer-div2{display:none};
-	
+
 	 .desktop-tables {
 		margin-top: 50px;
 	}   
