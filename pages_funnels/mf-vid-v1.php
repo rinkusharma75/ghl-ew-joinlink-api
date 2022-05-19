@@ -369,6 +369,7 @@ img.btlpm3 {
 		font-size: 15px;
 	   
 	}
+	#offer-div2{display:none};
 	 .mobile-tables .table-section .col-sm-4 {
 		padding-left: 0px;
 		padding-right: 0;
