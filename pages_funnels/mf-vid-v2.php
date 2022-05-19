@@ -377,9 +377,12 @@ img.btlpm3 {
 
 
 	@media only screen and (min-width: 401px) and (max-width: 2940px) {
-	.mobile-tables {
+	/* .mobile-tables {
 		display: none !important;
-	}
+	} */
+
+	#offer-div2{display:none};
+	
 	 .desktop-tables {
 		margin-top: 50px;
 	}   
@@ -671,7 +674,7 @@ if(strpos($uturl, '?') !== false){
 		</div>
 
 
-		<div id="offer-div2" style="display:none" class="mobile-tables">
+		<div id="offer-div2" class="mobile-tables">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
@@ -910,11 +913,11 @@ if(strpos($uturl, '?') !== false){
 </div>
 
  <script>
-			var TIME_TO_SHOW_THINGS = 2590; // in seconds
+			var TIME_TO_SHOW_THINGS = 5; // in seconds
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
-			var EMBED_CODE_ID = 'vidalytics_embed_y_ne5R3rK0QVYSIr';
+			var EMBED_CODE_ID = 'vidalytics_embed_CvX2k6QwteDcy4Xl';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -942,11 +945,11 @@ if(strpos($uturl, '?') !== false){
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 2590; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 5; // in seconds
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = '2vl4kaExmy3IoTo8';
+			var EMBED_CODE_ID1 = 'MfaPHUh7niJtW7uA';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
