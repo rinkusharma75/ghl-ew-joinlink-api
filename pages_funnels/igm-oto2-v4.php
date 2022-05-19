@@ -696,7 +696,7 @@ width:100%;
 <script>
     var TIME_TO_SHOW_THINGS = 490; // in seconds
     var HIDDEN_CONTENT_ID = 'tbl';
-    var EMBED_CODE_ID = 'vidalytics_embed_iEPl0pl3RVh5ERAY';
+    var EMBED_CODE_ID = 'vidalytics_embed_Bty5HoaAbSdlD1Tn';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
     function checkVideoTime() {
@@ -728,7 +728,7 @@ width:100%;
     var HIDDEN_CONTENT_ID1 = 'tbl';
     var HIDDEN_CONTENT_ID4 = 'headeer';
     var HIDDEN_CONTENT_ID5 = 'mny';
-    var EMBED_CODE_ID1 = 'D_vpeY2Qau1xsFIu';
+    var EMBED_CODE_ID1 = 'Loz7V65hLYxCozkD';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
     function checkVideoTime1() {
