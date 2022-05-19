@@ -452,24 +452,17 @@ if(strpos($uturl, '?') !== false){
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
 })(window, document, 'Vidalytics', 'vidalytics_embed_CvX2k6QwteDcy4Xl', 'https://quick.vidalytics.com/embeds/t4218U2g/CvX2k6QwteDcy4Xl/');
 </script>
+	</div>
 
-
-
-
-		</div>
 		<div class="video-setion-mobile">
-<div id="kEefNW4a0nsE2HWS" style="width: 100%; position:relative; padding-top: 175%;"></div>
+		<div id="MfaPHUh7niJtW7uA" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
         t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
-    })(window, document, 'Vidalytics', 'kEefNW4a0nsE2HWS', 'https://quick.vidalytics.com/embeds/t4218U2g/kEefNW4a0nsE2HWS/player.settings.json');
+    })(window, document, 'Vidalytics', 'MfaPHUh7niJtW7uA', 'https://quick.vidalytics.com/embeds/t4218U2g/MfaPHUh7niJtW7uA/player.settings.json');
 </script>
-
-
-
-
 
 
 	</div>
