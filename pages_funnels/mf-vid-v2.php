@@ -451,7 +451,7 @@ if(strpos($uturl, '?') !== false){
         i.getElementsByTagName("head")[0].appendChild(s);
     };}
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_CvX2k6QwteDcy4Xl', 'https://quick.vidalytics.com/embeds/t4218U2g/YAH0EfGI5zwhL_Kd/');
+})(window, document, 'Vidalytics', 'vidalytics_embed_CvX2k6QwteDcy4Xl', 'https://quick.vidalytics.com/embeds/t4218U2g/CvX2k6QwteDcy4Xl');
 </script>
 
 
