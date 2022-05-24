@@ -945,7 +945,7 @@ if(strpos($uturl, '?') !== false){
 
  <script>
 			var TIME_TO_SHOW_THINGS1 = 5; // in seconds
-          	var HIDDEN_CONTENT_ID1 = 'offer-div2';
+          	var HIDDEN_CONTENT_ID = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
 			var EMBED_CODE_ID1 = 'kEefNW4a0nsE2HWS';
@@ -968,7 +968,7 @@ if(strpos($uturl, '?') !== false){
 			checkVideoTime1();
 
 			function showHiddenItem1() {
-                        document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+                        document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
 						document.getElementById(HIDDEN_CONTENT_ID4).style.display = 'block';
 						document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
 			}
