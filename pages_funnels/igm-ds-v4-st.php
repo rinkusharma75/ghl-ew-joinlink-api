@@ -962,11 +962,11 @@ t.parentNode.insertBefore(e, t)
 <script>
   localStorage.removeItem('tzoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('tzotodown2' , "73.50" );
+localStorage.setItem('down2price' , "4.95" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('tzotodown2' , "73.50" );
+localStorage.setItem('down2price' , "4.95" );
 });
 
   </script>
