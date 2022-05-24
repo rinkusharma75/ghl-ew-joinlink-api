@@ -369,11 +369,10 @@ img.btlpm3 {
 		font-size: 15px;
 	   
 	}
-
 	 .mobile-tables .table-section .col-sm-4 {
 		padding-left: 0px;
 		padding-right: 0;
-	}   
+	}
 	}
 
 
@@ -470,9 +469,6 @@ if(strpos($uturl, '?') !== false){
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
     })(window, document, 'Vidalytics', 'kEefNW4a0nsE2HWS', 'https://quick.vidalytics.com/embeds/t4218U2g/kEefNW4a0nsE2HWS/player.settings.json');
 </script>
-
-
-
 
 
 
@@ -937,15 +933,15 @@ if(strpos($uturl, '?') !== false){
 
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-                    document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
-					document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
+							 document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
 			}
 		</script>
 
 
  <script>
 			var TIME_TO_SHOW_THINGS1 = 5; // in seconds
-          	var HIDDEN_CONTENT_ID = 'offer-div2';
+          var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
 			var EMBED_CODE_ID1 = 'kEefNW4a0nsE2HWS';
@@ -968,9 +964,9 @@ if(strpos($uturl, '?') !== false){
 			checkVideoTime1();
 
 			function showHiddenItem1() {
-                        document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-						document.getElementById(HIDDEN_CONTENT_ID4).style.display = 'block';
-						document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
+							 document.getElementById(HIDDEN_CONTENT_ID4).style.display = 'block';
+							  document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
 			}
 		</script>
 
