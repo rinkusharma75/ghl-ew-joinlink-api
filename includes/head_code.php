@@ -61,6 +61,36 @@ if (!isset($_GET['o']) && (strpos($_SERVER['REQUEST_URI'], 'news/') !== false)) 
     }
 
     //Add next test funnel here
+
+    if($_GET['fid'] == '659'){
+
+        //store the funnel ID we're splitting for use in the mod cookie
+        $moddedFunnelId = 'moddedFunnelId' . $_GET['fid'];
+
+        //check to see if this visitor has already entered this test
+        if(!isset($_COOKIE[$moddedFunnelId])) {
+
+            //generate a random number to choose the test path
+            $randomNumber = rand(1, 659);
+
+            //send 50% of visitors to 1327
+            if ($randomNumber <= 50){
+                $FunnelId = 664;
+            }
+
+            //store the new funnel ID in a cookie, we'll store the initial funnel ID if it wasn't changed by the random number
+            setcookie($moddedFunnelId, $FunnelId, time() + (86400 * 30), '/',  PARENT);
+
+            //set the session funnel ID to our newly selected funnel ID
+            $_SESSION['FunnelId'] = $FunnelId;
+        }
+
+        //visitor is already a part of this test, send them on the same path
+        else {
+            $FunnelId = $_COOKIE[$moddedFunnelId];
+            $_SESSION['FunnelId'] = $FunnelId;
+        }
+    }
 }
 
 ### END MODIFY FUNNEL ID FOR SPLIT TESTING ###
