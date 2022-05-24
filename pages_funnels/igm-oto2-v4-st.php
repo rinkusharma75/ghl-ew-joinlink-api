@@ -694,7 +694,7 @@ width:100%;
     </div>
 </div>
 <script>
-    var TIME_TO_SHOW_THINGS = 490; // in seconds
+    var TIME_TO_SHOW_THINGS = 630; // in seconds
     var HIDDEN_CONTENT_ID = 'tbl';
     var EMBED_CODE_ID = 'vidalytics_embed_iEPl0pl3RVh5ERAY';
     var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -724,7 +724,7 @@ width:100%;
 
 
 <script>
-    var TIME_TO_SHOW_THINGS1 = 490; // in seconds
+    var TIME_TO_SHOW_THINGS1 = 630; // in seconds
     var HIDDEN_CONTENT_ID1 = 'tbl';
     var HIDDEN_CONTENT_ID4 = 'headeer';
     var HIDDEN_CONTENT_ID5 = 'mny';
