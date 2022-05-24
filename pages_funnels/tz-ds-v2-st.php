@@ -202,7 +202,7 @@ $ShippingAS = 4.99;
 
         .my-carts a {
             font-weight: 600;
-            background: linear-gradient(74.29deg, #5CAE26 5.84%, rgba(131, 193, 89, 0.82) 50.9%, rgba(85, 255, 70, 0.85) 95.96%);
+            background: linear-gradient(74.29deg, #8bc34a 5.84%, #8bc34a 50.9%, #8bc34a 95.96%);
             font-size: 24px;
             text-align: center;
             display: block;
