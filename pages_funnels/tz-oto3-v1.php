@@ -800,6 +800,7 @@ width:100%;
     }
 
 </script>
+
 <script>
     $('#button-18449-101').click(function() {
         localStorage.setItem('oto3price', "39.50");
