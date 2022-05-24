@@ -961,13 +961,13 @@ background: #f5f5f5;
 		</script>
 
 <script>
-  localStorage.removeItem('tzoto1');
+  localStorage.removeItem('tzoto2');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('down2price' , "73.50" );
+localStorage.setItem('down3price' , "4.99" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('down2price' , "73.50" );
+localStorage.setItem('down3price' , "4.99" );
 });
 
   </script>
