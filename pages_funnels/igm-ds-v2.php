@@ -66,6 +66,17 @@ p {
 .stop-text{
     width: 100%;
 }
+
+#reviews{display: none;}
+
+.container h2 {
+    text-align: center;
+    font-family: 'Lato';
+    line-height: 140%;
+    font-weight: 600;
+    font-size: 40px;
+    }
+
 .back-button {
     width: 100%;
 }
@@ -390,6 +401,10 @@ display:block;
 .my-carts {
     width: 93%;
 }
+
+.container h2 {
+            font-size: 24px;
+            }
 	
   .expand {
     width: 100%;
@@ -618,7 +633,7 @@ display:block;
 
 <!--<div id='yotpo-testimonials-custom-tab'></div>-->
 
-        <div class="yotpo yotpo-main-widget" data-product-id="4646519439406" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url"></div>
+        <div class="yotpo yotpo-main-widget" data-product-id="4404529201198" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url"></div>
 
     </div>
 </div>
@@ -662,7 +677,8 @@ display:block;
 			var TIME_TO_SHOW_THINGS = 60; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
             var HIDDEN_CONTENT_ID2= 'chkterm';
-					var EMBED_CODE_ID = 'vidalytics_embed_JrfdxdD4YnRS2kpK';
+            var HIDDEN_CONTENT_ID7= 'reviews';
+			var EMBED_CODE_ID = 'vidalytics_embed_JrfdxdD4YnRS2kpK';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -684,6 +700,7 @@ display:block;
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
                     document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
+                    document.getElementById(HIDDEN_CONTENT_ID7).style.display = 'block';
                            $('#manframs').addClass('expand');
 			}
 		</script>
@@ -695,6 +712,7 @@ display:block;
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
 	 		var HIDDEN_CONTENT_ID6= 'chkterm';
+            var HIDDEN_CONTENT_ID7= 'reviews';
 			var EMBED_CODE_ID1 = 'iAAemEoiQt_Xru93';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
@@ -717,6 +735,7 @@ display:block;
 			function showHiddenItem1() {
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
                             document.getElementById(HIDDEN_CONTENT_ID6).style.display = 'block';
+                            document.getElementById(HIDDEN_CONTENT_ID7).style.display = 'block';
                             
 						 $('#manframs').addClass('expand');
 			}
