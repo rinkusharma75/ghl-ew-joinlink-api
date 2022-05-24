@@ -373,14 +373,12 @@ img.btlpm3 {
 		padding-left: 0px;
 		padding-right: 0;
 	}   
-	#offer-div2{display:none};
 	}
 
 	@media only screen and (min-width: 401px) and (max-width: 2940px) {
 	/* .mobile-tables {
 		display: none !important;
 	} */
-	#offer-div2{display:none};
 
 	 .desktop-tables {
 		margin-top: 50px;
@@ -673,7 +671,7 @@ if(strpos($uturl, '?') !== false){
 		</div>
 
 
-		<div id="offer-div2" class="mobile-tables">
+		<div id="offer-div2" style="display:none" class="mobile-tables">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
