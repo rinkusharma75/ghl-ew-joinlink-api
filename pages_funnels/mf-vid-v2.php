@@ -372,7 +372,8 @@ img.btlpm3 {
 	 .mobile-tables .table-section .col-sm-4 {
 		padding-left: 0px;
 		padding-right: 0;
-	}   
+	}
+	#offer-div2{display:none};   
 	}
 
 

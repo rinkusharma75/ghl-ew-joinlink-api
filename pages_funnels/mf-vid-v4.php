@@ -373,6 +373,7 @@ img.btlpm3 {
 		padding-left: 0px;
 		padding-right: 0;
 	}   
+	#offer-div2{display:none};
 	}
 
 
