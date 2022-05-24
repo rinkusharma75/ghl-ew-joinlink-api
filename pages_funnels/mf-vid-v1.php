@@ -370,6 +370,8 @@ img.btlpm3 {
 	   
 	}
 	#offer-div2{display:none};
+	#offer-div{display:none};
+
 	 .mobile-tables .table-section .col-sm-4 {
 		padding-left: 0px;
 		padding-right: 0;
@@ -383,7 +385,7 @@ img.btlpm3 {
 	} */
 
 	#offer-div2{display:none};
-
+	#offer-div{display:none};
 
 	 .desktop-tables {
 		margin-top: 50px;
@@ -482,7 +484,7 @@ if(strpos($uturl, '?') !== false){
 	</div>
 
 
-		<div id="offer-div" style="display:none" class="desktop-tables new">
+		<div id="offer-div" class="desktop-tables new">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
@@ -940,8 +942,8 @@ if(strpos($uturl, '?') !== false){
 
 			function showHiddenItem() {
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-                            document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
-							 document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
+                    document.getElementById(HIDDEN_CONTENT_ID2).style.display = 'block';
+					document.getElementById(HIDDEN_CONTENT_ID3).style.display = 'block';
 			}
 		</script>
 
@@ -971,9 +973,9 @@ if(strpos($uturl, '?') !== false){
 			checkVideoTime1();
 
 			function showHiddenItem1() {
-                            document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
-							 document.getElementById(HIDDEN_CONTENT_ID4).style.display = 'block';
-							  document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
+                        document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
+						document.getElementById(HIDDEN_CONTENT_ID4).style.display = 'block';
+						document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
 			}
 		</script>
 
