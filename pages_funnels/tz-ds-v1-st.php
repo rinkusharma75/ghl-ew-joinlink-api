@@ -869,7 +869,7 @@ t.parentNode.insertBefore(e, t)
 </div>
 		 
 		 
-		  <div class="term-checkout-sec">
+	<div class="term-checkout-sec">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -885,6 +885,7 @@ t.parentNode.insertBefore(e, t)
             </div>
         </div>
     </div>
+    
 <footer>
 			<div class="container">
 				<div class="row">
