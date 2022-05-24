@@ -369,8 +369,6 @@ img.btlpm3 {
 		font-size: 15px;
 	   
 	}
-	#offer-div2{display:none};
-	#offer-div{display:none};
 
 	 .mobile-tables .table-section .col-sm-4 {
 		padding-left: 0px;
@@ -383,9 +381,6 @@ img.btlpm3 {
 	/* .mobile-tables {
 		display: none !important;
 	} */
-
-	#offer-div2{display:none};
-	#offer-div{display:none};
 
 	 .desktop-tables {
 		margin-top: 50px;
@@ -484,7 +479,7 @@ if(strpos($uturl, '?') !== false){
 	</div>
 
 
-		<div id="offer-div" class="desktop-tables new">
+		<div id="offer-div" style="display:none" class="desktop-tables new">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
@@ -678,7 +673,7 @@ if(strpos($uturl, '?') !== false){
 		</div>
 
 
-		<div id="offer-div2" class="mobile-tables">
+		<div id="offer-div2" style="display:none" class="mobile-tables">
 			<div class="table-section">
 				<div class="container">
 					<div class="row">
