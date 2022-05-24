@@ -480,7 +480,7 @@
 		</div>
 	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
 		
-<script>
+	<script>
 
 var getvaluecrs = localStorage.getItem("oto3price")
 
