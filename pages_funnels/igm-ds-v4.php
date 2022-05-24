@@ -73,6 +73,7 @@ p {
     font-weight: 600;
     font-size: 40px;
     }
+    
 .stop-text{
     width: 100%;
 }
