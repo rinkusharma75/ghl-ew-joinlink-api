@@ -299,6 +299,7 @@ img.btlpm3 {
 
 	.money-section .col-sm-9 {
 		width: 63%;
+		padding-top: 37px;
 	}
 	footer {
 		background-color: #000000;
