@@ -1082,7 +1082,10 @@ transform: rotateY(-180deg);
     .tbl-bdr {
         overflow-y: auto;
     }
-
+.pro-image-cls img
+	{
+		width:100%;
+	}
     .bg-image-sec {
         background-image: url(/images/BG-IMG-mobile.png);
         background-position: center center;
