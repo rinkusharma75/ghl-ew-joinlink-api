@@ -53,7 +53,10 @@ img {
 	 .my-accordian .glyphicon {
             float: right;
         }
-
+.my-accordian .panel-title a:hover {
+    text-decoration: none;
+    color: #000;
+}
         .bs-example {
             margin: 20px;
         }
