@@ -260,8 +260,10 @@ transform: rotateY(-180deg);
     }
 
 .product-image img {
-    padding: 10px 150px;
+    padding: 10px 110px;
+    width: 100%;
 }
+	
 /*-----------------SHOP BUUTON START---------------*/
 .btn-one {
     font-size: 18px;
