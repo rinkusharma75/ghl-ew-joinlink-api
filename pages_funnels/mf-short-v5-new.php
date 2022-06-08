@@ -1721,7 +1721,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="pro-image-cls">
-                        <img src="images/Single_bottle_pro-image.png" />
+                        <img src="/images/Single_bottle_pro-image.png" />
                     </div>
                 </div>
             </div>
@@ -1757,14 +1757,14 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/Accelerates-Muscle-Growth%20.png" />
+                        <img src="/images/Accelerates-Muscle-Growth%20.png" />
                     </div>
                 </div>
 
                 <!--  2-->
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/stamina-img.png" />
+                        <img src="/images/stamina-img.png" />
 
                     </div>
                 </div>
@@ -1794,14 +1794,14 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/testo-img.png" />
+                        <img src="/images/testo-img.png" />
                     </div>
                 </div>
 
                 <!--  4-->
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/Estrogen-img.png" />
+                        <img src="/images/Estrogen-img.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -1830,7 +1830,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/144y_q60t1degnb8o2e8.jpg" />
+                        <img src="/images/144y_q60t1degnb8o2e8.jpg" />
 
                     </div>
                 </div>
@@ -1865,7 +1865,7 @@ if(strpos($uturl, '?') !== false){
             <div class="row">
                 <div class="col-md-12">
                     <div class="five-natural-image">
-                        <img src="images/MALE-FACTOR-Image.png" />
+                        <img src="/images/MALE-FACTOR-Image.png" />
                     </div>
                 </div>
             </div>
@@ -2212,7 +2212,7 @@ if(strpos($uturl, '?') !== false){
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="money-back-image">
-                        <img src="images/money-back-60.png" />
+                        <img src="/images/money-back-60.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -2250,7 +2250,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="money-back-image">
-                        <img src="images/nocompromises-icons-01%201.png" />
+                        <img src="/images/nocompromises-icons-01%201.png" />
 
                     </div>
                 </div>
