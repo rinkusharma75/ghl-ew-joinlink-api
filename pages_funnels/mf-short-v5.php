@@ -1461,7 +1461,7 @@ if(strpos($uturl, '?') !== false){
                                 By Adding One Simple Step To Their Morning Routine That Neutralizes Feminizing Hormones While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
                             </p>
                             <div class="text-center">
-                                <a href="#" class="btn-one">GET MALE FACTOR NOW </a>
+                                <a href="#table-section" class="btn-one">GET MALE FACTOR NOW </a>
 
                             </div>
                         </div>
@@ -1661,7 +1661,7 @@ if(strpos($uturl, '?') !== false){
                         </p>
                     </div>
                     <div class="btn-two-center">
-                        <a href="#" class="btn-two">GET MALE FACTOR NOW </a>
+                        <a href="#table-section" class="btn-two">GET MALE FACTOR NOW </a>
 
                     </div>
                 </div>
@@ -1858,7 +1858,7 @@ if(strpos($uturl, '?') !== false){
                             It also gives you an extra boost of sustainable energy that you can use to power through your day AND your night.
                         </p>
                         <div class="btn-two-center">
-                            <a href="#" class="btn-three">GET MALE FACTOR NOW </a>
+                            <a href="#table-section" class="btn-three">GET MALE FACTOR NOW </a>
 
                         </div>
                     </div>
