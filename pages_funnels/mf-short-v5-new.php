@@ -120,8 +120,8 @@ transform: rotateY(-180deg);
 
 .sec-6 {
     background-color: transparent;
-    background-image: url(https://umzu.com/plJx5NmdzesUE_utctdfybq5C9s=/fit-in/4096x0/838ac9e8605c4dbb954bc242255012fb/rw_overlaygraphic.jpeg?em-origin=cdn05.zipify.com&em-referer-host=cdn03.zipify.com&em-referer-proto=https);
-    background-repeat: no-repeat;
+    background-image: url(../images/fenu-leave.svg);
+	background-repeat: no-repeat;
     background-position-x: center;
     background-position-y: top;
     background-size: auto;
