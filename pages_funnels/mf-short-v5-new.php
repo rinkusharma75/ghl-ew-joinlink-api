@@ -1504,7 +1504,7 @@ if(strpos($uturl, '?') !== false){
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="product-image">
-                        <img src="images/Single_bottle_pro-image.png" />
+                        <img src="/images/Single_bottle_pro-image.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
