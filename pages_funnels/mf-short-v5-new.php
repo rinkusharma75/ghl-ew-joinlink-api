@@ -550,7 +550,33 @@ transform: rotateY(-180deg);
     margin: 0 auto;
     margin-bottom: 30px;
 }
+.product-sec::after {
+    content: "";
+    display: flex;
+    background-size: contain;
+    background-image: url(/images/fenu-leave.svg);
+    position: absolute;
+    bottom: 0;
+    z-index: 999;
+    right: 0;
+    height: 180px;
+    width: 100%;
+    background-repeat: no-repeat;
+}
 
+.money-sec::after {
+    content: "";
+    display: flex;
+    background-size: contain;
+     background-image: url(/images/fenu-leave.svg);
+    position: absolute;
+    top: 0;
+    z-index: 999;
+    right: 0;
+    height: 180px;
+    width: 100%;
+    background-repeat: no-repeat;
+}
 .left-free {
     width: 50%;
     float: left;
