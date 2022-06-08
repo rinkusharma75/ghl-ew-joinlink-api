@@ -33,6 +33,10 @@ img {
     width: 100%;
     vertical-align: middle;
 }
+	.bottle-img img
+	{
+	width:100%;
+	}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url("/images/Hero-BG-image.png");
