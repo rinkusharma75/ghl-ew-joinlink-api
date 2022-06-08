@@ -1310,11 +1310,13 @@ if(strpos($uturl, '?') !== false){
     <section class="sec-2">
         <div class="container">
             <div class="row">
+		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>The Problem of low Testosterone</h2>
                     <h3>Did You Know an Estimated 1 in 4 Men Over 30 Have Low T?</h3>
                     <span>HERE'S THE PROBLEM....</span>
                 </div>
+		    </div>
             </div>
             <div class="row">
                 <div class="deskt">
@@ -1510,11 +1512,13 @@ if(strpos($uturl, '?') !== false){
     <section class="sec-3">
         <div class="container">
             <div class="row">
+		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>The Symptoms of LOW T</h2>
                     <h3>Signs that LOW T May Be Your Problem</h3>
                     <span>SYMPTOMS OF LOW T MAY INCLUDE...</span>
                 </div>
+		    </div>
             </div>
             <div class="row">
                 <div class="col-md-3">
