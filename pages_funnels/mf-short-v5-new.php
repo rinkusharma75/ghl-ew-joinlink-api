@@ -1837,11 +1837,13 @@ if(strpos($uturl, '?') !== false){
     <section class="sec-7">
         <div class="container">
             <div class="row">
+		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Premium Ingredients That Deliver Premium Results</h2>
                     <h3>Each ingredient in <strong class="green-color-span">MALE FACTOR </strong>was carefully selected for its 
                         research backed ability to enhance male performance:</h3>
                 </div>
+		    </div>
             </div>
             <div class="row">
                 <div class="col-md-12">
@@ -1931,11 +1933,13 @@ if(strpos($uturl, '?') !== false){
     <section class="sec-8">
         <div class="container">
             <div class="row">
+		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Your Action Plan</h2>
                     <h3>Here's What Your Next 30 Days Look Like With<strong class="green-color-span"> MALE FACTOR  </strong></h3>
                     <span>FOLLOW THE STEPS, SEE THE RESULTS</span>
                 </div>
+		    </div>
             </div>
             <div class="row">
                 <div class="col-md-4">
@@ -1968,6 +1972,7 @@ if(strpos($uturl, '?') !== false){
     <div class="section6" id="table-section">
         <div class="container">
             <div class="row">
+		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Stock Up and Save Today To <strong class="green-txtt">Reclaim Your Manhood,<br />
                         Reboot Your Energy</strong>, Enhance Your Endurance, 
@@ -1975,6 +1980,7 @@ if(strpos($uturl, '?') !== false){
                         <br />
                         <strong class="green-txtt">Reignite Your Sex Drive!  </strong></h2>
                 </div>
+		    </div>
             </div>
             <div class="row">
                 <div class="col-md-4 fistbottle">
@@ -2245,9 +2251,11 @@ if(strpos($uturl, '?') !== false){
     <section class="faqs-sec">
         <div class="container">
             <div class="row">
+		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Frequently Asked Questions</h2>
                 </div>
+		    </div>
             </div>
             <div class="row mt-3">
                 <div class="col-md-12">
