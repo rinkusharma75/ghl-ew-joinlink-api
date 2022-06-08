@@ -30,7 +30,7 @@ a {
     }
 
 img {
-    width: 100%;
+    width: 100% !important;
     vertical-align: middle;
 }
 /*-------------SECTIONS START------------*/
