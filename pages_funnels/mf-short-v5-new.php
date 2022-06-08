@@ -1998,7 +1998,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-4">
                     <div class="action-step">
-                        <img src="h/images/2.svg" />
+                        <img src="/images/2.svg" />
                         <h4>Choose Your Package</h4>
                         <p>Consistency truly is key with supplementation. Correcting real issues takes real time. Our<span class="green-spnn"> MALE FACTOR </span>customers feel real results within the first 30 days and keep taking it every day to maintain those results.</p>
                     </div>
@@ -2866,6 +2866,6 @@ not have much success with them. Why should I bother trying Male Factor?
 							  document.getElementById(HIDDEN_CONTENT_ID5).style.display = 'block';
 			}
 		</script>
-
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.min.js"></script>
 		
 </div>
