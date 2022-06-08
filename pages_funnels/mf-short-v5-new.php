@@ -30,7 +30,7 @@ a {
     }
 
 img {
-    width: 100% !important;
+    width: 100%;
     vertical-align: middle;
 }
 /*-------------SECTIONS START------------*/
@@ -940,6 +940,7 @@ transform: rotateY(-180deg);
 
 .reclaim-image img {
     padding: 5px 90px;
+	width:100%;
 }
 
 .grn-box-cls {
