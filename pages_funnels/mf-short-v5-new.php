@@ -57,9 +57,10 @@ img {
     text-decoration: none;
     color: #000;
 }
-        .bs-example {
-            margin: 20px;
-        }
+        .my-accordian
+	{
+	margin-top:60px;
+	}
 
         .my-accordian .rotate {
             -webkit-transform: rotate(-180deg); /* Chrome, Safari, Opera */
