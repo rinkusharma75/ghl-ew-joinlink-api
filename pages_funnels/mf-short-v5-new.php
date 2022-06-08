@@ -1294,7 +1294,7 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487g';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-co-v5';
 
 $uturl = $_SERVER['REQUEST_URI'];
 
@@ -2213,7 +2213,7 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="add-btns clearfix">
-                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>Add to cart</a>
+                           <a href="javascript:;" onclick="addItemredirect('jsondata1', '3'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
                         </div>
                         <div class="card-icons">
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
@@ -2282,7 +2282,7 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="add-btns clearfix">
-                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>Add to cart</a>
+                           <a href="javascript:;" onclick="addItemredirect('jsondata1', '6'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
                         </div>
                         <div class="card-icons">
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
