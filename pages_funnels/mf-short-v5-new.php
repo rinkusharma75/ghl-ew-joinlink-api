@@ -149,7 +149,7 @@ transform: rotateY(-180deg);
 	{
 	text-align:center;
 	}
-	.money-back-image-1
+	.money-back-image-1 img
 	{
 		padding: 0 20px;
     width: 75%;
@@ -754,7 +754,7 @@ transform: rotateY(-180deg);
 
 .money-back-image img {
     padding: 0 20px;
-    width: 75%;
+    width: 90%;
 }
 
 .money-text h3 {
