@@ -845,6 +845,26 @@ img {
         line-height: 22px;
     }
 /** End */
+	footer {
+		background-color: #000000;
+		padding: 35px 18px 30px;
+	}
+	header {
+		background-color: #000000;
+		padding: 20px 0px 25px;
+	}
+	.logo {
+		text-align: center;
+	}
+	.copyright {
+		font-size: 92%;
+		width: 100%;
+	}
+	.copyright p {
+		font-size: 17px;
+		text-align: center;
+		color: #ffff;
+	}
 .faqs-sec .title-area h2 {
     font-size: 35px;
     font-weight: 800;
