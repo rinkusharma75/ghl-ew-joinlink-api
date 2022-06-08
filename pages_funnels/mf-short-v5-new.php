@@ -2835,25 +2835,7 @@ not have much success with them. Why should I bother trying Male Factor?
 					</div>
 				</div>
 			</div>
-		</div>
-
-
-		<div class="money-section" id="mny">
-			<div class="container">
-				<div class="row">
-					<div class="col-sm-3">
-						<div class="moneyleft">
-							<img src="https://funnels.liferenu.com/images/SilverMoneyBackGauranteeSeal1.png">
-						</div>
-					</div>
-					<div class="col-sm-9">
-						<div class="grantee-text">
-							<p>Male Factor is backed by a money back guarantee for 60 full days from your original purchase. If you're not totally and completely satisfied with this product, your results or your experience in the first 60 days from your purchase simply let us know by calling our toll free number or dropping us an email and we'll give you a full refund no questions asked.</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
+</div>
 
 		<footer>
 			<div class="container">
