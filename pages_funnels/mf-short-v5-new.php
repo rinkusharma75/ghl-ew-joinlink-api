@@ -1285,6 +1285,12 @@ transform: rotateY(-180deg);
     .hero-title {
         padding: 150px 0 50px 0;
     }
+	.reclaim-image img {
+    padding: 5px 10px;
+    width: 100%;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
 }
 
 	</style>
