@@ -2125,7 +2125,7 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-4">
                     <div class="action-step">
                         <img src="/images/2.svg" />
-                        <h4>Choose Your Package</h4>
+                        <h4>Stay Consistent</h4>
                         <p>Consistency truly is key with supplementation. Correcting real issues takes real time. Our<span class="green-spnn"> MALE FACTOR </span>customers feel real results within the first 30 days and keep taking it every day to maintain those results.</p>
                     </div>
                 </div>
