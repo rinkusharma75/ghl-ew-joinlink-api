@@ -145,6 +145,15 @@ transform: rotateY(-180deg);
 .freeimg img {
     width: 70px;
 }
+	.money-back-image-1
+	{
+	text-align:center;
+	}
+	.money-back-image-1
+	{
+		padding: 0 20px;
+    width: 75%;
+	}
 
 .sym-sec span {
     font-family: 'Montserrat', sans-serif;
@@ -2209,7 +2218,7 @@ if(strpos($uturl, '?') !== false){
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-6">
-                    <div class="money-back-image">
+                    <div class="money-back-image-1">
                         <img src="/images/money-back-60.png" />
                     </div>
                 </div>
