@@ -2029,7 +2029,7 @@ if(strpos($uturl, '?') !== false){
                         </a>
                     </h2>
                 </div>
-                <div id="collapseOne" class="panel-collapse collapse in">
+                <div id="collapseOne" class="panel-collapse collapse">
                     <div class="panel-body">
                         <p class="one-txt">Together these 3 nutrients help to neutralize "feminizing" estrogens that compete with testosterone. </p>
 
