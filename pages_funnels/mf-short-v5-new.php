@@ -28,6 +28,50 @@ a {
     a:hover {
         color: #f9eeee;
     }
+              .footer-logo {
+		text-align: center;
+		margin-bottom: 23px;
+		width:100%;
+	}
+	footer {
+	   border:none !important;
+		margin: 0 !important;
+		}
+	footer {
+		background-color: #000000;
+		padding: 35px 18px 30px;
+	}
+	header {
+		background-color: #000000;
+		padding: 20px 0px 25px;
+	}
+	.logo {
+		text-align: center;
+	}
+	.copyright {
+		font-size: 92%;
+		width: 100%;
+	}
+	.copyright p {
+		font-size: 17px;
+		text-align: center;
+		color: #ffff;
+	}
+
+	.terms-list ul li {
+		display: inline-block;
+		padding: 0px 10px;
+	}
+
+	.terms-list {
+		text-align: center;
+		width:100%;
+	}
+
+	.terms-list ul li a {
+		color: #fff;
+		font-size: 15px;
+	}
 
 img {
     width: 100%;
