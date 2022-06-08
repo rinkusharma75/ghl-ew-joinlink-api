@@ -2615,7 +2615,7 @@ not have much success with them. Why should I bother trying Male Factor?
 
 
 								<div class="add-btns clearfix">
-<a href="javascript:;"  onclick="addItemredirect('jsondata6',  '1'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+<a href="javascript:;"  onclick="addItemredirect('jsondata6',  '6'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
@@ -2676,7 +2676,7 @@ not have much success with them. Why should I bother trying Male Factor?
 								
 
 								<div class="add-btns clearfix">
-<a href="javascript:;" onclick="addItemredirect('jsondata3',  '1'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+<a href="javascript:;" onclick="addItemredirect('jsondata3',  '3'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 								</div>
 									
 								
