@@ -865,6 +865,20 @@ img {
 		text-align: center;
 		color: #ffff;
 	}
+	.terms-list ul li {
+		display: inline-block;
+		padding: 0px 10px;
+	}
+
+	.terms-list {
+		text-align: center;
+		width:100%;
+	}
+
+	.terms-list ul li a {
+		color: #fff;
+		font-size: 15px;
+	}
 .faqs-sec .title-area h2 {
     font-size: 35px;
     font-weight: 800;
@@ -1270,7 +1284,7 @@ if(strpos($uturl, '?') !== false){
 	?>
 <header id="headeer">
 			<div class="logo">
-				<img src="https://funnels.liferenu.com/images/footerlogo.png">
+				<img src="https://funnels.liferenu.com/images/logo.png">
 			</div>
 		</header>
     <!-------------- HERO SECTION-------------------->
@@ -2331,6 +2345,9 @@ not have much success with them. Why should I bother trying Male Factor?
             </div>
         </div>
     </footer>
+<script>
+	
+	</script>
     <script>
 	    $(document).ready(function () {
     $(".set > a").on("click", function () {
