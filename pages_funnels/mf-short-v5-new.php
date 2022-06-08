@@ -49,6 +49,59 @@ img {
 	{
 	color:#000;
 	}
+	
+	 .my-accordian .glyphicon {
+            float: right;
+        }
+
+        .bs-example {
+            margin: 20px;
+        }
+
+        .my-accordian .rotate {
+            -webkit-transform: rotate(-180deg); /* Chrome, Safari, Opera */
+            -moz-transform: rotate(-180deg); /* Firefox */
+            -ms-transform: rotate(-180deg); /* IE 9 */
+            transform: rotate(-180deg); /* Standard syntax */
+        }
+
+        .my-accordian .panel-default {
+            border-color: initial;
+        }
+
+            .my-accordian .panel-default > .panel-heading {
+                color: #333;
+                background-color: initial;
+                border-color: initial;
+            }
+
+        .my-accordian .panel {
+            border: initial;
+            border-bottom: 1px solid #E6E6E6;
+            border-radius: initial;
+        }
+
+        .my-accordian .panel-title {
+            font-size: 25px;
+            font-weight: bold;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 36px;
+        }
+
+        .my-accordian .panel-body {
+            border-top: initial !important;
+        }
+
+        .my-accordian .panel-title a {
+            text-decoration: none;
+        }
+
+        .my-accordian .one-txt {
+            font-size: 18px;
+            font-weight: normal;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 26px;
+        }
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url("/images/Hero-BG-image.png");
@@ -1909,46 +1962,81 @@ if(strpos($uturl, '?') !== false){
             </div>
 		<div class="row">
 			<div class="col-md-12">
-				<div class="bs-example">
+				<div class="bs-example my-accordian">
         <div class="panel-group" id="accordion">
             <div class="panel panel-default">
                 <div class="panel-heading">
-                    <h4 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne"><span class="glyphicon glyphicon-chevron-down"></span>What is HTML?</a>
-                    </h4>
+                    <h2 class="panel-title">
+                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne"><span class="glyphicon glyphicon-chevron-down"></span>
+                            Indole-3-carbinol (I3C), Chrysin, and Resveratrol 
+                        </a>
+                    </h2>
                 </div>
-                <div id="collapseOne" class="panel-collapse collapse">
+                <div id="collapseOne" class="panel-collapse collapse in">
                     <div class="panel-body">
-                        <p>HTML stands for HyperText Markup Language. HTML is the standard markup language for describing the structure of web pages. <a href="https://www.tutorialrepublic.com/html-tutorial/" target="_blank">Learn more.</a></p>
+                        <p class="one-txt">Together these 3 nutrients help to neutralize "feminizing" estrogens that compete with testosterone. </p>
+
+                    </div>
+                </div>
+            </div>
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <h2 class="panel-title">
+                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseTwo"><span class="glyphicon glyphicon-chevron-down"></span>
+                            Fenugreek 
+                        </a>
+                    </h2>
+                </div>
+                <div id="collapseTwo" class="panel-collapse collapse ">
+                    <div class="panel-body">
+                        <p class="one-txt">Naturally increases testosterone production by reducing the enzymes that convert testosterone into estrogen.</p>
+
                     </div>
                 </div>
             </div>
             <div class="panel panel-default">
                 <div class="panel-heading">
                     <h4 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseTwo"><span class="glyphicon glyphicon-chevron-down"></span>What is Bootstrap?</a>
-                    </h4>
-                </div>
-                <div id="collapseTwo" class="panel-collapse collapse in">
-                    <div class="panel-body">
-                        <p>Bootstrap is a sleek, intuitive, and powerful front-end framework for faster and easier web development. It is a collection of CSS and HTML conventions. <a href="https://www.tutorialrepublic.com/twitter-bootstrap-tutorial/" target="_blank">Learn more.</a></p>
-                    </div>
-                </div>
-            </div>
-            <div class="panel panel-default">
-                <div class="panel-heading">
-                    <h4 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseThree"><span class="glyphicon glyphicon-chevron-down"></span>What is CSS?</a>
+                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseThree"><span class="glyphicon glyphicon-chevron-down"></span>Tribulus Terrestris </a>
                     </h4>
                 </div>
                 <div id="collapseThree" class="panel-collapse collapse">
                     <div class="panel-body">
-                        <p>CSS stands for Cascading Style Sheet. CSS allows you to specify various style properties for a given HTML element such as colors, backgrounds, fonts etc. <a href="https://www.tutorialrepublic.com/css-tutorial/" target="_blank">Learn more.</a></p>
+                        <p class="one-txt">One of the most effective testosterone boosting nutrients in existence thanks to its ability to naturally increase free testosterone.</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <h4 class="panel-title">
+                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseFour"><span class="glyphicon glyphicon-chevron-down"></span>Panax Ginseng   </a>
+                    </h4>
+                </div>
+                <div id="collapseFour" class="panel-collapse collapse">
+                    <div class="panel-body">
+                        <p class="one-txt">An adaptogenic herb that helps to alleviate the negative effects of stress. Doing so reduces circulating levels of cortisol, which has been shown to reduce the effectiveness of testosterone.</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel panel-default">
+                <div class="panel-heading">
+                    <h4 class="panel-title">
+                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseFive"><span class="glyphicon glyphicon-chevron-down"></span>Vitamin B6, B12, And Zinc     </a>
+                    </h4>
+                </div>
+                <div id="collapseFive" class="panel-collapse collapse">
+                    <div class="panel-body">
+                        <p class="one-txt">These three crucial nutrients have all been shown to play a significant role in healthy testosterone production. </p>
+
                     </div>
                 </div>
             </div>
         </div>
-        <p><strong>Note:</strong> Click on the linked heading text to expand or collapse accordion panels.</p>
+
     </div>
 			</div>
 		</div>
