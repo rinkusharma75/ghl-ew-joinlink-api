@@ -734,7 +734,8 @@ transform: rotateY(-180deg);
 }
 
 .money-back-image img {
-    padding: 0 100px;
+    padding: 0 20px;
+    width: 100%;
 }
 
 .money-text h3 {
