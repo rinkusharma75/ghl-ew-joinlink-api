@@ -1712,6 +1712,7 @@ if(strpos($uturl, '?') !== false){
     <section class="reclaim-sec">
         <div class="container">
             <div class="row">
+		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Reclaim Your Life And Your
                         <br />
@@ -1721,6 +1722,7 @@ if(strpos($uturl, '?') !== false){
                          slumps, end-of-day crashes or giving you the jitters. Instead, it works by 
                         restoring and protecting healthy testosterone. Nature's ultimate energy source.</span>
                 </div>
+		    </div>
             </div>
             <div class="row align-items-center">
                 <!--   1-->
