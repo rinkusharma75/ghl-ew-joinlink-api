@@ -41,6 +41,14 @@ img {
 	{
 		text-align:center;
 	}
+	.accordion-button:focus
+	{
+		    box-shadow: none;
+	}
+	.accordion-button
+	{
+	color:#000;
+	}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url("/images/Hero-BG-image.png");
