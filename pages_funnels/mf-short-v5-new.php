@@ -875,7 +875,7 @@ img {
 }
 
 .bg-image-sec {
-    background-image: url(../images/BG-IMG-desktop.png);
+    background-image: url("/images/BG-IMG-desktop.png");
     background-position: center center;
     padding: 60px 0;
     background-repeat: no-repeat;
