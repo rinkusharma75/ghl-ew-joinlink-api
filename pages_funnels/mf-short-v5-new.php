@@ -37,6 +37,10 @@ img {
 	{
 	width:100%;
 	}
+	.money-back-image
+	{
+		text-align:center;
+	}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url("/images/Hero-BG-image.png");
@@ -741,7 +745,7 @@ transform: rotateY(-180deg);
 
 .money-back-image img {
     padding: 0 20px;
-    width: 100%;
+    width: 75%;
 }
 
 .money-text h3 {
