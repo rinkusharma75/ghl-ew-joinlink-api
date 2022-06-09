@@ -1128,7 +1128,7 @@ transform: rotateY(-180deg);
             padding: 20px 0;
             border-radius: 10px;
             box-shadow: 0px 0px 45px #cacacab3;
-            margin: 0 15px 35px 15px;
+            margin: 0 5px 35px 5px;
         }
 
         .mob-boxx .reclaim-image img {
