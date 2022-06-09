@@ -492,7 +492,7 @@ display:block;
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
-<div id="vidalytics_embed_7WyRJg9qfIALFtG_" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_2gqTMMyAcExq83_d" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -510,7 +510,7 @@ display:block;
 				
 				
 				<div class="mob">
-<div id="1qB1SF1NtpEnHbAa" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="AZ5Mn9RedodBAZfB" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
@@ -573,7 +573,7 @@ display:block;
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/659/mf-ds-3b-v2">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/659/mf-ds-3b-v6">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -650,7 +650,7 @@ localStorage.setItem('tzoto1' , "147.00" );
  <script>
 			var TIME_TO_SHOW_THINGS = 510; // in seconds
 			var HIDDEN_CONTENT_ID = 'rght';
-					var EMBED_CODE_ID = 'vidalytics_embed_7WyRJg9qfIALFtG_';
+					var EMBED_CODE_ID = 'vidalytics_embed_2gqTMMyAcExq83_d';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
 
 			function checkVideoTime() {
@@ -681,7 +681,7 @@ localStorage.setItem('tzoto1' , "147.00" );
           var HIDDEN_CONTENT_ID1 = 'rght';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = '1qB1SF1NtpEnHbAa';
+			var EMBED_CODE_ID1 = 'AZ5Mn9RedodBAZfB';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
