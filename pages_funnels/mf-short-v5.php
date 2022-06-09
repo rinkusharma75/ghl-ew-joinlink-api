@@ -1155,7 +1155,7 @@ transform: rotateY(-180deg);
                 border-radius: 10px;
             }
 
-            .mob-heading .reclaim-sec .title-area h2 {
+            .mob-heading  .title-area h2 {
                 font-size: 26px;
                 font-weight: 900;
                 line-height: 40px;
@@ -2179,7 +2179,7 @@ if(strpos($uturl, '?') !== false){
             <div class="row">
                 <div class="col-md-12">
                     <div class="five-natural-image">
-                        <img src="/images/MALE-FACTOR-Image.png" />
+                        <img src="/images/mf-short -5-MALE-FACTOR-image.png" />
                     </div>
                 </div>
             </div>
