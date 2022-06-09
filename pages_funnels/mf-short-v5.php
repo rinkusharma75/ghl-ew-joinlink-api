@@ -1336,17 +1336,7 @@ transform: rotateY(-180deg);
     width: 100%;
     margin-bottom: 15px;
     margin-top: 15px;
-}
-	.flex-cls
-	{
-	 display: flex;
-          flex-direction: row;}
 	}
-	  .flex-cls .col-md-6:nth-child(1) { order: 1; }
-        .flex-cls :nth-child(2) { order: 2; }
-        .flex-cls :nth-child(3) { order: 4; }
-        .flex-cls :nth-child(4) { order: 3; }
-        .flex-cls :nth-child(5) { order: 5; }
 	}
 	</style>
 
