@@ -557,7 +557,7 @@ width:100%;
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/659/tz-ds-v2">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/668/tz-ds-v6">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -596,7 +596,7 @@ width:100%;
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/659/tz-ds-v2">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/668/tz-ds-v6">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -642,7 +642,7 @@ width:100%;
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/659/tz-ds-v2">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/668/tz-ds-v6">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -666,8 +666,7 @@ width:100%;
                                 <h3>$29.99/Each</h3>
                             </div>
                             <div class="price-red twored">
-                                <h3>$179.94</h3>
-                            </div>
+                                <h3>$179.94</h3>                            </div>
                              <div class="sale_prices">
                             <h2>Sale Price: $179.94</h2>
                         </div-->
@@ -685,7 +684,7 @@ width:100%;
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/659/tz-ds-v2">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/668/tz-ds-v6">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -715,7 +714,7 @@ width:100%;
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/659/tz-ds-v2">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/668/tz-ds-v6">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
