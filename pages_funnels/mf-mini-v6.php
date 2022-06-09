@@ -948,7 +948,7 @@ if(strpos($uturl, '?') !== false){
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'MfaPHUh7niJtW7uA';
+			var EMBED_CODE_ID1 = 'AZ5Mn9RedodBAZfB';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
