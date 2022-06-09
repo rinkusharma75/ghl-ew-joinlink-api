@@ -1,6 +1,8 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:&display=swap');
-
+html {
+  scroll-behavior: smooth;
+}
 body {
     font-size: 16px;
     width: 100%;
@@ -293,7 +295,7 @@ transform: rotateY(-180deg);
 }
 
 .title-area h3 {
-    font-size: 36px;
+    font-size: 34px;
     font-weight: bold;
     line-height: 52px;
     color: #262626;
@@ -666,10 +668,10 @@ transform: rotateY(-180deg);
     background-image: url(/images/fenu-leave.svg);
     position: absolute;
     bottom: 0;
-    z-index: 999;
-    right: 0;
+    z-index: 0;
+    left: 0;
     height: 180px;
-    width: 100%;
+    width: 180px;
     background-repeat: no-repeat;
 }
 
@@ -893,7 +895,7 @@ transform: rotateY(-180deg);
 }
 
 .money-text h3 {
-    font-size: 32px;
+    font-size: 30px;
     font-weight: bold;
     font-family: 'Montserrat', sans-serif;
     line-height: 46px;
@@ -1122,7 +1124,14 @@ transform: rotateY(-180deg);
 }
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
-
+	.flex-cls{
+	display:flex;
+	flex-wrap:wrap;
+		flex-direction:row;
+	}
+.flex-cls .col-md-6:nth-child(3){
+	order:4;
+	}
     .tbl-bdr {
         overflow-y: auto;
     }
@@ -1334,9 +1343,9 @@ transform: rotateY(-180deg);
     width: 100%;
     margin-bottom: 15px;
     margin-top: 15px;
-}
-}
-
+	}
+	
+	}
 	</style>
 
 <script>
@@ -1889,7 +1898,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
 		    </div>
             </div>
-            <div class="row align-items-center">
+            <div class="row align-items-center  flex-cls">
                 <!--   1-->
                 <div class="col-md-6">
                     <div class="reclaim-txt">
@@ -1924,6 +1933,11 @@ if(strpos($uturl, '?') !== false){
                         </p>
                     </div>
                 </div>
+		    
+		    
+		    </div>
+
+		      <div class="row align-items-center  flex-cls">
 
                 <!--  3-->
                 <div class="col-md-6">
@@ -1961,7 +1975,8 @@ if(strpos($uturl, '?') !== false){
                         </p>
                     </div>
                 </div>
-
+			      </div>
+<div class="row align-items-center ">
                 <!-----------5----------->
                 <div class="col-md-6">
                     <div class="reclaim-txt">
@@ -1982,7 +1997,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
 
             </div>
-
+		    
             <div class="row">
                 <div class="col-md-12">
                     <div class="grn-box-cls">
