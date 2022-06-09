@@ -295,7 +295,7 @@ transform: rotateY(-180deg);
 }
 
 .title-area h3 {
-    font-size: 36px;
+    font-size: 34px;
     font-weight: bold;
     line-height: 52px;
     color: #262626;
