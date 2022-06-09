@@ -1347,7 +1347,7 @@ transform: rotateY(-180deg);
         .flex-cls :nth-child(3) { order: 1; }
         .flex-cls :nth-child(4) { order: 3; }
         .flex-cls :nth-child(5) { order: 1; }
-
+	}
 	</style>
 
 <script>
