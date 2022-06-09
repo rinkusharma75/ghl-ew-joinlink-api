@@ -421,7 +421,7 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487g';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mf-co-v6';
 
 $uturl = $_SERVER['REQUEST_URI'];
 
@@ -443,7 +443,7 @@ if(strpos($uturl, '?') !== false){
 		</header>
 
 		<div class="video-setion" id="video-setion">
-<div id="vidalytics_embed_CvX2k6QwteDcy4Xl" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_2gqTMMyAcExq83_d" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -462,7 +462,7 @@ if(strpos($uturl, '?') !== false){
 
 		</div>
 		<div class="video-setion-mobile">
-<div id="MfaPHUh7niJtW7uA" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="AZ5Mn9RedodBAZfB" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
