@@ -912,7 +912,7 @@ if(strpos($uturl, '?') !== false){
 </div>
 
  <script>
-			var TIME_TO_SHOW_THINGS = 2590; // in seconds
+			var TIME_TO_SHOW_THINGS = 5; // in seconds
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
@@ -944,7 +944,7 @@ if(strpos($uturl, '?') !== false){
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 2590; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 5; // in seconds
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
