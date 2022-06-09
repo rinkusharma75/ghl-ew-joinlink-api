@@ -1124,7 +1124,14 @@ transform: rotateY(-180deg);
 }
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
-
+	.flex-cls{
+	display:flex;
+	flex-wrap:wrap;
+		flex-direction:row;
+	}
+.flex-cls .col-md-6:nth--child(3){
+	order:4;
+	}
     .tbl-bdr {
         overflow-y: auto;
     }
@@ -1337,9 +1344,7 @@ transform: rotateY(-180deg);
     margin-bottom: 15px;
     margin-top: 15px;
 	}
-	.flex-cls .col-md-6:nth--child(3){
-	order:4;
-	}
+	
 	}
 	</style>
 
