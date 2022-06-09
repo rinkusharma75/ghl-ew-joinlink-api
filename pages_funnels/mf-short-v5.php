@@ -1122,6 +1122,19 @@ transform: rotateY(-180deg);
     font-weight: 300;
     line-height: 29px;
 }
+	 .mob-boxx .reclaim-boxx {
+            border: solid 1px #cacaca;
+            background-color: #fff;
+            padding: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0px 0px 45px #cacacab3;
+            margin: 0 15px 35px 15px;
+        }
+
+        .mob-boxx .reclaim-image img {
+            padding: 5px 20px;
+        }
+
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
 	.flex-cls{
@@ -1135,6 +1148,21 @@ transform: rotateY(-180deg);
     .tbl-bdr {
         overflow-y: auto;
     }
+	 .mob-boxx .grn-box-cls {
+                width: 90%;
+                margin-top: 0px;
+                box-shadow: 0px 0px 45px #cacaca52;
+                border-radius: 10px;
+            }
+
+            .mob-heading .reclaim-sec .title-area h2 {
+                font-size: 26px;
+                font-weight: 900;
+                line-height: 40px;
+                color: #262626;
+                padding: 0 20px;
+            }
+	
 .pro-image-cls img
 	{
 		width:100%;
@@ -1883,7 +1911,7 @@ if(strpos($uturl, '?') !== false){
     <!----------------// SECTION : 4----------------->
 
     <!---------------- SECTION : 5----------------->
-    <section class="reclaim-sec">
+    <section class="reclaim-sec deskt">
         <div class="container">
             <div class="row">
 		    <div class="col-md-12">
@@ -2006,6 +2034,129 @@ if(strpos($uturl, '?') !== false){
                             She will thank you for it! I guarantee It! As women age, they have difficulty
                             having an orgasm.<strong class="sto-pink">  FEMALE FACTOR</strong> solves this!
                         </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="reclaim-sec mob-heading mobss">
+        <div class="container">
+            <div class="row">
+                <div class="title-area text-center">
+                    <h2>Reclaim Your Life And Your
+                       
+                        Manhood With <strong class="grn-txxt">MALE FACTOR</strong></h2>
+                    <h3>Naturally Boosts Your Energy and Mental Clarity </h3>
+                    <span><strong class="grn-txxt-cls">MALE FACTOR </strong>was specifically designed to boost male energy without mid-day
+                         slumps, end-of-day crashes or giving you the jitters. Instead, it works by 
+                        restoring and protecting healthy testosterone. Nature's ultimate energy source.</span>
+                </div>
+            </div>
+            <div class="row align-items-center mob-boxx">
+                <!-- Mobile Box  1-->
+                <div class="col-md-12">
+                    <div class="reclaim-boxx">
+                        <div class="reclaim-image">
+                            <img src="images/Accelerates-Muscle-Growth%20.png" />
+                        </div>
+                        <div class="reclaim-txt">
+                            <span>Accelerates Muscle Growth </span>
+                            <p>
+                                There's nothing that says I'm in control of my life more than strong, 
+                            healthy muscle. And <strong class="sto-heading">MALE FACTOR </strong>delivers by rebooting testosterone 
+                            production and blocking feminizing hormones.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Mobile Box  2-->
+                <div class="col-md-12">
+                    <div class="reclaim-boxx">
+                        <div class="reclaim-image">
+                            <img src="images/stamina-img.png" />
+
+                        </div>
+
+                        <div class="reclaim-txt">
+                            <span>Boosts Stamina </span>
+                            <p>
+                                What good is boundless energy and rock-hard muscle if you don't have
+                             the stamina and endurance to use it? We've got you covered. Studies
+                             show that the ingredients in<strong class="sto-heading"> MALE FACTOR  </strong>boost stamina and performance both in and out of the bedroom. 
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!--  3-->
+                <div class="col-md-12">
+                    <div class="reclaim-boxx">
+                        <div class="reclaim-image">
+                            <img src="images/testo-img.png" />
+                        </div>
+                        <div class="reclaim-txt">
+                            <span>Restores and Boosts Testosterone Levels </span>
+                            <p>
+                                First,<strong class="sto-heading"> MALE FACTOR </strong>reverses the conditions causing the 
+                            suppression of testosterone production. Then <strong class="sto-heading">MALE FACTOR  </strong>kicks the 
+                            testes in to start producing the level of testosterone your body needs to 
+                            perform effectively and starts working to rebuild lost muscle while burning 
+                            fat and restoring your energy and drive.  
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!--  4-->
+                <div class="col-md-12">
+                    <div class="reclaim-boxx">
+                        <div class="reclaim-image">
+                            <img src="images/Estrogen-img.png" />
+                        </div>
+
+                        <div class="reclaim-txt">
+                            <span>Eliminates Excess Estrogen Naturally </span>
+                            <p>
+                                Excess estrogen blocks the ability of your body 
+                            to make and use testosterone.<strong class="sto-heading"> MALE FACTOR </strong>goes to work to
+                             rid the body of excess estrogen so the body can effectively 
+                            use its existing testosterone. 
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-----------5----------->
+                <div class="col-md-12">
+                    <div class="reclaim-boxx">
+                        <div class="reclaim-image">
+                            <img src="images/144y_q60t1degnb8o2e8.jpg" />
+
+                        </div>
+                        <div class="reclaim-txt">
+                            <span>Restores Bedroom Performance </span>
+                            <p>
+                                Erectile dysfunction is a huge problem for men with Low T 
+                            and many times affects relationships with the wife in a major way.
+                             With<strong class="sto-heading"> MALE FACTOR</strong>, you can now restore bedroom performance to satisfy
+                             your wife in the most intimate way. 
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="grn-box-cls">
+                            <p>
+                                Make sure you get <strong class="sto-pink">FEMALE FACTOR</strong> for her to experience even more satisfaction.
+                            She will thank you for it! I guarantee It! As women age, they have difficulty
+                            having an orgasm.<strong class="sto-pink">  FEMALE FACTOR</strong> solves this!
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
