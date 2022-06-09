@@ -1975,7 +1975,8 @@ if(strpos($uturl, '?') !== false){
                         </p>
                     </div>
                 </div>
-
+			      </div>
+<div class="row align-items-center ">
                 <!-----------5----------->
                 <div class="col-md-6">
                     <div class="reclaim-txt">
