@@ -502,7 +502,7 @@ display:block;
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
-<div id="vidalytics_embed_2gqTMMyAcExq83_d" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<div id="vidalytics_embed_hw24tnCc9QjFVR7K" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
     y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
@@ -518,7 +518,7 @@ display:block;
   </div>
 				
 				<div class="mob">
-<div id="AZ5Mn9RedodBAZfB" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<div id="GpM9abCXfWJ3FMam" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
