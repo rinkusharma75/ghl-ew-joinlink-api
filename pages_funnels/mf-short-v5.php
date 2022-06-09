@@ -1337,7 +1337,16 @@ transform: rotateY(-180deg);
     margin-bottom: 15px;
     margin-top: 15px;
 }
-}
+	.flex-cls
+	{
+	 display: flex;
+          flex-direction: row;}
+	}
+	  .flex-cls .col-md-6:nth-child(1) { order: 4; }
+        .flex-cls :nth-child(2) { order: 3; }
+        .flex-cls :nth-child(3) { order: 1; }
+        .flex-cls :nth-child(4) { order: 3; }
+        .flex-cls :nth-child(5) { order: 1; }
 
 	</style>
 
@@ -1891,7 +1900,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
 		    </div>
             </div>
-            <div class="row align-items-center">
+            <div class="row align-items-center  flex-cls">
                 <!--   1-->
                 <div class="col-md-6">
                     <div class="reclaim-txt">
