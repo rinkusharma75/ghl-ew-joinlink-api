@@ -668,10 +668,10 @@ transform: rotateY(-180deg);
     background-image: url(/images/fenu-leave.svg);
     position: absolute;
     bottom: 0;
-    z-index: 999;
-    right: 0;
+    z-index: 0;
+    left: 0;
     height: 180px;
-    width: 100%;
+    width: 180px;
     background-repeat: no-repeat;
 }
 
@@ -895,7 +895,7 @@ transform: rotateY(-180deg);
 }
 
 .money-text h3 {
-    font-size: 32px;
+    font-size: 30px;
     font-weight: bold;
     font-family: 'Montserrat', sans-serif;
     line-height: 46px;
