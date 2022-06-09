@@ -1129,7 +1129,7 @@ transform: rotateY(-180deg);
 	flex-wrap:wrap;
 		flex-direction:row;
 	}
-.flex-cls .col-md-6:nth--child(3){
+.flex-cls .col-md-6:nth-child(3){
 	order:4;
 	}
     .tbl-bdr {
