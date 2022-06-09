@@ -1148,6 +1148,10 @@ transform: rotateY(-180deg);
     .tbl-bdr {
         overflow-y: auto;
     }
+	.mob-heading
+	{
+		    overflow-x: hidden;
+	}
 	 .mob-boxx .grn-box-cls {
                 width: 90%;
                 margin-top: 0px;
