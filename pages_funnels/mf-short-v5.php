@@ -1927,7 +1927,8 @@ if(strpos($uturl, '?') !== false){
                 </div>
 		    
 		    
-		    
+		    </div>
+
 		      <div class="row align-items-center  flex-cls">
 
                 <!--  3-->
@@ -1987,8 +1988,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
 
             </div>
-		    </div>
-
+		    
             <div class="row">
                 <div class="col-md-12">
                     <div class="grn-box-cls">
