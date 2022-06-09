@@ -1337,6 +1337,9 @@ transform: rotateY(-180deg);
     margin-bottom: 15px;
     margin-top: 15px;
 	}
+	.flex-cls .col-md-6:nth--child(3){
+	order:4;
+	}
 	}
 	</style>
 
