@@ -1160,7 +1160,7 @@ transform: rotateY(-180deg);
                 font-weight: 900;
                 line-height: 40px;
                 color: #262626;
-                padding: 0 20px;
+                padding: 0 35px;
             }
 	
 .pro-image-cls img
