@@ -20,6 +20,7 @@ body {
     padding: 30px 0;
 }
 .term-checkout-sec p {
+font-size: 20px;
     color: #fff;
     text-align: center;
     margin-bottom: 15px;
