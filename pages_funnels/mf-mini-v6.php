@@ -596,7 +596,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 
 
 								<div class="add-btns clearfix">
-									<a href="javascript:;"  onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+									<a href="javascript:;"  onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 			</div>
 
 								<div class="card-icons">
@@ -849,7 +849,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItemredirect('jsondata1',  '1'); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
 
 								<div class="add-btns clearfix">
-									<a href="javascript:;"  onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+									<a href="javascript:;"  onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 			</div>
 								<div class="card-icons">
 									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
