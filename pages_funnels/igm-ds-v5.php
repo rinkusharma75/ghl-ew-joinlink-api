@@ -631,7 +631,7 @@ display:block;
 
 <!--<div id='yotpo-testimonials-custom-tab'></div>-->
 
-        <div class="yotpo yotpo-main-widget" data-product-id="4404529201198" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url"></div>
+        <div class="yotpo yotpo-main-widget" data-product-id="4470252208174" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url"></div>
 
     </div>
 </div>
