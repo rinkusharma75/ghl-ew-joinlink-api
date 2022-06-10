@@ -19,6 +19,11 @@ body {
     background-color: #5CAE26;
     padding: 30px 0;
 }
+.term-checkout-sec p {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 15px;
+}
 h1, h2 {
     font-family: 'Montserrat', sans-serif;
 }
