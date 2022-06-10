@@ -3070,7 +3070,7 @@ not have much success with them. Why should I bother trying Male Factor?
 <div class="reviews-widget"> 
 <div class="container">
 
-<h2>Here's What People Just Like<br>You Have To Say About THYROZINE</h2>                               
+<h2>Here's What People Just Like<br>You Have To Say About MALE FACTOR </h2>                               
 
 <script type="text/javascript">
 (function e() {
@@ -3087,24 +3087,6 @@ t.parentNode.insertBefore(e, t)
 
 </div>
 </div>
-		 
-		 
-		  <div class="term-checkout-sec">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12">
-                    <p>Today you can get a 14-day supply of THYROZINE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never go a day without THYROZINE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
-                    <p>
-                        You'll receive a 1 month supply of THYROZINE every month after your subscription has been activated for only $39.50 plus $4.99 shipping and processing.
-                    </p>
-                    <p>
-                        You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.
-
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
 		<footer>
 			<div class="container">
 				<div class="row">
