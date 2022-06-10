@@ -8,7 +8,17 @@ body {
     width: 100%;
     font-family: 'Montserrat', sans-serif;
 }
-
+   .container h2 {
+    text-align: center;
+    font-family: 'Lato';
+    line-height: 140%;
+    font-weight: 600;
+    font-size: 40px;
+}
+.term-checkout-sec {
+    background-color: #5CAE26;
+    padding: 30px 0;
+}
 h1, h2 {
     font-family: 'Montserrat', sans-serif;
 }
