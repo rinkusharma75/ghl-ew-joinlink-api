@@ -152,6 +152,7 @@ img {
             font-weight: bold;
             font-family: 'Montserrat', sans-serif;
             line-height: 36px;
+	    text-align: left;	
         }
 
         .my-accordian .panel-body {
