@@ -387,7 +387,7 @@ img.btlpm3 {
 	.moneyleft img {
 		width: 40%;
 	}
-	.money-section .col-sm-9 {
+	.money-section .col-sm-9 {	
 		width: 100%;
 		padding: 0px 30px;
 	}
