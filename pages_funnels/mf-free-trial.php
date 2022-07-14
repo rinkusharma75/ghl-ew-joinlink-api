@@ -309,7 +309,7 @@ font-weight: normal;
 	background-repeat: no-repeat;
 	background-size: cover;
 	float: left;
-padding-top: 65px;
+    padding-top: 105px;
 }
 .sixt-sec1 h2 {
     text-align: center;
