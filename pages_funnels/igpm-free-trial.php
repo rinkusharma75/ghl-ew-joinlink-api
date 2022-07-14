@@ -285,7 +285,7 @@ li {
     background: url(/images/chemical-bgfreeff.png);
     float: left;
 	width:100%;
-	padding:40px 0;
+	padding:140px 0;
 	background-repeat: no-repeat;
 background-size: cover;
 }
