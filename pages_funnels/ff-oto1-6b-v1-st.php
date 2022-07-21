@@ -1117,7 +1117,7 @@ border-radius: 4px;
                     </div>
              
                     <div class="stop-text">
-                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>Wait!</b> Discover The One Biggest Roadblock To Healthy Testosterone Levels...And How To Fix It Once And For All..</p>
+                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>TestWait!</b> Discover The One Biggest Roadblock To Healthy Testosterone Levels...And How To Fix It Once And For All..</p>
                     </div>
                     <div class="back-button">
                         <p>**Do Not Hit the Back Button Or Exit This Page or<br>You Could Be Double Charged**</p>
