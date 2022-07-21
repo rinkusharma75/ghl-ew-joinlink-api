@@ -805,6 +805,7 @@ background: #f5f5f5;
                     </p>
                 </div>
             </div>
+		
         </div>
     </div>
      <div class="product-sec-image">
