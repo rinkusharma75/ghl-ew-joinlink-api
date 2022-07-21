@@ -684,12 +684,10 @@ background: #f5f5f5;
                     </div>
              
                     <div class="stop-text">
-                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>Wait!</b> Remove Your BioChemical Blockages And Sky Rocket Your Metabolism For Free! ($89 Value)</p>
+                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>Wait!</b>Remove Your BioChemical Blockages And Sky Rocket Your Metabolism For Free! ($89 Value)</p>
                     </div>
                     <div class="back-button">
-                        <p>**Do Not Hit the Back Button Or Exit This Page or<br>You Could Be Double Charged**</p>
-                    </div>
-              
+                        <p>**Do Not Hit the Back Button Or Exit This Page or<br>You Could Be Double Charged**</p>  </div>            
             </div>
         </div>
     </div>
@@ -768,28 +766,28 @@ background: #f5f5f5;
             <div class="row">
                 <div class="col-md-7">
                    <p>
-                   DC here and look I get it…Adding 3 or 6 bottles of THYROZINE to your order may seem like a bit much. But I don’t want you to miss out.
-
+                 Sarah here and look I get it…Adding 3 or 6 bottles of THYROZINE to your order may seem like a bit much. But I don’t want you to miss out.
                 </p>
 
                     <p class="white-bg-para">
-                        You see, as we speak there are chemical blockages interfering with the way your body burns fat. And thyroid hormones are the most vulnerable. Removing these blockages by using the science of Molecular Docking allows your metabolism to work the way it was meant to work.
-                  <strong>Allowing you to burn off stubborn fat quickly, easily and from all over your body.  </strong>
+                       You see, as we speak there are biochemical blockages interfering with the way your body burns fat and stores fat. They also interfere with your hormones, especially your thyroid hormones.  </strong>
                     </p>
 
                     <p>
-                        Once these BioChemical Blockages are removed not only will you melt away stored fat from your most troublesome spots but you’ll feel better and have more energy too. 
-
+                       Removing these blockages by using what scientists call Molecular Docking allows your metabolism to work the way it was meant to work. 
                     </p>
 
                     <p>
-                        Nothing works better than THYROZINE to eliminate the Biochemical Blockages that are sabotaging your metabolism while supercharging your thyroid hormones. 
+			    <strong>Allowing you to burn off stubborn fat quickly, easily and from all over your body.  </strong>
                     </p>
                     <p>
-                       And today you can try it for FREE.
+                      Once these BioChemical Blockages are removed not only will you melt away stored fat from your most troublesome spots but you’ll feel better and have more energy too. 
 
                     </p>
-                    </div>
+		<p>Nothing works better than THYROZINE to eliminate the Biochemical Blockages that are sabotaging your metabolism while supercharging your thyroid hormones. </p>
+		<p>And today you can try it for FREE.</p>
+	 
+	 </div>
             </div>
         </div>
      
@@ -799,11 +797,12 @@ background: #f5f5f5;
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
-                    <h2>Eliminate The BioChemical Blockages That
+                    <h2>Eliminate The BioChemical Blockages That 
                         <br />
-                        Are Keeping You From Losing Weight…</h2>
+                       Are Keeping You From Losing Weight…</h2>
                     <p class="one">
-                        Together the 12 potent ingredients found inside THYROZINE work to remove the “Biochemical Blockages” that are sabotaging all of your weight loss efforts while jumpstarting your thyroid gland AND boosting your fat burning metabolism. THYROZINE is more than  “just a weight loss supplement” it’s powerful protection from metabolism crushing Biochemical Blockages. 
+                        Together the 12 potent ingredients found inside THYROZINE work to remove the “Biochemical Blockages” that are 
+			    sabotaging all of your weight loss efforts while jumpstarting your thyroid gland AND boosting your fat burning metabolism. THYROZINE is more than  “just a weight loss supplement” it’s powerful protection from metabolism crushing Biochemical Blockages. 
                     </p>
                 </div>
             </div>
@@ -825,7 +824,7 @@ background: #f5f5f5;
                         </h3>
                         <p>Get Your 14 Day Sample Today!</p>
 			
-			<h4>Price: 1st Bottle FREE + $4.99 S&H</h4>
+			<h4>Here's What People Just Like You Have To Say About THYROZINE</h4>
                         
 </p>
 			   
@@ -873,14 +872,10 @@ t.parentNode.insertBefore(e, t)
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
-                    <p>Today you can get a 14-day supply of THYROZINE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never go a day without THYROZINE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
-                    <p>
-                        You'll receive a 1 month supply of THYROZINE every month after your subscription has been activated for only $39.50 plus $4.99 shipping and processing.
-                    </p>
-                    <p>
-                        You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.
-
-                    </p>
+			<p>Today you can get a 14-day supply of THYROZINE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never go a day without THYROZINE, 
+				on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
+			<p>You'll receive a 1 month supply of THYROZINE every month after your subscription has been activated for only $39.50 plus $4.99 shipping and processing.</p>
+			<p>You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.</p>
                 </div>
             </div>
         </div>
