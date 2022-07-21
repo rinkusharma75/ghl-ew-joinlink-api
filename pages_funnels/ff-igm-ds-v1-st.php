@@ -774,22 +774,20 @@ background: #f5f5f5;
             <div class="row">
                 <div class="col-md-7">
                    <p>
-                    DC here and look I get it…Adding 3 or 6 bottles of IGNITE
-               to your order may seem like a bit much. But I don’t want you to miss out.
+                  Sarah here and look I get it…Adding 3 or 6 bottles of IGNITE to your order may seem like a bit much. But I don’t want you to miss out.
                 </p>
 
                 <p class="white-bg-para">
-                    You see, activating your BioThermal Switch changes the way you use stored fat, making 
-       it the preferred source of energy. And it doesn’t just target one place either. When turned on, 
-       the Biothermal Switch changes the way your ENTIRE body eliminates stored fat.
+                  You see, activating your BioThermal Switch changes the way you use stored fat, making it the preferred source of energy. And it doesn’t just target one place either.
+			When turned on, the Biothermal Switch changes the way your ENTIRE body utilizes and ultimately eliminates fat.
                 </p>
 
                 <p>
-                    Which means that once the BioThermal Switch is activated and the process begins, you’ll
-       start burning more unhealthy fat from EVERYWHERE in your body all at once.
+                   Which means that once the BioThermal Switch is activated and the process begins,
+		<strong>you’ll start burning more unhealthy fat from EVERYWHERE in your body all at once.</strong>
                 </p>
 
-                <p>And nothing powers up your BioThermal Switch Like IGNITE. And today you can try it for FREE. </p>
+                <p>And nothing powers up your BioThermal Switch Like <strong>IGNITE</strong>. And today you can try it for FREE. </p>
                     </div>
             </div>
         </div>
@@ -801,12 +799,9 @@ background: #f5f5f5;
             <div class="row">
                 <div class="col-md-12">
                     <h2>STOP The Weight Loss Struggle.</h2>
-                    <p class="one">IGNITE is scientifically optimized to activate your BioThermal Switch and <strong> turn your metabolism into a fat burning machine.</strong>
-
-</p>
+                    <p class="one">IGNITE is scientifically optimized to activate your BioThermal Switch and <strong> turn your metabolism into a fat burning machine.</strong></p>
                     <p class="two">
-                        
-Packed with 7 fat burning ingredients — this is more than “just a weight loss supplement.” IGNITE is THE weight loss supplement. Redefining what it means to have a fast, efficient and healthy fat burning metabolism. 
+ Packed with 7 fat burning ingredients — this is more than “just a weight loss supplement.” IGNITE is THE weight loss supplement. Redefining what it means to have a fast, efficient and healthy fat burning metabolism.  
                     </p>
                 </div>
             </div>
@@ -828,7 +823,7 @@ Packed with 7 fat burning ingredients — this is more than “just a weight los
                         </h3>
                         <p><b>Get Your 14 Day Sample Today!</b></p>
 			    
-			<h4>Price: 1st Bottle FREE + $4.99 S&H</h>
+			<h4>Here's What People Just Like You Have To Say About IGNITE</h>
                       
 
                      <div class="my-carts">
@@ -873,11 +868,11 @@ t.parentNode.insertBefore(e, t)
         <div class="container">
             <div class="row">
              <div class="col-md-12">
-            <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never 
-                go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
-   <p>You'll receive a 1 month supply of IGNITE every month after your subscription has been activated for only $39.99 plus $4.99 shipping and processing.</p>
-   <p>You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.</p>
-                </div>
+            <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
+		     <p>You'll receive a 1 month supply of IGNITE every month after your subscription has been activated for only $39.99 plus $4.99 shipping and processing.</p>
+		     <p>You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.</p>
+		      
+		    </div>
             </div>
         </div>
     </div>
