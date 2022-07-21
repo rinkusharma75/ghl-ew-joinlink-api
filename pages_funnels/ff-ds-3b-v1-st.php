@@ -1331,9 +1331,10 @@ $ShippingAS = 0;
         <div class="container">
             <div class="row">
                 <div class="col-sm-5">
-                    <h5 style="font-weight: 700;font-family: 'Montserrat';font-size: 19px;color:#fff">But you’ll never ever see this “New Client” discount ever again.</h5>
+                  
                 </div>
                 <div class="col-sm-7">
+			  <h5 style="font-weight: 700;font-family: 'Montserrat';font-size: 19px;color:#fff">But you’ll never ever see this “New Client” discount ever again.</h5>
                     <div class="first-came">
                        
                         <div class="fitnes-list">
