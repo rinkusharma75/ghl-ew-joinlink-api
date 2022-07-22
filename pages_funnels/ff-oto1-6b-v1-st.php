@@ -734,7 +734,7 @@ $ShippingAS = 0;
         padding: 60px 0;
        
       
-         background-image: url(/images/man_squat.png);
+         background-image: url(/images/bg-new-latest-ff-st.png);
         background-size: 100% 100%;
         background-position: center center;
     }
