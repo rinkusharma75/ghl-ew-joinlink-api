@@ -436,10 +436,10 @@ $ShippingAS = 0;
 		}
 		.dc-img img {
 
-    width: 100%;
-    border: 10px solid #d2d2d2;
-    margin-left: auto;
-    margin-bottom: 20px;
+    width: 100%!important;
+    border: 10px solid #d2d2d2!important;
+    margin-left: auto!important;
+    margin-bottom: 20px!important;
 }
 		
 		.light-boxx h3{
