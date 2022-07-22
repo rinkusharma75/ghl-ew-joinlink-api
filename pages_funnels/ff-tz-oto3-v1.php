@@ -232,7 +232,7 @@ span.undervideo {
 }
 .table-box {
     box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
-    padding: 20px;
+    padding: 46px;
 }
 .firstbottle {
     margin-top: 30px;
@@ -526,7 +526,7 @@ width:100%;
                             <p>6 Bottle</p>
                         </div>
                         <div class="bottle-img">
-                            <img src="/images/6-Bottles-thyrozine.png">
+                            <img src="/images/ff-pricing-6-Bottles-thyrozine.png">
                         </div>
                         <!--div class="price">
                             <h3>$29.99/Each</h3>
@@ -574,7 +574,7 @@ width:100%;
                             <p>3 Bottle</p>
                         </div>
                         <div class="bottle3-img">
-                            <img src="/images/3-Bottles-thyrozine.png">
+                            <img src="/images/ff-pricing-3-Bottles-thyrozine.png">
                         </div>
                         <!--div class="price">
                             <h3>$34.99/Each</h3>
