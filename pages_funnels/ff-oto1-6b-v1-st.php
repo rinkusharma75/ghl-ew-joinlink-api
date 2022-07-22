@@ -112,6 +112,9 @@ $ShippingAS = 0;
             .stop-text p i {
                 color: rgb(237, 56, 51);
             }
+		.imag-content p {
+    margin-bottom: 25px;
+}
 
         .back-button p {
             font-size: 30px;
@@ -824,7 +827,8 @@ border-radius: 4px;
     margin-bottom: 20px;
 }
 .dc-img img {
-  width: 100%;
+  width: 95% 
+    border: 10px solid #d2d2d2;
 }
    .hero1 {
     position: relative;
@@ -1262,6 +1266,7 @@ border-radius: 4px;
                 </div>
                      </div>
                 <div class="col-md-6">
+			<div class="imag-content">
                    <p>
                   Hey it’s Sarah, 
                 </p>
@@ -1291,7 +1296,7 @@ border-radius: 4px;
                 </div>
             </div>
         </div>
-     
+	 </div>
     </div>
     <div class="content-section">
          <div class="container">
