@@ -104,6 +104,10 @@ $ShippingAS = 0;
 	        color: #fff;
 	        text-align: center;
 	    }
+		.imag-content p
+		{
+			margin-bottom:15px;
+		}
 
 	    .section-oto {
 	        padding-top: 40px;
@@ -1242,6 +1246,7 @@ $ShippingAS = 0;
                 </div>
                      </div>
                 <div class="col-md-6">
+			<div class="imag-content">
                 <p> Hey Sarah here again…</p>
           <p>And I understand that getting an additional 6 bottles of Female Factor may seem like a bit much…</p>
            <p> <strong>Even IF they are deeply discounted... </strong> </p>
@@ -1249,7 +1254,7 @@ $ShippingAS = 0;
            <p>Or maybe you just don’t want all those bottles taking up space in your cupboard.</p>
          <p> Whatever the reason, I get it.</p>
         <p>But I still want to make sure you get all of the cortisol lowering and female testosterone supporting  benefits that our premium grade supplement Female Factor can provide.</p>               
-
+			</div>
                 </div>
             </div>
         </div>
