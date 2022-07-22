@@ -424,7 +424,10 @@ $ShippingAS = 0;
 	            line-height: 137%;
 	            font-size: 19px;
 	        }
-
+.details-sec
+		    {
+			    padding: 40px 0 !important;
+		    }
 	        .width-bttt {
 	            width: 100%!important;
 	        }
