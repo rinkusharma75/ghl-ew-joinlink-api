@@ -97,6 +97,10 @@ $ShippingAS = 0;
         .back-button {
             width: 100%;
         }
+		.bg-green-box-cls
+		{
+			background: #5cae26d9;
+		}
 
         .stop-text p {
             font-family: 'Oswald', sans-serif;
@@ -631,7 +635,7 @@ $ShippingAS = 0;
     .details-sec {
        
        
-         background-image: url(/images/grDcpink_bg.png);
+         background-image:url(/images/ff-new-july-bg.png);
         background-size: 100% 100%;
         background-position: center center;
         padding: 20px 0;
@@ -1318,8 +1322,8 @@ border-radius: 4px;
 
     <div class="details-sec">
         <div class="container">
-            <div class="row">
-                <div class="col-md-7">
+            <div class="row justify-content-end">
+                <div class="col-md-7 bg-green-box-cls">
                     <h3>This Warning Has To Do With The Way You Use Female Factor Each And Every Day</h3>
 
               <p>You see, thanks to it’s powerful blend of ingredients, Female Factor has the ability to help curb cortisol levels that begin to creep up on us as we get older. </p>
