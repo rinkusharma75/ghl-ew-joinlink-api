@@ -5,7 +5,7 @@ unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
 $Sku = 'IGNITE-FREE-TRIAL';
-$ProdName = 'Ignite 3 Bottle';
+$ProdName = 'IGNITE 1 Bottle Free Trial';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
