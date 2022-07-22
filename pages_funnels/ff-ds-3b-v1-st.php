@@ -1118,10 +1118,11 @@ $ShippingAS = 0;
 	        font-size: 22px !important;
 	    }
 
-	    .dc-img img {
-	     width: 90% !important;
-            border: 10px solid #d2d2d2;
-	    }
+	   .dc-img img {
+    width: 65% !important;
+    border: 10px solid #d2d2d2;
+    margin-left: 130px;
+}
 
 	    .above-offer-2 {
 	        text-align: center;
