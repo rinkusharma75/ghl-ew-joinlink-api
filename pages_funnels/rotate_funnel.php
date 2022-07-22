@@ -298,6 +298,30 @@ if(!isset($_SESSION['funnelFlow'])){
 	if($FunnelId == 668){
         $funnelFlow = array('mf-oto1-6b-v6','igm-oto2-v6','tz-oto3-v6','mf-oc-v6');
         }
+	if($FunnelId == 669){
+			$funnelFlow = array('ff-oto1-6b-v1','ff-igm-oto2-v1','ff-tz-oto3-v1','ff-oc-v1');
+		}
+	if($FunnelId == 670){
+			$funnelFlow = array('ff-oto1-6b-v2','ff-igm-oto2-v2','ff-tz-oto3-v2','ff-oc-v2');
+		}
+	if($FunnelId == 671){
+			$funnelFlow = array('ff-oto1-6b-v3','ff-igm-oto2-v3','ff-tz-oto3-v3','ff-oc-v3');
+		}
+	if($FunnelId == 672){
+			$funnelFlow = array('ff-oto1-6b-v4','ff-igm-oto2-v4','ff-tz-oto3-v4','ff-oc-v4');
+		}
+	if($FunnelId == 673){
+			$funnelFlow = array('ff-oto1-6b-v1-st','ff-igm-oto2-v1-st','ff-tz-oto3-v1-st','ff-oc-v1-st');
+		}
+	if($FunnelId == 674){
+			$funnelFlow = array('ff-oto1-6b-v2-st','ff-igm-oto2-v2-st','ff-tz-oto3-v2-st','ff-oc-v2-st');
+		}
+	if($FunnelId == 675){
+			$funnelFlow = array('ff-oto1-6b-v3-st','ff-igm-oto2-v3-st','ff-tz-oto3-v3-st','ff-oc-v3-st');
+		}
+	if($FunnelId == 676){
+			$funnelFlow = array('ff-oto1-6b-v4-st','ff-igm-oto2-v4-st','ff-tz-oto3-v4-st','ff-oc-v4-st');
+		}
 
 
 
