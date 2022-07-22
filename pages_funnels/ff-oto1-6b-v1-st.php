@@ -439,7 +439,7 @@ $ShippingAS = 0;
 			margin-top: 30px!important;
 		}
 		  .details-sec {
-			    padding: 60px 0;
+			    padding: 60px 0!important;
 		        }
 		
 		 .above-offer h3 {
