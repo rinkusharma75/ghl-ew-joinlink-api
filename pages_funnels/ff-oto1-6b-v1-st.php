@@ -2,7 +2,6 @@
 /*Clear Cart*/
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
-
 $headingText = 'Month Supply';
 $Sku = 'MALE-FACTOR';
 $ProdName = 'Male Factor 6 Bottle';
@@ -439,6 +438,9 @@ $ShippingAS = 0;
 		{
 			margin-top: 30px!important;
 		}
+		  .details-sec {
+			    padding: 60px 0!important;
+		        }
 		
 		 .above-offer h3 {
                         line-height: 137%;
@@ -633,12 +635,10 @@ $ShippingAS = 0;
     }
 
     .details-sec {
-       
-       
          background-image:url(/images/ff-new-july-bg.png);
         background-size: 100% 100%;
         background-position: center center;
-        padding: 90px 0;
+        padding:160px 0;
     }
 
         .details-sec p {
