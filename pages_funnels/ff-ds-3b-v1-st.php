@@ -82,6 +82,10 @@ $ShippingAS = 0;
 	    .back-button {
 	        width: 100%;
 	    }
+		.product-sec-image
+		{
+			    margin: 50px 0;
+		}
 
 	    .stop-text p {
 	        font-family: 'Oswald', sans-serif;
@@ -100,6 +104,10 @@ $ShippingAS = 0;
 	        color: #fff;
 	        text-align: center;
 	    }
+		.imag-content p
+		{
+			margin-bottom:25px;
+		}
 
 	    .section-oto {
 	        padding-top: 40px;
@@ -107,7 +115,10 @@ $ShippingAS = 0;
 	        outline: none;
 	        background-color: #fff;
 	    }
-
+.green-bg-cls
+		{
+			 background-color:#5cae26d9;
+		}
 	    .vedio-watch {
 	        padding: 34px;
 	        margin: 0px;
@@ -413,10 +424,19 @@ $ShippingAS = 0;
 	            line-height: 137%;
 	            font-size: 19px;
 	        }
-
+.details-sec
+		    {
+			    padding: 40px 0 !important;
+		    }
 	        .width-bttt {
 	            width: 100%!important;
 	        }
+		    .dc-img img {
+    width: 100% !important;
+    border: 10px solid #d2d2d2;
+    margin-left: auto !important;
+    margin-bottom: 20px;
+}
 
 	        .product-sec .one {
 	            padding: 0 20px !important;
@@ -576,10 +596,10 @@ $ShippingAS = 0;
 	    }
 
 	    .details-sec {
-	        background-image: url(/images/grdc_bg-image.png);
+	        background-image: url(/images/ff-new-july-bg.png);
 	        background-size: 100% 100%;
 	        background-position: center center;
-	        padding: 20px 0;
+	        padding: 140px 0;
 	    }
 
 	        .details-sec p {
@@ -770,7 +790,7 @@ $ShippingAS = 0;
 
 	    .hero1 {
 	        position: relative;
-	        background-image: url(/images/section-ng-img.png);
+	        background-image: url(/images/female-factor-new-bgg.webp);
 	        background-size: cover;
 	        padding: 30px 0 30px;
 	        color: #fff;
@@ -1107,9 +1127,11 @@ $ShippingAS = 0;
 	        font-size: 22px !important;
 	    }
 
-	    .dc-img img {
-	        width: 100% !important;
-	    }
+	   .dc-img img {
+    width: 65% ;
+    border: 10px solid #d2d2d2;
+    margin-left: 130px;
+}
 
 	    .above-offer-2 {
 	        text-align: center;
@@ -1230,10 +1252,11 @@ $ShippingAS = 0;
             <div class="row align-items-center">
                  <div class="col-md-6">
                 <div class="dc-img">
-                    <img src="/images/LifeRenu-Fitness-Health-Nutritions.png" />
+                    <img src="/images/25454-ffv1.jpg" />
                 </div>
                      </div>
                 <div class="col-md-6">
+			<div class="imag-content">
                 <p> Hey Sarah here again…</p>
           <p>And I understand that getting an additional 6 bottles of Female Factor may seem like a bit much…</p>
            <p> <strong>Even IF they are deeply discounted... </strong> </p>
@@ -1241,7 +1264,7 @@ $ShippingAS = 0;
            <p>Or maybe you just don’t want all those bottles taking up space in your cupboard.</p>
          <p> Whatever the reason, I get it.</p>
         <p>But I still want to make sure you get all of the cortisol lowering and female testosterone supporting  benefits that our premium grade supplement Female Factor can provide.</p>               
-
+			</div>
                 </div>
             </div>
         </div>
@@ -1279,7 +1302,7 @@ $ShippingAS = 0;
             <div class="row">
                   <div class="col-md-6">
                       </div>
-                <div class="col-md-6">
+                <div class="col-md-6 green-bg-cls">
                     <h3>It would be Female Factor…  </h3>
 
                     <p>Because besides helping you shed excess body fat, toning and sculpting your body…</p>
@@ -1302,7 +1325,7 @@ $ShippingAS = 0;
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="pro-image">
-                        <img src="/images/3-male-Bottles-2nd-variation.png" />
+                        <img src="/images/ff-6btl.png" />
                       
                     </div>
                 </div>
@@ -1330,9 +1353,7 @@ $ShippingAS = 0;
     <div class="section2 hero1">
         <div class="container">
             <div class="row">
-                <div class="col-sm-5">
-                  
-                </div>
+                
                 <div class="col-sm-7">
 			  <h5 style="font-weight: 700;font-family: 'Montserrat';font-size: 19px;color:#fff">But you’ll never ever see this “New Client” discount ever again.</h5>
                     <div class="first-came">
@@ -1369,7 +1390,7 @@ $ShippingAS = 0;
                 <div class="plastic-section clearfix">
                     <div class="col-sm-6">
                         <div class="plastic-img1">
-                            <img src="/images/3-male-Bottles-2nd-variation.png" />
+                            <img src="/images/ff-6btl.png" />
                         </div>
                     </div>
                     <div class="col-sm-6">

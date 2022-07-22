@@ -82,7 +82,10 @@ $ShippingAS = 4.95;
             text-align: center;
             margin-bottom: 40px;
         }
-
+.green-bg-cls {
+    background-color: #5cae26d9;
+    padding: 30px;
+}
         .oto-icons {
             width: 100%;
         }
@@ -567,7 +570,7 @@ $ShippingAS = 4.95;
     }
 
     .details-sec {
-        background-image: url(/images/grDcpink_bg.png);
+        background-image:url(/images/ff-new-july-bg.png);
         background-size: cover;
         background-position: top center;
         padding: 40px 0;
@@ -771,8 +774,8 @@ background: #f5f5f5;
 </div>
  <div class="details-sec">
         <div class="container">
-            <div class="row">
-                <div class="col-md-7">
+            <div class="row justify-content-end" >
+                <div class="col-md-7 green-bg-cls">
                    <p>
                   Sarah here and look I get it…Adding 3 or 6 bottles of IGNITE to your order may seem like a bit much. But I don’t want you to miss out.
                 </p>

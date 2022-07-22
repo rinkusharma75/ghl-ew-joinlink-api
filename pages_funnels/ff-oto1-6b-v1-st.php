@@ -112,6 +112,9 @@ $ShippingAS = 0;
             .stop-text p i {
                 color: rgb(237, 56, 51);
             }
+		.imag-content p {
+    margin-bottom: 17px;
+}
 
         .back-button p {
             font-size: 30px;
@@ -431,6 +434,14 @@ $ShippingAS = 0;
 		{
 		 width: 100% !important;	
 		}
+		.dc-img img {
+
+    width: 100%!important;
+    border: 10px solid #d2d2d2!important;
+    margin-left: auto!important;
+    margin-bottom: 20px!important;
+}
+		
 		.light-boxx h3{
 			padding: 15px 10px !important;
 		}
@@ -638,7 +649,7 @@ $ShippingAS = 0;
          background-image:url(/images/ff-new-july-bg.png);
         background-size: 100% 100%;
         background-position: center center;
-        padding:160px 0;
+        padding:200px 0;
     }
 
         .details-sec p {
@@ -731,7 +742,7 @@ $ShippingAS = 0;
         padding: 60px 0;
        
       
-         background-image: url(/images/man_squat.png);
+         background-image: url(/images/bg-new-latest-ff-st.png);
         background-size: 100% 100%;
         background-position: center center;
     }
@@ -824,7 +835,9 @@ border-radius: 4px;
     margin-bottom: 20px;
 }
 .dc-img img {
-  width: 100%;
+width: 75%;
+    border: 10px solid #d2d2d2;
+    margin-left: 70px;
 }
    .hero1 {
     position: relative;
@@ -1255,13 +1268,14 @@ border-radius: 4px;
 </div>
  <div class="details-grey-sec">
         <div class="container">
-            <div class="row">
+            <div class="row align-items-center">
                  <div class="col-md-6">
                 <div class="dc-img">
                     <img src="/images/25454-ffv1.jpg" />
                 </div>
                      </div>
                 <div class="col-md-6">
+			<div class="imag-content">
                    <p>
                   Hey it’s Sarah, 
                 </p>
@@ -1291,7 +1305,7 @@ border-radius: 4px;
                 </div>
             </div>
         </div>
-     
+	 </div>
     </div>
     <div class="content-section">
          <div class="container">
@@ -1344,7 +1358,7 @@ border-radius: 4px;
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="pro-image">
-                        <img src="/images/ff-6btl%202.png" />
+                        <img src="/images/ff-6btl.png" />
                     </div>
                     </div>
                    <div class="col-md-6">
@@ -1718,7 +1732,7 @@ border-radius: 4px;
 
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="/images/ff-6btl%202.png">
+                            <img src="/images/ff-6btl.png">
                         </div>
                     </div>
                 </div>
@@ -1729,7 +1743,7 @@ border-radius: 4px;
 			<div class="row align-items-center">
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="/images/ff-6btl%202.png">
+                            <img src="/images/ff-6btl.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -1903,7 +1917,7 @@ border-radius: 4px;
                     </div>
                     
                     <div class="beingsaidimg">
-                       <img src="/images/ff-6btl%202.png" />
+                       <img src="/images/ff-6btl.png" />
                          
                     </div>
                   
