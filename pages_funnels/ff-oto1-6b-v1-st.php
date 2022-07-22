@@ -434,6 +434,14 @@ $ShippingAS = 0;
 		{
 		 width: 100% !important;	
 		}
+		.dc-img img {
+
+    width: 100%;
+    border: 10px solid #d2d2d2;
+    margin-left: auto;
+    margin-bottom: 20px;
+}
+		
 		.light-boxx h3{
 			padding: 15px 10px !important;
 		}
