@@ -1445,9 +1445,7 @@ border-radius: 4px;
     <div class="section2 hero1">
         <div class="container">
             <div class="row">
-                <div class="col-sm-5">
-
-                </div>
+               
                 <div class="col-sm-7">
                     <div class="first-came">
                         <div class="tsl-heading1">
