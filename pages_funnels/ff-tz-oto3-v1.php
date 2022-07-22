@@ -11,9 +11,9 @@ $ProdType = 'bottle';
 $QtyBest = 6;
 $QtyGood = 3;
 $QtyReg = 1;
-$ProdImgBest = CDN . '/images/6-Bottles-thyrozine.png';
-$ProdImgGood = CDN . '/images/3-Bottles-thyrozine.png';
-$ProdImgReg = CDN . '/images/1-Bottles-thyrozine.png';
+$ProdImgBest = CDN . '/images/ff-pricing-6-Bottles-thyrozine.png';
+$ProdImgGood = CDN . '/images/ff-pricing-3-Bottles-thyrozine.png';
+$ProdImgReg = CDN . '/images/ff-pricing-1-Bottle-thyrozine.png';
 $PriceASBest = '25.50';
 $PriceASGood = '34.50';
 $PriceASReg = '39.50';
@@ -621,7 +621,7 @@ width:100%;
                             <p>1 Bottle</p>
                         </div>
                         <div class="bottle1-img">
-                            <img src="/images/1-Bottles-thyrozine.png">
+                            <img src="/images/ff-pricing-1-Bottle-thyrozine.png">
                         </div>
                         <!--div class="price oneprices">
                             <h3>$49.99</h3>
@@ -663,7 +663,7 @@ width:100%;
                                 <p>6 Bottle</p>
                             </div>
                             <div class="bottle-img">
-                                <img src="/images/6-Bottles-thyrozine.png">
+                                <img src="/images/ff-pricing-6-Bottles-thyrozine.png">
                             </div>
                             <!--div class="price">
                                 <h3>$29.99/Each</h3>
@@ -702,7 +702,7 @@ width:100%;
                                 <p>3 Bottle</p>
                             </div>
                             <div class="bottle3-img">
-                                <img src="/images/3-Bottles-thyrozine.png">
+                                <img src="/images/ff-pricing-3-Bottles-thyrozine.png">
                             </div>
                           
 						<div class="sale_prices">
