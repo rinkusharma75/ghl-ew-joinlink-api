@@ -428,6 +428,12 @@ $ShippingAS = 0;
 	        .width-bttt {
 	            width: 100%!important;
 	        }
+		    .dc-img img {
+    width: 100% !important;
+    border: 10px solid #d2d2d2;
+    margin-left: auto !important;
+    margin-bottom: 20px;
+}
 
 	        .product-sec .one {
 	            padding: 0 20px !important;
@@ -1119,7 +1125,7 @@ $ShippingAS = 0;
 	    }
 
 	   .dc-img img {
-    width: 65% !important;
+    width: 65% ;
     border: 10px solid #d2d2d2;
     margin-left: 130px;
 }
