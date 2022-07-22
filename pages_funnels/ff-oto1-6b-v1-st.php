@@ -1340,7 +1340,7 @@ border-radius: 4px;
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="pro-image">
-                        <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png" />
+                        <img src="/images/ff-6btl%202.png" />
                     </div>
                     </div>
                    <div class="col-md-6">
@@ -1713,7 +1713,7 @@ border-radius: 4px;
 
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
+                            <img src="/images/ff-6btl%202.png">
                         </div>
                     </div>
                 </div>
@@ -1723,7 +1723,7 @@ border-radius: 4px;
                 <div class="plastic-section clearfix">
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
+                            <img src="/images/ff-6btl%202.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -1897,7 +1897,7 @@ border-radius: 4px;
                     </div>
                     
                     <div class="beingsaidimg">
-                       <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png" />
+                       <img src="/images/ff-6btl%202.png" />
                          
                     </div>
                   
