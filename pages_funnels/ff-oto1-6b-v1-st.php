@@ -827,8 +827,9 @@ border-radius: 4px;
     margin-bottom: 20px;
 }
 .dc-img img {
-  width: 95%;
+width: 75%;
     border: 10px solid #d2d2d2;
+    margin-left: 70px;
 }
    .hero1 {
     position: relative;
@@ -1259,7 +1260,7 @@ border-radius: 4px;
 </div>
  <div class="details-grey-sec">
         <div class="container">
-            <div class="row">
+            <div class="row align-items-center">
                  <div class="col-md-6">
                 <div class="dc-img">
                     <img src="/images/25454-ffv1.jpg" />
