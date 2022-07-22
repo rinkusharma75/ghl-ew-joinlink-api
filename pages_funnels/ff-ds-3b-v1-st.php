@@ -1111,7 +1111,9 @@ $ShippingAS = 0;
 	    }
 
 	    .dc-img img {
-	        width: 100% !important;
+	       width: 65% !important;
+border: 11px solid #d2d2d2;
+margin-left: 120px;
 	    }
 
 	    .above-offer-2 {
