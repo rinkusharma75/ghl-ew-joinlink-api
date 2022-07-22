@@ -82,10 +82,7 @@ $ShippingAS = 4.95;
             text-align: center;
             margin-bottom: 40px;
         }
-.green-bg-cls {
-    background-color: #5cae26d9;
-    padding: 30px;
-}
+
         .oto-icons {
             width: 100%;
         }
@@ -570,7 +567,7 @@ $ShippingAS = 4.95;
     }
 
     .details-sec {
-        background-image:url(/images/ff-new-july-bg.png);
+        background-image: url(/images/grDcpink_bg.png);
         background-size: cover;
         background-position: top center;
         padding: 40px 0;
@@ -735,37 +732,31 @@ background: #f5f5f5;
                 <div class="viedo-offer clearfix">
                     <div class="col-sm-12" id="manframs">
                         <div class="man-video clearfix">
-                        <div class="man-video clearfix">
-                        <div id="vidalytics_embed_mYl9OZORjEcOAVT1" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
-<script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_mYl9OZORjEcOAVT1', 'https://quick.vidalytics.com/embeds/t4218U2g/mYl9OZORjEcOAVT1/');
-</script>
+                            <div id="vidalytics_embed_JrfdxdD4YnRS2kpK" style="width: 100%; position: relative; padding-top: 56.25%;"></div>
+                            <script type="text/javascript">
+                                (function (v, i, d, a, l, y, t, c, s) {
+                                    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+                                    if (!vsl){vsl=function(u,cb){
+                                        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+                                        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+                                        i.getElementsByTagName("head")[0].appendChild(s);
+                                    };}
+                                    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+                                })(window, document, 'Vidalytics', 'vidalytics_embed_JrfdxdD4YnRS2kpK', 'https://quick.vidalytics.com/embeds/t4218U2g/JrfdxdD4YnRS2kpK/');
+                            </script>
 
 
                         </div>
 
                         <div class="mob">
-                        <div id="vidalytics_embed_mYl9OZORjEcOAVT1" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
-<script type="text/javascript">
-(function (v, i, d, a, l, y, t, c, s) {
-    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
-    if (!vsl){vsl=function(u,cb){
-        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
-        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
-        i.getElementsByTagName("head")[0].appendChild(s);
-    };}
-    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
-})(window, document, 'Vidalytics', 'vidalytics_embed_mYl9OZORjEcOAVT1', 'https://quick.vidalytics.com/embeds/t4218U2g/mYl9OZORjEcOAVT1/');
-</script>
-
+                            <div id="iAAemEoiQt_Xru93" style="width: 100%; position: relative; padding-top: 175%;"></div>
+                            <script type="text/javascript">
+                                (function (v, i, d, a, l, y, t, c, s) {
+                                    y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+                                    t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+                                    s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+                                })(window, document, 'Vidalytics', 'iAAemEoiQt_Xru93', 'https://quick.vidalytics.com/embeds/t4218U2g/iAAemEoiQt_Xru93/player.settings.json');
+                            </script>
 
                         </div>
                     </div>
@@ -780,23 +771,25 @@ background: #f5f5f5;
 </div>
  <div class="details-sec">
         <div class="container">
-            <div class="row justify-content-end" >
-                <div class="col-md-7 green-bg-cls">
+            <div class="row">
+                <div class="col-md-7">
                    <p>
-                  Sarah here and look I get it…Adding 3 or 6 bottles of IGNITE to your order may seem like a bit much. But I don’t want you to miss out.
+                    DC here and look I get it…Adding 3 or 6 bottles of IGNITE
+               to your order may seem like a bit much. But I don’t want you to miss out.
                 </p>
 
                 <p class="white-bg-para">
-                  You see, activating your BioThermal Switch changes the way you use stored fat, making it the preferred source of energy. And it doesn’t just target one place either.
-			When turned on, the Biothermal Switch changes the way your ENTIRE body utilizes and ultimately eliminates fat.
+                    You see, activating your BioThermal Switch changes the way you use stored fat, making 
+       it the preferred source of energy. And it doesn’t just target one place either. When turned on, 
+       the Biothermal Switch changes the way your ENTIRE body eliminates stored fat.
                 </p>
 
                 <p>
-                   Which means that once the BioThermal Switch is activated and the process begins,
-		<strong>you’ll start burning more unhealthy fat from EVERYWHERE in your body all at once.</strong>
+                    Which means that once the BioThermal Switch is activated and the process begins, you’ll
+       start burning more unhealthy fat from EVERYWHERE in your body all at once.
                 </p>
 
-                <p>And nothing powers up your BioThermal Switch Like <strong>IGNITE</strong>. And today you can try it for FREE. </p>
+                <p>And nothing powers up your BioThermal Switch Like IGNITE. And today you can try it for FREE. </p>
                     </div>
             </div>
         </div>
@@ -808,13 +801,15 @@ background: #f5f5f5;
             <div class="row">
                 <div class="col-md-12">
                     <h2>STOP The Weight Loss Struggle.</h2>
-                    <p class="one">IGNITE is scientifically optimized to activate your BioThermal Switch and <strong> turn your metabolism into a fat burning machine.</strong></p>
+                    <p class="one">IGNITE is scientifically optimized to activate your BioThermal Switch and <strong> turn your metabolism into a fat burning machine.</strong>
+
+</p>
                     <p class="two">
- Packed with 7 fat burning ingredients — this is more than “just a weight loss supplement.” IGNITE is THE weight loss supplement. Redefining what it means to have a fast, efficient and healthy fat burning metabolism.  
+                        
+Packed with 7 fat burning ingredients — this is more than “just a weight loss supplement.” IGNITE is THE weight loss supplement. Redefining what it means to have a fast, efficient and healthy fat burning metabolism. 
                     </p>
                 </div>
             </div>
-		
         </div>
     </div>
      <div class="product-sec-image">
@@ -833,7 +828,7 @@ background: #f5f5f5;
                         </h3>
                         <p><b>Get Your 14 Day Sample Today!</b></p>
 			    
-			<h4>Here's What People Just Like You Have To Say About IGNITE</h>
+			<h4>Price: 1st Bottle FREE + $4.99 S&H</h>
                       
 
                      <div class="my-carts">
@@ -842,7 +837,7 @@ background: #f5f5f5;
 										
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/664/tz-oto3-v2-st">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/666/tz-oto3-v4-st">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -878,11 +873,11 @@ t.parentNode.insertBefore(e, t)
         <div class="container">
             <div class="row">
              <div class="col-md-12">
-            <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
-		     <p>You'll receive a 1 month supply of IGNITE every month after your subscription has been activated for only $39.99 plus $4.99 shipping and processing.</p>
-		     <p>You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.</p>
-		      
-		    </div>
+            <p>   Today you can get a 14-day supply of IGNITE for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep. To make sure you never 
+                go a day without IGNITE, on day 15, you’ll be added to our popular subscription program where you can cancel at any time.</p>
+   <p>You'll receive a 1 month supply of IGNITE every month after your subscription has been activated for only $39.99 plus $4.99 shipping and processing.</p>
+   <p>You may cancel with no hassle anytime by contacting help@LIFERENU.com and the subscription will be immediately canceled with no additional charges.</p>
+                </div>
             </div>
         </div>
     </div>
