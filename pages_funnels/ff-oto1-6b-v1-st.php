@@ -825,7 +825,7 @@ border-radius: 4px;
    .hero1 {
     position: relative;
    
-    background-image: url(/images/section-ng-img.png);
+    background-image: url(/images/female-factor-new-bgg.webp);
     background-size: cover;
     padding: 30px 0 30px;
     color: #fff;
