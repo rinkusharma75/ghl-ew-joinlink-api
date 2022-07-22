@@ -749,7 +749,6 @@ background: #f5f5f5;
                         })(window, document, 'Vidalytics', 'vidalytics_embed_mYl9OZORjEcOAVT1', 'https://quick.vidalytics.com/embeds/t4218U2g/mYl9OZORjEcOAVT1/');
                         </script>
 
-
                         </div>
 
                         <div class="mob">
