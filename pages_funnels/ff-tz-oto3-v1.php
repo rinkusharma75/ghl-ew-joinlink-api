@@ -663,7 +663,7 @@ width:100%;
                                 <p>6 Bottle</p>
                             </div>
                             <div class="bottle-img">
-                                <img src="/images/6-Bottles-thyrozine.png">
+                                <img src="images/6-Bottles-thyrozine%202.png">
                             </div>
                             <!--div class="price">
                                 <h3>$29.99/Each</h3>
