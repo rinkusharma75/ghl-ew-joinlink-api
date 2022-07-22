@@ -630,7 +630,7 @@ width:100%;
                             <h2>Sale Price: $49.99</h2>
                         </div-->
 						<div class="sale_prices">
-                            <h2>$39.50/Bottle</h2>
+                            <h2>$48.99/Bottle</h2>
 							
                         </div>
 						
