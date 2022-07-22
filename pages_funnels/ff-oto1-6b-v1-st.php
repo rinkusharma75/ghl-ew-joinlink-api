@@ -113,7 +113,7 @@ $ShippingAS = 0;
                 color: rgb(237, 56, 51);
             }
 		.imag-content p {
-    margin-bottom: 25px;
+    margin-bottom: 17px;
 }
 
         .back-button p {
@@ -827,7 +827,7 @@ border-radius: 4px;
     margin-bottom: 20px;
 }
 .dc-img img {
-  width: 95% 
+  width: 95%;
     border: 10px solid #d2d2d2;
 }
    .hero1 {
