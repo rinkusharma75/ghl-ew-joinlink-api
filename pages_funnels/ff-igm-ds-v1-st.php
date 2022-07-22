@@ -570,7 +570,7 @@ $ShippingAS = 4.95;
     }
 
     .details-sec {
-        background-image: url(/images/grDcpink_bg.png);
+        background-image:url(/images/ff-new-july-bg.png);
         background-size: cover;
         background-position: top center;
         padding: 40px 0;
