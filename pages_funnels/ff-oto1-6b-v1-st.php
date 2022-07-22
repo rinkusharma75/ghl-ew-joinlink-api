@@ -1350,7 +1350,7 @@ width: 75%;
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="pro-image">
-                        <img src="/images/ff-6btl%202.png" />
+                        <img src="/images/ff-6btl.png" />
                     </div>
                     </div>
                    <div class="col-md-6">
@@ -1724,7 +1724,7 @@ width: 75%;
 
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="/images/ff-6btl%202.png">
+                            <img src="/images/ff-6btl.png">
                         </div>
                     </div>
                 </div>
@@ -1735,7 +1735,7 @@ width: 75%;
 			<div class="row align-items-center">
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="/images/ff-6btl%202.png">
+                            <img src="/images/ff-6btl.png">
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -1909,7 +1909,7 @@ width: 75%;
                     </div>
                     
                     <div class="beingsaidimg">
-                       <img src="/images/ff-6btl%202.png" />
+                       <img src="/images/ff-6btl.png" />
                          
                     </div>
                   
