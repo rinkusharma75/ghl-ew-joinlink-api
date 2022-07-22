@@ -1684,6 +1684,7 @@ border-radius: 4px;
                     </div>
                 </div>
                 <div class="plastic-section clearfix">
+			 <div class="row align-items-center">
                     <div class="col-sm-7">
                         <div class="plastic-left">
 
@@ -1717,7 +1718,7 @@ border-radius: 4px;
                         </div>
                     </div>
                 </div>
-
+		    </div>
 
 
                 <div class="plastic-section clearfix">
