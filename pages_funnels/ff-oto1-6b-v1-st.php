@@ -438,6 +438,9 @@ $ShippingAS = 0;
 		{
 			margin-top: 30px!important;
 		}
+		  .details-sec {
+			    padding: 60px 0;
+		        }
 		
 		 .above-offer h3 {
                         line-height: 137%;
