@@ -108,6 +108,11 @@ $ShippingAS = 4.99;
             color: #fff;
             text-align: center;
         }
+		.green-bg-cls
+		{
+			background-color: #5cae26d9;
+                     padding: 30px;
+		}
 
         .section-oto {
             padding-top: 40px;
@@ -557,7 +562,7 @@ $ShippingAS = 4.99;
     }
 
     .details-sec {
-        background-image: url(/images/grDcpink_bg.png);
+        background-image: url(/images/ff-new-july-bg.png);
         background-size: cover;
         background-position: top center;
         padding: 40px 0;
@@ -763,8 +768,8 @@ background: #f5f5f5;
 
  <div class="details-sec">
         <div class="container">
-            <div class="row">
-                <div class="col-md-7">
+            <div class="row justify-content-end">
+                <div class="col-md-7 green-bg-cls">
                    <p>
                  Sarah here and look I get it…Adding 3 or 6 bottles of THYROZINE to your order may seem like a bit much. But I don’t want you to miss out.
                 </p>
