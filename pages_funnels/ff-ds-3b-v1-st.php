@@ -1115,9 +1115,8 @@ $ShippingAS = 0;
 	    }
 
 	    .dc-img img {
-	       width: 65% !important;
-border: 11px solid #d2d2d2;
-margin-left: 120px;
+	     width: 90% !important;
+            border: 10px solid #d2d2d2;
 	    }
 
 	    .above-offer-2 {
