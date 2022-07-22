@@ -1316,7 +1316,7 @@ $ShippingAS = 0;
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="pro-image">
-                        <img src="/images/ff-6btl%202.png" />
+                        <img src="/images/ff-6btl.png" />
                       
                     </div>
                 </div>
@@ -1381,7 +1381,7 @@ $ShippingAS = 0;
                 <div class="plastic-section clearfix">
                     <div class="col-sm-6">
                         <div class="plastic-img1">
-                            <img src="/images/ff-6btl%202.png" />
+                            <img src="/images/ff-6btl.png" />
                         </div>
                     </div>
                     <div class="col-sm-6">
