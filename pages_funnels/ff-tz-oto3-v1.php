@@ -232,7 +232,7 @@ span.undervideo {
 }
 .table-box {
     box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
-    padding: 46px;
+    padding: 66px;
 }
 .firstbottle {
     margin-top: 30px;
