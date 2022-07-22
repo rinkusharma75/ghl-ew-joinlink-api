@@ -638,7 +638,7 @@ $ShippingAS = 0;
          background-image:url(/images/ff-new-july-bg.png);
         background-size: 100% 100%;
         background-position: center center;
-        padding: 20px 0;
+        padding: 90px 0;
     }
 
         .details-sec p {
