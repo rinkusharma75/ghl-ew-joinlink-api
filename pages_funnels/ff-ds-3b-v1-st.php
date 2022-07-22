@@ -107,7 +107,10 @@ $ShippingAS = 0;
 	        outline: none;
 	        background-color: #fff;
 	    }
-
+.green-bg-cls
+		{
+			 background-color:#5cae26d9;
+		}
 	    .vedio-watch {
 	        padding: 34px;
 	        margin: 0px;
@@ -579,7 +582,7 @@ $ShippingAS = 0;
 	        background-image: url(/images/ff-new-july-bg.png);
 	        background-size: 100% 100%;
 	        background-position: center center;
-	        padding: 20px 0;
+	        padding: 60px 0;
 	    }
 
 	        .details-sec p {
@@ -1279,7 +1282,7 @@ $ShippingAS = 0;
             <div class="row">
                   <div class="col-md-6">
                       </div>
-                <div class="col-md-6">
+                <div class="col-md-6 green-bg-cls">
                     <h3>It would be Female Factor…  </h3>
 
                     <p>Because besides helping you shed excess body fat, toning and sculpting your body…</p>
