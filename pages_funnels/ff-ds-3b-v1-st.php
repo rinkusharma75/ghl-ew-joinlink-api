@@ -106,7 +106,7 @@ $ShippingAS = 0;
 	    }
 		.imag-content p
 		{
-			margin-bottom:15px;
+			margin-bottom:25px;
 		}
 
 	    .section-oto {
