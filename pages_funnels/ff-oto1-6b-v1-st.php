@@ -1722,6 +1722,7 @@ border-radius: 4px;
 
 
                 <div class="plastic-section clearfix">
+			<div class="row align-items-center">
                     <div class="col-sm-5">
                         <div class="plastic-img1">
                             <img src="/images/ff-6btl%202.png">
@@ -1752,7 +1753,7 @@ border-radius: 4px;
                                         per bottle…Simply click the big button below that says...... 
                                     </p>
 
-                                    
+				    </div>
                                  
                                 </div>
                             </div>
