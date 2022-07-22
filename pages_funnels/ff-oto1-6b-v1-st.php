@@ -3,8 +3,8 @@
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 $headingText = 'Month Supply';
-$Sku = 'MALE-FACTOR';
-$ProdName = 'Male Factor 6 Bottle';
+$Sku = 'FEMALE-FACTOR';
+$ProdName = 'FEMALE FACTOR 6 Bottle';
 $ProdType = 'bottle';
 $QtyBest = 4;
 $QtyGood = 2;
