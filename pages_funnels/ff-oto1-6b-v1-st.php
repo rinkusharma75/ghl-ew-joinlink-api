@@ -1254,7 +1254,7 @@ border-radius: 4px;
             <div class="row">
                  <div class="col-md-6">
                 <div class="dc-img">
-                    <img src="/images/dcmalefc.png" />
+                    <img src="/images/25454-ffv1.jpg" />
                 </div>
                      </div>
                 <div class="col-md-6">
