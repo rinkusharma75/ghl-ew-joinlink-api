@@ -576,7 +576,7 @@ $ShippingAS = 0;
 	    }
 
 	    .details-sec {
-	        background-image: url(/images/grdc_bg-image.png);
+	        background-image: url(/images/ff-new-july-bg.png);
 	        background-size: 100% 100%;
 	        background-position: center center;
 	        padding: 20px 0;
@@ -770,7 +770,7 @@ $ShippingAS = 0;
 
 	    .hero1 {
 	        position: relative;
-	        background-image: url(/images/section-ng-img.png);
+	        background-image: url(/images/female-factor-new-bgg.webp);
 	        background-size: cover;
 	        padding: 30px 0 30px;
 	        color: #fff;
@@ -1230,7 +1230,7 @@ $ShippingAS = 0;
             <div class="row align-items-center">
                  <div class="col-md-6">
                 <div class="dc-img">
-                    <img src="/images/LifeRenu-Fitness-Health-Nutritions.png" />
+                    <img src="/images/25454-ffv1.jpg" />
                 </div>
                      </div>
                 <div class="col-md-6">
@@ -1330,9 +1330,7 @@ $ShippingAS = 0;
     <div class="section2 hero1">
         <div class="container">
             <div class="row">
-                <div class="col-sm-5">
-                  
-                </div>
+                
                 <div class="col-sm-7">
 			  <h5 style="font-weight: 700;font-family: 'Montserrat';font-size: 19px;color:#fff">But you’ll never ever see this “New Client” discount ever again.</h5>
                     <div class="first-came">
