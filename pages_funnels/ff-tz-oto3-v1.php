@@ -548,14 +548,14 @@ width:100%;
 								</div-->
 								
 								<div class="sale_prices">
-                            <h2>$25.50/Bottle</h2>
+                            <h2>$28.99/Bottle</h2>
 							
                         </div>
 						<div class="pros">
 						<p>Regular Price: $534</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $153.00 </p>
-                   <h3>Today's Savings: $354</h3></div>
+                 <p>Sale Price: $173.94 </p>
+                   <h3>Today's Savings: $360</h3></div>
                         <div class="yes-add">
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
@@ -587,14 +587,14 @@ width:100%;
                         </div-->
 						
 						<div class="sale_prices">
-                            <h2>$34.50/Bottle</h2>
+                            <h2>$38.99/Bottle</h2>
 							
                         </div>
 						<div class="pros">
 						<p>Regular Price: $267</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $103.50 </p>
-                   <h3>Today's Savings: $162</h3></div>
+                 <p>Sale Price: $116.97 </p>
+                   <h3>Today's Savings: $150</h3></div>
                         <div class="yes-add">
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
@@ -637,8 +637,8 @@ width:100%;
 						<div class="pros">
 						<p>Regular Price: $89</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $39.50 </p>
-                   <h3>Today's Savings: $50</h3></div>
+                 <p>Sale Price: $48.99 </p>
+                   <h3>Today's Savings: $40</h3></div>
 								
                         <div class="yes-add">
                             <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
@@ -676,14 +676,14 @@ width:100%;
                         </div-->
 						
 						<div class="sale_prices">
-                            <h2>$25.50/Bottle</h2>
+                            <h2>$28.99/Bottle</h2>
 							
                         </div>
 						<div class="pros">
 						<p>Regular Price: $534</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $153.00 </p>
-                   <h3>Today's Savings: $354</h3></div>
+                 <p>Sale Price: $173.94 </p>
+                   <h3>Today's Savings: $360</h3></div>
                             <div class="yes-add">
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
@@ -706,14 +706,14 @@ width:100%;
                             </div>
                           
 						<div class="sale_prices">
-                            <h2>$34.50/Bottle</h2>
+                            <h2>$38.99/Bottle</h2>
 							
                         </div>
 						<div class="pros">
 						<p>Regular Price: $267</p> 
 						<div class="cut-line"></div>
-                 <p>Sale Price: $103.50 </p>
-                   <h3>Today's Savings: $162</h3></div>
+                 <p>Sale Price: $116.97 </p>
+                   <h3>Today's Savings: $150</h3></div>
                             <div class="yes-add">
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
