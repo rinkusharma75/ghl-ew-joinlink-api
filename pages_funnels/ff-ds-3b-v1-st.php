@@ -82,6 +82,10 @@ $ShippingAS = 0;
 	    .back-button {
 	        width: 100%;
 	    }
+		.product-sec-image
+		{
+			    margin: 50px 0;
+		}
 
 	    .stop-text p {
 	        font-family: 'Oswald', sans-serif;
