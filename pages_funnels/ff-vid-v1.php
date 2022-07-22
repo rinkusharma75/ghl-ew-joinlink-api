@@ -454,7 +454,7 @@ $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png';
 
-$secureurl = 'https://secure.liferenu.com/ff-vid-co-v1';
+$secureurl = 'https://secure.liferenu.com/ff-nw-co-v1';
 $_SESSION['secureUrl'] = $secureurl;
 
 	require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
