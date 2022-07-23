@@ -698,7 +698,7 @@ background: #f5f5f5;
                     </div>
              
                     <div class="stop-text">
-                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>Wait!</b> Activate Your BioThermal Switch For Free! ($89 Value)</p>
+                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>Wait!</b>Claim Your FREE BOTTLE of IGNITE and Activate Your BioThermal Switch! ($89 Value)</p>
                     </div>
                     <div class="back-button">
                         <p>**Do Not Hit the Back Button Or Exit This Page or<br>You Could Be Double Charged**</p>
