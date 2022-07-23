@@ -124,6 +124,15 @@ $ShippingAS = 0;
             color: #fff;
             text-align: center;
         }
+		.many-list ul li p
+		{font-size: 20px;
+    color: #292929;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    list-style: none;
+    font-weight: 100 !important;}
+		
 		.bg-head-cls h3
 		{
 		font-size: 25px;
@@ -1676,11 +1685,11 @@ width: 75%;
                     </div>
                     <div class="many-list">
                         <ul>
-                            <li>...you know something’s gotta change.</li>
-                            <li>And the last thing you want to do is see an incredible transformation...only to see it all undone.</li>
-                            <li>It’s just not worth it…</li>
-                            <li>And again, this is why I highly recommend that you get as many bottles of Female Factor as you possibly can… </li>                       
-                            <li>Especially given the deal I am about to share with you.</li>
+                            <li><p>...you know something’s gotta change.</p></li>
+                            <li><p>And the last thing you want to do is see an incredible transformation...only to see it all undone.</p></li>
+                            <li><p>It’s just not worth it…</p></li>
+                            <li><p>And again, this is why I highly recommend that you get as many bottles of Female Factor as you possibly can… </p></li>                       
+                            <li><p>Especially given the deal I am about to share with you.</p></li>
                         </ul>
                     </div>
                   
