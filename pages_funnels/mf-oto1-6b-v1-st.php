@@ -1418,41 +1418,7 @@ border-radius: 4px;
     <div class="section12">
         <div class="container">
             <div class="row">
-               
-            </div>
-            <div class="dysfunctional-box clearfix">
-                <div class="dysfunctional-heading">
-                    <h5>And this is when I realized I needed to make this page and warn you of this possibility…</h5>
-                </div>
-                <div class="dysfunctional-pink">
-                    <h5></h5>
-                </div>
-                <div class="dysfunctional-text">
-                    <div class="tsl-textc">
-                        <p>
-                            You see, this reduction of estrogen and the associated boost in testosterone that
-                           comes with it only happens when you’re getting all of the bioactive ingredients inside of Male Factor.
-                        </p>
-
-                        <p>When you stop, estrogen levels rise…</p>
-
-                        <p>And testosterone levels plummet.</p>
-
-                        <p>So obviously...If you want to get the absolute best results with Male Factor... </p>
-
-                        <p>You really DO need to take it every single day…</p>
-
-                        <p>That is unless you don’t mind the extra belly fat, loss of muscle mass and the man boobs…</p>
-
-                        <p>And based on the fact that you’re watching this right now…</p>
-
-                        <p>I think it’s a safe bet that’s not the case. </p>
-
-
-                    </div>
-                  
-                </div>
-            </div>
+              
             <div class="dysfunctional-box clearfix">
                 <div class="dysfunctional-heading">
                     <h5>And this is when I realized I needed to make this page and warn you of this possibility…</h5>
@@ -1489,6 +1455,7 @@ border-radius: 4px;
           
         </div>
     </div>
+</div>
 
     <div class="section2 hero1">
         <div class="container">
