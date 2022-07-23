@@ -121,6 +121,22 @@ $ShippingAS = 0;
             color: #fff;
             text-align: center;
         }
+		.bg-head-cls h3
+		{
+		font-size: 25px;
+    color: #fff;
+    margin-bottom: 25px;
+    line-height: 40px;
+    text-transform: capitalize;
+    font-weight: 600;	
+		}
+		.fitnes-list ul li p  
+		{font-size: 20px;
+    color: #fff;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    font-weight: 100 !important;}
 
         .section-oto {
             padding-top: 40px;
@@ -1466,8 +1482,8 @@ width: 75%;
                
                 <div class="col-sm-7">
                     <div class="first-came">
-                        <div class="tsl-heading1">
-                            <h4>That’s Why It's Important To Start Looking at Female Factor As A Female Testosterone “Maintenance” Supplement</h4>
+                        <div class="tsl-heading1 bg-head-cls">
+                            <h3>That’s Why It's Important To Start Looking at Female Factor As A Female Testosterone “Maintenance” Supplement</h4>
                         </div>
                       
                        <!-- <div class="fitnss">
@@ -1480,14 +1496,21 @@ width: 75%;
                         <div class="fitnes-list">
                             <ul>
                                 <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg"></sapn> Something that you keep taking every single day to help you to maintain those results. Much in the same way you’d take a one a day vitamin.
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg"></sapn> 
+					<p>Something that you keep taking every single day to help you to maintain those results. 
+						Much in the same way you’d take a one a day vitamin.</p>
                                 </li>
                                  <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>And if you think about it...</li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>
+					 <p>And if you think about it...</p> </li>
                                  <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>All the benefits of that one a day vitamin stop the moment you stop taking it. And while the benefits of Female Factor don’t stop immediately…</li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>
+					 <p>All the benefits of that one a day vitamin stop the moment you stop taking it.
+						 And while the benefits of Female Factor don’t stop immediately…</p>
+				    </li>
                                  <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>They do start to wear off...</li>
+                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>
+					 <p>They do start to wear off...</p></li>
                                 
                             </ul>
                         </div>
