@@ -1,6 +1,5 @@
 
-   
-<?php
+ <?php
 /*Clear Cart*/
 unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
@@ -94,6 +93,24 @@ $ShippingAS = 0;
 	        text-align: center;
 	        margin-bottom: 0;
 	    }
+		.ff-heading-cls
+		{
+			font-size: 25px;
+    color: #fff;
+    margin-bottom: 25px;
+    line-height: 40px;
+    text-transform: capitalize;
+    font-weight: 600;
+		}
+		.fitnes-list ul li p
+		{
+		font-size: 20px;
+    color: #fff;
+    text-align: left;
+    line-height: 28px;
+    margin-bottom: 20px;
+    font-weight: 100 !important;	
+		}
 
 	        .stop-text p i {
 	            color: rgb(237, 56, 51);
@@ -1352,27 +1369,27 @@ $ShippingAS = 0;
 
     <div class="section2 hero1">
         <div class="container">
-            <div class="row">
-                
+            <div class="row">               
                 <div class="col-sm-7">
-			  <h5 style="font-weight: 700;font-family: 'Montserrat';font-size: 19px;color:#fff">But you’ll never ever see this “New Client” discount ever again.</h5>
-                    <div class="first-came">
-                       
+			  <h5  class=""ff-heading-cls>But you’ll never ever see this “New Client” discount ever again.</h5>
+                    <div class="first-came">                       
                         <div class="fitnes-list">
                             <ul>
                                 <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg"></sapn>Right now… I want you to think about why you placed that FIRST order of Female Factor... 
+                                   <p> Right now… I want you to think about why you placed that FIRST order of Female Factor... </p>
                                 </li>
                                  <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>You did it because you wanted to turn back the hands of time on your body and your mind and feel the unbridled energy of your youth.</li>
+                                 <p> You did it because you wanted to turn back the hands of time on your body and your
+					 mind and feel the unbridled energy of your youth.</p> </li>
                                  <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>You ordered because you want to lose weight, tone and tighten your body, and rekindle your drive.  </li>
+                                   <p>You ordered because you want to lose weight, tone and tighten your body, and rekindle your drive. </p> </li>
                                  <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>And that struggle is NOW behind you, which is where you want it to stay.</li>
+                                   <p>And that struggle is NOW behind you, which is where you want it to stay.  </p></li>
                                  <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>I also want you to think about the fact that you’ll have a full 60 day guarantee on this and any future orders of Female Factor.</li>
+                                    <p> I also want you to think about the fact that you’ll have a full 60 day guarantee on this
+					    and any future orders of Female Factor. </p></li>
                                  <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>It’s very simple. </li>
+                                    <p>It’s very simple.</p> </li>
                                 
                             </ul>
                         </div>
