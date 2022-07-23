@@ -429,9 +429,16 @@ $ShippingAS = 4.95;
             .pro-image img {
                  padding:0!important;
             }
+		
             .container h2 {
             font-size: 24px;
             }
+		.review-heading
+		{
+		font-size: 20px;
+                     margin-bottom: 30px;
+		}
+		
             .pro-info {
     text-align: center;
     padding: 60px 15px!important;
@@ -854,7 +861,7 @@ background: #f5f5f5;
 
 <div class="container">
 
- <h2>Here's What People Just Like<br>You Have To Say About IGNITE</h2>                               
+ <h2 class="review-heading">Here's What People Just Like<br>You Have To Say About IGNITE</h2>                               
 
 <script type="text/javascript">
 (function e() {
