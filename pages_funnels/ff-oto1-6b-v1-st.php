@@ -100,7 +100,10 @@ $ShippingAS = 0;
 		{
 			background: #5cae26d9;
 		}
-
+.fitnes-list sapn.crass {
+    margin-right: 5px;
+    display: none;
+}
         .stop-text p {
             font-family: 'Oswald', sans-serif;
             font-size: 45px;
