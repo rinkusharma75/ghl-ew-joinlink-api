@@ -120,7 +120,7 @@ $ShippingAS = 4.95;
 
         .section-oto {
             padding-top: 40px;
-            padding-bottom: 80px;
+            padding-bottom: 0px;
             outline: none;
             background-color: rgb(244, 244, 244);
         }
