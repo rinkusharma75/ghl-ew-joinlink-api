@@ -430,9 +430,9 @@ $ShippingAS = 4.95;
                  padding:0!important;
             }
 		
-            .container h2 {
+          /*  .container h2 {
             font-size: 24px;
-            }
+            } */
 		.review-heading
 		{
 		font-size: 20px;
