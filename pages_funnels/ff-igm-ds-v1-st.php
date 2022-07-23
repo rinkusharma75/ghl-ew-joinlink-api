@@ -831,9 +831,9 @@ background: #f5f5f5;
                             EXCLUSIVE OFFER FOR TODAY ONLY!
 
                         </h3>
-                        <p><b>Get Your 14 Day Sample Today!</b></p>
+                        <p><b>Claim Your FREE Bottle of IGNITE Now!</b></p>
 			    
-			<h4>Here's What People Just Like You Have To Say About IGNITE</h>
+			<!--<h4>Here's What People Just Like You Have To Say About IGNITE</h4>-->
                       
 
                      <div class="my-carts">
