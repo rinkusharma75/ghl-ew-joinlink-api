@@ -435,7 +435,7 @@ $ShippingAS = 4.95;
             } */
 		.review-heading
 		{
-		font-size: 20px;
+		font-size: 20px!important;
                      margin-bottom: 30px;
 		}
 		
