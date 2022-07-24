@@ -1734,25 +1734,52 @@ So unless the supplement is made completely from the root of the plant, it's ess
                 </div>
                 <div class="plastic-section clearfix">
 			 <div class="row align-items-center">
-                    <div class="col-sm-7">
+                    <div class="col-sm-12">
                         <div class="plastic-left">
 
                             <div class="plastic-water">
                                 <div class="tsl-text">
 					<h6 class="ss-head">Laminaria Digitata.</h6>
-                                    <p>See, your thyroid gland needs iodine to function. However, it must be the right kind of iodine and in a form your body can use. Laminaria digitata is known for its superior bioavailability, which is why we chose it over other forms of iodine. Next we added…</p>
+                                    <p>See, your thyroid gland needs iodine to function. However, it must be the right kind of 
+					    iodine and in a form your body can use. Laminaria digitata is known for its superior
+					    bioavailability, which is why we chose it over other forms of iodine. Next we added…</p>
 
-                                  
+					<h6 class="ss-head">Blueberry Leaf Extract.</h6>
+					<p>Blueberry leaf  extract is what’s known as a thyroid scrubber. It removes corrosion and toxins and keeps your thyroid healthy and clean. The next thyroid supercharging nutrient is…</p>
+					<h6 class="ss-head">L-Selenomethionine. </h6>
+					<p>Big word I know, but all you need to know is that it’s your thyroid tissue helper, and research suggests it can help you make more thyroid hormone. 
+Next up is the powerful amino acid…
+					</p>
+					<h6 class="ss-head">L-Tyrosine. </h6>
+					<p>L-tyrosine is the amino acid used by your thyroid to make hormones.
+						It is also required to produce vital neuro-transmitters, including your body's natural feel good drug dopamine. </p>
+
+<p>When your thyroid is sluggish, your mood can be really down, l-tyrosine helps boost your mood to help you feel better faster. </p>
+
+<p>We also added Bladderwrack another great source of iodine and the powerful mineral combo Selenium and Zinc. </p>
+
+<p>What’s fascinating about these two minerals is that they can be found in  a lot of foods and plants from the Red Sea and the Sea of Galilee 
+	- including tuna, halibut, and sardines as well as in unprocessed sea salt from the Dead Sea. </p>
+
+<p>Yet while Selenium and Zinc are abundant in nature. Studies show that the majority of Americans
+	are deficient in at least one of them. That’s a really big deal because without Selenium and Zinc, 
+	it doesn’t matter how much thyroid hormone you make, they won’t become active.</p>
+
+<p>Next we added the thyroid power nutrient Vitamin D3.</p>
+
+<p>There's increasing evidence to suggest that low levels of vitamin D 
+	may play a role in thyroid disorders. For instance, research has
+	suggested a possible link between vitamin D deficiency and autoimmune thyroid disorders. 
+	In one study, 72 percent of subjects with autoimmune thyroid disease were deficient in vitamin D. 
+	That’s why you’ll find a therapeutic dose of vitamin D3 in Thyrozine.</p>
+
+					
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="col-sm-5">
-                        <div class="plastic-img1">
-                            <img src="/images/ff-6btl.png">
-                        </div>
-                    </div>
+                    
                 </div>
 		    </div>
 
