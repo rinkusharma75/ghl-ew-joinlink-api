@@ -105,6 +105,7 @@ $ShippingAS = 0;
 		.bg-green-box-cls
 		{
 			background: #5cae26d9;
+			padding:25px;
 		}
 .fitnes-list sapn.crass {
     margin-right: 5px;
@@ -683,7 +684,7 @@ $ShippingAS = 0;
          background-image:url(/images/ff-new-july-bg.png);
         background-size: 100% 100%;
         background-position: center center;
-        padding:200px 0;
+        padding:50px 0;
     }
 
         .details-sec p {
