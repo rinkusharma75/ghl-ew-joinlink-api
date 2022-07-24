@@ -1695,32 +1695,7 @@ So unless the supplement is made completely from the root of the plant, it's ess
         </div>
     </div>-->
 
-   <!-- <div class="section22 hero5">
-        <div class="container">
-            <div class="row">
-                <div class="householed">
-                    <h3>You See, I Want To Show You How You Can Stay Fully-Loaded Up On Female Factor</h3>
-                </div>
-                <div class="householed-ineer">
-                    <p>For what is truly the lowest price you’ll ever see.</p>
-
-                    <p>What is this low price?</p>
-
-                    <p>Well, let’s start off by saying…</p>
-
-                    <p>It’s less than $1 per day…</p>
-
-                    <p>It’s even less than 82 cents per day…</p>
-
-                    <p>Which...is kind of insane when you consider that the average cost of a drink at Starbucks is almost 4 dollars…</p>
-
-                    <p>Yet for less than a quarter of that amount...</p>
-
-                    <p> Less than 82 cents per day even…</p>
-                </div>
-            </div>
-        </div>
-    </div>-->
+  
 
     <div class="section19">
       
@@ -1782,7 +1757,27 @@ Next up is the powerful amino acid…
                     
                 </div>
 		    </div>
+  <div class="section22 hero5">
+        <div class="container">
+            <div class="row">
+                <div class="householed">
+                    <h3>Next To Ramp Up Thyrozine’s Fat Burning Capabilities</h3>
+                </div>
+                <div class="householed-ineer">
+                 <p>  We added something called...Coleus Forskohlii. Like Withania Somnifera.
+			 Coleus Forskohlii is also a plant native to India. And it can dramatically 
+			 increase the amount of fat your body burns, even while you're sleeping. 
+			 You may have even seen it featured on the Dr. Oz show.</p>
 
+  <p>We also added Guggul gum extract, another Indian herb that boosts your thyroid and lowers your cholesterol. </p>
+
+<p>Finally we included therapeutic doses of Vitamin E a powerful antioxidant that helps protect your thyroid from toxins.
+	And Vitamin A which is required for activation of thyroid hormone receptors.</p>
+
+                </div>
+            </div>
+        </div>
+    </div>
 
                 <div class="plastic-section clearfix">
 			<div class="row align-items-center">
