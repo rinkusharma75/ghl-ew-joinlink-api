@@ -1757,27 +1757,7 @@ Next up is the powerful amino acid…
                     
                 </div>
 		    </div>
-  <div class="section22 hero5">
-        <div class="container">
-            <div class="row">
-                <div class="householed">
-                    <h3>Next To Ramp Up Thyrozine’s Fat Burning Capabilities</h3>
-                </div>
-                <div class="householed-ineer">
-                 <p>  We added something called...Coleus Forskohlii. Like Withania Somnifera.
-			 Coleus Forskohlii is also a plant native to India. And it can dramatically 
-			 increase the amount of fat your body burns, even while you're sleeping. 
-			 You may have even seen it featured on the Dr. Oz show.</p>
-
-  <p>We also added Guggul gum extract, another Indian herb that boosts your thyroid and lowers your cholesterol. </p>
-
-<p>Finally we included therapeutic doses of Vitamin E a powerful antioxidant that helps protect your thyroid from toxins.
-	And Vitamin A which is required for activation of thyroid hormone receptors.</p>
-
-                </div>
-            </div>
-        </div>
-    </div>
+ 
 
                 <div class="plastic-section clearfix">
 			<div class="row align-items-center">
@@ -1841,7 +1821,27 @@ Next up is the powerful amino acid…
 					</div>
         </div>
     </div>
+ <div class="section22 hero5">
+        <div class="container">
+            <div class="row">
+                <div class="householed">
+                    <h3>Next To Ramp Up Thyrozine’s Fat Burning Capabilities</h3>
+                </div>
+                <div class="householed-ineer">
+                 <p>  We added something called...Coleus Forskohlii. Like Withania Somnifera.
+			 Coleus Forskohlii is also a plant native to India. And it can dramatically 
+			 increase the amount of fat your body burns, even while you're sleeping. 
+			 You may have even seen it featured on the Dr. Oz show.</p>
 
+  <p>We also added Guggul gum extract, another Indian herb that boosts your thyroid and lowers your cholesterol. </p>
+
+<p>Finally we included therapeutic doses of Vitamin E a powerful antioxidant that helps protect your thyroid from toxins.
+	And Vitamin A which is required for activation of thyroid hormone receptors.</p>
+
+                </div>
+            </div>
+        </div>
+    </div>
 
     <div class="section15">
         <div class="container">
