@@ -1729,8 +1729,7 @@ So unless the supplement is made completely from the root of the plant, it's ess
                 <div class="unfortunatly clearfix">
 
                     <div class="unfortunatly-text">
-                        <h2> You Can Ensure That Your Body Has The Support It Needs To
-                             Keep Burning Fat, While Toning And Tightening Up For Months And MONTHS To Come</h2>
+                        <h2> That’s why we added an additional 12 powerful thyroid healing ingredients to our formulation. Including…</h2>
                     </div>
                 </div>
                 <div class="plastic-section clearfix">
@@ -1740,23 +1739,10 @@ So unless the supplement is made completely from the root of the plant, it's ess
 
                             <div class="plastic-water">
                                 <div class="tsl-text">
-                                    <p>So right now, and only on this page…</p>
-
-                                    <p>For first-time Female Factor customers ONLY…</p>
-
-                                    <p>You have the opportunity to load up on an additional 6 months supply of Female Factor…a total of six more full bottles at thirty servings each…</p>
+					<h6 class="ss-head">Laminaria Digitata.</h6>
+                                    <p>See, your thyroid gland needs iodine to function. However, it must be the right kind of iodine and in a form your body can use. Laminaria digitata is known for its superior bioavailability, which is why we chose it over other forms of iodine. Next we added…</p>
 
                                   
-
-                                    <p>For the insanely low investment of just <strong>$24.50 </strong> per bottle....</p>
-
-                                    <p>That’s just 82 cents per day…</p>
-
-                                    <p>And this is not a price you’ll ever see again…</p>
-
-                                    <p>Because it’s not something me or my team can afford to offer on a regular basis…In fact,
-                                         the only reason we’re offering this insane discount to you right now is because…</p>
-                                   
                                 </div>
                             </div>
                         </div>
