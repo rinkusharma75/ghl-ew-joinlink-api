@@ -1650,27 +1650,18 @@ So unless the supplement is made completely from the root of the plant, it's ess
             <div class="row">
                 <div class="knew-section">
                     <div class="knew-heading">
-                        <h5>And That’s Just Not Something I Want You To Risk…</h5>
+                        <h5>We Call It Thyrozine</h5>
                     </div>
                     <div class="knew-text">
                         <div class="tsl-text">
-                            <p>Especially when studies show that all of the benefits of blocking cortisol sorta STOP when you stop taking the ingredients inside Female Factor.</p>
+                         <p>  And it was formulated to, naturally boost your levels of usable thyroid hormone by 
+				 enhancing the conversion of inactive T4 to the active T3.</p>
 
-                            <p>If that happened and you couldn’t order, I’d feel terrible. </p>
+<p>In the short time since we released Thyrozine  to the public, it’s already been used by thousands of 
+	women and while weight loss, fitness and health goals do vary, what we’ve seen so far in terms of results have been absolutely incredible.</p>
 
-                            <p>Because the longer you go without it, the more things go back to the way they were before. In other words, your body starts pumping out cortisol again as your female testosterone levels decline.</p>
-
-                            <p>Which means that belly, hip and thigh fat you lost starts coming back. </p>
-
-                            <p>That new toned and shapely body, begins to disappear. </p>
-
-                            <p>Your mood changes…</p>
-
-                            <p>And that drive and motivation, vanishes.</p>
-
-                            <p>I’m pretty sure you don’t want to go backwards.</p>
-
-                            <p>Afterall…</p>
+<p>Especially when combined with Female Factor. But that’s not all. You see, we wanted to make Thyrozine the absolute best natural 
+	thyroid supplement we possibly could. Addressing all of the issues associated with thyroid and adrenal function, metabolism and fat burning.</p>
 
                           
 
@@ -1682,7 +1673,7 @@ So unless the supplement is made completely from the root of the plant, it's ess
         </div>
     </div>
 
-    <div class="sectionss7">
+   <!-- <div class="sectionss7">
         <div class="container">
             <div class="row">
                 <div class="many-class clearfix">
@@ -1702,9 +1693,9 @@ So unless the supplement is made completely from the root of the plant, it's ess
                 </div>
             </div>
         </div>
-    </div>
+    </div>-->
 
-    <div class="section22 hero5">
+   <!-- <div class="section22 hero5">
         <div class="container">
             <div class="row">
                 <div class="householed">
@@ -1729,7 +1720,7 @@ So unless the supplement is made completely from the root of the plant, it's ess
                 </div>
             </div>
         </div>
-    </div>
+    </div>-->
 
     <div class="section19">
       
