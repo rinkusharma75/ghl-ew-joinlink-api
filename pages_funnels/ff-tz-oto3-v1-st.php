@@ -1334,22 +1334,19 @@ width: 75%;
             <div class="row">
                  <div class="col-md-12">
                      <div class="m-btm">
-                         <span class="data-bg-color">There’s something I have to warn you about. </span>
+                         <span class="data-bg-color">There Are OTHER Hormones Involved And Along With Testosterone These Hormones Control Your ENTIRE Metabolism
+
+ </span>
                          
 
                      </div>
-        <p>And it’s something related to Female Factor…</p>
+			 <p>What’s more…</p>
+        <p>If your body were to somehow stop the production of these hormones virtually every chemical 
+	reaction in your body would come to a screeching halt, and sabotage your ability to lose any kind of meaningful weight.</p>
 
-        <p>So it’s important you pay close attention here…</p>
+        <p>Now, while it’s very unlikely your body will stop producing these hormones completely, it may not be producing enough of them. </p>
 
-        <p>Because this is something that can really...and truly be the difference between...awesome, life changing, “I can’t believe I look and feel this great” results…</p>
-
-        <p>And just “okay” results...where you still do keep cortisol levels in check while supporting healthy female testosterone.</p>
-
-        <p>But it’s just not as dramatic or as consistent as it could be if you get this next part right. Now, don’t get me wrong...this warning isn’t about our Female Factor being dangerous or harmful to your body...not at all.</p>
-
-        <p>Instead...</p>
-
+       
     </div>
                 </div>
              </div>
@@ -1360,15 +1357,18 @@ width: 75%;
         <div class="container">
             <div class="row justify-content-end">
                 <div class="col-md-7 bg-green-box-cls">
-                    <h3>This Warning Has To Do With The Way You Use Female Factor Each And Every Day</h3>
+                 <!--   <h3>This Warning Has To Do With The Way You Use Female Factor Each And Every Day</h3>-->
 
-              <p>You see, thanks to it’s powerful blend of ingredients, Female Factor has the ability to help curb cortisol levels that begin to creep up on us as we get older. </p>
+			<p>Now before I tell you what these hormones are, let me first tell you what happened to Karen. You see, Karen is a former Ultra Marathon Runner. So it’s no exaggeration to say that she is an exercise maniac. But, recently, Karen had to cut back on her running schedule due to some unexpected work and family commitments. </p>
+                   <p>So while she was still putting in more miles each week than your average runner…she suddenly found herself gaining weight…and over the next 4 months...she added more than 22 pounds.</p>
+			<p>Her skin became dry and cracked, and her hair became coarse and brittle.
+				She also felt tired and worn out - and it was all due to something called thyroid resistance.</p>
+			<p>It’s when the receptors on the cells of your body become resistant to your thyroid hormones. </p>
+			<p>Unfortunately, doctors don’t have a method for testing the function of thyroid hormone receptors, which is why it DOESN’T show up on routine blood work.</p>
+			<p>Instead, most doctors just check your thyroid by performing what’s known as a TSH test - Maybe you’ve heard of it? This particular test looks at the production of what’s called Thyroid Stimulating Hormone or TSH for short.</p>
 
-                        <p>In doing so… </p>
-
-                     
-
-                    </div>
+		    
+		    </div>
             </div>
         </div>
      
@@ -1378,20 +1378,20 @@ width: 75%;
      <div class="product-sec-image">
          <div class="container">
             <div class="row align-items-center">
-                <div class="col-md-6">
-                    <div class="pro-image">
-                        <img src="/images/ff-6btl.png" />
-                    </div>
-                    </div>
-                   <div class="col-md-6">
+                
+                   <div class="col-md-12">
                     <div class="pro-info">
-                        <h5> It Gives You Back Your Power…</h5>
+                        <h5> Thyroid Stimulating Hormone </h5>
 
-        <p>Think about it, by restoring healthy female testosterone levels your body starts burning more fat, sculpts lean and healthy feminine muscle, reignites your energy and boosts your mood. It also rekindles your sex drive.</p>
-
-        <p>Doesn’t that sound incredible? Well it is!</p>
-
-        <p>So while the special blend inside Female Factor does help to curb cortisol…</p>
+       <p>TSH tells your thyroid gland how much thyroid hormone to produce. 
+So when doctors check the TSH levels in your blood it reveals how much thyroid hormone your body is actually making.
+			    </p>
+			    <p>If your TSH levels are abnormally high, it could mean you have an underactive thyroid, or hypothyroidism. However, if you have thyroid  resistance. Your TSH can be perfectly normal, yet your body isn’t able to utilize the thyroid hormone it produces.</p>
+			    <p>In fact...with thyroid resistance…you may never even know you have a thyroid problem at all.</p>
+			    <p>That’s the bad news.</p>
+			    <p>The good news is, that experts have developed a simple quiz that helps to determine if you’re at risk of thyroid resistance without you ever having to make a trip to a doctor, a lab or a clinic. </p>
+			    
+			    
 
     </div>
     </div>
@@ -1404,39 +1404,29 @@ width: 75%;
             <div class="row">
                 <div class="col-md-12">
                     <div class="light-boxx">
-                    <h3>And Kick Starts Female Testosterone Production, Pretty Much From Day 1…</h3>
+                    <h3>You Can Take The Quiz Right Now</h3>
                         <div class="box-info-para">
-                   <p> What virtually every single study on this biological process has shown, is that if you only use the ingredients in Female Factor for a couple of week and then all of a sudden, you stop taking it... </p>
+				<h4>Just answer the following questions with a simple yes or no.<br>
 
-   
-
+Ready?
+				</h4>
+                <p>Question1...Is it extra tough to lose weight when you want to and if you do manage to lose weight does it almost always come back?</p>
+				<p>Question 2...Is it tougher to fall asleep now than when you were younger?</p>
+				<p>Question 3...Do you find that your energy levels crash during the day?</p>
+				<p>Question 4...Is it more difficult to focus?</p>
+				<p>Question 5...Are you experiencing brain fog, poor concentration, and poor memory?</p>
+				<p>Question 6...Is your skin dryer than usual and beginning to crack?</p>
+				<p>Question 7...Are you feeling and looking as if you're aging more rapidly, symptoms include sagging skin, excessive fatigue, easier weight gain than normal, and slower mental function?</p>
+				<p>Question 8...Have you noticed your hair isn’t as thick or healthy as it used to be? </p>
+				<p>Question 9...Do you have more aches and pains, especially when first getting up in the morning?</p>
+				<p>Question 10...Have you been experiencing constipation and infrequent bowel movements?</p>
+				<p>And Finally...</p>
+				<p>Question 11...Has your sex drive diminished?</p>
+				<p>If you answered yes to ANY ONE of these questions, you may have thyroid resistance and if you answered yes to MORE THAN TWO OR THREE of these questions, your may already be in the danger zone. </p>
+				<p>And while thyroid resistance on its own can sabotage even your best attempts at weight loss, when you combine it with low levels of female testosterone. </p>
                     </div>
                     </div>
-                     <div class="light-boxx">
-                    <h3>You Can Expect To Practically Throw All Of Your Amazing Results Out The Window</h3>
-                        <div class="box-info-para">
-   <p>   For example…  </p>
-
-     <p> when it comes to regulating cortisol levels, which is what helps to support health female testosterone production in the first place…</p>
-
- <p>  Several major studies published by some of the top medical schools in the world found that 
-     increased cortisol is essentially a sign of the times…</p>
-
- <p>  And these days…</p>
-
-     <p> Cortisol levels in women are higher than ever before.</p>
-
-    <p>  For example, in one study, researchers from the University of Washington found higher cortisoll levels in women approaching menopause.</p>
-
- <p>  And as cortisol and testosterone levels go out of balance…</p>
-
- <p>  Health problems begin to surface...</p>
-
- <p>  So after reviewing this study and dozens like it, something hit me...</p>
-
-
-
-                    </div>
+                    
                     </div>
                 </div>
             </div>
@@ -1450,7 +1440,7 @@ width: 75%;
             </div>
             <div class="dysfunctional-box clearfix">
                 <div class="dysfunctional-heading">
-                    <h5>And This Is When I Realized I Needed To Make This Page And Warn You Of This Possibility</h5>
+                    <h5>Losing Weight Becomes Virtually Impossible</h5>
                 </div>
                 <div class="dysfunctional-pink">
                     <h5></h5>
@@ -1458,21 +1448,16 @@ width: 75%;
                 <div class="dysfunctional-text">
                     <div class="tsl-textc">
                         <p>
-                          You see, this reduction of cortisol and the associated increase in female testosterone that comes
-                             with it only happens when you’re getting all of the bioactive ingredients inside of Female Factor.
+                         And much like scientists have discovered that high cortisol is the driver behind low levels of female testosterone, scientists have also discovered the primary driver behind Thyroid Resistance. And sadly it’s age.
                         </p>
 
-                        <p>When you stop, cortisol levels rise and female testosterone levels plummet.</p>
-
-                        <p>So obviously...If you want to get the absolute best results with Female Factor... you really DO need to take it every single day…</p>
-
-                        <p>That is unless you don’t mind the extra belly, hip and thigh fat, the loss of muscle tone and the mood swings.</p>
-
-                        <p>And based on the fact that you’re reading this right now…</p>
-
-                        <p>I think it’s a safe bet that’s not the case. </p>
-
-                      
+                        <p>You see, as we age our ability to convert the inactive thyroid hormone T4 into the active thyroid hormone T3 decreases. </p>
+			    <p>And it starts as early as our early 20s.</p>
+			    <p>Add to that things like environmental toxins , processed foods  and other external thyroid hormone killers and it spells disaster for your metabolism.</p>
+			    <p>Luckily, in recent years scientists have found a way to protect your thyroid, while enhancing your ability to make and use thyroid hormones. And it all comes down to the one healing food, I’m about to share with you now. </p>
+			    <p>It’s called Withania Somnifera, and it’s an ancient plant that grows primarily in India. It belongs to a family of plants called adaptogens, which are natural substances that help your body adapt to stress.</p>
+			    <p>However in addition to it’s stress busting capabilities Withania Somnifera also does something else.</p>
+                       
                     </div>
                   
                 </div>
@@ -1489,34 +1474,24 @@ width: 75%;
                 <div class="col-sm-7">
                     <div class="first-came">
                         <div class="tsl-heading1 bg-head-cls">
-                            <h3>That’s Why It's Important To Start Looking at Female Factor As A Female Testosterone “Maintenance” Supplement</h4>
+                            <h3>It Boosts Your Thyroid Hormones</h4>
                         </div>
                       
                        <!-- <div class="fitnss">
                             <p>As a fitness expert, trainer, and physique competitor, even I was blown <br>away by this news. </p>
                         </div>
                         <div class="tsl-text1">
-                            <p>That many of the seemingly normal items we have in our homes…Are actually destroying our metabolism.Filled with thyroid damaging toxins snuck inside them without us ever knowing.</p>
-                            <p>So if you’re endlessly struggling with:</p>
+                           <p
                         </div>-->
                         <div class="fitnes-list">
                             <ul>
                                 <li>
                                     <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg"></sapn> 
-					<p>Something that you keep taking every single day to help you to maintain those results. 
-						Much in the same way you’d take a one a day vitamin.</p>
+					<p>In one recent randomized clinical trial published in the Journal of Alternative and Complementary Medicine, researchers discovered an improvement in thyroid hormone levels among participants with subclinical hypothyroidism who supplemented daily with Withania somnifera. </p>
                                 </li>
                                  <li>
                                     <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>
-					 <p>And if you think about it...</p> </li>
-                                 <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>
-					 <p>All the benefits of that one a day vitamin stop the moment you stop taking it.
-						 And while the benefits of Female Factor don’t stop immediately…</p>
-				    </li>
-                                 <li>
-                                    <sapn class="crass"><img src="https://funnels.liferenu.com/css/iconcross.svg" ></sapn>
-					 <p>They do start to wear off...</p></li>
+					 <p>The double-blind trial randomized 50 men and women with subclinical hypothyroidism to receive 600 mg of Withania Somnifera for 8 weeks. Serum thyroid hormone (T3 and T4) levels were measured at the beginning of the trial, at 4 weeks, and at the end of the treatment period.</p> </li>
                                 
                             </ul>
                         </div>
@@ -1534,30 +1509,35 @@ width: 75%;
                 <div class="wellbeing-section">
                     <div class="wellbeing-texts clearfix">
                         <div class="tsl-text">
-                            <h3>That’s Because Female Factor Was Designed To Lower Cortisol Levels So That Your Body Can Make Full Use of Your Female Testosterone </h3>
+                            <h3>At the trial’s conclusion </h3>
 
-                            <p>And without it…  </p>
+                           <p>Those who received Withania Somnifera had a 41.5% average increase of serum T3 which is the active form of thyroid hormone compared to levels measured at the beginning of the trial, while those who received a placebo actually saw their T3 levels go down.</p>
 
-                            <p>Cortisol levels begin to creep up again.</p>
+                            <p>Levels of T4 the precursor to T3 were 19.6% higher at the end of the trial among subjects who received Withania Somnifera, while remaining relatively the same in the placebo group.</p>
 
-                            <p>Which means the numbers on the scale start to rise, you lose muscle tone, your sex drive and motivation plummet as your energy levels drop.</p>
+                            <p>But that’s not all..</p>
 
-                            <p>And you don’t want that.</p>
+                            <p>You see, studies have also shown that Withania Somnifera can not only help boost your thyroid hormones but
+				    it can help you lose weight and keep it off too. And that’s very exciting…because if you’ve ever experienced the
+				    frustration of losing weight - only to gain it back…You know how demoralizing it can be.</p>
 
-                            <p>Which is why…</p>
+				<p><strong>Research shows that by taking a therapeutic dose of Withania Somnifera can:</strong></p>
 
                         
+                  <div style="margin-left:40px;">
+                            <p>- 	Reduce excess calorie intake by controlling appetite and cravings.</p>
 
-                            <p>It’s important to take Female Factor every day…</p>
-
-                            <p>Because it’s truly the only way to help promote long-term results...</p>
-
-                            <p>Now.. once I realized this...I knew I had to figure out a way to make this possible…And 
-                                more importantly...affordable...to 
-                                the everyday woman who simply wants to stay looking and feeling young, healthy and fit.  </p>
-
-                          
-
+                            <p>-	Help you maintain a healthy blood sugar and avoid insulin spikes.</p>
+				<p>-	Keep triglyceride (fat in the bloodstream) levels in check.</p>
+				<p>-	Support healthy cholesterol levels…</p>
+				<p>-	Boost brain health…</p>
+				<p>-	And promote healthy circulation and heart health.</p>
+				</div>
+				<p>In other words…</p>
+				<p>Withania Somnifera has the power to completely RESET your metabolism. Which means, you start losing weight everywhere at once. It’s not like you just target belly fat, or back fat, or one specific place in your body. </p>
+				<p>Instead, by boosting your ability to convert more T4 into active T3 Withania Somnifera resets your ENTIRE metabolism.</p>
+				<p>Encouraging your thyroid to produce just the right amount of thyroid hormones which in turn helps reverse thyroid resistance. As a result...even the deepest, hardest to reach pockets of fat have nowhere to hide.<p>
+				<p>I’m talking about those places where you were never able to lose fat…at least before you knew about Withania Somnifera and its ability to boost your metabolism by improving thyroid function.</p>
                         </div>
                     </div>
 
