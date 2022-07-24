@@ -1305,31 +1305,25 @@ width: 75%;
                 <div class="col-md-6">
 			<div class="imag-content">
                    <p>
-                  Hey it’s Sarah, 
+                 Hey, it's Sarah, and there are two important things I want to say to you.
                 </p>
 
-                    <p>And I am...so excited...that you made the smart decision today and said “YES” to Female Factor.</p>
+                    <p>First, congratulations on placing your very first order of Female Factor. I'm about to send your order to 
+			    our warehouse, so that we can get it shipped and you can start using it right away. </p>
 
-                    <p>And just so you know...you didn’t just invest in some random “female testosterone boosting supplement”...</p>
+                    <p>The second thing I want to say is that because it’s clear that weight loss IS important to you, I’d be willing to
+			    bet that you’d be interested in discovering how to lose even MORE weight and do it in less time.</p>
 
-                    <p>You made a huge investment in your mind, your body and your future self.</p>
+				<p><strong> Am I right? - </strong>If so…you may want to consider doing what pretty much all of my most successful weight loss clients do who go on to lose incredible amounts of weight. </p>
 
-                    <p>And I cannot wait...to hear...about your transformation with Female Factor...</p>
+                    <p>It’s a little-known weight loss trick that gives their metabolism a massive boost, helping them shed unwanted body fat at record pace.</p>
 
-                    <p>  <strong>I’m serious too, I really do expect to hear from you…</strong> </p>
+                    <p>  You see, low female testosterone isn’t the only thing that can keep you from reaching your weight loss goals. Sure, it’s probably THE biggest roadblock when it comes to shedding excess fat, but it’s far from the only one. </p>
                      <p>
-          So you better reach out and let me know about all of the changes you’ve experienced 
-                         after you’ve used Female Factor for a few weeks…
+         Truth is…
         </p>
 
-        <p>
-          I LOVE seeing and hearing, how much more confident women become...how lean and toned they get, 
-            how fat seems to just melt away...and how much more energized and focused they become after using this breakthrough formula.
-        </p>
-
-        <p>Now... you’re gonna be taken to the order confirmation page in just a second…</p>
-
-        <p>But before that happens…</p>
+      
                 </div>
             </div>
         </div>
