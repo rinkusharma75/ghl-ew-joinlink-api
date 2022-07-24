@@ -88,6 +88,12 @@ $ShippingAS = 0;
         .oto-icons {
             width: 100%;
         }
+		.ss-head
+		{
+			font-size: 22px;
+                   font-weight: 700;
+}
+		}
 
         .stop-text {
             width: 100%;
@@ -1553,27 +1559,74 @@ Ready?
                                 <div class="col-sm-12">
                                     <div class="emailadres-lefts">
                                         <div class="tsl-text">
-						<h6>First it acts as a powerful adaptogen. </h6>
+						<h6 class="ss-head">First it acts as a powerful adaptogen. </h6>
                                             <p>What that means is that it protects your body from the adverse health effects of stress and stress is often associated with weight gain.  </p>
 
-                                            <p>Results they never thought possible just taking a natural supplement.</p>
+                                          
+                        <h6 class="ss-head"> Second it fights the physiological effects of stress in the body.</h6>
+                                            <p>And as you know from our discussion on Female Factor, even dieting and exercise can place a lot of stress on the body. And that leads to a spike in cortisol and a loss of muscle tone, 
+						    decreased energy, a weakened immune system, a disruption in hormones and a slower metabolic rate.</p>
 
-                                            <p>There are a LOT of women out there asking for our Female Factor formula right now.
-                                                 In fact, right now, as you read this page…we’re actually shipping out well 
-                                                over 10,000 bottles of Female Factor every month…</p>
+                                            <h6 class="ss-head"> And finally… </h6>
+						<p>Withania Somnifera boosts your energy. Adaptogens naturally boost energy levels by 
+							supporting your central nervous system.</p>
+ 
+<p>It’s also been shown to help support healthy blood sugar levels already within normal ranges,
+	which means that it may also help to improve glucose metabolism too.</p>
+						<p>And while I could go on all day long about Withania Somnifera  – since the 
+							amount of research behind It is truly incredible, I know what you really want to know. </p>
 
-                                            <p>And that number is projected to triple by the end of the year. </p>
+<p>Is it really that easy to accelerate my fat loss by simply adding Withania Somnifera to my diet? And the answer is “no, not really”.</p>
 
-                                            <p>Which, on one hand is awesome, since it means we’re changing a TON of lives by 
-                                                getting Female Factor out there to a ton of ladies who need it...</p>
+<p>You see, while Withania Somnifera commonly known as Ashwagandha can definitely be great at lowering rebooting your 
+						thyroid hormones, minimizing inflammation, boosting energy and helping you fight stress, 
+	it’s extremely hard to find it in its purest, most potent and most absorbable form. </p>
+						<h6 class="ss-head">Especially if you’re looking for a therapeutic dose of it.</h6>
+						<p>That’s because there is a specific amount of Withania Somnifera necessary
+							to effectively reset your thyroid. And you won’t find it in your local 
+							grocery store, health food store or pharmacy. Which means you’ll never 
+							get all the metabolism boosting and fat burning benefits that Withania Somnifera can provide.</p>
 
-                                            <p>But I have to admit, it’s also a little stressful.</p>
+<p>Even if you find what appears to be a quality Withania Somnifera supplement. You still need to be careful. 
+						Supplements can vary dramatically both in quality and effectiveness. 
+	That’s because many of the Withania Somnifera supplements out there include the leaves of the plant and very little if any of the roots.</p>
+						
+						<h6 class="ss-head">And that can be a big problem.</h6>
+						<p>Because all of the benefits of Withania Somnifera comes from its root.
+So unless the supplement is made completely from the root of the plant, it's essentially worthless. In fact,
+							there’s really only one form of Withania Somnifera powerful enough to be effective. And that’s KSM-66.
+						</p>
 
-                                            <p>I never know....when our next out of stock is gonna happen, which creates a real problem for my customer service team.</p>
+<p>Now I told you all about KSM-66 earlier with regards to its support of female testosterone production.</p>
 
-                                            <p>Because we don’t know when we’ll get more Female Factor in, it can take anywhere from 8 to 16 weeks.</p>
+<p>I told you how KSM-66 is the highest concentration, most bioavailable full-spectrum root extract
+	on the market today AND that it’s the root extract with the most extensive set of research studies and clinical trials.</p>
 
-                                            <p>That’s two-to-four-months that you could go WITHOUT Female Factor…</p>
+<p>I also told you how the company that makes KSM-66, doesn’t sell it directly to the public. But instead, to a select group of supplement manufacturers.</p>
+
+<p>And why, from the moment I first heard about KSM-66. I knew it was urgent to use this ingredient into as many of our formulas as possible.</p>
+
+<p>You see, the clinical dosage of KSM-66 is a powerful cortisol buster as you’ve already learned.
+	But in our experience and in multiple tests - the best overall benefits in both the support 
+	of female testosterone AND healthy thyroid function. Was at much higher doses.</p>
+
+<p>That’s why about a year ago, I contacted the makers of KSM-66 and DOUBLED our order.</p>
+ 
+<p>Then I got together with my team of researchers and formulators and we got to work. We started out with one simple goal,
+	to create the world’s most powerful thyroid healing and metabolism boosting supplement to ever reach the public.</p>
+
+<p>To make sure it contained a hefty dose of 100% genuine KSM-66 and then added in a special blend of clinically 
+	supported thyroid healing and metabolism boosting ingredients.</p>
+
+<p>Now, I’ll be the first to admit that it wasn’t easy. In fact, we went through dozens of potential 
+	formulas and spent hundreds-of-thousands-of-dollars on research, development, and manufacturing.</p>
+
+						<p>Finally, after a fortune spent and many sleepless nights, we finally did it.</p>
+<p>We had something we were extremely proud of, something that compliments Female Factor perfectly and together they’re like rocket fuel for your metabolism.</p>
+
+
+
+
 
                                            
                                         </div>
