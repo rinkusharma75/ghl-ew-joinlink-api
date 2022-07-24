@@ -1541,41 +1541,20 @@ Ready?
                         </div>
                     </div>
 
-                    <div class="wellbeing-texts clearfix">
-                        <div class="tsl-text">
-                            <h3>That’s Why Today, I Have a Special, OneTime Only Discount... That Keeps Your Rejuvenated Female Testosterone Levels SAFE...For The Lowest Cost You’ll Ever See</h3>
-
-                            <p>Even cheaper than a once a day vitamin and the reason for this...borderline-ridiculous discount, that I’m about to give you on Female Factor is that I know you’re gonna end up wanting to continue taking our one of a kind female testosterone renewing formula every single day.</p>
-
-                            <p>Especially once you experience...first-hand...just how big of a difference it can really make…And what I’m afraid of….Is that after looking and feeling fantastic becomes your NEW reality…</p>
-
-                            <p>
-                               The newly toned and more slender body...the compliments...the attention...and the feelings of confidence that come from actually living life as the best version of yourself is something most women don’t want to give up.
-                            </p>
-
-                            <p>And the fact that it could be STOLEN away from you in the blink of an eye, especially if you aren’t already
-                                 set up with a secret-stash of Female Factor tucked away in your dresser drawer, or your supplement cabinet, 
-                                or wherever you end up keeping it, is pretty scary.</p>
-                            <p>Now I’m not trying to alarm you when I say “STOLEN”...
-                                 It’s just that LIFERENU.. is a fast growing company…
-                                                          </p>
-                        </div>
-                    </div>
-
+                   
 
                     <div class="backed-section clearfix">
                         <div class="backed-parts">
                             <div class="backed-moeny">
-                                <h5>We’ve Helped Thousands Of Women Resurrect Their “A - Game” When It Comes To Their Health And Fitness… </h5>
+                                <h5>In fact, Withania Somnifera helps shed excess body fat in 5 unique and powerful ways: </h5>
                             </div>
 
                             <div class="emailadress-section clearfix">
                                 <div class="col-sm-12">
                                     <div class="emailadres-lefts">
                                         <div class="tsl-text">
-                                            <p>Each day our content videos are shown on Facebook literally hundreds- of-thousands of
-                                                 times and as a result of our size, and the fact that our Female Factor is
-                                                 getting so many women such CRAZY good results...  </p>
+						<h6>First it acts as a powerful adaptogen. </h6>
+                                            <p>What that means is that it protects your body from the adverse health effects of stress and stress is often associated with weight gain.  </p>
 
                                             <p>Results they never thought possible just taking a natural supplement.</p>
 
