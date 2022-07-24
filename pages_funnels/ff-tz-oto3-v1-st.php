@@ -107,6 +107,12 @@ $ShippingAS = 0;
 			background: #5cae26d9;
 			padding:25px;
 		}
+		.bg-sett-cls
+		{
+			background: #5CAE26;
+    border-radius: 5px;
+    padding: 10px 5px;
+		}
 .fitnes-list sapn.crass {
     margin-right: 5px;
     display: none;
@@ -1340,7 +1346,7 @@ width: 75%;
          <div class="container">
             <div class="row">
                  <div class="col-md-12">
-                     <div class="m-btm">
+                     <div class="m-btm bg-sett-cls">
                          <span class="data-bg-color">There Are OTHER Hormones Involved And Along With Testosterone These Hormones Control Your ENTIRE Metabolism
 
  </span>
