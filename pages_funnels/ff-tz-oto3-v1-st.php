@@ -1887,7 +1887,24 @@ Next up is the powerful amino acid…
 	efforts and to help keep their metabolism as healthy as possible. </p>
 
 
-                                          
+                                           <div class="backed-moeny">
+                                <h5>And I Want YOU To Have That Same Advantage</h5>
+                            </div>
+						<p>So, right now I want to offer you the chance to try Thyrozine for yourself in 
+							combination with Female Factor at a massive discount by adding it to your order 
+							here today before you leave this page. </p>
+
+<p>Remember, Thyrozine is not sold in stores, on TV, or even on Amazon, and this very special offer, it is only available right here, right now. </p>
+
+<p>So, if you would like to join my most successful weight loss clients and customers, the women who see the fastest and most enjoyable
+	results from Female Factor, then you really should add Thyrozine to your order to help accelerate your results.</p> 
+						<p>It's that simple.  </p>
+
+<p>And because I know how powerful the combination of Female Factor and Thyrozine is. 
+	And how it can kickstart your weight loss and female testosterone production and help reverse thyroid resistance - 
+	and because we're just about ready to finalize your order…</p>
+
+
                                         </div>
                                     </div>
                                 </div>
