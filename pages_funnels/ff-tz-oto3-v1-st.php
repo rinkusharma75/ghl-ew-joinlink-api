@@ -1849,7 +1849,59 @@ Next up is the powerful amino acid…
             </div>
         </div>
     </div>
+<div class="section54">
+        <div class="container">
+            <div class="row">
+                                  <div class="backed-section clearfix">
+                        <div class="backed-parts">
+                            <div class="backed-moeny">
+                                <h5>You’ll Find All 12 Of These Powerful Thyroid Healing Nutrients Along With KSM-66 Inside Thyrozine </h5>
+                            </div>
 
+                            <div class="emailadress-section clearfix">
+                                <div class="col-sm-12">
+                                    <div class="emailadres-lefts">
+                                        <div class="tsl-text">
+						<p>When combined with the nutrients found in Female Factor these ingredients optimize your 
+							thyroid function, your metabolism, and increase your ability to burn fat… <p>
+
+						<p>Simply put... </p>
+
+						<p>Thyrozine enhances the effects of Female Factor.</p>
+
+<p>And in doing so, it unleashes a multidimensional healing nutrient wave that not only helps you reboot your 
+	female testosterone and thyroid hormones….but your entire metabolism. </p>
+
+ <p>And in just a moment I’l share a way for you to get it all at a massive discount. But first let me say this…</p>
+
+<p>I know how frustrating it can be when you're trying to lose that unwanted fat or struggling to find enough 
+						energy to make it through the day, or watch as your body ages faster, seemingly by the hour. </p>
+
+<p>When my customers and friends say, "Sarah, I'm willing to do whatever it takes to burn off this stubborn fat, 
+	reclaim the energy I deserve, and I want to do it as fast as possible. What else can I do?" </p>
+
+<p>I always suggest they consider taking Thyrozine immediately along with Female Factor. 
+	This can give your thyroid and metabolism that powerful nudge in the right direction right from the get-go.</p>
+
+<p>Then I suggest they keep taking it for as long as they want to give an extra boost to their weight loss
+	efforts and to help keep their metabolism as healthy as possible. </p>
+
+
+                                          
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+    </div>
     <div class="section15">
         <div class="container">
             <div class="row">
