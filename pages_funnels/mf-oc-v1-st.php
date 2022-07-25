@@ -482,7 +482,7 @@
 		
 	<script>
 
-var getvaluecrs = localStorage.getItem("ffoto3price")
+var getvaluecrs = localStorage.getItem("oto3price")
 
 
   console.log(getvaluecrs);
@@ -491,17 +491,17 @@ var getvaluecrs = localStorage.getItem("ffoto3price")
 	if(getvaluecrs != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'fffMoto3Offer',
+ 'event': 'mfmLoto3Offer',
  'oto3price': getvaluecrs
  });
 	 }
 	
-	  var getotodownnew = localStorage.getItem("ffdown2price")
+	  var getotodownnew = localStorage.getItem("down2price")
     console.log(getotodownnew);
     if (getotodown != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'fffMdownsell3Offer',
+            'event': 'mfmLdownsell3Offer',
             'down3price': getotodownnew
         });
     }
