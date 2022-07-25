@@ -1999,15 +1999,16 @@ Next up is the powerful amino acid…
     <div class="section15">
         <div class="container">
             <div class="row">
-                <div class="stress-excess">
+               
+                <div class="stress-too clearfix">
+                    
+                    <div class="col-sm-6">
+			     <div class="stress-excess">
                     <div class="not-all">
                         <h6>You Can Simply Decide To Try It On Me For 60 days </h6>
                       
                     </div>
                 </div>
-                <div class="stress-too clearfix">
-                    
-                    <div class="col-sm-12">
                         <div class="stress-tooleft">
                             <div class="tsl-text">
                          
@@ -2025,6 +2026,10 @@ Next up is the powerful amino acid…
                             </div>
                         </div>
                     </div>
+			 <div class="col-sm-6">
+				 <div class="image-cls">
+				 </div>
+			</div>
                 </div>
 
               
