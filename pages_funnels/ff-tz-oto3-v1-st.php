@@ -1964,7 +1964,7 @@ Next up is the powerful amino acid…
 			<div class="row align-items-center">
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img src="/images/thyrozine-1-bottle.png" />
+                            <img src="/images/thyrozine-3-bottle.png" />
                         </div>
                     </div>
                     <div class="col-sm-7">
@@ -1972,7 +1972,7 @@ Next up is the powerful amino acid…
 
                             <div class="plastic-water">
                                 <div class="tsl-text">
-                                 <p class="mt-3">  Normally, it would cost you hundreds of dollars to buy these thyroid balancing 
+                                 <p class="mt-5">  Normally, it would cost you hundreds of dollars to buy these thyroid balancing 
 					 and metabolism-boosting ingredients individually in the quality and dosages necessary 
 					 to jump start your metabolism. And they still wouldn't be formulated in precisely the right way to work together. </p>
 
@@ -2056,7 +2056,7 @@ Next up is the powerful amino acid…
                     </div>
 			 <div class="col-sm-5">
 				 <div class="image-cls">
-					 <img src="/images/Sarah-60-days-ff-image.jpg" />
+					 <img src="/images/thyrozine-1-bottle.png" />
 				 </div>
 			</div>
                 </div>
