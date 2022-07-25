@@ -145,6 +145,15 @@ $ShippingAS = 0;
 		.imag-content p {
     margin-bottom: 17px;
 }
+		.backed-section-neww
+		{
+			background-color: #f7f7f7;
+    border-color: #5CAE26;
+    border-width: 2px;
+    border-style: dashed;
+    padding: 40px 35px 30px;
+    margin: 0 auto;
+		}
 
         .back-button p {
             font-size: 30px;
@@ -1871,7 +1880,7 @@ Next up is the powerful amino acid…
 <div class="section54">
         <div class="container">
             <div class="row">
-                                  <div class="backed-section clearfix">
+                                  <div class="backed-section-neww clearfix">
                         <div class="backed-parts">
                             <div class="backed-moeny">
                                 <h5>You’ll Find All 12 Of These Powerful Thyroid Healing Nutrients Along With KSM-66 Inside Thyrozine </h5>
