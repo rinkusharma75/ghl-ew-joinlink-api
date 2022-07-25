@@ -817,7 +817,7 @@ $ShippingAS = 0;
     }
 
     .data-bg-color {
-     margin: 10px 0 0px 0px;
+    
 padding: 13px 33px 13px 33px;
 background: #5CAE26;
 width: 100%;
