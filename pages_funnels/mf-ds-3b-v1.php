@@ -671,16 +671,17 @@ FOR 72% OFF </p>
 		</script>
 
 <script>
-  localStorage.removeItem('ffoto1');
+  localStorage.removeItem('tzoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('ffotodown1' , "73.50" );
+localStorage.setItem('tzotodown' , "73.50" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('ffotodown1' , "73.50" );
+localStorage.setItem('tzotodown' , "73.50" );
 });
 
   </script>
+
   
 <?php
 # Just add this php code to create the buy button
