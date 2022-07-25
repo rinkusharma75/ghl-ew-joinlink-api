@@ -420,6 +420,10 @@ $ShippingAS = 4.99;
             .pro-image img {
                  padding:0!important;
             }
+		.review-heading {
+    font-size: 20px!important;
+    margin-bottom: 30px;
+}
             .pro-info {
     text-align: center;
     padding: 60px 15px!important;
@@ -689,7 +693,7 @@ background: #f5f5f5;
                     </div>
              
                     <div class="stop-text">
-                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>Wait!</b>Remove Your BioChemical Blockages And Sky Rocket Your Metabolism For Free! ($89 Value)</p>
+                        <p><i class="fa fa-hand-paper-o" aria-hidden="true"></i> <b>Wait!</b>Claim Your FREE BOTTLE of THYROZINE and Remove Your BioChemical Blockages And Sky Rocket Your Metabolism For Free! ($89 Value)</p>
                     </div>
                     <div class="back-button">
                         <p>**Do Not Hit the Back Button Or Exit This Page or<br>You Could Be Double Charged**</p>  </div>            
@@ -831,7 +835,7 @@ background: #f5f5f5;
                         </h3>
                         <p>Get Your 14 Day Sample Today!</p>
 			
-			<h4>Here's What People Just Like You Have To Say About THYROZINE</h4>
+			<!--<h4>Here's What People Just Like You Have To Say About THYROZINE</h4>-->
                         
 </p>
 			   
@@ -856,7 +860,7 @@ background: #f5f5f5;
 <div class="reviews-widget"> 
 <div class="container">
 
-<h2>Here's What People Just Like<br>You Have To Say About THYROZINE</h2>                               
+<h2 class="review-heading">Here's What People Just Like<br>You Have To Say About THYROZINE</h2>                               
 
 <script type="text/javascript">
 (function e() {
