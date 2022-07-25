@@ -1053,7 +1053,7 @@ width: 75%;
     position: relative;
     background: #5CAE26;
     background-size: cover;
-    padding: 25px 0 8px;
+    padding: 50px 0;
     color: #fff;
     width: 100%;
     background-position: center top;
