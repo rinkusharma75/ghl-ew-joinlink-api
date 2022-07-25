@@ -969,13 +969,13 @@ t.parentNode.insertBefore(e, t)
 		</script>
 
 <script>
-  localStorage.removeItem('tzoto2');
+  localStorage.removeItem('ffoto2');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('down3price' , "4.99" );
+localStorage.setItem('ffdown3price' , "4.99" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('down3price' , "4.99" );
+localStorage.setItem('ffdown3price' , "4.99" );
 });
 
   </script>
