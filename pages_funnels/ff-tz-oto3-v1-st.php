@@ -1964,7 +1964,7 @@ Next up is the powerful amino acid…
 			<div class="row align-items-center">
                     <div class="col-sm-5">
                         <div class="plastic-img1">
-                            <img ssrc="/images/thyrozine-1-bottle.png" />
+                            <img src="/images/thyrozine-1-bottle.png" />
                         </div>
                     </div>
                     <div class="col-sm-7">
