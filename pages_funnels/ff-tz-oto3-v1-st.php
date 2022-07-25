@@ -84,6 +84,10 @@ $ShippingAS = 0;
     text-transform: capitalize;
     font-weight: 700;
 		}
+		.image-cls img
+		{
+			width:100%;
+		}
 
         .oto-icons {
             text-align: center;
@@ -2038,6 +2042,7 @@ Next up is the powerful amino acid…
                     </div>
 			 <div class="col-sm-5">
 				 <div class="image-cls">
+					 <img src="/images/Sarah-60-days-ff-image.jpg" />
 				 </div>
 			</div>
                 </div>
