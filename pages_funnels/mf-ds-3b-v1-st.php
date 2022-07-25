@@ -1492,13 +1492,13 @@ $ShippingAS = 0;
 		</script>
 
 <script>
-  localStorage.removeItem('tzoto1');
+  localStorage.removeItem('ffoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('ffotodown1' , "73.50" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('tzotodown' , "73.50" );
+localStorage.setItem('ffotodown1' , "73.50" );
 });
 
   </script>
