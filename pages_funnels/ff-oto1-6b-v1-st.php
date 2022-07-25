@@ -2029,20 +2029,20 @@ width: 75%;
 <script>
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({
-        'event': 'mfmLCoreOffer',
+        'event': 'fffMCoreOffer',
         'firstorder': amount
     });  
  </script>
 
 <script>
     $('#tmp_button-66320').click(function(){
-        localStorage.setItem('tzoto1' , "147.00" );
+        localStorage.setItem('ffoto1' , "147.00" );
     });
   </script>
 
 <script>
     $('#button-92757').click(function(){
-        localStorage.setItem('tzoto1' , "147.00" );
+        localStorage.setItem('ffoto1' , "147.00" );
     });
   </script>
 

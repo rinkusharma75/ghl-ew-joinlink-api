@@ -2045,20 +2045,20 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'fffMCoreOffer',
+ 'event': 'mfmLCoreOffer',
  'firstorder': amount
  });  
  </script>
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('ffoto1' , "147.00" );
+localStorage.setItem('tzoto1' , "147.00" );
 });
   </script>
 
 <script>
   $('#button-92757').click(function(){
-localStorage.setItem('ffoto1' , "147.00" );
+localStorage.setItem('tzoto1' , "147.00" );
 });
   </script>
 
