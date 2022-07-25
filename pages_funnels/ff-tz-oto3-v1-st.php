@@ -74,6 +74,16 @@ $ShippingAS = 0;
         p {
             font-family: 'Lato', sans-serif !important;
         }
+		.main-headind-cls h6
+		{
+			font-size: 25px;
+    color: #292929;
+    text-align: left;
+    margin-bottom: 25px;
+    line-height: 40px;
+    text-transform: capitalize;
+    font-weight: 700;
+		}
 
         .oto-icons {
             text-align: center;
@@ -2002,9 +2012,9 @@ Next up is the powerful amino acid…
                
                 <div class="stress-too clearfix">
                     
-                    <div class="col-sm-6">
+                    <div class="col-sm-7">
 			     <div class="stress-excess">
-                    <div class="not-all">
+                    <div class="main-headind-cls">
                         <h6>You Can Simply Decide To Try It On Me For 60 days </h6>
                       
                     </div>
@@ -2026,7 +2036,7 @@ Next up is the powerful amino acid…
                             </div>
                         </div>
                     </div>
-			 <div class="col-sm-6">
+			 <div class="col-sm-5">
 				 <div class="image-cls">
 				 </div>
 			</div>
