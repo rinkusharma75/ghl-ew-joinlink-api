@@ -496,7 +496,7 @@ var getvaluecrs = localStorage.getItem("oto3price")
  });
 	 }
 	
-	  var getotodownnew = localStorage.getItem("down2price")
+	  var getotodownnew = localStorage.getItem("down3price")
     console.log(getotodownnew);
     if (getotodown != null) {
         window.dataLayer = window.dataLayer || [];
