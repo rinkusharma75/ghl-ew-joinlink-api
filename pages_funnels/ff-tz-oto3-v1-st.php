@@ -1919,55 +1919,109 @@ Next up is the powerful amino acid…
             </div>
         </div>
     </div>
+
+
+<div class="section19">
+      
+        <div class="container">
+            <div class="row">
+                <div class="unfortunatly clearfix">
+
+                    <div class="unfortunatly-text">
+                        <h2> I Can Make You a Very Special One Time Offer </h2>
+                    </div>
+                </div>
+               
+                <div class="plastic-section clearfix">
+			<div class="row align-items-center">
+                    <div class="col-sm-5">
+                        <div class="plastic-img1">
+                            <img src="/images/ff-6btl.png">
+                        </div>
+                    </div>
+                    <div class="col-sm-7">
+                        <div class="plastic-left">
+
+                            <div class="plastic-water">
+                                <div class="tsl-text">
+                                 <p>  Normally, it would cost you hundreds of dollars to buy these thyroid balancing 
+					 and metabolism-boosting ingredients individually in the quality and dosages necessary 
+					 to jump start your metabolism. And they still wouldn't be formulated in precisely the right way to work together. </p>
+
+<p>That's why there is no doubt that Thyrozine is a bargain at its normal retail price of <strong> $89 </strong>a bottle.  </p>
+
+<p>However, if you act right now and only right now, you can try Thyrozine at the huge discount you see below.</p>
+
+
+				    </div>
+                                 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+					
+					
+					
+                </div>
+              
+            </div>
+		
+		
+			
+                    <div class="row">
+			    <div class="col-md-12">
+				  <p>  That's an incredible offer that is only available if you let me know right now, 
+					  and I hate to say it, but once you close this page I can't guarantee that you'll ever see that bargain price again. </p>
+
+<p>I should also tell you that we have a very limited stock right now. And In order to make sure your thyroid and your metabolism get all the help they 
+	need for as long as they need it, you may want to consider securing a three or even six months supply, which will also save 
+	you a whole lot of money in the long run.</p>
+
+<p>In fact, if you want to lose between 10 and 20 pounds, I would highly recommend getting at least a three month supply.
+	If your fat target zone is 21 pounds or more, then you're best served by our most popular package, which is the 
+	six months supply. And just so you know, you do not need to make a decision to buy Thyrozine right now. </p>
+
+			    </div>
+					<div class="my-carts">
+                       
+		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(6)"> Yes, Add To My Cart Now </a>
+					 <div class="donts-need">
+                        <a href="https://funnels.liferenu.com/news/673/ff-ds-3b-v1-st">No I don't Need this!</a>
+						<br>
+						<img src="https://funnels.liferenu.com/images/grnt.png">
+                    </div>						
+                    </div>
+                   
+					</div>
+        </div>
+    </div>
     <div class="section15">
         <div class="container">
             <div class="row">
                 <div class="stress-excess">
                     <div class="not-all">
-                        <h6>But that’s not all </h6>
+                        <h6>You Can Simply Decide To Try It On Me For 60 days </h6>
                       
                     </div>
                 </div>
                 <div class="stress-too clearfix">
-                    <div class="col-sm-5">
-                        <div class="stress-tooleft">
-                            <img src="/images/warehouse.jpg">
-
-                        </div>
-                    </div>
-                    <div class="col-sm-7">
+                    
+                    <div class="col-sm-12">
                         <div class="stress-tooleft">
                             <div class="tsl-text">
-                           <p>  And our team in the warehouse...will add this additional six months of Female Factor to your existing order, and then get it shipped out to you ASAP.</p>
+                         
 
-<p>You should also know that when you add this six month upgrade of Female Factor to your order today for just $24.50 per bottle…</p>
+<p>See and feel the results for yourself. I promise, you won't have to guess because you will absolutely know 
+	the combination of Female Factor and Thyrozine are doing their job.</p>
 
-<p>You’re going to be covered by our 60 day 100% money back guarantee...</p>
+<p>This means that you must lose weight, increase your health-enhancing thyroid hormones, lower your cortisol levels,
+	boost your female testosterone and completely transform your metabolism and be 100% thrilled with how you 
+	look and feel after using Thyrozine in combination with Female Factor. </p>
 
-<p>Which means that…</p>
+<p>If you're not for any reason, send me an email to help@liferenu.com and a full no-questions-asked 
+	refund will be on its way to you even if you're down to the very bottom of your last bottle.</p> 
 
-<p>If for any reason you start taking Female Factor and decide it’s not for you…</p>
-
-<p>It’s no problem at all, we’ll give you a full refund no questions asked…</p>
-
-<p>And just so you know…</p>
-
-<p>Very few people end up asking for refunds, especially after they’ve seen what a tremendous ongoing difference Female Factor makes in their lives…But still, I think it’s only fair we 
-    give you as long as you need to truly evaluate and try Female Factor for yourself…</p>
-
-<p>That way, you’re not rushed at all and you get to do it all with ZERO risk… </p>
-
-<p>Because if you’re one of the small number of women who does end up deciding it’s not a good fit for them…you get all your money back.</p>
-
-<p>It’s that simple.</p>
-
-<p>Just 82 cents per day...for something that can keep your body cranking out healthy levels of female testosterone while squashing excess cortisol is truly a bargain.
-
-</p>
-
-<p>I seriously can’t even believe we’re doing this, but we are and this is your chance…so go ahead and click the button below right now… </p>
-
-       
                             </div>
                         </div>
                     </div>
@@ -1975,7 +2029,7 @@ Next up is the powerful amino acid…
 
               
             </div>
-			<div class="row">
+			<!--<div class="row">
 					<div class="my-carts">
                        
 		 <a id="A1" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
@@ -1983,7 +2037,7 @@ Next up is the powerful amino acid…
                         <a href="https://funnels.liferenu.com/news/673/ff-ds-3b-v1-st">No I don't Need this!</a>
 						
                     </div>					
-                    </div>
+                    </div>-->
                     
 					</div>
         </div>
