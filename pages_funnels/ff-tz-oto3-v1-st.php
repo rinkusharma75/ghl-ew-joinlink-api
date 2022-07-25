@@ -2073,42 +2073,21 @@ Next up is the powerful amino acid…
             <div class="row">
                 <div class="beingsaid-section">
                     <div class="powerful-heading">
-                        <h5> <span class="pinkbg">To add an additional 6 month supply of Female Factor to your order.</span></h5>
+                        <h5> <span class="pinkbg">Why Are We Doing This?</span></h5>
                     </div>
                     <div class="beingsaid-texts">
-                        <p>
-                           Plus you should also know that due to our U.S. based manufacturer’s special and naturally-based preservation process…each bottle
-                             of Female Factor stays fully active and fresh for a minimum of one year.
-                        </p>
+                      <p>  Because I know Thyrozine can work for you, and I know it can work even better 
+			      in combination with the metabolism-enhancing, fat-dissolving, energy-boosting power 
+			      of Female Factor, so please put yourself in the best position to generate the most 
+			      spectacular results you can in the shortest time possible. </p>
 
-                        <p>What that means is that when you stock up today...by adding an additional six bottles to your order at 
-                            this one-time-only offer of just $24.50 per bottle...</p>
+<p>Just click the your best option below to upgrade your order to include your risk-free
+	supply of Thyrozine right now at this very special price, just as all my most successful customers do.</p>
 
-                        <p>
-                           You’ll be absolutely set for up to a year.
-                        </p>
+<p>Make your decision now, because again, I will have to pass this deal on to the next lucky person today unless you take action right now. </p>
 
-                        <p>Alright, well the balls in your court now and it's up to you.</p>
+<p>Thank you and I look forward to hearing all about your successful journey to a leaner, healthier, more youthful you.</p>
 
-                        <p>The last thing I want to say, is that if you decide to pass up this offer and decide to get more Female Factor later…</p>
-
-                        <p>You’ll be stuck with going to our website and paying $69 per bottle. Over double what you could pay right now.
-
-</p>
-
-                        <p>So not only are you saving money...but your investment is 100% risk free as well due to our 60 day full money back guarantee.</p>
-
-                        <p>But...the choice is yours…</p>
-
-                        <p>If you’re ready to make, possibly one of the best decisions you’ve ever made when it comes to your journey to reclaim your failing female testosterone levels...</p>
-
-    
-
-                       
-                        <p>Just click the big Yes, Add To Order button you see below.</p>
-
-                        <p>And I can’t wait for you to hit me up on Instagram or FB to share your experience with Female Factor!</p>
-                       
                     </div>
                     
                     <div class="beingsaidimg">
