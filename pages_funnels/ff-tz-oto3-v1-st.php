@@ -1956,7 +1956,7 @@ Next up is the powerful amino acid…
                 <div class="unfortunatly clearfix">
 
                     <div class="unfortunatly-text">
-                        <h2> I Can Make You a Very Special One Time Offer </h2>
+                        <h2 class="text-center"> I Can Make You a Very Special One Time Offer </h2>
                     </div>
                 </div>
                
@@ -1972,7 +1972,7 @@ Next up is the powerful amino acid…
 
                             <div class="plastic-water">
                                 <div class="tsl-text">
-                                 <p class="mt-5">  Normally, it would cost you hundreds of dollars to buy these thyroid balancing 
+                                 <p>  Normally, it would cost you hundreds of dollars to buy these thyroid balancing 
 					 and metabolism-boosting ingredients individually in the quality and dosages necessary 
 					 to jump start your metabolism. And they still wouldn't be formulated in precisely the right way to work together. </p>
 
@@ -1999,7 +1999,7 @@ Next up is the powerful amino acid…
 			
                     <div class="row">
 			    <div class="col-md-12">
-				  <p>  That's an incredible offer that is only available if you let me know right now, 
+				  <p class="mt-4">  That's an incredible offer that is only available if you let me know right now, 
 					  and I hate to say it, but once you close this page I can't guarantee that you'll ever see that bargain price again. </p>
 
 <p>I should also tell you that we have a very limited stock right now. And In order to make sure your thyroid and your metabolism get all the help they 
