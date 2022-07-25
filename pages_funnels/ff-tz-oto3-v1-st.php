@@ -1109,6 +1109,11 @@ width: 75%;
     background-color: #f7f7f7;
     padding: 32px 0px 12px;
 }
+	.section-product
+	{
+	background-color: #f7f7f7;
+    padding:70px 0;}
+	
     .stress-excess {
     width: 100%;
 }
@@ -2010,7 +2015,7 @@ Next up is the powerful amino acid…
 					</div>
         </div>
     </div>
-    <div class="section15">
+    <div class="section-product">
         <div class="container">
             <div class="row">
                
