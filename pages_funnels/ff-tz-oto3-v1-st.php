@@ -822,7 +822,7 @@ padding: 13px 33px 13px 33px;
 background: #5CAE26;
 width: 100%;
 color: #fff !important;
-height: 50px;
+
 font-weight: 500;
 font-size: 25px;
 text-align: center;
@@ -1375,9 +1375,9 @@ width: 75%;
             <div class="row">
                  <div class="col-md-12">
                      <div class="m-btm bg-sett-cls">
-                         <span class="data-bg-color">There Are OTHER Hormones Involved And Along With Testosterone These Hormones Control Your ENTIRE Metabolism
+                         <p class="data-bg-color">There Are OTHER Hormones Involved And Along With Testosterone These Hormones Control Your ENTIRE Metabolism
 
- </span>
+ </p>
                          
 
                      </div>
