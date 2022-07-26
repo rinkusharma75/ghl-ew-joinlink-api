@@ -629,6 +629,63 @@ $ShippingAS = 0;
     padding-top: 40px;
     padding-bottom: 75px;
 }
+.mob{display:none;}
+.vedio-section{
+	display:block;
+	width:85%;
+	margin:0 auto;
+}
+.mobs {
+    display: none;
+}
+.deskt{
+display:block;
+}
+.mobss{
+display:none;
+}
+@media only screen and (max-width: 600px) {
+	.deskt{
+display:none;
+}
+.mobs {
+    display: block;
+}
+.mobss{
+display:block;
+}
+.vedio-section{
+	display:none;
+}
+.desk {
+    display: none;
+}
+.mob{
+	display:block;
+width:100%;
+}
+.stop-text p {
+    font-size: 30px;
+    line-height: 40px;
+}
+.back-button p {
+    font-size: 18px;
+}
+.click-play p {
+    font-size: 21px;
+}
+.up-on p {
+    font-size: 17px;
+}
+.sections {
+    padding: 20px 0 20px 0;
+}
+	.table-inner
+	{
+		width:100%;
+	}
+
+}
 
 
         @media only screen and (min-width: 320px) and (max-width: 940px) {
