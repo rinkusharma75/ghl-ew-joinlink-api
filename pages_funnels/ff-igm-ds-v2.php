@@ -914,5 +914,6 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 }
                 break;
         }
+	    
     }
 </script>
