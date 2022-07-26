@@ -2579,33 +2579,235 @@ Next up is the powerful amino acid…
 
                     </div>
                     
-                    <div class="beingsaidimg">
-                       <img src="/images/thyrozine-6-bottles.png" />
-                         
-                    </div>
+                   
                   
                  
                 </div>
             </div>
 		
-		 <div class="above-offer"> 
-
-            <h3>Special One Time Offer: Get 6 Bottles of Female Factor for 50% Off</h3>
-            <h4>Only $24.50 Each ($147)</h4>
-            <p>100% Money Back Guarantee</p>
-
-        </div>
-
+		
 			
-			<div class="row">
-					<div class="my-carts">
-                       
-		 <a id="A2" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
-					 <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/673/ff-ds-3b-v1-st">No I don't Need this!</a>
-						
-                    </div>						
+			<section class="table-section" id="tbl" style="display:block;">
+    <div class="container">
+        <div class="row">
+
+            <div class="mobs">
+
+
+                <div class="col-sm-4">
+
+                    <div class="table-boxs">
+                        <div class="most-poplar">
+                            <h3>MOST POPULAR</h3>
+                        </div>
+                        <div class="ignite-heading">
+                            <h3>THYROZINE</h3>
+                        </div>
+                        <div class="ignite-text">
+                            <p>6 Bottle</p>
+                        </div>
+                        <div class="bottle-img">
+                            <img src="/images/ff-pricing-6-Bottles-thyrozine.png">
+                        </div>
+                        <!--div class="price">
+                            <h3>$29.99/Each</h3>
+                        </div>
+                        <div class="price-red twored">
+                            <h3>$179.94</h3>
+                        </div>
+                        <div class="sale_prices">
+                            <h2>Sale Price: $179.94</h2>
+                        </div-->
+						<!--div class="price-cut">
+									<h4>Regular Price:$534</h4>
+									<div class="cut-line"></div>
+									<h3>Sale Price:$174.00</h3>
+								</div>
+								
+								<div class="price-each">
+									<h3>$29.00 PER BOTTLE</h3>
+								</div-->
+								
+								<div class="sale_prices">
+                            <h2>$28.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $173.94 </p>
+                   <h3>Today's Savings: $360</h3></div>
+                        <div class="yes-add">
+                            <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
+                        </div>
+                        <div class="need-this">
+                            <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                        </div>
                     </div>
+                </div>
+
+                <div class="col-sm-4 firstbottle">
+                    <div class="table-box">
+                        <div class="ignite-heading">
+                            <h3>THYROZINE</h3>
+                        </div>
+                        <div class="ignite-text">
+                            <p>3 Bottle</p>
+                        </div>
+                        <div class="bottle3-img">
+                            <img src="/images/ff-pricing-3-Bottles-thyrozine.png">
+                        </div>
+                        <!--div class="price">
+                            <h3>$34.99/Each</h3>
+                        </div>
+                        <div class="price-red thired">
+                            <h3>104.97</h3>
+                        </div>
+                        <div class="sale_prices">
+                            <h2>Sale Price: $104.97</h2>
+                        </div-->
+						
+						<div class="sale_prices">
+                            <h2>$38.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $267</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $116.97 </p>
+                   <h3>Today's Savings: $150</h3></div>
+                        <div class="yes-add">
+                            <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
+                        </div>
+                        <div class="need-this">
+                            <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+
+
+            <div class="table-inner">
+                <div class="col-sm-4 firstbottle">
+                    <div class="table-box">
+                        <div class="ignite-heading">
+                            <h3>THYROZINE</h3>
+                        </div>
+                        <div class="ignite-text">
+                            <p>1 Bottle</p>
+                        </div>
+                        <div class="bottle1-img">
+                            <img src="/images/ff-pricing-1-Bottle-thyrozine.png">
+                        </div>
+                        <!--div class="price oneprices">
+                            <h3>$49.99</h3>
+                        </div>
+                        <div class="sale_prices">
+                            <h2>Sale Price: $49.99</h2>
+                        </div-->
+						<div class="sale_prices">
+                            <h2>$48.99/Bottle</h2>
+							
+                        </div>
+						
+						<div class="pros">
+						<p>Regular Price: $89</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $48.99 </p>
+                   <h3>Today's Savings: $40</h3></div>
+								
+                        <div class="yes-add">
+                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
+
+                        </div>
+                        <div class="need-this">
+                            <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="desk">
+                    <div class="col-sm-4">
+
+                        <div class="table-boxs">
+                            <div class="most-poplar">
+                                <h3>MOST POPULAR</h3>
+                            </div>
+                            <div class="ignite-heading">
+                                <h3>THYROZINE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>6 Bottle</p>
+                            </div>
+                            <div class="bottle-img">
+                                <img src="/images/ff-pricing-6-Bottles-thyrozine.png">
+                            </div>
+                            <!--div class="price">
+                                <h3>$29.99/Each</h3>
+                            </div>
+                            <div class="price-red twored">
+                                <h3>$179.94</h3>
+                            </div>
+                             <div class="sale_prices">
+                            <h2>Sale Price: $179.94</h2>
+                        </div-->
+						
+						<div class="sale_prices">
+                            <h2>$28.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $534</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $173.94 </p>
+                   <h3>Today's Savings: $360</h3></div>
+                            <div class="yes-add">
+                                <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
+                            </div>
+                            <div class="need-this">
+                                <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-4 firstbottle">
+                        <div class="table-box">
+                            <div class="ignite-heading">
+                                <h3>THYROZINE</h3>
+                            </div>
+                            <div class="ignite-text">
+                                <p>3 Bottle</p>
+                            </div>
+                            <div class="bottle3-img">
+                                <img src="/images/ff-pricing-3-Bottles-thyrozine.png">
+                            </div>
+                          
+						<div class="sale_prices">
+                            <h2>$38.99/Bottle</h2>
+							
+                        </div>
+						<div class="pros">
+						<p>Regular Price: $267</p> 
+						<div class="cut-line"></div>
+                 <p>Sale Price: $116.97 </p>
+                   <h3>Today's Savings: $150</h3></div>
+                            <div class="yes-add">
+                                <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
+                            </div>
+                            <div class="need-this">
+                                <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
                    
 					</div>
         </div>
