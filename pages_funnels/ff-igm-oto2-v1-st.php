@@ -754,37 +754,42 @@ width:100%;
     }
 
 </script>
+
+
+
 <script>
     $('#button-18449-101').click(function() {
-        localStorage.setItem('tzoto2', "49.00");
+        localStorage.setItem('ffoto2', "49.00");
     });
 
 </script>
 
 <script>
     $('#button-61375-139').click(function() {
-        localStorage.setItem('tzoto2', "179.94");
+        localStorage.setItem('ffoto2', "179.94");
     });
 
 </script>
 <script>
     $('#button-61375-1391').click(function() {
-        localStorage.setItem('tzoto2', "179.94");
+        localStorage.setItem('ffoto2', "179.94");
     });
 
 </script>
 <script>
     $('#button-96581-171').click(function() {
-        localStorage.setItem('tzoto2', "104.97");
+        localStorage.setItem('ffoto2', "104.97");
     });
 
 </script>
 <script>
     $('#button-96581-1721').click(function() {
-        localStorage.setItem('tzoto2', "104.97");
+        localStorage.setItem('ffoto2', "104.97");
     });
 
-    var getoto1 = localStorage.getItem("tzoto1")
+</script>
+<script>
+    var getoto1 = localStorage.getItem("ffoto1")
     console.log(getoto1);
     if (getoto1 != null) {
         window.dataLayer = window.dataLayer || [];
@@ -795,7 +800,7 @@ width:100%;
     }
 
 
-    var getotodown = localStorage.getItem("tzotodown")
+    var getotodown = localStorage.getItem("ffotodown1")
     console.log(getotodown);
     if (getotodown != null) {
         window.dataLayer = window.dataLayer || [];
@@ -806,6 +811,8 @@ width:100%;
     }
 
 </script>
+
+
 
 
 <?php
