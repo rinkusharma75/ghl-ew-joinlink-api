@@ -485,6 +485,151 @@ $ShippingAS = 0;
         .mobss {
             display: none;
         }
+		
+		.bottle-img img {
+    width: 100%;
+}
+.price-red h3 {
+    color: #e43b2c;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 5px;
+    line-height: 49px;
+    margin-top: 12px;
+}
+.table-box {
+    box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
+    padding: 66px;
+}
+.firstbottle {
+    margin-top: 30px;
+}
+.most-poplar h3 {
+    font-size: 30px;
+    line-height: 39px;
+    background-color: rgb(215, 19, 138);
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    color: #fff;
+    padding: 4px 0px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.ignite-heading h3 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 5px;
+    color: rgb(215, 19, 138);
+    line-height: 42px;
+}
+
+.ignite-text p {
+    color: #363636;
+    font-size: 30px;
+    font-family: Oxygen, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.price h3 {
+    color: rgb(215, 19, 138);
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 5px;
+    line-height: 49px;
+}
+
+.yes-add button {
+    color: rgb(255, 255, 255);
+    background-color: #599039;
+    font-size: 25px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.2);
+    border-radius: 4px;
+    border: 1px solid rgba(0,0,0,0.1);
+    padding: 10px 35px;
+    font-weight: 600;
+}
+
+.need-this a {
+    color: rgb(66, 100, 130);
+    font-size: 22px;
+}
+
+.need-this {
+    text-align: center;
+}
+
+.bottle3-img img {
+    width: 100%;
+}
+
+.sale_prices {
+    margin-bottom: 35px;
+}
+
+.twored h3 {
+    display: none;
+}
+
+.thired h3 {
+    display: none;
+}
+.firstbottle .bottle1-img img {
+    width: 169px;
+}
+.bottle3-img {
+    text-align: center;
+}
+.table-box:hover {
+    border: 1px solid rgb(215, 19, 138);
+    transition: all .3s;
+    transform: scale(1.04);
+}
+.table-boxs:hover {
+    border: 1px solid rgb(215, 19, 138);
+    transition: all .3s;
+    transform: scale(1.04);
+}
+.table-boxs {
+    box-shadow: 0 10px 15px 0 rgba(30,45,62,.04), 0 0 50px 0 rgba(31,44,60,.1), 0 0 0 1px rgba(31,44,60,.06);
+    padding-bottom: 20px;
+}
+.bottle-img {
+    padding: 0px 20px;
+}
+.bottle1-img {
+    text-align: center;
+}
+.yes-add {
+    text-align: center;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+.twored {
+    margin-bottom: 72px;
+}
+.yes-add button:hover {
+    background-color: #599039;
+}
+.thired {
+    margin-bottom: 69px;
+}
+
+.oneprices {
+    margin-bottom: 40px;
+}
+.table-section {
+    background-color: #fff;
+    padding-top: 40px;
+    padding-bottom: 75px;
+}
+
 
         @media only screen and (min-width: 320px) and (max-width: 940px) {
 		.beingsaidimg img {
