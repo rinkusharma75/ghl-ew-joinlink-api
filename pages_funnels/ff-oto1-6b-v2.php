@@ -536,7 +536,7 @@ display:block;
                     </div>
                     <div class="you-save">
 <!--                         <img src="/images/6-gluco.png"> -->
-			    <img src="/images/ff-3btl.png">
+			    <img src="https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png">
                     </div>
                     <div class="my-carts">
 										<a id="button-92757" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
@@ -576,7 +576,7 @@ display:block;
 											
                     </div>
                     <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/616/ff-ds-3b-v2">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/669/ff-ds-3b-v1">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>
@@ -638,13 +638,13 @@ var x = document.cookie;
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('ffoto1' , "147.00" );
 });
   </script>
 
 <script>
   $('#button-92757').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('ffoto1' , "147.00" );
 });
   </script>
 
