@@ -13,7 +13,7 @@ if(strpos($uturl, '?') !== false){
 
 
 ?>
-<div id="ouibounce-modal">
+<!-- <div id="ouibounce-modal">
 <div class="underlay"></div>
 <div class="ouibounce-modal">
 <div class="row">
@@ -33,7 +33,7 @@ if(strpos($uturl, '?') !== false){
 </div>
 </div>
 </div>
-</div>
+</div> -->
 <script>
 	$("#grn").click(function(){
  $('#ouibounce-modal').hide();
