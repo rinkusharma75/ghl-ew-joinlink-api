@@ -676,6 +676,7 @@ localStorage.setItem('ffoto1' , "147.00" );
 					document.getElementById(HIDDEN_CONTENT_ID).style.display = 'block';
                            $('#manframs').addClass('expand');
 			}
+	 
 		</script>
 
 
