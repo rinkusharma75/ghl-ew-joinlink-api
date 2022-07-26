@@ -741,13 +741,13 @@ display:block;
 		</script>
 
 <script>
-  localStorage.removeItem('ffoto1');
+  localStorage.removeItem('tzoto1');
   $('#tmp_button-66320-161').click(function(){
-localStorage.setItem('ffdown2price' , "4.95" );
+localStorage.setItem('down2price' , "4.95" );
 });
   
     $('#button-77279').click(function(){
-localStorage.setItem('ffdown2price' , "4.95" );
+localStorage.setItem('down2price' , "4.95" );
 });
 
   </script>
