@@ -745,6 +745,11 @@ width:100%;
 		{
 		 width: 100% !important;	
 		}
+		.container-tbls
+		{
+			width:100%;
+			max-width:100%;
+		}
 		.dc-img img {
 
     width: 100%!important;
@@ -2240,7 +2245,7 @@ Next up is the powerful amino acid…
         </div>
     </div>
 <section class="table-section" id="tbl" style="display:block;">
-    <div class="container">
+    <div class="container container-tbls">
         <div class="row">
 
             <div class="mobs">
@@ -2593,7 +2598,7 @@ Next up is the powerful amino acid…
         </div>
     </div>
 <section class="table-section" id="tbl" style="display:block;">
-    <div class="container">
+    <div class="container container-tbls">
         <div class="row">
 
             <div class="mobs">
