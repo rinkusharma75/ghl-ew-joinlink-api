@@ -767,6 +767,9 @@ width:100%;
 		}
 		  .details-sec {
 			    padding: 60px 0!important;
+			  background: #000!important;
+			    background-image:none;
+  
 		        }
 		
 		 .above-offer h3 {
