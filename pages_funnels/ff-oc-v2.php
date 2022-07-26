@@ -479,22 +479,34 @@
 		</div>
 	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
 		
-<script>
+	<script>
 
-var getvalue = localStorage.getItem("tzoto2")
-
-
-  console.log(getvalue);
+var getvaluecrs = localStorage.getItem("ffoto3price")
 
 
-	if(getvalue != null){
+  console.log(getvaluecrs);
+
+
+	if(getvaluecrs != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'fffMcrosssellOffer',
- 'price': getvalue
+ 'event': 'fffMoto3Offer',
+ 'oto3price': getvaluecrs
  });
 	 }
+	
+	  var getotodownnew = localStorage.getItem("ffdown3price")
+    console.log(getotodownnew);
+    if (getotodown != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'fffMdownsell3Offer',
+            'down3price': getotodownnew
+        });
+    }
+
   </script>
+
 	<script>
 		// dynamically change the page title.
 		jQuery(document).prop('title', 'Thank You');
