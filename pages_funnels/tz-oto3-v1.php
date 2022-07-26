@@ -803,53 +803,54 @@ width:100%;
 
 <script>
     $('#button-18449-101').click(function() {
-        localStorage.setItem('ffoto3price', "39.50");
+        localStorage.setItem('oto3price', "39.50");
     });
 
 </script>
 
 <script>
     $('#button-61375-139').click(function() {
-        localStorage.setItem('ffoto3price', "153.00");
+        localStorage.setItem('oto3price', "153.00");
     });
 
 </script>
 <script>
     $('#button-61375-1391').click(function() {
-        localStorage.setItem('ffoto3price', "153.00");
+        localStorage.setItem('oto3price', "153.00");
     });
 
 </script>
 <script>
     $('#button-96581-171').click(function() {
-        localStorage.setItem('ffoto3price', "103.50");
+        localStorage.setItem('oto3price', "103.50");
     });
 
 </script>
 <script>
     $('#button-96581-1721').click(function() {
-        localStorage.setItem('ffoto3price', "103.50");
+        localStorage.setItem('oto3price', "103.50");
     });
 
 </script>
+
 <script>
-    var getoto2 = localStorage.getItem("ffoto2")
+    var getoto2 = localStorage.getItem("tzoto2")
     console.log(getoto2);
     if (getoto2 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'fffMcrosssellOffer',
+            'event': 'mfmLcrosssellOffer',
             'price': getoto2
         });
     }
 
 
-    var getotodown2 = localStorage.getItem("ffdown2price")
+    var getotodown2 = localStorage.getItem("down2price")
     console.log(getotodown2);
     if (getotodown2 != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'fffMdownsell2Offer',
+            'event': 'mfmLdownsell2Offer',
             'down2price': getotodown2
         });
     }
