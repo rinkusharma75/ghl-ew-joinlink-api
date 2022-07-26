@@ -2223,16 +2223,7 @@ Next up is the powerful amino acid…
 
 <p>However, if you act right now and only right now, you can try Thyrozine at the huge discount you see below.</p>
 
-      <p>  That's an incredible offer that is only available if you let me know right now, 
-					  and I hate to say it, but once you close this page I can't guarantee that you'll ever see that bargain price again. </p>
-
-<p>I should also tell you that we have a very limited stock right now. And In order to make sure your thyroid and your metabolism get all the help they 
-	need for as long as they need it, you may want to consider securing a three or even six months supply, which will also save 
-	you a whole lot of money in the long run.</p>
-
-<p>In fact, if you want to lose between 10 and 20 pounds, I would highly recommend getting at least a three month supply.
-	If your fat target zone is 21 pounds or more, then you're best served by our most popular package, which is the 
-	six months supply. And just so you know, you do not need to make a decision to buy Thyrozine right now. </p>
+     
 				    </div>
                                  
                                 </div>
@@ -2469,6 +2460,54 @@ Next up is the powerful amino acid…
         </div>
     </div>
 </section>
+
+<div class="section19">
+      
+        <div class="container">
+            <div class="row">
+                <div class="unfortunatly clearfix">
+
+                    <div class="unfortunatly-text">
+                        <h2 class="text-center"> I Can Make You a Very Special One Time Offer </h2>
+                    </div>
+                </div>
+               
+                <div class="plastic-section clearfix">
+			<div class="row align-items-center">
+                    
+                    <div class="col-sm-12">
+                        <div class="plastic-left">
+
+                            <div class="plastic-water">
+                                <div class="tsl-text">
+                             
+
+      <p>  That's an incredible offer that is only available if you let me know right now, 
+					  and I hate to say it, but once you close this page I can't guarantee that you'll ever see that bargain price again. </p>
+
+<p>I should also tell you that we have a very limited stock right now. And In order to make sure your thyroid and your metabolism get all the help they 
+	need for as long as they need it, you may want to consider securing a three or even six months supply, which will also save 
+	you a whole lot of money in the long run.</p>
+
+<p>In fact, if you want to lose between 10 and 20 pounds, I would highly recommend getting at least a three month supply.
+	If your fat target zone is 21 pounds or more, then you're best served by our most popular package, which is the 
+	six months supply. And just so you know, you do not need to make a decision to buy Thyrozine right now. </p>
+				    </div>
+                                 
+                                </div>
+                            </div>
+                        </div>
+				
+                    </div>															
+                </div>             
+            </div>
+			
+			     
+                   
+					</div>
+        </div>
+    </div>
+
 
     <div class="section-product">
         <div class="container">
