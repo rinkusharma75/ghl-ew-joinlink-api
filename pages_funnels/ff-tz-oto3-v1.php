@@ -411,6 +411,10 @@ width:100%;
 .sections {
     padding: 20px 0 20px 0;
 }
+	.table-inner
+	{
+		width:100%;
+	}
 
 }
 
