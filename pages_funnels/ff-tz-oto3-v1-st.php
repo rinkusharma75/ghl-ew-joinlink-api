@@ -2239,7 +2239,7 @@ Next up is the powerful amino acid…
 					</div>
         </div>
     </div>
-<section class="table-section" id="tbl" style="display:none;">
+<section class="table-section" id="tbl" style="display:block;">
     <div class="container">
         <div class="row">
 
@@ -2465,12 +2465,7 @@ Next up is the powerful amino acid…
       
         <div class="container">
             <div class="row">
-                <div class="unfortunatly clearfix">
-
-                    <div class="unfortunatly-text">
-                        <h2 class="text-center"> I Can Make You a Very Special One Time Offer </h2>
-                    </div>
-                </div>
+               
                
                 <div class="plastic-section clearfix">
 			<div class="row align-items-center">
