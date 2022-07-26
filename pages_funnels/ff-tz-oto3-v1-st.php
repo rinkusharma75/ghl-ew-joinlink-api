@@ -2587,7 +2587,12 @@ Next up is the powerful amino acid…
 		
 		
 			
-			<section class="table-section" id="tbl" style="display:block;">
+			
+                   
+					</div>
+        </div>
+    </div>
+<section class="table-section" id="tbl" style="display:block;">
     <div class="container">
         <div class="row">
 
@@ -2808,10 +2813,6 @@ Next up is the powerful amino acid…
         </div>
     </div>
 </section>
-                   
-					</div>
-        </div>
-    </div>
 
 
     
