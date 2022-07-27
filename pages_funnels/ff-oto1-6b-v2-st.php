@@ -1827,7 +1827,7 @@ width: 75%;
                        
 		 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 					 <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/673/ff-ds-3b-v1-st">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/674/ff-ds-3b-v2-st">No I don't Need this!</a>
 						<br/>
 						<img src="https://funnels.liferenu.com/images/grnt.png">
                     </div>						
@@ -1899,7 +1899,7 @@ width: 75%;
                        
 		 <a id="A1" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 						<div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/673/ff-ds-3b-v1-st">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/674/ff-ds-3b-v2-st">No I don't Need this!</a>
 						
                     </div>					
                     </div>
@@ -1974,7 +1974,7 @@ width: 75%;
                        
 		 <a id="A2" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add To My Cart Now </a>
 					 <div class="donts-need">
-                        <a href="https://funnels.liferenu.com/news/673/ff-ds-3b-v1-st">No I don't Need this!</a>
+                        <a href="https://funnels.liferenu.com/news/674/ff-ds-3b-v2-st">No I don't Need this!</a>
 						
                     </div>						
                     </div>
