@@ -810,32 +810,32 @@ width:100%;
 
 <script>
     $('#button-18449-101').click(function() {
-        localStorage.setItem('ffoto3price', "39.50");
+        localStorage.setItem('ffoto3price', "48.99");
     });
 
 </script>
 
 <script>
     $('#button-61375-139').click(function() {
-        localStorage.setItem('ffoto3price', "153.00");
+        localStorage.setItem('ffoto3price', "173.94");
     });
 
 </script>
 <script>
     $('#button-61375-1391').click(function() {
-        localStorage.setItem('ffoto3price', "153.00");
+        localStorage.setItem('ffoto3price', "173.94");
     });
 
 </script>
 <script>
     $('#button-96581-171').click(function() {
-        localStorage.setItem('ffoto3price', "103.50");
+        localStorage.setItem('ffoto3price', "116.97");
     });
 
 </script>
 <script>
     $('#button-96581-1721').click(function() {
-        localStorage.setItem('ffoto3price', "103.50");
+        localStorage.setItem('ffoto3price', "116.97");
     });
 
 </script>
