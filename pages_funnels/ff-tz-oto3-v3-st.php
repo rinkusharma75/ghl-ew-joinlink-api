@@ -2301,7 +2301,7 @@ Next up is the powerful amino acid…
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -2340,7 +2340,7 @@ Next up is the powerful amino acid…
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -2386,7 +2386,7 @@ Next up is the powerful amino acid…
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -2429,7 +2429,7 @@ Next up is the powerful amino acid…
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -2459,7 +2459,7 @@ Next up is the powerful amino acid…
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -2654,7 +2654,7 @@ Next up is the powerful amino acid…
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -2693,7 +2693,7 @@ Next up is the powerful amino acid…
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -2739,7 +2739,7 @@ Next up is the powerful amino acid…
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -2782,7 +2782,7 @@ Next up is the powerful amino acid…
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -2812,7 +2812,7 @@ Next up is the powerful amino acid…
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/669/ff-tz-ds-v1">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/675/ff-tz-ds-v3-st">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
