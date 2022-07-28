@@ -249,9 +249,11 @@
     margin: 0 auto;
 }
 @media only screen and (min-width: 320px) and (max-width: 940px)
+	{
 .video-setion {
     display: none;
 }
+	}
 	</style>
 
 	<?php
