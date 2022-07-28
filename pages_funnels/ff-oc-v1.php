@@ -247,10 +247,17 @@
 .video-setion {
     width: 86%;
     margin: 0 auto;
+	margin-top: 50px;
 }
 	.video-setion-mobile {
     display: none;
 }
+	.video-setion-mobile {
+		width: 86%;
+    margin: 0 auto;   
+		margin-top: 50px;
+ 
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 	{
 .video-setion {
@@ -444,6 +451,39 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 					</div>
 				</div>
 			</div>
+				<div class="container">
+					<div class="row latrs">
+
+		<div class="container">
+
+		
+		<div class="col-md-4 col-sm-4">
+	<div class="prods">
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
+	<h3>Thyrozine</h3>
+	<a href="https://store.liferenu.com/products/thyrozine">Buy Now</a>
+	</div>
+	</div>
+
+		<div class="col-md-4 col-sm-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
+		<h3>Glucozine</h3>
+		<a href="https://store.liferenu.com/products/glucozine">Buy Now</a>
+		</div>
+		</div>
+
+		<div class="col-md-4 col-sm-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_ignite-pm2.png?v=1602827873" class="img-responsive">
+		<h3>Ignite Pm</h3>
+		<a href="https://store.liferenu.com/products/ignite-pm">Buy Now</a>
+		</div>
+		</div>
+		</div>
+		</div>
+			</div>
+			
 			<div class="container">
 					<div class="row latrs">
 
