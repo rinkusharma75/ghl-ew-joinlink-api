@@ -49,7 +49,29 @@
     margin-bottom: 29px;
     text-transform: uppercase;
 }
+
+.video-setion {
+    width: 86%;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+.video-setion {
+    display: block;
+}
+.video-setion-mobile {
+    width: 86%;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+.video-setion-mobile {
+    display: none;
+}
+@media only screen and (min-width: 320px) and (max-width: 940px)
+.video-setion-mobile {
+    display: block;
+}
 	/* New Section Css End Here */
+
 
 .latrs h1 {
     margin-bottom: 30px;
