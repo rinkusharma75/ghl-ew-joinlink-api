@@ -44,7 +44,15 @@
     padding: 20px 15px 35px 15px;
     min-height: 500px;
 }
-	
+	.prodss a {
+    background: #ff7900;
+    color: #fff;
+    padding: 10px 30px 10px 30px;
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+    text-decoration: none;
+}
 	/* New Section Css End Here */
 	
 .prods {
@@ -540,7 +548,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 	</div>
 
 		<div class="col-md-4 col-sm-4">
-		<div class="prods">
+		<div class="prodss">
 		<img src="/images/LIFE-AMINOS-img.webp" class="img-responsive">
 		<h3>LIFE AMINOS</h3>
 		<a href="https://store.liferenu.com/products/life-amino">Buy Now</a>
@@ -548,7 +556,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		</div>
 
 		<div class="col-md-4 col-sm-4">
-		<div class="prods">
+		<div class="prodss">
 		<img src="/images/NITRO -FUEL-img.webp" class="img-responsive">
 		<h3>NITRO FUEL</h3>
 		<a href="https://store.liferenu.com/products/nitrofuel">Buy Nown</a>
