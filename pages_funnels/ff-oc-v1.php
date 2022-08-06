@@ -38,6 +38,12 @@
 		 font-weight: 600;
 	}
 	
+	.prodss {
+    background: #ffff;
+    text-align: center;
+    padding: 20px 15px 35px 15px;
+    min-height: 500px;
+}
 	
 	/* New Section Css End Here */
 	
@@ -526,7 +532,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		<div class="container">
 			<h3 class="ff-heading-cls">3. Get the Performance Stack Here</h3>
 		<div class="col-md-4 col-sm-4">
-	<div class="prods">
+	<div class="prodss">
 	<img src="/images/PROLEAN-img.webp" class="img-responsive">
 	<h3>PROLEAN</h3>
 	<a href="https://store.liferenu.com/products/prolean">Buy Now</a>
