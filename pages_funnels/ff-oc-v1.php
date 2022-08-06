@@ -53,6 +53,10 @@
     text-align: center;
     text-decoration: none;
 }
+	.prodss h3 {
+    margin-bottom: 29px;
+    text-transform: uppercase;
+}
 	/* New Section Css End Here */
 	
 .prods {
