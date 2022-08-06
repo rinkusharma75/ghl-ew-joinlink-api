@@ -423,7 +423,7 @@
 				</div>
 			</div>
 			
-			<section>
+			<section class="new-sec-cls">
 			<div class="container">
 				<div class="row">
 					<div class="video-setion" id="video-setion">
@@ -453,13 +453,38 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 					</div>
 				</div>
 			</div>
-				
+				<!--- ONE ROW --->
 				<div class="container">
-					<div class="row latrs">
-
+		<div class="row latrs">
 		<div class="container">
+			<h3>1. Become a VIP Member </h3>
+		<div class="col-md-4 col-sm-4">
+	<div class="prods">
+	<img src="/images/product-bundle-sales.png" class="img-responsive">
+	<h3>Thyrozine</h3>
+	<a href="https://funnels.liferenu.com/news/637/ff-vip-bundle">Buy Now</a>
+	</div>
+	</div>
 
-		
+				<!--- TWO ROW --->
+		<div class="container">
+		<div class="row latrs">
+		<div class="container">
+			<div class="col-md-4 col-sm-4">
+				<h3>2. Become a LIFERENU Ambassador</h3>
+			</div>			
+		<div class="col-md-4 col-sm-4">
+	    <a href="https://ambassadors.liferenu.com/create-account">Click Here To Sign Up</a>
+			</div>	
+		</div>
+		</div>
+			</div>
+				
+				<!--- THREE ROW -->
+			<div class="container">
+		<div class="row latrs">
+		<div class="container">
+			<h3>1. Become a VIP Member </h3>
 		<div class="col-md-4 col-sm-4">
 	<div class="prods">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
