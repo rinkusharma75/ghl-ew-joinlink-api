@@ -16,7 +16,7 @@
     text-align: left;
     margin-top: 40px;	
 	}
-	.second-col-btn
+	.second-col-btn a
 	{
     background: #ff7900;
     color: #fff;
@@ -507,7 +507,9 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 				<h3>2. Become a LIFERENU Ambassador</h3>
 			</div>			
 		<div class="col-md-4 col-sm-4">
-	    <a href="https://ambassadors.liferenu.com/create-account" class="second-col-btn">Click Here To Sign Up</a>
+			<div class="second-col-btn">
+	    <a href="https://ambassadors.liferenu.com/create-account" >Click Here To Sign Up</a>
+			</div>	
 			</div>	
 		</div>
 		</div>
