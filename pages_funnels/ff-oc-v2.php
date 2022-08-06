@@ -67,8 +67,13 @@
     display: none;
 }
 @media only screen and (min-width: 320px) and (max-width: 940px)
+{
 .video-setion-mobile {
     display: block;
+}
+.video-setion {
+    display: none;
+}
 }
 	/* New Section Css End Here */
 
