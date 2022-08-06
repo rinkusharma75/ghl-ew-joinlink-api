@@ -458,13 +458,16 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		<div class="row latrs">
 		<div class="container">
 			<h3>1. Become a VIP Member </h3>
-		<div class="col-md-4 col-sm-4">
+		<div class="col-md-8 col-sm-8">
 	<div class="prods">
 	<img src="/images/product-bundle-sales.png" class="img-responsive">
 	<h3>Thyrozine</h3>
 	<a href="https://funnels.liferenu.com/news/637/ff-vip-bundle">Buy Now</a>
 	</div>
 	</div>
+			</div>
+		</div>
+			</div>
 
 				<!--- TWO ROW --->
 		<div class="container">
