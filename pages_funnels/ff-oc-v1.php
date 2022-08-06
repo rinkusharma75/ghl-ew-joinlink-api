@@ -6,16 +6,36 @@
 .latrs .col-md-4 {
     margin-bottom: 10px;
 }
+	
+	/* New Section Css Start Here */
 	.new-sec-cls  .prods {
 		min-height:auto;
 	}
 	
-	.new-sec-cls
-	.latrs {
+	.new-sec-cls .latrs {
     text-align: left;
-    margin-top: 40px;
-		
+    margin-top: 40px;	
 	}
+	.second-col-btn
+	{
+    background: #ff7900;
+    color: #fff;
+    padding: 10px 30px 10px 30px;
+    font-size: 20px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 5px;
+    display: inline-block;
+	}
+	.ff-heading-cls
+	{
+	margin-left: 15px;
+    margin-bottom: 30px;
+}
+	
+	
+	/* New Section Css End Here */
+	
 .prods {
     background: #ffff;
     text-align: center;
@@ -467,7 +487,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 				<div class="container">
 		<div class="row latrs">
 		<div class="container">
-			<h3>1. Become a VIP Member </h3>
+			<h3 class="ff-heading-cls">1. Become a VIP Member </h3>
 		<div class="col-md-8 col-sm-8">
 	<div class="prods">
 	<img src="/images/product-bundle-sales.png" class="img-responsive">
@@ -487,7 +507,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 				<h3>2. Become a LIFERENU Ambassador</h3>
 			</div>			
 		<div class="col-md-4 col-sm-4">
-	    <a href="https://ambassadors.liferenu.com/create-account">Click Here To Sign Up</a>
+	    <a href="https://ambassadors.liferenu.com/create-account" class="second-col-btn">Click Here To Sign Up</a>
 			</div>	
 		</div>
 		</div>
@@ -497,7 +517,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 			<div class="container">
 		<div class="row latrs">
 		<div class="container">
-			<h3>1. Become a VIP Member </h3>
+			<h3 class="ff-heading-cls">3. Get the Performance Stack Here</h3>
 		<div class="col-md-4 col-sm-4">
 	<div class="prods">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
