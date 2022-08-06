@@ -1803,8 +1803,10 @@ width: 75%;
                                     <p>
                                        So to take advantage of this one-time-only offer and to secure your very own 
                                         six month supply of Female Factor at the unheard of price of just $24.50 
-                                        per bottle…Simply click the big button below that says...... 
+                                        per bottle…Simply click the big button below. 
                                     </p>
+  <p>  And our team in the warehouse...will add this additional six months of Female Factor to your existing order, 
+	  and then get it shipped out to you ASAP.</p>
 
 				    </div>
                                  
@@ -1857,8 +1859,7 @@ width: 75%;
                     <div class="col-sm-7">
                         <div class="stress-tooleft">
                             <div class="tsl-text">
-                           <p>  And our team in the warehouse...will add this additional six months of Female Factor to your existing order, and then get it shipped out to you ASAP.</p>
-
+                         
 <p>You should also know that when you add this six month upgrade of Female Factor to your order today for just $24.50 per bottle…</p>
 
 <p>You’re going to be covered by our 60 day 100% money back guarantee...</p>
