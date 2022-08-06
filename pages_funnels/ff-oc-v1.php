@@ -475,7 +475,7 @@
 					</div>
 				</div>
 			</div>
-			
+			<!---- NEW SECTION START -->
 			<section class="new-sec-cls">
 			<div class="container">
 				<div class="row">
@@ -570,7 +570,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		</div>
 			</div>
 			</section>
-				
+				<!---- NEW SECTION END -->
 				
 				
 				
