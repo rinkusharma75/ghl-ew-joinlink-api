@@ -509,7 +509,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		<div class="row latrs">
 		<div class="container">
 			<div class="col-md-5 col-sm-5">
-				<h3 class="hh-cls">2. Become a LIFERENU Ambassador</h3>
+		 <h3 class="hh-cls">2. Become a LIFERENU Ambassador</h3>
 			</div>			
 		<div class="col-md-4 col-sm-4">
 			<div class="second-col-btn">
