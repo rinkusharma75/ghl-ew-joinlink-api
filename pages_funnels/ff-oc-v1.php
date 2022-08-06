@@ -422,6 +422,8 @@
 					</div>
 				</div>
 			</div>
+			
+			<section>
 			<div class="container">
 				<div class="row">
 					<div class="video-setion" id="video-setion">
@@ -451,6 +453,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 					</div>
 				</div>
 			</div>
+				
 				<div class="container">
 					<div class="row latrs">
 
@@ -477,13 +480,17 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		<div class="prods">
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_ignite-pm2.png?v=1602827873" class="img-responsive">
 		<h3>Ignite Pm</h3>
-		<a href="https://store.liferenu.com/products/ignite-pm">Buy Now</a>
+		<a href="https://store.liferenu.com/products/ignite-pm">Buy Nown</a>
 		</div>
 		</div>
 		</div>
 		</div>
 			</div>
-			
+			</section>
+				
+				
+				
+				
 			<div class="container">
 					<div class="row latrs">
 
