@@ -527,25 +527,25 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 			<h3 class="ff-heading-cls">3. Get the Performance Stack Here</h3>
 		<div class="col-md-4 col-sm-4">
 	<div class="prods">
-	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
-	<h3>Thyrozine</h3>
-	<a href="https://store.liferenu.com/products/thyrozine">Buy Now</a>
+	<img src="/images/PROLEAN-img.webp" class="img-responsive">
+	<h3>PROLEAN</h3>
+	<a href="https://store.liferenu.com/products/prolean">Buy Now</a>
 	</div>
 	</div>
 
 		<div class="col-md-4 col-sm-4">
 		<div class="prods">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
-		<h3>Glucozine</h3>
-		<a href="https://store.liferenu.com/products/glucozine">Buy Now</a>
+		<img src="/images/LIFE-AMINOS-img.webp" class="img-responsive">
+		<h3>LIFE AMINOS</h3>
+		<a href="https://store.liferenu.com/products/life-amino">Buy Now</a>
 		</div>
 		</div>
 
 		<div class="col-md-4 col-sm-4">
 		<div class="prods">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_ignite-pm2.png?v=1602827873" class="img-responsive">
-		<h3>Ignite Pm</h3>
-		<a href="https://store.liferenu.com/products/ignite-pm">Buy Nown</a>
+		<img src="/images/NITRO -FUEL-img.webp" class="img-responsive">
+		<h3>NITRO FUEL</h3>
+		<a href="https://store.liferenu.com/products/nitrofuel">Buy Nown</a>
 		</div>
 		</div>
 		</div>
