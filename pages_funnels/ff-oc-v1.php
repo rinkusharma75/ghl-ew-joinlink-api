@@ -31,7 +31,12 @@
 	{
 	margin-left: 15px;
     margin-bottom: 30px;
+    font-weight: 600;
 }
+	.hh-cls
+	{
+		 font-weight: 600;
+	}
 	
 	
 	/* New Section Css End Here */
@@ -503,8 +508,8 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		<div class="container">
 		<div class="row latrs">
 		<div class="container">
-			<div class="col-md-4 col-sm-4">
-				<h3>2. Become a LIFERENU Ambassador</h3>
+			<div class="col-md-5 col-sm-5">
+				<h3 class="hh-cls">2. Become a LIFERENU Ambassador</h3>
 			</div>			
 		<div class="col-md-4 col-sm-4">
 			<div class="second-col-btn">
