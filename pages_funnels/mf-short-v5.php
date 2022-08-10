@@ -405,6 +405,26 @@ transform: rotateY(-180deg);
     width: 100%;
 }
 	
+	
+/*-----------VIDEO--------------*/
+	
+	.man-video {
+            display: block;
+        }
+
+        .mob {
+            display: none;
+        }
+
+        .deskt {
+            display: block;
+        }
+
+        .mobss {
+            display: none;
+        }
+	
+	
 /*-----------------SHOP BUUTON START---------------*/
 .btn-one {
     font-size: 18px;
