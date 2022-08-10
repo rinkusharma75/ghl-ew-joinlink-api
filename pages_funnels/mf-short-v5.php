@@ -1518,23 +1518,6 @@ if(strpos($uturl, '?') !== false){
 			    <div class="section-oto clearfix">
 <div class="container">
     <div class="row">
-            <div class="vedio-watch">
-       			<div class="deskt">
-        <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions On The Right Side of the Video</p>
-        </div>
-        <div class="up-on">
-            <p>(Instructions Will Pop Up On the Right Side of the Video When Complete)</p>
-        </div>
-		</div>
-		<div class="mobss">
-        <div class="click-play">
-            <p>Click Play To Watch Video Then Follow <br>the Instructions Under the Video</p>
-        </div>
-        <div class="up-on">
-            <p>(Instructions Will Pop Up Under the Video When Complete)</p>
-        </div>
-		</div>
         
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
