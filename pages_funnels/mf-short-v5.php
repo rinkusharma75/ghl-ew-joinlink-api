@@ -1496,11 +1496,6 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="deskt">
 			    
-			    
-			    <div class="section-oto clearfix">
-<div class="container">
-    <div class="row">
-        
         <div class="viedo-offer clearfix">
             <div class="col-sm-12" id="manframs">
                 <div class="man-video clearfix">
@@ -1519,6 +1514,9 @@ if(strpos($uturl, '?') !== false){
 
 
                 </div>
+		     </div>
+		 </div>
+			     </div>
 				
 				
 				<div class="mobss">
@@ -1544,7 +1542,8 @@ if(strpos($uturl, '?') !== false){
                             <br />
                                 Manhood And <span>Reliving Their Youth </span></h1>
                             <p>
-                                By Adding One Simple Step To Their Morning Routine That Neutralizes Feminizing Hormones While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
+                                By Adding One Simple Step To Their Morning Routine That Neutralizes Feminizing Hormones 
+While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
                             </p>-->
                             <div class="text-center">
                                 <a href="#table-section" class="btn-one">GET MALE FACTOR NOW </a>
@@ -1554,14 +1553,14 @@ if(strpos($uturl, '?') !== false){
                     </div>
                     <div class="mobss">
                         <div class="hero-title">
-                            <h1><strong class="hero-spnn">How Men Over 30 Are</strong>
+                          <!--  <h1><strong class="hero-spnn">How Men Over 30 Are</strong>
                                 <br />
                                 <span>Defying Middle Age</span>, Reclaiming Their
                            
                             Manhood And <span>Reliving Their Youth </span></h1>
                             <p>
                                 By Adding One Simple Step To Their Morning Routine That Neutralizes Feminizing Hormones While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
-                            </p>
+                            </p>-->
                             <div class="text-center">
                                 <a href="#table-section" class="btn-one">GET MALE FACTOR NOW </a>
 
