@@ -1390,7 +1390,7 @@ transform: rotateY(-180deg);
     }
 
     .hero-title {
-        padding: 150px 0 50px 0;
+        padding: 80px 0 80px 0;
     }
 	.reclaim-image img {
     padding: 5px 10px;
@@ -1554,22 +1554,8 @@ While At The Same Time Optimizing Testosterone Production And Rebooting Their Me
                             </div>
                         </div>
                     </div>
-                    <div class="mobss">
-                        <div class="hero-title">
-                          <!--  <h1><strong class="hero-spnn">How Men Over 30 Are</strong>
-                                <br />
-                                <span>Defying Middle Age</span>, Reclaiming Their
-                           
-                            Manhood And <span>Reliving Their Youth </span></h1>
-                            <p>
-                                By Adding One Simple Step To Their Morning Routine That Neutralizes Feminizing Hormones While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
-                            </p>-->
-                            <div class="text-center">
-                                <a href="#table-section" class="btn-one">GET MALE FACTOR NOW </a>
-
-                            </div>
-                        </div>
-                    </div>
+                   
+		
                 </div>
             </div>
         </div>
