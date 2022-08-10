@@ -80,7 +80,10 @@ a {
 		display: inline-block;
 		padding: 0px 10px;
 	}
-
+.mar-set-cls
+	{
+		margin:auto;
+	}
 	.terms-list {
 		text-align: center;
 		width:100%;
@@ -1535,7 +1538,7 @@ if(strpos($uturl, '?') !== false){
 		
 		
 			    
-                        <div class="hero-title">
+                        <div class="hero-title mar-set-cls">
                           <!--  <h1>How Men Over 30 Are
                             <br />
                                 <span>Defying Middle Age</span>, Reclaiming Their
