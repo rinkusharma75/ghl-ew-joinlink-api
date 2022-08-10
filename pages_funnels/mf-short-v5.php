@@ -1555,7 +1555,7 @@ if(strpos($uturl, '?') !== false){
 			    
 			    
 			    
-                        <div class="hero-title">
+<!--                         <div class="hero-title">
                             <h1>How Men Over 30 Are
                             <br />
                                 <span>Defying Middle Age</span>, Reclaiming Their
@@ -1583,7 +1583,7 @@ if(strpos($uturl, '?') !== false){
                             <div class="text-center">
                                 <a href="#table-section" class="btn-one">GET MALE FACTOR NOW </a>
 
-                            </div>
+                            </div> -->
                         </div>
                     </div>
                 </div>
