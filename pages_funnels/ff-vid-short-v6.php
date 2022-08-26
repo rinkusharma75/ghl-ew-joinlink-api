@@ -89,6 +89,10 @@ img {
     padding: 5px 90px;
     width: 100%;
 }
+	.mar-set-cls
+	{
+	margin:auto;
+	}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url(/images/BG-female-factor-text-hero.png);
