@@ -74,6 +74,13 @@ img {
     display: inline-block;
     padding: 0px 10px;
 }
+	.terms-list ul li a {
+    color: #fff;
+    font-size: 15px;
+}
+	.logo {
+    text-align: center;
+}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url(/images/BG-female-factor-text-hero.png);
@@ -2187,38 +2194,48 @@ if(strpos($uturl, '?') !== false){
     </section>
     <!----------------// SECTION 6: ----------------->
 
-    <!---------------- SECTION : 7------------------->
+     <!---------------- SECTION : 7------------------->
     <section class="sec-8">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Your Action Plan</h2>
-                    <h3>Here's What Your Next 30 Days Look Like With<strong class="green-color-span"> MALE FACTOR  </strong></h3>
+                    <h3>Here's What Your Next 30 Days Look Like With<strong class="green-color-span"> FEMALE  FACTOR  </strong></h3>
                     <span>FOLLOW THE STEPS, SEE THE RESULTS</span>
                 </div>
-		    </div>
             </div>
             <div class="row">
                 <div class="col-md-4">
                     <div class="action-step">
-                        <img src="/images/1.svg" />
+                        <img src="https://svgshare.com/i/i3f.svg" />
                         <h4>Choose Your Package</h4>
-                        <p>Choose Our Monthly Convenience Subscription or One of Our Deeply Discounted Packages of <span class="green-spnn">MALE FACTOR</span></p>
+                        <p>
+                            Choose Our Monthly Convenience Subscription or One of Our Deeply Discounted Packages of 
+
+                            <span class="green-spnn">FEMALE  FACTOR</span>
+                        </p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="action-step">
-                        <img src="/images/2.svg" />
-                        <h4>Stay Consistent</h4>
-                        <p>Consistency truly is key with supplementation. Correcting real issues takes real time. Our<span class="green-spnn"> MALE FACTOR </span>customers feel real results within the first 30 days and keep taking it every day to maintain those results.</p>
+                        <img src="https://svgshare.com/i/i5G.svg" />
+                        <h4>Stay Consistent </h4>
+                        <p>
+                            Consistency truly is key with supplementation. Correcting real issues takes real time. Our 
+                            <span class="green-spnn">FEMALE  FACTOR </span>
+                            customers feel real results within the first 30 days and keep taking it every day to maintain those results.
+                        </p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="action-step">
-                        <img src="/images/3.svg" />
-                        <h4>Reclaim Your Manhood  </h4>
-                        <p>After going through a full 30 days with<span class="green-spnn"> MALE FACTOR </span>, you will begin to support increased muscle size and strength, stamina, energy, bedroom performance, and sleep. - <strong>or your money back! </strong></p>
+                        <img src="https://svgshare.com/i/i4E.svg" />
+                        <h4>Get Your Blood Pumping  </h4>
+                        <p>
+                            After going through a full 30 days with 
+                            <span class="green-spnn">FEMALE FACTOR </span>,
+                            you will begin to support a faster metabolism, better muscle tone, increased stamina, a surge of real energy, a better sex drive, and more restful sleep. - <strong>or your money back! </strong>
+                        </p>
                     </div>
                 </div>
             </div>
@@ -2230,15 +2247,15 @@ if(strpos($uturl, '?') !== false){
     <div class="section6" id="table-section">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
-                    <h2>Stock Up and Save Today To <strong class="green-txtt">Reclaim Your Manhood,<br />
-                        Reboot Your Energy</strong>, Enhance Your Endurance, 
-                        and
-                        <br />
+
+
+                    <h2>Stock Up and Save Today To <strong class="green-txtt">Reclaim Your Body,<br />
+                    </strong>
+
+                        Your Mind, Your Energy, And
                         <strong class="green-txtt">Reignite Your Sex Drive!  </strong></h2>
                 </div>
-		    </div>
             </div>
             <div class="row">
                 <div class="col-md-4 fistbottle">
@@ -2247,7 +2264,7 @@ if(strpos($uturl, '?') !== false){
                             <h3>SAMPLER PACKAGE</h3>
                         </div>
                         <div class="boder-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_e3e17529-f3ee-4932-9744-7961f62bd494.svg?v=1607087653" style="width: 100%;">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_29.svg?v=1608205989" style="width: 100%;">
                             <div class="centered">
                                 <p>1 Bottle</p>
                                 <h3>30 DAY SUPPLY</h3>
@@ -2255,7 +2272,7 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="bottle-img hh">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-1_388ea04e-6f56-434f-90f6-c366632d3743.png?v=1608803344">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-1_fe.png?v=1608812554">
                         </div>
                         <div class="dsply">
                             <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4470252208174" data-product-models="4470252208174" data-name="Male Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="male factor;MaleFactor;" style="text-align: center;" data-yotpo-element-id="3">
@@ -2301,8 +2318,8 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="add-btns clearfix">
-                        <a href="javascript:;"  onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-                            </div>
+                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>Add to cart</a>
+                        </div>
                         <div class="card-icons">
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
                         </div>
@@ -2316,7 +2333,7 @@ if(strpos($uturl, '?') !== false){
                             <h3>BEST SELLER</h3>
                         </div>
                         <div class="boder-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width: 100%;">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_30.svg?v=1608205990" style="width: 100%;">
                             <div class="centered">
                                 <p>6 Bottle</p>
                                 <h3>6 MONTH SUPPLY</h3>
@@ -2324,7 +2341,7 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="bottle-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3.png?v=1608801762">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3fema.png?v=1608812820s">
                         </div>
                         <div class="dsply">
                             <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4470252208174" data-product-models="4470252208174" data-name="Male Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="male factor;MaleFactor;" style="text-align: center;" data-yotpo-element-id="4">
@@ -2370,8 +2387,8 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="add-btns clearfix">
-                        <a href="javascript:;"  onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			</div>
+                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>Add to cart</a>
+                        </div>
                         <div class="card-icons">
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
                         </div>
@@ -2385,7 +2402,7 @@ if(strpos($uturl, '?') !== false){
                             <h3>MOST POPULAR</h3>
                         </div>
                         <div class="boder-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b88f06f9-06b9-4bcc-9d5c-d65c8c55a92f.svg?v=1607088048" style="width: 100%;">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_29.svg?v=1608205989" style="width: 100%;">
                             <div class="centered">
                                 <p>3 Bottle</p>
                                 <h3>90 DAY SUPPLY</h3>
@@ -2393,7 +2410,7 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="bottle-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2.png?v=1608801885">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2fema.png?v=1608812795">
                         </div>
                         <div class="dsply">
                             <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4470252208174" data-product-models="4470252208174" data-name="Male Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="male factor;MaleFactor;" style="text-align: center;" data-yotpo-element-id="5">
@@ -2439,9 +2456,8 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="add-btns clearfix">
-				<a href="javascript:;"  onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			</div>
-                 
+                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>Add to cart</a>
+                        </div>
                         <div class="card-icons">
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
                         </div>
@@ -2457,21 +2473,19 @@ if(strpos($uturl, '?') !== false){
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-6">
-                    <div class="money-back-image-1">
-                        <img src="/images/money-back-60.png" />
+                    <div class="money-back-image">
+                        <img src="images/money-back-60.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="money-text">
                         <h3>100% Satisfaction Guaranteed!</h3>
                         <p>
-                            At LIFERENU, we don't just promise, but we guarantee you that <strong class="grn-color">MALE FACTOR </strong>is a
-                             natural supplement with safe, clinicly-dosed nutrients precisely formulated from 
-                            a quality ingredient database with independent and peer-reviewed studies proving their
-                             effectiveness. Due to this, we are quite confident  <strong class="grn-color">MALE FACTOR </strong>will help you, but if 
-                            for absolutely any reason you wish to return it within 60 days, just give us a call or send us an email and we will not only
-                             refund your order in full, but we will also give you continued advice and support on what other options may help you achieve the benefits you are looking for. 
-                            At the end of the day, we only want your money if you are happy with the experience you paid for.
+                            At LIFERENU, we don't just promise, we guarantee you that  <strong class="grn-color">FEMALE  FACTOR </strong>
+
+                            is a natural supplement with safe, clinically-dosed nutrients precisely formulated from a quality ingredient database with independent and peer-reviewed studies proving their effectiveness. Due to this, we are quite confident 
+                             <strong class="grn-color">FEMALE FACTOR </strong>
+                            will help you, but if for absolutely any reason you wish to return it within 60 days, just give us a call or send us an email and we will not only refund your order in full, but we will also give you continued advice and support on what other options may help you achieve the benefits you are looking for. At the end of the day, we only want your money if you are happy with the experience you paid for.
                         </p>
                         <p>
                             DC and Sarah Fawcett<br />
@@ -2485,18 +2499,20 @@ if(strpos($uturl, '?') !== false){
                     <div class="money-text">
                         <h3>No Compromises In Any Way, Ever.</h3>
                         <p>
-                            You'll find no harmful chemicals, artificial colors, artificial flavors
-                         and sweeteners, preservatives, or added sugar in any of our products.
+                            You'll find no harmful chemicals, artificial colors, artificial flavors and sweeteners, preservatives, or added sugar in any of our products.
                         </p>
 
-                        <p>You also won't find any herbicides, pesticides, wheat, gluten, corn, lactose, sucrose, dextrose, egg, or peanuts either.</p>
+                        <p>
+                            You also won't find any herbicides, pesticides, wheat,
+                             gluten, corn, lactose, sucrose, dextrose, egg, or peanuts either.
+                        </p>
 
-                        <p>In other words,<strong class="grn-color"> MALE FACTOR </strong>is suitable for helping every person on Earth.</p>
+                        <p>In other words,<strong class="grn-color"> FEMALE  FACTOR </strong>is suitable for helping every woman on Earth.</p>
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="money-back-image">
-                        <img src="/images/nocompromises-icons-01%201.png" />
+                        <img src="images/nocompromises-icons-01%201.png" />
 
                     </div>
                 </div>
@@ -2510,61 +2526,101 @@ if(strpos($uturl, '?') !== false){
     <section class="faqs-sec">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Frequently Asked Questions</h2>
                 </div>
-		    </div>
             </div>
             <div class="row mt-3">
                 <div class="col-md-12">
                     <div class="container">
                         <div class="accordion-container">
                             <div class="set">
-                                <a href="javascript:void(0)">1. Is Male Factor safe to use?
+                                <a href="javascript:void(0)">1. How does Female Factor Work?
                                     <i class="fa fa-plus"></i>
                                 </a>
                                 <div class="content">
                                     <p>
-                                        Yes. The ingredients in Male Factor have been found to
-                                         be safe in hundreds of clinical studies, on tens of thousands of men. 
-                                        In addition, thousands of our own customers have purchased Male Factor. 
-                                        We have never received a report of a single adverse side effect. Not one!
+                                        Female factor works to restore balance by lowering cortisol and supporting healthy female testosterone production. High cortisol squashes your ability to make and use testosterone. 
+                                        Female Factor destroys high cortisol and allows your natural female testosterone to actually do its job.
                                     </p>
                                 </div>
                             </div>
                             <div class="set">
-                                <a href="javascript:void(0)">2. I've tried other testosterone boosters in the past and did
-not have much success with them. Why should I bother trying Male Factor?
+                                <a href="javascript:void(0)">2. Why do women need testosterone, isn't that a male hormone?
 
                                     <i class="fa fa-plus"></i>
                                 </a>
                                 <div class="content">
                                     <p>
-                                        If you didn't get the desired results, it could be that the product you used didn't contain the right amounts of ingredients or the right forms. Plus many of the supplements out there don't focus on the real reason men have lower testosterone levels as they age. By addressing the real cause of low testosterone which is too much estrogen while at the same time supporting natural testosterone production the benefits are exponential. 
+                                        Healthy, vibrant women NEED testosterone. And while it's true 
+                                        that testosterone is the hormone that makes a man a man, it's critical 
+                                        for women too. And if you're 30 or older, low testosterone levels could be the hidden reason 
+                                        you can't lose weight. Healthy female testosterone production also plays a role in your energy levels,
+                                         the quality of your sleep, your overall metabolism, and of course, your sex drive.
                                     </p>
                                 </div>
                             </div>
                             <div class="set">
-                                <a href="javascript:void(0)">3. How can I know for sure that Male Factor will work for me?
+                                <a href="javascript:void(0)">3. What are the terms of the guarantee again?
                                     <i class="fa fa-plus"></i>
                                 </a>
                                 <div class="content">
                                     <p>
-                                        We formulated Male Factor to create the greatest results for the greatest number
-                                         of people. But the only way to know for sure if it will work for you is to try it.
-                                         If you're not completely satisfied, simply return the empty bottle and we'll send you
-                                         a full refund, including shipping and handling. You can't lose!
+                                        Glad you asked. Female Factor comes with a 60 Day, 100% Money Back Guarantee.
+                                         That means if you change your mind about this investment for any reason whatsoever... Contact our 
+                                        customer support team, and you'll get an instant refund. That being said, our refund rates tend to be
+                                         extremely low... Because we only
+                                         provide high-quality supplement formulations that are backed by cutting-edge scientific studies.
                                     </p>
                                 </div>
                             </div>
                             <div class="set">
-                                <a href="javascript:void(0)">4. Where can I get Male Factor? 
+                                <a href="javascript:void(0)">4. What else can you tell me about Female Factor?
                                     <i class="fa fa-plus"></i>
                                 </a>
                                 <div class="content">
                                     <p>
-                                        That's the easy part. Simply click on the link below to request your risk-free supply today. 
+                                        Well, for one thing... Female Factor is manufactured right here in the United States,
+                                         in an FDA-compliant facility. This means your investment in our product supports American
+                                         jobs and the American economy. Also, each batch of Female Factor is independently
+                                         tested by a certified, third-party laboratory. This ensures safety and quality 
+                                        and confirms that what's on our label is actually inside each capsule. 
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="set">
+                                <a href="javascript:void(0)">5. How long will Female Factor be available?
+                                    <i class="fa fa-plus"></i>
+                                </a>
+                                <div class="content">
+                                    <p>
+                                        Our goal is certainly to keep Female Factor available forever. Especially
+                                         because we believe it can bring such powerful, life-changing results to so many people. 
+                                        That being said... Because the ingredients inside come from all over the world... And the
+                                         patented ingredients we use are in very high demand...There are frequently times when 
+                                        supply may be unavailable. Then it means we have to wait up to 3 months for more. 
+                                        That's why I do urge you to go ahead and place your order today. 
+                                        Because if there are currently supplies in stock, you should go ahead and take us up on
+                                         that risk-free order right away.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="set">
+                                <a href="javascript:void(0)">6. How do I get Female Factor?
+                                    <i class="fa fa-plus"></i>
+                                </a>
+                                <div class="content">
+                                    <p>
+                                        All you need to do is place your order from this page today. To do that, 
+                                        just move your mouse over one of the three packages see above. 
+                                        Then click on whichever of the packages is best for you. 
+                                        Once you've done that, you'll then be taken to our secure order page,
+                                         where you'll enter your order details. And as soon as you've entered your 
+                                        order, we'll begin the process of shipping out Female Factor.
+                                         Shipping takes about 3-5 business days. 
+                                        And you'll also get a receipt email containing your order summary as soon as your order is complete.
                                     </p>
                                 </div>
                             </div>
@@ -2576,416 +2632,6 @@ not have much success with them. Why should I bother trying Male Factor?
         </div>
     </section>
     <!---------------- //SECTION : 10----------------->
-
-    <script src="js/jquery.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/custom.js"></script>
-
-
-
-
-		<div id="offer-div" style="display:none" class="desktop-tables new">
-			<div class="table-section">
-				<div class="container">
-					<div class="row">
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>SAMPLER PACKAGE</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_1.svg" style="width:100%;">
-									<div class="centered">
-										<p>1 Bottle</p>
-										<h3>30 DAY SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-                                                                <!---<img class="btlpm1" src="/images/Single_Bottle_pm.png">--->
-                                                                 <img class="btlpm1" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
-
-									<div class="top-left">
-										<img src="/images/gsave40.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$49.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$49.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-								<div class="add-btns clearfix">
-									<a href="javascript:;"  onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			                                                        </div>
-							
-										
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-
-
-						<div class="col-sm-4 bestsller">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>BEST SELLER</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_2.svg" style="width:100%;">
-									<div class="centered">
-										<p>6 Bottle</p>
-										<h3>6 MONTH SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-									<!-----<img class="btlpm6" src="/images/6_Bottle_ignite_pm.png">------>
-									<img class="btlpm6" src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
-									<div class="top-left">
-										<img src="/images/gsave360.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$174.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$29.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-
-
-
-								<div class="add-btns clearfix">
-									<a href="javascript:;"  onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			</div>
-
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-
-
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>MOST POPULAR</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_3.svg" style="width:100%;">
-									<div class="centered">
-										<p>3 Bottle</p>
-										<h3>90 DAY SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-									<!-----<img class="btlpm3" src="/images/3_Bottles_pm.png">----->
-                                                                        <img class="btlpm3" src="https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png">
-
-									<div class="top-left">
-										<img src="/images/gsave150.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$117.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$39.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-
-								<div class="add-btns clearfix">
-									<a href="javascript:;"  onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-
-					</div>
-				</div>
-			</div>
-		</div>
-
-
-		<div id="offer-div2" style="display:none" class="mobile-tables">
-			<div class="table-section">
-				<div class="container">
-					<div class="row">
-
-						<div class="col-sm-4 bestsller">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>BEST SELLER</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_2.svg" style="width:100%;">
-									<div class="centered">
-										<p>6 Bottle</p>
-										<h3>6 MONTH SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-								<!---<img class="btlpm6" src="/images/6_Bottle_ignite_pm.png">-->
-			                                 	<img class="btlpm6" src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png">
-
-									<div class="top-left">
-										<img src="/images/gsave360.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$534</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$174.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$29.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-								<div class="add-btns clearfix">
-									<a href="javascript:;"  onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			</div>
-										
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-
-
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>MOST POPULAR</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_3.svg" style="width:100%;">
-									<div class="centered">
-										<p>3 Bottle</p>
-										<h3>90 DAY SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-<!-- 									<img class="btlpm3" src="/images/3_Bottles_pm.png"> -->
-									<img class="btlpm3" src="https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png">
-									<div class="top-left">
-										<img src="/images/gsave150.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$267</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$117.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$39.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								
-
-								<div class="add-btns clearfix">
-									<a href="javascript:;"  onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-
-						<div class="col-sm-4 fistbottle">
-							<div class="price-box">
-								<div class="tb-name">
-									<h3>SAMPLER PACKAGE</h3>
-								</div>
-								<div class="boder-img">
-									<img src="https://funnels.liferenu.com/images/pmbox_1.svg" style="width:100%;">
-									<div class="centered">
-										<p>1 Bottle</p>
-										<h3>30 DAY SUPPLY</h3>
-									</div>
-								</div>
-
-								<div class="bottle-img">
-<!-- 									<img class="btlpm1" src="https://funnels.liferenu.com/images/Single_Bottle_pm.png"> -->
-	                                                                <img class="btlpm1" src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487">
-
-									<div class="top-left">
-										<img src="/images/gsave40.svg">
-									</div>
-								</div>
-								<div class="price-cut">
-									<h4>Regular Price:$89</h4>
-									<div class="cut-line"></div>
-									<h3>Sale Price:$49.00</h3>
-								</div>
-								<div class="price-each">
-									<h3>$49.00 PER BOTTLE</h3>
-								</div>
-
-								<div class="free-shop clearfix">
-									<div class="left-free">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/icon-box-1.svg">
-										</div>
-										<div class="free-text">
-											<p>FREE Shipping (USA Only)</p>
-										</div>
-									</div>
-
-									<div class="right-day">
-										<div class="freeimg">
-											<img src="https://funnels.liferenu.com/images/Gurtantee.svg">
-										</div>
-										<div class="free-text">
-											<p>60 Day Money Back Guarantee</p>
-										</div>
-									</div>
-								</div>
-								<!--img class="d-block mx-auto" style="cursor:pointer; width: 100%; max-width:437px" onclick="addItemredirect('jsondata1',  '1'); openModal('vsl_optin_ns.php')" src="/images/subscribe-now-gold-1.png"-->
-
-								<div class="add-btns clearfix">
-									<a href="javascript:;"  onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			</div>
-								<div class="card-icons">
-									<img src="https://funnels.liferenu.com/images/cc-box-1.svg">
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-</div>
-<div class="reviews-widget"> 
-<div class="container">
-
-<h2>Here's What People Just Like<br>You Have To Say About MALE FACTOR </h2>                               
-
-<script type="text/javascript">
-(function e() {
-var e = document.createElement("script");
-e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
-var t = document.getElementsByTagName("script")[0];
-t.parentNode.insertBefore(e, t)
-})();
-
-</script>
-<!--<div id='yotpo-testimonials-custom-tab'></div>-->
-
-<div class="yotpo yotpo-main-widget" data-product-id="4470252208174" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url">
-
-</div>
-</div>
 		<footer>
 			<div class="container">
 				<div class="row">
