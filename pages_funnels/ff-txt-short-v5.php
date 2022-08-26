@@ -331,7 +331,8 @@ img {
     }
 
 .product-image img {
-    padding: 10px 150px;
+   padding: 10px 110px;
+    width: 100%;
 }
 /*-----------------SHOP BUUTON START---------------*/
 .btn-one {
@@ -924,7 +925,7 @@ img {
 }
 
 .bg-image-sec {
-    background-image: url(../images/BG-IMG-desktop.png);
+    background-image: url(/images/BG-IMG-desktop.png);
     background-position: center center;
     padding: 60px 0;
     background-repeat: no-repeat;
@@ -1622,7 +1623,7 @@ if(strpos($uturl, '?') !== false){
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="product-image">
-                        <img src="images/ff-txt-pro-image.png" />
+                        <img src="/images/ff-txt-pro-image.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -1845,7 +1846,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="pro-image-cls">
-                        <img src="images/ff-txt-pro-image.png" />
+                        <img src="/images/ff-txt-pro-image.png" />
                     </div>
                 </div>
             </div>
