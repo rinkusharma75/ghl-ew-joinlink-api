@@ -105,7 +105,7 @@ img {
 }
 
 .hero-title {
-    padding: 80px 0;
+    padding: 50px 0;
 }
 
     .hero-title h1 {
