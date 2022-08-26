@@ -102,6 +102,7 @@ img {
     background-image: url(/images/BG-female-factor-text-hero.png);
     background-position: center center;
     background-size: 100% 100%;
+	padding-top:60px;
 }
 
 .hero-title {
