@@ -990,6 +990,63 @@ img {
     font-weight: 300;
     line-height: 29px;
 }
+	 .my-accordian .glyphicon {
+            float: right;
+        }
+.my-accordian .panel-title a:hover {
+    text-decoration: none;
+    color: #000;
+}
+        .my-accordian
+	{
+	margin-top:60px;
+	}
+
+        .my-accordian .rotate {
+            -webkit-transform: rotate(-180deg); /* Chrome, Safari, Opera */
+            -moz-transform: rotate(-180deg); /* Firefox */
+            -ms-transform: rotate(-180deg); /* IE 9 */
+            transform: rotate(-180deg); /* Standard syntax */
+        }
+
+        .my-accordian .panel-default {
+            border-color: initial;
+        }
+
+            .my-accordian .panel-default > .panel-heading {
+                color: #333;
+                background-color: initial;
+                border-color: initial;
+            }
+
+        .my-accordian .panel {
+            border: initial;
+            border-bottom: 1px solid #E6E6E6;
+            border-radius: initial;
+        }
+
+        .my-accordian .panel-title {
+            font-size: 25px;
+            font-weight: bold;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 36px;
+	    text-align: left;	
+        }
+
+        .my-accordian .panel-body {
+            border-top: initial !important;
+        }
+
+        .my-accordian .panel-title a {
+            text-decoration: none;
+        }
+
+        .my-accordian .one-txt {
+            font-size: 18px;
+            font-weight: normal;
+            font-family: 'Montserrat', sans-serif;
+            line-height: 26px;
+        }
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
 
@@ -1229,6 +1286,9 @@ img {
             }
         }
 
+	
+	
+	
 	</style>
 
 <script>
