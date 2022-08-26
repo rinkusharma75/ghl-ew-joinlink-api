@@ -6,6 +6,9 @@ body {
     width: 100%;
     font-family: 'Montserrat', sans-serif;
 }
+	html {
+  scroll-behavior: smooth;
+}
 
 h1, h2 {
     font-family: 'Montserrat', sans-serif;
@@ -25,8 +28,9 @@ a {
     text-decoration: none;
 }
 
-    a:hover {
+   a:hover {
         color: #f9eeee;
+	    text-decoration: none;
     }
 
 img {
@@ -1498,7 +1502,7 @@ if(strpos($uturl, '?') !== false){
 While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
                             </p>-->
                             <div class="text-center">
-                                <a href="#table-section" class="btn-one">GET MALE FACTOR NOW </a>
+                                <a href="#table-section" class="btn-one">GET FEMALE FACTOR NOW </a>
 
                             </div>
                         </div>
@@ -1672,7 +1676,7 @@ While At The Same Time Optimizing Testosterone Production And Rebooting Their Me
                         </p>
                     </div>
                     <div class="btn-two-center">
-                        <a href="#" class="btn-two">GET MALE FACTOR NOW </a>
+                        <a href="#table-section" class="btn-two">GET FEMALE FACTOR NOW </a>
 
                     </div>
                 </div>
@@ -1878,7 +1882,7 @@ While At The Same Time Optimizing Testosterone Production And Rebooting Their Me
                             It also gives you an extra boost of sustainable energy that powers you through your day AND your night.
                         </p>
                         <div class="btn-two-center">
-                            <a href="#" class="btn-three">GET MALE FACTOR NOW </a>
+                            <a href="#table-section" class="btn-three">GET FEMALE FACTOR NOW </a>
 
                         </div>
                     </div>
