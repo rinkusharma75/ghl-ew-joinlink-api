@@ -2272,7 +2272,7 @@ if(strpos($uturl, '?') !== false){
     <div class="section6" id="table-section">
         <div class="container">
             <div class="row">
-		    div class="col-md-4">
+		    <div class="col-md-12">
                 <div class="title-area text-center">
 
 
