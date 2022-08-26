@@ -85,6 +85,10 @@ img {
 	{
 		width:100%;
 	}
+	.reclaim-image img {
+    padding: 5px 90px;
+    width: 100%;
+}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url(/images/BG-female-factor-text-hero.png);
@@ -1886,14 +1890,14 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/Accelerates-Muscle-Growth%20.png" />
+                        <img src="/images/Accelerates-Muscle-Growth%20.png" />
                     </div>
                 </div>
 
                 <!--  2-->
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/stamina-img.png" />
+                        <img src="/images/stamina-img.png" />
 
                     </div>
                 </div>
@@ -1924,14 +1928,14 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/testo-img.png" />
+                        <img src="/images/testo-img.png" />
                     </div>
                 </div>
 
                 <!--  4-->
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/Estrogen-img.png" />
+                        <img src="/images/Estrogen-img.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -1958,7 +1962,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="images/144y_q60t1degnb8o2e8.jpg" />
+                        <img src="/images/144y_q60t1degnb8o2e8.jpg" />
 
                     </div>
                 </div>
@@ -1993,7 +1997,7 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="images/Accelerates-Muscle-Growth%20.png" />
+                            <img src="/images/Accelerates-Muscle-Growth%20.png" />
                         </div>
                         <div class="reclaim-txt">
                             <span>Improves Muscle Tone  </span>
@@ -2012,7 +2016,7 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="images/stamina-img.png" />
+                            <img src="/images/stamina-img.png" />
 
                         </div>
 
@@ -2031,7 +2035,7 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="images/testo-img.png" />
+                            <img src="/images/testo-img.png" />
                         </div>
                         <div class="reclaim-txt">
                             <span>Restores and Boosts Testosterone Levels </span>
@@ -2051,7 +2055,7 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="images/Estrogen-img.png" />
+                            <img src="/images/Estrogen-img.png" />
                         </div>
 
                         <div class="reclaim-txt">
@@ -2069,7 +2073,7 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="images/144y_q60t1degnb8o2e8.jpg" />
+                            <img src="/images/144y_q60t1degnb8o2e8.jpg" />
 
                         </div>
                         <div class="reclaim-txt">
