@@ -826,7 +826,7 @@ img {
 }
 
 .money-text h3 {
-    font-size: 32px;
+    font-size: 30px;
     font-weight: bold;
     font-family: 'Montserrat', sans-serif;
     line-height: 46px;
