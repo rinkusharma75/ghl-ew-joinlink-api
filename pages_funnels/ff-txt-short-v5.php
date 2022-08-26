@@ -33,6 +33,10 @@ img {
     width: 100%;
     vertical-align: middle;
 }
+	header {
+    background-color: #000000;
+    padding: 20px 0px 25px;
+}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url(/images/BG-female-factor-text-hero.png);
