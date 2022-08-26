@@ -1437,52 +1437,76 @@ if(strpos($uturl, '?') !== false){
 
 		
 
-<!-------------- HERO SECTION-------------------->
+  <!-------------- HERO SECTION-------------------->
     <section class="hero-sec">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
                     <div class="deskt">
-                        <div class="hero-title">
-                            <h1>How Women Over 35 Are 
+			    
+        <div class="viedo-offer clearfix">
+            <div class="col-sm-12" id="manframs">
+                <div class="man-video clearfix">
+<div id="vidalytics_embed_cw5KMKOUG7y68q48" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<script type="text/javascript">
+(function (v, i, d, a, l, y, t, c, s) {
+    y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+    if (!vsl){vsl=function(u,cb){
+        if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+        if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+        i.getElementsByTagName("head")[0].appendChild(s);
+    };}
+    vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+})(window, document, 'Vidalytics', 'vidalytics_embed_cw5KMKOUG7y68q48', 'https://quick.vidalytics.com/embeds/t4218U2g/cw5KMKOUG7y68q48/');
+</script>
+
+
+                </div>
+		     </div>
+		 </div>
+			     </div>
+				
+				
+				<div class="mobss">
+<div id="BGjXbvLvx7aXdMfJ" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'BGjXbvLvx7aXdMfJ', 'https://quick.vidalytics.com/embeds/t4218U2g/BGjXbvLvx7aXdMfJ/player.settings.json');
+</script>
+
+
+</div>				
+            </div>
+		
+		
+			    
+                        <div class="hero-title mar-set-cls">
+                          <!--  <h1>How Men Over 30 Are
                             <br />
-                                <span>Secretly  Fighting Back Against
-                                    <br />
-                                    The Aging Process</span>, Reclaiming
-                                <br />
-                                Their Body, 
-                         
-                                 <span>Skyrocketing Both  </span>Their Energy And Their Drive...</h1>
-
+                                <span>Defying Middle Age</span>, Reclaiming Their
+                            <br />
+                                Manhood And <span>Reliving Their Youth </span></h1>
                             <p>
-                                All By Adding One Simple Habit To Their Morning Routine That Neutralizes And Eliminates The Biggest Threat Facing The Female Metabolism While At The Same Time Optimizing Their Most Important Fat Burning Hormone
-                            </p>
+                                By Adding One Simple Step To Their Morning Routine That Neutralizes Feminizing Hormones 
+While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
+                            </p>-->
                             <div class="text-center">
-                                <a href="#" class="btn-one">GET MALE FACTOR NOW </a>
+                                <a href="#table-section" class="btn-one">GET MALE FACTOR NOW </a>
 
                             </div>
                         </div>
                     </div>
-                    <div class="mobss">
-                        <div class="hero-title">
-                            <h1><strong class="hero-spnn">How Women Over 35 Are </strong>
-                                <br />
-                                <span>Secretly  Fighting Back Against The Aging Process</span>, Reclaiming Their Body, 
-                                <span>Skyrocketing Both </span>Their Energy And Their Drive...</h1>
-                            <p>
-                                By Adding One Simple Step To Their Morning Routine That Neutralizes Feminizing Hormones While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
-                            </p>
-                            <div class="text-center">
-                                <a href="#" class="btn-one">GET MALE FACTOR NOW </a>
-
-                            </div>
-                        </div>
-                    </div>
+                   
+		
                 </div>
             </div>
         </div>
     </section>
     <!-------------- //HERO SECTION------------------>
+
 
     <!---------------- SECTION : 1------------------->
     <section class="sec-2">
