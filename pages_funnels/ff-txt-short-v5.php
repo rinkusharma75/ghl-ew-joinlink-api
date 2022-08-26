@@ -882,6 +882,7 @@ img {
     background-color: #fff;
     /*border-bottom: 1px solid #ddd;*/
     display: none;
+	box-shadow:none;
 }
 
     .content p {
