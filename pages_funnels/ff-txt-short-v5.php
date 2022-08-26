@@ -1,30 +1,12 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:&display=swap');
-html {
-  scroll-behavior: smooth;
-}
+
 body {
     font-size: 16px;
     width: 100%;
     font-family: 'Montserrat', sans-serif;
 }
-   .container h2 {
-    text-align: center;
-    font-family: 'Lato';
-    line-height: 140%;
-    font-weight: 600;
-    font-size: 40px;
-}
-.term-checkout-sec {
-    background-color: #5CAE26;
-    padding: 30px 0;
-}
-.term-checkout-sec p {
-font-size: 20px;
-    color: #fff;
-    text-align: center;
-    margin-bottom: 15px;
-}
+
 h1, h2 {
     font-family: 'Montserrat', sans-serif;
 }
@@ -46,135 +28,14 @@ a {
     a:hover {
         color: #f9eeee;
     }
-              .footer-logo {
-		text-align: center;
-		margin-bottom: 23px;
-		width:100%;
-	}
-	footer {
-	   border:none !important;
-		margin: 0 !important;
-		}
-	footer {
-		background-color: #000000;
-		padding: 35px 18px 30px;
-	}
-	header {
-		background-color: #000000;
-		padding: 20px 0px 25px;
-	}
-	.logo {
-		text-align: center;
-	}
-	.copyright {
-		font-size: 92%;
-		width: 100%;
-	}
-	.copyright p {
-		font-size: 17px;
-		text-align: center;
-		color: #ffff;
-	}
-
-	.terms-list ul li {
-		display: inline-block;
-		padding: 0px 10px;
-	}
-.mar-set-cls
-	{
-		margin:auto;
-	}
-	.terms-list {
-		text-align: center;
-		width:100%;
-	}
-
-	.terms-list ul li a {
-		color: #fff;
-		font-size: 15px;
-	}
 
 img {
     width: 100%;
     vertical-align: middle;
 }
-	.bottle-img img
-	{
-	width:100%;
-	}
-	.money-back-image
-	{
-		text-align:center;
-	}
-	.accordion-button:focus
-	{
-		    box-shadow: none;
-	}
-	.accordion-button
-	{
-	color:#000;
-	}
-	
-	 .my-accordian .glyphicon {
-            float: right;
-        }
-.my-accordian .panel-title a:hover {
-    text-decoration: none;
-    color: #000;
-}
-        .my-accordian
-	{
-	margin-top:60px;
-	}
-
-        .my-accordian .rotate {
-            -webkit-transform: rotate(-180deg); /* Chrome, Safari, Opera */
-            -moz-transform: rotate(-180deg); /* Firefox */
-            -ms-transform: rotate(-180deg); /* IE 9 */
-            transform: rotate(-180deg); /* Standard syntax */
-        }
-
-        .my-accordian .panel-default {
-            border-color: initial;
-        }
-
-            .my-accordian .panel-default > .panel-heading {
-                color: #333;
-                background-color: initial;
-                border-color: initial;
-            }
-
-        .my-accordian .panel {
-            border: initial;
-            border-bottom: 1px solid #E6E6E6;
-            border-radius: initial;
-        }
-
-        .my-accordian .panel-title {
-            font-size: 25px;
-            font-weight: bold;
-            font-family: 'Montserrat', sans-serif;
-            line-height: 36px;
-	    text-align: left;	
-        }
-
-        .my-accordian .panel-body {
-            border-top: initial !important;
-        }
-
-        .my-accordian .panel-title a {
-            text-decoration: none;
-        }
-
-        .my-accordian .one-txt {
-            font-size: 18px;
-            font-weight: normal;
-            font-family: 'Montserrat', sans-serif;
-            line-height: 26px;
-        }
 /*-------------SECTIONS START------------*/
 .hero-sec {
-    background-image: url("/images/Hero-BG-image.png");
+    background-image: url(../images/BG-female-factor.png);
     background-position: center center;
     background-size: 100% 100%;
 }
@@ -193,7 +54,7 @@ img {
     }
 
         .hero-title h1 span {
-            color: #51a122;
+            color: #c91b7b;
             text-decoration: underline;
         }
 
@@ -207,21 +68,48 @@ img {
         padding: 20px 200px 50px 200px;
     }
 
-    .sec-2::after {
-content: "";
-display: flex;
-background-size: contain;
-background-image: url(/images/fenu-leave.svg);
-position: absolute;
-top: 40px;
-z-index: 999;
-right: 0;
-height: 180px;
-width: 100%;
-background-repeat: no-repeat;
-transform: rotateY(-180deg);
+.sec-2::after {
+    content: "";
+    display: flex;
+    background-size: contain;
+     background-image: url(https://funnels.liferenu.com/images/fenu-leave.svg);
+    position: absolute;
+    top: 40px;
+    z-index: 999;
+    right: 0;
+    height: 180px;
+    width: 100%;
+    background-repeat: no-repeat;
+    transform: rotateY(-180deg);
 }
 
+.product-sec::after {
+    content: "";
+    display: flex;
+    background-size: contain;
+    background-image: url(https://funnels.liferenu.com/images/fenu-leave.svg);
+    position: absolute;
+    bottom: 0;
+    z-index: 999;
+    right: 0;
+    height: 180px;
+    width: 100%;
+    background-repeat: no-repeat;
+}
+
+.money-sec::after {
+    content: "";
+    display: flex;
+    background-size: contain;
+     background-image: url(https://funnels.liferenu.com/images/fenu-leave.svg);
+    position: absolute;
+    top: 0;
+    z-index: 999;
+    right: 0;
+    height: 180px;
+    width: 100%;
+    background-repeat: no-repeat;
+}
 
 .sec-1 {
     margin: 60px 0;
@@ -251,8 +139,8 @@ transform: rotateY(-180deg);
 
 .sec-6 {
     background-color: transparent;
-    background-image: url(/images/fenu-leave.svg);
-	background-repeat: no-repeat;
+    background-image: url(https://funnels.liferenu.com/images/fenu-leave.svg);
+    background-repeat: no-repeat;
     background-position-x: center;
     background-position-y: top;
     background-size: auto;
@@ -276,15 +164,6 @@ transform: rotateY(-180deg);
 .freeimg img {
     width: 70px;
 }
-	.money-back-image-1
-	{
-	text-align:center;
-	}
-	.money-back-image-1 img
-	{
-		padding: 0 20px;
-    width: 75%;
-	}
 
 .sym-sec span {
     font-family: 'Montserrat', sans-serif;
@@ -315,7 +194,7 @@ transform: rotateY(-180deg);
 }
 
 .title-area h3 {
-    font-size: 34px;
+    font-size: 36px;
     font-weight: bold;
     line-height: 52px;
     color: #262626;
@@ -400,27 +279,23 @@ transform: rotateY(-180deg);
 }
 
     .pro-text p strong {
-        color: #51a122;
+        color: #c91b7b;
     }
 
 .product-image img {
-    padding: 10px 110px;
-    width: 100%;
+    padding: 10px 150px;
 }
-	
-
-	
 /*-----------------SHOP BUUTON START---------------*/
 .btn-one {
     font-size: 18px;
     color: #FFF;
     font-weight: bold;
-    text-decoration: none !important;
+    text-decoration: none;
     font-style: normal;
     font-family: 'Montserrat', sans-serif;
     border-radius: 10px;
     border: 2px solid transparent;
-    background-color: #51a122;
+    background-color: #c91b7b;
     padding: 15px 25px;
     display: inline-block;
 }
@@ -429,12 +304,12 @@ transform: rotateY(-180deg);
     font-size: 18px;
     color: #FFF;
     font-weight: bold;
-    text-decoration: none !important;
+    text-decoration: none;
     font-style: normal;
     font-family: 'Montserrat', sans-serif;
     border-radius: 10px;
     border: 2px solid transparent;
-    background-color: #51a122;
+    background-color: #c91b7b;
     padding: 15px 25px;
     display: inline-block;
     line-height: 26px;
@@ -445,12 +320,12 @@ transform: rotateY(-180deg);
     font-size: 18px;
     color: #FFF;
     font-weight: bold;
-    text-decoration: none !important;
+    text-decoration: none;
     font-style: normal;
     font-family: 'Montserrat', sans-serif;
     border-radius: 10px;
     border: 2px solid transparent;
-    background-color: #51a122;
+    background-color: #c91b7b;
     padding: 15px 25px;
     display: inline-block;
     line-height: 26px;
@@ -461,7 +336,7 @@ transform: rotateY(-180deg);
     font-size: 18px;
     color: #FFF;
     font-weight: 700;
-    text-decoration: none !important;
+    text-decoration: none;
     font-style: normal;
     font-family: 'Lato', sans-serif;
     border-radius: 10px;
@@ -483,12 +358,12 @@ transform: rotateY(-180deg);
 }
 
 .green-color-span {
-    color: #51a122;
+    color: #c91b7b;
     font-weight: 600;
 }
 
 .green-spnn {
-    color: #51a122;
+    color: #c91b7b;
     font-weight: bold;
 }
 
@@ -607,7 +482,7 @@ transform: rotateY(-180deg);
 }
 
 .ggrn-color {
-    color: #51a122;
+    color: #c91b7b;
 }
 
 .bottle-img {
@@ -651,14 +526,14 @@ transform: rotateY(-180deg);
     position: absolute;
     top: 19%;
     left: 20%;
-    border: 2px solid #51a122;
+    border: 2px solid #ee2b98;
     width: 61%;
     transform: rotate(-4deg);
     text-align: center;
 }
 
 .price-cut h3 {
-    color: #51a122;
+    color: #ee2b98;
     text-align: center;
     font-weight: 800;
     font-size: 24px;
@@ -666,7 +541,7 @@ transform: rotateY(-180deg);
 }
 
 .price-each {
-    background: #51a122;
+    background: #ee2b98;
     padding: 12px 0px;
 }
 
@@ -683,33 +558,7 @@ transform: rotateY(-180deg);
     margin: 0 auto;
     margin-bottom: 30px;
 }
-.product-sec::after {
-    content: "";
-    display: flex;
-    background-size: contain;
-    background-image: url(/images/fenu-leave.svg);
-    position: absolute;
-    bottom: 0;
-    z-index: 0;
-    left: 0;
-    height: 180px;
-    width: 180px;
-    background-repeat: no-repeat;
-}
 
-.money-sec::after {
-    content: "";
-    display: flex;
-    background-size: contain;
-     background-image: url(/images/fenu-leave.svg);
-    position: absolute;
-    top: 0;
-    z-index: 999;
-    right: 0;
-    height: 180px;
-    width: 100%;
-    background-repeat: no-repeat;
-}
 .left-free {
     width: 50%;
     float: left;
@@ -729,7 +578,7 @@ transform: rotateY(-180deg);
     }
 
 .grn-color {
-    color: #51a122;
+    color: #c91b7b;
     font-weight: 600;
 }
 
@@ -874,7 +723,7 @@ transform: rotateY(-180deg);
     }
 
 .green-txtt {
-    color: #51a122;
+    color: #c91b7b;
     font-weight: 900;
     text-decoration: underline;
 }
@@ -912,12 +761,11 @@ transform: rotateY(-180deg);
 }
 
 .money-back-image img {
-    padding: 0 20px;
-    width: 90%;
+    padding: 0 100px;
 }
 
 .money-text h3 {
-    font-size: 30px;
+    font-size: 32px;
     font-weight: bold;
     font-family: 'Montserrat', sans-serif;
     line-height: 46px;
@@ -963,7 +811,7 @@ transform: rotateY(-180deg);
         }
 
         .set > a.active {
-            background-color: #51a122;
+            background-color: #c91b7b;
             color: #fff;
             border-radius: 30px;
         }
@@ -976,7 +824,7 @@ transform: rotateY(-180deg);
     }
 
     .set a .fa-plus {
-        background-image: linear-gradient(61deg, #51a122 9%, rgba(115, 219, 54, 0.82) 51%, #51a122 93%);
+       background-color:#c91b7b;
         color: #fff;
         border-radius: 20px;
         padding: 3px 5px;
@@ -986,7 +834,6 @@ transform: rotateY(-180deg);
     background-color: #fff;
     /*border-bottom: 1px solid #ddd;*/
     display: none;
-  box-shadow: none;
 }
 
     .content p {
@@ -1001,7 +848,7 @@ transform: rotateY(-180deg);
 .faqs-sec .title-area h2 {
     font-size: 35px;
     font-weight: 800;
-    color: #51a122;
+    color: #c91b7b;
 }
 
 .faqs-sec .title-area {
@@ -1028,7 +875,7 @@ transform: rotateY(-180deg);
 }
 
 .bg-image-sec {
-    background-image: url("/images/BG-IMG-desktop.png");
+    background-image: url(../images/BG-IMG-desktop.png);
     background-position: center center;
     padding: 60px 0;
     background-repeat: no-repeat;
@@ -1052,7 +899,7 @@ transform: rotateY(-180deg);
 }
 
 .sto-heading {
-    color: #51a122;
+    color:#c91b7b;
     font-weight: 600;
 }
 
@@ -1108,11 +955,11 @@ transform: rotateY(-180deg);
         }
 
 .grn-txxt {
-    color: #51a122;
+    color: #c91b7b;
 }
 
 .grn-txxt-cls {
-    color: #51a122;
+    color: #c91b7b;
     font-weight: 600;
 }
 
@@ -1120,7 +967,6 @@ transform: rotateY(-180deg);
 
 .reclaim-image img {
     padding: 5px 90px;
-	width:100%;
 }
 
 .grn-box-cls {
@@ -1144,57 +990,15 @@ transform: rotateY(-180deg);
     font-weight: 300;
     line-height: 29px;
 }
-	 .mob-boxx .reclaim-boxx {
-            border: solid 1px #cacaca;
-            background-color: #fff;
-            padding: 20px 0;
-            border-radius: 10px;
-            box-shadow: 0px 0px 45px #cacacab3;
-            margin: 0 5px 35px 5px;
-        }
-
-        .mob-boxx .reclaim-image img {
-            padding: 5px 20px;
-        }
-
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
-	.flex-cls{
-	display:flex;
-	flex-wrap:wrap;
-		flex-direction:row;
-	}
-.flex-cls .col-md-6:nth-child(3){
-	order:4;
-	}
+
     .tbl-bdr {
         overflow-y: auto;
     }
-	.mob-heading
-	{
-		    overflow-x: hidden;
-	}
-	 .mob-boxx .grn-box-cls {
-                width: 90%;
-                margin-top: 0px;
-                box-shadow: 0px 0px 45px #cacaca52;
-                border-radius: 10px;
-            }
 
-            .mob-heading  .title-area h2 {
-                font-size: 26px;
-                font-weight: 900;
-                line-height: 40px;
-                color: #262626;
-                padding: 0 35px;
-            }
-	
-.pro-image-cls img
-	{
-		width:100%;
-	}
     .bg-image-sec {
-        background-image: url(/images/BG-IMG-mobile.png);
+        background-image: url(../images/BG-IMG-mobile.png);
         background-position: center center;
         padding: 60px 0;
         background-repeat: no-repeat;
@@ -1227,8 +1031,8 @@ transform: rotateY(-180deg);
     }
 
     .mobss .hero-title h1 {
-        font-size: 30px;
-        line-height:45px;
+        font-size: 24px;
+        line-height:35px;
         font-weight: 800;
         font-family: 'Montserrat', sans-serif;
         color: #fff;
@@ -1237,7 +1041,8 @@ transform: rotateY(-180deg);
     }
 
     .mobss .hero-spnn {
-        color: #51a122;
+        color: #c91b7b;
+            font-size: 24px;
     }
 
     .hero-title p {
@@ -1348,8 +1153,8 @@ transform: rotateY(-180deg);
         content: "";
         display: flex;
         background-size: contain;
-       background-image: url(/images/fenu-leave.svg);
-	    position: absolute;
+       background-image: url(https://funnels.liferenu.com/images/fenu-leave.svg);
+        position: absolute;
         top: -150px;
         z-index: 999;
         left: 0;
@@ -1384,22 +1189,16 @@ transform: rotateY(-180deg);
         }
 
     .hero-sec {
-        background-image: url(/images/Hero-bg-mobile.png);
+        background-image: url(../images/ff-short-mobile-BG.png);
         background-position: center center;
         background-size: 100% 100%;
     }
 
     .hero-title {
-        padding: 80px 0 80px 0;
+        padding: 150px 0 50px 0;
     }
-	.reclaim-image img {
-    padding: 5px 10px;
-    width: 100%;
-    margin-bottom: 15px;
-    margin-top: 15px;
-	}
-	
-	}
+}
+
 	</style>
 
 <script>
@@ -1488,24 +1287,25 @@ if(strpos($uturl, '?') !== false){
 			</div>
 		</header>
 
-		
-
-
-
-    <!-------------- HERO SECTION-------------------->
+		  <!-------------- HERO SECTION-------------------->
     <section class="hero-sec">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
                     <div class="deskt">
                         <div class="hero-title">
-                            <h1>How Men Over 30 Are
+                            <h1>How Women Over 35 Are 
                             <br />
-                                <span>Defying Middle Age</span>, Reclaiming Their
-                            <br />
-                                Manhood And <span>Reliving Their Youth </span></h1>
+                                <span>Secretly  Fighting Back Against
+                                    <br />
+                                    The Aging Process</span>, Reclaiming
+                                <br />
+                                Their Body, 
+                         
+                                 <span>Skyrocketing Both  </span>Their Energy And Their Drive...</h1>
+
                             <p>
-                                By Adding One Simple Step To Their Morning Routine That Neutralizes Feminizing Hormones While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
+                                All By Adding One Simple Habit To Their Morning Routine That Neutralizes And Eliminates The Biggest Threat Facing The Female Metabolism While At The Same Time Optimizing Their Most Important Fat Burning Hormone
                             </p>
                             <div class="text-center">
                                 <a href="#" class="btn-one">GET MALE FACTOR NOW </a>
@@ -1515,11 +1315,10 @@ if(strpos($uturl, '?') !== false){
                     </div>
                     <div class="mobss">
                         <div class="hero-title">
-                            <h1><strong class="hero-spnn">How Men Over 30 Are</strong>
+                            <h1><strong class="hero-spnn">How Women Over 35 Are </strong>
                                 <br />
-                                <span>Defying Middle Age</span>, Reclaiming Their
-                           
-                            Manhood And <span>Reliving Their Youth </span></h1>
+                                <span>Secretly  Fighting Back Against The Aging Process</span>, Reclaiming Their Body, 
+                                <span>Skyrocketing Both </span>Their Energy And Their Drive...</h1>
                             <p>
                                 By Adding One Simple Step To Their Morning Routine That Neutralizes Feminizing Hormones While At The Same Time Optimizing Testosterone Production And Rebooting Their Metabolism
                             </p>
@@ -1539,13 +1338,11 @@ if(strpos($uturl, '?') !== false){
     <section class="sec-2">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>The Problem of low Testosterone</h2>
-                    <h3>Did You Know an Estimated 1 in 4 Men Over 30 Have Low T?</h3>
+                    <h3>Did You Know That The Real Reason Why Women Struggle To Lose Weight, Lose Their Energy And Age Faster Than They Should Is All Due To One Single Hormone? </h3>
                     <span>HERE'S THE PROBLEM....</span>
                 </div>
-		    </div>
             </div>
             <div class="row">
                 <div class="deskt">
@@ -1555,13 +1352,13 @@ if(strpos($uturl, '?') !== false){
                                 <td class="top-td">
                                     <div class="diss-flex">
                                         <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                        <p class="list-para">After Age 30, Most Men Begin To Experience a Gradual Decline in Testosterone </p>
+                                        <p class="list-para">After Age 30, Most Women Begin To Experience a Gradual Decline in One of Their Most  Important Metabolic Hormones... Testosterone.   </p>
                                     </div>
                                 </td>
                                 <td class="top-td-rgt">
                                     <div class="diss-flex">
                                         <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                        <p class="list-para">Low testosterone affects 25% of men aged 30 and older</p>
+                                        <p class="list-para">Low Testosterone Results In A Slowing Down Of The Female Metabolism.</p>
                                     </div>
                                 </td>
                             </tr>
@@ -1569,13 +1366,13 @@ if(strpos($uturl, '?') !== false){
                                 <td class="left-td">
                                     <div class="diss-flex">
                                         <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                        <p class="list-para">Low testosterone affects 40% of men aged 45 and older </p>
+                                        <p class="list-para">Low Testosterone Leads To a Loss of Muscle Tone And A Reduction In Bone Density. </p>
                                     </div>
                                 </td>
                                 <td class="right-td">
                                     <div class="diss-flex">
                                         <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                        <p class="list-para">Most People Believe Low T Only Applies to "OLDER MEN" (Not True)</p>
+                                        <p class="list-para">Most People Believe Low T Only Applies to Men. (Not True).</p>
                                     </div>
                                 </td>
                             </tr>
@@ -1584,40 +1381,23 @@ if(strpos($uturl, '?') !== false){
                                     <div class="diss-flex">
                                         <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
                                         <p class="list-para">
-                                            The Standard American Diet (SAD) has Created an Increase in Estrogen and
-                                     a Decrease in Testosterone in our Male Population
+                                            Our Modern Fast-Paced Lifestyles Lead To An Increase In Chronic Stress And The Testosterone Killing Hormone Cortisol.
                                         </p>
                                     </div>
                                 </td>
-                                <td class="right-td">
+                                <td class="right-td right-td-btm">
                                     <div class="diss-flex">
                                         <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                        <p class="list-para">Excess Estrogen in the Male Body Blocks the Ability for Us to Make and Use Testosterone </p>
+                                        <p class="list-para">Too Much Cortisol Blocks Your Ability To Make And Use Testosterone. </p>
                                     </div>
                                 </td>
                             </tr>
-                            <tr>
-                                <td class="left-td">
-                                    <div class="diss-flex">
-                                        <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                        <p class="list-para">Excess Estrogen in the Male Body Blocks the Ability for Us to Make and Use Testosterone</p>
-                                    </div>
-                                </td>
-                                <td class="right-td-btm" rowspan="2">
-                                    <div class="diss-flex">
-                                        <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                        <p class="list-para">
-                                            Medications, Metabolic Disorders (Pre-diabetes, Type 1 and Type 2 Diabetes), Short or Long Term Illness, Injury, Alcohol Abuse, Sleep Apnea,
-                                     Delayed Puberty, Inflammatory Conditions and Other Medical Conditions Are All Causes of LOW T.
-                                        </p>
-                                    </div>
-                                </td>
-                            </tr>
+
                             <tr>
                                 <td class="left-td-btm">
                                     <div class="diss-flex">
                                         <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                        <p class="list-para">Increased Environmental Stress Is Causing in an Increase in Cortisol Levels Which Suppresses Testosterone Production</p>
+                                        <p class="list-para">The Female Metabolism Is More Prone To Store Fat, And The Combination Of Increased Cortisol And Low Testosterone Makes It Worse.</p>
                                     </div>
                                 </td>
 
@@ -1630,61 +1410,53 @@ if(strpos($uturl, '?') !== false){
                         <li>
                             <div class="diss-flex">
                                 <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                <p class="list-para">After Age 30, Most Men Begin To Experience a Gradual Decline in Testosterone </p>
+                                <p class="list-para">After Age 30, Most Women Begin To Experience a Gradual Decline in 
+                                    One of Their Most  Important Metabolic Hormones...Testosterone.   </p>
                             </div>
                         </li>
                         <li>
                             <div class="diss-flex">
                                 <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                <p class="list-para">Low testosterone affects 25% of men aged 30 and older</p>
+                                <p class="list-para">Low Testosterone Results In A Slowing Down Of The Female Metabolism.</p>
                             </div>
                         </li>
                         <li>
                             <div class="diss-flex">
                                 <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                <p class="list-para">Low testosterone affects 40% of men aged 45 and older </p>
+                                <p class="list-para">Low Testosterone Leads To a Loss of Muscle Tone And A Reduction In Bone Density. </p>
                             </div>
                         </li>
                         <li>
                             <div class="diss-flex">
                                 <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                <p class="list-para">Most People Believe Low T Only Applies to "OLDER MEN" (Not True)</p>
-                            </div>
-                        </li>
-                        <li>
-                            <div class="diss-flex">
-                                <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                <p class="list-para">
-                                    The Standard American Diet (SAD) has Created an Increase in Estrogen and a Decrease in Testosterone in our Male Population
-                                </p>
-                            </div>
-                        </li>
-                        <li>
-                            <div class="diss-flex">
-                                <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                <p class="list-para">Excess Estrogen in the Male Body Blocks the Ability for Us to Make and Use Testosterone</p>
+                                <p class="list-para">Most People Believe Low T Only Applies to Men. (Not True).</p>
                             </div>
                         </li>
                         <li>
                             <div class="diss-flex">
                                 <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
                                 <p class="list-para">
-                                    Excess Estrogen in the Male Body Blocks the Ability for Us to Make and Use Testosterone
+                                    Our Modern Fast-Paced Lifestyles Lead To An 
+                                    Increase In Chronic Stress And The Testosterone Killing Hormone Cortisol.
                                 </p>
                             </div>
                         </li>
                         <li>
                             <div class="diss-flex">
                                 <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                <p class="list-para">Medications, Metabolic Disorders (Pre-diabetes, Type 1 and Type 2 Diabetes), Short or Long Term Illness, Injury, Alcohol Abuse, Sleep Apnea, Delayed Puberty, Inflammatory Conditions and Other Medical Conditions Are All Causes of LOW T.</p>
+                                <p class="list-para">Too Much Cortisol Blocks Your Ability To Make And Use Testosterone.</p>
                             </div>
                         </li>
                         <li>
                             <div class="diss-flex">
                                 <span class="circle-cls"><i class="fa fa-circle" aria-hidden="true"></i></span>
-                                <p class="list-para">Increased Environmental Stress Is Causing in an Increase in Cortisol Levels Which Suppresses Testosterone Production</p>
+                                <p class="list-para">
+                                    The Female Metabolism Is More Prone To Store Fat, And The Combination Of Increased Cortisol And Low Testosterone Makes It Worse.
+                                </p>
                             </div>
                         </li>
+
+
                     </ul>
                 </div>
             </div>
@@ -1699,7 +1471,8 @@ if(strpos($uturl, '?') !== false){
             <div class="row">
                 <div class="col-md-12">
                     <div class="promote-info">
-                        <h3>Promoting healthy testosterone is a lifelong commitment that will help improve the health of virtually every inch of your body and keep you safe as you age.</h3>
+                        <h3>Promoting Healthy Testosterone In Women Is The Key To Aging In Reverse, Re-Igniting Your Drive And Achieving 
+                            The Body Of Your Dreams At Any Age, And With The Energy, You Need To Enjoy It...</h3>
                     </div>
                 </div>
 
@@ -1708,23 +1481,20 @@ if(strpos($uturl, '?') !== false){
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="product-image">
-                        <img src="/images/Single_bottle_pro-image.png" />
+                        <img src="images/ff-txt-pro-image.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="pro-text">
                         <p>
-                            <strong>MALE FACTOR </strong>by LIFERENU is a thoroughly research-backed blend of natural herbs,
-                                 vitamins, and minerals that are clinically proven to help improve the production
-                                 of testosterone while lowering estrogen.
+                            <strong>FEMALE FACTOR   </strong>by LIFERENU is a thoroughly research-backed blend of natural herbs, vitamins, and minerals clinically proven to help improve testosterone production while lowering cortisol. 
                         </p>
                         <p>
-                            <strong>MALE FACTOR </strong>has been used by 10,000's to increase testosterone,
-                                 improve strength and stamina, decrease estrogen and boost mood and energy.
+                            <strong>Over 25,374 women have used FEMALE FACTOR   </strong>hto increase testosterone, lose fat, reignite their energy, rekindle their sex drive, boost their stamina, decrease cortisol and enhance their mood. 
                         </p>
                     </div>
                     <div class="btn-two-center">
-                        <a href="#table-section" class="btn-two">GET MALE FACTOR NOW </a>
+                        <a href="#" class="btn-two">GET MALE FACTOR NOW </a>
 
                     </div>
                 </div>
@@ -1741,25 +1511,23 @@ if(strpos($uturl, '?') !== false){
     <section class="sec-3">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
-                    <h2>The Symptoms of LOW T</h2>
+                    <h2>The Symptoms of LOW Female  T</h2>
                     <h3>Signs that LOW T May Be Your Problem</h3>
                     <span>SYMPTOMS OF LOW T MAY INCLUDE...</span>
                 </div>
-		    </div>
             </div>
             <div class="row">
                 <div class="col-md-3">
                     <div class="sym-sec">
                         <img src="https://secure.liferenu.com/images/fat%201.svg" />
                         <br />
-                        <span>Increased Body Fat
+                        <span>Uncontrollable Weight Gain, 
                             <br />
-                            and Belly Fat </span>
+                            Especially Around Your Belly, Hips, And Thighs </span>
                     </div>
                 </div>
-                <div class="col-md-3">
+                <!--  <div class="col-md-3">
                     <div class="sym-sec">
                         <img src="https://secure.liferenu.com/images/fitness%201.svg" />
                         <br />
@@ -1768,6 +1536,66 @@ if(strpos($uturl, '?') !== false){
                             Training </span>
                     </div>
                 </div>
+                -->
+                <div class="col-md-3">
+                    <div class="sym-sec">
+                        <img src="https://secure.liferenu.com/images/stomach.svg" />
+                        <br />
+
+                        <span>Loss of Energy And
+                            <br />
+                            A Lack Of Stamina</span>
+                    </div>
+                </div>
+                <!--  <div class="col-md-3">
+                    <div class="sym-sec">
+                        <img src="https://secure.liferenu.com/images/depression.svg" />
+                        <br />
+                       <span>Loss of Muscle 
+                            <br />
+                            Tone And Definition</span>
+                    </div>
+                </div>-->
+                <div class="col-md-3">
+                    <div class="sym-sec">
+                        <img src="https://secure.liferenu.com/images/disappointed%201.svg" />
+                        <br />
+                        <span>Dry, Flaky, and 
+                            <br />
+                            Cracking Skin</span>
+                    </div>
+                </div>
+                <!-- <div class="col-md-3">
+                    <div class="sym-sec">
+                        <img src="https://secure.liferenu.com/images/Group.svg" />
+                        <br />
+                        <span>Infertility</span>
+                    </div>
+                </div>
+                -->
+
+
+                <div class="col-md-3">
+                    <div class="sym-sec">
+                        <img src="https://secure.liferenu.com/images/arm%201.svg" />
+                        <br />
+                        <span>Loss of Muscle 
+                            <br />
+                            Tone And Definition</span>
+                    </div>
+                </div>
+
+                <!--<div class="col-md-3">
+                    <div class="sym-sec">
+                        <img src="https://secure.liferenu.com/images/Group-2.svg" />
+                        <br />
+                        <span>Large Breasts in Men Sometimes Accompanied by Breast Discomfort</span>
+                    </div>
+                </div>-->
+
+
+
+
                 <div class="col-md-3">
                     <div class="sym-sec">
                         <img src="https://secure.liferenu.com/images/insomnia%20(2)%201.svg" />
@@ -1780,43 +1608,11 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-3">
                     <div class="sym-sec">
-                        <img src="https://secure.liferenu.com/images/stomach.svg" />
-                        <br />
-
-                        <span>Fewer Spontaneous<br />
-                            Erections (ie: morning wood)</span>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="sym-sec">
-                        <img src="https://secure.liferenu.com/images/depression.svg" />
-                        <br />
-                        <span>Impotence</span>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="sym-sec">
-                        <img src="https://secure.liferenu.com/images/disappointed%201.svg" />
-                        <br />
-                        <span>Erectile Dysfunction
-                            <br />
-                            (ED)</span>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="sym-sec">
-                        <img src="https://secure.liferenu.com/images/Group.svg" />
-                        <br />
-                        <span>Infertility</span>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="sym-sec">
                         <img src="https://secure.liferenu.com/images/Trouble-Sleeping.svg" />
                         <br />
                         <span>Trouble Getting Into Deep
                             <br />
-                            Sleep or Sleeping Through the Nigh</span>
+                            Sleep or Sleeping Through the Night</span>
                     </div>
                 </div>
                 <div class="col-md-3">
@@ -1839,26 +1635,11 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-3">
                     <div class="sym-sec">
-                        <img src="https://secure.liferenu.com/images/arm%201.svg" />
-                        <br />
-                        <span>Reduced Muscle Size<br />
-                            and Strength</span>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="sym-sec">
                         <img src="https://secure.liferenu.com/images/Group-1.svg" />
                         <br />
                         <span>Decreased Bone Density
                             <br />
                             or Loss of Height</span>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="sym-sec">
-                        <img src="https://secure.liferenu.com/images/Group-2.svg" />
-                        <br />
-                        <span>Large Breasts in Men Sometimes Accompanied by Breast Discomfort</span>
                     </div>
                 </div>
                 <div class="col-md-3">
@@ -1885,50 +1666,45 @@ if(strpos($uturl, '?') !== false){
     <section class="bg-image-sec">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
-                    <h2><strong class="ggrn-color">MALE FACTOR</strong>  Starts Where  Most
+                    <h2><strong class="ggrn-color">FEMALE FACTOR </strong>Starts Where Most 
                         <br />
-                        Testosterone Supplements End</h2>
-			    </div>
+                        Female Metabolism Supplements End</h2>
+
                 </div>
             </div>
             <div class="row">
                 <div class="col-md-6">
                     <div class="male-info">
                         <p>
-                            Having healthy testosterone levels is rarely about how much testosterone you're making.
-     Instead, it's about how much testosterone you're keeping.
+                            Healthy testosterone levels are rarely about how much testosterone you're making, especially for women. 
+                            Instead, it's about how much testosterone you're keeping and how much you can actually use.
                         </p>
 
                         <p>
-                            And as we age, competing hormones like estrogen and enzymes like aromatase begin to 
-      hack away at your ability to make and use testosterone resulting in a loss of muscle mass, 
-      weight gain, low energy levels, and a lack of drive.
+                            As you age, competing hormones begin to hack away at your ability to make and use testosterone, resulting in unwanted weight gain, low energy levels, loss of muscle tone, and a lack of drive. 
                         </p>
 
                         <p>
-                            MALE FACTOR was specifically made to stimulate your natural testosterone
-         production while blocking the effects of competing hormones.
+                            <strong>FEMALE FACTOR </strong>was specifically formulated to stimulate your natural female testosterone production while at the same time blocking the harmful effects of cortisol.
                         </p>
 
                         <p>
-                            It's a natural blend of proven vitamins, minerals, and herbs designed to optimize 
-    hormonal function, improve muscle size and strength and maximize sleep and recovery.
+                            It's a natural blend of proven vitamins, minerals, and herbs designed to optimize hormonal function, improve muscle tone, melt away fat, boost your energy and enhance sleep. 
                         </p>
 
                         <p>
-                            It also gives you an extra boost of sustainable energy that you can use to power through your day AND your night.
+                            It also gives you an extra boost of sustainable energy that powers you through your day AND your night.
                         </p>
                         <div class="btn-two-center">
-                            <a href="#table-section" class="btn-three">GET MALE FACTOR NOW </a>
+                            <a href="#" class="btn-three">GET MALE FACTOR NOW </a>
 
                         </div>
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="pro-image-cls">
-                        <img src="/images/Single_bottle_pro-image.png" />
+                        <img src="images/ff-txt-pro-image.png" />
                     </div>
                 </div>
             </div>
@@ -1940,125 +1716,115 @@ if(strpos($uturl, '?') !== false){
     <section class="reclaim-sec deskt">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
-                    <h2>Reclaim Your Life And Your
+                    <h2>Reclaim Your Life, Your Youth,  And Achieve 
                         <br />
-                        Manhood With <strong class="grn-txxt">MALE FACTOR</strong></h2>
-                    <h3>Naturally Boosts Your Energy and Mental Clarity </h3>
-                    <span><strong class="grn-txxt-cls">MALE FACTOR </strong>was specifically designed to boost male energy without mid-day
-                         slumps, end-of-day crashes or giving you the jitters. Instead, it works by 
-                        restoring and protecting healthy testosterone. Nature's ultimate energy source.</span>
+                        Your  Dream Body With  <strong class="grn-txxt">FEMALE FACTOR</strong></h2>
+                    <h3>Naturally Boosts Your Energy and Mental Clarity   </h3>
+                    <span><strong class="grn-txxt-cls">FEMALE FACTOR  </strong>was specifically designed to boost your energy without mid-day slumps, end-of-day crashes, or giving you the jitters. Instead, 
+                        it works by restoring and protecting your testosterone. Nature's ultimate energy source.</span>
                 </div>
-		    </div>
             </div>
-            <div class="row align-items-center  flex-cls">
+            <div class="row align-items-center">
                 <!--   1-->
                 <div class="col-md-6">
                     <div class="reclaim-txt">
-                        <span>Accelerates Muscle Growth </span>
+                        <span>Improves Muscle Tone </span>
                         <p>
-                            There's nothing that says I'm in control of my life more than strong, 
-                            healthy muscle. And <strong class="sto-heading">MALE FACTOR </strong>delivers by rebooting testosterone 
-                            production and blocking feminizing hormones.
+                            Nothing says I'm a vibrant, healthy woman who is in control of my life more than a tight,
+                             toned, and healthy body. And 
+                            <strong class="sto-heading">FEMALE  FACTOR </strong>delivers by rebooting your natural testosterone production and
+                             blocking the negative metabolism slowing effects of cortisol.
                         </p>
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="/images/Accelerates-Muscle-Growth%20.png" />
+                        <img src="images/Accelerates-Muscle-Growth%20.png" />
                     </div>
                 </div>
 
                 <!--  2-->
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="/images/stamina-img.png" />
+                        <img src="images/stamina-img.png" />
 
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-txt">
-                        <span>Boosts Stamina </span>
+                        <span>Boosts Stamina   </span>
                         <p>
-                            What good is boundless energy and rock-hard muscle if you don't have
-                             the stamina and endurance to use it? We've got you covered. Studies
-                             show that the ingredients in<strong class="sto-heading"> MALE FACTOR  </strong>boost stamina and performance both in and out of the bedroom. 
+                            What good is boundless energy and a lean, toned body if you don't have the stamina and endurance to use it? 
+                            <strong class="sto-heading">FEMALE  FACTOR  </strong>has you covered. Studies show that the ingredients in
+                             <strong class="sto-heading">FEMALE  FACTOR  </strong>
+                            boost your stamina and keeps you going strong all day long.
                         </p>
                     </div>
                 </div>
-		    
-		    
-		    </div>
-
-		      <div class="row align-items-center  flex-cls">
 
                 <!--  3-->
                 <div class="col-md-6">
                     <div class="reclaim-txt">
-                        <span>Restores and Boosts Testosterone Levels </span>
+                        <span>Restores Healthy Testosterone Levels </span>
                         <p>
-                            First,<strong class="sto-heading"> MALE FACTOR </strong>reverses the conditions causing the 
-                            suppression of testosterone production. Then <strong class="sto-heading">MALE FACTOR  </strong>kicks the 
-                            testes in to start producing the level of testosterone your body needs to 
-                            perform effectively and starts working to rebuild lost muscle while burning 
-                            fat and restoring your energy and drive.  
+                            First,<strong class="sto-heading"> FEMALE  FACTOR </strong>is NOT a testosterone booster. 
+                            Instead, it was designed to help restore normal, healthy female testosterone production 
+                            by blocking the negative effects of cortisol. In doing so, 
+                             <strong class="sto-heading">FEMALE  FACTOR  </strong>ramps up your metabolism, resulting in faster and more sustainable fat loss, 
+                            better muscle tone, abundant energy, an improved mood, and a stronger, more consistent sex drive.
                         </p>
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="/images/testo-img.png" />
+                        <img src="images/testo-img.png" />
                     </div>
                 </div>
 
                 <!--  4-->
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="/images/Estrogen-img.png" />
+                        <img src="images/Estrogen-img.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-txt">
-                        <span>Eliminates Excess Estrogen Naturally </span>
+                        <span>Eliminates Excess Cortisol Naturally </span>
                         <p>
-                            Excess estrogen blocks the ability of your body 
-                            to make and use testosterone.<strong class="sto-heading"> MALE FACTOR </strong>goes to work to
-                             rid the body of excess estrogen so the body can effectively 
-                            use its existing testosterone. 
+                            Excess cortisol blocks your ability to make and use testosterone. 
+                            <strong class="sto-heading">FEMALE  FACTOR </strong>goes to work to rid your 
+                            body of excess cortisol so the body can effectively make and use its existing testosterone.  
                         </p>
                     </div>
                 </div>
-			      </div>
-<div class="row align-items-center ">
+
                 <!-----------5----------->
                 <div class="col-md-6">
                     <div class="reclaim-txt">
-                        <span>Restores Bedroom Performance </span>
+                        <span>Restores Bedroom Performance  </span>
                         <p>
-                            Erectile dysfunction is a huge problem for men with Low T 
-                            and many times affects relationships with the wife in a major way.
-                             With<strong class="sto-heading"> MALE FACTOR</strong>, you can now restore bedroom performance to satisfy
-                             your wife in the most intimate way. 
+                            Low sex drive is a huge problem for women with Low T and often affects relationships significantly. With 
+                            <strong class="sto-heading">FEMALE  FACTOR</strong>, you can 
+                            restore bedroom performance to satisfy your partner in the most intimate ways. 
                         </p>
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="reclaim-image">
-                        <img src="/images/144y_q60t1degnb8o2e8.jpg" />
+                        <img src="images/144y_q60t1degnb8o2e8.jpg" />
 
                     </div>
                 </div>
 
             </div>
-		    
+
             <div class="row">
                 <div class="col-md-12">
                     <div class="grn-box-cls">
                         <p>
-                            Make sure you get <strong class="sto-pink">FEMALE FACTOR</strong> for her to experience even more satisfaction.
-                            She will thank you for it! I guarantee It! As women age, they have difficulty
-                            having an orgasm.<strong class="sto-pink">  FEMALE FACTOR</strong> solves this!
+                            Make sure you also get  <strong class="sto-pink">MALE  FACTOR</strong> for even more satisfaction. He will thank you for it! I guarantee It! As men age, they have difficulty achieving erections and staying hard. 
+                            <strong class="sto-pink">MALE FACTOR</strong> solves this!
                         </p>
                     </div>
                 </div>
@@ -2066,17 +1832,44 @@ if(strpos($uturl, '?') !== false){
         </div>
     </section>
 
-<section class="reclaim-sec mob-heading mobss">
+    <style>
+        .mob-boxx .reclaim-boxx {
+            border: solid 1px #cacaca;
+            background-color: #fff;
+            padding: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0px 0px 45px #cacacab3;
+            margin: 0 15px 35px 15px;
+        }
+
+        .mob-boxx .reclaim-image img {
+            padding: 5px 20px;
+        }
+
+        @media only screen and (min-width: 320px) and (max-width: 940px) {
+            .mob-boxx .grn-box-cls {
+                width: 90%;
+                margin-top: 0px;
+                box-shadow: 0px 0px 45px #cacaca52;
+                border-radius: 10px;
+            }
+
+            .mob-heading .title-area h2 {
+                font-size: 26px;
+                font-weight: 900;
+                line-height: 40px;
+                color: #262626;
+                padding: 0 20px;
+            }
+        }
+    </style>
+    <section class="reclaim-sec mob-heading mobss">
         <div class="container">
             <div class="row">
                 <div class="title-area text-center">
-                    <h2>Reclaim Your Life And Your
-                       
-                        Manhood With <strong class="grn-txxt">MALE FACTOR</strong></h2>
-                    <h3>Naturally Boosts Your Energy and Mental Clarity </h3>
-                    <span><strong class="grn-txxt-cls">MALE FACTOR </strong>was specifically designed to boost male energy without mid-day
-                         slumps, end-of-day crashes or giving you the jitters. Instead, it works by 
-                        restoring and protecting healthy testosterone. Nature's ultimate energy source.</span>
+                    <h2>Reclaim Your Life, Your Youth, And Achieve Your Dream Body With  <strong class="grn-txxt">FEMALE  FACTOR</strong></h2>
+                    <h3>Naturally Boosts Your Energy and Mental Clarity   </h3>
+                    <span><strong class="grn-txxt-cls">FEMALE  FACTOR </strong>was specifically designed to boost your energy without mid-day slumps, end-of-day crashes, or giving you the jitters. Instead, it works by restoring and protecting your testosterone. Nature's ultimate energy source.</span>
                 </div>
             </div>
             <div class="row align-items-center mob-boxx">
@@ -2084,14 +1877,14 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="/images/Accelerates-Muscle-Growth%20.png" />
+                            <img src="images/Accelerates-Muscle-Growth%20.png" />
                         </div>
                         <div class="reclaim-txt">
-                            <span>Accelerates Muscle Growth </span>
+                            <span>Improves Muscle Tone  </span>
                             <p>
-                                There's nothing that says I'm in control of my life more than strong, 
-                            healthy muscle. And <strong class="sto-heading">MALE FACTOR </strong>delivers by rebooting testosterone 
-                            production and blocking feminizing hormones.
+                                Nothing says I'm a vibrant, healthy woman who is in control of my life more than a tight, toned, and healthy body. And 
+                            <strong class="sto-heading">FEMALE  FACTOR </strong>delivers by rebooting your natural testosterone production and
+                             blocking the negative metabolism slowing effects of cortisol.
                             </p>
                         </div>
 
@@ -2103,16 +1896,17 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="/images/stamina-img.png" />
+                            <img src="images/stamina-img.png" />
 
                         </div>
 
                         <div class="reclaim-txt">
                             <span>Boosts Stamina </span>
                             <p>
-                                What good is boundless energy and rock-hard muscle if you don't have
-                             the stamina and endurance to use it? We've got you covered. Studies
-                             show that the ingredients in<strong class="sto-heading"> MALE FACTOR  </strong>boost stamina and performance both in and out of the bedroom. 
+                                What good is boundless energy and a lean, toned body if you don't have the stamina and endurance to use it? 
+                            <strong class="sto-heading">FEMALE  FACTOR  </strong>has you covered. Studies show that the ingredients in
+                             <strong class="sto-heading">FEMALE  FACTOR  </strong>
+                                boost your stamina and keeps you going strong all day long.
                             </p>
                         </div>
                     </div>
@@ -2121,16 +1915,16 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="/images/testo-img.png" />
+                            <img src="images/testo-img.png" />
                         </div>
                         <div class="reclaim-txt">
                             <span>Restores and Boosts Testosterone Levels </span>
                             <p>
-                                First,<strong class="sto-heading"> MALE FACTOR </strong>reverses the conditions causing the 
-                            suppression of testosterone production. Then <strong class="sto-heading">MALE FACTOR  </strong>kicks the 
-                            testes in to start producing the level of testosterone your body needs to 
-                            perform effectively and starts working to rebuild lost muscle while burning 
-                            fat and restoring your energy and drive.  
+                                First,<strong class="sto-heading"> FEMALE  FACTOR </strong>is NOT a testosterone booster. 
+                            Instead, it was designed to help restore normal, healthy female testosterone production 
+                            by blocking the negative effects of cortisol. In doing so, 
+                             <strong class="sto-heading">FEMALE  FACTOR  </strong>ramps up your metabolism, resulting in faster and more sustainable fat loss, 
+                            better muscle tone, abundant energy, an improved mood, and a stronger, more consistent sex drive.
                             </p>
                         </div>
                     </div>
@@ -2141,16 +1935,15 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="/images/Estrogen-img.png" />
+                            <img src="images/Estrogen-img.png" />
                         </div>
 
                         <div class="reclaim-txt">
                             <span>Eliminates Excess Estrogen Naturally </span>
                             <p>
-                                Excess estrogen blocks the ability of your body 
-                            to make and use testosterone.<strong class="sto-heading"> MALE FACTOR </strong>goes to work to
-                             rid the body of excess estrogen so the body can effectively 
-                            use its existing testosterone. 
+                                Excess cortisol blocks your ability to make and use testosterone. 
+                            <strong class="sto-heading">FEMALE  FACTOR </strong>goes to work to rid your 
+                            body of excess cortisol so the body can effectively make and use its existing testosterone.  
                             </p>
                         </div>
                     </div>
@@ -2160,16 +1953,15 @@ if(strpos($uturl, '?') !== false){
                 <div class="col-md-12">
                     <div class="reclaim-boxx">
                         <div class="reclaim-image">
-                            <img src="/images/144y_q60t1degnb8o2e8.jpg" />
+                            <img src="images/144y_q60t1degnb8o2e8.jpg" />
 
                         </div>
                         <div class="reclaim-txt">
                             <span>Restores Bedroom Performance </span>
                             <p>
-                                Erectile dysfunction is a huge problem for men with Low T 
-                            and many times affects relationships with the wife in a major way.
-                             With<strong class="sto-heading"> MALE FACTOR</strong>, you can now restore bedroom performance to satisfy
-                             your wife in the most intimate way. 
+                                Low sex drive is a huge problem for women with Low T and often affects relationships significantly. With 
+                            <strong class="sto-heading">FEMALE  FACTOR</strong>, you can 
+                            restore bedroom performance to satisfy your partner in the most intimate ways. 
                             </p>
                         </div>
                     </div>
@@ -2178,9 +1970,8 @@ if(strpos($uturl, '?') !== false){
                     <div class="col-md-12">
                         <div class="grn-box-cls">
                             <p>
-                                Make sure you get <strong class="sto-pink">FEMALE FACTOR</strong> for her to experience even more satisfaction.
-                            She will thank you for it! I guarantee It! As women age, they have difficulty
-                            having an orgasm.<strong class="sto-pink">  FEMALE FACTOR</strong> solves this!
+                                Make sure you also get  <strong class="sto-pink">MALE  FACTOR</strong> for even more satisfaction. He will thank you for it! I guarantee It! As men age, they have difficulty achieving erections and staying hard. 
+                            <strong class="sto-pink">MALE FACTOR</strong> solves this!
                             </p>
                         </div>
                     </div>
@@ -2194,102 +1985,111 @@ if(strpos($uturl, '?') !== false){
     <section class="sec-7">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
-                    <h2>Premium Ingredients That Deliver Premium Results</h2>
-                    <h3>Each ingredient in <strong class="green-color-span">MALE FACTOR </strong>was carefully selected for its 
-                        research backed ability to enhance male performance:</h3>
+                    <h2>Premium Ingredients Deliver  Premium Results</h2>
+                    <h3>Each ingredient in <strong class="green-color-span">FEMALE  FACTOR </strong>was carefully selected for 
+                        its research-backed ability to enhance the female metabolism:</h3>
                 </div>
-		    </div>
             </div>
             <div class="row">
                 <div class="col-md-12">
                     <div class="five-natural-image">
-                        <img src="/images/mf-short -5-MALE-FACTOR-image.png" />
+                        <img src="images/MALE-FACTOR-Image.png" />
                     </div>
                 </div>
             </div>
-		<div class="row">
-			<div class="col-md-12">
-				<div class="bs-example my-accordian">
-        <div class="panel-group" id="accordion">
-            <div class="panel panel-default">
-                <div class="panel-heading">
-                    <h2 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne"><span class="glyphicon glyphicon-chevron-down"></span>
-                            Indole-3-carbinol (I3C), Chrysin, and Resveratrol 
-                        </a>
-                    </h2>
-                </div>
-                <div id="collapseOne" class="panel-collapse collapse">
-                    <div class="panel-body">
-                        <p class="one-txt">Together these 3 nutrients help to neutralize "feminizing" estrogens that compete with testosterone. </p>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="accordion accordion-cls " id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    Fenugreek
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p class="one-txt">
+                                        Research suggests that Fenugreek naturally boosts 
+                                        testosterone by reducing the enzymes that convert testosterone into estrogen.
+                                    </p>
 
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    Tribulus Terrestris
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p class="one-txt">
+                                        Unlike MOST of the ingredients, you'll find in many of the so-called 
+                                        "testosterone boosting" supplements...
+                                        Tribulus Terrestris really DOES work... and the research to back it up.
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    Ashwagandha
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p class="one-txt">
+                                        Ashwagandha is by far the most proven of the adaptogenic plants. 
+                                        And adaptogens are natural substances that help your body adapt to stress. 
+                                        Research shows that increased stress hormones like cortisol can suppress testosterone production.
+                                         Ashwagandha lowers cortisol.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingfour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefour" aria-expanded="false" aria-controls="collapsefour">
+                                    Panax Ginseng
+                                </button>
+                            </h2>
+                            <div id="collapsefour" class="accordion-collapse collapse" aria-labelledby="headingfour" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p class="one-txt">
+                                        Like Ashwagandha, Panax Ginseng is another adaptogenic herb that lowers
+                                         cortisol. And it does it by nourishing your adrenal glands, which produce cortisol.
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingfive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefive" aria-expanded="false" aria-controls="collapsefive">
+                                    Cissus Quadrangularis
+                                </button>
+                            </h2>
+                            <div id="collapsefive" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p class="one-txt">
+                                        Studies have shown Cissus Quadrangularis to be extremely
+                                         effective at boosting testosterone levels. But it also helps by improving the
+                                         metabolism of fat. And that's important because studies show a direct correlation 
+                                        between increased belly fat and cortisol levels. And  Cissus Quadrangularis is a
+                                         natural cortisol inhibitor.
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
                     </div>
+
+
                 </div>
             </div>
-            <div class="panel panel-default">
-                <div class="panel-heading">
-                    <h2 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseTwo"><span class="glyphicon glyphicon-chevron-down"></span>
-                            Fenugreek 
-                        </a>
-                    </h2>
-                </div>
-                <div id="collapseTwo" class="panel-collapse collapse ">
-                    <div class="panel-body">
-                        <p class="one-txt">Naturally increases testosterone production by reducing the enzymes that convert testosterone into estrogen.</p>
-
-                    </div>
-                </div>
-            </div>
-            <div class="panel panel-default">
-                <div class="panel-heading">
-                    <h4 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseThree"><span class="glyphicon glyphicon-chevron-down"></span>Tribulus Terrestris </a>
-                    </h4>
-                </div>
-                <div id="collapseThree" class="panel-collapse collapse">
-                    <div class="panel-body">
-                        <p class="one-txt">One of the most effective testosterone boosting nutrients in existence thanks to its ability to naturally increase free testosterone.</p>
-
-                    </div>
-                </div>
-            </div>
-
-            <div class="panel panel-default">
-                <div class="panel-heading">
-                    <h4 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseFour"><span class="glyphicon glyphicon-chevron-down"></span>Panax Ginseng   </a>
-                    </h4>
-                </div>
-                <div id="collapseFour" class="panel-collapse collapse">
-                    <div class="panel-body">
-                        <p class="one-txt">An adaptogenic herb that helps to alleviate the negative effects of stress. Doing so reduces circulating levels of cortisol, which has been shown to reduce the effectiveness of testosterone.</p>
-
-                    </div>
-                </div>
-            </div>
-
-            <div class="panel panel-default">
-                <div class="panel-heading">
-                    <h4 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseFive"><span class="glyphicon glyphicon-chevron-down"></span>Vitamin B6, B12, And Zinc     </a>
-                    </h4>
-                </div>
-                <div id="collapseFive" class="panel-collapse collapse">
-                    <div class="panel-body">
-                        <p class="one-txt">These three crucial nutrients have all been shown to play a significant role in healthy testosterone production. </p>
-
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </div>
-			</div>
-		</div>
-		
         </div>
     </section>
     <!----------------// SECTION 6: ----------------->
@@ -2298,34 +2098,44 @@ if(strpos($uturl, '?') !== false){
     <section class="sec-8">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Your Action Plan</h2>
-                    <h3>Here's What Your Next 30 Days Look Like With<strong class="green-color-span"> MALE FACTOR  </strong></h3>
+                    <h3>Here's What Your Next 30 Days Look Like With<strong class="green-color-span"> FEMALE  FACTOR  </strong></h3>
                     <span>FOLLOW THE STEPS, SEE THE RESULTS</span>
                 </div>
-		    </div>
             </div>
             <div class="row">
                 <div class="col-md-4">
                     <div class="action-step">
-                        <img src="/images/1.svg" />
+                        <img src="https://svgshare.com/i/i3f.svg" />
                         <h4>Choose Your Package</h4>
-                        <p>Choose Our Monthly Convenience Subscription or One of Our Deeply Discounted Packages of <span class="green-spnn">MALE FACTOR</span></p>
+                        <p>
+                            Choose Our Monthly Convenience Subscription or One of Our Deeply Discounted Packages of 
+
+                            <span class="green-spnn">FEMALE  FACTOR</span>
+                        </p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="action-step">
-                        <img src="/images/2.svg" />
-                        <h4>Stay Consistent</h4>
-                        <p>Consistency truly is key with supplementation. Correcting real issues takes real time. Our<span class="green-spnn"> MALE FACTOR </span>customers feel real results within the first 30 days and keep taking it every day to maintain those results.</p>
+                        <img src="https://svgshare.com/i/i5G.svg" />
+                        <h4>Stay Consistent </h4>
+                        <p>
+                            Consistency truly is key with supplementation. Correcting real issues takes real time. Our 
+                            <span class="green-spnn">FEMALE  FACTOR </span>
+                            customers feel real results within the first 30 days and keep taking it every day to maintain those results.
+                        </p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="action-step">
-                        <img src="/images/3.svg" />
-                        <h4>Reclaim Your Manhood  </h4>
-                        <p>After going through a full 30 days with<span class="green-spnn"> MALE FACTOR </span>, you will begin to support increased muscle size and strength, stamina, energy, bedroom performance, and sleep. - <strong>or your money back! </strong></p>
+                        <img src="https://svgshare.com/i/i4E.svg" />
+                        <h4>Get Your Blood Pumping  </h4>
+                        <p>
+                            After going through a full 30 days with 
+                            <span class="green-spnn">FEMALE FACTOR </span>,
+                            you will begin to support a faster metabolism, better muscle tone, increased stamina, a surge of real energy, a better sex drive, and more restful sleep. - <strong>or your money back! </strong>
+                        </p>
                     </div>
                 </div>
             </div>
@@ -2337,15 +2147,15 @@ if(strpos($uturl, '?') !== false){
     <div class="section6" id="table-section">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
-                    <h2>Stock Up and Save Today To <strong class="green-txtt">Reclaim Your Manhood,<br />
-                        Reboot Your Energy</strong>, Enhance Your Endurance, 
-                        and
-                        <br />
+
+
+                    <h2>Stock Up and Save Today To <strong class="green-txtt">Reclaim Your Body,<br />
+                    </strong>
+
+                        Your Mind, Your Energy, And
                         <strong class="green-txtt">Reignite Your Sex Drive!  </strong></h2>
                 </div>
-		    </div>
             </div>
             <div class="row">
                 <div class="col-md-4 fistbottle">
@@ -2354,7 +2164,7 @@ if(strpos($uturl, '?') !== false){
                             <h3>SAMPLER PACKAGE</h3>
                         </div>
                         <div class="boder-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_e3e17529-f3ee-4932-9744-7961f62bd494.svg?v=1607087653" style="width: 100%;">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_29.svg?v=1608205989" style="width: 100%;">
                             <div class="centered">
                                 <p>1 Bottle</p>
                                 <h3>30 DAY SUPPLY</h3>
@@ -2362,7 +2172,7 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="bottle-img hh">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-1_388ea04e-6f56-434f-90f6-c366632d3743.png?v=1608803344">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-1_fe.png?v=1608812554">
                         </div>
                         <div class="dsply">
                             <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4470252208174" data-product-models="4470252208174" data-name="Male Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="male factor;MaleFactor;" style="text-align: center;" data-yotpo-element-id="3">
@@ -2408,8 +2218,8 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="add-btns clearfix">
-                        <a href="javascript:;"  onclick="addItemredirect('jsondata1',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-                            </div>
+                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>Add to cart</a>
+                        </div>
                         <div class="card-icons">
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
                         </div>
@@ -2423,7 +2233,7 @@ if(strpos($uturl, '?') !== false){
                             <h3>BEST SELLER</h3>
                         </div>
                         <div class="boder-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_253857ce-e4c6-4058-8e29-a82db30b7fae.svg?v=1607087793" style="width: 100%;">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_30.svg?v=1608205990" style="width: 100%;">
                             <div class="centered">
                                 <p>6 Bottle</p>
                                 <h3>6 MONTH SUPPLY</h3>
@@ -2431,7 +2241,7 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="bottle-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3.png?v=1608801762">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3fema.png?v=1608812820s">
                         </div>
                         <div class="dsply">
                             <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4470252208174" data-product-models="4470252208174" data-name="Male Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="male factor;MaleFactor;" style="text-align: center;" data-yotpo-element-id="4">
@@ -2477,8 +2287,8 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="add-btns clearfix">
-                        <a href="javascript:;"  onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			</div>
+                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>Add to cart</a>
+                        </div>
                         <div class="card-icons">
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
                         </div>
@@ -2492,7 +2302,7 @@ if(strpos($uturl, '?') !== false){
                             <h3>MOST POPULAR</h3>
                         </div>
                         <div class="boder-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b88f06f9-06b9-4bcc-9d5c-d65c8c55a92f.svg?v=1607088048" style="width: 100%;">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Group_29.svg?v=1608205989" style="width: 100%;">
                             <div class="centered">
                                 <p>3 Bottle</p>
                                 <h3>90 DAY SUPPLY</h3>
@@ -2500,7 +2310,7 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="bottle-img">
-                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2.png?v=1608801885">
+                            <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2fema.png?v=1608812795">
                         </div>
                         <div class="dsply">
                             <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4470252208174" data-product-models="4470252208174" data-name="Male Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="male factor;MaleFactor;" style="text-align: center;" data-yotpo-element-id="5">
@@ -2546,9 +2356,8 @@ if(strpos($uturl, '?') !== false){
                         </div>
 
                         <div class="add-btns clearfix">
-				<a href="javascript:;"  onclick="addItemredirect('jsondata3',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-			</div>
-                 
+                            <a href="#"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>Add to cart</a>
+                        </div>
                         <div class="card-icons">
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
                         </div>
@@ -2564,21 +2373,19 @@ if(strpos($uturl, '?') !== false){
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-6">
-                    <div class="money-back-image-1">
-                        <img src="/images/money-back-60.png" />
+                    <div class="money-back-image">
+                        <img src="images/money-back-60.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="money-text">
                         <h3>100% Satisfaction Guaranteed!</h3>
                         <p>
-                            At LIFERENU, we don't just promise, but we guarantee you that <strong class="grn-color">MALE FACTOR </strong>is a
-                             natural supplement with safe, clinicly-dosed nutrients precisely formulated from 
-                            a quality ingredient database with independent and peer-reviewed studies proving their
-                             effectiveness. Due to this, we are quite confident  <strong class="grn-color">MALE FACTOR </strong>will help you, but if 
-                            for absolutely any reason you wish to return it within 60 days, just give us a call or send us an email and we will not only
-                             refund your order in full, but we will also give you continued advice and support on what other options may help you achieve the benefits you are looking for. 
-                            At the end of the day, we only want your money if you are happy with the experience you paid for.
+                            At LIFERENU, we don't just promise, we guarantee you that  <strong class="grn-color">FEMALE  FACTOR </strong>
+
+                            is a natural supplement with safe, clinically-dosed nutrients precisely formulated from a quality ingredient database with independent and peer-reviewed studies proving their effectiveness. Due to this, we are quite confident 
+                             <strong class="grn-color">FEMALE FACTOR </strong>
+                            will help you, but if for absolutely any reason you wish to return it within 60 days, just give us a call or send us an email and we will not only refund your order in full, but we will also give you continued advice and support on what other options may help you achieve the benefits you are looking for. At the end of the day, we only want your money if you are happy with the experience you paid for.
                         </p>
                         <p>
                             DC and Sarah Fawcett<br />
@@ -2592,18 +2399,20 @@ if(strpos($uturl, '?') !== false){
                     <div class="money-text">
                         <h3>No Compromises In Any Way, Ever.</h3>
                         <p>
-                            You'll find no harmful chemicals, artificial colors, artificial flavors
-                         and sweeteners, preservatives, or added sugar in any of our products.
+                            You'll find no harmful chemicals, artificial colors, artificial flavors and sweeteners, preservatives, or added sugar in any of our products.
                         </p>
 
-                        <p>You also won't find any herbicides, pesticides, wheat, gluten, corn, lactose, sucrose, dextrose, egg, or peanuts either.</p>
+                        <p>
+                            You also won't find any herbicides, pesticides, wheat,
+                             gluten, corn, lactose, sucrose, dextrose, egg, or peanuts either.
+                        </p>
 
-                        <p>In other words,<strong class="grn-color"> MALE FACTOR </strong>is suitable for helping every person on Earth.</p>
+                        <p>In other words,<strong class="grn-color"> FEMALE  FACTOR </strong>is suitable for helping every woman on Earth.</p>
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="money-back-image">
-                        <img src="/images/nocompromises-icons-01%201.png" />
+                        <img src="images/nocompromises-icons-01%201.png" />
 
                     </div>
                 </div>
@@ -2617,61 +2426,101 @@ if(strpos($uturl, '?') !== false){
     <section class="faqs-sec">
         <div class="container">
             <div class="row">
-		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Frequently Asked Questions</h2>
                 </div>
-		    </div>
             </div>
             <div class="row mt-3">
                 <div class="col-md-12">
                     <div class="container">
                         <div class="accordion-container">
                             <div class="set">
-                                <a href="javascript:void(0)">1. Is Male Factor safe to use?
+                                <a href="javascript:void(0)">1. How does Female Factor Work?
                                     <i class="fa fa-plus"></i>
                                 </a>
                                 <div class="content">
                                     <p>
-                                        Yes. The ingredients in Male Factor have been found to
-                                         be safe in hundreds of clinical studies, on tens of thousands of men. 
-                                        In addition, thousands of our own customers have purchased Male Factor. 
-                                        We have never received a report of a single adverse side effect. Not one!
+                                        Female factor works to restore balance by lowering cortisol and supporting healthy female testosterone production. High cortisol squashes your ability to make and use testosterone. 
+                                        Female Factor destroys high cortisol and allows your natural female testosterone to actually do its job.
                                     </p>
                                 </div>
                             </div>
                             <div class="set">
-                                <a href="javascript:void(0)">2. I've tried other testosterone boosters in the past and did
-not have much success with them. Why should I bother trying Male Factor?
+                                <a href="javascript:void(0)">2. Why do women need testosterone, isn't that a male hormone?
 
                                     <i class="fa fa-plus"></i>
                                 </a>
                                 <div class="content">
                                     <p>
-                                        If you didn't get the desired results, it could be that the product you used didn't contain the right amounts of ingredients or the right forms. Plus many of the supplements out there don't focus on the real reason men have lower testosterone levels as they age. By addressing the real cause of low testosterone which is too much estrogen while at the same time supporting natural testosterone production the benefits are exponential. 
+                                        Healthy, vibrant women NEED testosterone. And while it's true 
+                                        that testosterone is the hormone that makes a man a man, it's critical 
+                                        for women too. And if you're 30 or older, low testosterone levels could be the hidden reason 
+                                        you can't lose weight. Healthy female testosterone production also plays a role in your energy levels,
+                                         the quality of your sleep, your overall metabolism, and of course, your sex drive.
                                     </p>
                                 </div>
                             </div>
                             <div class="set">
-                                <a href="javascript:void(0)">3. How can I know for sure that Male Factor will work for me?
+                                <a href="javascript:void(0)">3. What are the terms of the guarantee again?
                                     <i class="fa fa-plus"></i>
                                 </a>
                                 <div class="content">
                                     <p>
-                                        We formulated Male Factor to create the greatest results for the greatest number
-                                         of people. But the only way to know for sure if it will work for you is to try it.
-                                         If you're not completely satisfied, simply return the empty bottle and we'll send you
-                                         a full refund, including shipping and handling. You can't lose!
+                                        Glad you asked. Female Factor comes with a 60 Day, 100% Money Back Guarantee.
+                                         That means if you change your mind about this investment for any reason whatsoever... Contact our 
+                                        customer support team, and you'll get an instant refund. That being said, our refund rates tend to be
+                                         extremely low... Because we only
+                                         provide high-quality supplement formulations that are backed by cutting-edge scientific studies.
                                     </p>
                                 </div>
                             </div>
                             <div class="set">
-                                <a href="javascript:void(0)">4. Where can I get Male Factor? 
+                                <a href="javascript:void(0)">4. What else can you tell me about Female Factor?
                                     <i class="fa fa-plus"></i>
                                 </a>
                                 <div class="content">
                                     <p>
-                                        That's the easy part. Simply click on the link below to request your risk-free supply today. 
+                                        Well, for one thing... Female Factor is manufactured right here in the United States,
+                                         in an FDA-compliant facility. This means your investment in our product supports American
+                                         jobs and the American economy. Also, each batch of Female Factor is independently
+                                         tested by a certified, third-party laboratory. This ensures safety and quality 
+                                        and confirms that what's on our label is actually inside each capsule. 
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="set">
+                                <a href="javascript:void(0)">5. How long will Female Factor be available?
+                                    <i class="fa fa-plus"></i>
+                                </a>
+                                <div class="content">
+                                    <p>
+                                        Our goal is certainly to keep Female Factor available forever. Especially
+                                         because we believe it can bring such powerful, life-changing results to so many people. 
+                                        That being said... Because the ingredients inside come from all over the world... And the
+                                         patented ingredients we use are in very high demand...There are frequently times when 
+                                        supply may be unavailable. Then it means we have to wait up to 3 months for more. 
+                                        That's why I do urge you to go ahead and place your order today. 
+                                        Because if there are currently supplies in stock, you should go ahead and take us up on
+                                         that risk-free order right away.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="set">
+                                <a href="javascript:void(0)">6. How do I get Female Factor?
+                                    <i class="fa fa-plus"></i>
+                                </a>
+                                <div class="content">
+                                    <p>
+                                        All you need to do is place your order from this page today. To do that, 
+                                        just move your mouse over one of the three packages see above. 
+                                        Then click on whichever of the packages is best for you. 
+                                        Once you've done that, you'll then be taken to our secure order page,
+                                         where you'll enter your order details. And as soon as you've entered your 
+                                        order, we'll begin the process of shipping out Female Factor.
+                                         Shipping takes about 3-5 business days. 
+                                        And you'll also get a receipt email containing your order summary as soon as your order is complete.
                                     </p>
                                 </div>
                             </div>
@@ -2684,11 +2533,10 @@ not have much success with them. Why should I bother trying Male Factor?
     </section>
     <!---------------- //SECTION : 10----------------->
 
-    <script src="js/jquery.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/custom.js"></script>
 
 
+
+   
 
 
 		<div id="offer-div" style="display:none" class="desktop-tables new">
