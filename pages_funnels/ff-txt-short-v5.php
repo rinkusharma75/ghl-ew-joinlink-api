@@ -81,6 +81,10 @@ img {
 	.logo {
     text-align: center;
 }
+	.pro-image-cls img
+	{
+		width:100%;
+	}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url(/images/BG-female-factor-text-hero.png);
