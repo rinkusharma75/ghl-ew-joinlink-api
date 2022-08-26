@@ -6,6 +6,9 @@ body {
     width: 100%;
     font-family: 'Montserrat', sans-serif;
 }
+	html {
+  scroll-behavior: smooth;
+}
 
 h1, h2 {
     font-family: 'Montserrat', sans-serif;
@@ -1459,7 +1462,7 @@ if(strpos($uturl, '?') !== false){
                                 All By Adding One Simple Habit To Their Morning Routine That Neutralizes And Eliminates The Biggest Threat Facing The Female Metabolism While At The Same Time Optimizing Their Most Important Fat Burning Hormone
                             </p>
                             <div class="text-center">
-                                <a href="#" class="btn-one">GET MALE FACTOR NOW </a>
+                                <a href="#table-section" class="btn-one">GET FEMALE FACTOR NOW </a>
 
                             </div>
                         </div>
