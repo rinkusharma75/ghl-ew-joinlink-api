@@ -151,13 +151,13 @@ img {
     content: "";
     display: flex;
     background-size: contain;
-    background-image: url(https://funnels.liferenu.com/images/fenu-leave.svg);
+    background-image: url(/images/fenu-leave.svg);
     position: absolute;
     bottom: 0;
-    z-index: 999;
-    right: 0;
+    z-index: 0;
+    left: 0;
     height: 180px;
-    width: 100%;
+    width: 180px;
     background-repeat: no-repeat;
 }
 
