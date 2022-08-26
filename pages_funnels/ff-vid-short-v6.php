@@ -1319,7 +1319,7 @@ img {
     }
 
     .hero-title {
-        padding: 150px 0 50px 0;
+        padding:60px 0 50px 0;
     }
 }
 
