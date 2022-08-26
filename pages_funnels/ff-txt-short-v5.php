@@ -2123,32 +2123,19 @@ if(strpos($uturl, '?') !== false){
 			<div class="col-md-12">
 				<div class="bs-example my-accordian">
         <div class="panel-group" id="accordion">
-            <div class="panel panel-default">
-                <div class="panel-heading">
-                    <h2 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne"><span class="glyphicon glyphicon-chevron-down"></span>
-                            Indole-3-carbinol (I3C), Chrysin, and Resveratrol 
-                        </a>
-                    </h2>
-                </div>
-                <div id="collapseOne" class="panel-collapse collapse">
-                    <div class="panel-body">
-                        <p class="one-txt">Together these 3 nutrients help to neutralize "feminizing" estrogens that compete with testosterone. </p>
-
-                    </div>
-                </div>
-            </div>
+           
             <div class="panel panel-default">
                 <div class="panel-heading">
                     <h2 class="panel-title">
                         <a data-toggle="collapse" data-parent="#accordion" href="#collapseTwo"><span class="glyphicon glyphicon-chevron-down"></span>
-                            Fenugreek 
+                           Fenugreek
                         </a>
                     </h2>
                 </div>
                 <div id="collapseTwo" class="panel-collapse collapse ">
                     <div class="panel-body">
-                        <p class="one-txt">Naturally increases testosterone production by reducing the enzymes that convert testosterone into estrogen.</p>
+                        <p class="one-txt">  Research suggests that Fenugreek naturally boosts 
+                                        testosterone by reducing the enzymes that convert testosterone into estrogen.</p>
 
                     </div>
                 </div>
@@ -2156,12 +2143,17 @@ if(strpos($uturl, '?') !== false){
             <div class="panel panel-default">
                 <div class="panel-heading">
                     <h4 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseThree"><span class="glyphicon glyphicon-chevron-down"></span>Tribulus Terrestris </a>
+                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseThree"><span class="glyphicon glyphicon-chevron-down"></span> 
+				Tribulus Terrestris</a>
                     </h4>
                 </div>
                 <div id="collapseThree" class="panel-collapse collapse">
                     <div class="panel-body">
-                        <p class="one-txt">One of the most effective testosterone boosting nutrients in existence thanks to its ability to naturally increase free testosterone.</p>
+                        <p class="one-txt">
+			      Unlike MOST of the ingredients, you'll find in many of the so-called 
+                                        "testosterone boosting" supplements...
+                                        Tribulus Terrestris really DOES work... and the research to back it up.
+			    </p>
 
                     </div>
                 </div>
@@ -2170,26 +2162,49 @@ if(strpos($uturl, '?') !== false){
             <div class="panel panel-default">
                 <div class="panel-heading">
                     <h4 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseFour"><span class="glyphicon glyphicon-chevron-down"></span>Panax Ginseng   </a>
+                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseFour"><span class="glyphicon glyphicon-chevron-down"></span> 
+				Ashwagandha   </a>
                     </h4>
                 </div>
                 <div id="collapseFour" class="panel-collapse collapse">
                     <div class="panel-body">
-                        <p class="one-txt">An adaptogenic herb that helps to alleviate the negative effects of stress. Doing so reduces circulating levels of cortisol, which has been shown to reduce the effectiveness of testosterone.</p>
+                        <p class="one-txt"> Ashwagandha is by far the most proven of the adaptogenic plants. 
+                                        And adaptogens are natural substances that help your body adapt to stress. 
+                                        Research shows that increased stress hormones like cortisol can suppress testosterone production.
+                                         Ashwagandha lowers cortisol.</p>
 
                     </div>
                 </div>
             </div>
+ <div class="panel panel-default">
+                <div class="panel-heading">
+                    <h2 class="panel-title">
+                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne"><span class="glyphicon glyphicon-chevron-down"></span>
+                              Panax Ginseng
+                        </a>
+                    </h2>
+                </div>
+                <div id="collapseOne" class="panel-collapse collapse">
+                    <div class="panel-body">
+                        <p class="one-txt"> Like Ashwagandha, Panax Ginseng is another adaptogenic herb that lowers
+                                         cortisol. And it does it by nourishing your adrenal glands, which produce cortisol.</p>
 
+                    </div>
+                </div>
+            </div>
             <div class="panel panel-default">
                 <div class="panel-heading">
                     <h4 class="panel-title">
-                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseFive"><span class="glyphicon glyphicon-chevron-down"></span>Vitamin B6, B12, And Zinc     </a>
+                        <a data-toggle="collapse" data-parent="#accordion" href="#collapseFive"><span class="glyphicon glyphicon-chevron-down"></span>  Cissus Quadrangularis  </a>
                     </h4>
                 </div>
                 <div id="collapseFive" class="panel-collapse collapse">
                     <div class="panel-body">
-                        <p class="one-txt">These three crucial nutrients have all been shown to play a significant role in healthy testosterone production. </p>
+                        <p class="one-txt">  Studies have shown Cissus Quadrangularis to be extremely
+                                         effective at boosting testosterone levels. But it also helps by improving the
+                                         metabolism of fat. And that's important because studies show a direct correlation 
+                                        between increased belly fat and cortisol levels. And  Cissus Quadrangularis is a
+                                         natural cortisol inhibitor.</p>
 
                     </div>
                 </div>
@@ -2257,6 +2272,7 @@ if(strpos($uturl, '?') !== false){
     <div class="section6" id="table-section">
         <div class="container">
             <div class="row">
+		    div class="col-md-4">
                 <div class="title-area text-center">
 
 
@@ -2266,6 +2282,7 @@ if(strpos($uturl, '?') !== false){
                         Your Mind, Your Energy, And
                         <strong class="green-txtt">Reignite Your Sex Drive!  </strong></h2>
                 </div>
+		</div>
             </div>
             <div class="row">
                 <div class="col-md-4 fistbottle">
@@ -2484,7 +2501,7 @@ if(strpos($uturl, '?') !== false){
             <div class="row align-items-center">
                 <div class="col-md-6">
                     <div class="money-back-image">
-                        <img src="images/money-back-60.png" />
+                        <img src="/images/money-back-60.png" />
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -2522,7 +2539,7 @@ if(strpos($uturl, '?') !== false){
                 </div>
                 <div class="col-md-6">
                     <div class="money-back-image">
-                        <img src="images/nocompromises-icons-01%201.png" />
+                        <img src="/images/nocompromises-icons-01%201.png" />
 
                     </div>
                 </div>
