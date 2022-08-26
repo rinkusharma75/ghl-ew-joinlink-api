@@ -35,7 +35,7 @@ img {
 }
 /*-------------SECTIONS START------------*/
 .hero-sec {
-    background-image: url(../images/BG-female-factor-text-hero.png);
+    background-image: url(/images/BG-female-factor-text-hero.png);
     background-position: center center;
     background-size: 100% 100%;
 }
@@ -1246,7 +1246,7 @@ img {
         }
 
     .hero-sec {
-        background-image: url(../images/BG-female-factor-text-mobile.png);
+        background-image: url(/images/BG-female-factor-text-mobile.png);
         background-position: center center;
         background-size: 100% 100%;
     }
