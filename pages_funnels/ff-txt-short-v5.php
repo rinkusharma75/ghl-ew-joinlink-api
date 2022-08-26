@@ -1661,11 +1661,13 @@ if(strpos($uturl, '?') !== false){
     <section class="sec-3">
         <div class="container">
             <div class="row">
+		      <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>The Symptoms of LOW Female  T</h2>
                     <h3>Signs that LOW T May Be Your Problem</h3>
                     <span>SYMPTOMS OF LOW T MAY INCLUDE...</span>
                 </div>
+			        </div>
             </div>
             <div class="row">
                 <div class="col-md-3">
@@ -1816,11 +1818,12 @@ if(strpos($uturl, '?') !== false){
     <section class="bg-image-sec">
         <div class="container">
             <div class="row">
+		    <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2><strong class="ggrn-color">FEMALE FACTOR </strong>Starts Where Most 
                         <br />
                         Female Metabolism Supplements End</h2>
-
+ </div>
                 </div>
             </div>
             <div class="row">
