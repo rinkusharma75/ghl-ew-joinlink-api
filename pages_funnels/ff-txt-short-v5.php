@@ -2527,9 +2527,11 @@ if(strpos($uturl, '?') !== false){
     <section class="faqs-sec">
         <div class="container">
             <div class="row">
+		     <div class="col-md-12">
                 <div class="title-area text-center">
                     <h2>Frequently Asked Questions</h2>
                 </div>
+			     </div>
             </div>
             <div class="row mt-3">
                 <div class="col-md-12">
