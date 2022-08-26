@@ -1113,7 +1113,7 @@ img {
     }
 
     .bg-image-sec {
-        background-image: url(../images/BG-IMG-mobile.png);
+        background-image:url(/images/BG-IMG-mobile.png);
         background-position: center center;
         padding: 60px 0;
         background-repeat: no-repeat;
