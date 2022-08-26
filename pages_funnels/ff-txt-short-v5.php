@@ -44,6 +44,36 @@ img {
     padding: 0 20px;
     width: 75%;
 }
+	.money-back-image img {
+    padding: 0 20px;
+    width: 90%;
+}
+	footer {
+    background-color: #000000;
+    padding: 35px 18px 30px;
+}
+	.footer-logo {
+    text-align: center;
+    margin-bottom: 23px;
+    width: 100%;
+}
+	.copyright {
+    font-size: 92%;
+    width: 100%;
+}
+	.copyright p {
+    font-size: 17px;
+    text-align: center;
+    color: #ffff;
+}
+	.terms-list {
+    text-align: center;
+    width: 100%;
+}
+	.terms-list ul li {
+    display: inline-block;
+    padding: 0px 10px;
+}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url(/images/BG-female-factor-text-hero.png);
