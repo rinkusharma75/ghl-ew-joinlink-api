@@ -40,6 +40,10 @@ img {
 	.bottle-img img {
     width: 100%;
 }
+	.money-back-image-1 img {
+    padding: 0 20px;
+    width: 75%;
+}
 /*-------------SECTIONS START------------*/
 .hero-sec {
     background-image: url(/images/BG-female-factor-text-hero.png);
