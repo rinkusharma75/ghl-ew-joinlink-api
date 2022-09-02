@@ -1120,6 +1120,10 @@ img {
     .tbl-bdr {
         overflow-y: auto;
     }
+	.one-bottle
+	{
+		order:1;
+	}
 
     .bg-image-sec {
         background-image:url(/images/BG-IMG-mobile.png);
@@ -2320,7 +2324,7 @@ While At The Same Time Optimizing Testosterone Production And Rebooting Their Me
 		</div>
             </div>
             <div class="row">
-                <div class="col-md-4 fistbottle">
+                <div class="col-md-4 fistbottle one-bottle">
                     <div class="price-box">
                         <div class="tb-name">
                             <h3>SAMPLER PACKAGE</h3>
