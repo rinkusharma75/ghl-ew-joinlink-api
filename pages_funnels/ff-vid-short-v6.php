@@ -1458,13 +1458,13 @@ if(strpos($uturl, '?') !== false){
 			      <div class="hero-title mar-set-cls">
                            <h1>How Women Over 35 Are 
                             <br />
-                                <span>Secretly  Fighting Back Against The Aging Process</span>
+                                <span>Secretly  Fighting Back Against The Aging Process,</span>
                                     
-                                  <br />  , Reclaiming   Their Body,
+                                  <br />  Reclaiming   Their Body,  Skyrocketing Both <br> Their Energy And Their Drive...</h1>
                                
                               
                          
-                               Skyrocketing Both  Their Energy And Their Drive...</h1>
+                             
 
                             <p>
                                 All By Adding One Simple Habit To Their Morning Routine That Neutralizes And Eliminates The Biggest Threat Facing The Female Metabolism While At The Same Time Optimizing Their Most Important Fat Burning Hormone
