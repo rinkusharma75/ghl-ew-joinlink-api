@@ -131,7 +131,7 @@ img {
         line-height: 26px;
         color: #fff;
         text-align: center;
-        padding: 20px 200px 50px 200px;
+        padding: 10px 200px 20px 200px;
     }
 
 .sec-2::after {
