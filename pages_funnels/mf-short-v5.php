@@ -1397,7 +1397,7 @@ transform: rotateY(-180deg);
     }
 
     .hero-title {
-        padding: 80px 0 80px 0;
+        padding: 20px 0 20px 0;
     }
 	.reclaim-image img {
     padding: 5px 10px;
