@@ -65,6 +65,10 @@ img {
     font-size: 92%;
     width: 100%;
 }
+	.btn-cls-new
+	{
+		padding: 30px 0;
+	}
 	.copyright p {
     font-size: 17px;
     text-align: center;
@@ -105,13 +109,10 @@ img {
 	padding-top:60px;
 }
 
-.hero-title {
-    padding: 50px 0;
-}
 
     .hero-title h1 {
-        font-size: 48px;
-        line-height: 60px;
+        font-size: 28px;
+        line-height: 40px;
         font-weight: 800;
         font-family: 'Montserrat', sans-serif;
         color: #fff;
@@ -1513,7 +1514,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		
 		
 			    
-                        <div class="hero-title mar-set-cls">
+                        <div class="hero-title mar-set-cls btn-cls-new">
                           <!--  <h1>How Men Over 30 Are
                             <br />
                                 <span>Defying Middle Age</span>, Reclaiming Their
