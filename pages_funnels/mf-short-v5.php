@@ -93,7 +93,10 @@ a {
 		color: #fff;
 		font-size: 15px;
 	}
-
+.set-btn-pd
+	{
+		padding:30px 0;
+	}
 img {
     width: 100%;
     vertical-align: middle;
@@ -184,8 +187,8 @@ img {
 }
 
     .hero-title h1 {
-        font-size: 48px;
-        line-height: 60px;
+        font-size: 28px;
+        line-height:35px;
         font-weight: 800;
         font-family: 'Montserrat', sans-serif;
         color: #fff;
@@ -204,7 +207,7 @@ img {
         line-height: 26px;
         color: #fff;
         text-align: center;
-        padding: 20px 200px 50px 200px;
+        padding: 10px 200px 20px 200px;
     }
 
     .sec-2::after {
@@ -1559,7 +1562,7 @@ While At The Same Time Optimizing Testosterone Production And Rebooting Their Me
 		
 		
 			  
-			      <div class="hero-title mar-set-cls">
+			      <div class="hero-title mar-set-cls set-btn-pd">
                            
                             <div class="text-center">
                                 <a href="#table-section" class="btn-one">GET MALE FACTOR NOW </a>                         
