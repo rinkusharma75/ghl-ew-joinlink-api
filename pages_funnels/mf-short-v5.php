@@ -181,10 +181,10 @@ img {
     background-position: center center;
     background-size: 100% 100%;
 }
-
+/*
 .hero-title {
     padding: 80px 0;
-}
+}*/
 
     .hero-title h1 {
         font-size: 28px;
