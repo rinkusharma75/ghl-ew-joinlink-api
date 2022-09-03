@@ -1460,7 +1460,7 @@ if(strpos($uturl, '?') !== false){
                                 <br />
                                 Their Body, 
                          
-                                 <span>Skyrocketing Both  </span>Their Energy And Their Drive...</h1>
+                                Skyrocketing Both  Their Energy And Their Drive...</h1>
 
                             <p>
                                 All By Adding One Simple Habit To Their Morning Routine That Neutralizes And Eliminates The Biggest Threat Facing The Female Metabolism While At The Same Time Optimizing Their Most Important Fat Burning Hormone
