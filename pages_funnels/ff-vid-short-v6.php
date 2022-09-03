@@ -1454,6 +1454,24 @@ if(strpos($uturl, '?') !== false){
     <section class="hero-sec">
         <div class="container">
             <div class="row">
+		     <div class="col-md-12">
+			      <div class="hero-title mar-set-cls">
+                           <h1>How Women Over 35 Are 
+                            <br />
+                                <span>Secretly  Fighting Back Against
+                                    <br />
+                                    The Aging Process</span>, Reclaiming
+                                <br />
+                                Their Body, 
+                         
+                                 <span>Skyrocketing Both  </span>Their Energy And Their Drive...</h1>
+
+                            <p>
+                                All By Adding One Simple Habit To Their Morning Routine That Neutralizes And Eliminates The Biggest Threat Facing The Female Metabolism While At The Same Time Optimizing Their Most Important Fat Burning Hormone
+                            </p>
+                        
+                        </div>
+		    </div>
                 <div class="col-md-12">
                     <div class="deskt">
 			    
