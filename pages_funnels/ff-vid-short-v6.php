@@ -111,7 +111,7 @@ img {
 
 
     .hero-title h1 {
-        font-size: 28px;
+        font-size: 27px;
         line-height: 40px;
         font-weight: 800;
         font-family: 'Montserrat', sans-serif;
@@ -1321,10 +1321,11 @@ img {
         background-image: url(/images/BG-female-factor-text-mobile.png);
         background-position: center center;
         background-size: 100% 100%;
+	    padding-top:0;
     }
 
     .hero-title {
-        padding:60px 0 50px 0;
+        padding:20px 0 30px 0;
     }
 }
 
