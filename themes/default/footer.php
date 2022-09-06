@@ -95,7 +95,7 @@
 
 <?php
 $fields = array('test' => urlencode('something'));
-$mypixels=sendCurl('http://' . CRM . '/pixelframe.php?did='.DOMAINID.'&ptype=t&otype=f&oid='.$_SESSION['OrderId'].'&amnt='.$_SESSION['Total'].'&cid='.$_SESSION['cid'].'&tid='.$_SESSION['tid'], $fields);
+$mypixels=sendCurl('https://liferenu.10x-crm.com/pixelframe.php?did='.DOMAINID.'&ptype=t&otype=f&oid='.$_SESSION['OrderId'].'&amnt='.$_SESSION['Total'].'&cid='.$_SESSION['cid'].'&tid='.$_SESSION['tid'], $fields);
 echo $mypixels;
 ?>
 <!-- Core JavaScript
@@ -107,7 +107,7 @@ echo $mypixels;
 
 <!-- publisher tracking pixel for publisher area -->
 <?php if(isset($_GET['tid']) && $_SESSION['allow']==true){ ?>
-    <img src="https://<?=CRM?>/IPN2/visits_pixel.php?tid=<?=$_GET['tid']?>&cid=<?=$_GET['cid']?>&ip=<?=ip2long($_SERVER['REMOTE_ADDR'])?>&domain=<?=DOMAINID?>" width="1" height="1" />
+    <img src="https://liferenu.10x-crm.com/IPN2/visits_pixel.php?tid=<?=$_GET['tid']?>&cid=<?=$_GET['cid']?>&ip=<?=ip2long($_SERVER['REMOTE_ADDR'])?>&domain=<?=DOMAINID?>" width="1" height="1" />
 <?php } ?>
 <!-- end publisher pixel -->
 
