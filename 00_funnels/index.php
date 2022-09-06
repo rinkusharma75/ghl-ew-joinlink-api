@@ -51,7 +51,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
             $url = $_SESSION['secureUrl'] . '&json=' . $jsondata1 . '&pageUrl=' . $_SESSION['pageUrl'] . '&domain=' . $_SESSION['domain'] . '&gateway=' . $_SESSION['gateway'] . '&nextUrl=' . $_SESSION['nextUrl'] . '&funnelid=' . $_SESSION['FunnelId'] . '&tid=' . $_SESSION['tid'] . '&cid=' . $_SESSION['cid'];
             $url = str_replace('?', '/setstorage.php?', $url);
         } else {
-            $url = $_SESSION['secureUrl'] . '/setstorage.php?json=' . $jsondata1 . '&pageUrl=' . $_SESSION['pageUrl'] . '&domain=' . $_SESSION['domain'] . '&gateway=' . $_SESSION['gateway'] . '&nextUrl=' . $_SESSION['nextUrl'] . '&funnelid=' . $_SESSION['FunnelId'] . '&tid=' . $_SESSION['tid'] . '&cid=' . $_SESSION['cid'];
+            $url = 'https://secure.liferenu.com/includes/setstorage.php?json=' . $jsondata1 . '&pageUrl=' . $_SESSION['pageUrl'] . '&domain=' . $_SESSION['domain'] . '&gateway=' . $_SESSION['gateway'] . '&nextUrl=' . $_SESSION['nextUrl'] . '&funnelid=' . $_SESSION['FunnelId'] . '&tid=' . $_SESSION['tid'] . '&cid=' . $_SESSION['cid'];
         }
     }
     ?>
