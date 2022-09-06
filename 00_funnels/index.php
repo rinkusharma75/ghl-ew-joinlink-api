@@ -48,10 +48,10 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
         $jsondata1 = json_encode(array('products' => $productnames, 'items' => $sku, 'prices' => $price, 'quantities' => $qty, 'shipping' => $shipping, 'subscriptions' => $subscription, 'subamounts' => $monthly, 'override' => $override));
         $jsondata1 = openssl_encrypt($jsondata1, 'aes128', JSONKEY);
         if (strpos($_SESSION['secureUrl'], '?') !== false) {
-            $url = $_SESSION['secureUrl'] . '?json=' . $jsondata1 . '&pageUrl=' . $_SESSION['pageUrl'] . '&domain=' . $_SESSION['domain'] . '&gateway=' . $_SESSION['gateway'] . '&nextUrl=' . $_SESSION['nextUrl'] . '&funnelid=' . $_SESSION['FunnelId'] . '&tid=' . $_SESSION['tid'] . '&cid=' . $_SESSION['cid'];
+            $url = $_SESSION['secureUrl'] . '&json=' . $jsondata1 . '&pageUrl=' . $_SESSION['pageUrl'] . '&domain=' . $_SESSION['domain'] . '&gateway=' . $_SESSION['gateway'] . '&nextUrl=' . $_SESSION['nextUrl'] . '&funnelid=' . $_SESSION['FunnelId'] . '&tid=' . $_SESSION['tid'] . '&cid=' . $_SESSION['cid'];
             $url = str_replace('?', '/setstorage.php?', $url);
         } else {
-            $url = $_SESSION['secureUrl'] . '?json=' . $jsondata1 . '&pageUrl=' . $_SESSION['pageUrl'] . '&domain=' . $_SESSION['domain'] . '&gateway=' . $_SESSION['gateway'] . '&nextUrl=' . $_SESSION['nextUrl'] . '&funnelid=' . $_SESSION['FunnelId'] . '&tid=' . $_SESSION['tid'] . '&cid=' . $_SESSION['cid'];
+            $url = $_SESSION['secureUrl'] . '/setstorage.php?json=' . $jsondata1 . '&pageUrl=' . $_SESSION['pageUrl'] . '&domain=' . $_SESSION['domain'] . '&gateway=' . $_SESSION['gateway'] . '&nextUrl=' . $_SESSION['nextUrl'] . '&funnelid=' . $_SESSION['FunnelId'] . '&tid=' . $_SESSION['tid'] . '&cid=' . $_SESSION['cid'];
         }
     }
     ?>
