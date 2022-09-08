@@ -693,7 +693,7 @@ function trackVisit($Page, $Domain, $FunnelId='NA'){
 function trackAllVisit($Page, $BrowserAgent, $Ip, $Domain, $QueryString){
 
 
-    $url = 'https://liferenu.10x-crm.com/IPN2/visits_all.php';
+    $url = "https://liferenu.10x-crm.com/IPN2/visits_all.php";
     $fields = array(
         'Page' => urlencode($Page),
         'BrowserAgent' => urlencode($BrowserAgent),
