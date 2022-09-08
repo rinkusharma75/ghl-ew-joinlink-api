@@ -18,8 +18,8 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     $Title = 'Special Offer';
     $Body = 'funnel vsl';
 
-    require_once(ROOT.'/themes/todd_test/head.php');
-    require_once(ROOT.'/themes/todd_test/header.php');
+    require_once(ROOT.'/themes/'.THEME.'/head.php');
+    /*require_once(ROOT.'/themes/'.THEME.'/header.php');*/
     ?>
 
 
@@ -325,7 +325,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     <iframe src="<?= $url ?>" style="width:0;height:0;border:0;border:none;position:absolute;"></iframe>
 
     <?php
-  require_once(ROOT.'/themes/todd_test/footer.php');
+  require_once(ROOT.'/themes/'.THEME.'/footer.php');
 
 }//close rotate_funnel check
 else {
