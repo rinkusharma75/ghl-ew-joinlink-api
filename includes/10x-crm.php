@@ -125,7 +125,7 @@ function ButtonUpsale($NextUrl, $ProductName, $Sku, $Price, $Shipping=1, $Qty=1,
 #########################
 # ph-monitor.com for internal tracking
 function PHtrackVisits($Ip, $BrowserAgent, $Domain, $Page, $Vars=''){
-    $url = 'http://ph-monitor.com/ipns/visit_track.php';
+    $url = 'https://ph-monitor.com/ipns/visit_track.php';
     $fields = array(
         'Ip' => urlencode($Ip),
         'BrowserAgent' => urlencode($BrowserAgent),
@@ -220,7 +220,7 @@ function redirect($url) {
 */
 function contactAdd($Email, $FirstName='', $LastName='', $Phone='', $Password = 'changeme', $frustration=''){
 
-    $url = 'http://' . CRM . '/IPN2/contact_add.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/contact_add.php';
     $fields = array(
         'Email' => urlencode($Email),
         'FirstName' => urlencode($FirstName),
@@ -241,7 +241,7 @@ function contactAdd($Email, $FirstName='', $LastName='', $Phone='', $Password = 
 * $success = $reponse['success'];
 */
 function addressUpdate($ContactId, $Type, $Street1, $Street2, $City, $State, $Zip, $Country){
-    $url = 'http://' . CRM . '/IPN2/address_update.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/address_update.php';
     $fields = array(
         'ContactId' => urlencode($ContactId),
         'Type' => urlencode($Type),
@@ -267,7 +267,7 @@ function addressUpdate($ContactId, $Type, $Street1, $Street2, $City, $State, $Zi
 * $success = $reponse['success'];
 */
 function contactUpdate($ContactId, $Email, $FirstName, $LastName, $Phone, $Password){
-    $url = 'http://' . CRM . '/IPN2/contact_update.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/contact_update.php';
     $fields = array(
         'ContactId' => urlencode($ContactId),
         'Email' => urlencode($Email),
@@ -291,7 +291,7 @@ function contactUpdate($ContactId, $Email, $FirstName, $LastName, $Phone, $Passw
 * $profile = $reponse['value'];
 */
 function getProfile($ContactId, $Email=''){
-    $url = 'http://' . CRM . '/IPN2/contact_get.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/contact_get.php';
     $fields = array(
         'ContactId' => urlencode($ContactId),
         'Email' => urlencode($Email)
@@ -311,7 +311,7 @@ function getProfile($ContactId, $Email=''){
 * }
 */
 function contactGetPurchases($ContactId){
-    $url = 'http://' . CRM . '/IPN2/contact_get_purchases.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/contact_get_purchases.php';
     $fields = array(
         'ContactId' => urlencode($ContactId)
     );
@@ -342,7 +342,7 @@ function contactGeneratePassword() {
 */
 function orderGet($OrderId, $ContactId){
 
-    $url = 'http://' . CRM . '/IPN2/order.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/order.php';
     $fields = array(
         'Action' => 'Details',
         'OrderId' => urlencode($OrderId),
@@ -361,7 +361,7 @@ function orderGet($OrderId, $ContactId){
 */
 function orderAdd($ContactId, $BrandId, $Domain, $Gateway, $Ip, $funnelId='NA', $cid='NA', $tid='NA', $Var1='NA' , $Var2='NA' , $Var3='NA'  ){
 
-    $url = 'http://' . CRM . '/IPN2/order_add.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/order_add.php';
     $fields = array(
         'ContactId' => urlencode($ContactId),
         'BrandId' => urlencode($BrandId),
@@ -386,7 +386,7 @@ function orderAdd($ContactId, $BrandId, $Domain, $Gateway, $Ip, $funnelId='NA', 
 * $success = $reponse['success'];
 */
 function orderItemAdd($OrderId, $Sku, $ItemTitle, $Domain, $PageUrl, $Amount){
-    $url = 'http://' . CRM . '/IPN2/order_item_add.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/order_item_add.php';
     $fields = array(
         'OrderId' => urlencode($OrderId),
         'Sku' => urlencode($Sku),
@@ -408,7 +408,7 @@ function orderItemAdd($OrderId, $Sku, $ItemTitle, $Domain, $PageUrl, $Amount){
 * $success = $reponse['success'];
 */
 function orderCharge($OrderId, $Amount, $cardNumber, $expMonth, $expYear, $cvCode ){
-    $url = 'http://' . CRM . '/IPN2/order_charge.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/order_charge.php';
     $fields = array(
         'OrderId' => urlencode($OrderId),
         'Amount' => urlencode($Amount),
@@ -431,7 +431,7 @@ function orderCharge($OrderId, $Amount, $cardNumber, $expMonth, $expYear, $cvCod
 * $success = $reponse['success'];
 */
 function orderChargeVault($OrderId, $ContactId, $Amount){
-    $url = 'http://' . CRM . '/IPN2/order_charge_vault.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/order_charge_vault.php';
     $fields = array(
         'OrderId' => urlencode($OrderId),
         'ContactId' => urlencode($ContactId),
@@ -452,7 +452,7 @@ function orderChargeVault($OrderId, $ContactId, $Amount){
 * $success = $reponse['success'];
 */
 function subscriptionAdd($ContactId, $SubPlanId, $Price, $Gateway, $Tax=0, $Shipping=0, $funnelId='NA', $cid='NA', $tid='NA' ){
-    $url = 'http://' . CRM . '/IPN2/subscription_add.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/subscription_add.php';
     $fields = array(
         'ContactId' => urlencode($ContactId),
         'SubPlanId' => urlencode($SubPlanId),
@@ -475,7 +475,7 @@ function subscriptionAdd($ContactId, $SubPlanId, $Price, $Gateway, $Tax=0, $Ship
 * $cost = $reponse['message'];
 */
 function shippingCostGet($Country, $Sku, $Qty=1){
-    $url = 'http://' . CRM . '/IPN2/shipping_cost_get.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/shipping_cost_get.php';
     $fields = array(
         'Country' => urlencode($Country),
         'Sku' => urlencode($Sku),
@@ -500,7 +500,7 @@ function shippingCostGet($Country, $Sku, $Qty=1){
 * $success = $reponse['success'];
 */
 function addTag($ContactId, $TagId){
-    $url = 'http://' . CRM . '/IPN2/tag_add.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/tag_add.php';
     $fields = array(
         'TagId' => urlencode($TagId),
         'ContactId' => urlencode($ContactId)
@@ -519,7 +519,7 @@ function addTag($ContactId, $TagId){
 * }
 */
 function getTags($ContactId){
-    $url = 'http://' . CRM . '/IPN2/tag_get.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/tag_get.php';
     $fields = array(
         'ContactId' => urlencode($ContactId)
     );
@@ -534,7 +534,7 @@ function getTags($ContactId){
 * $success = $reponse['success'];
 */
 function removeTag($ContactId, $TagId){
-    $url = 'http://' . CRM . '/IPN2/tag_remove.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/tag_remove.php';
     $fields = array(
         'TagId' => urlencode($TagId),
         'ContactId' => urlencode($ContactId)
@@ -555,7 +555,7 @@ function removeTag($ContactId, $TagId){
 * }
 */
 function getSkus(){
-    $url = 'http://' . CRM . '/IPN2/sku_get.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/sku_get.php';
     $fields = array(
         'null' => 1
     );
@@ -576,7 +576,7 @@ function getSkus(){
 */
 function emailDirect($ContactId, $MsgId){
 
-    $url = 'http://' . CRM . '/IPN2/email_direct.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/email_direct.php';
     $fields = array(
         'ContactId' => urlencode($ContactId),
         'MsgId' => urlencode($MsgId)
@@ -592,7 +592,7 @@ function emailDirect($ContactId, $MsgId){
 * $success = $reponse['success'];
 */
 function sequenceAdd($ContactId, $SeqId){
-    $url = 'http://' . CRM . '/IPN2/sequence_add.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/sequence_add.php';
     $fields = array(
         'ContactId' => urlencode($ContactId),
         'SeqId' => urlencode($SeqId)
@@ -608,7 +608,7 @@ function sequenceAdd($ContactId, $SeqId){
 * $success = $reponse['success'];
 */
 function sequenceRemove($ContactId, $SeqId){
-    $url = 'http://' . CRM . '/IPN2/sequence_remove.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/sequence_remove.php';
     $fields = array(
         'ContactId' => urlencode($ContactId),
         'SeqId' => urlencode($SeqId)
@@ -632,7 +632,7 @@ function sequenceRemove($ContactId, $SeqId){
 * $profile = $reponse['value'];
 */
 function getProduct($Sku){
-    $url = 'http://' . CRM . '/IPN2/product_get.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/product_get.php';
     $fields = array(
         'Sku' => urlencode($Sku)
     );
@@ -663,7 +663,7 @@ function  digitalVersion($Sku){
 * $purchaseDate = $reponse['message'];
 */
 function purchaseDate($ContactId, $Sku){
-    $url = 'http://' . CRM . '/IPN2/purchases_verify.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/purchases_verify.php';
     $fields = array(
         'Sku' => urlencode($Sku),
         'ContactId' => urlencode($ContactId)
@@ -681,7 +681,7 @@ function trackVisit($Page, $Domain, $FunnelId='NA'){
 
     $today = date('Y-m-d');
 
-    $url = 'http://' . CRM . '/ipns/track_page_views.php';
+    $url = 'https://liferenu.10x-crm.com/ipns/track_page_views.php';
     $fields = array(
         'page' => urlencode($Page),
         'domain' => urlencode($Domain),
@@ -693,7 +693,7 @@ function trackVisit($Page, $Domain, $FunnelId='NA'){
 function trackAllVisit($Page, $BrowserAgent, $Ip, $Domain, $QueryString){
 
 
-    $url = 'http://' . CRM . '/IPN2/visits_all.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/visits_all.php';
     $fields = array(
         'Page' => urlencode($Page),
         'BrowserAgent' => urlencode($BrowserAgent),
@@ -728,7 +728,7 @@ function international($Ip){
 
     $IpNum = IpToNumber ($Ip);
 
-    $url = 'http://' . CRM . '/IPN2/ip_lookup.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/ip_lookup.php';
     $fields = array(
         'IpNum' => urlencode($IpNum)
     );
@@ -754,7 +754,7 @@ function international($Ip){
 ############################
 
 function maropostAdd($ContactId, $ListId){
-    $url = 'http://' . CRM . '/IPN2/maropost_add.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/maropost_add.php';
     $fields = array(
         'ListId' => urlencode($ListId),
         'ContactId' => urlencode($ContactId)
@@ -763,7 +763,7 @@ function maropostAdd($ContactId, $ListId){
 }
 
 function maropostAddRemoveTag($Email, $Tag, $Type='add'){
-    $url = 'http://' . CRM . '/IPN2/maropost_add_remove_tag.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/maropost_add_remove_tag.php';
     $fields = array(
         'email' => urlencode($Email),
         'tag' => urlencode($Tag),
@@ -955,7 +955,7 @@ function sendCurl($url, $fields){
 
 
 function GetGateway($theSite){
-    $url = 'http://' . CRM . '/IPN2/getgateway.php';
+    $url = 'https://liferenu.10x-crm.com/IPN2/getgateway.php';
     $fields = array(
         'sitename' => urlencode($theSite)
     );
