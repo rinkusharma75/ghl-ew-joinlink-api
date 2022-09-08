@@ -19,7 +19,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     $Body = 'funnel vsl';
 
     require_once(ROOT.'/themes/'.THEME.'/head.php');
-    /*require_once(ROOT.'/themes/'.THEME.'/header.php');*/
+    require_once(ROOT.'/themes/'.THEME.'/header.php');
     ?>
 
 
@@ -31,273 +31,278 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     $_SESSION['tagId'] = TAGDEFAULT;
     $_SESSION['listId'] = LISTDEFAULT;
     $_SESSION['secureUrl'] = SECURE;
+	$_SESSION['utm_campaign'] = $_GET['utm_campaign'];
+	$_SESSION['utm_content'] = $_GET['utm_content'];
+	$_SESSION['utm_term'] = $_GET['utm_term'];
+	$_SESSION['utm_source'] = $_GET['utm_source'];
+	$_SESSION['utm_medium'] = $_GET['utm_medium'];
     ?>
 
 
     <?php
-    echo '<div class="container1 white1">';
-    echo '<div class="salescopy1">';
+    echo '<div class="container white">';
+    echo '<div class="salescopy">';
     require_once(ROOT."/pages_funnels/".$File.".php");
     echo '</div><!-- /.salescopy -->';
     echo '</div><!-- /.container -->';
 
 
 
-//build the cart if we didn't do something custom on the offer page (set on offer page)
-    if (!isset($jsondata1)) {
-        $jsondata1 = json_encode(array('products' => $productnames, 'items' => $sku, 'prices' => $price, 'quantities' => $qty, 'shipping' => $shipping, 'subscriptions' => $subscription, 'subamounts' => $monthly, 'override' => $override));
-        $jsondata1 = openssl_encrypt($jsondata1, 'aes128', JSONKEY);
-        if (strpos($_SESSION['secureUrl'], '?') !== false) {
-            $url = $_SESSION['secureUrl'] . '&json=' . $jsondata1 . '&pageUrl=' . $_SESSION['pageUrl'] . '&domain=' . $_SESSION['domain'] . '&gateway=' . $_SESSION['gateway'] . '&nextUrl=' . $_SESSION['nextUrl'] . '&funnelid=' . $_SESSION['FunnelId'] . '&tid=' . $_SESSION['tid'] . '&cid=' . $_SESSION['cid'];
-            $url = str_replace('?', '/setstorage.php?', $url);
-        } else {
-            $url = $_SESSION['secureUrl'] . '/setstorage.php?json=' . $jsondata1 . '&pageUrl=' . $_SESSION['pageUrl'] . '&domain=' . $_SESSION['domain'] . '&gateway=' . $_SESSION['gateway'] . '&nextUrl=' . $_SESSION['nextUrl'] . '&funnelid=' . $_SESSION['FunnelId'] . '&tid=' . $_SESSION['tid'] . '&cid=' . $_SESSION['cid'];
-        }
-    }
+																					   
+							 
+																																																											  
+																	
+															
+																																																																													 
+															  
+				
+																																																																																	
+		 
+	 
     ?>
-<script type="text/javascript">
-             
-			 let formData = 'firstName=name&lastName=name';
-           
-			
-        function addItemform(dataname = "jsondata1", formData) {
-           		if (dataname == "jsondata1") {
-                var jsondata = "<?=$jsondata1?>";
-            }
-            if (dataname == "jsondata2") {
-                var jsondata = "<?=$jsondata2?>";
-            }
-            else if (dataname == "jsondata3") {
-                var jsondata = "<?=$jsondata3?>";
-            }
-            else if (dataname == "jsondata4") {
-                var jsondata = "<?=$jsondata4?>";
-            }
-            else if (dataname == "jsondata5") {
-                var jsondata = "<?=$jsondata5?>";
-            }
-            else if (dataname == "jsondata6") {
-                var jsondata = "<?=$jsondata6?>";
-            }
-            else if (dataname == "jsondataAS1") {
-                var jsondata = "<?=$jsondataAS1?>";
-            }
-            else if (dataname == "jsondataAS2") {
-                var jsondata = "<?=$jsondataAS2?>";
-            }
-            else if (dataname == "jsondataAS3") {
-                var jsondata = "<?=$jsondataAS3?>";
-            }
-            else if (dataname == "jsondataAS4") {
-                var jsondata = "<?=$jsondataAS4?>";
-            }
-            else if (dataname == "jsondataAS5") {
-                var jsondata = "<?=$jsondataAS5?>";
-            }
-            else if (dataname == "jsondataAS6") {
-                var jsondata = "<?=$jsondataAS6?>";
-            }
-			
+							   
+			 
+												  
+		   
+   
+																
+										   
+												 
+			 
+										  
+												 
+			 
+											   
+												 
+			 
+											   
+												 
+			 
+											   
+												 
+			 
+											   
+												 
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+   
 
-            //make sure we're emptying the cart in cases where someone has made a selection already
-            jQuery.ajax({
-                url: '/handlers/clear_cart.php',
-                cache: false,
-                headers: {
-                    "cache-control": "no-cache"
-                },
-                success: function () {
-                    jQuery.ajax({
-                        type: 'POST',
-                        url: '/includes/cartfunctions.php',
-                        data: {jsondata: jsondata, action: 'add'},
-                        cache: false,
-                        headers: {
-                            "cache-control": "no-cache"
-                        },
-                        success: function (msg, status) {
-                            var n = msg.includes("success");
-                            console.log("function() ajaxPost : " + status);
-                           
-                               var url = "<?=$_SESSION['secureUrl']?>?" + decodeURIComponent(formData);
-                               window.open(url, '_blank');
+    <script>
+						 
+												
+							 
+						  
+											   
+				  
+									  
+								 
+									 
+														   
+																  
+									 
+								  
+													   
+						  
+														 
+															
+																		   
+						   
+																									   
+														  
 
-                            
-                        },
-                        error: function (XMLHttpRequest, textStatus, errorThrown) {
-                            alert("error" + textStatus + " - " + errorThrown);
-                        }
-                    })
-                },
-                error: function() {
-                    alert('There was a problem adding this item. If this problem persists please refresh the page or call us at <?=PHONE?>');
-                }
-            });
-        }
-		
+							
+						  
+																				   
+																			  
+						 
+					  
+				  
+								   
+																																			 
+				 
+			   
+		 
+  
 
 
-		function addItemredirect(dataname = "jsondata1", utmData) {
-           		if (dataname == "jsondata1") {
-                var jsondata = "<?=$jsondata1?>";
-            }
-            if (dataname == "jsondata2") {
-                var jsondata = "<?=$jsondata2?>";
-            }
-            else if (dataname == "jsondata3") {
-                var jsondata = "<?=$jsondata3?>";
-            }
-            else if (dataname == "jsondata4") {
-                var jsondata = "<?=$jsondata4?>";
-            }
-            else if (dataname == "jsondata5") {
-                var jsondata = "<?=$jsondata5?>";
-            }
-            else if (dataname == "jsondata6") {
-                var jsondata = "<?=$jsondata6?>";
-            }
-            else if (dataname == "jsondataAS1") {
-                var jsondata = "<?=$jsondataAS1?>";
-            }
-            else if (dataname == "jsondataAS2") {
-                var jsondata = "<?=$jsondataAS2?>";
-            }
-            else if (dataname == "jsondataAS3") {
-                var jsondata = "<?=$jsondataAS3?>";
-            }
-            else if (dataname == "jsondataAS4") {
-                var jsondata = "<?=$jsondataAS4?>";
-            }
-            else if (dataname == "jsondataAS5") {
-                var jsondata = "<?=$jsondataAS5?>";
-            }
-            else if (dataname == "jsondataAS6") {
-                var jsondata = "<?=$jsondataAS6?>";
-            }
-			
+															 
+										   
+												 
+			 
+										  
+												 
+			 
+											   
+												 
+			 
+											   
+												 
+			 
+											   
+												 
+			 
+											   
+												 
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+   
 
-            //make sure we're emptying the cart in cases where someone has made a selection already
-            jQuery.ajax({
-                url: '/handlers/clear_cart.php',
-                cache: false,
-                headers: {
-                    "cache-control": "no-cache"
-                },
-                success: function () {
-                    jQuery.ajax({
-                        type: 'POST',
-                        url: '/includes/cartfunctions.php',
-                        data: {jsondata: jsondata, action: 'add'},
-                        cache: false,
-                        headers: {
-                            "cache-control": "no-cache"
-                        },
-                        success: function (msg, status) {
-                            var n = msg.includes("success");
-                            console.log("function() ajaxPost : " + status);
-                           
-                               var url = "<?=$_SESSION['secureUrl']?>?" + decodeURIComponent(utmData);
-                               window.open(url, '_blank');
+																								   
+						 
+												
+							 
+						  
+											   
+				  
+									  
+								 
+									 
+														   
+																  
+									 
+								  
+													   
+						  
+														 
+															
+																		   
+						   
+																									  
+														  
 
-                            
-                        },
-                        error: function (XMLHttpRequest, textStatus, errorThrown) {
-                            alert("error" + textStatus + " - " + errorThrown);
-                        }
-                    })
-                },
-                error: function() {
-                    alert('There was a problem adding this item. If this problem persists please refresh the page or call us at <?=PHONE?>');
-                }
-            });
-        }
-		
-		       
-		
-	
-	
-        function addItem(dataname = "jsondata1", redirect) {
-            if (dataname == "jsondata1") {
-                var jsondata = "<?=$jsondata1?>";
-            }
-            if (dataname == "jsondata2") {
-                var jsondata = "<?=$jsondata2?>";
-            }
-            else if (dataname == "jsondata3") {
-                var jsondata = "<?=$jsondata3?>";
-            }
-            else if (dataname == "jsondata4") {
-                var jsondata = "<?=$jsondata4?>";
-            }
-            else if (dataname == "jsondata5") {
-                var jsondata = "<?=$jsondata5?>";
-            }
-            else if (dataname == "jsondata6") {
-                var jsondata = "<?=$jsondata6?>";
-            }
-            else if (dataname == "jsondataAS1") {
-                var jsondata = "<?=$jsondataAS1?>";
-            }
-            else if (dataname == "jsondataAS2") {
-                var jsondata = "<?=$jsondataAS2?>";
-            }
-            else if (dataname == "jsondataAS3") {
-                var jsondata = "<?=$jsondataAS3?>";
-            }
-            else if (dataname == "jsondataAS4") {
-                var jsondata = "<?=$jsondataAS4?>";
-            }
-            else if (dataname == "jsondataAS5") {
-                var jsondata = "<?=$jsondataAS5?>";
-            }
-            else if (dataname == "jsondataAS6") {
-                var jsondata = "<?=$jsondataAS6?>";
-            }
-			
-			
+							
+						  
+																				   
+																			  
+						 
+					  
+				  
+								   
+																																			 
+				 
+			   
+		 
+  
+		 
+  
+ 
+ 
+															
+										  
+												 
+			 
+										  
+												 
+			 
+											   
+												 
+			 
+											   
+												 
+			 
+											   
+												 
+			 
+											   
+												 
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+												 
+												   
+			 
+   
+   
 
-            //make sure we're emptying the cart in cases where someone has made a selection already
-            jQuery.ajax({
-                url: '/handlers/clear_cart.php',
-                cache: false,
-                headers: {
-                    "cache-control": "no-cache"
-                },
-                success: function () {
-                    jQuery.ajax({
-                        type: 'POST',
-                        url: '/includes/cartfunctions.php',
-                        data: {jsondata: jsondata, action: 'add'},
-                        cache: false,
-                        headers: {
-                            "cache-control": "no-cache"
-                        },
-                        success: function (msg, status) {
-                            var n = msg.includes("success");
-                            console.log("function() ajaxPost : " + status);
-                            if (redirect == true) {
-                               var url = "<?=$_SESSION['secureUrl']?>";
-                               window.open(url, '_blank');
+																								   
+						 
+												
+							 
+						  
+											   
+				  
+									  
+								 
+									 
+														   
+																  
+									 
+								  
+													   
+						  
+														 
+															
+																		   
+												   
+																	   
+														  
 
-                            }
-                        },
-                        error: function (XMLHttpRequest, textStatus, errorThrown) {
-                            alert("error" + textStatus + " - " + errorThrown);
-                        }
-                    })
-                },
-                error: function() {
-                    alert('There was a problem adding this item. If this problem persists please refresh the page or call us at <?=PHONE?>');
-                }
-            });
-        }
-		
-		
-		
-		
+							 
+						  
+																				   
+																			  
+						 
+					  
+				  
+								   
+																																			 
+				 
+			   
+		 
+  
+  
+  
+  
 
-		
-		
+  
+  
         var refreshSn = function () {
             var time = 600000; // 10 mins
             setTimeout(
@@ -322,15 +327,15 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
         }
     </script>
  
-    <iframe src="<?= $url ?>" style="width:0;height:0;border:0;border:none;position:absolute;"></iframe>
+																										
 
     <?php
-  require_once(ROOT.'/themes/'.THEME.'/footer.php');
+    require_once(ROOT.'/themes/'.THEME.'/footer.php');
 
 }//close rotate_funnel check
 else {
     require_once(ROOT."/pages_funnels/".$File.".php");
 }
 ?>
-</body>
-</html>
+	   
+	   
