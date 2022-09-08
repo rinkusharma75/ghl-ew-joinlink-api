@@ -44,11 +44,6 @@ function add_product($productname, $sku, $price, $qty, $shipping, $subscription,
             $_SESSION['cart'][$cartcount]['shipping']=$shipping;
             $_SESSION['cart'][$cartcount]['subscription']=$subscription;
             $_SESSION['cart'][$cartcount]['monthly']=$monthly;
-            $ProductDetails = json_decode(getProduct($sku));
-            $_SESSION['cart'][$cartcount]['productimage'] = $ProductDetails->value->ProductImage;
-            $_SESSION['cart'][$cartcount]['brandid'] = $ProductDetails->value->BrandId;
-            $_SESSION['cart'][$cartcount]['weight'] = $ProductDetails->value->Weight;
-            $_SESSION['cart'][$cartcount]['productid'] = $ProductDetails->value->ProductId;
             $_SESSION['cartcount']=$_SESSION['cartcount']+1;
         }
     }else{
@@ -77,11 +72,6 @@ function add_product($productname, $sku, $price, $qty, $shipping, $subscription,
             $_SESSION['cart'][$cartcount]['subscription']=$subscription;
             $_SESSION['cart'][$cartcount]['monthly']=$monthly;
             $_SESSION['cart'][$cartcount]['coupon']=$coupon;
-            $ProductDetails = json_decode(getProduct($sku));
-            $_SESSION['cart'][$cartcount]['productimage'] = $ProductDetails->value->ProductImage;
-            $_SESSION['cart'][$cartcount]['brandid'] = $ProductDetails->value->BrandId;
-            $_SESSION['cart'][$cartcount]['weight'] = $ProductDetails->value->Weight;
-            $_SESSION['cart'][$cartcount]['productid'] = $ProductDetails->value->ProductId;
             $_SESSION['cartcount']=$_SESSION['cartcount']+1;
         }
     }
@@ -786,7 +776,7 @@ function maropostAddRemoveTag($Email, $Tag, $Type='add'){
 ###	  ACTIVE CAMPAIGN   ###
 ###########################
 
-function activeCampaignAdd($email, $listId='', $firstName='', $lastName='') {
+function activeCampaignAdd($email, $listId='', $firstName='', $lastName='', $phone="", $billingZip="", $billingAddress1="", $billingCountry="", $billingState="", $billingCity="", $billingOrderid="", $billingOrderdate="", $billingCurrencyiso="", $billingExtsku="" ) {
     //Endpoint url
     $url = ACTIVECAMPAIGNURL . '/admin/api.php';
     //Data being sent
@@ -799,142 +789,142 @@ function activeCampaignAdd($email, $listId='', $firstName='', $lastName='') {
         //send customer info
         'email' => $email,
         'first_name' => $firstName,
-        'last_name' => $lastName
-					   
-						  
+        'last_name' => $lastName,
+	    'phone' => $phone,
+	    '$consent' => ['sms']
     );
-						  
-										   
-	 
-						 
-										 
-	 
-					  
-								  
-	 
+    if($firstName != '') {
+        $fields['first_name'] = $firstName;
+    }
+    if($lastName != '') {
+        $fields['last_name'] = $lastName;
+    }
+    if($phone != '') {
+        $fields['phone'] = $phone;
+    }
     if($listId != '') {
         //add to list
         $fields['p[' . $listId . ']'] = $listId;
         //set to subscribed on list
         $fields['status[' . $listId . ']'] = 1;
     }
-						 
-						   
-												
-	 
-								
-																
-	 
-							   
-														
-	 
-							 
-													
-	 
-							
-												  
-	 
-							 
-													  
-	 
-							   
-															
-	 
-								 
-																 
-	 
-						   
-														
-	 
+    //Start custom fields
+    if($billingZip != '') {
+        $fields['field[%ZIP%,0]'] = $billingZip;
+    }
+    if($billingAddress1 != '') {
+        $fields['field[%STREET_ADDRESS%,0]'] = $billingAddress1;
+    }
+    if($billingCountry != '') {
+        $fields['field[%COUNTRY%,0]'] = $billingCountry;
+    }
+    if($billingState != '') {
+        $fields['field[%STATE%,0]'] = $billingState;
+    }
+    if($billingCity != '') {
+        $fields['field[%CITY%,0]'] = $billingCity;
+    }
+	 if($billingOrderid != '') {
+        $fields['field[%ORDER%,0]'] = $billingOrderid;
+    }
+	 if($billingOrderdate != '') {
+        $fields['field[%ORDERDATE%,0]'] = $billingOrderdate;
+    }
+	 if($billingCurrencyiso != '') {
+        $fields['field[%CURRENCY_ISO%,0]'] = $billingCurrencyiso;
+    }
+	if($billingExtsku != '') {
+        $fields['field[%ORDERSKU%,0]'] = $billingExtsku;
+    }
 
     return sendCurl($url, $fields);
 }
 
-																																																								   
-				  
-																							   
-																			 
-																
-									 
-											
-	 
-					 
-					 
-							 
-				   
-								  
-											
-										  
-												
-											  
-									
-					
-									  
-						  
-									  
-								
-									
-							  
-									 
-			 
-		 
-	  
-						
+function klaviyoFrontEndOrderListAdd($email, $listId, $first_name='', $last_name='', $phone_number="", $sms_consent="", $gender="", $order="", $product="", $salesurl="", $address="", $city="", $region="", $zip="", $country=""){
+    //Endpoint url
+    $url = 'https://a.klaviyo.com/api/v2/list/' . $listId . '/subscribe?api_key=' . KLAVIYOKEY;
+    //Phone numbers cannot have special characters and need to start with a 1
+    $phone_number = preg_replace("/[^0-9]/", "", $phone_number);
+    if(strlen($phone_number) <= 10) {
+        $phone_number = '1' . $phone_number;
+    }
+    //Data being sent
+    $fields = array (
+        'profiles' => array (
+            array (
+                'email' => $email,
+                'first_name' => $first_name,
+                'last_name' => $last_name,
+                'phone_number' => $phone_number,
+                'sms_consent' => $sms_consent,
+                'gender' => $gender,
+		'order' => $order,
+                'product' => $product,
+		'salesurl' => $salesurl,
+                'address' => $address,
+                'city' => $city,
+                'region' => $region,
+                'zip' => $zip,
+                'country' => $country
+            )
+        )
+    );
+    $curl = curl_init();
 
-							  
-							
-									   
-							   
-								
-							  
-													  
-										
-												   
-							   
-									   
-											
-		  
-	   
+    curl_setopt_array($curl, [
+        CURLOPT_URL => $url,
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_ENCODING => "",
+        CURLOPT_MAXREDIRS => 10,
+        CURLOPT_TIMEOUT => 30,
+        CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+        CURLOPT_CUSTOMREQUEST => "POST",
+        CURLOPT_POSTFIELDS => json_encode($fields),
+        CURLOPT_HTTPHEADER => [
+            "Accept: application/json",
+            "Content-Type: application/json"
+        ],
+    ]);
 
-								 
-							 
+    $response = curl_exec($curl);
+    $err = curl_error($curl);
 
-					 
- 
+    return $response;
+}
 
-										 
-				  
-																							   
-					 
-					 
-							 
-				   
-								 
-			 
-		 
-	  
-						
+function klaviyoListAdd($email, $listId){
+    //Endpoint url
+    $url = 'https://a.klaviyo.com/api/v2/list/' . $listId . '/subscribe?api_key=' . KLAVIYOKEY;
+    //Data being sent
+    $fields = array (
+        'profiles' => array (
+            array (
+                'email' => $email
+            )
+        )
+    );
+    $curl = curl_init();
 
-							  
-							
-									   
-							   
-								
-							  
-													  
-										
-												   
-							   
-									   
-											
-		  
-	   
+    curl_setopt_array($curl, [
+        CURLOPT_URL => $url,
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_ENCODING => "",
+        CURLOPT_MAXREDIRS => 10,
+        CURLOPT_TIMEOUT => 30,
+        CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+        CURLOPT_CUSTOMREQUEST => "POST",
+        CURLOPT_POSTFIELDS => json_encode($fields),
+        CURLOPT_HTTPHEADER => [
+            "Accept: application/json",
+            "Content-Type: application/json"
+        ],
+    ]);
 
-								 
-							 
+    $response = curl_exec($curl);
+    $err = curl_error($curl);
 
-					 
- 
+    return $response;
+}
 
 ############################
 ###	 Global function for all POST curl
