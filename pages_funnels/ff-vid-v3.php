@@ -964,7 +964,7 @@ $_SESSION['secureUrl'] = $secureurl;
           var HIDDEN_CONTENT_ID1 = 'offer-div2';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
-			var EMBED_CODE_ID1 = 'b9JLJpPp56QtSx8b';
+			var EMBED_CODE_ID1 = 'knJFgPisML3vg2Wm';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID1 + '_returning'
 
 			function checkVideoTime1() {
