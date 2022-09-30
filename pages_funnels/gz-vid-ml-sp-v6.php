@@ -676,7 +676,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         <div class="container">
             <h2 class="contents"><b>The Simply Morning Habit</b> Men Are Using To Supercharge Their Metabolism And Accelerate Their Weight Loss Without Giving Up Any Of Their Favorite Foods Or Spending Hours Exercising…</h2>
             <div class="text-center">
-                <img src="images/icons/05.jpeg" alt="Line" title="Line" class="img-fluid w-100">
+             <div class="dash-bdr mt-4 mb-4"></div>
             </div>
             <div class="row pt-3">
                 <div class="col-2">
