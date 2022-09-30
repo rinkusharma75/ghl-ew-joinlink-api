@@ -717,7 +717,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="row">
                         <div class="col-2">
-                            <img src="images/number/01.svg" alt="01" title="01" class="img-fluid">
+                            <img src="/images/num-v6-01" alt="01" title="01" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">According to the <b class="premium">Cleveland Clinic</b>, 
@@ -727,7 +727,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="row pt-4">
                         <div class="col-2">
-                            <img src="images/number/02.svg" alt="02" title="02" class="img-fluid">
+                            <img src="/images/num-v6-01.svg" alt="02" title="02" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">Research Shows That <strong> 40% Of Young Adults</strong>  Are Insulin Resistant.</div>
@@ -735,7 +735,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="row pt-5">
                         <div class="col-2">
-                            <img src="images/number/03.svg" alt="03" title="03" class="img-fluid">
+                            <img src="/images/num-v6-03.svg" alt="03" title="03" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">Nearly <strong> 50% Of Adults</strong>  Over 40 Have Insulin Resistance.</div>
@@ -743,7 +743,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="row pt-5">
                         <div class="col-2">
-                            <img src="images/number/04.svg" alt="04" title="04" class="img-fluid">
+                            <img src="/images/num-v6-04.svg" alt="04" title="04" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">Most People Believe Insulin And Blood Sugar Issues Are Only For 
@@ -752,7 +752,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="row pt-5">
                         <div class="col-2">
-                            <img src="images/number/05.svg" alt="05" title="05" class="img-fluid">
+                            <img src="/images/num-v6-05.svg" alt="05" title="05" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph"><b class="premium">The Standard American Diet (SAD)</b> 
@@ -764,7 +764,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="row">
                         <div class="col-2">
-                            <img src="images/number/06.svg" alt="06" title="06" class="img-fluid">
+                            <img src="/images/num-v6-06.svg" alt="06" title="06" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">Insulin Resistance <strong> Turns Off</strong>  The Metabolic MasterSwitch.</div>
@@ -772,7 +772,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="row pt-5">
                         <div class="col-2">
-                            <img src="images/number/07.svg" alt="07" title="07" class="img-fluid">
+                            <img src="/images/num-v6-07.svg" alt="07" title="07" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph"><strong> Fat Storage </strong> Is Primarily Driven<br>
@@ -781,7 +781,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="row pt-5">
                         <div class="col-2">
-                            <img src="images/number/08.svg" alt="08" title="08" class="img-fluid">
+                            <img src="/images/num-v6-08.svg" alt="08" title="08" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph"><strong> Diabetes, High Blood Pressure, Cardiovascular Disease</strong>  
@@ -790,7 +790,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="row pt-3">
                         <div class="col-2">
-                            <img src="images/number/09.svg" alt="09" title="09" class="img-fluid">
+                            <img src="/images/num-v6-09.svg" alt="09" title="09" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">Without Optimized Insulin Sensitivity And Balanced Blood Sugar  <strong>Weight
