@@ -704,7 +704,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                          <strong>Reduced Ability To Burn Fat </strong> <b class="premium">Is Caused By Insulin Resistance?</b></div>
                 </div>
                 <div class="col-4">
-                    <img src="images/icons/28.svg" alt="Question" title="Question" class="right" width="50" height="50">
+                    <img src="/images/question-mark.svg" alt="Question" title="Question" class="right" width="50" height="50">
                 </div>
             </div>
         </div>
