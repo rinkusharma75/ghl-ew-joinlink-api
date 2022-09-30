@@ -717,7 +717,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="row">
                         <div class="col-2">
-                            <img src="/images/num-v6-01" alt="01" title="01" class="img-fluid">
+                            <img src="/images/num-v6-01.svg" alt="01" title="01" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">According to the <b class="premium">Cleveland Clinic</b>, 
