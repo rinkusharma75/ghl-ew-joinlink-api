@@ -680,7 +680,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-2">
-                    <img src="images/icons/26.svg" alt="Left Arrow" title="Left Arrow" class="img-fluid">
+                    <img src="/images/26.svg" alt="Left Arrow" title="Left Arrow" class="img-fluid">
                 </div>
                 <div class="col-8">
                     <div class="text-center">
@@ -690,7 +690,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                 </div>
                 <div class="col-2">
-                    <img src="images/icons/27.svg" alt="Right Arrow" title="Right Arrow" class="img-fluid">
+                    <img src="/images/27.svg" alt="Right Arrow" title="Right Arrow" class="img-fluid">
                 </div>
             </div>
         </div>
