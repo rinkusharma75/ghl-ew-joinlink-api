@@ -1752,7 +1752,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                   
                 </div>
                 <div class="col-md-4">
-                    <img src="images/footerlogo.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
+                    <img src="/images/footerlogo.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
                     <div class="pt-3">Copyright @ 2022 - Life Renu LLC - All Right Reserved</div>
                 </div>
             </div>
@@ -1760,7 +1760,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-md-12 text-center">
                     <div class="footer-bdr"></div>
-                    <img src="images/footer-image.jpg"  class ="img-fluid foot-tag" />
+                    <img src="/images/footer-image.jpg"  class ="img-fluid foot-tag" />
                 </div>
             </div>
         </div>
