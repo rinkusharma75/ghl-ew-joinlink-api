@@ -174,23 +174,23 @@ color: #505050;
     background-color: #f6f6f6;
 }
 
-.content h2 {
+.contentt h2 {
     font-family: 'Roboto', sans-serif;
     font-size: 50px;
 }
 
-.content h3 {
+.contentt h3 {
     font-family: 'Roboto', sans-serif;
     font-size: 30px;
 }
 
 @media screen and (max-width: 768px) {
-    .content h2 {
+    .contentt h2 {
         font-family: 'Roboto', sans-serif;
         font-size: 40px;
     }
 
-    .content h3 {
+    .contentt h3 {
         font-family: 'Roboto', sans-serif;
         font-size: 20px;
     }
@@ -1100,7 +1100,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         <div class="container">
             <div class="row">
                 <div class="col-md-6">
-                    <div class="content">
+                    <div class="contentt">
                         <h2 class="premium">GLUCOZINE</h2>
                         <h3>INGREDIENTS</h3>
                     </div>
