@@ -807,7 +807,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="images/image/04.png" alt="Glucozine" title="Glucozine" class="img-fluid">
+                        <img src="/images/DC_Fawcett.png" alt="Glucozine" title="Glucozine" class="img-fluid">
                     </div>
                 </div>
                 <div class="col-md-9">
