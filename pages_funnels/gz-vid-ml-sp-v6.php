@@ -727,7 +727,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="row pt-4">
                         <div class="col-2">
-                            <img src="/images/num-v6-01.svg" alt="02" title="02" class="img-fluid">
+                            <img src="/images/num-v6-02.svg" alt="02" title="02" class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">Research Shows That <strong> 40% Of Young Adults</strong>  Are Insulin Resistant.</div>
