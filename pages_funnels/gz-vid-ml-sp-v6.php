@@ -1556,7 +1556,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">How does <b class="premium">Glucozine </b> work?</h4>
@@ -1564,7 +1564,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p><b>Restoring your body’s sensitivity to insulin</b> is easier than most people think. The trick is to turn on the Metabolic Master Switch by boosting levels of AMPK. And that’s exactly what <b class="premium">Glucozine</b> does.</p>
@@ -1580,7 +1580,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">How is blood and insulin sensitivity related to weight loss?</h4>
@@ -1589,7 +1589,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Since insulin is the primary hormone responsible for lowering your blood sugar levels, when you’re insulin resistant means that your blood sugar levels are higher than they should be. <b>It also means that you store fat a lot more easily because insulin promotes fat storage.</b></p>
@@ -1602,7 +1602,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">What are the terms of the guarantee again?</h4>
@@ -1610,7 +1610,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Glad you asked. <b class="premium">Glucozine</b><b> comes with a 60 Day, 100% Money Back Guarantee</b>. 
@@ -1627,7 +1627,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">What else can you tell me about <b class="premium">Glucozine</b>?</h4>
@@ -1636,7 +1636,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                      
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Well for one thing...<b class="premium">Glucozine</b> is manufactured right here in the United States, in an <b class="premium">FDA </b> compliant facility. Which means, your investment in our product supports American jobs and the American economy.
@@ -1651,7 +1651,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">How long will <b class="premium">Glucozine</b> be available?</h4>
@@ -1659,7 +1659,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Well our goal is certainly to keep <b class="premium">Glucozine</b><b>  available forever</b> .
@@ -1677,7 +1677,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">How do I get <b class="premium">Glucozine</b>?</h4>
@@ -1685,7 +1685,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="images/icons/25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Well like I just mentioned…All you need to do is <b>place your order today.</b> To do that, just move your mouse over one of the <b class="premium">three packages </b> you see at the bottom of this page…Then click on whichever of the packages is best for you. Once you’ve done that… You’ll then be taken to our secure order page, where you’ll enter your order details… And as soon as you’ve entered your order, we’ll begin the process of shipping out <b class="premium">Glucozine</b>. <b>Shipping takes about 3-5 business days</b> . And you’ll also get a receipt email containing your order summary as soon as your order is complete.</p>
