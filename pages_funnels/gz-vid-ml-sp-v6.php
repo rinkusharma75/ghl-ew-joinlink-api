@@ -686,7 +686,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <div class="text-center">
                         <div class="paragraph para-2-cls">All By Adding One Simple<b class="premium"> 30-Second Habit </b> To Their Daily<br>
                             Routine That Flips On What Experts Call <b class="premium">The Metabolic Master Switch…</b></div>
-                        <img src="images/icons/28.jpeg" alt="Bottom Arrow" title="Bottom Arrow" class="img-fluid">
+                        <img src="/images/28.jpeg" alt="Bottom Arrow" title="Bottom Arrow" class="img-fluid">
                     </div>
                 </div>
                 <div class="col-2">
