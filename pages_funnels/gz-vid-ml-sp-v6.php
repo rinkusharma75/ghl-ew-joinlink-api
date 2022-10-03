@@ -12,8 +12,6 @@ if(strpos($uturl, '?') !== false){
 ?>
   
 <style>
-	@charset "utf-8";
-@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css");
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:&display=swap');
 
 body {
