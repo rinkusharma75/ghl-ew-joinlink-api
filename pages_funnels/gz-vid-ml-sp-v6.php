@@ -1102,7 +1102,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <b>support healthy blood sugar and improve insulin sensitivity by boosting AMPK levels</b><br>
                     and flipping on the <i>Metabolic Master Switch</i> .</p>
                 <div class="image-cls">
-                    <img src="https://funnels.liferenu.com/images/image/01.png" class="img-fluid" />
+                    <img src="/images/Gluco-Premium Ingredients-01.png" class="img-fluid" />
                 </div>
                 <button class="btn-premium"><a href="#">Buy Now</a></button>
             </div>
