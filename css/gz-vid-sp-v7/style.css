@@ -1,0 +1,1206 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-decoration: none !important;
+	list-style-type: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+html, body {
+	min-height: 100%;
+	font-size: 10px;
+}
+body {
+	text-rendering: optimizeLegibility;
+}
+a {
+    font-family: "Raleway", Sans-serif;
+}
+p,li{
+	font-family: 'Montserrat', sans-serif;
+	font-size: 1.6rem;
+    line-height: 2.2rem;
+    color: #000000;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: "Raleway", Sans-serif;
+}
+img{
+	display: block;
+	max-width: 100%;
+}
+.mx-auto{
+	margin: 0 auto;
+}
+
+.bg-black{
+	background: #000;
+}
+.text-white{
+	color: #fff;
+}
+.mb-3{
+	margin-bottom: 1.5rem;
+}
+.mt-3{
+	margin-top: 1.5rem;
+}
+.my-3{
+	margin-top: 1.5rem;
+	margin-bottom: 1.5rem;
+}
+.pb-3{
+	padding-bottom: 1.5rem;
+}
+.pt-3{
+	padding-top: 1.5rem;
+}
+.py-3{
+	padding-top: 1.5rem;
+	padding-bottom: 1.5rem;
+}
+.py-6{
+	padding-top: 6rem;
+	padding-bottom: 6rem;
+}
+.section_header {
+	margin-bottom: 2rem;
+}
+.section_header h2 {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    font-weight: bold;
+    color: #000;
+}
+.section_header p {
+    font-size: 1.6rem;
+}
+.btn{
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+    background-color: #578c37;
+    border-radius: 30px 30px 30px 30px;
+    display: inline-block;
+    color: #fff;
+    padding: 15px 36px;
+}
+.divider {
+    height: 2px;
+    width: 100px;
+    background: #578c37;
+    margin: 20px auto 30px;
+    border-radius: 50%;
+    position: relative;
+}
+header{
+	background: #000000;
+	padding: 20px 0;
+}
+
+/******** banner section ******/
+.banner_wrap {
+    height: calc(100vh - 92px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),url(/images/gz-vid-sp-v7/bg.jpg);
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.banner_content {
+    max-width: 1200px;
+    padding: 0 1.5rem;
+    position: relative;
+    z-index: 9999;
+}
+
+.banner_content h1 {
+    font-size: 3.6rem;
+    line-height: 4.8rem;
+}
+.banner_content p {
+    font-size: 2rem;
+    line-height: 3rem;
+    font-weight: 300;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.banner_content .btn {
+    font-family: "Open Sans", Sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    text-transform: uppercase;
+    background-color: #578c37;
+    border-radius: 30px 30px 30px 30px;
+    display: inline-block;
+    color: #fff;
+    padding: 1.8rem 3.6rem;
+    margin-top: 2rem;
+}
+.banner_content .divider::before {
+    background: white;
+}
+/****** arrow animation *******/
+.arrows {
+    width: 60px;
+    height: 72px;
+    margin-top: 30px;
+}
+.arrows path {
+    stroke: #578c37;
+    fill: transparent;
+    stroke-width: 1.5px;
+    animation: arrow 2s infinite;
+}
+@keyframes arrow
+{
+0% {opacity:0}
+40% {opacity:1}
+80% {opacity:0}
+100% {opacity:0}
+}
+.arrows path.a1 {
+    animation-delay:-1s;
+}
+
+.arrows path.a2 {
+    animation-delay:-0.5s;
+}
+.arrows path.a3 {
+    animation-delay:0s;
+}
+/********arrow animation end *********/
+
+
+/***** section two ********/
+.reclaim_life {
+	background-image: url(/images/gz-vid-sp-v7/recliam-bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.list_wrap{
+	display: flex;
+	flex-wrap: wrap;
+    padding: 0;
+}
+.list_wrap li{
+	padding: 15px;
+}
+.list_wrap li span {
+    display: flex;
+    padding: 1.6rem;
+    background-color: #FFFFFF;
+    box-shadow: rgba(17, 17, 26, 0.15) 0px 0px 10px;
+    min-height: 130px;
+}
+.list_wrap li span small {
+    font-size: 3.5rem;
+    line-height: 3.5rem;
+    color: #578c37;
+    font-weight: 700;
+    margin-right: 8px;
+}
+.list_wrap li span p {
+    margin-bottom: 0;
+}
+
+
+/**** reasearch ****/
+.research {
+    background-image: linear-gradient(270deg, rgba(87, 140, 55,0.4) 0%,rgba(0,0,0,0.0) 100%),url(/images/gz-vid-sp-v7/research_bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+/******* symptoms *******/
+.symptoms_insulin{
+    position: relative;
+}
+.symptoms_insulin .shape {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.icon_box {
+    border-radius: 0;
+    box-shadow: rgba(17, 17, 26, 0.15) 0px 0px 10px;
+    padding: 12px;
+    transition: 0.4s ease;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+    min-height: 100px;
+    background: #ffffff;
+    position: relative;
+    z-index: 1;
+
+}
+.icon_box::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    width: 3px;
+    height: 100%;
+    background: #578c37;
+    transition: .4s ease-out;
+    opacity: 1;
+}
+.symptoms {
+    width: calc(100% - 60px);
+    text-align: left;
+    padding-left: 10px;
+}
+.symptoms p {
+    margin-bottom: 0;
+    font-size: 1.4rem;
+    transition: 0.4s ease;
+}
+
+.icon_box .icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: 10px;
+    margin-bottom: 0;
+    transition: 0.4s ease;
+}
+.icon_box:hover::after {
+    width: 100%;
+}
+.icon_box:hover p {
+    color: #fff;
+}
+
+.icon_box:hover .icon {
+    background: #578c37;
+    border-color: #fff;
+    transform: rotateY(-180deg);
+}
+
+.icon_box:hover .icon img {
+    filter: brightness(0) invert(1);
+}
+
+/******* Glucozine Starts *******/
+.glucozine_banner{
+    position: relative;
+}
+.glucozine_banner .shape {
+    position: absolute;
+    left: 0;
+    top: 10%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+/********** features *********/
+.reclaim_life .feature_box {
+    padding: 25px;
+    text-align: center;
+    min-height: 420px;
+    position: relative;
+    background: rgba(255,255,255,0.5);
+    transition: .4s ease;
+}
+.reclaim_life .feature_box::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 4px;
+    background: #578c37;
+    transition: .4s ease-out;
+    opacity: 0;
+}
+.reclaim_life .feature_content h5 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    transition: .4s ease;
+}
+
+.reclaim_life .feature_content p {
+    font-size: 1.4rem;
+    margin-bottom: 0;
+    transition: .4s ease;
+}
+.reclaim_life .feature_no {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    z-index: -1;
+    opacity: 0;
+    transition: .4s ease-out;
+}
+.reclaim_life .feature_no span {
+    font-size: 10rem;
+    font-weight: 900;
+    color: #2a2a2a;
+    line-height: .8;
+    transition: .4s ease-out;
+    display: block;
+    margin-bottom: 25px;
+    opacity: 1;
+    transition: .4s ease;
+    font-family: 'Montserrat', sans-serif;
+}
+.reclaim_life .features-icon {
+    margin-bottom: 20px;
+}
+.reclaim_life .features-icon img {
+    margin: 0 auto;
+    max-height: 100px;
+    position: relative;
+    z-index: 9;
+}
+.reclaim_life  .service_col:nth-child(3n + 2) .feature_box {
+    border-left: 1px solid #e4e4e4;
+    border-right: 1px solid #e4e4e4;
+}
+.reclaim_life .service_col:nth-child(1) .feature_box,
+.reclaim_life .service_col:nth-child(2) .feature_box,
+.reclaim_life .service_col:nth-child(3) .feature_box {
+    border-bottom: 1px solid #e4e4e4;
+}
+
+.reclaim_life .feature_box:hover .feature_no,
+.reclaim_life .feature_box.active .feature_no {
+    color: #2a2a2a;
+    opacity: 1;
+    z-index: 1;
+}
+.reclaim_life .feature_box:hover,
+.reclaim_life .feature_box.active {
+    background: #222222;
+}
+
+.reclaim_life .feature_box:hover .feature_content *,
+.reclaim_life .feature_box.active .feature_content * {
+    color: #fff;
+}
+.reclaim_life .feature_box.active::after{
+    opacity: 1;
+}
+
+/********** traacs **********/
+.traacs{
+    background-image: linear-gradient(rgba(87, 140, 55,0.8),rgba(0,0,0,0.5)),url(/images/gz-vid-sp-v7/tracs-bg.jpg);
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.traacs *{
+    color: #ffffff;
+}
+.traacs .feature_box {
+    padding: 20px;
+    text-align: center;
+    min-height: 350px;
+    background: rgba(0,0,0,0.5);
+    margin-bottom: 15px;
+}
+
+.traacs .feature_content h5 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.traacs .feature_content p {
+    font-size: 1.4rem;
+}
+
+.traacs .feature_no span {
+    font-size: 9rem;
+    font-weight: 700;
+    color: #568b37;
+    line-height: .8;
+    transition: .4s ease-out;
+    display: block;
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+/******* glucone contains **********/
+#ingredient {
+    background: url(https://shtheme.org/demosd/supmax/wp-content/themes/supmax/assets/img/bg/faq_bg.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.ingredients-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    position: relative;
+    margin-left: -78px;
+    z-index: 1;
+    min-height: 180px;
+}
+.ingredients-icon {
+    width: 90px;
+    height: 90px;
+    flex: 0 0 90px;
+    background: #e1eeda;
+    margin-right: 15px;
+    box-shadow: 0px 16px 32px 0px rgb(0 0 0 / 6%);
+    border-radius: 50%;
+    transition: all .3s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ingredients-icon img {
+    max-width: 70px;
+}
+.ingredients-content {
+    flex-grow: 1;
+    margin-top: 0px;
+}
+.ingredients-content .title {
+    text-transform: capitalize;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    transition: all .3s ease-in-out;
+}
+.ingredients-content p {
+    margin-bottom: 0;
+}
+.ingredients-item:last-child {
+    margin-bottom: 0;
+}
+.ingredients-img {
+    text-align: center;
+}
+.ingredients-img img {
+    max-width: 250px;
+    margin: 0 auto;
+}
+.ingredients-wrapper [class*="col-"]:first-child .ingredients-item {
+    flex-direction: row-reverse;
+    text-align: right;
+    margin-left: 0;
+    margin-right: -78px;
+}
+.ingredients-wrapper [class*="col-"]:first-child .ingredients-item .ingredients-icon {
+    margin-right: 0;
+    margin-left: 15px;
+}
+/**** Action Plan ****/
+.your_plans .feature_box {
+    padding: 25px;
+    min-height: 310px;
+}
+
+.your_plans .feature_content h5 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.your_plans .feature_content p {
+    font-size: 1.4rem;
+    margin-bottom: 0;
+}
+
+.your_plans .feature_no span {
+    font-size: 7rem;
+    font-weight: 700;
+    color: #fff;
+    line-height: .8;
+    transition: .4s ease-out;
+    display: block;
+    margin-bottom: 25px;
+    opacity: 1;
+}
+.your_plans .feature_content * {
+    color: #fff;
+}
+.your_plans .feature_box.shade_one {
+    background: #72b748;
+}
+
+.your_plans .feature_box.shade_two {
+    background: #85c160;
+}
+
+.your_plans .feature_box.shade_three {
+    background: #97ca79;
+}
+
+/****** pricing *******/
+.mb-10 {
+    margin-bottom: 10px;
+}
+.mb-15 {
+    margin-bottom: 15px;
+}
+.pricing__box {
+    border: 3px solid #000000;
+    border-radius: 0px;
+    padding: 20px 15px;
+    transition: .3s linear;
+}
+.pricing__box .pricing-hade > span {
+    color: #222;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+.pricing__box .pricing-hade .title {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+.pricing__box .pricing-hade > p {
+    margin-bottom: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+    text-transform: capitalize;
+}
+.pricing__box .pricing-price {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.pricing__box .pricing-price .price {
+    font-size: 55px;
+    letter-spacing: -2px;
+    margin-bottom: 0;
+    transition: .3s linear;
+}
+.pricing__box .pricing-price span {
+    font-size: 17px;
+    display: block;
+    margin-left: 8px;
+    line-height: 1.2;
+    text-align: left;
+    transition: .3s linear;
+    text-transform: capitalize;
+    font-weight: 500;
+    font-family: "Raleway", Sans-serif;
+}
+.pricing__box .total {
+    margin-bottom: 10px;
+    color: #818181;
+    font-size: 18px;
+}
+.pricing__box .total.text-black{
+    font-size: 25px;
+    margin-bottom: 6px;
+}
+.pricing__box .total span{
+    position: relative;
+    font-weight: 400;
+}
+.total span::before {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 50%;
+    right: 0;
+    border-top: 3px solid #578c37;
+}
+.pricing__box .price-savings .save {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #578c37;
+    font-family: 'Montserrat', sans-serif;
+}
+.pricing__box .price-savings > span {
+    font-size: 16px;
+    display: block;
+    line-height: 1;
+    color: #578c37;
+    font-weight: 500;
+    margin: 0 0 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+.pricing__box .pricing-btn{
+    margin-bottom: 20px;
+}
+.pricing__box .pricing-btn a {
+    display: block;
+    background: #eba10f;
+    color: #fff;
+    border: 2px solid #eba10f;
+    line-height: 1;
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 10px;
+    border-radius: 5px;
+    transition: 0.4s ease;
+}
+.pricing-btn a > span {
+    display: block;
+    line-height: 1;
+    font-size: 12px;
+    font-weight: 400;
+    margin-top: 5px;
+}
+.pricing__box .pricing-btn a:hover {
+    background: transparent;
+    color: #eba10f;
+    transform: translateY(-4px);
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.pricing__box .bottom-img img {
+    max-width: 100%;
+    width: 75%;
+}
+.pricing-area-two .pricing-title .title {
+    background: #000000;
+    color: #fff;
+    font-size: 18px;
+    padding: 7px;
+    border-radius: 0px;
+    margin-bottom: 0;
+    transition: .3s linear;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.pricing-item:hover .pricing-price .price,
+.pricing-item:hover .pricing-price > span,
+.pricing-item.active .pricing-price .price,
+.pricing-item.active .pricing-price > span {
+    color: #578c37;
+}
+.pricing-item.active .pricing__box,
+.pricing-item:hover .pricing__box {
+    border-color: #578c37;
+}
+.pricing-item.active .pricing-title .title,
+.pricing-item:hover .pricing-title .title {
+    background: #578c37;
+    color: #fff;
+}
+.pricing__box .pricing-img {
+    background-image: radial-gradient(50% 50% at 50% 50%, rgb(87 140 55 / 35%) 0%, rgba(139, 205, 43, 0) 100%);
+    padding: 35px 0 20px;
+    margin: 0 0 15px;
+    position: relative;
+}
+.pricing__box .pricing-img img {
+    height: 190px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.pricing__box .pricing-img .badge {
+    position: absolute;
+    top: 0;
+    right: 14px;
+    background: #eba10f;
+    width: 100px;
+    height: 100px;
+    border-radius: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(50% 0%, 46.93% 3.1%, 43.47% 0.43%, 40.83% 3.9%, 37.06% 1.7%, 34.89% 5.49%, 30.87% 3.81%, 29.21% 7.85%, 25% 6.7%, 23.89% 10.92%, 19.56% 10.33%, 19.01% 14.66%, 14.64% 14.64%, 14.66% 19.01%, 10.33% 19.56%, 10.92% 23.89%, 6.7% 25%, 7.85% 29.21%, 3.81% 30.87%, 5.49% 34.89%, 1.7% 37.06%, 3.9% 40.83%, 0.43% 43.47%, 3.1% 46.93%, 0% 50%, 3.1% 53.07%, 0.43% 56.53%, 3.9% 59.17%, 1.7% 62.94%, 5.49% 65.11%, 3.81% 69.13%, 7.85% 70.79%, 6.7% 75%, 10.92% 76.11%, 10.33% 80.44%, 14.66% 80.99%, 14.64% 85.36%, 19.01% 85.34%, 19.56% 89.67%, 23.89% 89.08%, 25% 93.3%, 29.21% 92.15%, 30.87% 96.19%, 34.89% 94.51%, 37.06% 98.3%, 40.83% 96.1%, 43.47% 99.57%, 46.93% 96.9%, 50% 100%, 53.07% 96.9%, 56.53% 99.57%, 59.17% 96.1%, 62.94% 98.3%, 65.11% 94.51%, 69.13% 96.19%, 70.79% 92.15%, 75% 93.3%, 76.11% 89.08%, 80.44% 89.67%, 80.99% 85.34%, 85.36% 85.36%, 85.34% 80.99%, 89.67% 80.44%, 89.08% 76.11%, 93.3% 75%, 92.15% 70.79%, 96.19% 69.13%, 94.51% 65.11%, 98.3% 62.94%, 96.1% 59.17%, 99.57% 56.53%, 96.9% 53.07%, 100% 50%, 96.9% 46.93%, 99.57% 43.47%, 96.1% 40.83%, 98.3% 37.06%, 94.51% 34.89%, 96.19% 30.87%, 92.15% 29.21%, 93.3% 25%, 89.08% 23.89%, 89.67% 19.56%, 85.34% 19.01%, 85.36% 14.64%, 80.99% 14.66%, 80.44% 10.33%, 76.11% 10.92%, 75% 6.7%, 70.79% 7.85%, 69.13% 3.81%, 65.11% 5.49%, 62.94% 1.7%, 59.17% 3.9%, 56.53% 0.43%, 53.07% 3.1%);
+}
+
+.pricing__box .pricing-img .badge span {
+    font-size: 18px;
+    font-family: 'Montserrat', sans-serif;
+}
+.pricing-item.regular .pricing__box {
+    border-color: #222;
+}
+/**** gaurantee ****/
+.gaurantee {
+    position: relative;
+}
+.gaurantee  .shape {
+    position: absolute;
+    left: 0;
+    top: 10%;
+    transform: translateY(-50%);
+}
+.gaurantee .gaurantee_img{
+    max-width: 350px;
+    margin: 0 auto;
+    -webkit-animation: rotation 8s infinite linear;
+}
+/***** compromise ****/
+.comproise {
+    position: relative;
+}
+.comproise  .shape {
+    position: absolute;
+    right: 0;
+    top: 10%;
+    transform: translateY(-50%);
+}
+@keyframes rotation {
+    from {
+        -webkit-transform: rotate(0deg);
+    }
+    to {
+         -webkit-transform: rotate(359deg);
+    }
+}
+/**** faq section *******/
+.faq_sec .accordion_head {
+    display: flex;
+    cursor: pointer;
+    position: relative;
+    border-bottom: 0px solid #d9d9d9;
+    padding: 2.4rem 0;
+}
+.faq_sec .accordion_head h2 {
+    font-size: 1.6rem;
+    line-height: 1.8rem;
+    font-weight: 600;
+    transition: 0.4s ease;
+    margin-bottom: 0;
+    color: #fff;
+    padding-left: 15px;
+}
+.faq_sec .accordion_head:hover h2{
+	color: #ffffff;
+}
+.faq_sec .accordion_head:hover .expand-bar,
+.faq_sec .accordion_head:hover .expand-bar::after{
+	background: #ffffff;
+}
+.faq_sec .accordion_body {
+    padding: 1.5rem;
+    border: 1px solid #e4e4e4;
+}
+.faq_sec .accordion_body p:not(:last-child) {
+    margin-bottom: 15px;
+}
+
+.expand-bar {
+	position: absolute;
+	top: 50%;
+	right: 15px;
+	transition: all 0.5s ease;
+}
+
+.expand-bar,
+.expand-bar:after {
+	width: 15px;
+	height: 2px;
+	background-color: #ffffff;
+}
+
+.expand-bar:after {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0;
+	transform: rotate(90deg);
+	transition: all 0.5s ease;
+}
+.active {
+	border-bottom: none;
+}
+.active .expand-bar {
+	transform: rotate(180deg);
+	background-color: #ffffff;
+}
+.active .expand-bar:after {
+	transform: rotate(180deg);
+	background-color: #ffffff;
+} 
+.faq_sec .accordion_head.active h2 {
+    color: #ffffff;
+}
+.accordion_head.shade_one {
+    background: #578c37;
+}
+
+.accordion_head.shade_two {
+    background: #68984b;
+}
+
+.accordion_head.shade_three {
+    background: #79a35f;
+}
+.accordion_head.shade_four {
+    background: #72b748;
+}
+
+.accordion_head.shade_five {
+    background: #85c160;
+}
+
+.accordion_head.shade_six {
+    background: #97ca79;
+}
+
+
+/****** footer css *********/
+.bg-black {
+    padding: 6rem 0;
+}
+.footer_copyright p{
+	font-size: 1.6rem;
+}
+.footer_nav ul li{
+	display: inline-block;
+}
+.footer_nav ul li:not(:last-child) {
+    margin-right: 16px;
+}
+.footer_nav ul li a{
+	font-size: 1.6rem;
+}
+
+/********* scroll to top btn ********/
+.scroll-top {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    position: fixed;
+    bottom: 105%;
+    right: 20px;
+    font-size: 16px;
+    border-radius: 50%;
+    z-index: 99;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    transition: 1s ease;
+    border: none;
+    opacity: 0;
+    background-color: #578c37;
+}
+
+.scroll-top i{
+    color: #fff;
+}
+
+.scroll-top::after {
+    position: absolute;
+    z-index: -1;
+    content: '';
+    top: 100%;
+    left: 5%;
+    height: 10px;
+    width: 90%;
+    opacity: 1;
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0) 80%);
+}
+.scroll-top.open {
+    opacity: 1;
+    bottom: 30px;
+}
+
+/********** Responsive design ***********/
+@media screen and (min-width: 1200px){
+p,li{
+    font-size: 1.8rem;
+    line-height: 2.4rem;
+}
+.section_header p{
+    font-size: 2rem;
+    line-height: 2.4rem;
+}
+.section_header h2{
+    font-size: 3.4rem;
+}
+.symptoms p {
+    font-size: 1.6rem;
+}
+
+.list_wrap li span {
+    min-height: 160px;
+}
+.reclaim_life .feature_content p{
+    font-size: 1.6rem;
+}
+.reclaim_life .feature_box {
+    min-height: 475px;
+}
+.traacs .feature_content p {
+    font-size: 1.6rem;
+}
+.traacs .feature_box {
+    min-height: 400px;
+}
+.ingredients-item {
+    min-height: 220px;
+}
+.your_plans .feature_content p{
+    font-size: 1.6rem;
+}
+.your_plans .feature_box{
+    min-height: 350px;
+}
+.faq_sec .accordion_head h2{
+    font-size: 1.8rem;
+}
+}
+@media screen and (max-width: 1199px){
+.reclaim_life .service_col:nth-child(4) .feature_box {
+    border-bottom: 1px solid #eaeaea;
+    border-left: 1px solid #eaeaea;
+}
+.faq_sec .accordion_head h2{
+    padding-right: 40px;
+}
+}
+@media screen and (max-width: 1024px){
+    .section_header h2 {
+        font-size: 2.2rem;
+        line-height: 3rem;
+    }
+    .section_header p {
+    font-size: 1.8rem;
+    line-height: 2.6rem;
+}
+    .banner_content h1 {
+    font-size: 2.2rem;
+    line-height: 3rem;
+}
+.banner_content p {
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+}
+    /*banner Section*/
+    
+    
+    /* 2nd Section */
+    .list_wrap li span
+    {
+        min-height: 140px;
+        padding: 20px 20px 10px 20px;
+    }
+    .list_wrap li span p
+    {
+        font-size: 1.6rem;
+    }
+    .symptoms p{
+        font-size: 1.6rem;
+    }
+    /* Reclaim Your Life Section */
+    .reclaim_life .feature_box
+    {
+        min-height: 360px;
+    }
+    .traacs .feature_box
+    {
+        min-height: 299px;
+    }
+    /* Ingredients Section */
+    .ingredients-content p
+    {
+        font-size: 1.6rem;
+    }
+    /* Action Plan Section */
+    .your_plans .feature_box
+    {
+        min-height: 253px;
+    }
+}
+@media screen and (max-width: 991px){
+ .py-6 {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}   
+.list_wrap li span {
+    min-height: 120px;
+    font-size: 1.4rem;
+}
+.shape{
+    display: none;
+}
+    /* Reclaim Your Life Section */
+    .reclaim_life .feature_box
+    {
+        min-height: auto;
+    }
+    .traacs .feature_box
+    {
+        min-height: 200px;
+        display: flex;
+        align-items: center;
+    }
+    .ingredients-img
+    {
+        text-align: center;
+        max-width: 250px;
+        margin: 0 auto;
+        padding-bottom: 50px;
+    }
+    div.img_box img
+    {
+        max-width: 250px;
+    }
+    .ingredients-wrapper [class*="col-"]:first-child .ingredients-item
+    {
+        flex-direction: row;
+        text-align: left;
+        margin-right: 0;
+    }
+    .ingredients-item
+    {
+        margin-left: 0;
+        min-height: auto;
+        margin-bottom: 20px !important;
+    }
+    .ingredients-wrapper [class*="col-"]:first-child .ingredients-item .ingredients-icon
+    {
+        margin-right: 15px;
+        margin-left: 0;
+    }
+    .your_plans .feature_box
+    {
+        min-height: 298px;
+    }
+    .feature_box{
+        border: none !important;
+    }
+}
+@media screen and (max-width: 767px){
+    p, li {
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+}
+.btn {
+    font-size: 15px;
+    padding: 1.4rem 2.8rem;
+}
+    .section_header h2 {
+        font-size: 2.4rem;
+    line-height: 3rem;
+    margin-bottom: 1rem;
+    }
+    .banner_content h1 {
+    font-size: 2.2rem;
+    line-height: 2.6rem;
+}
+.banner_content .btn {
+    font-size: 15px;
+    padding: 1.4rem 2.8rem;
+}
+.list_wrap li span {
+    min-height: auto;
+}
+.research .col-lg-12,
+.symptoms_insulin .col-md-6,
+.glucozine_banner .row > div,
+.traacs .row > .col-xl-4,
+.ingredient-area .row > .col-md-12,
+.pricing-area .row > .col-lg-4,
+.reclaim_life .g-0,
+.gaurantee .row > div,
+.comproise .row > div,
+.faq_sec .row .col-lg-12,
+footer.bg-black .container
+{
+    padding: 0 15px;
+}
+.glucozine_banner .row
+{
+    flex-direction: column-reverse;
+}
+.glucozine_banner .row > .col-lg-3
+{
+    padding-bottom: 30px;
+}
+.gaurantee .gaurantee_img
+{
+    -webkit-animation:unset;
+    max-width: 100%;
+}
+.ingredients-content .title{
+    font-size: 18px;
+}
+.traacs .feature_content h5{
+    font-size: 2rem;
+}
+.traacs .feature_content p{
+    font-size: 1.6rem;
+    margin-bottom: 0;
+}
+.reclaim_life .feature_content h5 {
+    font-size: 2rem;
+}
+.reclaim_life .feature_content p{
+    font-size: 1.6rem;
+}
+.your_plans .feature_content h5 {
+    font-size: 2rem;
+}
+.your_plans .feature_box {
+    text-align: center;
+}
+.your_plans .feature_box p{
+    font-size: 1.6rem;
+}
+.pricing__box .pricing-hade > span {
+    font-size: 1.8rem;
+}
+
+.pricing__box .pricing-hade .title {
+    font-size: 22px;
+}
+
+.pricing__box .pricing-hade > p {
+    font-size: 1.8rem;
+}
+
+.pricing__box .pricing-price .price {
+    font-size: 40px;
+}
+
+.pricing__box .pricing-price span {
+    font-size: 14px;
+}
+
+.pricing__box .price-savings .save {
+    font-size: 24px;
+}
+.pricing__box .total.text-black {
+    font-size: 18px;
+}
+.mob_space{
+    margin: 20px 0;
+}
+.pricing__box .pricing-img img {
+    height: 130px;
+}
+.pricing__box .pricing-img {
+    margin-bottom: 0;
+}
+.list_wrap li span {
+    min-height: 110px;
+    padding: 10px;
+}
+.list_wrap li span small {
+    font-size: 2.8rem;
+    line-height: 2.8rem;
+    margin-right: 5px;
+}
+
+}
