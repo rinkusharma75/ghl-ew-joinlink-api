@@ -938,7 +938,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             
             <div class="row pb-5">
                 <div class="col-md-2">
-                    <img src="https://funnels.liferenu.com/images/Glocozine-v32.svg" alt="FAT" title="FAT" class="img-fluid">
+                    <img src="https://funnels.liferenu.com/images/glucozine-fat-img.svg" alt="FAT" title="FAT" class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <div class="paragraph pt-3">Having a healthy blood sugar and optimal insulin sensitivity is the secret to a 
@@ -947,7 +947,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row">
                 <div class="col-md-2">
-                    <img src="https://funnels.liferenu.com/images/Glocozine-v33.svg" alt="30+ Age" title="30+ Age" class="img-fluid">
+                    <img src="https://funnels.liferenu.com/images/glucozine-30age.svg" alt="30+ Age" title="30+ Age" class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <div class="paragraph">And as you age, <strong> your body’s sensitivity to insulin decreases</strong> making 
