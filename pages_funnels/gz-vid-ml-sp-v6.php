@@ -1311,14 +1311,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
                 <div class="col-md-6">
                     <div class="text-center">
-                        <img src="/images/Glocozine-v09.svg" alt="FOLLOW THE STEPS, SEE THE RESULTS." title="FOLLOW THE STEPS, SEE THE RESULTS." class="img-fluid">
+                        <img src="/images/follow-09.svg" alt="FOLLOW THE STEPS, SEE THE RESULTS." title="FOLLOW THE STEPS, SEE THE RESULTS." class="img-fluid">
                     </div>
                 </div>
             </div>
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="images/number/01.png" alt="01" title="01" width="100" height="100">
+                        <img src="images/ICON1.svg" alt="01" title="01" width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
@@ -1330,7 +1330,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="images/number/02.png" alt="02" title="02" width="100" height="100">
+                        <img src="images/ICON2.svg" alt="02" title="02" width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
@@ -1342,7 +1342,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="images/number/03.png" alt="03" title="03" width="100" height="100">
+                        <img src="ICON3.svg" alt="03" title="03" width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
