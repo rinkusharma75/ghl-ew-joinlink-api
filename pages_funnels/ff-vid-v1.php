@@ -22,7 +22,7 @@ if(strpos($uturl, '?') !== false){
 <p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
 	<div class="prt">
 <p>Click <a href="#" id="grn2">Watch Video</a> to continue watching</p>
-<p>Click<a href="https://funnels.liferenu.com/news/678/ff-vid-short-v6?<?php echo $utmvar;?>"> Prefer to read?</a> to read about the opportunity </p>
+<p><a href="https://funnels.liferenu.com/news/678/ff-vid-short-v6?<?php echo $utmvar;?>"> Prefer to read?</a> Click the "Read Transcript" button below to read all about it</p>
 		</div>
 <div class="row">
 	<div class="btrn">
