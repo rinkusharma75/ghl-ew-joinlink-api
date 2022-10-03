@@ -696,7 +696,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-2">
-                    <img src="https://funnels.liferenu.com/images/26.svg" alt="Left Arrow" title="Left Arrow" class="img-fluid">
+                    <img src="https://funnels.liferenu.com/images/26.svg"  class="img-fluid">
                 </div>
                 <div class="col-8">
                     <div class="text-center">
@@ -706,7 +706,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                 </div>
                 <div class="col-2">
-                    <img src="https://funnels.liferenu.com/images/27.svg" alt="Right Arrow" title="Right Arrow" class="img-fluid">
+                    <img src="https://funnels.liferenu.com/images/27.svg"  class="img-fluid">
                 </div>
             </div>
         </div>
@@ -720,7 +720,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                          <strong>Reduced Ability To Burn Fat </strong> <b class="premium">Is Caused By Insulin Resistance?</b></div>
                 </div>
                 <div class="col-4">
-                    <img src="https://funnels.liferenu.com/images/question-mark.svg" alt="Question" title="Question" class="right" width="50" height="50">
+                    <img src="https://funnels.liferenu.com/images/question-mark.svg"  class="right" width="50" height="50">
                 </div>
             </div>
         </div>
@@ -733,7 +733,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="row">
                         <div class="col-2">
-                            <img src="https://funnels.liferenu.com/images/num-v6-01.svg" alt="01" title="01" class="img-fluid">
+                            <img src="https://funnels.liferenu.com/images/num-v6-01.svg"  class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">According to the <b class="premium">Cleveland Clinic</b>, 
