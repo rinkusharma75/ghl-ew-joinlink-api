@@ -1318,7 +1318,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="images/ICON1.svg" alt="01" title="01" width="100" height="100">
+                        <img src="/images/ICON1.svg" alt="01" title="01" width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
@@ -1330,7 +1330,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="images/ICON2.svg" alt="02" title="02" width="100" height="100">
+                        <img src="/images/ICON2.svg" alt="02" title="02" width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
@@ -1342,7 +1342,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="ICON3.svg" alt="03" title="03" width="100" height="100">
+                        <img src="/ICON3.svg" alt="03" title="03" width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
