@@ -702,7 +702,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <div class="text-center">
                         <div class="paragraph para-2-cls">All By Adding One Simple<b class="premium"> 30-Second Habit </b> To Their Daily<br>
                             Routine That Flips On What Experts Call <b class="premium">The Metabolic Master Switch…</b></div>
-                        <img src="/images/28.jpeg" alt="Bottom Arrow" title="Bottom Arrow" class="img-fluid">
+                        <img src="/images/28.jpeg" class="img-fluid">
                     </div>
                 </div>
                 <div class="col-2">
@@ -751,7 +751,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="row pt-5">
                         <div class="col-2">
-                            <img src="https://funnels.liferenu.com/images/num-v6-03.svg" alt="03" title="03" class="img-fluid">
+                            <img src="https://funnels.liferenu.com/images/num-v6-03.svg"  class="img-fluid">
                         </div>
                         <div class="col-10">
                             <div class="paragraph">Nearly <strong> 50% Of Adults</strong>  Over 40 Have Insulin Resistance.</div>
@@ -1045,7 +1045,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-3">
                 <div class="col-md-2">
-                    <img src="/images/Reclaim-3.svg" alt="Boosts Stamina" title="Boosts Stamina" class="img-fluid">
+                    <img src="/images/Reclaim-3.svg"  class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Boosts Stamina</h4>
@@ -1057,7 +1057,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-2">
-                    <img src="/images/Reclaim-4.svg" alt="Boosts Stamina" title="Boosts Stamina" class="img-fluid">
+                    <img src="/images/Reclaim-4.svg"  class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Restores Healthy Blood Sugar Levels</h4>
@@ -1069,7 +1069,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-2">
-                    <img src="/images/Reclaim-5.svg" alt="Lowers Blood Sugar Naturally" title="Lowers Blood Sugar Naturally" class="img-fluid">
+                    <img src="/images/Reclaim-5.svg"  class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Lowers Blood Sugar Naturally</h4>
@@ -1082,7 +1082,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-2">
-                    <img src="/images/Reclaim-6.svg" alt="Reduces Cravings" title="Reduces Cravings" class="img-fluid">
+                    <img src="/images/Reclaim-6.svg"  class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Reduces Cravings</h4>
@@ -1123,7 +1123,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
                 <div class="col-md-6">
                     <div class="text-center icon">
-                        <img src="/images/glucozine-01.svg" alt="GLUCOZINE" title="GLUCOZINE" class="img-fluid">
+                        <img src="/images/glucozine-01.svg"  class="img-fluid">
                     </div>
                 </div>
             </div>
@@ -1134,7 +1134,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-md-6">
                     <div class="pt-4">
-                        <img src="/images/traacs-logo.svg" alt="Chromium Nicotinate Glycinate Chelate" title="Chromium Nicotinate Glycinate Chelate" width="200" height="70">
+                        <img src="/images/traacs-logo.svg"  width="200" height="70">
                         <h2 class="pt-3">Chromium Nicotinate Glycinate Chelate</h2>
                     </div>
                 </div>
@@ -1150,7 +1150,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/traacs-logo.svg" alt="Zinc Bisglycinate Chelate" title="Zinc Bisglycinate Chelate" width="200" height="70">
+                        <img src="/images/traacs-logo.svg"  width="200" height="70">
                         <h2 class="pt-3">Zinc Bisglycinate Chelate</h2>
                     </div>
                 </div>
@@ -1166,7 +1166,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pb-4">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/traacs-logo.svg" alt="Manganese Bisglycinate Chelate" title="Manganese Bisglycinate Chelate" width="200" height="70">
+                        <img src="/images/traacs-logo.svg"  width="200" height="70">
                         <h2 class="pt-3">Manganese Bisglycinate Chelate</h2>
                     </div>
                 </div>
@@ -1182,7 +1182,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pb-4">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/traacs-logo.svg" alt="Vanadium Nicotinate Glycinate" title="Vanadium Nicotinate Glycinate" width="200" height="70">
+                        <img src="/images/traacs-logo.svg" width="200" height="70">
                         <h2 class="pt-3">Vanadium Nicotinate Glycinate</h2>
                     </div>
                 </div>
@@ -1198,7 +1198,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pb-4">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/intgre-02.svg" alt="Berberine" title="Berberine" class="img-fluid">
+                        <img src="/images/intgre-02.svg"  class="img-fluid">
                         <h2 class="pt-3">Berberine</h2>
                     </div>
                 </div>
@@ -1214,7 +1214,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pb-4">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/intgre-03.svg" alt="Vanadium Nicotinate Glycinate" title="Vanadium Nicotinate Glycinate" class="img-fluid">
+                        <img src="/images/intgre-03.svg"  class="img-fluid">
                         <h2 class="pt-3">Vanadium Nicotinate Glycinate</h2>
                     </div>
                 </div>
@@ -1238,7 +1238,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
                 <div class="col-md-4">
                     <div class="pt-3">
-                        <img src="/images/plus-04.svg" alt="GLUCOZINE" title="GLUCOZINE" width="200" height="50">
+                        <img src="/images/plus-04.svg"  width="200" height="50">
                     </div>
                 </div>
             </div>
@@ -1248,7 +1248,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-7">
                     <div class="h4">
-                        <img src="/images/Grape-05.svg" alt="Grape Seed Extract In The Form Of ORAC-15M™" title="Grape Seed Extract In The Form Of ORAC-15M™">
+                        <img src="/images/Grape-05.svg" >
                         Grape Seed Extract</div>
                 </div>
                 <div class="col-md-5">
@@ -1261,7 +1261,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-7">
                     <div class="h4">
-                        <img src="/images/Grape-06.svg" alt="Gymnema Sylvestre (Leaf) Extract" title="Gymnema Sylvestre (Leaf) Extract">
+                        <img src="/images/Grape-06.svg" >
                         Gymnema Sylvestre</div>
                 </div>
                 <div class="col-md-5">
@@ -1274,7 +1274,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-7">
                     <div class="h4">
-                        <img src="/images/Grape-07.svg" alt="Alpha Lipoic Acid" title="Alpha Lipoic Acid">
+                        <img src="/images/Grape-07.svg" >
                         Alpha Lipoic Acid</div>
                 </div>
                 <div class="col-md-5">
@@ -1287,7 +1287,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-7">
                     <div class="h4">
-                        <img src="/images/Grape-08.svg" alt="White Mulberry (Leaf) Extract" title="White Mulberry (Leaf) Extract">
+                        <img src="/images/Grape-08.svg" >
                         White Mulberry</div>
                 </div>
                 <div class="col-md-5">
@@ -1314,14 +1314,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
                 <div class="col-md-6">
                     <div class="text-center">
-                        <img src="/images/follow-09.svg" alt="FOLLOW THE STEPS, SEE THE RESULTS." title="FOLLOW THE STEPS, SEE THE RESULTS." class="img-fluid">
+                        <img src="/images/follow-09.svg" class="img-fluid">
                     </div>
                 </div>
             </div>
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="/images/ICON1.svg" alt="01" title="01" width="100" height="100">
+                        <img src="/images/ICON1.svg"  width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
@@ -1333,7 +1333,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="/images/ICON2.svg" alt="02" title="02" width="100" height="100">
+                        <img src="/images/ICON2.svg"  width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
@@ -1345,7 +1345,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="/images/ICON3.svg" alt="03" title="03" width="100" height="100">
+                        <img src="/images/ICON3.svg"  width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
@@ -1374,13 +1374,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <p>1 Bottle - <b>1 Month Supply</b></p>
                     </div>
                     <div class="text-center">
-                        <img src="/images/glu-v6-01.png" alt="Sampler Package" title="Sampler Package" class="img-fluid">
+                        <img src="/images/glu-v6-01.png" class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-space px-4 pt-5">
                             <div class="pt-5">
                                 <div class="left pt-4">
-                                    <img src="/img/save-tag-10.jpeg" alt="Save $10" title="Save $10" class="img-fluid">
+                                    <img src="/img/save-tag-10.jpeg"  class="img-fluid">
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $89</div>
@@ -1389,7 +1389,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             </div>
                             <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$49 Each</button>
                             <div class="text-center pt-3">
-                                <img src="/img/free-ship-11.png" alt="Free Shipping" title="Free Shipping" class="img-fluid">
+                                <img src="/img/free-ship-11.png"  class="img-fluid">
                             </div>
                             <div class="text-center">
                           <a href="#"> <button type="button" class="btn-premium w-80 add-btn-cls"><a href="#">Add To Cart</a></button></a> 
@@ -1403,13 +1403,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <p>6 Bottles - <b>6 Month Supply</b></p>
                     </div>
                     <div class="text-center">
-                        <img src="/images/glu-v6-02.png" alt="Best Seller" title="Best Seller" class="img-fluid">
+                        <img src="/images/glu-v6-02.png"  class="img-fluid">
                     </div>
                     <div class="packages">
                         <div class="product-content-spaces px-4 pt-5">
                             <div class="pt-5">
                                 <div class="left pt-4">
-                                    <img src="/img/save-tag-11.jpg" alt="Save $360" title="Save $360" class="img-fluid">
+                                    <img src="/img/save-tag-11.jpg"  class="img-fluid">
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-white tt-rgt">Regular Price: $534</div>
@@ -1418,7 +1418,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             </div>
                             <button type="button" class="btn-outline-white w-100 btn-space each-cls">$29 Each</button>
                             <div class="text-center pt-3">
-                                <img src="/img/free-ship-13.jpeg" alt="Free Shipping" title="Free Shipping" class="img-fluid">
+                                <img src="/img/free-ship-13.jpeg"  class="img-fluid">
                             </div>
                            <div class="text-center">
                            <a href="#"> <button type="button" class="btn-white w-90 mt-5"><a href="#">Add To Cart</a></button></a>
@@ -1432,13 +1432,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <p>3 Bottle - <b>3 Month Supply</b></p>
                     </div>
                     <div class="text-center">
-                        <img src="/images/glu-v6-03.png" alt="Most Popular" title="Most Popular" class="img-fluid">
+                        <img src="/images/glu-v6-03.png"  class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-spacess px-4 pt-5">
                             <div class="pt-5">
                                 <div class="left pt-4">
-                                    <img src="/img/save-tag-12.jpeg" alt="Save $150" title="Save $150" class="img-fluid">
+                                    <img src="/img/save-tag-12.jpeg" class="img-fluid">
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $267</div>
@@ -1447,7 +1447,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             </div>
                             <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$39 Each</button>
                             <div class="text-center pt-3">
-                                <img src="/img/free-ship-11.png" alt="Free Shipping" title="Free Shipping" class="img-fluid">
+                                <img src="/img/free-ship-11.png"  class="img-fluid">
                             </div>
                             <div class="text-center">
                                 <a href="#">
@@ -1460,18 +1460,18 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-6 pb-5">
                     <div class="left">
-                        <img src="/img/secure-pay-14.svg" alt="Secure Payment" title="Secure Payment" class="img-fluid">
+                        <img src="/img/secure-pay-14.svg"  class="img-fluid">
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="right">
-                        <img src="/img/we-accepet-15.png" alt="We Accept" title="We Accept" class="img-fluid">
+                        <img src="/img/we-accepet-15.png"  class="img-fluid">
                     </div>
                 </div>
             </div>
             <div class="row pt-5">
                 <div class="col-md-3">
-                    <img src="/img/16.png" alt="Satisfaction 100% Guranteed" title="Satisfaction 100% Guranteed" class="img-fluid">
+                    <img src="/img/16.png"  class="img-fluid">
                 </div>
                 <div class="col-md-9">
                     <p class="paragraph pt-3">At <span class="premium"> LIFERENU</span>, we don't just promise, but <b>we guarantee you</b> that Glucozine is a <b>natural supplement</b> with safe, clinicly-dosed nutrients precisely formulated from a quality ingredient database with independent and peer-reviewed studies proving their effectiveness.</p>
@@ -1479,14 +1479,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-5">
                 <div class="col-md-3">
-                    <img src="/img/17.png" alt="Money Back 60 Days Guranteed" title="Money Back 60 Days Guranteed" class="img-fluid">
+                    <img src="/img/17.png"  class="img-fluid">
                 </div>
                 <div class="col-md-9">
                     <p class="paragraph pt-3">Due to this, we are quite confident <b class="premium">Glucozine</b> <b>will help you</b>, but if for absolutely any reason you wish to return it within <b>60 days</b>, just <span class="premium">give us a call</span>  or <span> send us an email</span>  and we will not only refund your order in full, but <b>we will also give you continued advice and support</b> on what other options may help you achieve the benefits you are looking for. </p>
                 </div>
             </div>
             <div class="text-center">
-                <img src="/img/03.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
+                <img src="/img/03.png"  class="img-fluid">
                 <div class="lead pt-4">
                     “At the end of the day,
                     <br>
@@ -1501,7 +1501,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-md-3">
                     <div class="h2"><b class="premium">No Compromises</b> In Any Way, <b>Ever</b>.</div>
-                    <img src="/img/15.svg" alt="X" title="X" class="img-fluid">
+                    <img src="/img/15.svg" class="img-fluid">
                 </div>
                 <div class="col-md-9">
                     <p class="paragraph"><b>You won’t find</b> harmful chemicals, artificial colors, artificial flavors and sweeteners, preservatives, or added sugar in any of our products.</p>
@@ -1512,25 +1512,25 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/img/com-16.svg" alt="Sugar Free" title="Sugar Free" class="img-fluid">
+                        <img src="/img/com-16.svg"  class="img-fluid">
                         <h4>Sugar Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/img/com-17.svg" alt="Pesticide Free" title="Pesticide Free" class="img-fluid">
+                        <img src="/img/com-17.svg"  class="img-fluid">
                         <h4>Pesticide Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/img/com-18.svg" alt="Egg Free" title="Egg Free" class="img-fluid">
+                        <img src="/img/com-18.svg"  class="img-fluid">
                         <h4>Egg Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/img/com-19.svg" alt="Gluten Free" title="Gluten Free" class="img-fluid">
+                        <img src="/img/com-19.svg"  class="img-fluid">
                         <h4>Gluten Free</h4>
                     </div>
                 </div>
@@ -1538,25 +1538,25 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/img/com-20.svg" alt="Dairy Free" title="Dairy Free" class="img-fluid">
+                        <img src="/img/com-20.svg"  class="img-fluid">
                         <h4>Dairy Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/img/icom-21.svg" alt="Peanut Free" title="Peanut Free" class="img-fluid">
+                        <img src="/img/icom-21.svg"  class="img-fluid">
                         <h4>Peanut Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/img/com-22.svg" alt="Soy Free" title="Soy Free" class="img-fluid">
+                        <img src="/img/com-22.svg"  class="img-fluid">
                         <h4>Soy Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/img/com-23.svg" alt="Nut Free" title="Nut Free" class="img-fluid">
+                        <img src="/img/com-23.svg"  class="img-fluid">
                         <h4>Nut Free</h4>
                     </div>
                 </div>
@@ -1572,7 +1572,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg"  class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">How does <b class="premium">Glucozine </b> work?</h4>
@@ -1580,7 +1580,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg"  class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p><b>Restoring your body’s sensitivity to insulin</b> is easier than most people think. The trick is to turn on the Metabolic Master Switch by boosting levels of AMPK. And that’s exactly what <b class="premium">Glucozine</b> does.</p>
@@ -1596,7 +1596,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg"  class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">How is blood and insulin sensitivity related to weight loss?</h4>
@@ -1605,7 +1605,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Since insulin is the primary hormone responsible for lowering your blood sugar levels, when you’re insulin resistant means that your blood sugar levels are higher than they should be. <b>It also means that you store fat a lot more easily because insulin promotes fat storage.</b></p>
@@ -1618,7 +1618,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg"  class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">What are the terms of the guarantee again?</h4>
@@ -1626,7 +1626,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg"  class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Glad you asked. <b class="premium">Glucozine</b><b> comes with a 60 Day, 100% Money Back Guarantee</b>. 
@@ -1643,7 +1643,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg"  class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">What else can you tell me about <b class="premium">Glucozine</b>?</h4>
@@ -1652,7 +1652,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                      
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg"  class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Well for one thing...<b class="premium">Glucozine</b> is manufactured right here in the United States, in an <b class="premium">FDA </b> compliant facility. Which means, your investment in our product supports American jobs and the American economy.
@@ -1667,7 +1667,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg" class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">How long will <b class="premium">Glucozine</b> be available?</h4>
@@ -1675,7 +1675,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg"  class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Well our goal is certainly to keep <b class="premium">Glucozine</b><b>  available forever</b> .
@@ -1693,7 +1693,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-5">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
+                    <img src="/images/faq-24.svg"  class="img-fluid">
                 </div>
                 <div class="col-11">
                     <h4 class="pt-2">How do I get <b class="premium">Glucozine</b>?</h4>
@@ -1701,7 +1701,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row mt-3">
                 <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
+                    <img src="/images/faq-25.svg"   class="img-fluid">
                 </div>
                 <div class="col-11">
                     <p>Well like I just mentioned…All you need to do is <b>place your order today.</b> To do that, just move your mouse over one of the <b class="premium">three packages </b> you see at the bottom of this page…Then click on whichever of the packages is best for you. Once you’ve done that… You’ll then be taken to our secure order page, where you’ll enter your order details… And as soon as you’ve entered your order, we’ll begin the process of shipping out <b class="premium">Glucozine</b>. <b>Shipping takes about 3-5 business days</b> . And you’ll also get a receipt email containing your order summary as soon as your order is complete.</p>
@@ -1768,7 +1768,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                   
                 </div>
                 <div class="col-md-4">
-                    <img src="/images/footerlogo.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
+                    <img src="/images/footerlogo.png"  class="img-fluid">
                     <div class="pt-3">Copyright @ 2022 - Life Renu LLC - All Right Reserved</div>
                 </div>
             </div>
