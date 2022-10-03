@@ -1,4 +1,4 @@
-?php $Ouibounce = true; 
+<?php $Ouibounce = true; 
 $uturl = $_SERVER['REQUEST_URI'];
 
 $utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
