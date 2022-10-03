@@ -1195,7 +1195,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pb-4">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/traacs-logo.svg" alt="Berberine" title="Berberine" class="img-fluid">
+                        <img src="/images/intgre-02.svg" alt="Berberine" title="Berberine" class="img-fluid">
                         <h2 class="pt-3">Berberine</h2>
                     </div>
                 </div>
@@ -1211,7 +1211,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pb-4">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/Glocozine-v03.svg" alt="Vanadium Nicotinate Glycinate" title="Vanadium Nicotinate Glycinate" class="img-fluid">
+                        <img src="/images/intgre-03.svg" alt="Vanadium Nicotinate Glycinate" title="Vanadium Nicotinate Glycinate" class="img-fluid">
                         <h2 class="pt-3">Vanadium Nicotinate Glycinate</h2>
                     </div>
                 </div>
