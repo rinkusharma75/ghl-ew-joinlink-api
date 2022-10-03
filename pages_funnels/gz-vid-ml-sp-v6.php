@@ -1432,7 +1432,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <p>3 Bottle - <b>3 Month Supply</b></p>
                     </div>
                     <div class="text-center">
-                        <img src="/images/glu-v6-01.png" alt="Most Popular" title="Most Popular" class="img-fluid">
+                        <img src="/images/glu-v6-03.png" alt="Most Popular" title="Most Popular" class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-spacess px-4 pt-5">
