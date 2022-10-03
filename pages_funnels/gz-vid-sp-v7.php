@@ -5,8 +5,8 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 
-$productnames=array('Female Factor');
-$sku=array('FEMALE-FACTOR');
+$productnames=array('Glucozine');
+$sku=array('GLUCOZINE');
 $price=array(29.99);
 $qty=array(2);
 $shipping=array(0);
