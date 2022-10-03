@@ -1017,7 +1017,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 With <b class="premium">Gucozine</b></h2>
             <div class="row pt-5">
                 <div class="col-md-2">
-                    <img src="https://funnels.liferenu.com/images/Glocozine-v37.svg" alt="Naturally Shift Your Body Into Fat Burning Mode" title="Naturally Shift Your Body Into Fat Burning Mode" class="img-fluid">
+                    <img src="/images/Reclaim-1.svg" alt="Naturally Shift Your Body Into Fat Burning Mode" title="Naturally Shift Your Body Into Fat Burning Mode" class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Naturally Shift Your Body Into Fat Burning Mode</h4>
@@ -1029,7 +1029,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-2">
-                    <img src="https://funnels.liferenu.com/images/Glocozine-v43.svg" alt="Boosts Stamina" title="Boosts Stamina" class="img-fluid">
+                    <img src="/images/Reclaim-2.svg" alt="Boosts Stamina" title="Boosts Stamina" class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Gives You Back Control Of Your Metabolism</h4>
@@ -1042,7 +1042,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
             <div class="row pt-3">
                 <div class="col-md-2">
-                    <img src="https://funnels.liferenu.com/images/Glocozine-v39.svg" alt="Boosts Stamina" title="Boosts Stamina" class="img-fluid">
+                    <img src="/images/Reclaim-3.svg" alt="Boosts Stamina" title="Boosts Stamina" class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Boosts Stamina</h4>
@@ -1054,7 +1054,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-2">
-                    <img src="https://funnels.liferenu.com/images/Glocozine-v40.svg" alt="Boosts Stamina" title="Boosts Stamina" class="img-fluid">
+                    <img src="/images/Reclaim-4.svg" alt="Boosts Stamina" title="Boosts Stamina" class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Restores Healthy Blood Sugar Levels</h4>
@@ -1066,7 +1066,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-2">
-                    <img src="https://funnels.liferenu.com/images/Glocozine-v41.svg" alt="Lowers Blood Sugar Naturally" title="Lowers Blood Sugar Naturally" class="img-fluid">
+                    <img src="/images/Reclaim-5.svg" alt="Lowers Blood Sugar Naturally" title="Lowers Blood Sugar Naturally" class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Lowers Blood Sugar Naturally</h4>
@@ -1079,7 +1079,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-2">
-                    <img src="https://funnels.liferenu.com/images/Glocozine-v42.svg" alt="Reduces Cravings" title="Reduces Cravings" class="img-fluid">
+                    <img src="/images/Reclaim-6.svg" alt="Reduces Cravings" title="Reduces Cravings" class="img-fluid">
                 </div>
                 <div class="col-md-10">
                     <h4 class="pt-3">Reduces Cravings</h4>
