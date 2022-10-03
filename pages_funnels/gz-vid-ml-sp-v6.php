@@ -1,3 +1,15 @@
+?php $Ouibounce = true; 
+$uturl = $_SERVER['REQUEST_URI'];
+
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}
+?>
 <style>
 	@charset "utf-8";
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css");
