@@ -962,17 +962,17 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-2">
                     <div class="pt-2">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v34.svg" alt="Left Arrow" title="Left Arrow" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/ampk-right.svg" alt="Left Arrow" title="Left Arrow" class="img-fluid">
                     </div>
                 </div>
                 <div class="col-8">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v36.svg" alt="AMPK" title="AMPK" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/glucozine-ampk.svg" alt="AMPK" title="AMPK" class="img-fluid">
                     </div>
                 </div>
                 <div class="col-2">
                     <div class="pt-2">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v35.svg" alt="Right Arrow" title="Right Arrow" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/ampk-left.svg" alt="Right Arrow" title="Right Arrow" class="img-fluid">
                     </div>
                 </div>
             </div>
