@@ -1131,7 +1131,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-md-6">
                     <div class="pt-4">
-                        <img src="images/icons/02.png" alt="Chromium Nicotinate Glycinate Chelate" title="Chromium Nicotinate Glycinate Chelate" width="200" height="70">
+                        <img src="/images/traacs-logo.svg" alt="Chromium Nicotinate Glycinate Chelate" title="Chromium Nicotinate Glycinate Chelate" width="200" height="70">
                         <h2 class="pt-3">Chromium Nicotinate Glycinate Chelate</h2>
                     </div>
                 </div>
@@ -1147,7 +1147,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="images/icons/02.png" alt="Zinc Bisglycinate Chelate" title="Zinc Bisglycinate Chelate" width="200" height="70">
+                        <img src="/images/traacs-logo.svg" alt="Zinc Bisglycinate Chelate" title="Zinc Bisglycinate Chelate" width="200" height="70">
                         <h2 class="pt-3">Zinc Bisglycinate Chelate</h2>
                     </div>
                 </div>
@@ -1163,7 +1163,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pb-4">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/Glocozine-v02.png" alt="Manganese Bisglycinate Chelate" title="Manganese Bisglycinate Chelate" width="200" height="70">
+                        <img src="/images/traacs-logo.svg" alt="Manganese Bisglycinate Chelate" title="Manganese Bisglycinate Chelate" width="200" height="70">
                         <h2 class="pt-3">Manganese Bisglycinate Chelate</h2>
                     </div>
                 </div>
@@ -1179,7 +1179,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pb-4">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/Glocozine-v02.png" alt="Vanadium Nicotinate Glycinate" title="Vanadium Nicotinate Glycinate" width="200" height="70">
+                        <img src="/images/traacs-logo.svg" alt="Vanadium Nicotinate Glycinate" title="Vanadium Nicotinate Glycinate" width="200" height="70">
                         <h2 class="pt-3">Vanadium Nicotinate Glycinate</h2>
                     </div>
                 </div>
@@ -1195,7 +1195,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pb-4">
                 <div class="col-md-6">
                     <div class="pt-5">
-                        <img src="/images/Glocozine-v02.svg" alt="Berberine" title="Berberine" class="img-fluid">
+                        <img src="/images/traacs-logo.svg" alt="Berberine" title="Berberine" class="img-fluid">
                         <h2 class="pt-3">Berberine</h2>
                     </div>
                 </div>
