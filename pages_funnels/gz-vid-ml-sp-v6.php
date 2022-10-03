@@ -1542,7 +1542,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/img/icom-21.svg"  class="img-fluid">
+                        <img src="/img/com-21.svg"  class="img-fluid">
                         <h4>Peanut Free</h4>
                     </div>
                 </div>
