@@ -1377,7 +1377,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <div class="product-content-space px-4 pt-5">
                             <div class="pt-5">
                                 <div class="left pt-4">
-                                    <img src="images/icons/10.jpeg" alt="Save $10" title="Save $10" class="img-fluid">
+                                    <img src="/images/save-tag-10.jpeg" alt="Save $10" title="Save $10" class="img-fluid">
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $89</div>
@@ -1386,7 +1386,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             </div>
                             <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$49 Each</button>
                             <div class="text-center pt-3">
-                                <img src="images/icons/11.png" alt="Free Shipping" title="Free Shipping" class="img-fluid">
+                                <img src="/images/free-ship-11.png" alt="Free Shipping" title="Free Shipping" class="img-fluid">
                             </div>
                             <div class="text-center">
                           <a href="#"> <button type="button" class="btn-premium w-80 add-btn-cls"><a href="#">Add To Cart</a></button></a> 
@@ -1406,7 +1406,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <div class="product-content-spaces px-4 pt-5">
                             <div class="pt-5">
                                 <div class="left pt-4">
-                                    <img src="images/icons/11.jpg" alt="Save $360" title="Save $360" class="img-fluid">
+                                    <img src="/images/save-tag-11.jpg" alt="Save $360" title="Save $360" class="img-fluid">
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-white tt-rgt">Regular Price: $534</div>
@@ -1415,7 +1415,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             </div>
                             <button type="button" class="btn-outline-white w-100 btn-space each-cls">$29 Each</button>
                             <div class="text-center pt-3">
-                                <img src="images/icons/13.jpeg" alt="Free Shipping" title="Free Shipping" class="img-fluid">
+                                <img src="/images/free-ship-13.jpeg" alt="Free Shipping" title="Free Shipping" class="img-fluid">
                             </div>
                            <div class="text-center">
                            <a href="#"> <button type="button" class="btn-white w-90 mt-5"><a href="#">Add To Cart</a></button></a>
@@ -1435,7 +1435,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <div class="product-content-spacess px-4 pt-5">
                             <div class="pt-5">
                                 <div class="left pt-4">
-                                    <img src="images/icons/12.jpeg" alt="Save $150" title="Save $150" class="img-fluid">
+                                    <img src="/images/save-tag-12.jpeg" alt="Save $150" title="Save $150" class="img-fluid">
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $267</div>
@@ -1444,7 +1444,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             </div>
                             <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$39 Each</button>
                             <div class="text-center pt-3">
-                                <img src="images/icons/11.png" alt="Free Shipping" title="Free Shipping" class="img-fluid">
+                                <img src="/images/free-ship-11.png" alt="Free Shipping" title="Free Shipping" class="img-fluid">
                             </div>
                             <div class="text-center">
                                 <a href="#">
