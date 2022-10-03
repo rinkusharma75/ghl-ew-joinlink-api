@@ -861,26 +861,26 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v30.png" alt="Uncontrollable Weight Gain, Especially Around Your Belly" title="Uncontrollable Weight Gain, Especially Around Your Belly" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/uncontrollable-weight-gain.svg" alt="Uncontrollable Weight Gain, Especially Around Your Belly" title="Uncontrollable Weight Gain, Especially Around Your Belly" class="img-fluid">
                         <h5 class="pt-3">Uncontrollable Weight Gain, Especially Around Your Belly</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v31.png" alt="Loss of Energy And A Lack Of Stamina" title="Loss of Energy And A Lack Of Stamina" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/loss-of-energy.svg" alt="Loss of Energy And A Lack Of Stamina" title="Loss of Energy And A Lack Of Stamina" class="img-fluid">
                         <h5 class="pt-3">Loss of Energy And A Lack<br>
                             Of Stamina</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v32.png" alt="Constant Cravings And Feelings Of Hunger" title="Constant Cravings And Feelings Of Hunger" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/constant-craving.svg" alt="Constant Cravings And Feelings Of Hunger" title="Constant Cravings And Feelings Of Hunger" class="img-fluid">
                         <h5 class="pt-3">Constant Cravings And Feelings Of Hunger</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v33.png" alt="Difficulty Concentrating" title="Difficulty Concentrating" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/difficulty-concentrating.svg" alt="Difficulty Concentrating" title="Difficulty Concentrating" class="img-fluid">
                         <h5 class="pt-3">Difficulty<br>
                             Concentrating</h5>
                     </div>
@@ -889,14 +889,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v34.png" alt="Increased Or Frequent Urination" title="Increased Or Frequent Urination" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/increased.svg" alt="Increased Or Frequent Urination" title="Increased Or Frequent Urination" class="img-fluid">
                         <h5 class="pt-3">Increased Or<br>
                             Frequent Urination</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v35.png" alt="Frequent Or Slow Healing Infections" title="Frequent Or Slow Healing Infections" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/frequent.svg" alt="Frequent Or Slow Healing Infections" title="Frequent Or Slow Healing Infections" class="img-fluid">
                         <h5 class="pt-3">Frequent Or Slow<br>
                             Healing Infections</h5>
                     </div>
@@ -909,7 +909,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/Glocozine-v37.png" alt="Fatigue" title="Fatigue" class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/fatigue.svg" alt="Fatigue" title="Fatigue" class="img-fluid">
                         <h5 class="pt-3">Fatigue</h5>
                     </div>
                 </div>
