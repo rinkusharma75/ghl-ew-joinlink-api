@@ -1342,7 +1342,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-2">
                     <div class="pb-3">
-                        <img src="/ICON3.svg" alt="03" title="03" width="100" height="100">
+                        <img src="/images/ICON3.svg" alt="03" title="03" width="100" height="100">
                     </div>
                 </div>
                 <div class="col-md-10">
@@ -1371,7 +1371,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <p>1 Bottle - <b>1 Month Supply</b></p>
                     </div>
                     <div class="text-center">
-                        <img src="images/product/01.png" alt="Sampler Package" title="Sampler Package" class="img-fluid">
+                        <img src="/images/glu-v6-01.png" alt="Sampler Package" title="Sampler Package" class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-space px-4 pt-5">
@@ -1400,7 +1400,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <p>6 Bottles - <b>6 Month Supply</b></p>
                     </div>
                     <div class="text-center">
-                        <img src="images/product/02.png" alt="Best Seller" title="Best Seller" class="img-fluid">
+                        <img src="/images/glu-v6-02.png" alt="Best Seller" title="Best Seller" class="img-fluid">
                     </div>
                     <div class="packages">
                         <div class="product-content-spaces px-4 pt-5">
@@ -1429,7 +1429,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <p>3 Bottle - <b>3 Month Supply</b></p>
                     </div>
                     <div class="text-center">
-                        <img src="images/product/03.png" alt="Most Popular" title="Most Popular" class="img-fluid">
+                        <img src="/images/glu-v6-01.png" alt="Most Popular" title="Most Popular" class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-spacess px-4 pt-5">
