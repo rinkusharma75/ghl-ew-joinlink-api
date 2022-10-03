@@ -1460,18 +1460,18 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-6 pb-5">
                     <div class="left">
-                        <img src="images/icons/14.svg" alt="Secure Payment" title="Secure Payment" class="img-fluid">
+                        <img src="/images/secure-pay-14.svg" alt="Secure Payment" title="Secure Payment" class="img-fluid">
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="right">
-                        <img src="images/icons/15.png" alt="We Accept" title="We Accept" class="img-fluid">
+                        <img src="/images/we-accepet-15.png" alt="We Accept" title="We Accept" class="img-fluid">
                     </div>
                 </div>
             </div>
             <div class="row pt-5">
                 <div class="col-md-3">
-                    <img src="images/icons/16.png" alt="Satisfaction 100% Guranteed" title="Satisfaction 100% Guranteed" class="img-fluid">
+                    <img src="/images/16.png" alt="Satisfaction 100% Guranteed" title="Satisfaction 100% Guranteed" class="img-fluid">
                 </div>
                 <div class="col-md-9">
                     <p class="paragraph pt-3">At <span class="premium"> LIFERENU</span>, we don't just promise, but <b>we guarantee you</b> that Glucozine is a <b>natural supplement</b> with safe, clinicly-dosed nutrients precisely formulated from a quality ingredient database with independent and peer-reviewed studies proving their effectiveness.</p>
@@ -1479,14 +1479,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-5">
                 <div class="col-md-3">
-                    <img src="images/icons/17.png" alt="Money Back 60 Days Guranteed" title="Money Back 60 Days Guranteed" class="img-fluid">
+                    <img src="/images/17.png" alt="Money Back 60 Days Guranteed" title="Money Back 60 Days Guranteed" class="img-fluid">
                 </div>
                 <div class="col-md-9">
                     <p class="paragraph pt-3">Due to this, we are quite confident <b class="premium">Glucozine</b> <b>will help you</b>, but if for absolutely any reason you wish to return it within <b>60 days</b>, just <span class="premium">give us a call</span>  or <span> send us an email</span>  and we will not only refund your order in full, but <b>we will also give you continued advice and support</b> on what other options may help you achieve the benefits you are looking for. </p>
                 </div>
             </div>
             <div class="text-center">
-                <img src="images/image/03.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
+                <img src="/images/03.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
                 <div class="lead pt-4">
                     “At the end of the day,
                     <br>
@@ -1501,7 +1501,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-md-3">
                     <div class="h2"><b class="premium">No Compromises</b> In Any Way, <b>Ever</b>.</div>
-                    <img src="images/icons/15.svg" alt="X" title="X" class="img-fluid">
+                    <img src="/images/15.svg" alt="X" title="X" class="img-fluid">
                 </div>
                 <div class="col-md-9">
                     <p class="paragraph"><b>You won’t find</b> harmful chemicals, artificial colors, artificial flavors and sweeteners, preservatives, or added sugar in any of our products.</p>
@@ -1512,25 +1512,25 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="images/icons/16.svg" alt="Sugar Free" title="Sugar Free" class="img-fluid">
+                        <img src="/images/com-16.svg" alt="Sugar Free" title="Sugar Free" class="img-fluid">
                         <h4>Sugar Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="images/icons/17.svg" alt="Pesticide Free" title="Pesticide Free" class="img-fluid">
+                        <img src="/images/com-17.svg" alt="Pesticide Free" title="Pesticide Free" class="img-fluid">
                         <h4>Pesticide Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="images/icons/18.svg" alt="Egg Free" title="Egg Free" class="img-fluid">
+                        <img src="/images/com-18.svg" alt="Egg Free" title="Egg Free" class="img-fluid">
                         <h4>Egg Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="images/icons/19.svg" alt="Gluten Free" title="Gluten Free" class="img-fluid">
+                        <img src="/images/com-19.svg" alt="Gluten Free" title="Gluten Free" class="img-fluid">
                         <h4>Gluten Free</h4>
                     </div>
                 </div>
@@ -1538,25 +1538,25 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="images/icons/20.svg" alt="Dairy Free" title="Dairy Free" class="img-fluid">
+                        <img src="/images/com-20.svg" alt="Dairy Free" title="Dairy Free" class="img-fluid">
                         <h4>Dairy Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="images/icons/21.svg" alt="Peanut Free" title="Peanut Free" class="img-fluid">
+                        <img src="/images/icom-21.svg" alt="Peanut Free" title="Peanut Free" class="img-fluid">
                         <h4>Peanut Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="images/icons/22.svg" alt="Soy Free" title="Soy Free" class="img-fluid">
+                        <img src="/images/com-22.svg" alt="Soy Free" title="Soy Free" class="img-fluid">
                         <h4>Soy Free</h4>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="images/icons/23.svg" alt="Nut Free" title="Nut Free" class="img-fluid">
+                        <img src="/images/com-23.svg" alt="Nut Free" title="Nut Free" class="img-fluid">
                         <h4>Nut Free</h4>
                     </div>
                 </div>
