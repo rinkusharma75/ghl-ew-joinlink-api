@@ -1245,7 +1245,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-7">
                     <div class="h4">
-                        <img src="/images/Glocozine-v05.svg" alt="Grape Seed Extract In The Form Of ORAC-15M™" title="Grape Seed Extract In The Form Of ORAC-15M™">
+                        <img src="/images/Grape-05.svg" alt="Grape Seed Extract In The Form Of ORAC-15M™" title="Grape Seed Extract In The Form Of ORAC-15M™">
                         Grape Seed Extract</div>
                 </div>
                 <div class="col-md-5">
@@ -1258,7 +1258,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-7">
                     <div class="h4">
-                        <img src="/images/Glocozine-v06.svg" alt="Gymnema Sylvestre (Leaf) Extract" title="Gymnema Sylvestre (Leaf) Extract">
+                        <img src="/images/Grape-06.svg" alt="Gymnema Sylvestre (Leaf) Extract" title="Gymnema Sylvestre (Leaf) Extract">
                         Gymnema Sylvestre</div>
                 </div>
                 <div class="col-md-5">
@@ -1271,7 +1271,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-7">
                     <div class="h4">
-                        <img src="/images/Glocozine-v07.svg" alt="Alpha Lipoic Acid" title="Alpha Lipoic Acid">
+                        <img src="/images/Grape-07.svg" alt="Alpha Lipoic Acid" title="Alpha Lipoic Acid">
                         Alpha Lipoic Acid</div>
                 </div>
                 <div class="col-md-5">
@@ -1284,7 +1284,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-3">
                 <div class="col-md-7">
                     <div class="h4">
-                        <img src="/images/Glocozine-v08.svg" alt="White Mulberry (Leaf) Extract" title="White Mulberry (Leaf) Extract">
+                        <img src="/images/Grape-08.svg" alt="White Mulberry (Leaf) Extract" title="White Mulberry (Leaf) Extract">
                         White Mulberry</div>
                 </div>
                 <div class="col-md-5">
