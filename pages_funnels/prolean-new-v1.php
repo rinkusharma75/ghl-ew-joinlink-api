@@ -846,6 +846,10 @@ margin: 0;
     width: 50%;
 	padding-bottom: 20px;
 }
+	.pro-width
+	{
+		width:80%;
+	}
 </style>
 
   <section class="pt-5 pb-5">
@@ -856,7 +860,7 @@ margin: 0;
             <div class="row">
                 <div class="col-md-6">
                     <div class="text-center">
-                        <img src="/img/Prolean-Bottle-hero.png" alt="Limited Time Only" title="Limited Time Only" class="img-fluid">
+                        <img src="/img/Prolean-Bottle-hero.png" alt="Limited Time Only" title="Limited Time Only"  class="img-fluid pro-width">
                     </div>
                 </div>
                 <div class="col-md-6">
