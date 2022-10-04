@@ -5,7 +5,7 @@
 	font-family: 'Montserrat', sans-serif;
 }
 
-.content h2 {
+.contentt h2 {
 	font-size: 36px;
     font-weight: bold;
     font-stretch: normal;
@@ -17,7 +17,7 @@
     color: #a45025;
 }
 
-.content div {
+.contentt div {
 	font-size: 28px;
     font-weight: normal;
     font-stretch: normal;
@@ -30,12 +30,12 @@
 
 @media screen and (max-width: 768px) {
 	
-.content {
+.contentt {
 	padding: 50px 0 0 0;
 	margin: 0;
 }
 
-.content h2 {
+.contentt h2 {
 	font-size: 24px;
     font-weight: bold;
     font-stretch: normal;
@@ -47,7 +47,7 @@
     color: #a45025;
 }
 
-.content div {
+.contentt div {
 	font-size: 17px;
     font-weight: normal;
     font-stretch: normal;
@@ -860,7 +860,7 @@ margin: 0;
                     </div>
                 </div>
                 <div class="col-md-6">
-                    <div class="content">
+                    <div class="contentt">
                         <h2>Limited Time Offer:</h2>
                         <div>Get a <b>FREE</b> Container of Our Delicious #1-Selling Protein Formulated With Five Powerful Time-Released Protein Sources To Help You <b>Lose Weight, Build Muscle</b> And <b>Curb Your Cravings</b> <i>($59.00 Value)</i></div>
                         <button type="button" class="button"><a href="#">Click Here To Claim a Sample</a></button>
