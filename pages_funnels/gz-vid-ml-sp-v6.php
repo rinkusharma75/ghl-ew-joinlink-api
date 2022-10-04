@@ -1679,27 +1679,25 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <h2>FAQ’S</h2>
                 <h5>Frequently Asked Questions</h5>
             </div>
-            <div class="row pt-5">
-              
-                <div class="col-12">
-			<div class="d-flex">
-                        <img src="/images/faq-24.svg"  class="img-fluid"><h4 class="pt-2">How does <b class="premium">Glucozine </b> work?</h4>
+           <div class="row pt-5">
+                <div class="col-1 d-mob-cls">
+                    <img src="/images/faq-24.svg" alt="Question" title="Question" class="img-fluid">
                 </div>
-			    </div>
+                <div class="col-11">
+                    <h4 class="pt-2">How does <b class="premium">Glucozine </b> work?</h4>
+                </div>
             </div>
-            <div class="row mt-3">
-              
-                <div class="col-12">
-			<div class="d-flex">
-				 <img src="/images/faq-25.svg"  class="img-fluid">
-				<div>
+		
+          <div class="row mt-3">
+                <div class="col-1 d-mob-cls">
+                    <img src="/images/faq-25.svg" alt="Answer" title="Answer" class="img-fluid">
+                </div>
+                <div class="col-11">
                     <p><b>Restoring your body’s sensitivity to insulin</b> is easier than most people think. The trick is to turn on the Metabolic Master Switch by boosting levels of AMPK. And that’s exactly what <b class="premium">Glucozine</b> does.</p>
                     <p>First increasing <b class="premium">AMPK</b> stimulates the pancreas to make more insulin.</p>
                     <p>Second the <b>increase in insulin transports glucose</b> (sugar) from the bloodstream into the cells of the body. Inside the cells the glucose is converted into usable energy.</p>
                     <p>Finally increased <b class="premium">AMPK</b> makes both fat cells and muscle cells more sensitive to insulin which <b>helps to reverse insulin resistance.</b></p>
                 </div>
-				   </div>
-			 </div>
             </div>
 
             <div class="row">
