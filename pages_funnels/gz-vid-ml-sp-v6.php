@@ -228,9 +228,9 @@ color: #505050;
 
 @media screen and (max-width: 768px) {
     .contents {
-        font-family: 'Roboto', sans-serif;
-        font-size: 17px;
-        font-weight: 400;
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 30px;
     }
 }
 
