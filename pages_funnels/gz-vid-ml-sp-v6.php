@@ -307,19 +307,19 @@ color: #505050;
 
 .divider-1 {
     border-bottom: 3px solid #6CAC44;
-    width: 240px;
+    width: 400px;
     margin: 0;
 }
 
 .divider-2 {
     border-bottom: 3px solid #6CAC44;
-    width: 170px;
+    width: 290px;
     margin: 0;
 }
 
 .divider-3 {
     border-bottom: 3px solid #6CAC44;
-    width: 280px;
+    width: 470px;
     margin: 0;
 }
 
