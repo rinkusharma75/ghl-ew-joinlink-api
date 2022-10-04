@@ -535,7 +535,7 @@
         margin-right:20px;
     }
 .bg {
-	background-image: url("../images/bg.png");
+	background-image: url("/img/bg.png");
 	background-position: center;
 	background-repeat: no-repeat;
 	background-size: cover;
@@ -1142,7 +1142,7 @@ margin: 0;
     <section class="bg">
         <div class="container">
             <div class="text-center pt-5">
-                <img src="images/scienc driven.svg" alt="PROLEAN" title="PROLEAN" class="img-fluid">
+                <img src="/img/scienc driven.svg" alt="PROLEAN" title="PROLEAN" class="img-fluid">
             </div>
             <div class="prolean-contents">
                 We are so confident in the science-driven results behind <b>PROLEAN</b><br>
