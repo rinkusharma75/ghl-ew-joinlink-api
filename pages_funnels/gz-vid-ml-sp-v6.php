@@ -612,10 +612,15 @@ color: #505050;
 	{
 	padding:60px 0;
 	}
+	.Premium-sec
+	{
+		padding:60px 0;
+	}
 	.premium-txt-cls
 	{
 		font-size: 36px;
   font-weight: normal;
+		    margin: 0;
 	}
 .each-txtt
 	{
@@ -1138,13 +1143,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         </div>
     </section>
 
-    <section class="pt-5 pb-5">
+    <section class="Premium-sec">
         <div class="container">
             <div class="text-center">
                 <h2 class="premium-txt-cls"><b class="premium">Premium Ingredients</b> That Deliver<br>
                     Premium Results</h2>
-                <p class="each-txtt mt-5 mb-5">Each ingredient in <b class="premium">Glucozine</b> was carefully selected for its research backed ability to<br>
-                    <b>support healthy blood sugar and improve insulin sensitivity by boosting AMPK levels</b><br>
+                <p class="each-txtt mt-5 mb-5">Each ingredient in <b class="premium">Glucozine</b> was carefully selected for its research <br>
+			backed ability to   <b>support healthy blood sugar and improve insulin <br>
+			sensitivity by boosting AMPK levels</b>
                     and flipping on the <i>Metabolic Master Switch</i> .</p>
                 <div class="image-cls">
                     <img src="/images/Gluco-Premium Ingredients-01.png" class="img-fluid" />
