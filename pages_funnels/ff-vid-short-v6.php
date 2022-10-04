@@ -1320,7 +1320,7 @@ img {
     .hero-sec {
         background-image: url(/images/BG-female-factor-text-mobile.png);
         background-position: center center;
-        background-size: 100% 100%;
+        background-size: cover;
 	    padding-top:0;
     }
 
