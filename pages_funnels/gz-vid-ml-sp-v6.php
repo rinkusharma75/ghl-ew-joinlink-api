@@ -392,10 +392,10 @@ color: #505050;
 }
 
 .text-rgt {
-    text-align: right;
+   text-align: right;
     font-weight: 600;
-    font-size: 20px;
-    color: #505050;
+    font-size: 14px;
+    color: #999999;
 }
 
 .packages {
@@ -662,6 +662,20 @@ color: #505050;
 	.product-spc
 	{
 	    margin-top: 90px;	
+	}
+	.sale-price-clss
+	{
+		font-size: 20px;
+    font-weight: 600;
+    margin-top: 8px;
+    margin-bottom: 0;
+	}
+	sale-price-cls-1
+	{
+		font-size: 20px;
+    font-weight: 600;
+    margin-top: 8px;
+    margin-bottom: 0;
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -1469,7 +1483,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $89</div>
-                                    <h4 class="pt-1">Sale Price: <b class="premium">$49</b></h4>
+                                    <h4 class="sale-price-clss">Sale Price: <b class="premium">$49</b></h4>
                                 </div>
                             </div>
                             <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$49 Each</button>
@@ -1498,7 +1512,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-white tt-rgt">Regular Price: $534</div>
-                                    <h4 class="text-white pt-1">Sale Price: <b class="text-white">$174</b></h4>
+                                    <h4 class="text-white sale-price-cls-1">Sale Price: <b class="text-white">$174</b></h4>
                                 </div>
                             </div>
                             <button type="button" class="btn-outline-white w-100 btn-space each-cls">$29 Each</button>
@@ -1527,7 +1541,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $267</div>
-                                    <h4 class="pt-1">Sale Price: <b class="premium">$117</b></h4>
+                                    <h4 class="sale-price-clss">Sale Price: <b class="premium">$117</b></h4>
                                 </div>
                             </div>
                             <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$39 Each</button>
