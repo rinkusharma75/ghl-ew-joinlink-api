@@ -207,6 +207,7 @@ color: #505050;
     .contentt h2 {
         font-family: 'Roboto', sans-serif;
         font-size: 40px;
+	    text-align: center;
     }
 
     .contentt h3 {
