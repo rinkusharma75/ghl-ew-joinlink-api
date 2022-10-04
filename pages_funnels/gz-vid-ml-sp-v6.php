@@ -422,10 +422,11 @@ color: #505050;
 }
 
     .btn-outline-premium:hover {
-        background-color: #6cac44;
-        border: none;
-        border-radius: 5px;
-        color: #fff;
+       background-color: #6cac44;
+   
+    border-radius: 5px;
+    color: #fff;
+    border: 1px solid #6cac44;
     }
 
 .product-content-space {
@@ -660,7 +661,7 @@ color: #505050;
 	}
 	.product-spc
 	{
-	    margin-top: 60px;	
+	    margin-top: 90px;	
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
