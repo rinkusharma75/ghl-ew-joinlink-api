@@ -328,10 +328,10 @@ color: #505050;
 
 @media screen and (max-width: 768px) {
     .stock h2 {
-        font-family: 'Roboto', sans-serif;
-        font-size: 17px;
-        font-weight: 400;
-        line-height: 1.5rem;
+       font-family: 'Roboto', sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 36px;
     }
 }
 
