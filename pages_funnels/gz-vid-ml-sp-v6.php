@@ -630,7 +630,7 @@ color: #505050;
 		font-size: 28px;
   font-weight: normal;
 	}
-	.grey-secc h2 .pt-3
+	.pp-txt
 	{
 		font-size: 36px;
   font-weight: bold;
@@ -1191,7 +1191,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="pt-4">
                         <img src="/images/traacs-logo.svg"  width="200" height="70">
-                        <h2 class="pt-3">Chromium Nicotinate Glycinate Chelate</h2>
+                        <h2 class="pt-3 pp-txt">Chromium Nicotinate Glycinate Chelate</h2>
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -1207,7 +1207,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="pt-5">
                         <img src="/images/traacs-logo.svg"  width="200" height="70">
-                        <h2 class="pt-3">Zinc Bisglycinate Chelate</h2>
+                        <h2 class="pt-3 pp-txt">Zinc Bisglycinate Chelate</h2>
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -1223,7 +1223,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="pt-5">
                         <img src="/images/traacs-logo.svg"  width="200" height="70">
-                        <h2 class="pt-3">Manganese Bisglycinate Chelate</h2>
+                        <h2 class="pt-3 pp-txt">Manganese Bisglycinate Chelate</h2>
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -1239,7 +1239,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="pt-5">
                         <img src="/images/traacs-logo.svg" width="200" height="70">
-                        <h2 class="pt-3">Vanadium Nicotinate Glycinate</h2>
+                        <h2 class="pt-3 pp-txt">Vanadium Nicotinate Glycinate</h2>
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -1255,7 +1255,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="pt-5">
                         <img src="/images/intgre-02.svg"  class="img-fluid">
-                        <h2 class="pt-3">Berberine</h2>
+                        <h2 class="pt-3 pp-txt">Berberine</h2>
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -1271,7 +1271,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="pt-5">
                         <img src="/images/intgre-03.svg"  class="img-fluid">
-                        <h2 class="pt-3">Vanadium Nicotinate Glycinate</h2>
+                        <h2 class="pt-3 pp-txt">Vanadium Nicotinate Glycinate</h2>
                     </div>
                 </div>
                 <div class="col-md-6">
