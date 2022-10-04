@@ -69,7 +69,7 @@ strong,b {
     font-size: 86px;
     color: #6cac44;
     font-weight: bold;
-    line-height: 85px;
+    line-height: 60px;
 }
 
 .title-area-detail p {
