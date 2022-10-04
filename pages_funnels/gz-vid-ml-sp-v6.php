@@ -641,7 +641,11 @@ color: #505050;
 	{
 	 font-size: 36px;
   font-weight: bold;
-	
+	display: flex;
+	}
+	.also-hh img
+	{
+		margin-right: 25px;
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
