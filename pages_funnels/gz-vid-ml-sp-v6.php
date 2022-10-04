@@ -92,9 +92,11 @@ strong,b {
     color: #505050;
 }
 .grey-sec-cls h4{
-    font-weight: 700;
-font-size: 28px;
- color: #505050;
+font-weight: 700;
+    font-size: 28px;
+    color: #505050;
+    margin-top: 0;
+    margin-bottom: 20px;
 }
 
 .p-txt-cls {
