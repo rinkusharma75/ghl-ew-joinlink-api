@@ -878,28 +878,28 @@ margin: 0;
             <div class="row pt-5">
                 <div class="col-3">
                     <div class="text-center">
-                        <img src="images/Maximize  Weight Loss.svg" alt="Maximize Weight Loss" title="Maximize Weight Loss" class="img-fluid">
+                        <img src="/img/Maximize-Weight-Loss.svg" alt="Maximize"  class="img-fluid">
                         <h4 class="icon">Maximize<br>
                             Weight Loss</h4>
                     </div>
                 </div>
                 <div class="col-3">
                     <div class="text-center">
-                        <img src="images/Increase Muscle Growth.svg" alt="Maximize Weight Loss" title="Maximize Weight Loss" class="img-fluid">
+                        <img src="/img/Increase-Muscle-Growth.svg" alt="Maximize"  class="img-fluid">
                         <h4 class="icon">Increase<br>
                             Muscle Growth</h4>
                     </div>
                 </div>
                 <div class="col-3">
                     <div class="text-center">
-                        <img src="images/Accelerate  Recovery.svg" alt="Maximize Weight Loss" title="Maximize Weight Loss" class="img-fluid">
+                        <img src="/img/Accelerate-Recovery.svg" alt="Maximize" class="img-fluid">
                         <h4 class="icon">Accelerate<br>
                             Recovery</h4>
                     </div>
                 </div>
                 <div class="col-3">
                     <div class="text-center">
-                        <img src="images/Control Your  Appetite.svg" alt="Maximize Weight Loss" title="Maximize Weight Loss" class="img-fluid">
+                        <img src="/img/Control-Your-Appetite.svg" alt="Maximize"  class="img-fluid">
                         <h4 class="icon">Control<br>
                             Your Appetite</h4>
                     </div>
