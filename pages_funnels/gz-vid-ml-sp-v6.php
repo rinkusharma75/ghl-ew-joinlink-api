@@ -700,6 +700,9 @@ color: #505050;
     .d-mob-cls {
         display:none;
     }
+	.divider-1,.divider-2,.divider-3 {
+		width:100%;
+	}
 }
 
 .btn-outline-white {
