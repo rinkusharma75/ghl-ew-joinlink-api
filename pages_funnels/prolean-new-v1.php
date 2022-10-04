@@ -878,7 +878,7 @@ margin: 0;
             <div class="row pt-5">
                 <div class="col-3">
                     <div class="text-center">
-                        <img src="/img/Maximize-Weight-Loss.svg" alt="Maximize"  class="img-fluid">
+                        <img src="/img/Maximize -Weight-Loss.svg" alt="Maximize"  class="img-fluid">
                         <h4 class="icon">Maximize<br>
                             Weight Loss</h4>
                     </div>
@@ -892,14 +892,14 @@ margin: 0;
                 </div>
                 <div class="col-3">
                     <div class="text-center">
-                        <img src="/img/Accelerate-Recovery.svg" alt="Maximize" class="img-fluid">
+                        <img src="/img/Accelerate -Recovery.svg" alt="Maximize" class="img-fluid">
                         <h4 class="icon">Accelerate<br>
                             Recovery</h4>
                     </div>
                 </div>
                 <div class="col-3">
                     <div class="text-center">
-                        <img src="/img/Control-Your-Appetite.svg" alt="Maximize"  class="img-fluid">
+                        <img src="/img/Control-Your -Appetite.svg" alt="Maximize"  class="img-fluid">
                         <h4 class="icon">Control<br>
                             Your Appetite</h4>
                     </div>
