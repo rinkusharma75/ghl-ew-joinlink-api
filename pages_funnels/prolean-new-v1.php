@@ -930,7 +930,7 @@ margin: 0;
             </div>
             <div class="text-center">
                 <div class="premium">It’s <b>NOW easier than ever to get the body of your dreams</b> and do it in a fraction of the time. That’s because when your body utilizes protein efficiently, it has the uncanny ability to help you <b>burn MORE fat</b> and <b>build MORE lean muscle faster</b> than ever before. When you consume <b class="brown">the RIGHT protein source</b>, you prime your body to lose more fat, build more muscle and kickstart your metabolism on every level.</div>
-                <img src="images/burn more fat.svg" alt="Faster" title="Faster" class="img-fluid">
+                <img src="/img/burn more fat.svg" alt="Faster" title="Faster" class="img-fluid">
                 <div class="divider"></div>
                 <img src="images/prolean.svg" alt="Faster" title="Faster" class="img-fluid w-100 mt-5">
             </div>
