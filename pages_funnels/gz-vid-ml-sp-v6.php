@@ -1313,7 +1313,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-7">
                     <div class="h4 also-hh">
                         <img src="/images/Grape-05.svg" >
-                        Grape Seed Extract</div>
+                        Grape Seed Extract In The Form Of ORAC-15M™</div>
                 </div>
                 <div class="col-md-5">
                     <p class="paragraph">Grape seed extract acts as a <b>powerful antioxidant</b> protecting beta cells from harmful free
@@ -1327,7 +1327,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-7">
                     <div class="h4 also-hh">
                         <img src="/images/Grape-06.svg" >
-                        Gymnema Sylvestre</div>
+                       Gymnema Sylvestre (Leaf) Extract</div>
                 </div>
                 <div class="col-md-5">
                     <p class="paragraph">Gymnema Sylvestre has been clinically proven to help to decrease body weight and balance blood sugar.</p>
@@ -1340,7 +1340,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-7">
                     <div class="h4 also-hh">
                         <img src="/images/Grape-07.svg" >
-                        Alpha Lipoic Acid</div>
+                        Alpha Lipoic <br> Acid</div>
                 </div>
                 <div class="col-md-5">
                     <p class="paragraph">Research shows that Alpha Lipioc Acid increases AMPK activity resulting in better insulin sensitivity and improved glucose and fat metabolism.</p>
@@ -1353,7 +1353,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-7">
                     <div class="h4 also-hh">
                         <img src="/images/Grape-08.svg" >
-                        White Mulberry</div>
+                        White Mulberry <br> (Leaf) Extract</div>
                 </div>
                 <div class="col-md-5">
                     <p class="paragraph">Mulberry Leaf Extract has also been shown to have powerful AMPK activating effects.</p>
