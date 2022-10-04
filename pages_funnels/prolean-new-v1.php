@@ -1160,7 +1160,8 @@ margin: 0;
             <div class="rating text-center">
                 <h2>Here's What People Just Like You Have To Say<br>
                     <span class="brown">About PROLEAN</span></h2>
-                <img src="images/rating.png" alt="Rating" title="Rating" class="img-fluid">
+		    <h2>Coming Soon </h2>
+		    
                 <div class="divider"></div>
                 <h3 class="pt-3">*Terms For Checkout Page: </h3>
                 <div class="rating-content pt-3"><b>Today you can get a 14-day</b> supply of <span class="brown">PROLEAN</span> for Free...just pay the cost of shipping and processing. Shipped directly to your doorstep, the complimentary sample is yours to keep.</div>
