@@ -958,7 +958,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-6">
                     <div class="title-area-detail ">
                         <p>Starts Where Most <strong>Blood Sugar
-                            <br>
+                         
                             Supplements </strong>End...</p>
                     </div>
                 </div>
