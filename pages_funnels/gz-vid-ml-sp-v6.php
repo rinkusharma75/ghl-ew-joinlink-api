@@ -700,13 +700,14 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <div class="text-center">
                         <div class="paragraph para-2-cls">All By Adding One Simple<b class="premium"> 30-Second Habit </b> To Their Daily
                             Routine That Flips On What Experts Call <b class="premium">The Metabolic Master Switch…</b></div>
-                        <img src="/images/28.jpeg" class="img-fluid">
+                       
                     </div>
                 </div>
                 <div class="col-2">
                     <img src="https://funnels.liferenu.com/images/27.svg"  class="img-fluid">
                 </div>
             </div>
+		<div class="row pt-3"> <img src="/images/28.jpeg" class="img-fluid"></div>
         </div>
     </section>
 
