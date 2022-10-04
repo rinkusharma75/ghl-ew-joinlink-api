@@ -856,7 +856,7 @@ margin: 0;
             <div class="row">
                 <div class="col-md-6">
                     <div class="text-center">
-                        <img src="images/limited-time-only.png" alt="Limited Time Only" title="Limited Time Only" class="img-fluid">
+                        <img src="/img/Prolean-Bottle-hero.png" alt="Limited Time Only" title="Limited Time Only" class="img-fluid">
                     </div>
                 </div>
                 <div class="col-md-6">
