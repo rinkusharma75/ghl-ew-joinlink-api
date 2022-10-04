@@ -1,9 +1,6 @@
 <?php $Ouibounce = true; 
 $uturl = $_SERVER['REQUEST_URI'];
-
 $utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
-
-
 if(strpos($uturl, '?') !== false){
  $utmvar = $utmvarurl;
 } else{
@@ -615,6 +612,7 @@ color: #505050;
 	{
 		font-size: 36px;
   font-weight: normal;
+		line-height: 40px;
 	}
 	.sec-3
 	{
