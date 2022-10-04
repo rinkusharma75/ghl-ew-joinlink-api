@@ -747,7 +747,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                 Close In On 40.</strong>  </div>
                         </div>
                     </div>
-                    <div class="row pt-4">
+                    <div class="row pt-5">
                         <div class="col-2">
                             <img src="https://funnels.liferenu.com/images/num-v6-02.svg"  class="img-fluid">
                         </div>
@@ -810,7 +810,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                 And<strong>  Obesity</strong>  Are All Linked To Insulin Resistance.</div>
                         </div>
                     </div>
-                    <div class="row pt-3">
+                    <div class="row pt-5">
                         <div class="col-2">
                             <img src="https://funnels.liferenu.com/images/num-v6-09.svg"  class="img-fluid">
                         </div>
