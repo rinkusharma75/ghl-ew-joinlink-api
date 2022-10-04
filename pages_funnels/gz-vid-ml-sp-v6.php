@@ -604,6 +604,10 @@ color: #505050;
 		font-size: 36px;
   font-weight: normal;
 	}
+	.sec-4
+	{
+	padding:60px 0;
+	}
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -751,7 +755,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         </div>
     </section>
 
-    <section class="pt-5 pb-5">
+    <section class=" sec-4">
         <div class="container">
             <h4>Here's The 7 Problems...</h4>
             <div class="row pt-5">
