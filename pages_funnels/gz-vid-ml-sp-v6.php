@@ -97,6 +97,7 @@ font-weight: 700;
     color: #505050;
     margin-top: 0;
     margin-bottom: 20px;
+	padding-top: 0 !important;
 }
 
 .p-txt-cls {
