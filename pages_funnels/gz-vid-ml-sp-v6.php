@@ -591,6 +591,11 @@ color: #505050;
 		 font-size: 18px;
   font-weight: bold;
 	}
+	.start-text
+	{
+		font-size: 28px;
+  font-weight: normal;
+	}
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -947,7 +952,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
     <section class="pt-5 pb-5">
         <div class="container">
-            <div class="row">
+            <div class="row mb-5">
 
                 <div class="col-md-6">
                     <div class="title-area-detail ">
@@ -969,7 +974,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <img src="https://funnels.liferenu.com/images/glucozine-fat-img.svg"  class="img-fluid">
                 </div>
                 <div class="col-md-10">
-                    <div class="paragraph pt-3">Having a healthy blood sugar and optimal insulin sensitivity is the secret to a 
+                    <div class="start-text pt-3">Having a healthy blood sugar and optimal insulin sensitivity is the secret to a 
                       <strong>  fast and efficient fat burning metabolism.</strong> Especially in men.</div>
                 </div>
             </div>
@@ -978,7 +983,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <img src="https://funnels.liferenu.com/images/glucozine-30age.svg"  class="img-fluid">
                 </div>
                 <div class="col-md-10">
-                    <div class="paragraph">And as you age, <strong> your body’s sensitivity to insulin decreases</strong> making 
+                    <div class="start-text">And as you age, <strong> your body’s sensitivity to insulin decreases</strong> making 
                         you more susceptible to <strong>weight gain</strong>. It also leads to blood sugar irregularities and low energy levels.</div>
                 </div>
             </div>
