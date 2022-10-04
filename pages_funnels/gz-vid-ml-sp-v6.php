@@ -249,7 +249,7 @@ color: #505050;
 
 .bison h2 {
     font-family: 'Roboto', sans-serif;
-    font-size: 68px;
+    font-size: 70px;
     font-weight: 800;
     font-stretch: normal;
     font-style: normal;
@@ -257,13 +257,19 @@ color: #505050;
     letter-spacing: 2.58px;
     text-align: center;
     color: #6cac44;
+    text-transform: uppercase;
 }
 
 .bison p {
-    font-family: 'Roboto', sans-serif;
-    font-size: 27px;
+  font-size: 36px;
     text-align: center;
 }
+	.follow
+	{
+		font-size: 28px;
+                font-weight: bold;
+		    margin: 0;
+	}
 
 @media screen and (max-width: 768px) {
     .bison h2 {
@@ -646,6 +652,11 @@ color: #505050;
 	.also-hh img
 	{
 		margin-right: 25px;
+	}
+	.ch-txtt
+	{
+		font-size: 36px;
+  font-weight: bold;
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -1394,9 +1405,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                 </div>
                 <div class="col-md-10">
-                    <h4>Choose Your Package</h4>
+                    <h4 class="ch-txtt">Choose Your Package</h4>
                     <div class="divider-1"></div>
-                    <p class="paragraph pt-3">Choose One of Our <b>Deeply Discounted Packages</b> of Glucozine.</p>
+                    <p class="paragraph pt-3">Choose One of Our <b>Deeply Discounted Packages</b> of <span class="premium"> Glucozine.</p>
                 </div>
             </div>
             <div class="row pt-5">
@@ -1406,7 +1417,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                 </div>
                 <div class="col-md-10">
-                    <h4>Stay Consistent</h4>
+                    <h4 class="ch-txtt">Stay Consistent</h4>
                     <div class="divider-2"></div>
                     <p class="paragraph pt-3">Consistency truly is key with supplementation. <b>Correcting real issues takes real time.</b> Our Glucozine customers feel real results within the first 30 days and keep taking it every day to maintain those results.</p>
                 </div>
@@ -1418,7 +1429,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                 </div>
                 <div class="col-md-10">
-                    <h4>Reclaim Your Metabolism</h4>
+                    <h4 class="ch-txtt">Reclaim Your Metabolism</h4>
                     <div class="divider-3"></div>
                     <p class="paragraph pt-3">
                         After going through <b>a full 30 days</b> with <b class="premium">Glucozine</b>, you will begin to support a faster metabolism, better blood sugar control, enhanced insulin sensitivity, a surge of real energy, and an engaged and activated Metabolic Master Switch.
