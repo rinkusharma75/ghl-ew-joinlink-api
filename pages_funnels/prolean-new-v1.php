@@ -955,7 +955,7 @@ margin: 0;
                         </div>
                         <div class="cols-6">
                             <div class="question">
-                                <img src="images/question mark.svg" alt="Question" title="Question" class="img-fluid">
+                                <img src="/img/question mark.svg" alt="Question" title="Question" class="img-fluid">
                             </div>
                         </div>
                     </div>
@@ -969,7 +969,7 @@ margin: 0;
             <div class="divider"></div>
             <div class="row">
                 <div class="col-md-4">
-                    <img src="images/large manufacture.svg" alt="Large Manufactures" title="Large Manufactures" class="img-fluid">
+                    <img src="/img/large manufacture.svg" alt="Large Manufactures" title="Large Manufactures" class="img-fluid">
                 </div>
                 <div class="col-md-8">
                     <div class="manufactures">
@@ -981,7 +981,7 @@ margin: 0;
             <div class="divider"></div>
             <div class="row">
                 <div class="col-md-4">
-                    <img src="images/protein spplements.svg" alt="Protein Supplements" title="Protein Supplements" class="img-fluid">
+                    <img src="/img/protein spplements.svg" alt="Protein Supplements" title="Protein Supplements" class="img-fluid">
                 </div>
                 <div class="col-md-8">
                     <div class="manufactures">
@@ -992,7 +992,7 @@ margin: 0;
             <div class="divider"></div>
             <div class="row">
                 <div class="col-md-4">
-                    <img src="images/prominent supplies.svg" alt="Prominent Suppliers" title="Prominent Suppliers" class="img-fluid">
+                    <img src="/img/prominent supplies.svg" alt="Prominent Suppliers" title="Prominent Suppliers" class="img-fluid">
                 </div>
                 <div class="col-md-8">
                     <div class="manufactures">
@@ -1003,7 +1003,7 @@ margin: 0;
             <div class="divider"></div>
             <div class="row">
                 <div class="col-md-4">
-                    <img src="images/most profitable way.svg" alt="Most Profitable Way" title="Most Profitable Way" class="img-fluid">
+                    <img src="/img/most profitable way.svg" alt="Most Profitable Way" title="Most Profitable Way" class="img-fluid">
                 </div>
                 <div class="col-md-8">
                     <div class="manufactures">
@@ -1014,7 +1014,7 @@ margin: 0;
             <div class="divider"></div>
             <div class="row">
                 <div class="col-md-4">
-                    <img src="images/the right kind.svg" alt="The Right Kind" title="The Right Kind" class="img-fluid">
+                    <img src="/img/the right kind.svg" alt="The Right Kind" title="The Right Kind" class="img-fluid">
                 </div>
                 <div class="col-md-8">
                     <div class="manufactures">
