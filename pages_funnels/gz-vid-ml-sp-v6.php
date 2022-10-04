@@ -140,12 +140,7 @@ color: #505050;
     color: #505050;
 }
 
-@media screen and (max-width: 768px) {
-    .paragraph {
-        font-family: 'Roboto', sans-serif;
-        font-size: 14px;
-    }
-}
+
 
 .paragraphs {
     font-family: 'Arial', sans-serif;
