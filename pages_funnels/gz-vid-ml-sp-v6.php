@@ -580,6 +580,11 @@ color: #505050;
     border: 1px dashed #A9A9A9;
 	width:100%;
 }
+	.ques-txt
+	{
+		font-size: 28px;
+       font-weight: bold;
+	}
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -709,7 +714,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <img src="https://funnels.liferenu.com/images/27.svg"  class="img-fluid">
                 </div>
             </div>
-		<div class="row pt-3     justify-content-center"><a href="#glucozine"> <img src="/images/28.jpeg" class="img-fluid"> </a> </div>
+		<div class="row pt-3  justify-content-center"><a href="#glucozine"> <img src="/images/28.jpeg" class="img-fluid"> </a> </div>
         </div>
     </section>
 
@@ -717,7 +722,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         <div class="container">
             <div class="row">
                 <div class="col-8">
-                    <div class="paragraph">Did You Know That A <strong>Slowing Of Your Metabolism  </strong>and a 
+                    <div class="ques-txt">Did You Know That A <strong>Slowing Of Your Metabolism  </strong>and a 
                          <strong>Reduced Ability To Burn Fat </strong> <b class="premium">Is Caused By Insulin Resistance?</b></div>
                 </div>
                 <div class="col-4">
@@ -737,7 +742,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             <img src="https://funnels.liferenu.com/images/num-v6-01.svg"  class="img-fluid">
                         </div>
                         <div class="col-10">
-                            <div class="paragraph">According to the <b class="premium">Cleveland Clinic</b>, 
+                            <div class="paragraph ">According to the <b class="premium">Cleveland Clinic</b>, 
                                 Insulin Resistance And Fat Accumulation <strong>Accelerate As We
                                 Close In On 40.</strong>  </div>
                         </div>
