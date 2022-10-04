@@ -586,6 +586,11 @@ color: #505050;
 		font-size: 28px;
        font-weight: bold;
 	}
+	.Sym-sec-head h5
+	{
+		 font-size: 18px;
+  font-weight: bold;
+	}
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -874,7 +879,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         </div>
     </section>
 
-    <section class="grey pt-5 pb-5">
+    <section class="grey pt-5 pb-5 Sym-sec-head">
         <div class="container">
             <div class="text-center">
                 <h2 class="h-txt"><b class="premium">The Symptoms</b> Of Insulin Resistance And Poor  <br />Blood Sugar Control</h2>
