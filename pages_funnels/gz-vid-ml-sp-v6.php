@@ -1692,11 +1692,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-12">
 			<div class="d-flex">
 				 <img src="/images/faq-25.svg"  class="img-fluid">
+				<div>
                     <p><b>Restoring your body’s sensitivity to insulin</b> is easier than most people think. The trick is to turn on the Metabolic Master Switch by boosting levels of AMPK. And that’s exactly what <b class="premium">Glucozine</b> does.</p>
                     <p>First increasing <b class="premium">AMPK</b> stimulates the pancreas to make more insulin.</p>
                     <p>Second the <b>increase in insulin transports glucose</b> (sugar) from the bloodstream into the cells of the body. Inside the cells the glucose is converted into usable energy.</p>
                     <p>Finally increased <b class="premium">AMPK</b> makes both fat cells and muscle cells more sensitive to insulin which <b>helps to reverse insulin resistance.</b></p>
                 </div>
+				   </div>
 			 </div>
             </div>
 
