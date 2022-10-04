@@ -193,12 +193,15 @@ color: #505050;
 
 .contentt h2 {
     font-family: 'Roboto', sans-serif;
-    font-size: 50px;
+    font-size: 85px;
+    font-weight: bold;
 }
 
 .contentt h3 {
-    font-family: 'Roboto', sans-serif;
-    font-size: 30px;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
 }
 
 @media screen and (max-width: 768px) {
@@ -208,7 +211,7 @@ color: #505050;
     }
 
     .contentt h3 {
-        font-family: 'Roboto', sans-serif;
+        
         font-size: 20px;
     }
 }
