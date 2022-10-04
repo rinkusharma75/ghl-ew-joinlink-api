@@ -612,6 +612,11 @@ color: #505050;
 	{
 	padding:60px 0;
 	}
+	.premium-txt-cls
+	{
+		font-size: 36px;
+  font-weight: normal;
+	}
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -1132,7 +1137,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
     <section class="pt-5 pb-5">
         <div class="container">
             <div class="text-center">
-                <h2 class="heading"><b class="premium">Premium Ingredients</b> That Deliver<br>
+                <h2 class="premium-txt-cls"><b class="premium">Premium Ingredients</b> That Deliver<br>
                     Premium Results</h2>
                 <p class="paragraph">Each ingredient in <b class="premium">Glucozine</b> was carefully selected for its research backed ability to<br>
                     <b>support healthy blood sugar and improve insulin sensitivity by boosting AMPK levels</b><br>
