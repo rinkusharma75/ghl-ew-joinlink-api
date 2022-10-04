@@ -698,6 +698,11 @@ color: #505050;
 	.divider-1,.divider-2,.divider-3 {
 		width:100%;
 	}
+	.para-2-cls {
+    font-weight: 500;
+    font-size: 16px;
+    color: #505050;
+}
 }
 
 .btn-outline-white {
