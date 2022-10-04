@@ -283,17 +283,17 @@ color: #505050;
 
     .bison p {
         font-family: 'Roboto', sans-serif;
-        font-size: 14px;
+        font-size: 22px;
         text-align: center;
     }
 }
 
 @media screen and (max-width: 768px) {
     .follow {
-        font-size: 24px;
-        line-height: 2rem;
-        padding-bottom: 20px;
-        margin: 0;
+       font-size: 30px;
+    line-height: 40px;
+    padding-bottom: 20px;
+    margin: 0;
     }
 }
 
