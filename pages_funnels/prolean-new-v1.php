@@ -1044,7 +1044,7 @@ margin: 0;
                     </div>
                     <div class="row pt-4">
                         <div class="cols-2">
-                            <img src="images/checkbox.svg" alt="Check" title="Check" class="img-fluid">
+                            <img src="/img/checkbox.svg" alt="Check" title="Check" class="img-fluid">
                         </div>
                         <div class="cols-10">
                             <div class="check-content">There are <b>three sources</b> of <b class="brown">whey protein</b> for <b>short, medium, and long-term</b> needs.</div>
@@ -1052,7 +1052,7 @@ margin: 0;
                     </div>
                     <div class="row">
                         <div class="cols-2">
-                            <img src="images/checkbox.svg" alt="Check" title="Check" class="img-fluid">
+                            <img src="/img/checkbox.svg" alt="Check" title="Check" class="img-fluid">
                         </div>
                         <div class="cols-10">
                             <div class="check-content"><b class="brown">Casein protein</b> delivers <b>amino acids</b> to your body for up to 12 hours.</div>
@@ -1060,7 +1060,7 @@ margin: 0;
                     </div>
                     <div class="row">
                         <div class="cols-2">
-                            <img src="images/checkbox.svg" alt="Check" title="Check" class="img-fluid">
+                            <img src="/img/checkbox.svg" alt="Check" title="Check" class="img-fluid">
                         </div>
                         <div class="cols-10">
                             <div class="check-content"><b class="brown">Glutamine</b> enhances <b>nitrogen transport</b> and aid in protein delivery.</div>
@@ -1118,18 +1118,18 @@ margin: 0;
                         <div class="col-md-12">
                             <ul class="pro-list-cls">
                                 <li>
-                                    <img src="images/it supplies.svg" alt="PROLEAN Is The Worlds Best Tasting Protein." title="PROLEAN Is The Worlds Best Tasting Protein." class="img-fluid icon-space">  <p class="prolean-icon ">PROLEAN Is The Worlds Best Tasting Protein.</p>
+                                    <img src="/img/it supplies.svg" alt="PROLEAN Is The Worlds Best Tasting Protein." title="PROLEAN Is The Worlds Best Tasting Protein." class="img-fluid icon-space">  <p class="prolean-icon ">PROLEAN Is The Worlds Best Tasting Protein.</p>
                                 </li>
                                 <li>
-                                    <img src="images/icon/5.svg" alt="It Supplies Five Sources Of BioAvailable Protein." title="It Supplies Five Sources Of BioAvailable Protein." class="img-fluid icon-space"> <p class="prolean-icon ">It Supplies Five Sources Of BioAvailable Protein.</p></li>
+                                    <img src="/img/5.svg" alt="It Supplies Five Sources Of BioAvailable Protein." title="It Supplies Five Sources Of BioAvailable Protein." class="img-fluid icon-space"> <p class="prolean-icon ">It Supplies Five Sources Of BioAvailable Protein.</p></li>
                                 <li>
-                                    <img src="images/icon/7.svg" alt="Optimizes protein delivery 24/7." title="Optimizes protein delivery 24/7." class="img-fluid icon-space">  <p class="prolean-icon ">Optimizes protein delivery 24/7.</p></li>
+                                    <img src="/img/7.svg" alt="Optimizes protein delivery 24/7." title="Optimizes protein delivery 24/7." class="img-fluid icon-space">  <p class="prolean-icon ">Optimizes protein delivery 24/7.</p></li>
                                 <li>
-                                    <img src="images/charge.svg" alt="Supercharges your metabolism." title="Supercharges your metabolism." class="img-fluid icon-space"> <p class="prolean-icon">Supercharges your metabolism.</p></li>
+                                    <img src="/img/charge.svg" alt="Supercharges your metabolism." title="Supercharges your metabolism." class="img-fluid icon-space"> <p class="prolean-icon">Supercharges your metabolism.</p></li>
                                 <li>
-                                    <img src="images/boost.svg" alt="Boosts your ability to burn fat." title="Boosts your ability to burn fat." class="img-fluid icon-space"> <p class="prolean-icon">Boosts your ability to burn fat.</p></li>
+                                    <img src="/img/boost.svg" alt="Boosts your ability to burn fat." title="Boosts your ability to burn fat." class="img-fluid icon-space"> <p class="prolean-icon">Boosts your ability to burn fat.</p></li>
                                 <li>
-                                    <img src="images/unmatched.svg" alt="Unmatched quality, potency, and purity." title="Unmatched quality, potency, and purity." class="img-fluid icon-space"> <p class="prolean-icon "> Unmatched quality, potency, and purity.</p></li>
+                                    <img src="/img/unmatched.svg" alt="Unmatched quality, potency, and purity." title="Unmatched quality, potency, and purity." class="img-fluid icon-space"> <p class="prolean-icon "> Unmatched quality, potency, and purity.</p></li>
                             </ul>
                         </div>
 
