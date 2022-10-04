@@ -962,7 +962,7 @@ margin: 0;
                 </div>
                 <div class="col-md-5">
                     <div class="text-center">
-                        <img src="images/fail.png" alt="Fail" title="Fail" class="img-fluid">
+                        <img src="/img/fail.png" alt="Fail" title="Fail" class="img-fluid">
                     </div>
                 </div>
             </div>
@@ -1083,21 +1083,21 @@ margin: 0;
                 <div class="row pt-5">
                     <div class="col-md-4 pt-3 d-flex">
                         <div class="border text-center px-3 py-3">
-                            <img src="images/testimonial/01.jpeg" alt="Thomas W." title="Thomas W." class="img-fluid">
+                            <img src="/img/client-1.webp" alt="Thomas W." title="Thomas W." class="img-fluid">
                             <div>"Best Protein I've Ever Used. You Can Really Feel The Difference. I Just Feel Healthier After I Take It."</div>
                             <div class="pt-5"><strong>Thomas W.</strong></div>
                         </div>
                     </div>
                     <div class="col-md-4 pt-3 d-flex">
                         <div class="border text-center px-3 py-3">
-                            <img src="images/testimonial/02.jpeg" alt="Olivia N." title="Olivia N." class="img-fluid">
+                            <img src="/img/client-2.webp" alt="Olivia N." title="Olivia N." class="img-fluid">
                             <div>"This Protein Works. I've Always Taken Protein But Couldn't Really Tell If It Was Working. Yours Is Different, I Can Actually See And Feel A Huge Difference In My Body."</div>
                             <div class="pi-3"><strong>Olivia N.</strong></div>
                         </div>
                     </div>
                     <div class="col-md-4 pt-3 d-flex">
                         <div class="border text-center px-3 py-3">
-                            <img src="images/testimonial/03.jpeg" alt="Mercy P." title="Mercy P." class="img-fluid">
+                            <img src="/img/client-3.webp" alt="Mercy P." title="Mercy P." class="img-fluid">
                             <div>"Tastes Great, Mixes Easily And Doesn't Make Me Feel Bloated Or Gassy. That Alone Makes This A Great Protein, But I'm Definitely Learner Too Which Is Awesome."</div>
                             <div class="pi-3"><strong>Mercy P.</strong></div>
                         </div>
