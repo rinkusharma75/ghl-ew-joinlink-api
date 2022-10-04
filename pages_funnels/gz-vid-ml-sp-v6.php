@@ -604,6 +604,10 @@ color: #505050;
 		font-size: 36px;
   font-weight: normal;
 	}
+	.sec-3
+	{
+	padding:40px 0;
+	}
 	.sec-4
 	{
 	padding:60px 0;
@@ -755,7 +759,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         </div>
     </section>
 
-    <section class=" sec-4">
+    <section class=" sec-3">
         <div class="container">
             <h4>Here's The 7 Problems...</h4>
             <div class="row pt-5">
@@ -847,7 +851,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         </div>
     </section>
 
-    <section class="grey pt-5 pb-5">
+    <section class="grey sec-4">
         <div class="container">
             <div class="row">
                 <div class="col-md-3">
