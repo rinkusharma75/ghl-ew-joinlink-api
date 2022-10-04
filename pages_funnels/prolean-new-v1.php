@@ -916,7 +916,7 @@ margin: 0;
             <div class="row">
                 <div class="col-2">
                     <div class="text-center">
-                        <img src="images/icon/05.png" alt="Premium Protein" title="Premium Protein" class="img-fluid">
+                        <img src="/img/premium protein.png" alt="Premium Protein" title="Premium Protein" class="img-fluid">
                     </div>
                 </div>
                 <div class="col-8">
@@ -924,7 +924,7 @@ margin: 0;
                 </div>
                 <div class="col-2">
                     <div class="text-center">
-                        <img src="images/icon/06.png" alt="Premium Results" title="Premium Results" class="img-fluid">
+                        <img src="/img/premium results.png" alt="Premium Results" title="Premium Results" class="img-fluid">
                     </div>
                 </div>
             </div>
