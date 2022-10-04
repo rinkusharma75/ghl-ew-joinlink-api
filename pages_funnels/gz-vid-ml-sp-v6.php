@@ -630,6 +630,11 @@ color: #505050;
 		font-size: 28px;
   font-weight: normal;
 	}
+	.grey-secc h2 .pt-3
+	{
+		font-size: 36px;
+  font-weight: bold;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
         width: 100%;
@@ -1163,7 +1168,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         </div>
     </section>
 
-    <section class="grey pt-5 pb-5">
+    <section class="grey pt-5 pb-5 grey-secc">
         <div class="container">
             <div class="row">
                 <div class="col-md-6">
