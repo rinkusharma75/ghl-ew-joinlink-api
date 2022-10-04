@@ -596,6 +596,11 @@ color: #505050;
 		font-size: 28px;
   font-weight: normal;
 	}
+	.reclaim
+	{
+		font-size: 36px;
+  font-weight: normal;
+	}
 
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -1033,7 +1038,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
     <section class="grey pt-5 pb-5 grey-sec-cls">
         <div class="container">
             <h2 class="text-center reclaim"><b>Reclaim Your Life</b>, Reset Your<br>
-                Metabolism And Achieve Your Ideal Body<br>
+                Metabolism And Achieve Your <br>Ideal Body
                 With <b class="premium">Gucozine</b></h2>
             <div class="row pt-5">
                 <div class="col-md-2">
