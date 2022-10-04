@@ -82,6 +82,7 @@ strong,b {
     font-weight: 700;
     font-size: 36px;
     color: #505050;
+	margin-bottom:20px;
 }
 
 .grey-sec-cls p {
@@ -877,7 +878,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         <div class="container">
             <div class="text-center">
                 <h2 class="h-txt"><b class="premium">The Symptoms</b> Of Insulin Resistance And Poor  <br />Blood Sugar Control</h2>
-                  <div class="paragraph p-txt-cls">Signs That YOUR <strong> Metabolic Masterswitch Is Off </strong>Due To Insulin Resistance</div>
+                  <div class="paragraph p-txt-cls mb-4">Signs That YOUR <strong> Metabolic Masterswitch Is Off </strong>Due To Insulin Resistance</div>
             </div>
           
             <div class="row pt-5">
