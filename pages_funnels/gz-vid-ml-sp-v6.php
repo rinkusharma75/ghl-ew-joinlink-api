@@ -707,7 +707,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <img src="https://funnels.liferenu.com/images/27.svg"  class="img-fluid">
                 </div>
             </div>
-		<div class="row pt-3"> <img src="/images/28.jpeg" class="img-fluid"></div>
+		<div class="row pt-3     justify-content-center"><a href="#glucozine"> <img src="/images/28.jpeg" class="img-fluid"> </a> </div>
         </div>
     </section>
 
@@ -836,7 +836,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         </div>
     </section>
 
-    <section class="pt-5 pb-5">
+    <section class="pt-5 pb-5" id="glucozine">
         <div class="container">
             <div class="row">
                 <div class="col-md-6">
