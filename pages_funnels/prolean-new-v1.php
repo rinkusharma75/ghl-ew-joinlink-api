@@ -851,7 +851,7 @@ margin: 0;
   <section class="pt-5 pb-5">
         <div class="container">
             <div class="text-center pb-5">
-                <img src="images/logo.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
+                <img src="/img/logo.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
             </div>
             <div class="row">
                 <div class="col-md-6">
@@ -1215,7 +1215,7 @@ margin: 0;
 
                 </div>
                 <div class="col-md-4">
-                    <img src="images/footerlogo.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
+                    <img src="/img/footerlogo.webp" alt="LIFERENU" title="LIFERENU" class="img-fluid">
                     <div class="pt-3">Copyright @ 2022 - LIFERENU LLC - All Right Reserved</div>
                 </div>
             </div>
@@ -1223,7 +1223,7 @@ margin: 0;
             <div class="row">
                 <div class="col-md-12 text-center">
                     <div class="footer-bdr"></div>
-                    <img src="images/footer-image.jpg" alt="Footer" title="Footer" class="img-fluid foot-tag" />
+                    <img src="/img/footer-image.jpg" alt="Footer" title="Footer" class="img-fluid foot-tag" />
                 </div>
             </div>
         </div>
