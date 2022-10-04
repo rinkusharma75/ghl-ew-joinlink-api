@@ -1029,7 +1029,7 @@ margin: 0;
         <div class="container">
             <div class="row">
                 <div class="col-md-4">
-                    <img src="images/Recurso 35@2x 1.png" alt="PROLEAN" title="PROLEAN" class="img-fluid">
+                    <img src="/img/People-image.png" alt="PROLEAN" title="PROLEAN" class="img-fluid">
                 </div>
                 <div class="col-md-8">
                     <div class="introducing">Introducing:</div>
