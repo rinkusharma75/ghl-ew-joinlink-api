@@ -188,7 +188,7 @@
     font-weight: normal;
     font-stretch: normal;
     font-style: normal;
-    line-height: 1.5rem;
+    line-height: 3rem;
     letter-spacing: normal;
     text-align: center;
     color: #505050;
@@ -201,7 +201,7 @@
     font-weight: normal;
     font-stretch: normal;
     font-style: normal;
-    line-height: 1.5rem;
+    line-height: 3rem;
     letter-spacing: normal;
     text-align: left;
     color: #505050;
