@@ -969,7 +969,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
             </div>
             
-            <div class="row pb-5">
+            <div class="row pb-5   align-items-center">
                 <div class="col-md-2">
                     <img src="https://funnels.liferenu.com/images/glucozine-fat-img.svg"  class="img-fluid">
                 </div>
@@ -978,7 +978,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                       <strong>  fast and efficient fat burning metabolism.</strong> Especially in men.</div>
                 </div>
             </div>
-            <div class="row">
+            <div class="row align-items-center">
                 <div class="col-md-2">
                     <img src="https://funnels.liferenu.com/images/glucozine-30age.svg"  class="img-fluid">
                 </div>
