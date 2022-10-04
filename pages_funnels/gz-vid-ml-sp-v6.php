@@ -682,6 +682,11 @@ color: #505050;
 		font-size: 22px;
   font-weight: bold;
 	}
+	.com-no-txt
+	{
+		font-size: 28px;
+  font-weight: bold;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
         width: 100%;
@@ -1604,7 +1609,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         <div class="container">
             <div class="row">
                 <div class="col-md-3">
-                    <div class="h2"><b class="premium">No Compromises</b> In Any Way, <b>Ever</b>.</div>
+                    <div class="com-no-txt"><b class="premium">No Compromises</b> In Any Way, <b>Ever</b>.</div>
                     <img src="/img/15.svg" class="img-fluid">
                 </div>
                 <div class="col-md-9">
@@ -1675,23 +1680,24 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <h5>Frequently Asked Questions</h5>
             </div>
             <div class="row pt-5">
-                <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-24.svg"  class="img-fluid">
+              
+                <div class="col-12">
+			<div class="d-flex">
+                        <img src="/images/faq-24.svg"  class="img-fluid"><h4 class="pt-2">How does <b class="premium">Glucozine </b> work?</h4>
                 </div>
-                <div class="col-11">
-                    <h4 class="pt-2">How does <b class="premium">Glucozine </b> work?</h4>
-                </div>
+			    </div>
             </div>
             <div class="row mt-3">
-                <div class="col-1 d-mob-cls">
-                    <img src="/images/faq-25.svg"  class="img-fluid">
-                </div>
-                <div class="col-11">
+              
+                <div class="col-12">
+			<div class="d-flex">
+				 <img src="/images/faq-25.svg"  class="img-fluid">
                     <p><b>Restoring your body’s sensitivity to insulin</b> is easier than most people think. The trick is to turn on the Metabolic Master Switch by boosting levels of AMPK. And that’s exactly what <b class="premium">Glucozine</b> does.</p>
                     <p>First increasing <b class="premium">AMPK</b> stimulates the pancreas to make more insulin.</p>
                     <p>Second the <b>increase in insulin transports glucose</b> (sugar) from the bloodstream into the cells of the body. Inside the cells the glucose is converted into usable energy.</p>
                     <p>Finally increased <b class="premium">AMPK</b> makes both fat cells and muscle cells more sensitive to insulin which <b>helps to reverse insulin resistance.</b></p>
                 </div>
+			 </div>
             </div>
 
             <div class="row">
