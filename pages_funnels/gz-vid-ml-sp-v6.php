@@ -821,7 +821,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
     <section class="grey pt-5 pb-5">
         <div class="container">
-            <div class="row">
+            <div class="row align-items-center">
                 <div class="col-8">
                     <div class="ques-txt">Did You Know That A <strong>Slowing Of Your Metabolism  </strong>and a 
                          <strong>Reduced Ability To Burn Fat </strong> <b class="premium">Is Caused By Insulin Resistance?</b></div>
