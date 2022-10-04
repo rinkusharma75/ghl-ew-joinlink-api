@@ -694,7 +694,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="text-center">
              <div class="dash-bdr mt-4 mb-4"></div>
             </div>
-            <div class="row pt-3">
+            <div class="row pt-3 align-items-center">
                 <div class="col-2">
                     <img src="https://funnels.liferenu.com/images/26.svg"  class="img-fluid">
                 </div>
