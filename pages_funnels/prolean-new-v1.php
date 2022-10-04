@@ -1111,7 +1111,7 @@ margin: 0;
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-md-4">
-                    <img src="images/group.png" alt="PROLEAN" title="PROLEAN" class="img-fluid">
+                    <img src="/img/five-stp-bottle.png" alt="PROLEAN" title="PROLEAN" class="img-fluid">
                 </div>
                 <div class="col-md-8">
                     <div class="row">
