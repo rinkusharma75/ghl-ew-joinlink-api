@@ -114,9 +114,11 @@ font-weight: 700;
     color: #505050;
 }
 .also-txt-h {
-    font-weight: bold;
-font-size: 45px;
-color: #6CAC44;
+  font-weight: bold;
+    font-size: 56px;
+    color: #6CAC44;
+    font-family: 'Roboto', sans-serif;
+    line-height: 45px;
 }
 .action-h {
     font-weight: bold;
@@ -632,8 +634,14 @@ color: #505050;
 	}
 	.pp-txt
 	{
-		font-size: 36px;
+         font-size: 36px;
+         font-weight: bold;
+	}
+	.also-hh
+	{
+	 font-size: 36px;
   font-weight: bold;
+	
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -1303,12 +1311,13 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-7">
-                    <div class="h4">
+                    <div class="h4 also-hh">
                         <img src="/images/Grape-05.svg" >
                         Grape Seed Extract</div>
                 </div>
                 <div class="col-md-5">
-                    <p class="paragraph">Grape seed extract acts as a <b>powerful antioxidant</b> protecting beta cells from harmful free radicals and it triggers the activation of AMPK. ORAC-15M™ is a <b>patented form</b> of Grape Seed Extract.</p>
+                    <p class="paragraph">Grape seed extract acts as a <b>powerful antioxidant</b> protecting beta cells from harmful free
+			    radicals and it triggers the activation of AMPK.<span class="premium"> ORAC-15M™ </span> is a <b>patented form</b> of Grape Seed Extract.</p>
                 </div>
             </div>
           <div class="row">
@@ -1316,7 +1325,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-7">
-                    <div class="h4">
+                    <div class="h4 also-hh">
                         <img src="/images/Grape-06.svg" >
                         Gymnema Sylvestre</div>
                 </div>
@@ -1329,7 +1338,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-7">
-                    <div class="h4">
+                    <div class="h4 also-hh">
                         <img src="/images/Grape-07.svg" >
                         Alpha Lipoic Acid</div>
                 </div>
@@ -1342,7 +1351,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-3">
                 <div class="col-md-7">
-                    <div class="h4">
+                    <div class="h4 also-hh">
                         <img src="/images/Grape-08.svg" >
                         White Mulberry</div>
                 </div>
