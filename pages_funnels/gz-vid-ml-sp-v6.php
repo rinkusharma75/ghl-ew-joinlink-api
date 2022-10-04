@@ -324,8 +324,8 @@ color: #505050;
 }
 
 .stock h2 {
-    font-family: 'Roboto', sans-serif;
-    font-weight: 400;
+        font-weight: normal;
+    font-size: 36px;
 }
 
 @media screen and (max-width: 768px) {
@@ -657,6 +657,10 @@ color: #505050;
 	{
 		font-size: 36px;
   font-weight: bold;
+	}
+	.product-spc
+	{
+	    margin-top: 60px;	
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .foot-tag {
@@ -1458,7 +1462,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="package">
                         <div class="product-content-space px-4 pt-5">
-                            <div class="pt-5">
+                            <div class="product-spc">
                                 <div class="left pt-4">
                                     <img src="/img/save-tag-10.jpeg"  class="img-fluid">
                                 </div>
@@ -1487,7 +1491,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="packages">
                         <div class="product-content-spaces px-4 pt-5">
-                            <div class="pt-5">
+                           <div class="product-spc">
                                 <div class="left pt-4">
                                     <img src="/img/save-tag-11.jpg"  class="img-fluid">
                                 </div>
@@ -1516,7 +1520,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     </div>
                     <div class="package">
                         <div class="product-content-spacess px-4 pt-5">
-                            <div class="pt-5">
+                         <div class="product-spc">
                                 <div class="left pt-4">
                                     <img src="/img/save-tag-12.jpeg" class="img-fluid">
                                 </div>
