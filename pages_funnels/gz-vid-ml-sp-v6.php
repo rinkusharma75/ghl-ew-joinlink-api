@@ -984,7 +984,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <div class="paragraph">By <b class="premium">LIFERENU</b> is a thoroughly research-backed blend of natural herbs,
                          vitamins, and minerals that have been clinically proven to
                       <strong> promote improved insulin sensitivity,  healthy blood sugar </strong>  and an optimized fat burning metabolism by stimulating the production of <b class="premium">AMPK</b>, an enzyme often referred to as the Metabolic Masterswitch due to its ability to  burn fat and keep your body from storing more.</div>
-                    <button type="button" class="btn-premium mb-3">Buy Now</button>
+                    
+                    <a class="btn-premium mb-3" href="#">Buy Now</a>
+
                 </div>
                 <div class="col-md-6">
                     <div class="text-center">
@@ -1147,7 +1149,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="paragraph pt-5">And because it helps <strong>your body burn MORE fat</strong> , it also gives you an 
                 extra <strong> boost of sustainable energy </strong> that you can use<strong>  to power through</strong>  your<strong>  day</strong>  and your<strong>  night</strong> .</div>
             <div class="text-center">
-                <button type="button" class="btn-premium"><a href="#">Get your Glucozine Now!</a></button>
+                <a class="btn-premium mb-3" href="#">Get your Glucozine Now!</a>
             </div>
         </div>
     </section>
@@ -1247,7 +1249,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="image-cls">
                     <img src="/images/Gluco-Premium Ingredients-01.png" class="img-fluid" />
                 </div>
-                <button class="btn-premium"><a href="#">Buy Now</a></button>
+                <a class="btn-premium" href="#">Buy Now</a>
             </div>
         </div>
     </section>
@@ -1436,7 +1438,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
             </div>
             <div class="text-center">
-                <button class="btn-premium"><a href="#">Get your GLUCOZINE Now!</a></button>
+                <a class="btn-premium mb-3" href="#col-md-4">Get your Glucozine Now!</a>
             </div>
         </div>
     </section>
