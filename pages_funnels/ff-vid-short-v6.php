@@ -1404,7 +1404,7 @@ $(document).ready(function () {
 
 
 	$productnames3=array('Male Factor 3 Bottles ');
-$sku3=array('MALE-FACTOR');
+$sku3=array('FEMALE-FACTOR');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
@@ -1413,7 +1413,7 @@ $monthly3=array(117);
 $ProdImg3 ='https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png';
 
 	$productnames6=array('Male Factor 6 Bottles');
-$sku6=array('MALE-FACTOR');
+$sku6=array('FEMALE-FACTOR');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
@@ -1422,7 +1422,7 @@ $monthly6=array(174);
 $ProdImg6 = 'https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png';
 
 $productnames1=array('Male Factor 1 Bottles');
-$sku1=array('MALE-FACTOR');
+$sku1=array('FEMALE-FACTOR');
 $price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
