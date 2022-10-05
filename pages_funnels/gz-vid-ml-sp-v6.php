@@ -50,6 +50,19 @@ strong,b {
     font-family: 'Roboto', sans-serif;
 }
 
+.tbl-btn a {
+    background: #6cac44;
+    padding: 13px;
+    border-radius: 13px;
+    color: white;
+    text-decoration: none;
+}
+
+.tbl-btn a:hover {
+    background-color: #538535;
+    transition: 0.6s ease-in-out;
+}
+	
 @media screen and (max-width: 768px) {
     .heading {
         font-family: 'Roboto', sans-serif;
