@@ -1504,7 +1504,6 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             </div>
                             <div class="text-center">
 		          <a href="javascript:;" class="btn-premium onclick="addItemredirect('jsondata1', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-                          <a href="#"> <button type="button" class="btn-premium w-80 add-btn-cls"><a href="#">Add To Cart</a></button></a> 
                                 </div>
                         </div>
                     </div>
