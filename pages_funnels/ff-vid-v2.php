@@ -84,6 +84,19 @@ color: #fff;
 display: block;
 	
 }
+	
+	.pre-txt {
+    margin: 20px 20px;
+    text-align: center;
+    font-family: montserrat;
+}
+
+.pre-txt a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 21px;
+}
+	
 .grn {
 background:#51a122;
 	 border-color: rgba(0,0,0,0.2);
