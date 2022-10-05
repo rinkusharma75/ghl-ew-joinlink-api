@@ -994,7 +994,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                       <strong> promote improved insulin sensitivity,  healthy blood sugar </strong>  and an optimized fat burning metabolism by stimulating the production of <b class="premium">AMPK</b>, an enzyme often referred to as the Metabolic Masterswitch due to its ability to  burn fat and keep your body from storing more.</div>
                     
                     <div class="btn-sp">
-                      <a class="btn-premium mb-3" href="#">Buy Now</a>
+                      <a class="btn-premium mb-3" href="#tbl-offr">Buy Now</a>
                     </div>
 
                 </div>
@@ -1158,8 +1158,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="paragraph pt-5">And because it helps <strong>your body burn MORE fat</strong> , it also gives you an 
                 extra <strong> boost of sustainable energy </strong> that you can use<strong>  to power through</strong>  your<strong>  day</strong>  and your<strong>  night</strong> .</div>
-            <div class="text-center">
-                <a class="btn-premium mb-3" href="#">Get your Glucozine Now!</a>
+            <div class="text-center btn-sp">
+                <a class="btn-premium mb-3" href="#tbl-offr">Get your Glucozine Now!</a>
             </div>
         </div>
     </section>
@@ -1259,7 +1259,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="image-cls">
                     <img src="/images/Gluco-Premium Ingredients-01.png" class="img-fluid" />
                 </div>
-                <a class="btn-premium" href="#">Buy Now</a>
+                
+                <div class="btn-sp">
+                <a class="btn-premium" href="#tbl-offr">Buy Now</a>
+                </div>
             </div>
         </div>
     </section>
@@ -1447,7 +1450,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     <p class="paragraph">Mulberry Leaf Extract has also been shown to have powerful AMPK activating effects.</p>
                 </div>
             </div>
-            <div class="text-center">
+            <div class="text-center btn-sp">
                 <a class="btn-premium mb-3" href="#tbl-offr">Get your Glucozine Now!</a>
             </div>
         </div>
