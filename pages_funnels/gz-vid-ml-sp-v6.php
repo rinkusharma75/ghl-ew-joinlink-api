@@ -68,6 +68,16 @@ strong,b {
     transition: 0.6s ease-in-out;
 }
 	
+.btn-wte a {
+    background: #fff;
+    color: green;
+}
+
+.btn-wte a:hover {
+    background: #080a0a;
+    color: white;
+}
+	
 
 	
 @media screen and (max-width: 768px) {
