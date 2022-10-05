@@ -53,7 +53,7 @@ strong,b {
 	
 .tbl-btn {
 
-	margin-top: 20px
+	margin-top: 50px
 }
 .tbl-btn a {
     background: #6cac44;
@@ -1551,8 +1551,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             <div class="text-center pt-3">
                                 <img src="/img/free-ship-13.jpeg"  class="img-fluid">
                             </div>
-                           <div class="text-center">
-                           <a href="#"> <button type="button" class="btn-white w-90 mt-5"><a href="#">Add To Cart</a></button></a>
+                           <div class="text-center tbl-btn btn-white">
+                           <a href="javascript:;"  onclick="addItemredirect('jsondata6', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
                                </div> 
                         </div>
                     </div>
@@ -1580,9 +1580,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             <div class="text-center pt-3">
                                 <img src="/img/free-ship-11.png"  class="img-fluid">
                             </div>
-                            <div class="text-center">
-                                <a href="#">
-                                    <button type="button" class="btn-premium w-90 add-btn-cls"><a href="#">Add To Cart</a></button></a>
+                            <div class="text-center tbl-btn">
+                            <a href="javascript:;" onclick="addItemredirect('jsondata3', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
                             </div>
                         </div>
                     </div>
