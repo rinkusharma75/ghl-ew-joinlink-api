@@ -50,6 +50,11 @@ strong,b {
     font-family: 'Roboto', sans-serif;
 }
 
+	
+.tbl-btn {
+
+	margin-top: 10px
+}
 .tbl-btn a {
     background: #6cac44;
     padding: 13px;
@@ -62,6 +67,8 @@ strong,b {
     background-color: #538535;
     transition: 0.6s ease-in-out;
 }
+	
+
 	
 @media screen and (max-width: 768px) {
     .heading {
