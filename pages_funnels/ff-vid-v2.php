@@ -93,7 +93,7 @@ display: block;
 
 .pre-txt a{
     text-decoration: none;
-    color: #fff;
+    color: #000;
     font-size: 21px;
 }
 	
