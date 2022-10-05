@@ -101,6 +101,18 @@ background:#51a122;
     border-style: solid;
 }
 
+.pre-txt {
+    margin: 20px 20px;
+    text-align: center;
+    font-family: montserrat;
+}
+
+.pre-txt a{
+    text-decoration: none;
+    color: #E6118D;
+    font-size: 21px;
+}
+
 .btrn {
     width: 100%;
     margin-top: 6%;
@@ -494,6 +506,10 @@ $_SESSION['secureUrl'] = $secureurl;
 </script>
 
 	</div>
+
+<div class="pre-txt">
+<a href="https://funnels.liferenu.com/news/677/ff-txt-short-v5?<?php echo $utmvar;?>"> Prefer to read? Click Here</a>
+</div>
 
 
 		<div id="offer-div" style="display:none" class="desktop-tables new">
