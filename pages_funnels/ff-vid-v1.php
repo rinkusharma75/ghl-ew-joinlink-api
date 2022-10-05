@@ -101,6 +101,18 @@ background:#51a122;
     border-bottom-width: 0.3rem;
     border-style: solid;
 }
+	
+.pre-txt {
+    margin: 20px 20px;
+    text-align: center;
+    font-family: montserrat;
+}
+
+.pre-txt a{
+    text-decoration: none;
+    color: #E6118D;
+    font-size: 21px;
+}
 
 .btrn {
     width: 100%;
@@ -497,7 +509,9 @@ $_SESSION['secureUrl'] = $secureurl;
 
 	</div>
 
-<a href="https://funnels.liferenu.com/news/678/ff-vid-short-v6?<?php echo $utmvar;?>"> Prefer to read?</a>
+<div class="pre-txt">
+<a href="https://funnels.liferenu.com/news/677/ff-txt-short-v5?<?php echo $utmvar;?>"> Prefer to read? Click Here</a>
+</div>
 
 
 		<div id="offer-div" style="display:none" class="desktop-tables new">
