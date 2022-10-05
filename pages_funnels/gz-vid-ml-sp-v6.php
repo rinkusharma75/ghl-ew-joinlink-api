@@ -1875,7 +1875,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="text-center">
                 <h2>Are you ready to <b class="premium">change</b> the way you look?</h2>
              <!--   <button class="btn-glucozine mt-3 mb-3">Get Your Glucozine Now!</button>-->
-                <a class="page-btn btn mt-4 mb-5" href="#">Get Your Glucozine Now!</a>
+
+                <div class="text-center btn-sp">
+                        <a class="btn-premium mb-3" href="#tbl-offr">Get your Glucozine Now!</a>
+                </div>
+
             </div>
         </div>
     </section>
