@@ -78,6 +78,10 @@ strong,b {
     color: white;
 }
 	
+a.btn-premium {
+    text-decoration: none;
+    color: white;
+}
 
 	
 @media screen and (max-width: 768px) {
@@ -985,7 +989,9 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                          vitamins, and minerals that have been clinically proven to
                       <strong> promote improved insulin sensitivity,  healthy blood sugar </strong>  and an optimized fat burning metabolism by stimulating the production of <b class="premium">AMPK</b>, an enzyme often referred to as the Metabolic Masterswitch due to its ability to  burn fat and keep your body from storing more.</div>
                     
-                    <a class="btn-premium mb-3" href="#">Buy Now</a>
+                    <div class="btn-sp">
+                      <a class="btn-premium mb-3" href="#">Buy Now</a>
+                    </div>
 
                 </div>
                 <div class="col-md-6">
@@ -1540,7 +1546,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         </div>
                     </div>
                 </div>
-                <div class="col-md-4 pt-3">
+                <div class="col-md-4 pt-3" id="tbl-offr">
                     <div class="sampler-package">
                         <h4>Best Seller</h4>
                         <p>6 Bottles - <b>6 Month Supply</b></p>
