@@ -1502,7 +1502,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                             <div class="text-center pt-3">
                                 <img src="/img/free-ship-11.png"  class="img-fluid">
                             </div>
-                            <div class="text-center">
+                            <div class="text-center tbl-btn">
 		          <a href="javascript:;" onclick="addItemredirect('jsondata1', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
                                 </div>
                         </div>
