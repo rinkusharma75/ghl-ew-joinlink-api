@@ -22,12 +22,12 @@ if(strpos($uturl, '?') !== false){
 <p>By Clicking out of page you'll miss out on your chance to learn about this exclusive, natural health breakthrough. <p>
 	<div class="prt">
 <p>Click <a href="#" id="grn2">Watch Video</a> to continue watching</p>
-<p><a href="https://funnels.liferenu.com/news/678/ff-vid-short-v6?<?php echo $utmvar;?>"> Prefer to read?</a> Click the "Read Transcript" button below to read all about it </p>
+<p><a href="https://funnels.liferenu.com/news/677/ff-txt-short-v5?<?php echo $utmvar;?>"> Prefer to read?</a> Click the "Read Transcript" button below to read all about it </p>
 		</div>
 <div class="row">
 	<div class="btrn">
 <div class="col-md-6"><a href="#" class="grn" id="grn">Watch Video</a></div>
-<div class="col-md-6"><a href="https://funnels.liferenu.com/news/678/ff-vid-short-v6?<?php echo $utmvar;?>" class="pnk">Read Transcript</a></div>
+<div class="col-md-6"><a href="https://funnels.liferenu.com/news/677/ff-txt-short-v5?<?php echo $utmvar;?>" class="pnk">Read Transcript</a></div>
 		</div>
 </div>
 </div>
@@ -93,7 +93,7 @@ display: block;
 
 .pre-txt a{
     text-decoration: none;
-    color: #000;
+    color: #E6118D;
     font-size: 21px;
 }
 	
@@ -511,7 +511,7 @@ $_SESSION['secureUrl'] = $secureurl;
 	</div>
 
 <div class="pre-txt">
-<a href="https://funnels.liferenu.com/news/678/ff-vid-short-v6?<?php echo $utmvar;?>"> Prefer to read? Click Here</a>
+<a href="https://funnels.liferenu.com/news/677/ff-txt-short-v5?<?php echo $utmvar;?>"> Prefer to read? Click Here</a>
 </div>
 
 		<div id="offer-div" style="display:none" class="desktop-tables new">
