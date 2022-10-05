@@ -497,6 +497,7 @@ $_SESSION['secureUrl'] = $secureurl;
 
 	</div>
 
+<a href="https://funnels.liferenu.com/news/678/ff-vid-short-v6?<?php echo $utmvar;?>"> Prefer to read?</a>
 
 		<div id="offer-div" style="display:none" class="desktop-tables new">
 			<div class="table-section">
