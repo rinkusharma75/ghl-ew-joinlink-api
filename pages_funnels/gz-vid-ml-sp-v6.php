@@ -83,6 +83,10 @@ a.btn-premium {
     color: white;
 }
 
+.btn-sp {
+    margin-top: 20px;
+}
+
 	
 @media screen and (max-width: 768px) {
     .heading {
@@ -1444,7 +1448,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
             </div>
             <div class="text-center">
-                <a class="btn-premium mb-3" href="#col-md-4">Get your Glucozine Now!</a>
+                <a class="btn-premium mb-3" href="#tbl-offr">Get your Glucozine Now!</a>
             </div>
         </div>
     </section>
