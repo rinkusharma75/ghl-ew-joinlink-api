@@ -53,7 +53,7 @@ strong,b {
 	
 .tbl-btn {
 
-	margin-top: 10px
+	margin-top: 20px
 }
 .tbl-btn a {
     background: #6cac44;
