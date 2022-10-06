@@ -791,6 +791,11 @@ color: #505050;
 .btn-premium a:hover {
 	color: #fff;
 }
+	.dc-image
+	
+	{
+		  width: 100%;
+	}
 
 	</style>
 
@@ -974,7 +979,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/DC_Fawcett.png"  class="img-fluid" width="100%">
+                        <img src="https://funnels.liferenu.com/images/DC_Fawcett.png"  class="img-fluid dc-image" >
                     </div>
                 </div>
                 <div class="col-md-9">
