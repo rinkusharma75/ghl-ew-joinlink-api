@@ -1028,26 +1028,26 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/images/Sympt-30.png" class="img-fluid">
+                        <img src="/img/weight-gain.svg" class="img-fluid">
                         <h5 class="pt-3">Uncontrollable Weight Gain, Especially Around Your Belly</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/images/Sympt-31.png"  class="img-fluid">
+                        <img src="/img/loss.svg"  class="img-fluid">
                         <h5 class="pt-3">Loss of Energy And A Lack<br>
                             Of Stamina</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/images/Sympt-32.png"  class="img-fluid">
+                        <img src="/img/constant-craving.svg"  class="img-fluid">
                         <h5 class="pt-3">Constant Cravings And Feelings Of Hunger</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/images/Sympt-33.png"  class="img-fluid">
+                        <img src="/img/difficulty-concentrating.svg"  class="img-fluid">
                         <h5 class="pt-3">Difficulty<br>
                             Concentrating</h5>
                     </div>
@@ -1056,27 +1056,27 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             <div class="row pt-5">
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="https:/images/Sympt-34.png"  class="img-fluid">
+                        <img src="/img/frequent-urination.svg"  class="img-fluid">
                         <h5 class="pt-3">Increased Or<br>
                             Frequent Urination</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/images/Sympt-35.png"  class="img-fluid">
+                        <img src="/img/healing-infection.svg"  class="img-fluid">
                         <h5 class="pt-3">Frequent Or Slow<br>
                             Healing Infections</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/images/Sympt-36.png"  class="img-fluid">
+                        <img src="/img/depression.svg"  class="img-fluid">
                         <h5 class="pt-3">Depression</h5>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="text-center">
-                        <img src="/images/Sympt-37.png"  class="img-fluid">
+                        <img src="/img/fatigue.svg"  class="img-fluid">
                         <h5 class="pt-3">Fatigue</h5>
                     </div>
                 </div>
