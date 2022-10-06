@@ -726,6 +726,10 @@ color: #505050;
     .title-area-detail h2 {
         font-size:50px;
     }
+	.glu-proimg
+	{
+		margin-top: 50px;
+	}
     .pro-txt {
         font-weight: bold;
         font-size: 50px;
@@ -986,7 +990,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
 
     <section class="pt-5 pb-5" id="glucozine">
         <div class="container">
-            <div class="row">
+            <div class="row align-items-center">
                 <div class="col-md-6">
                     <h2 class="premium pro-txt">Glucozine</h2>
                     <div class="paragraph">By <b class="premium">LIFERENU</b> is a thoroughly research-backed blend of natural herbs,
@@ -1000,7 +1004,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 </div>
                 <div class="col-md-6">
                     <div class="text-center">
-                        <img src="https://funnels.liferenu.com/images/glu-v7-05.png"  class="img-fluid">
+                        <img src="https://funnels.liferenu.com/images/glu-v7-05.png"   class="img-fluid glu-proimg">
                     </div>
                 </div>
             </div>
