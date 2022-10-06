@@ -859,7 +859,7 @@ margin: 0;
   <section class="pt-5 pb-5">
         <div class="container">
             <div class="text-center pb-5">
-                <img src="/img/logo.png" alt="LIFERENU" title="LIFERENU" class="img-fluid life-logo">
+                <img src="/img/logo-svg-liferenu.svg" alt="LIFERENU" title="LIFERENU" class="img-fluid life-logo">
             </div>
             <div class="row">
                 <div class="col-md-6">
