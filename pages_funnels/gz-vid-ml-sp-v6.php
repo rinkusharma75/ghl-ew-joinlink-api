@@ -823,7 +823,10 @@ display: inline-block;
 	{
 		width:70%;
 	}
-
+.social-list li a span
+	{
+		font-size:22px;
+	}
 	</style>
 
 
@@ -1947,10 +1950,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                 <div class="col-md-2">
                     <h4 class="foot-head">Follow Us On</h4>
                     <ul class="social-list">
-                        <li><a href="#"><span><i class="bi bi-facebook"></i></span></a></li>
-                        <li><a href="#"><span class="px-3"><i class="bi bi-pinterest"></i></span></a></li>
-                        <li><a href="#"><span><i class="bi bi-instagram"></i></span></a></li>
-                        <li><a href="#"><span class="px-3"><i class="bi bi-youtube"></i></span></a></li>
+                        <li><a href="#"><span><i class="fa fa-facebook-square"></i></span></a></li>
+                        <li><a href="#"><span class="px-3"><i class="fa fa-pinterest"></i></span></a></li>
+                        <li><a href="#"><span><i class="fa fa-instagram"></i></span></a></li>
+                        <li><a href="#"><span class="px-3"><i class="fa fa-youtube-play"></i></span></a></li>
                     </ul>                                                                           
                 </div>
                 <div class="col-md-2">
