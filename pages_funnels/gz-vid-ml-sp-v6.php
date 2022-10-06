@@ -217,6 +217,7 @@ color: #505050;
     color: #fff;
     padding: 10px 30px;
     margin: 40px 0 0 0;
+	    display: inline-block;
 }
 
 .grey {
@@ -1886,7 +1887,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
              <!--   <button class="btn-glucozine mt-3 mb-3">Get Your Glucozine Now!</button>-->
 
                 <div class="text-center btn-sp">
-                        <a class="btn-premium mb-3" href="#tbl-offr">Get your Glucozine Now!</a>
+                        <a class="btn-premium mb-5" href="#tbl-offr">Get your Glucozine Now!</a>
                 </div>
 
             </div>
