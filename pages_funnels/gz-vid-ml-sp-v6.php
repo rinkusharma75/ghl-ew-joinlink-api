@@ -209,7 +209,15 @@ color: #505050;
         height: 200px;
     }
 }
-
+.btn-premium-1 {
+    background-color: #6cac44;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    padding: 10px 30px;
+    margin: 10px 0 0 0;
+display: inline-block;
+}
 .btn-premium {
     background-color: #6cac44;
     border: none;
@@ -1004,7 +1012,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                       <strong> promote improved insulin sensitivity,  healthy blood sugar </strong>  and an optimized fat burning metabolism by stimulating the production of <b class="premium">AMPK</b>, an enzyme often referred to as the Metabolic Masterswitch due to its ability to  burn fat and keep your body from storing more.</div>
                     
                     <div class="btn-sp">
-                      <a class="btn-premium mb-3" href="#tbl-offr">Buy Now</a>
+                      <a class="btn-premium-1 mb-3" href="#tbl-offr">Buy Now</a>
                     </div>
 
                 </div>
