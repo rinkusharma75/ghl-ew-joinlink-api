@@ -827,6 +827,10 @@ display: inline-block;
 	{
 		font-size:22px;
 	}
+	.certi-image
+	{
+		width:185px;
+	}
 	</style>
 
 
@@ -1665,7 +1669,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-5">
                 <div class="col-md-3">
-                    <img src="/img/16.png"  class="img-fluid">
+                    <img src="/img/satisfication-100.png.png"  class="img-fluid certi-image">
                 </div>
                 <div class="col-md-9">
                     <p class="paragraph pt-3">At <span class="premium"> LIFERENU</span>, we don't just promise, but <b>we guarantee you</b> that Glucozine is a <b>natural supplement</b> with safe, clinicly-dosed nutrients precisely formulated from a quality ingredient database with independent and peer-reviewed studies proving their effectiveness.</p>
@@ -1673,7 +1677,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-5">
                 <div class="col-md-3">
-                    <img src="/img/17.png"  class="img-fluid">
+                    <img src="/img/money-back-60-DAYS.png"  class="img-fluid certi-image">
                 </div>
                 <div class="col-md-9">
                     <p class="paragraph pt-3">Due to this, we are quite confident <b class="premium">Glucozine</b> <b>will help you</b>, but if for absolutely any reason you wish to return it within <b>60 days</b>, just <span class="premium">give us a call</span>  or <span> send us an email</span>  and we will not only refund your order in full, but <b>we will also give you continued advice and support</b> on what other options may help you achieve the benefits you are looking for. </p>
