@@ -209,6 +209,11 @@ color: #505050;
         height: 200px;
     }
 }
+	a.btn-premium-1
+	{
+		text-decoration: none;
+    color: white;
+	}
 .btn-premium-1 {
     background-color: #6cac44;
     border: none;
