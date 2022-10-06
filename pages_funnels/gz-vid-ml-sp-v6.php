@@ -829,7 +829,7 @@ display: inline-block;
 	}
 	.certi-image
 	{
-		width:185px;
+		width:170px;
 	}
 	</style>
 
@@ -1669,7 +1669,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
             </div>
             <div class="row pt-5">
                 <div class="col-md-3">
-                    <img src="/img/satisfication-100.png.png"  class="img-fluid certi-image">
+                    <img src="/img/satisfication-100.png"  class="img-fluid certi-image">
                 </div>
                 <div class="col-md-9">
                     <p class="paragraph pt-3">At <span class="premium"> LIFERENU</span>, we don't just promise, but <b>we guarantee you</b> that Glucozine is a <b>natural supplement</b> with safe, clinicly-dosed nutrients precisely formulated from a quality ingredient database with independent and peer-reviewed studies proving their effectiveness.</p>
