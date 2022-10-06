@@ -739,6 +739,10 @@ display: inline-block;
 	{
 		margin-top: 50px;
 	}
+	.ampk-image
+	{
+		width:100%;
+	}
     .pro-txt {
         font-weight: bold;
         font-size: 50px;
@@ -804,6 +808,10 @@ display: inline-block;
 	
 	{
 		  width: 100%;
+	}
+	.ampk-image
+	{
+		width:50%;
 	}
 
 	</style>
@@ -1168,7 +1176,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
         <div class="container">
             <div class="paragraph pt-3"><span class="premium"> Glucozine</span> was specifically formulated to support and enhance healthy blood sugar levels and insulin sensitivity by activating an enzyme called <span class="premium"> AMPK</span>. This enzyme often <b>referred to as the Metabolic Masterswitch ramps up your body’s ability to burn fat and blocks it from storing it.</b></div>
             <div class="text-center pt-5">
-                <img src="https://funnels.liferenu.com/images/glu-v7-06.png"  class="img-fluid">
+                <img src="https://funnels.liferenu.com/img/ampk-product.svg"  class="img-fluid ampk-image">
             </div>
             <div class="paragraph pt-5"><b>It’s a natural blend of proven vitamins, minerals, and herbs</b> designed to optimize insulin and balance blood sugar by <span class="premium"> activating AMPK</span>, your <i> Metabolic Masterswitch.</i></div>
             <div class="text-center pt-5">
