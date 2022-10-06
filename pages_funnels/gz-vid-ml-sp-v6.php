@@ -738,6 +738,7 @@ display: inline-block;
 	.glu-proimg
 	{
 		margin-top: 50px;
+		 width: 100%;
 	}
 	.ampk-image
 	{
@@ -812,6 +813,10 @@ display: inline-block;
 	.ampk-image
 	{
 		width:50%;
+	}
+	.glu-proimg
+	{
+		width:70%;
 	}
 
 	</style>
