@@ -743,11 +743,11 @@ display: inline-block;
 	.glu-proimg
 	{
 		margin-top: 50px;
-		 width: 100%;
+		 width: 100%!important;
 	}
 	.ampk-image
 	{
-		width:100%;
+		width:100% !important;
 	}
     .pro-txt {
         font-weight: bold;
