@@ -91,6 +91,19 @@ background:#51a122;
 		text-align: center;
 	}
 	
+	.pre-txt {
+    margin: 20px 20px;
+    text-align: center;
+    font-family: montserrat;
+}
+
+.pre-txt a{
+    text-decoration: none;
+    color: #51a122
+    font-size: 21px;
+}
+	
+	
 	.video-setion {
     width: 86%;
     margin: 0 auto;
@@ -461,6 +474,13 @@ if(strpos($uturl, '?') !== false){
 
 
 		</div>
+
+<div class="pre-txt">
+<a href="https://funnels.liferenu.com/news/667/mf-short-v5?<?php echo $utmvar;?>"> Prefer to read? Click Here</a>
+</div>
+
+
+
 		<div class="video-setion-mobile">
 <div id="MfaPHUh7niJtW7uA" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
