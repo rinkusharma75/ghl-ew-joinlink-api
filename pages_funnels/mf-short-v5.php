@@ -179,7 +179,7 @@ img {
 .hero-sec {
     background-image: url("/images/Hero-BG-image.png");
     background-position: center center;
-    background-size: 100% 100%;
+    background-size: cover;
 }
 /*
 .hero-title {
