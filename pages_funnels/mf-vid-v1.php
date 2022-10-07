@@ -99,7 +99,7 @@ background:#51a122;
 
 .pre-txt a{
     text-decoration: none;
-    color: #E6118D;
+    color: #51a122;
     font-size: 21px;
 }
 	
