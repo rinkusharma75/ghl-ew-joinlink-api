@@ -2983,7 +2983,7 @@ not have much success with them. Why should I bother trying Male Factor?
 								</div>
 								
 								<div class="add-btns clearfix">
-									<a href="javascript:;"  onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+									<a href="javascript:;"  onclick="addItemredirect('jsondata6',  '<?= urlencode($utmvar)?>'); openModal('0')"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
 			</div>
 										
 								<div class="card-icons">
