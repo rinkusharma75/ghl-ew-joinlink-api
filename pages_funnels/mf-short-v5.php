@@ -8,6 +8,12 @@ body {
     width: 100%;
     font-family: 'Montserrat', sans-serif;
 }
+	
+	a:not([href]):not([tabindex]) {
+    color: inherit;
+    text-decoration: none;
+}
+	
    .container h2 {
     text-align: center;
     font-family: 'Lato';
