@@ -2456,7 +2456,7 @@ While At The Same Time Optimizing Testosterone Production And Rebooting Their Me
                         </div>
 
                         <div class="add-btns clearfix">
-                        <a href="javascript:;" onclick="addItem('jsondata6', 1)"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                        <a href="javascript:;" onclick="addItem('jsondata1', 0)"><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
                             </div>
                         <div class="card-icons">
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/cc-box-1.svg?v=1600078809">
