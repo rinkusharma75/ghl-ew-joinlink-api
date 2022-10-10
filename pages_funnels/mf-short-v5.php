@@ -426,6 +426,9 @@ transform: rotateY(-180deg);
     background-color: #51a122;
     padding: 15px 25px;
     display: inline-block;
+    z-index: 0000000;
+    position: relative;
+	
 }
 
 .btn-two {
