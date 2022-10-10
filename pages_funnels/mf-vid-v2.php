@@ -468,17 +468,7 @@ if(strpos($uturl, '?') !== false){
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
 })(window, document, 'Vidalytics', 'vidalytics_embed_CvX2k6QwteDcy4Xl', 'https://quick.vidalytics.com/embeds/t4218U2g/CvX2k6QwteDcy4Xl/');
 </script>
-
-
-
-
-
 		</div>
-
-<div class="pre-txt">
-<a href="https://funnels.liferenu.com/news/667/mf-short-v5?<?php echo $utmvar;?>"> Prefer to read? Click Here</a>
-</div>
-
 
 
 		<div class="video-setion-mobile">
@@ -491,12 +481,12 @@ if(strpos($uturl, '?') !== false){
     })(window, document, 'Vidalytics', 'MfaPHUh7niJtW7uA', 'https://quick.vidalytics.com/embeds/t4218U2g/MfaPHUh7niJtW7uA/player.settings.json');
 </script>
 
-
-
-
-
-
 	</div>
+
+<div class="pre-txt">
+<a href="https://funnels.liferenu.com/news/667/mf-short-v5?<?php echo $utmvar;?>"> Prefer to read? Click Here</a>
+</div>
+
 
 
 		<div id="offer-div" style="display:none" class="desktop-tables new">
