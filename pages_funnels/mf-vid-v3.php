@@ -475,9 +475,7 @@ if(strpos($uturl, '?') !== false){
 
 		</div>
 
-<div class="pre-txt">
-<a href="https://funnels.liferenu.com/news/667/mf-short-v5?<?php echo $utmvar;?>"> Prefer to read? Click Here</a>
-</div>
+
 
 
 		<div class="video-setion-mobile">
@@ -496,6 +494,10 @@ if(strpos($uturl, '?') !== false){
 
 
 	</div>
+
+<div class="pre-txt">
+<a href="https://funnels.liferenu.com/news/667/mf-short-v5?<?php echo $utmvar;?>"> Prefer to read? Click Here</a>
+</div>
 
 
 		<div id="offer-div" style="display:none" class="desktop-tables new">
