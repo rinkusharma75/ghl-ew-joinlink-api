@@ -197,7 +197,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
                             console.log("function() ajaxPost : " + status);
                            
                                var url = "<?=$_SESSION['secureUrl']?>?" + decodeURIComponent(utmData);
-                               //window.open(url, '_blank');
+                               window.location = url;
 
                             
                         },
