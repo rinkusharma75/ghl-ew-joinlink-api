@@ -3260,8 +3260,5 @@ t.parentNode.insertBefore(e, t)
     });
 });
 </script>
-	<script>
-		window.open(url, '_self');
-	</script>
 
 </div>
