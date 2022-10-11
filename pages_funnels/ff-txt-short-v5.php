@@ -2319,11 +2319,11 @@ if(strpos($uturl, '?') !== false){
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-1_fe.png?v=1608812554">
                         </div>
                         <div class="dsply">
-                            <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4470252208174" data-product-models="4470252208174" data-name="Male Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="male factor;MaleFactor;" style="text-align: center;" data-yotpo-element-id="3">
+                            <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4392765063214" data-product-models="4392765063214" data-name="Female Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="female factor;femaleFactor;" style="text-align: center;" data-yotpo-element-id="3">
                                 <div class="yotpo-display-wrapper" style="visibility: hidden;">
                                     <div class="standalone-bottomline" data-source="default" tabindex="-1">
                                         <div class="yotpo-bottomline pull-left  star-clickable" tabindex="0">
-                                            <span class="yotpo-stars"><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-half-star rating-star pull-left"></span><span class="sr-only">4.7 star rating</span> </span><a href="javascript:void(0)" class="text-m" aria-label="129 reviews">129 Reviews</a>
+                                            <span class="yotpo-stars"><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-half-star rating-star pull-left"></span><span class="sr-only">4.7 star rating</span> </span><a href="javascript:void(0)" class="text-m" aria-label="641 reviews">641 Reviews</a>
                                             <div class="yotpo-clr"></div>
                                         </div>
                                         <div class="yotpo-clr"></div>
@@ -2388,11 +2388,11 @@ if(strpos($uturl, '?') !== false){
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-3fema.png?v=1608812820s">
                         </div>
                         <div class="dsply">
-                            <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4470252208174" data-product-models="4470252208174" data-name="Male Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="male factor;MaleFactor;" style="text-align: center;" data-yotpo-element-id="4">
+                            <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4392765063214" data-product-models="4392765063214" data-name="Female Factor" data-url="https://store.liferenu.com/products/female-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="female factor;femaleFactor;" style="text-align: center;" data-yotpo-element-id="4">
                                 <div class="yotpo-display-wrapper" style="visibility: hidden;">
                                     <div class="standalone-bottomline" data-source="default" tabindex="-1">
                                         <div class="yotpo-bottomline pull-left  star-clickable" tabindex="0">
-                                            <span class="yotpo-stars"><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-half-star rating-star pull-left"></span><span class="sr-only">4.7 star rating</span> </span><a href="javascript:void(0)" class="text-m" aria-label="129 reviews">129 Reviews</a>
+                                            <span class="yotpo-stars"><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-half-star rating-star pull-left"></span><span class="sr-only">4.7 star rating</span> </span><a href="javascript:void(0)" class="text-m" aria-label="641 reviews">641 Reviews</a>
                                             <div class="yotpo-clr"></div>
                                         </div>
                                         <div class="yotpo-clr"></div>
@@ -2457,11 +2457,11 @@ if(strpos($uturl, '?') !== false){
                             <img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Bottle-2fema.png?v=1608812795">
                         </div>
                         <div class="dsply">
-                            <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4470252208174" data-product-models="4470252208174" data-name="Male Factor" data-url="https://store.liferenu.com/products/male-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="male factor;MaleFactor;" style="text-align: center;" data-yotpo-element-id="5">
+                            <div class="yotpo bottomLine yotpo-small" data-appkey="RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z" data-domain="liferenu.myshopify.com" data-product-id="4392765063214" data-product-models="4392765063214" data-name="Female Factor" data-url="https://store.liferenu.com/products/female-factor" data-image-url="//cdn.shopify.com/s/files/1/0013/0731/2174/products/SingleBottle2ndvarition_1_large.png%3Fv=1603195322" data-description="" data-bread-crumbs="female factor;faleFactor;" style="text-align: center;" data-yotpo-element-id="5">
                                 <div class="yotpo-display-wrapper" style="visibility: hidden;">
                                     <div class="standalone-bottomline" data-source="default" tabindex="-1">
                                         <div class="yotpo-bottomline pull-left  star-clickable" tabindex="0">
-                                            <span class="yotpo-stars"><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-half-star rating-star pull-left"></span><span class="sr-only">4.7 star rating</span> </span><a href="javascript:void(0)" class="text-m" aria-label="129 reviews">129 Reviews</a>
+                                            <span class="yotpo-stars"><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-star rating-star pull-left"></span><span class="yotpo-icon yotpo-icon-half-star rating-star pull-left"></span><span class="sr-only">4.7 star rating</span> </span><a href="javascript:void(0)" class="text-m" aria-label="641 reviews">641 Reviews</a>
                                             <div class="yotpo-clr"></div>
                                         </div>
                                         <div class="yotpo-clr"></div>
@@ -2682,7 +2682,7 @@ if(strpos($uturl, '?') !== false){
 						    <div class="reviews-widget"> 
 <div class="container">
 
-<h2>Here's What People Just Like<br>You Have To Say About MALE FACTOR </h2>                               
+<h2>Here's What People Just Like<br>You Have To Say About FEMALE FACTOR </h2>                               
 
 <script type="text/javascript">
 (function e() {
