@@ -359,6 +359,8 @@ img {
     background-color: #c91b7b;
     padding: 15px 25px;
     display: inline-block;
+	    z-index: 11111;
+    position: relative;
 }
 
 .btn-two {
