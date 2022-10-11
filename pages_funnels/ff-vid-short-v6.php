@@ -352,6 +352,13 @@ img {
    padding: 10px 110px;
     width: 100%;
 }
+	.reviews-widget .container h2 {
+    text-align: center;
+    font-family: 'Lato';
+    line-height: 140%;
+    font-weight: 600;
+    font-size: 40px;
+}
 /*-----------------SHOP BUUTON START---------------*/
 .btn-one {
     font-size: 18px;
@@ -365,6 +372,8 @@ img {
     background-color: #c91b7b;
     padding: 15px 25px;
     display: inline-block;
+	position: relative;
+    z-index: 11111;
 }
 
 .btn-two {
@@ -2720,6 +2729,28 @@ While At The Same Time Optimizing Testosterone Production And Rebooting Their Me
         </div>
     </section>
     <!---------------- //SECTION : 10----------------->
+						    
+						     <div class="reviews-widget"> 
+<div class="container">
+
+<h2>Here's What People Just Like<br>You Have To Say About MALE FACTOR </h2>                               
+
+<script type="text/javascript">
+(function e() {
+var e = document.createElement("script");
+e.type = "text/javascript", e.async = !0, e.src = "//staticw2.yotpo.com/RiL5vwxuvAE66lCEudsgI9HWzVOKXkCuZoqxkf3z/widget.js";
+var t = document.getElementsByTagName("script")[0];
+t.parentNode.insertBefore(e, t)
+})();
+
+</script>
+<!--<div id='yotpo-testimonials-custom-tab'></div>-->
+
+<div class="yotpo yotpo-main-widget" data-product-id="4392765063214" data-price="Product Price" data-currency="Price Currency" data-name="Product Title" data-url="The url of your product page" data-image-url="The product image url">
+
+</div>
+</div>
+						    
 		<footer>
 			<div class="container">
 				<div class="row">
