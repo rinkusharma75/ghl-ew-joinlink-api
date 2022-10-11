@@ -224,7 +224,13 @@ img {
 .freeimg img {
     width: 70px;
 }
-
+.reviews-widget .container h2 {
+    text-align: center;
+    font-family: 'Lato';
+    line-height: 140%;
+    font-weight: 600;
+    font-size: 40px;
+}
 .sym-sec span {
     font-family: 'Montserrat', sans-serif;
     font-size: 15px;
