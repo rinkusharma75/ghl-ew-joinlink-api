@@ -309,7 +309,7 @@ background-color: rgb(96, 96, 96);
 <p>Dear M-Factor Book Owner <br>
 From: The laptop of DC Fawcett <br>
 Re: Welcome to The M-Factor</p>
-<p>Hey DC here again...</p>
+
 <p>It looks like you’re dead set on reading the M-Factor book before making any more decisions. </p>
 <p>I can’t say I blame you, you’ve probably been burnt before, and it’s all good. I know that once you crack open the M-Factor book, you will be amazed at what you find.</p>
 <p>You’re also going to be excited to get started.</p>
