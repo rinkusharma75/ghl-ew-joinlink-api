@@ -233,7 +233,7 @@ background-color: rgb(96, 96, 96);
 	
 .title-area h1 {
     font-size: 20px;
-    line-height: 1.5rem;
+ 
     margin-bottom: 0;
 }
 	
