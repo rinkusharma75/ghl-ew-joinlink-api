@@ -116,6 +116,7 @@ background-color: rgb(0, 0, 0);
     outline: none;
     max-width: 100%;
     box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
+     border-radius: 5px;
 }
 .content-sec p{
     font-size: 18px;
@@ -190,6 +191,7 @@ background-color: rgb(0, 0, 0);
     background-color: rgb(255, 255, 255);
     padding: 25px;
     box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
+   border-radius: 5px;
 }
 .white-bdr-top
 {
