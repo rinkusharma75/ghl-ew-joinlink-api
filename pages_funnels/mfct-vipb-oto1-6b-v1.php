@@ -105,7 +105,7 @@ background-color: rgb(0, 0, 0);
     font-weight: 700;
     color: #000;
 }
-.text-right {
+.video-sec .text-rightt {
     padding: 0 0 0 600px;
 }
 .content-sec
@@ -257,7 +257,7 @@ background-color: rgb(0, 0, 0);
     font-size: 16px!important;
     text-align: center!important;
 }
-.text-right {
+.video-sec .text-rightt {
     padding: 0;
 }
 .video-sec iframe
@@ -309,7 +309,7 @@ background-color: rgb(0, 0, 0);
                 </p>
             </div>
             <div class="video-sec text-center">
-                <div class="text-right"><span class="red-txt" >Click To Turn On The Sound</span></div>
+                <div class="text-rightt"><span class="red-txt" >Click To Turn On The Sound</span></div>
                 <iframe src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="500" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 <p><a href="https://vimeo.com/385145267">NIKE - Chinese New Year</a> from <a href="https://vimeo.com/mskibiak">M Skibiak</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
             </div>
