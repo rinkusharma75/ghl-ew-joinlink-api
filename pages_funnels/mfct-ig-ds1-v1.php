@@ -70,8 +70,8 @@ a:hover {
     display: none;
 }
 
-.text-right {
-	padding: 0 0 0 614px;
+.video-sec .text-rightt {
+	padding: 0 0 0 580px;
 }
 
 .hero-sec
@@ -131,6 +131,7 @@ background-color: rgb(96, 96, 96);
 }
 .btn-cls:hover {
     box-shadow: inset 0 2px 2px 0 rgb(255 255 255 / 22%), 0 233px 233px 0 rgb(255 255 255 / 12%) inset;
+	    text-decoration: none;
 }
 .btn-cls .elButtonMain
 {
@@ -266,7 +267,7 @@ background-color: rgb(96, 96, 96);
     font-size: 18px;
 }
 
-.text-right {
+.video-sec .text-rightt {
 	padding: 0;
 }
 .video-sec iframe
@@ -308,7 +309,7 @@ background-color: rgb(96, 96, 96);
 <h1>I Don't Want A Few Bucks Get In The<br>Way Of Your Success - So How<br>About Two Of Our Most Popular<br>M-Factor Supplements For The<br>Price Of One? </h1>
 </div>
 <div class="video-sec text-center">
-<div class="text-right"><span class="red-txt" >Click To Turn On The Sound</span></div>
+<div class="text-rightt"><span class="red-txt" >Click To Turn On The Sound</span></div>
 <iframe src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="500" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 <p><a href="https://vimeo.com/385145267">NIKE - Chinese New Year</a> from <a href="https://vimeo.com/mskibiak">M Skibiak</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
 </div>
@@ -365,7 +366,7 @@ Re: Welcome to The M-Factor</p>
 <div class="yellow-box mt-2">
     <div class="row align-items-center">
    <div class="col-md-3">
-    <img src="https://images.clickfunnels.com/5e/03a39de7614fb18302225ca5df7587/guarantee.png" alt="" class="img-fluid">
+    <img src="/img/m-fact-guarantee.webp" alt="" class="img-fluid">
    </div>
    <div class="col-md-9">
     <p class="pb-3">So take advantage of this deal while you still can. </p>
