@@ -1,5 +1,5 @@
 <style>
-.latrs h1 {
+	.latrs h1 {
     margin-bottom: 30px;
     margin-top: 0;
 }
@@ -296,7 +296,8 @@
 			$Now = date('U');
 
 			
-			echo '<p>Congratulations on taking charge of your health! Below you&apos;ll find details of your order, product shipments and access to subscriptions and memberships. You&apos;ll also find links to all bonus reports and digital products. To download your bonus reports or digital products, click on the &ldquo;DOWNLOAD&rdquo; link(s) to access each item.</p>';
+			echo '<p>Congratulations on taking charge of your health! Below you&apos;ll find details of your order, product shipments and access 
+			to subscriptions and memberships. You&apos;ll also find links to all bonus reports and digital products.</p>';
 
 			echo '<p><strong>Please Note:</strong> All physical products will be shipped to the address you provided and should arrive in 5 to 7 business days if you are in the US (international orders may take up to 3 weeks).</p>';
 
@@ -397,38 +398,38 @@
 					</div>
 				</div>
 			</div>
-					<div class="row latrs">
+				<div class="row latrs">
 
-		<div class="container">
+	<div class="container">
 
-		<h3>Customers Also Bought</h3>
-		<h1>Checkout our other best selling products</h1>
-		<div class="col-md-4 col-sm-4">
+	<h3>Customers Also Bought</h3>
+	<h1>Checkout our other best selling products</h1>
+	<div class="col-md-4 col-sm-4">
+	<div class="prods">
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/image_1.png" class="img-responsive">
+	<h3>Female Factor</h3>
+	<a href="https://store.liferenu.com/products/female-factor">Buy Now</a>
+	</div>
+	</div>
+
+	<div class="col-md-4 col-sm-4">
+	<div class="prods">
+	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
+	<h3>Glucozine</h3>
+	<a href="https://store.liferenu.com/products/glucozine">Buy Now</a>
+	</div>
+	</div>
+
+	<div class="col-md-4 col-sm-4">
 	<div class="prods">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
 	<h3>Thyrozine</h3>
 	<a href="https://store.liferenu.com/products/thyrozine">Buy Now</a>
 	</div>
 	</div>
-
-		<div class="col-md-4 col-sm-4">
-		<div class="prods">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
-		<h3>Glucozine</h3>
-		<a href="https://store.liferenu.com/products/glucozine">Buy Now</a>
-		</div>
-		</div>
-
-		<div class="col-md-4 col-sm-4">
-		<div class="prods">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_ignite-pm2.png?v=1602827873" class="img-responsive">
-		<h3>Ignite Pm</h3>
-		<a href="https://store.liferenu.com/products/ignite-pm">Buy Now</a>
-		</div>
-		</div>
-		</div>
-		</div>
-		<div class="row latrs">
+	</div>
+	</div>
+			<div class="row latrs">
 
 		<div class="container">
 		<div class="col-md-4 col-sm-4">
@@ -455,9 +456,11 @@
 		</div>
 		</div>
 		</div>
-		</div>	
+		</div>
 		</section>
 
+
+	   
 
 
 
@@ -479,19 +482,19 @@
 		
 <script>
 
-var getvalue = localStorage.getItem("tzoto2")
+var getvalue = localStorage.getItem("fsoto2")
 
 
   console.log(getvalue);
 
+</script>
 
-	if(getvalue != null){
+<script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'mfftfMcrosssellOffer',
+ 'event': 'FSOTO2',
  'price': getvalue
  });
-	 }
   </script>
 	<script>
 		// dynamically change the page title.
