@@ -106,7 +106,7 @@ background-color: rgb(0, 0, 0);
     color: #000;
 }
 .video-sec .text-rightt {
-    padding: 0 0 0 600px;
+    padding: 0 0 0 580px;
 }
 .content-sec
 {
