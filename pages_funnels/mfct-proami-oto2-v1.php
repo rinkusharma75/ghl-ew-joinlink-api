@@ -70,8 +70,8 @@ a:hover {
     display: none;
 }
 
-.text-right {
-	padding: 0 0 0 614px;
+.video-sec .text-right {
+	padding: 0 0 0 580px;
 }
 
 .hero-sec
@@ -131,6 +131,7 @@ background-color: rgb(96, 96, 96);
 }
 .btn-cls:hover {
     box-shadow: inset 0 2px 2px 0 rgb(255 255 255 / 22%), 0 233px 233px 0 rgb(255 255 255 / 12%) inset;
+	text-decoration:none;
 }
 .btn-cls .elButtonMain
 {
@@ -267,7 +268,7 @@ background-color: rgb(96, 96, 96);
     font-size: 18px;
 }
 
-.text-right {
+.video-sec .text-right  {
 	padding: 0;
 }
 }
@@ -299,7 +300,7 @@ background-color: rgb(96, 96, 96);
 <h1>Get Even Faster Results By<br>Maximizing Your Protein Intake... </h1>
 </div>
 <div class="video-sec text-center">
-<div class="text-right"><span class="red-txt" >Click To Turn On The Sound</span></div>
+<div class="text-rightt"><span class="red-txt" >Click To Turn On The Sound</span></div>
 <iframe src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="500" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
 <p><a href="https://vimeo.com/385145267">NIKE - Chinese New Year</a> from <a href="https://vimeo.com/mskibiak">M Skibiak</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
 </div>
