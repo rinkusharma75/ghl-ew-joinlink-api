@@ -140,6 +140,7 @@ background-color: rgb(0, 0, 0);
 }
 .btn-cls:hover {
     box-shadow: inset 0 2px 2px 0 rgb(255 255 255 / 22%), 0 233px 233px 0 rgb(255 255 255 / 12%) inset;
+     text-decoration: none;
 }
 .btn-cls .elButtonMain
 {
