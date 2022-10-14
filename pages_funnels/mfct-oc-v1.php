@@ -1,5 +1,83 @@
 <style>
-	.latrs h1 {
+	/* New Section Css Start Here */
+	.new-sec-cls  .prods {
+		min-height:auto;
+	}
+	
+	.new-sec-cls .latrs {
+    text-align: left;
+    margin-top: 40px;	
+	}
+	.second-col-btn a
+	{
+    background: #ff7900;
+    color: #fff;
+    padding: 10px 30px 10px 30px;
+    font-size: 20px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 5px;
+    display: inline-block;
+	}
+	.ff-heading-cls
+	{
+	margin-left: 15px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+	.hh-cls
+	{
+		 font-weight: 600;
+	}
+	
+	.prodss {
+    background: #ffff;
+    text-align: center;
+    padding: 20px 15px 35px 15px;
+    min-height: 500px;
+}
+	.prodss a {
+    background: #ff7900;
+    color: #fff;
+    padding: 10px 30px 10px 30px;
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: center;
+    text-decoration: none;
+}
+	.prodss h3 {
+    margin-bottom: 29px;
+    text-transform: uppercase;
+}
+
+.video-setion {
+    width: 86%;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+.video-setion {
+    display: block;
+}
+.video-setion-mobile {
+    width: 86%;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+.video-setion-mobile {
+    display: none;
+}
+@media only screen and (min-width: 320px) and (max-width: 940px)
+{
+.video-setion-mobile {
+    display: block;
+}
+.video-setion {
+    display: none;
+}
+}
+	/* New Section Css End Here */
+
+.latrs h1 {
     margin-bottom: 30px;
     margin-top: 0;
 }
@@ -10,7 +88,7 @@
     background: #ffff;
     text-align: center;
     padding: 20px 15px 35px 15px;
-	min-height:530px;
+	min-height: 530px;
 }
 .prods h3 {
     margin-bottom: 29px;
@@ -296,8 +374,7 @@
 			$Now = date('U');
 
 			
-			echo '<p>Congratulations on taking charge of your health! Below you&apos;ll find details of your order, product shipments and access 
-			to subscriptions and memberships. You&apos;ll also find links to all bonus reports and digital products.</p>';
+			echo '<p>Congratulations on taking charge of your health! Below you&apos;ll find details of your order, product shipments and access to subscriptions and memberships. You&apos;ll also find links to all bonus reports and digital products. To download your bonus reports or digital products, click on the &ldquo;DOWNLOAD&rdquo; link(s) to access each item.</p>';
 
 			echo '<p><strong>Please Note:</strong> All physical products will be shipped to the address you provided and should arrive in 5 to 7 business days if you are in the US (international orders may take up to 3 weeks).</p>';
 
@@ -398,40 +475,143 @@
 					</div>
 				</div>
 			</div>
-				<div class="row latrs">
+			
+			<!---- NEW SECTION START -->
+			<section class="new-sec-cls">
+			<div class="container">
+				<div class="row">
+					<div class="video-setion" id="video-setion">
+						<div id="vidalytics_embed_tnqPbLhTne5lG5Zi" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 
-	<div class="container">
-
-	<h3>Customers Also Bought</h3>
-	<h1>Checkout our other best selling products</h1>
-	<div class="col-md-4 col-sm-4">
+<script type="text/javascript">
+(function (v, i, d, a, l, y, t, c, s) {
+y='_'+d.toLowerCase();c=d+'L';if(!v[d]){v[d]={};}if(!v[c]){v[c]={};}if(!v[y]){v[y]={};}var vl='Loader',vli=v[y][vl],vsl=v[c][vl + 'Script'],vlf=v[c][vl + 'Loaded'],ve='Embed';
+if (!vsl){vsl=function(u,cb){
+if(t){cb();return;}s=i.createElement("script");s.type="text/javascript";s.async=1;s.src=u;
+if(s.readyState){s.onreadystatechange=function(){if(s.readyState==="loaded"||s.readyState=="complete"){s.onreadystatechange=null;vlf=1;cb();}};}else{s.onload=function(){vlf=1;cb();};}
+i.getElementsByTagName("head")[0].appendChild(s);
+};}
+vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
+})(window, document, 'Vidalytics', 'vidalytics_embed_tnqPbLhTne5lG5Zi', 'https://quick.vidalytics.com/embeds/t4218U2g/tnqPbLhTne5lG5Zi/');
+</script>
+					</div>
+					<div class="video-setion-mobile">
+						<div id="Djvr44IASHIwDTrc" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<script type="text/javascript">
+(function (v, i, d, a, l, y, t, c, s) {
+y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+})(window, document, 'Vidalytics', 'Djvr44IASHIwDTrc', 'https://quick.vidalytics.com/embeds/t4218U2g/Djvr44IASHIwDTrc/player.settings.json');
+</script>
+					</div>
+				</div>
+			</div>
+				<!--- ONE ROW --->
+				<div class="container">
+		<div class="row latrs">
+		<div class="container">
+			<h3 class="ff-heading-cls">1. Become a VIP Member </h3>
+		<div class="col-md-8 col-sm-8">
 	<div class="prods">
-	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/image_1.png" class="img-responsive">
-	<h3>Female Factor</h3>
-	<a href="https://store.liferenu.com/products/female-factor">Buy Now</a>
+	<img src="/images/product-bundle-sales.png" class="img-responsive">
+<!--	<h3>Thyrozine</h3>-->
+	<a href="https://funnels.liferenu.com/news/637/ff-vip-bundle">Buy Now</a>
+	</div>
+	</div>
+			</div>
+		</div>
+			</div>
+
+				<!--- TWO ROW --->
+		<div class="container">
+		<div class="row latrs">
+		<div class="container">
+			<div class="col-md-5 col-sm-5">
+		 <h3 class="hh-cls">2. Become a LIFERENU Ambassador</h3>
+			</div>			
+		<div class="col-md-4 col-sm-4">
+			<div class="second-col-btn">
+	    <a href="https://ambassadors.liferenu.com/create-account" >Click Here To Sign Up</a>
+			</div>	
+			</div>	
+		</div>
+		</div>
+			</div>
+				
+				<!--- THREE ROW -->
+			<div class="container">
+		<div class="row latrs">
+		<div class="container">
+			<h3 class="ff-heading-cls">3. Get the Performance Stack Here</h3>
+		<div class="col-md-4 col-sm-4">
+	<div class="prodss">
+	<img src="/images/PROLEAN-img.webp" class="img-responsive">
+	<h3>PROLEAN</h3>
+	<a href="https://store.liferenu.com/products/prolean">Buy Now</a>
 	</div>
 	</div>
 
-	<div class="col-md-4 col-sm-4">
-	<div class="prods">
-	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
-	<h3>Glucozine</h3>
-	<a href="https://store.liferenu.com/products/glucozine">Buy Now</a>
-	</div>
-	</div>
+		<div class="col-md-4 col-sm-4">
+		<div class="prodss">
+		<img src="/images/LIFE-AMINOS-img.webp" class="img-responsive">
+		<h3>LIFE AMINOS</h3>
+		<a href="https://store.liferenu.com/products/life-amino">Buy Now</a>
+		</div>
+		</div>
 
-	<div class="col-md-4 col-sm-4">
+		<div class="col-md-4 col-sm-4">
+		<div class="prodss">
+		<img src="/images/NITRO -FUEL-img.webp" class="img-responsive">
+		<h3>NITRO FUEL</h3>
+		<a href="https://store.liferenu.com/products/nitrofuel">Buy Nown</a>
+		</div>
+		</div>
+		</div>
+		</div>
+			</div>
+			</section>
+				<!---- NEW SECTION END -->
+			
+			<div class="container">
+					<div class="row latrs">
+
+		<div class="container">
+
+		<h3>Customers Also Bought</h3>
+		<h1>Checkout our other best selling products</h1>
+		<div class="col-md-4 col-sm-4">
 	<div class="prods">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single-Bottle_thyrozine-3.png" class="img-responsive">
 	<h3>Thyrozine</h3>
 	<a href="https://store.liferenu.com/products/thyrozine">Buy Now</a>
 	</div>
 	</div>
-	</div>
-	</div>
+
+		<div class="col-md-4 col-sm-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle-1.png" class="img-responsive">
+		<h3>Glucozine</h3>
+		<a href="https://store.liferenu.com/products/glucozine">Buy Now</a>
+		</div>
+		</div>
+
+		<div class="col-md-4 col-sm-4">
+		<div class="prods">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_Bottle_ignite-pm2.png?v=1602827873" class="img-responsive">
+		<h3>Ignite Pm</h3>
+		<a href="https://store.liferenu.com/products/ignite-pm">Buy Now</a>
+		</div>
+		</div>
+		</div>
+		</div>
+				</div>
+				<div class="container">
 			<div class="row latrs">
 
 		<div class="container">
+
+		
 		<div class="col-md-4 col-sm-4">
 	<div class="prods">
 	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Ignite_1_Bottle.png" class="img-responsive">
@@ -457,10 +637,9 @@
 		</div>
 		</div>
 		</div>
+					</div>
 		</section>
 
-
-	   
 
 
 
@@ -480,22 +659,34 @@
 		</div>
 	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
 		
-<script>
+	<script>
 
-var getvalue = localStorage.getItem("fsoto2")
+var getvaluecrs = localStorage.getItem("ffoto3price")
 
 
-  console.log(getvalue);
+  console.log(getvaluecrs);
 
-</script>
 
-<script>
+	if(getvaluecrs != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'FSOTO2',
- 'price': getvalue
+ 'event': 'fffMoto3Offer',
+ 'oto3price': getvaluecrs
  });
+	 }
+	
+	  var getotodownnew = localStorage.getItem("ffdown3price")
+    console.log(getotodownnew);
+    if (getotodown != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'fffMdownsell3Offer',
+            'down3price': getotodownnew
+        });
+    }
+
   </script>
+
 	<script>
 		// dynamically change the page title.
 		jQuery(document).prop('title', 'Thank You');
