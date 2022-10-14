@@ -253,7 +253,7 @@ background-color: rgb(96, 96, 96);
 
 }
 
-.video-sec.text-rightt {
+.video-sec .text-rightt {
 	padding: 0;
 }
 }
