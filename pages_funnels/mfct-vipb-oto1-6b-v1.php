@@ -1,0 +1,178 @@
+<!-------------- HERO SECTION-------------------->
+   <section class="hero-sec pb-5">
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+        <div class="logo text-center pt-3 pb-3">
+            <img src="https://images.clickfunnels.com/8e/da254f3d4244ecb70640b386949689/Logo.jpg" alt="">
+        </div>
+    </div>
+    </div>
+    <div class="row justify-content-center mt-2">
+        <div class="col-md-12">
+         <div class="mainstepbox">
+            <div class="stepbox-1 stp">
+                <p><i class="fa fa-check-square-o"></i> Step 1: eBook</p>
+                </div>
+                <div class="stepbox-2 stp">
+                    <p> 2: Customize</p>
+                    </div>
+                    <div class="stepbox-3 stp">
+                        <p> 3: Customize</p>
+                        </div>
+                        <div class="stepbox-3 stp">
+                            <p>  4: Order Complete</p>
+                            </div>
+            </div>
+            <div class="title-area text-center mt-3 mb-4">
+                <h1>Welcome To The M-Factor</h1>
+                <p>Please Watch This Short Video In Full While
+                    <br>
+                    Your M-Factor Account Is Created
+                </p>
+            </div>
+            <div class="video-sec text-center">
+                <div class="text-right"><span class="red-txt" >Click To Turn On The Sound</span></div>
+                <iframe src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="500" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<p><a href="https://vimeo.com/385145267">NIKE - Chinese New Year</a> from <a href="https://vimeo.com/mskibiak">M Skibiak</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+            </div>
+        </div>
+    </div>
+</div>
+   </section>
+    <!-------------- //HERO SECTION------------------>
+
+    <!---------------- SECTION : 2------------------->
+    <section class="sec-2 pt-5">
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="title-info text-center">
+                <h2>Special VIP Offer</h2>
+                <p>The Fastest And Easiest Way To Activate The M-Factor</p>
+            </div>
+        </div>
+    </div>
+    <div class="row justify-content-center">
+        <div class="col-md-9">
+            <div class="content-sec">
+<p>Dear New M-Factor Owner
+    <br>From: The laptop of DC Fawcett<br>
+    Re: Welcome to The M-Factor
+</p>
+<p>You just made the best decision of your life by picking up your very own copy of the M-Factor. Now, If you touch your mouse or exit out of this page, that can cause errors in your order. So don’t do that. Instead, read this page all the way to the very end.</p>
+<p>Look, you came in a prisoner of an unoptimized and broken metabolism. You came in tired and frustrated, and now you’re just seconds away from using the <b>M-Factor </b>to take back control of your most crucial fat-burning and muscle-building hormones.</p>
+<p>You were starving yourself, battling your cravings, and spending way too much time doing cardio. You knew you needed to lose weight and get into shape. You were even willing to admit that what you were doing wasn’t working. You knew it was unfair, and today you decided to do something about it. </p>
+<p>And now here you are, right where you belong. So you didn't just buy a book, you actually saved your life. And I mean that with all sincerity.</p>
+<p>There isn't a single aspect of your life that won't get better when you look and feel your best. Your energy levels will explode, and your confidence will soar, making everything in your life so much easier to handle. </p>
+<p>The stress in your shoulders, back, and neck will melt away as you begin to feel all the fantastic health benefits that the M-Factor supplies. It’s going to be awesome.</p>
+<p>How do I know? Because that’s precisely what everyone here at our gym has experienced with the M-Factor.</p>
+
+<h3 class="mt-4 mb-4 text-center">How To Make Your M-Factor Journey As Easy As Possible</h3>
+
+<p>In the book, you’ll read all about the five steps associated with the M-Factor. Each step corresponds to a specific hormone. And the M-Factor is fully achieved when all five hormones are perfectly balanced.</p>
+<p>Inside I show you exactly how to do that step by step. I also give you various options, including what we’ve found to be the fastest and easiest way to activate the M-Factor, turning your metabolism into a 24/7 fat-burning machine.</p>
+<p>Now, these hormones include Testosterone…and YES, that goes for both men and women. Thyroid Hormones, Insulin, Leptin, and Human Growth Hormone.</p>
+<p>I don’t want to bore you with all the science here in this video, you can read all about these hormones and how they work in the M-Factor book itself.</p>
+<p>However, what I do want to do is to show you something we call our VIP Metabolic Bundle. See, after discovering the power of the M-Factor, we had a team of health and medical experts create a natural formula for each of the five M-Factor hormones.</p>
+
+<h3 class="mt-4 mb-4 text-center">Testosterone</h3>
+
+<p>The first two formulas are called Male Factor and Female Factor, and they’re designed to optimize both male and female testosterone levels and speed up your metabolism. People swear by it. </p>
+<h3 class="mt-4 mb-4 text-center">Thyroid Hormone</h3>
+<p>This next formula is Thyrozine, our proprietary thyroid supplement designed to optimize both T3 and your T4 thyroid hormones while improving your body’s sensitivity to them. When your thyroid works properly, your fat-burning capabilities are amplified, and your energy levels soar.</p>
+
+<h3 class="mt-4 mb-4 text-center">Insulin</h3>
+
+<p>Next, we have a potent insulin regulator created called Glucozine. That’s because, fluctuations in blood sugar and insulin are what’s behind your most intense cravings. And balancing both your insulin and blood sugar levels keeps you feeling satisfied longer and eliminates those cravings. Healthy insulin sensitivity also prevents your body from converting the carbohydrates you eat into body fat. It also helps improve your body’s ability to release and burn off stored body fat for energy.</p>
+
+<h3 class="mt-4 mb-4 text-center">Leptin</h3>
+
+<p>This next one here is called Ignite, and it’s our best-selling thermogenic fat burner. Ignite works by activating what’s called the UCP1 protein, and that does two things.</p>
+<p>First, it activates what’s known as brown fat, a metabolically active type of fat that generates heat and burns the fat that accumulates on your belly, butt, hips, and thighs, known as white fat. I explain how it all works in the book.</p>
+<p>The second thing UCP1 does is it helps to regulate the hormone leptin. Leptin is your hunger hormone and tells your brain when you’re full. In other words, it stops you from feeling hungry. When leptin is too low, you’re hungry all the time. Taking IGNITE can help keep leptin optimized.</p>
+
+<h3 class="mt-4 mb-4 text-center">Growth Hormone</h3>
+
+<p>Finally, we had our team of experts formulate a nighttime fat burner that helps you fall asleep faster and stay asleep longer. It also helps you sleep deeper too. And that does two things.</p>
+<p>It increases growth hormone production, which helps you burn fat while you sleep, and, number two, it balances your cortisol levels, a hormone commonly associated with fat storage and weight gain.</p>
+
+<img src="https://images.clickfunnels.com/e6/e6eac887344773bd3b2482be87e3c4/multi-bottle.jpg" class="img-fluid mb-4 mt-3" alt="">
+
+<p>Together these five proprietary blends activate the M-Factor. Which means you lose weight faster and you reach your fitness goals sooner.</p>
+<p>Sold separately, each formula costs $89 for a one-month supply, but right now, on this page only, you can get all five M-Factor formulas for just $25.80 each when you subscribe to what we call the monthly VIP Metabolic Bundle.</p>
+<p>That’s all five formulas for over 70% off! And that price is locked in as long as you stay a subscriber. And you can cancel anytime. </p>
+<p>You can effortlessly activate the M-Factor month after month for a fraction of what you’d usually pay. Transforming your body and your life. That’s less than one session with a top personal trainer or a night out on the town. But this offer is only available on this page.</p>
+<p>When you say yes to the VIP Metabolic Bundle, you’ll receive all five M-Factor formulas delivered right to your door each month for 70% off the individual bottle price. And the results are going to blow your mind.</p>
+
+<div class="btn-div mt-5">
+    <a href="#" class="btn-cls text-center">
+        <div>
+        <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
+        <span class="elButtonSub">Clicking this will add $129 to your purchase</span>
+    </div>
+    </a>
+    <div class="text-center mt-2">
+        <a href="" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+    </div>
+</div>
+<img src="https://images.clickfunnels.com/e6/e6eac887344773bd3b2482be87e3c4/multi-bottle.jpg" alt="" class="img-fluid mb-3 mt-3">
+
+<div class="red-text text-center">
+    <p>In fact, I’m so confident that the VIP Metabolic bundle will work wonders for you that you can try it today risk-free for the next 60 days. </p>
+</div>
+<div class="yellow-box mt-2">
+    <div class="row align-items-center">
+   <div class="col-md-3">
+    <img src="https://images.clickfunnels.com/5e/03a39de7614fb18302225ca5df7587/guarantee.png" alt="" class="img-fluid">
+   </div>
+   <div class="col-md-9">
+    <p>That gives you two whole months to put the VIP Metabolic Bundle and the M-Factor to the test. If after two months you don’t look and feel better than you have in years, leaner, healthier, and full of energy. Simply contact our customer service center for a full refund, no questions.
+     
+    </p>
+    <p class="pt-3"> It couldn’t be more simple. Click the button below, grab your VIP Metabolic Bundle now, and get your M-Factor transformation started today.</p>
+</div>
+   </div>
+</div>
+
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12 p-0">
+            <div class="btn-div-btm mt-4">
+                <a href="#" class="btn-cls text-center">
+                    <div>
+                    <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
+                    <span class="elButtonSub">Clicking this will add $129 to your purchase</span>
+                </div>
+                </a>
+              
+            </div>
+            <div class="text-center mt-4">
+                <a href="" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+            </div>
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+</div>
+
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-12">
+                    <div class="white-bdr-top"></div>
+                    <ul class="foot-list mt-3">
+                        <li><span> TERMS | PRIVACY</span></li>
+                    </ul>
+                    <p class="copyright mt-4">All rights reserved 2020.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+  
+    <!---------------- //SECTION : 2----------------->
