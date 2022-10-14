@@ -340,13 +340,13 @@ Re: Welcome to The M-Factor</p>
 <div class="yellow-box mt-2">
     <div class="row align-items-center">
    <div class="col-md-3">
-    <img src="https://images.clickfunnels.com/5e/03a39de7614fb18302225ca5df7587/guarantee.png" alt="" class="img-fluid">
+    <img src="/img/m-fact-guarantee.webp" alt="" class="img-fluid">
    </div>
    <div class="col-md-9">
 	   <p>If you’re not happy with THYROZINE for any reason, simply email us or call us to cancel your subscription within 14 days from today, and your subscription and charges will be canceled immediately. </p>
 
 
-<p>Just click the button below, and our warehouse will send your FREE trial bottle of THYROZINE immediately. See you on the next page.</p>
+<p class="pt-2">Just click the button below, and our warehouse will send your FREE trial bottle of THYROZINE immediately. See you on the next page.</p>
 </div>
    </div>
 </div>
@@ -360,7 +360,7 @@ Re: Welcome to The M-Factor</p>
                 <a href="#" class="btn-cls text-center">
                     <div>
                     <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $49 to your order</span>
+        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
                 </div>
                 </a>
               
