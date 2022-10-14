@@ -1,3 +1,279 @@
+<style>
+   @import url('https://fonts.googleapis.com/css2?family=Montserrat:&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+body {
+    font-size: 16px;
+    width: 100%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h3 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+    a:hover {
+        color: #f9eeee;
+    }
+.logo img{
+    width: 290px;
+}
+.mainstepbox
+{
+    display: flex;
+    justify-content: center;
+}
+.stp
+{
+    margin: 5px 25px;
+    padding: 5px 20px;
+    border-radius: 5px;
+}
+.stp p{
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+.stp i{
+    color: rgb(54, 108, 204);
+}
+.stepbox-1
+{
+    background-color: rgb(249, 249, 246);
+    color: rgb(0, 0, 0);
+}
+.stepbox-2
+{
+    background-color: rgb(228, 59, 44);
+    color: #fff;
+}
+.stepbox-3
+{
+    background-color: rgb(136, 136, 136);
+  
+    color: rgb(96, 96, 96);
+}
+.title-area h1
+{
+    font-size: 38px;
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+}
+.title-area p
+{
+    font-size: 23px;
+    color: rgb(255, 255, 255);
+  
+}
+.video-sec p{
+    display: none;
+}
+
+.hero-sec
+{
+background-color: rgb(0, 0, 0);
+}
+.sec-2
+{
+    background-color: rgb(242, 242, 242);
+    padding-bottom: 90px;
+}
+.title-info h2
+{
+    color: rgb(228, 59, 44);
+    font-size: 38px;
+    font-weight: 700;
+}
+.title-info p
+{
+    font-size: 23px;
+    font-weight: 700;
+    color: #000;
+}
+.text-right {
+    padding: 0 0 0 600px;
+}
+.content-sec
+{
+    padding: 50px;
+    margin: 40px auto 0px;
+    background-color: rgb(255, 255, 255);
+    outline: none;
+    max-width: 100%;
+    box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
+}
+.content-sec p{
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+}
+.content-sec h3{
+    font-size: 28px;
+    color: rgb(228, 59, 44);
+    font-weight: 700;
+    font-family: "Special Elite", Helvetica, sans-serif !important;
+}
+.btn-cls
+{
+    color: rgb(255, 255, 255);
+    border: 1px solid rgba(0,0,0,0.2);
+    background-color: rgb(62, 162, 68);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 20%);
+    display: inline-block;
+    width: 100%;
+    padding: 10px;
+}
+.btn-cls:hover {
+    box-shadow: inset 0 2px 2px 0 rgb(255 255 255 / 22%), 0 233px 233px 0 rgb(255 255 255 / 12%) inset;
+}
+.btn-cls .elButtonMain
+{
+    font-size: 20px;
+    font-weight: 600;
+}
+.btn-cls .elButtonSub
+{
+    opacity: 0.7;
+    font-weight: normal;
+    font-size: 14px;
+}
+.no-thanks-link
+{
+    color: rgb(204, 54, 54);
+    font-size: 16px;
+    display: inline-block;
+}
+.no-thanks-link:hover{
+    color: rgb(204, 54, 54);
+    text-decoration: underline;
+}
+.red-text
+{
+    background-color: rgb(204, 0, 0);
+    padding: 13px;
+   
+    
+}
+.red-text p{
+    font-size: 28px;
+    color:#fff ;
+    font-family: "Special Elite", Helvetica, sans-serif !important;
+    margin: 0;
+    line-height: 35px;
+    font-weight: 900;
+}
+.yellow-box
+{
+    background-color: rgb(255, 228, 149);
+}
+.yellow-box p{
+    margin: 0;
+    font-size: 17px;
+    margin-left: 15px;
+}
+.btn-div-btm
+{
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
+}
+.white-bdr-top
+{
+    border-top: 5px solid #fff;
+    width: 120px;
+    margin: auto;
+}
+.main-footer
+{
+    padding: 50px 0;
+  
+    background-color: rgb(0, 0, 0)
+}
+.foot-list 
+{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.foot-list li span
+{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: 700;
+}
+.copyright
+{
+    color: rgba(255, 255, 255, 0.42);
+    font-size: 16px;
+    margin-bottom: 0;
+}
+.red-txt
+{
+    color: rgb(255, 20, 0);
+    font-weight: 700;
+    font-size: 22px;
+    text-align: right;
+}
+@media only screen and (min-width: 320px) and (max-width: 940px) {
+    .mainstepbox
+    
+{
+    display: block;
+}
+.title-area p
+{
+    font-size: 18px;
+}
+.title-area h1
+{
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.content-sec
+{
+    padding: 40px 20px;
+}
+.no-thanks-link
+{
+    padding: 0 20px;
+}
+.red-txt {
+    color: rgb(255, 20, 0)!important;
+    font-weight: 700!important;
+    font-size: 16px!important;
+    text-align: center!important;
+}
+.text-right {
+    padding: 0;
+}
+.video-sec iframe
+{
+    height: auto;
+}
+.row>* {
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 100%;
+   
+    
+        }
+    }
+
+</style>
+
 <!-------------- HERO SECTION-------------------->
    <section class="hero-sec pb-5">
 <div class="container">
