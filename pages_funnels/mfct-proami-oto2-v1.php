@@ -70,7 +70,7 @@ a:hover {
     display: none;
 }
 
-.video-sec .text-right {
+.video-sec .text-rightt {
 	padding: 0 0 0 580px;
 }
 
@@ -268,7 +268,7 @@ background-color: rgb(96, 96, 96);
     font-size: 18px;
 }
 
-.video-sec .text-right  {
+.video-sec .text-rightt  {
 	padding: 0;
 }
 }
