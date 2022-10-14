@@ -284,7 +284,7 @@ background-color: rgb(0, 0, 0);
     <div class="row">
         <div class="col-md-12">
         <div class="logo text-center pt-3 pb-3">
-            <img src="https://images.clickfunnels.com/8e/da254f3d4244ecb70640b386949689/Logo.jpg" alt="">
+            <img src="/img/m-fact-Logo.webp" alt="logo">
         </div>
     </div>
     </div>
@@ -377,7 +377,7 @@ background-color: rgb(0, 0, 0);
 <p>Finally, we had our team of experts formulate a nighttime fat burner that helps you fall asleep faster and stay asleep longer. It also helps you sleep deeper too. And that does two things.</p>
 <p>It increases growth hormone production, which helps you burn fat while you sleep, and, number two, it balances your cortisol levels, a hormone commonly associated with fat storage and weight gain.</p>
 
-<img src="https://images.clickfunnels.com/e6/e6eac887344773bd3b2482be87e3c4/multi-bottle.jpg" class="img-fluid mb-4 mt-3" alt="">
+<img src="/img/m-fact-multi-bottle.webp" class="img-fluid mb-4 mt-3" alt="">
 
 <p>Together these five proprietary blends activate the M-Factor. Which means you lose weight faster and you reach your fitness goals sooner.</p>
 <p>Sold separately, each formula costs $89 for a one-month supply, but right now, on this page only, you can get all five M-Factor formulas for just $25.80 each when you subscribe to what we call the monthly VIP Metabolic Bundle.</p>
@@ -396,7 +396,7 @@ background-color: rgb(0, 0, 0);
         <a href="" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
 </div>
-<img src="https://images.clickfunnels.com/e6/e6eac887344773bd3b2482be87e3c4/multi-bottle.jpg" alt="" class="img-fluid mb-3 mt-3">
+<img src="/img/m-fact-multi-bottle.webp" alt="" class="img-fluid mb-3 mt-3">
 
 <div class="red-text text-center">
     <p>In fact, I’m so confident that the VIP Metabolic bundle will work wonders for you that you can try it today risk-free for the next 60 days. </p>
@@ -404,7 +404,7 @@ background-color: rgb(0, 0, 0);
 <div class="yellow-box mt-2">
     <div class="row align-items-center">
    <div class="col-md-3">
-    <img src="https://images.clickfunnels.com/5e/03a39de7614fb18302225ca5df7587/guarantee.png" alt="" class="img-fluid">
+    <img src="/img/m-fact-guarantee.webp" alt="" class="img-fluid">
    </div>
    <div class="col-md-9">
     <p>That gives you two whole months to put the VIP Metabolic Bundle and the M-Factor to the test. If after two months you don’t look and feel better than you have in years, leaner, healthier, and full of energy. Simply contact our customer service center for a full refund, no questions.
