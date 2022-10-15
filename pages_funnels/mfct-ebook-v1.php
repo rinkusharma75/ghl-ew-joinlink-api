@@ -961,9 +961,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <h5>M-FACTOR USERS</h5>	
 </div>
 <div class="mt-3 mx-3">
-<video id="my-video" class="video-js" controls preload="auto" poster="https://i.vimeocdn.com/video/847130226-e5cc383eb99b1340b81a509eccb5fc4e6edb047adf589687ce58d29d1ca76c89-d?mw=800&mh=449">
-<source src="https://cdn.plyr.io/static/demo/View_From_A_Blue_Moon_Trailer-1080p.mp4" type="video/mp4">
-</video>	
+<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="230px" frameborder="0" allowfullscreen></iframe>	
 </div>
 </div>	
 </div>
