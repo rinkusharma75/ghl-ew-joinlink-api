@@ -309,7 +309,7 @@ font-size: 24px;
     padding: 10px;
     background-color: rgb(85, 182, 248);
     border-color: rgb(255, 255, 255);
-    background-image: url(../images/wtxgdbg.webp);
+    background-image: url(/img/m-fact-wtxgdbg.webp);
     -webkit-box-shadow: 0 1px 5px rgb(0 0 0 / 20%);
     -moz-box-shadow: 0 1px 5px rgba(0,0,0,0.2);
     box-shadow: 0 1px 5px rgb(0 0 0 / 20%);
