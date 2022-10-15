@@ -29,11 +29,14 @@ font-size: 24px;
 	
 	.chk-pp
 	{
-		    font-size: 20px;
+		   font-size: 20px;
+    text-transform: capitalize;
+    font-weight: 700;
 	}
 	.chk-pp i
 	{
 		margin-right:10px;
+		color:rgb(66, 185, 85);
 	}
 
 .grey {
