@@ -402,6 +402,10 @@ color: rgb(0, 40, 63);
     text-decoration: none !important;
    
 }
+	.peek-sec
+	{
+		    padding: 60px 0;
+	}
 .elButtonSub
 {
     font-size: 14px;
