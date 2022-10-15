@@ -26,6 +26,15 @@
 font-size: 24px;
     margin-right: 10px;
 	}
+	
+	.chk-pp
+	{
+		    font-size: 20px;
+	}
+	.chk-pp i
+	{
+		margin-right:10px;
+	}
 
 .grey {
 	background-color: rgb(23, 23, 23);
@@ -1490,9 +1499,9 @@ You Can Do This Too...</h3>
 <div class="col-md-4">
 <div class="content">
 <p class="bg-black text-white text-center py-2"><b>Here's What's Included In The Book</b></p>	
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="50" height="50"> Discover The Hidden M-Factor Of Fat Loss And How You Can Use It To Transform Your Metabolism. I Used It To Lose 27 Pounds Of Fat And Get Into The Best Shape Of My Life (After The Age Of 40).</p>
+<p class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> Discover The Hidden M-Factor Of Fat Loss And How You Can Use It To Transform Your Metabolism. I Used It To Lose 27 Pounds Of Fat And Get Into The Best Shape Of My Life (After The Age Of 40).</p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="50" height="50"> The Exact Step-By-Step Process I Use That Allows Me And My Clients To Eat Our Favorite Foods Any Day Of The Week And Still Lose Weight (You'll Never Feel Like You're On A Diet Or That You're Being Deprived Of Anything).</p>
+<p><i class="fa fa-check" aria-hidden="true"></i> The Exact Step-By-Step Process I Use That Allows Me And My Clients To Eat Our Favorite Foods Any Day Of The Week And Still Lose Weight (You'll Never Feel Like You're On A Diet Or That You're Being Deprived Of Anything).</p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
 <p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="50" height="50"> How To Eat According To Your Own "Food Preferences" In Order To Burn More Fat (Without Having To Fight Off Your Cravings)</p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
