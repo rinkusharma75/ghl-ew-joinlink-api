@@ -1938,7 +1938,7 @@ Oct 13, 2022</h3>
 </div>	
 </div>
 <div class="col-md-4">
-<a href="#" class="elButton elButtonSize1 elButtonColor1 elButtonRounded elButtonPadding2 elBtnVP_10 elBtnHP_25 elButtonShadowN1 elButtonNoShadow elButtonFull" style="color: rgb(0, 40, 63); background: rgb(255, 169, 0); font-size: 22px;" rel="noopener noreferrer" id="undefined-668-496-1044-498-892-160" data-previous-content="<span class=&quot;elButtonMain&quot;><i class=&quot;fa_prepended fa fa-angle-right&quot;></i>Go To Step #2 </span><span class=&quot;elButtonSub&quot; style=&quot;font-size: 14px;&quot;>Get Your eBook Now!</span>" data-href-original="#submit-form"><span class="elButtonMain">Download eBook Now! <img src="images/icons/Web capture_12-10-2022_1032_healthcare.clickfunnels.com.jpeg" alt="Cursor" title="Cursor" width="20" height="25"></span><span class="elButtonSub" style="font-size: 14px;">Backed By Our 30 Day 100% Money Back Guarantee</span></a>
+<a href="#" class="elButton elButtonSize1 elButtonColor1 elButtonRounded elButtonPadding2 elBtnVP_10 elBtnHP_25 elButtonShadowN1 elButtonNoShadow elButtonFull" style="color: rgb(0, 40, 63); background: rgb(255, 169, 0); font-size: 22px;" rel="noopener noreferrer" id="undefined-668-496-1044-498-892-160" data-previous-content="<span class=&quot;elButtonMain&quot;><i class=&quot;fa_prepended fa fa-angle-right&quot;></i>Go To Step #2 </span><span class=&quot;elButtonSub&quot; style=&quot;font-size: 14px;&quot;>Get Your eBook Now!</span>" data-href-original="#submit-form"><span class="elButtonMain">Download eBook Now! &ensp;<i class="fa fa-mouse-pointer" style="color:#000" aria-hidden="true"></i>  <span class="elButtonSub" style="font-size: 14px;">Backed By Our 30 Day 100% Money Back Guarantee</span></a>
 <div class="text-center pt-3">
 <a href="#" class="text-white"><b>Click Here To Get Your eBook</b></a>	
 </div>	
@@ -1962,7 +1962,7 @@ Oct 13, 2022</h3>
 </div>
 <div class="col-md-4">
 <div class="ebooks text-center px-5 py-2 mt-3">
-<a href="#" class="text-white text-decoration-none"><b>Download eBook Now!</b> <i class="fa fa-mouse-pointer" aria-hidden="true"></i><br> 30 Day Money Back Guarantee</a>	
+<a href="#" class="text-white text-decoration-none"><b>Download eBook Now!</b> &ensp;<i class="fa fa-mouse-pointer" aria-hidden="true"></i><br> 30 Day Money Back Guarantee</a>	
 </div>	
 </div>
 <div class="col-md-4">
