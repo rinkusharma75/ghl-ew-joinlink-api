@@ -305,7 +305,9 @@ font-size: 24px;
 }
 	.cross-icon-cls
 	{
-		color:rgb(228, 59, 44);
+		color:rgb(204, 0, 0);
+		font-size: 18px;
+    margin-right: 7px;
 	}
 
 .look {
@@ -1124,19 +1126,19 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <div class="content">
 <p><b class="text-decoration-underline">Here’s what my life used to look like and if you've ever tried to lose weight and get into shape, then I’m sure you can relate)…</b></p>
 <p>I call this the “Treadmill Of Doom”:</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 1</b> - You catch a glimpse of yourself in the mirror or in a recent picture someone took. You're horrified so you decide to go on a diet.</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 2</b> - You do a little research and decide to give one of these "new" fad diets a try.</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 3</b> - Full of confidence and excitement you go all in. You go to the grocery store and buy all of your "special" food.</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 4</b> - You get up earlier and hit the gym before work and then do cardio in the evening.</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 5</b> - For the first few days you feel pretty good. And the scale seems to be moving in the right direction. </p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 6</b> - You're resisting the cravings and staying the course.</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 7</b> - The mornings come way to fast but you force yourself into the gym and while you missed a few evening cardio sessions you still feel like you're making progress.</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 8</b> - Soon you start to get sick of eating the same things over and over again. </p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 9</b> - You hold out as long as you can, but now your cravings are really kicking in. </p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 10</b> - Your cheat meal, turns into a cheat day, then a cheat week. </p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 11</b> - Then you give up on the diet altogether and soon the morning workouts are replaced by the snooze button. </p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 12</b> - You feel embarrassed and ashamed of another failed weight loss attempt.</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> <b>Step 13</b> - A few months later. The vicious cycle repeats.</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 1</b> - You catch a glimpse of yourself in the mirror or in a recent picture someone took. You're horrified so you decide to go on a diet.</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 2</b> - You do a little research and decide to give one of these "new" fad diets a try.</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 3</b> - Full of confidence and excitement you go all in. You go to the grocery store and buy all of your "special" food.</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 4</b> - You get up earlier and hit the gym before work and then do cardio in the evening.</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 5</b> - For the first few days you feel pretty good. And the scale seems to be moving in the right direction. </p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 6</b> - You're resisting the cravings and staying the course.</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 7</b> - The mornings come way to fast but you force yourself into the gym and while you missed a few evening cardio sessions you still feel like you're making progress.</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 8</b> - Soon you start to get sick of eating the same things over and over again. </p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 9</b> - You hold out as long as you can, but now your cravings are really kicking in. </p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 10</b> - Your cheat meal, turns into a cheat day, then a cheat week. </p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 11</b> - Then you give up on the diet altogether and soon the morning workouts are replaced by the snooze button. </p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 12</b> - You feel embarrassed and ashamed of another failed weight loss attempt.</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Step 13</b> - A few months later. The vicious cycle repeats.</p>
 <p><b>The Treadmill of Doom not only sucked</b>, but kept me stuck for years - forcing me to struggle with my weight and keeping me from building muscle while working my ass off.</p>
 <p>To be honest…</p>
 <p>I almost gave up on this whole idea of ever achieving my fitness goals.</p>
