@@ -16,6 +16,10 @@
 	* {
 	font-family: 'Roboto', sans-serif;
 }
+	.content p
+	{
+		font-size:20px;
+	}
 
 .nav-link {
 	color: #fff;
