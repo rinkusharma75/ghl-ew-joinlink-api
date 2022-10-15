@@ -708,7 +708,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="col-md-4">
 <div class="text-center bg-white px-3 py-3 mt-3">
 <h4>Only A Few Days Left</h4>
-<img src="images/line.webp" alt="Line" title="Line" width="150" height="20">
+<img src="/img/m-fact-line.webp" alt="Line" title="Line" width="150" height="20">
 <div class="w-100 bg-dangerss py-2 mt-3">This Offer Expires By Oct 13, 2022</div>
 <img src="images/01.webp" alt="Main Product" title="Main Product" class="img-fluid">
 </div>	
@@ -765,7 +765,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>	
 </div>	
 <div class="col-10">
@@ -779,7 +779,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -790,7 +790,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -801,7 +801,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -812,7 +812,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -823,7 +823,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -834,7 +834,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -845,7 +845,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -856,7 +856,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -867,7 +867,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -878,7 +878,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -889,7 +889,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -900,7 +900,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="images/next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
 </div>
 </div>	
 <div class="col-10">
@@ -930,36 +930,36 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-5">
 <div class="col-md-6">
 <div class="text-center">
-<img src="images/photo/01.jpg" alt="Photo" title="Photo" class="image">	
+<img src="/img/m-fact-p-01.jpg" alt="Photo" title="Photo" class="image">	
 </div>	
 </div>
 <div class="col-md-6">
 <div class="text-center">
-<img src="images/photo/02.jpg" alt="Photo" title="Photo" class="image">	
-</div>	
-</div>
-</div>
-<div class="row pt-5">
-<div class="col-md-6">
-<div class="text-center">
-<img src="images/photo/03.webp" alt="Photo" title="Photo" class="image">	
-</div>	
-</div>
-<div class="col-md-6">
-<div class="text-center">
-<img src="images/photo/04.jpg" alt="Photo" title="Photo" class="image">	
+<img src="/img/m-fact-p-02.jpg" alt="Photo" title="Photo" class="image">	
 </div>	
 </div>
 </div>
 <div class="row pt-5">
 <div class="col-md-6">
 <div class="text-center">
-<img src="images/photo/05.webp" alt="Photo" title="Photo" class="image">	
+<img src="/img/m-fact-p-03.webp" alt="Photo" title="Photo" class="image">	
 </div>	
 </div>
 <div class="col-md-6">
 <div class="text-center">
-<img src="images/photo/06.webp" alt="Photo" title="Photo" class="image">	
+<img src="/img/m-fact-p-04.jpg" alt="Photo" title="Photo" class="image">	
+</div>	
+</div>
+</div>
+<div class="row pt-5">
+<div class="col-md-6">
+<div class="text-center">
+<img src="/img/m-fact-p-05.webp" alt="Photo" title="Photo" class="image">	
+</div>	
+</div>
+<div class="col-md-6">
+<div class="text-center">
+<img src="/img/m-fact-p-06.webp" alt="Photo" title="Photo" class="image">	
 </div>	
 </div>
 </div>
@@ -987,7 +987,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p>After all, you can’t believe everything you read on the internet :-)</p>	
 <div class="contents text-center text-dangers">
 <h3>So Let Me Prove It To You</h3>
-<img src="images/line.webp" alt="Line" title="Line" width="200" height="20">
+<img src="/img/m-fact-line.webp" alt="Line" title="Line" width="200" height="20">
 <h5 class="read bg-yellow text-black text-left px-3 py-2 mt-5">But first, read this disclaimer:</h5>
 </div>
 <div class="content">
@@ -1008,7 +1008,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p class="lead font-styles">Still skeptical?</p>	
 </div>
 <h3 class="dreams text-center text-dangers">Look At Wisty Dawnielle, She Used The M-Factor To Go From 245lbs Down To 118!</h3>
-<img src="images/02.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-02.webp" alt="Image" title="Image" class="img-fluid">
 <div class="content">
 <p class="lead"><b>And even though she lost <span class="text-decoration-underline">ALL THAT WEIGHT</span> that's not even the best part...</b></p>
 <p class="lead">The best part is that she feels amazing!</p>
@@ -1016,14 +1016,14 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p class="lead font-styles"><b>And Wisty isn’t the only one either…</b></p>	
 </div>
 <h5 class="read bg-yellow text-black text-left px-3 py-2 mt-5 mb-5">...Incredible Right?</h5>
-<img src="images/03.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-03.webp" alt="Image" title="Image" class="img-fluid">
 <div class="content">
 <p class="lead pt-4">He looks SO much better, healthier and so younger too!!!</p>
 <p class="lead font-styles">Here’s another M-Factor user who started using these strategies…</p>	
 </div>
 <h3 class="dreams text-center text-dangers">Meet Jackie Pascal Who Got Into Such Great Shape She Is Now Competing In Physique Competitions!</h3>
 <h5 class="read bg-yellow text-black text-left px-3 py-2 mt-3">...How great does she look?</h5>	
-<img src="images/04.webp" alt="Image" title="Image" class="img-fluid mt-3">
+<img src="/img/m-fact-04.webp" alt="Image" title="Image" class="img-fluid mt-3">
 <h3 class="dreams text-center text-dangers mt-3">Wisty, Dan And Jackie Are A Group Of Over 1,000 New M-Factor Owners Who Are Doing Things Differently…</h3>
 <div class="content">
 <p>And you can BET...</p>
@@ -1076,7 +1076,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p>...DID work...</p>
 <p>And I spent years turning it into a system that anyone can use.</p>	
 </div>
-<img src="images/05.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
 <h3 class="dreams text-center text-dangers mt-3">I Put This Entire System In A X Page Book Called The “M-Factor” And You Can Start Reading It In Just A Few Moments From Now…</h3>
 <div class="content">
 <p>But before you grab your copy.</p>
@@ -1094,10 +1094,10 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p class="look bg-yellow px-2 py-1"><b>Here's a look at me before...</b></p>
 <img src="images/06.webp" alt="Image" title="Image" class="img-fluid">
 <p class="look bg-yellow px-2 py-1 mt-3"><b>And things couldn't be better...</b></p>
-<img src="images/07.webp" alt="Image" title="Image" class="img-fluid mb-3">
-<img src="images/08.jpg" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-07.webp" alt="Image" title="Image" class="img-fluid mb-3">
+<img src="/img/m-fact-08.jpg" alt="Image" title="Image" class="img-fluid">
 <p class="look bg-yellow px-2 py-1 mt-3"><b>And my results just keep getting better.</b></p>
-<img src="images/09.jpg" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-09.jpg" alt="Image" title="Image" class="img-fluid">
 <h3 class="dreams text-center text-dangers mt-3">As We Get To Know Each Other… You’ll Quickly Realize That I’m The Luckiest Person On Earth - So Let’s Talk About Where I Was Just A Few Short Years Ago And Where I Am Today.</h3>
 <div class="content">
 <p>I was in my 30's running a successful real estate business, but putting in way too many hours.</p>
@@ -1179,7 +1179,7 @@ My Fitness Transformation</h3>
 <p class="font-styles">I'm now in the best shape of my life, I own a gym along with my wife Sarah and another partner. We're helping men and women every day achieve the kind of results they had once only dreamed of and we're just getting started.</p>	
 </div>
 <div class="text-center">
-<img src="images/10.png" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-10.png" alt="Image" title="Image" class="img-fluid">
 <caption>My life has never been better, and now I want to help you achieve your dream body</caption>	
 </div>
 <div class="content pt-4">
@@ -1194,11 +1194,11 @@ My Fitness Transformation</h3>
 <p class="bg-yellow px-3 py-2">The Old Way Focuses On Diet And Exercise And Other External Factors While The M-Factor Focuses On Changing Things Internally.</p>
 <p class="content">Rather than doing all those things I mentioned above in an effort to lose weight and get into shape...here’s what it looks like now...</p>
 <div class="border text-center">
-<img src="images/08.webp" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-08.webp" alt="Image" title="Image" class="img-fluid">	
 </div>
 <h3 class="dreams text-center text-dangers mt-3">And The Result Of Using This New Way?</h3>
 <div class="text-center">
-<img src="images/10.jpg" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-10.jpg" alt="Image" title="Image" class="img-fluid">	
 <p class="pt-4">Well, I Think They Speaks For Themselves</p>
 <h3 class="dreams text-center text-dangers mt-3">Which Naturally Leads To...</h3>
 </div>
@@ -1214,7 +1214,7 @@ My Fitness Transformation</h3>
 <p>It simply makes your body work better.</p>	
 </div>
 <div class="text-center">
-<img src="images/09.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-09.webp" alt="Image" title="Image" class="img-fluid">
 <p class="pt-4">The results speak for themselves</p>
 </div>
 <div class="content">
@@ -1285,7 +1285,7 @@ My Fitness Transformation</h3>
 <p>It does this beautifully in 5 easy steps...</p>	
 </div>
 <div class="text-center">
-<img src="images/10.webp" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-10.webp" alt="Image" title="Image" class="img-fluid">	
 </div>
 <div class="content">
 <p class="text-decoration-underline"><b>And that’s the difference here.</b></p>
@@ -1322,11 +1322,11 @@ My Fitness Transformation</h3>
 <p>Because thousands of people just like you are doing it right now with The M-Factor...</p>
 <p class="text-decoration-underline">Here are a few of our most recent transformations:</p>
 <div class="text-center">
-<img src="images/11.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-11.webp" alt="Image" title="Image" class="img-fluid">
 <p>Doesn't she look AMAZING?</p>
 </div>
 <div class="text-center">
-<img src="images/12.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-12.webp" alt="Image" title="Image" class="img-fluid">
 <p>Wow, what a difference!</p>
 </div>
 <h3 class="dreams text-center text-dangers mt-3">And Here's Another Reason<br>
@@ -1370,27 +1370,27 @@ You Can Do This Too...</h3>
 </div>
 <h3 class="dreams text-center text-dangers mt-3">Plus I'm Going To Give You 5 Additional Bonus Chapters...</h3>
 <div class="text-center">
-<img src="images/11.png" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">
 <p>Chapter 7 - Amino Acids And Aging</p>
 <p>You'll Discover The Importance Of Certain Amino Acids How They Slow Aging And Why They're Critical For An Active Lifestyle</p>
 </div>
 <div class="text-center">
-<img src="images/11.png" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
 <p>Chapter 8 - Nutrition For A Faster Metabolism</p>
 <p>In This Bonus Chapter You'll Discover A Simple Way To Use Food As A Tool To Speed Up Your Metabolism.</p>
 </div>
 <div class="text-center">
-<img src="images/11.png" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
 <p>Chapter 9 - Exercise And Weight Training</p>
 <p>In This Chapter We Uncover The Secret To Working Out Smarter Not Harder...Minimizing Your Time In The Gym While Maximizing Your Results</p>
 </div>
 <div class="text-center">
-<img src="images/11.png" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
 <p>Chapter 10 - Optimizing Gut Health</p>
 <p>At The End Of The Day You Are Only As Healthy As Your Gut. In This Chapter We Reveal A Simple Way To Keep Your Gut In Tip Top Shape</p>
 </div>
 <div class="text-center">
-<img src="images/11.png" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
 <p>Chapter 11 - Maximizing Brain Health</p>
 <p>What Good Is Looking Incredible And Not Being Mentally Fit Enough To Enjoy It. Good Brain Health Is The Key To Longevity And In This Chapter We'll Give You All Of Our Best Strategies For Excellent Brain Health</p>
 </div>
@@ -1410,7 +1410,7 @@ You Can Do This Too...</h3>
 </div>
 <h3 class="dreams text-center text-dangers mt-3">This Won’t Last Long</h3>
 <div class="text-center">
-<img src="images/line.webp" alt="Image" title="Image" width="200" height="20">	
+<img src="/img/m-fact-line.webp" alt="Image" title="Image" width="200" height="20">	
 </div>
 <div class="content">
 <p class="text-decoration-underline font-styles">The truth is...</p>
@@ -1473,7 +1473,7 @@ You Can Do This Too...</h3>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>	
 </div>
 <a href="#" class="btn btn-dark w-100"><b>Download The M-Factor</b></a>
-<img src="images/05.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
 <div class="content">
 <h5 class="text-dangersss">$5.00</h5>	
 <p>(Save $32.00 today)</p>
@@ -1520,7 +1520,7 @@ You Can Do This Too...</h3>
 </div>
 <hr>
 <a href="#" class="btn btn-dark w-100"><b>Download The M-Factor</b></a>
-<img src="images/05.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
 <h4 class="text-dangersss">$5.00</h4>
 <p class="content">(Save $32.00 today)</p>
 <p class="content">Download The eBook For $37 Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
@@ -1573,7 +1573,7 @@ Oct 13, 2022</h3>
 </div>
 <div class="shadow pt-3 pb-3">
 <div class="text-center">
-<img src="images/05.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
 </div>
 <div class="px-5">
 <h4 class="text-dangersss">$5.00</h4>	
@@ -1611,7 +1611,7 @@ Oct 13, 2022</h3>
             For Only $5.00 Today
        </h2>
        <div>
-        <img src="images/main-product.webp" class="img-fluid" />
+        <img src="/img/m-fact-main-product.webp" class="img-fluid" />
        </div>
        </div>
     </div>
