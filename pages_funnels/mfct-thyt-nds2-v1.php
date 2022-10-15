@@ -329,6 +329,9 @@ Re: Welcome to The M-Factor</p>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
     </div>
     </a>
+	 <div class="text-center mt-2">
+        <a href="https://funnels.liferenu.com/news/681/mfct-oc-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+    </div>
 <div class=" pt-5">
 <h3 class="text-center">You'll Save On Thyrozine Month After Month</h3>
 <p class="text-left">After the trial period, every month, we’ll send you a new bottle of THYROZINE so you can continue to keep your metabolism revved up without any interruption. The monthly subscription is just $49 plus $4.95 shipping and handling.</p>
@@ -363,7 +366,9 @@ Re: Welcome to The M-Factor</p>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
                 </div>
                 </a>
-              
+               <div class="text-center mt-2">
+        <a href="https://funnels.liferenu.com/news/681/mfct-oc-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+    </div>
             </div>
         </div>
     </div>
