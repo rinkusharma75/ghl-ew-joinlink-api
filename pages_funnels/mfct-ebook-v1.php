@@ -271,7 +271,7 @@ font-size: 24px;
 .dreams {
     font-size: 28px;
     font-weight: 900;
-    color: #cc0000;
+    color: #cc0000 !important;
     font-family: "Fjalla One", Helvetica, sans-serif !important;
 }
 
@@ -297,6 +297,10 @@ font-size: 24px;
 	font-family: fantasy;
 	color: rgb(204, 0, 0);
 }
+	.cross-icon-cls
+	{
+		color:rgb(228, 59, 44);
+	}
 
 .look {
 	width: 40%;
@@ -1104,11 +1108,11 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p class="lead">…and I know that’s true…</p>
 <p class="lead">Because it changed everything for me.</p>
 <p class="lead font-styles">The M-Factor <b class="text-decoration-underline">model allowed me to get rid of 99% of all the BS</b> that I hated when it comes to losing weight, building muscle and getting healthy…</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> Like having to starve and deprive yourself of your favorite foods</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> Being constantly hungry as you fight of insatiable cravings</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> Having to deal with mood swings (being hangry) </p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> Sacrificing your social life to avoid temptation</p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Wrong" title="Wrong" width="30" height="30"> Falling off the wagon and having to start all over again</p>	
+<p><i class="fa fa-times-circle cross-icon-cls"></i> Like having to starve and deprive yourself of your favorite foods</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> Being constantly hungry as you fight of insatiable cravings</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> Having to deal with mood swings (being hangry) </p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> Sacrificing your social life to avoid temptation</p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> Falling off the wagon and having to start all over again</p>	
 </div>
 <h3 class="dreams text-center text-dangers mt-3">The M-Factor Freed Me From All That And <b class="text-decoration-underline">Allowed Me To</b> Get Into The Best Shape Of My Life After 40!</h3>
 <div class="content">
