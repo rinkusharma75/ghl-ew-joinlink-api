@@ -1448,15 +1448,15 @@ You Can Do This Too...</h3>
 </div>
 <h3 class="dreams text-center text-dangers mt-3">Here's What Else You're Going To Discover In The M-Factor</h3>
 <div class="content">
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>How To Put Your Metabolism On Auto-Pilot</b> So That You'll Never Again Struggle With Your Weight.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>How To Put Your Metabolism On Auto-Pilot</b> So That You'll Never Again Struggle With Your Weight.</p>
 <p class="text-danger">All Explained On Page X</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>The Secret To Melting Away Belly Fat</b> So That You Can Finally Reveal That Lean And Chiseled Mid-Section You've Been Working So Hard On.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>The Secret To Melting Away Belly Fat</b> So That You Can Finally Reveal That Lean And Chiseled Mid-Section You've Been Working So Hard On.</p>
 <p class="text-danger">All Explained On Page X</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>How Adding One Simple Thing To Your Bedtime Routine</b> Can Triple Your Nighttime Fat Loss Allowing You To Wake Up Each Morning Thinner.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>How Adding One Simple Thing To Your Bedtime Routine</b> Can Triple Your Nighttime Fat Loss Allowing You To Wake Up Each Morning Thinner.</p>
 <p class="text-danger">All Explained On Page X</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>The Step-By-Step Process To Reset Your Metabolism After Splurging</b> Going On Vacation Or To A Special Function No Problem Enjoy, This Simple Trick Get's You Back On Track Fast.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>The Step-By-Step Process To Reset Your Metabolism After Splurging</b> Going On Vacation Or To A Special Function No Problem Enjoy, This Simple Trick Get's You Back On Track Fast.</p>
 <p class="text-danger">All Explained On Page X</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>The Little Known Loophole To Marathon Cardio</b> How To Burn More Fat In Less Time With This Little Known Trick.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>The Little Known Loophole To Marathon Cardio</b> How To Burn More Fat In Less Time With This Little Known Trick.</p>
 <p class="text-danger">All Explained On Page X</p>
 <p>We’ll also show you how to consistently make progress towards all of your health and fitness goals regardless of what's going on in your life, how much time you're spending on exercise or what you're eating.</p>
 <p>If the best body you've ever had is what you seek, this is the ultimate guide on how to get it.</p>	
