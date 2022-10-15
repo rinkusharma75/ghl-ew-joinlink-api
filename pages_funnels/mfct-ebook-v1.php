@@ -1181,7 +1181,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p>In fact, my wife Sarah and I along with our team help both women and men all over the world lose fat, build healthy muscle and achieve lean, and fit physique they can be proud of.</p>
 <p>And we help them do it at any age...</p>	
 <p class="look bg-yellow px-2 py-1"><b>Here's a look at me before...</b></p>
-<img src="images/m-fact-06.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-06.webp" alt="Image" title="Image" class="img-fluid">
 <p class="look bg-yellow px-2 py-1 mt-3"><b>And things couldn't be better...</b></p>
 <img src="/img/m-fact-07.webp" alt="Image" title="Image" class="img-fluid mb-3">
 <img src="/img/m-fact-08.jpg" alt="Image" title="Image" class="img-fluid">
