@@ -73,6 +73,11 @@ font-size: 24px;
 	{
 		width:200px;
 	}
+	.rgt-double-arrows
+	{
+		color:rgb(66, 185, 159);
+		margin-right:5px;
+	}
 	
 .width {
 	font-size: 22px;
@@ -1210,10 +1215,10 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <h3 class="dreams text-center text-dangers mt-3">The M-Factor Is One Of The <span class="text-decoration-underline">Most Legitimate</span> And <span class="text-decoration-underline">Easy-To-Use Ways I Know Of To Effortlessly Transform Your Body Into A Work Of Art...</span></h3>
 <div class="content">
 <p>Just think about it: </p>
-<p><img src="images/icons/Web capture_12-10-2022_11593_healthcare.clickfunnels.com.jpeg" alt="Arrow" title="Arrow" width="20" height="20"> <b>Why is it that some people can eat what they want and never gain weight?</b> The answer is they have a faster metabolism.</p>
-<p><img src="images/icons/Web capture_12-10-2022_11593_healthcare.clickfunnels.com.jpeg" alt="Arrow" title="Arrow" width="20" height="20"> <b>Why is there a new diet out every month?</b> Because if diets worked, you'd follow one and get results. </p>
-<p><img src="images/icons/Web capture_12-10-2022_11593_healthcare.clickfunnels.com.jpeg" alt="Arrow" title="Arrow" width="20" height="20"> <b>Why does the weight always come back?</b> Because starving yourself only leads to rebound weight gain, by altering your most important fat burning hormones.</p>
-<p><img src="images/icons/Web capture_12-10-2022_11593_healthcare.clickfunnels.com.jpeg" alt="Arrow" title="Arrow" width="20" height="20"> <b>Why doesn't doing more cardio work?</b> Because, your body was not made to exercise for long periods. It was made to survive so extra cardio can make your body hold onto fat by forcing it into survival mode.</p>
+<p><i class="fa fa-angle-double-right rgt-double-arrows"></i> <b>Why is it that some people can eat what they want and never gain weight?</b> The answer is they have a faster metabolism.</p>
+<p><i class="fa fa-angle-double-right rgt-double-arrows"></i> <b>Why is there a new diet out every month?</b> Because if diets worked, you'd follow one and get results. </p>
+<p><i class="fa fa-angle-double-right rgt-double-arrows"></i> <b>Why does the weight always come back?</b> Because starving yourself only leads to rebound weight gain, by altering your most important fat burning hormones.</p>
+<p><i class="fa fa-angle-double-right rgt-double-arrows"></i> <b>Why doesn't doing more cardio work?</b> Because, your body was not made to exercise for long periods. It was made to survive so extra cardio can make your body hold onto fat by forcing it into survival mode.</p>
 <p>Understanding and applying the M-Factor was the perfect thing for me and I know it will be the perfect thing for you.</p>	
 </div>
 <p class="bg-yellow px-3 py-2"><b>And the best part that attracted me to doing it this way?</b></p>
