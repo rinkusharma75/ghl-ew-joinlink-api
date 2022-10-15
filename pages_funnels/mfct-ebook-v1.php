@@ -75,8 +75,10 @@ font-size: 24px;
 	}
 	.rgt-double-arrows
 	{
-		color:rgb(66, 185, 159);
-		margin-right:5px;
+		color: rgb(66, 185, 159);
+    margin-right: 5px;
+    font-size: 20px;
+    font-weight: 800;
 	}
 	
 .width {
