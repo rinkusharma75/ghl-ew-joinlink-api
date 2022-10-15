@@ -1504,15 +1504,15 @@ You Can Do This Too...</h3>
 <p class="bg-black text-white text-center py-2"><b>Here's What's Included In The Book</b></p>	
 <p class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> Discover The Hidden M-Factor Of Fat Loss And How You Can Use It To Transform Your Metabolism. I Used It To Lose 27 Pounds Of Fat And Get Into The Best Shape Of My Life (After The Age Of 40).</p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
-<p><i class="fa fa-check" aria-hidden="true"></i> The Exact Step-By-Step Process I Use That Allows Me And My Clients To Eat Our Favorite Foods Any Day Of The Week And Still Lose Weight (You'll Never Feel Like You're On A Diet Or That You're Being Deprived Of Anything).</p>
+<p class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i>  The Exact Step-By-Step Process I Use That Allows Me And My Clients To Eat Our Favorite Foods Any Day Of The Week And Still Lose Weight (You'll Never Feel Like You're On A Diet Or That You're Being Deprived Of Anything).</p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="50" height="50"> How To Eat According To Your Own "Food Preferences" In Order To Burn More Fat (Without Having To Fight Off Your Cravings)</p>
+<p class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> How To Eat According To Your Own "Food Preferences" In Order To Burn More Fat (Without Having To Fight Off Your Cravings)</p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="50" height="50"> Why Spending Hours On The Treadmill, Elliptical, Or Stair Master Is The Worst Way To Burn Fat And One Counterintuitive Trick That Will Turn Your Body Into A Fat Burning Furnace (Without Working Up A Single Bead Of Sweat)</p>
+<p  class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> Why Spending Hours On The Treadmill, Elliptical, Or Stair Master Is The Worst Way To Burn Fat And One Counterintuitive Trick That Will Turn Your Body Into A Fat Burning Furnace (Without Working Up A Single Bead Of Sweat)</p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="50" height="50"> My System For Burning Fat 24/7 (That Allows Me To Hit All You Can Eat Buffets On The Weekend Without Gaining An Ounce Of Fat) </p>
+<p  class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> My System For Burning Fat 24/7 (That Allows Me To Hit All You Can Eat Buffets On The Weekend Without Gaining An Ounce Of Fat) </p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="50" height="50"> Why Cutting Out Your Favorite Foods Is The #1 Mistake People Make When Trying To Lose Weight (It Will Actually Make You Fatter In The Long Run) - And How To Enjoy Them Without Gaining Any Extra Pounds.</p>
+<p  class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> Why Cutting Out Your Favorite Foods Is The #1 Mistake People Make When Trying To Lose Weight (It Will Actually Make You Fatter In The Long Run) - And How To Enjoy Them Without Gaining Any Extra Pounds.</p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>	
 </div>
 <a href="#" class="btn btn-dark w-100"><b>Download The M-Factor</b></a>
