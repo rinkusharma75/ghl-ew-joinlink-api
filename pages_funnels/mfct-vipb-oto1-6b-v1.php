@@ -393,7 +393,7 @@ background-color: rgb(0, 0, 0);
     </div>
     </a>
     <div class="text-center mt-2">
-        <a href="" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+        <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
 </div>
 <img src="/img/m-fact-multi-bottle.webp" alt="" class="img-fluid mb-3 mt-3">
@@ -430,7 +430,7 @@ background-color: rgb(0, 0, 0);
               
             </div>
             <div class="text-center mt-4">
-                <a href="" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+                <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
             </div>
         </div>
     </div>
