@@ -1957,7 +1957,7 @@ Oct 13, 2022</h3>
 <div class="row">
 <div class="col-md-4">
 <div class="text-center mt-2">
-<img src="images/main-product.webp" alt="Image" title="Image" class="main">	
+<img src="/img/m-fact-main-product.webp" alt="Image" title="Image" class="main">	
 </div>	
 </div>
 <div class="col-md-4">
