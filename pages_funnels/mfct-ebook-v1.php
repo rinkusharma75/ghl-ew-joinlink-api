@@ -6,6 +6,9 @@
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css");
 @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css");
 
+	html {
+  scroll-behavior: smooth;
+}
 	body
 	{
 		
@@ -793,7 +796,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <p class="text-center text-white lead"><b>The Best Part Is That You Don't Have To Give Up Your Favorite Foods, Sacrifice Your Social Life Or Do Even One<br>More Minute Of Cardio...</b></p>
 <p class="text-center text-white lead"><b>As Long As You Follow The 5 Simple Rules That I Call The M-Factor You'll Soon Have The Body Of Your Dreams.</b></p>	
 </div>
-<div class="row">
+<div class="row" id="scroll-order">
 <div class="col-md-8">
 <div class="mt-3">
 <iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d"  class="hero-sec-video" frameborder="0" allowfullscreen></iframe>
