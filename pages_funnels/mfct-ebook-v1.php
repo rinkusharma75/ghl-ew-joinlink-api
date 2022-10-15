@@ -772,7 +772,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <p class="lead text-white text-decoration-underline">Here's how it works:</p>	
 </div>
 <div class="text-center">
-<img src="images/icons/02.webp" alt="Here's how it works" title="Here's how it works" class="img-fluid">
+<img src="/img/factor-shortcut.webp" alt="Here's how it works" title="Here's how it works" class="img-fluid">
 </div>
 </div>
 <div class="col-md-4">
