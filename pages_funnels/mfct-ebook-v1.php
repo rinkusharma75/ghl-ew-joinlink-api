@@ -91,6 +91,11 @@ font-size: 24px;
 	font-weight: 600;
 	color: rgb(255, 211, 0);
 }
+	.stpp-para
+	{
+		    font-size: 20px;
+		    font-weight: 700;
+	}
 
 .video-js {
 	width: 100%;
@@ -1083,12 +1088,12 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p>And you can BET...</p>
 <p>This M-Factor model is unlike any method you heard of before…</p>
 <p>…This is something completely different, because…</p>
-<p>We don’t focus on hard to stick to diets that challenge your willpower</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="40" height="40"> We don’t focus on intense or grueling workouts</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="40" height="40"> We don’t focus on doing hours of boring cardio</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="40" height="40"> We don’t focus on carbs, calories or fat intake</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="40" height="40"> We don't make you give up foods you love</p>
-<p>In fact: we rarely (if ever) tell anyone to give up any of their favorite foods at all.</p>	
+<p class="stpp-para"><i class="fa fa-check" class="stp-checks" aria-hidden="true"></i> We don’t focus on hard to stick to diets that challenge your willpower</p>
+<p class="stpp-para"><i class="fa fa-check" class="stp-checks" aria-hidden="true"></i>  We don’t focus on intense or grueling workouts</p>
+<p class="stpp-para"><i class="fa fa-check" class="stp-checks" aria-hidden="true"></i>  We don’t focus on doing hours of boring cardio</p>
+<p class="stpp-para"><i class="fa fa-check" class="stp-checks" aria-hidden="true"></i>  We don’t focus on carbs, calories or fat intake</p>
+<p class="stpp-para"><i class="fa fa-check" class="stp-checks" aria-hidden="true"></i>  We don't make you give up foods you love</p>
+<p class="stpp-para">In fact: we rarely (if ever) tell anyone to give up any of their favorite foods at all.</p>	
 </div>
 <h3 class="dreams text-center text-danger mt-3">Instead We Tap Into The M-Factor Hidden Deep Inside Your Metabolism That Let's You Eat Any Type Of Food You Want, And Still Burn Loads Of Fat...</h3>
 <div class="content">
