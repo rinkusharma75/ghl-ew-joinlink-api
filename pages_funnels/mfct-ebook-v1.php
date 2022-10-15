@@ -276,7 +276,11 @@ font-size: 24px;
 	font-size: 14px;
 	background-color: rgb(255, 168, 3);
 }
-
+.hero-sec-video
+	{
+		width:100%;
+		height:450px;
+	}
 .leads {
 	font-size: 1.25rem;
     font-weight: 600;
@@ -713,7 +717,11 @@ a {
 .footer-contents {
     font-size: 9px;
 }
-	
+	.hero-sec-video
+	{
+		width:100%;
+		height:250px;
+	}
 }
 </style>
 <section class="bg-black">
@@ -740,8 +748,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row">
 <div class="col-md-8">
 <div class="mt-3">
-<video id="my-video" class="video-js" controls preload="auto" poster="https://i.vimeocdn.com/video/847130226-e5cc383eb99b1340b81a509eccb5fc4e6edb047adf589687ce58d29d1ca76c89-d?mw=800&mh=449">
-<source src="https://cdn.plyr.io/static/demo/View_From_A_Blue_Moon_Trailer-1080p.mp4" type="video/mp4">
+<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d"  class="hero-sec-video" frameborder="0" allowfullscreen></iframe>
 </video>	
 </div>
 <p class="text-center text-white pt-3">Hit Play On The Video</p>
