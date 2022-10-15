@@ -351,6 +351,10 @@ Re: Welcome to The M-Factor</p>
         <span class="elButtonSub">Clicking this will add $59 to your order</span>
     </div>
     </a>
+	 <div class="text-center mt-2">
+        <a href="https://funnels.liferenu.com/news/681/mfct-prot-ds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+    </div>
+  
 <div class="pt-5">
 <h3 class="text-center ">Get Two Powerful Protein Sources For The Price Of One</h3>
 <p>You can now try PROLEAN and LIFE AMINOS for just $59. Each product sells separately on our website for $59, but you can get a 30-day supply of both for just $59. You get two products for the price of one. </p>
@@ -384,7 +388,10 @@ Re: Welcome to The M-Factor</p>
         <span class="elButtonSub">Clicking this will add $59 to your order</span>
                 </div>
                 </a>
-              
+               <div class="text-center mt-2">
+        <a href="https://funnels.liferenu.com/news/681/mfct-prot-ds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+    </div>
+  
             </div>
         </div>
     </div>
