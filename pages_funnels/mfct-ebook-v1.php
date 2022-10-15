@@ -269,8 +269,10 @@ font-size: 24px;
 }
 
 .dreams {
-	font-family: fantasy;
-	font-size: 2rem;
+    font-size: 28px;
+    font-weight: 900;
+    color: #cc0000;
+    font-family: "Fjalla One", Helvetica, sans-serif !important;
 }
 
 .font-styles {
