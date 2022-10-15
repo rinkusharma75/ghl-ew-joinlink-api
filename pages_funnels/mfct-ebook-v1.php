@@ -1337,10 +1337,10 @@ My Fitness Transformation</h3>
 <p>And by following this strategy - you are actually sabotaging your efforts by:</p>	
 </div>
 <div class="content">
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Image" title="Image" width="20" height="20"> <b>Resisting your cravings - Did you know that by resisting your cravings you're actually sabotaging your hunger hormones?</b></p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Image" title="Image" width="20" height="20"> <b>Limiting your calories - The human body was designed to survive and any threat to its existence is met with resistance.</b></p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Image" title="Image" width="20" height="20"> <b>Assuming that dieting is a long term solution - Diets can work in the short term. However, long-term they always fail.</b></p>
-<p><img src="images/icons/Web capture_11-10-2022_18856_healthcare.clickfunnels.com.jpeg" alt="Image" title="Image" width="20" height="20"> <b>Increasing both the frequency and the duration of your workouts -  This is a recipe for disaster, working out longer and harder almost always leads to burnout, injuries and causes your body to resist.</b></p>	
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Resisting your cravings - Did you know that by resisting your cravings you're actually sabotaging your hunger hormones?</b></p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Limiting your calories - The human body was designed to survive and any threat to its existence is met with resistance.</b></p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Assuming that dieting is a long term solution - Diets can work in the short term. However, long-term they always fail.</b></p>
+<p><i class="fa fa-times-circle cross-icon-cls"></i> <b>Increasing both the frequency and the duration of your workouts -  This is a recipe for disaster, working out longer and harder almost always leads to burnout, injuries and causes your body to resist.</b></p>	
 </div>
 <div class="content">
 <p>This sort of approach requires a lot of time and a lot of energy.</p>
