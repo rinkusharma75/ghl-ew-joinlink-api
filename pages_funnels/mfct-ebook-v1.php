@@ -37,6 +37,11 @@
 	font-style: italic;
 	text-decoration: underline;
 }
+	.line-w-cls
+	{
+		width:150px;
+		height:20px;
+	}
 
 .yellow {
 	font-weight: 600;
@@ -708,9 +713,9 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="col-md-4">
 <div class="text-center bg-white px-3 py-3 mt-3">
 <h4>Only A Few Days Left</h4>
-<img src="/img/m-fact-line.webp" alt="Line" title="Line" width="150" height="20">
+<img src="/img/m-fact-line.webp" alt="Line" title="Line"  class="line-w-cls" />
 <div class="w-100 bg-dangerss py-2 mt-3">This Offer Expires By Oct 13, 2022</div>
-<img src="images/01.webp" alt="Main Product" title="Main Product" class="img-fluid">
+<img src="/img/m-fact-01.webp" alt="Main Product" title="Main Product" class="img-fluid">
 </div>	
 <div class="bg-white px-3">
 <div class="text-danger h4">Only $5.00 Today</div>
