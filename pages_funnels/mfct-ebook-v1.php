@@ -51,6 +51,10 @@
 		width:150px;
 		height:20px;
 	}
+	.arrow-width-cls
+	{
+		width:20px;
+	}
 
 .yellow {
 	font-weight: 600;
@@ -779,7 +783,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>	
 </div>	
 <div class="col-10">
@@ -793,7 +797,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -804,7 +808,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -815,7 +819,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -826,7 +830,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -837,7 +841,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -848,7 +852,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -859,7 +863,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -870,7 +874,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -881,7 +885,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -892,7 +896,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -903,7 +907,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
@@ -914,7 +918,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="row pt-3">
 <div class="col-2">
 <div class="text-center">
-<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" width="20" height="20">	
+<img src="/img/m-fact-next.png" alt="Arrow" title="Arrow" class="arrow-width-cls">	
 </div>
 </div>	
 <div class="col-10">
