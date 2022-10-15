@@ -41,6 +41,10 @@ font-size: 24px;
     font-weight: normal;
     color: #000;
 }
+	.grn-checks
+	{
+		    color: rgb(66, 185, 85);
+	}
 	
 	.chk-pp
 	{
@@ -1432,11 +1436,11 @@ You Can Do This Too...</h3>
 </div>
 <h3 class="dreams text-center text-dangers mt-3">Here’s The Exact FIVE Step System Revealed In The M-Factor Book For Optimizing Your Metabolism, Losing Weight And Achieving The Body Of Your Dreams...</h3>
 <div class="content">
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>Step 1 - Reactivate Your BioThermal Switch</b> - The BioThermal Switch is your innate ability to burn fight through what's called thermoregulation. Have you ever seen butter melt in a hot pan? Well, that's what activating the BioThermal Switch does to those stubborn pockets of fat all around your body. Inside the M-Factor you'll discover a simple way to turn yours on and turn it up.</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>Step 2 - Optimize Your Testosterone</b> - Most people don't realize it, but the key driver behind optimal metabolic health for both men and women is testosterone. Each requires a little different approach and I explain all of that inside the M-Factor.</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>Step 3 - Accelerate Nighttime Fat Loss</b> - One of my biggest Aha moments came when I discovered that most of our fat loss occurs at night through a process called fatty acid oxidation. Maximizing this process at night is the key to waking up lean. The M-Factor shows you how.</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>Step 4 - Reset Your Thyroid Hormones</b> - You probably already know that thyroid hormones are key to a fast and efficient metabolism. The problem is even when thyroid hormones are abundant converting the inactive thyroid hormones into the active forms can be a bit challenging. There's also something called thyroid resistance that can sabotage all of your efforts. I explain what it is and how to fix it inside the M-Factor.</p>
-<p><img src="images/icons/Web capture_11-10-2022_175310_healthcare.clickfunnels.com.jpeg" alt="Check" title="Check" width="20" height="20"> <b>Step 5 - Turn On Your Metabolic Master Switch</b> - Much like the BioThermal Switch the Metabolic Master Switch plays a major role in weight loss. But instead of burning fat by generating heat, the Metabolic Master Switch facilitates the release of fat so that it can then be burned for energy. The M-Factor accelerates this process.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>Step 1 - Reactivate Your BioThermal Switch</b> - The BioThermal Switch is your innate ability to burn fight through what's called thermoregulation. Have you ever seen butter melt in a hot pan? Well, that's what activating the BioThermal Switch does to those stubborn pockets of fat all around your body. Inside the M-Factor you'll discover a simple way to turn yours on and turn it up.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>Step 2 - Optimize Your Testosterone</b> - Most people don't realize it, but the key driver behind optimal metabolic health for both men and women is testosterone. Each requires a little different approach and I explain all of that inside the M-Factor.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>Step 3 - Accelerate Nighttime Fat Loss</b> - One of my biggest Aha moments came when I discovered that most of our fat loss occurs at night through a process called fatty acid oxidation. Maximizing this process at night is the key to waking up lean. The M-Factor shows you how.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>Step 4 - Reset Your Thyroid Hormones</b> - You probably already know that thyroid hormones are key to a fast and efficient metabolism. The problem is even when thyroid hormones are abundant converting the inactive thyroid hormones into the active forms can be a bit challenging. There's also something called thyroid resistance that can sabotage all of your efforts. I explain what it is and how to fix it inside the M-Factor.</p>
+<p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>Step 5 - Turn On Your Metabolic Master Switch</b> - Much like the BioThermal Switch the Metabolic Master Switch plays a major role in weight loss. But instead of burning fat by generating heat, the Metabolic Master Switch facilitates the release of fat so that it can then be burned for energy. The M-Factor accelerates this process.</p>
 <p class="font-styles"><b>Those are the FIVE steps to optimizing your ability to burn fat, build muscle and reverse the aging process.</b></p>
 <p>And they're all revealed inside the pages of the M-Factor ebook in step-by-step detail.</p>
 <p>Making it a counterintuitive approach to losing weight, gaining muscle, exploding your energy, increasing your stamina and aging in reverse for the person that seeks to have the body of their dreams at any age.</p>
