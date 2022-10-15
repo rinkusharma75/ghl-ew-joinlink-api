@@ -1018,7 +1018,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p>After all, you can’t believe everything you read on the internet :-)</p>	
 <div class="contents text-center text-dangers">
 <h3>So Let Me Prove It To You</h3>
-<img src="/img/m-fact-line.webp" alt="Line" title="Line" width="200" height="20">
+<img src="/img/m-fact-line.webp" alt="Line" title="Line"  class="line-w-cls">
 <h5 class="read bg-yellow text-black text-left px-3 py-2 mt-5">But first, read this disclaimer:</h5>
 </div>
 <div class="content">
