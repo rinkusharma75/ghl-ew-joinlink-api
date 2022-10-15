@@ -38,6 +38,12 @@ font-size: 24px;
 		margin-right:10px;
 		color:rgb(66, 185, 85);
 	}
+	.faq-right-cls
+	{
+		    display: flex;
+    align-items: center;
+    font-size: 24px;
+	}
 
 .grey {
 	background-color: rgb(23, 23, 23);
@@ -1538,27 +1544,27 @@ You Can Do This Too...</h3>
 <hr>
 <a href="#" class="btn btn-dark w-100"><b>Frequently Asked Questions</b></a>
 <div class="pt-3">
-<h4><i class="fa fa-question-circle" aria-hidden="true"></i>&nbsp;Who is this for?</h4>
+<h4 class="faq-right-cls"><i class="fa fa-question-circle" aria-hidden="true"></i> Who is this for?</h4>
 <p class="content">The M-Factor is for anyone looking to lose weight, add muscle, increase their energy, boost their health and age slowly.</p>	
 </div>
 <div class="pt-3">
-<h4><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> What is The M-Factor?</h4>
+<h4 class="faq-right-cls"><i class="fa fa-question-circle" aria-hidden="true"></i> What is The M-Factor?</h4>
 <p class="content">M-Factor stands for Metabolic Factor and it's when your most important fat burning hormones are in perfect balance. When optimized these hormones create an environment where less work equal greater results.</p>	
 </div>
 <div class="pt-3">
-<h4><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> I want this, what exactly am I getting?</h4>
+<h4 class="faq-right-cls"><i class="fa fa-question-circle" aria-hidden="true"></i> I want this, what exactly am I getting?</h4>
 <p class="content">You're get the complete M-Factor eBook plus 5 bonus chapters. You're also getting 6 additional eBooks all designed to compliment the M-Factor.</p>	
 </div>
 <div class="pt-3">
-<h4><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> How is this different than all the other stuff out there?</h4>
+<h4 class="faq-right-cls"><i class="fa fa-question-circle" aria-hidden="true"></i> How is this different than all the other stuff out there?</h4>
 <p class="content">The M-Factor is not just another diet or exercise program. Instead, it's metabolic optimization. When fully engaged the M-Factor gives you lasting results regardless of what you're eating or how much you exercise.</p>	
 </div>
 <div class="pt-3">
-<h4><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> Do you offer more in depth help?</h4>
+<h4 class="faq-right-cls"><i class="fa fa-question-circle" aria-hidden="true"></i> Do you offer more in depth help?</h4>
 <p class="content">We do! If you're impressed by what you find inside the M-Factor there are numerous ways we can work together to dial in your fitness and help achieve all of your goals even faster.</p>	
 </div>
 <div class="pt-3">
-<h4><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> Is there a guarantee?</h4>
+<h4 class="faq-right-cls"><i class="fa fa-question-circle" aria-hidden="true"></i>Is there a guarantee?</h4>
 <p class="content">Absolutely! Read the M-Factor cover to cover and all the bonuses too. If you don't find it incredibly informative and life changing just let us know within 30 days. I'll even let you keep the book and all the bonuses.</p>	
 </div>
 <hr>
