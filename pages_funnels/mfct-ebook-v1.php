@@ -1180,9 +1180,9 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p>I’m a 40+ masters physique competitor but you don’t need to be a fitness competitor to get into the best shape of your life even if you are over 40 like me.</p> 
 <p>In fact, my wife Sarah and I along with our team help both women and men all over the world lose fat, build healthy muscle and achieve lean, and fit physique they can be proud of.</p>
 <p>And we help them do it at any age...</p>	
-<p class="look bg-yellow px-2 py-1"><b>Here's a look at me before...</b></p>
+<p class="look bg-yellow px-2 py-1 mt-5 mb-5"><b>Here's a look at me before...</b></p>
 <img src="/img/m-fact-06.webp" alt="Image" title="Image" class="img-fluid">
-<p class="look bg-yellow px-2 py-1 mt-3"><b>And things couldn't be better...</b></p>
+<p class="look bg-yellow px-2 py-1 mt-5 mb-5"><b>And things couldn't be better...</b></p>
 <img src="/img/m-fact-07.webp" alt="Image" title="Image" class="img-fluid mb-3">
 <img src="/img/m-fact-08.jpg" alt="Image" title="Image" class="img-fluid">
 <p class="look bg-yellow px-2 py-1 mt-3"><b>And my results just keep getting better.</b></p>
