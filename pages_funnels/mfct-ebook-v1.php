@@ -1522,7 +1522,7 @@ You Can Do This Too...</h3>
 <p>(Save $32.00 today)</p>
 <p>Download The eBook For <span class="text-decoration-line-through">$37</span> Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
 <p class="text-success">Available For Instant Download</p>
-<a href="#submit-form" class="elButton elButtonSize1 elButtonColor1 elButtonRounded elButtonPadding2 elBtnVP_10 elBtnHP_25 elButtonShadowN1 elButtonNoShadow elButtonFull elButtonTxtColor3 mfs_22 ea-buttonRocking elButtonCorner0 elBTN_b_0" style="color: rgb(0, 40, 63); background: rgb(255, 169, 0); font-size: 22px;" rel="noopener noreferrer" id="undefined-668-496-1044-498-892-160" data-previous-content="<span class=&quot;elButtonMain&quot;><i class=&quot;fa_prepended fa fa-angle-right&quot;></i>Go To Step #2 </span><span class=&quot;elButtonSub&quot; style=&quot;font-size: 14px;&quot;>Get Your eBook Now!</span>" data-href-original="#submit-form"><span class="elButtonMain">Download eBook Now! <img src="images/icons/Web capture_12-10-2022_1032_healthcare.clickfunnels.com.jpeg" alt="Cursor" title="Cursor" width="20" height="25"></span><span class="elButtonSub" style="font-size: 14px;">Backed By Our 30 Day 100% Money Back Guarantee</span></a>
+<a href="#submit-form" class="elButton elButtonSize1 elButtonColor1 elButtonRounded elButtonPadding2 elBtnVP_10 elBtnHP_25 elButtonShadowN1 elButtonNoShadow elButtonFull elButtonTxtColor3 mfs_22 ea-buttonRocking elButtonCorner0 elBTN_b_0" style="color: rgb(0, 40, 63); background: rgb(255, 169, 0); font-size: 22px;" rel="noopener noreferrer" id="undefined-668-496-1044-498-892-160" data-previous-content="<span class=&quot;elButtonMain&quot;><i class=&quot;fa_prepended fa fa-angle-right&quot;></i>Go To Step #2 </span><span class=&quot;elButtonSub&quot; style=&quot;font-size: 14px;&quot;>Get Your eBook Now!</span>" data-href-original="#submit-form"><span class="elButtonMain">Download eBook Now! <i class="fa fa-mouse-pointer" aria-hidden="true"></i></span><span class="elButtonSub" style="font-size: 14px;">Backed By Our 30 Day 100% Money Back Guarantee</span></a>
 <div class="text-center pt-3">
 <a href="#">Click Here To Get Your eBook</a>	
 </div>
@@ -1538,7 +1538,7 @@ You Can Do This Too...</h3>
 <hr>
 <a href="#" class="btn btn-dark w-100"><b>Frequently Asked Questions</b></a>
 <div class="pt-3">
-<h4><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> Who is this for?</h4>
+<h4><i class="fa fa-question-circle" aria-hidden="true"></i>&nbsp;Who is this for?</h4>
 <p class="content">The M-Factor is for anyone looking to lose weight, add muscle, increase their energy, boost their health and age slowly.</p>	
 </div>
 <div class="pt-3">
