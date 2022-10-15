@@ -1464,7 +1464,7 @@ You Can Do This Too...</h3>
 </div>
 <h3 class="dreams text-center text-dangers mt-3">This Won’t Last Long</h3>
 <div class="text-center">
-<img src="/img/m-fact-line.webp" alt="Image" title="Image" width="200" height="20">	
+<img src="/img/m-fact-line.webp" alt="Image" title="Image"  class="line-w-cls">	
 </div>
 <div class="content">
 <p class="text-decoration-underline font-styles">The truth is...</p>
