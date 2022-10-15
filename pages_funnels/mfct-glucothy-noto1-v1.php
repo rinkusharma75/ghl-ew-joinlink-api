@@ -358,6 +358,9 @@ Re: Welcome to The M-Factor<br> </p>
         <span class="elButtonSub">Clicking this will add $49 to your order</span>
     </div>
     </a>
+	 <div class="text-center mt-2">
+        <a href="https://funnels.liferenu.com/news/681/mfct-thyt-nds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+    </div>
 <div class="text-center pt-5">
 <h3>100% Guaranteed</h3>
 </div>
@@ -390,7 +393,9 @@ Re: Welcome to The M-Factor<br> </p>
         <span class="elButtonSub">Clicking this will add $49 to your order</span>
                 </div>
                 </a>
-              
+               <div class="text-center mt-2">
+        <a href="https://funnels.liferenu.com/news/681/mfct-thyt-nds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+    </div>
             </div>
         </div>
     </div>
