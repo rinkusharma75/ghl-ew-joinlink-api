@@ -1894,29 +1894,29 @@ Oct 13, 2022</h3>
 <div class="row pt-5">
 <div class="col-md-6">
 <div class="content">
-<p><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> I want this, what exactly am I getting?</p>	
+<p><i class="fa fa-question-circle" aria-hidden="true" class="ques-mark-icon"></i>I want this, what exactly am I getting?</p>	
 <p>You're get the complete M-Factor eBook plus 5 bonus chapters. You're also getting 6 additional eBooks all designed to compliment what you'll discover inside the M-Factor.</p>
 </div>	
 <div class="content">
-<p><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> Do you offer more in depth help?</p>	
+<p><i class="fa fa-question-circle" aria-hidden="true" class="ques-mark-icon"></i> Do you offer more in depth help?</p>	
 <p>We do! If you're impressed by what you find inside the M-Factor there are numerous ways we can work together to dial in your fitness and help achieve all of your goals even faster.</p>
 </div>
 <div class="content">
-<p><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> Who is this for?</p>	
+<p><i class="fa fa-question-circle" aria-hidden="true" class="ques-mark-icon"></i> Who is this for?</p>	
 <p>The M-Factor is for anyone looking to lose weight, add muscle, increase their energy, boost their health and age slowly. </p>
 </div>
 </div>
 <div class="col-md-6">
 <div class="content">
-<p><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> What is M-Factor?</p>	
+<p><i class="fa fa-question-circle" aria-hidden="true" class="ques-mark-icon"></i> What is M-Factor?</p>	
 <p>M-Factor stands for Metabolic Factor and it's when your most important fat burning hormones are in perfect balance. When optimized these hormones create an environment where less work equal greater results. </p>
 </div>	
 <div class="content">
-<p><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> How is this different than all the other stuff out there?</p>	
+<p><i class="fa fa-question-circle" aria-hidden="true" class="ques-mark-icon"></i> How is this different than all the other stuff out there?</p>	
 <p>The M-Factor is not just another diet or exercise program. Instead, it's metabolic optimization. When fully engaged the M-Factor gives you lasting results regardless of what you're eating or how much you exercise.</p>
 </div>	
 <div class="content">
-<p><img src="images/icons/Web capture_12-10-2022_104233_healthcare.clickfunnels.com.jpeg" alt="Question" title="Question" width="30" height="30"> Is there a guarantee?</p>	
+<p><i class="fa fa-question-circle" aria-hidden="true" class="ques-mark-icon"></i> Is there a guarantee?</p>	
 <p>Absolutely! Read the M-Factor cover to cover and all the bonuses too. If you don't find it incredibly informative and life changing just let us know within 30 days. I even let you keep the book and all the bonuses.</p>
 </div>	
 </div>
