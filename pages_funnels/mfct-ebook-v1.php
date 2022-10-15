@@ -293,6 +293,11 @@ font-size: 24px;
 .read {
 	width: 44%;
 }
+	.few-txtt
+	{
+		    font-size: 28px;
+    color: rgb(0, 0, 0);
+	}
 
 .dreams {
     font-size: 28px;
@@ -806,7 +811,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 </div>
 <div class="col-md-4">
 <div class="text-center bg-white px-3 py-3 mt-3">
-<h4>Only A Few Days Left</h4>
+<h4 class="few-txtt">Only A Few Days Left</h4>
 <img src="/img/m-fact-line.webp" alt="Line" title="Line"  class="line-w-cls" />
 <div class="w-100 bg-dangerss py-2 mt-3">This Offer Expires By Oct 13, 2022</div>
 <img src="/img/m-fact-01.webp" alt="Main Product" title="Main Product" class="img-fluid">
