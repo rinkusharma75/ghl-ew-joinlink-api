@@ -19,7 +19,15 @@
 	padding: 40px;
 	margin: 0;
 }
-
+.content {
+    padding: initial;
+    border-radius: initial;
+    box-shadow: none;
+    background: initial;
+    position: unset;
+    z-index: unset;
+}
+	
 .width {
 	font-size: 22px;
 	margin: 0 240px;
