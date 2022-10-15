@@ -27,6 +27,12 @@ font-size: 24px;
     margin-right: 10px;
 	}
 	
+	.lead {
+    font-size: 20px;
+    font-weight: normal;
+    color: #000;
+}
+	
 	.chk-pp
 	{
 		   font-size: 20px;
