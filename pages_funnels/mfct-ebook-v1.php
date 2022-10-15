@@ -1574,7 +1574,7 @@ In The World</h2>
 <div class="row">
 <div class="col-3">
 <div class="text-center">
-<img src="images/icons/guarantee.png" alt="Image" title="Image" class="guarantee">	
+<img src="/img/m-fact-guarantee.webp" alt="Image" title="Image" class="guarantee">	
 </div>	
 </div>
 <div class="col-9 px-3">
@@ -1600,7 +1600,7 @@ In The World</h2>
 </div>
 <div class="bg-black text-white text-center pt-3 pb-3">
 <h3>This Offer Expires On<br>
-Oct 13, 2022</h3>	
+Oct 20, 2022</h3>	
 </div>
 <div class="shadow pt-3 pb-3">
 <div class="text-center">
