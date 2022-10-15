@@ -20,6 +20,11 @@
 	{
 		font-size:20px;
 	}
+	.stpp-para .fa-check
+	{
+		color:rgb(66, 185, 85);
+		margin-right:8px;
+	}
 
 .nav-link {
 	color: #fff;
