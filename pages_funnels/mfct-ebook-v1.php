@@ -1962,7 +1962,7 @@ Oct 13, 2022</h3>
 </div>
 <div class="col-md-4">
 <div class="ebooks text-center px-5 py-2 mt-3">
-<a href="#" class="text-white text-decoration-none"><b>Download eBook Now!</b> <img src="images/icons/Web capture_12-10-2022_192916_healthcare.clickfunnels.com.jpeg" alt="Cursor" title="Cursor" width="30" height="30"><br> 30 Day Money Back Guarantee</a>	
+<a href="#" class="text-white text-decoration-none"><b>Download eBook Now!</b> <i class="fa fa-mouse-pointer" aria-hidden="true"></i><br> 30 Day Money Back Guarantee</a>	
 </div>	
 </div>
 <div class="col-md-4">
