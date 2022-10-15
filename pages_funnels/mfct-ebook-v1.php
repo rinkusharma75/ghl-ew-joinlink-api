@@ -1123,7 +1123,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p class="stpp-para"><i class="fa fa-check" class="stp-checks" aria-hidden="true"></i>  We don’t focus on doing hours of boring cardio</p>
 <p class="stpp-para"><i class="fa fa-check" class="stp-checks" aria-hidden="true"></i>  We don’t focus on carbs, calories or fat intake</p>
 <p class="stpp-para"><i class="fa fa-check" class="stp-checks" aria-hidden="true"></i>  We don't make you give up foods you love</p>
-<p class="stpp-para">In fact: we rarely (if ever) tell anyone to give up any of their favorite foods at all.</p>	
+<p class="stpp-para pt-4 pb-4">In fact: we rarely (if ever) tell anyone to give up any of their favorite foods at all.</p>	
 </div>
 <h3 class="dreams text-center text-danger mt-3">Instead We Tap Into The M-Factor Hidden Deep Inside Your Metabolism That Let's You Eat Any Type Of Food You Want, And Still Burn Loads Of Fat...</h3>
 <div class="content">
