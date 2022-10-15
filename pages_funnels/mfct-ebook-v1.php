@@ -327,7 +327,7 @@ font-size: 24px;
 	}
 
 .look {
-	width: 40%;
+	width: 50%;
 }
 
 .bg-face {
