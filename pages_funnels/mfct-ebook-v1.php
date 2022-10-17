@@ -1869,6 +1869,15 @@ You Can Do This Too...</h3>
 	<img src="/img/m-fact-side-girl.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 	
 	
+	<div class="content mt-5">
+	<p class="bg-black text-white text-center py-2"><b>Video Testimonials</b></p>
+	</div>
+	
+	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="230" frameborder="0" allowfullscreen></iframe>
+	
+	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="230" frameborder="0" allowfullscreen></iframe>
+	
+	
 </div>
 </div>
 </div>
