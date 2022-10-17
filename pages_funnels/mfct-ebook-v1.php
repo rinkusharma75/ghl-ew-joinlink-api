@@ -823,6 +823,9 @@ a {
 		width:100%;
 		height:250px;
 	}
+	.just-rel-txt {
+    font-size: 30px;
+}
 }
 </style>
 
