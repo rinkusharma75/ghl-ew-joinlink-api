@@ -1725,14 +1725,38 @@ You Can Do This Too...</h3>
 	<p class="bg-black text-white text-center py-2"><b>Included Bonuses</b></p>
 	</div>
 	
-	<div class="row pt-3">
-<div class="col-2">
+	<div class="row pt-3 .incl-heading">
+<div class="col-3">
 <div class="text-center">
-<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="arrow-width-cls">	
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
 </div>
 </div>	
-<div class="col-10">
+<div class="col-9">
 <h5>Bonus Chapter #1</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
+	
+	<div class="row pt-3 .incl-heading">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus Chapter #2</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
+	
+	<div class="row pt-3 .incl-heading">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus Chapter #3</h5>
 <p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
 </div>
 </div>
