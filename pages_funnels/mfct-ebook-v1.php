@@ -841,7 +841,7 @@ $ProdImg1 = CDN . '/img/m-factor-main-ebook-img.png';
 <div class="width bg-black text-white text-center py-2">
 For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Younger</b>	
 </div>	
-<div class="content">
+<div class="contentt">
 <p class="text-center text-white display-6 pt-3 just-rel-txt">"Just Released Book Reveals The <b class="yellow">New Science Backed Way</b> To Burn Fat By Optimizing Your Metabolism <b class="yellow text-decoration-underline">Without Harsh, OR Hard To Stick To Diets Or Exhaustive Exercise.</b>"</p>
 <p class="text-center text-white lead"><b>And This New Way of Fat Loss And Getting Into Shape Has NOTHING To Do With Keto, Paleo, Atkins Or Any Other Fad Diets.  It's Not<br>About Working Out Any More Than You Already Are Or Even How Old You Are... </b></p>
 <p class="text-center text-white lead"><b>The Best Part Is That You Don't Have To Give Up Your Favorite Foods, Sacrifice Your Social Life Or Do Even One<br>More Minute Of Cardio...</b></p>
