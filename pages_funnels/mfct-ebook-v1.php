@@ -325,13 +325,16 @@ font-size: 24px;
 	.value-txtt strong {
 	
 	font-size: 50px;
-	font-weight: 700;
+    font-weight: 900;
+    font-family: "Fjalla One", Helvetica, sans-serif !important;
+    color: rgb(45, 45, 45);
 }
 
 .values-txtt strong {
 	
 	font-size: 28px;
-	font-weight: 700;
+    font-weight: 800;
+    color: rgb(45, 45, 45);
 }
 
 .elButtonFull {
@@ -664,6 +667,21 @@ color: rgb(0, 40, 63);
     margin: 0;
 }
 	
+	.value-txtt strong {
+	
+	font-size: 30px;
+    font-weight: 900;
+    font-family: "Fjalla One", Helvetica, sans-serif !important;
+    color: rgb(45, 45, 45);
+}
+
+.values-txtt strong {
+	
+	font-size: 20px;
+    font-weight: 800;
+    color: rgb(45, 45, 45);
+}
+	
 .image {
 	width: 300px;
 	height: 300px;
@@ -823,7 +841,7 @@ a {
 
 .faqs {
 	font-family: fantasy;
-	font-size: 20px;
+	font-size: 30px;
 	font-weight: 400;
 }
 
