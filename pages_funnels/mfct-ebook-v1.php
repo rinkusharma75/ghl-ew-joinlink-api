@@ -53,7 +53,10 @@ font-size: 24px;
 	{
 		    color: rgb(66, 185, 85);
 	}
-	
+	.incl-heading h5
+	{
+		font-size:20px;
+	}
 	.chk-pp
 	{
 		   font-size: 20px;
@@ -917,7 +920,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 </div>
 </div>
 <div class="col-md-4">
-<div class="bg-white pt-3 pb-5">
+<div class="bg-white pt-3 pb-5 incl-heading">
 <div class="bg-black text-center text-white mx-3 pt-3 pb-1">
 <h5>INCLUDED WITH YOUR ORDER</h5>	
 </div>
