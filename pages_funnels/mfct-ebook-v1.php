@@ -23,6 +23,10 @@
  
     text-decoration: none;
 }
+	p
+	{
+		font-size:20px;
+	}
 	
 	.content p
 	{
@@ -657,6 +661,10 @@ color: rgb(0, 40, 63);
 	font-size: 18px;
 	
 }
+	p
+	{
+		font-size:18px;
+	}
 	
 .yellows {
     color: rgb(255, 186, 0);
