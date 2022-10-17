@@ -845,7 +845,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <h4 class="few-txtt">Only A Few Days Left</h4>
 <img src="/img/m-fact-line.webp" alt="Line" title="Line"  class="line-w-cls" />
 <div class="w-100 bg-dangerss py-2 mt-3">This Offer Expires By Oct 13, 2022</div>
-<img src="/img/m-fact-01.webp" alt="Main Product" title="Main Product" class="img-fluid">
+<img src="/img/m-factor-main-ebook-img.png" alt="Main Product" title="Main Product" class="img-fluid mt-3 mb-2">
 </div>	
 <div class="bg-white px-3">
 <div class="text-danger h4">Only $5.00 Today</div>
@@ -859,7 +859,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <input type="text" id="fname" placeholder="First Name" name="name" required  class="form-control elInputIEmail elInputIColor elInput elInputBR5 elInputIRight">	
 </div>
 <div class="mb-3">
-<input type="email"  class="form-control elInputIPhone elInputIColor elInput elInputBR5 elInputIRight" id="email" placeholder="Enter email" name="email" required>	
+<input type="email"  class="form-control elInputIPhone elInputIColor elInput elInputBR5 elInputIRight" id="email" placeholder="Enter Email" name="email" required>	
 </div>
 	<input type="submit" class="elButton elButtonSize1 elButtonColor1 elButtonRounded elButtonPadding2 elBtnVP_10 elBtnHP_25 elButtonShadowN1 elButtonNoShadow elButtonFull elButtonTxtColor3 mfs_22 ea-buttonRocking elButtonCorner0 elBTN_b_0" value="Claim Free Bottle">
 
