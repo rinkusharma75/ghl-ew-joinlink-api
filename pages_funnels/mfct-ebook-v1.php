@@ -568,7 +568,7 @@ color: rgb(0, 40, 63);
 }
 
 .half {
-	border-top: 3px solid #000;
+	border-top: 5px solid rgb(45, 45, 45);
 	color: inherit;
     opacity: 1;
 	width: 20%;
@@ -804,6 +804,18 @@ a {
 
 .values {
 	font-family: fantasy;
+	font-size: 17px;
+	font-weight: 400;
+}
+	
+	.value-txtt {
+	
+	font-size: 20px;
+	font-weight: 600;
+}
+
+.values-txtt {
+	
 	font-size: 17px;
 	font-weight: 400;
 }
@@ -2248,8 +2260,9 @@ Oct 20, 2022</h3>
 <section class="pt-5 pb-5">
 <div class="container">
 <div class="text-center">
-<h3 class="value">$194 <span class="text-decoration-underline">Of Actionable Value</span>!</h3>
-<p class="values">(Yours <span class="text-decoration-underline">For FREE</span> When You Get The M-Factor eBook)</p>
+<h3 class="value-textt"><strong> $194 <span class="text-decoration-underline">Of Actionable Value</span>!</strong></h3>
+<p class="values-textt"><strong>(Yours <span class="text-decoration-underline">For FREE</span> When You Get The M-Factor eBook)</strong></p>
+	<hr class="half mt-5 mb-5">
 <a href="#scroll-order" class="download-btn-cls ea-buttonRocking">
 <span class="elButtonMain">Download eBook Now! &ensp;<i class="fa fa-mouse-pointer"></i></span>
 <span class="elButtonSub">Backed by Our 30-Day 100% Money Back Guarantee</span>
@@ -2265,7 +2278,7 @@ Oct 20, 2022</h3>
 <div class="container">
 <div class="text-center">
 <h3 class="faqs">Frequently Asked Questions</h3>
-<hr class="half">
+<hr class="half mt-5">
 </div>
 <div class="row pt-5">
 <div class="col-md-6">
