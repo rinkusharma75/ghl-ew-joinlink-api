@@ -19,6 +19,11 @@
 	* {
 	font-family: 'Roboto', sans-serif;
 }
+	a:focus, a:hover {
+   color: snow;
+    text-decoration: none;
+}
+	
 	.content p
 	{
 		font-size:20px;
