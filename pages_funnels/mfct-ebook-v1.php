@@ -2260,8 +2260,8 @@ Oct 20, 2022</h3>
 <section class="pt-5 pb-5">
 <div class="container">
 <div class="text-center">
-<h3 class="value-textt"><strong> $194 <span class="text-decoration-underline">Of Actionable Value</span>!</strong></h3>
-<p class="values-textt"><strong>(Yours <span class="text-decoration-underline">For FREE</span> When You Get The M-Factor eBook)</strong></p>
+<h3 class="value-txtt"><strong> $194 <span class="text-decoration-underline">Of Actionable Value</span>!</strong></h3>
+<p class="values-txtt"><strong>(Yours <span class="text-decoration-underline">For FREE</span> When You Get The M-Factor eBook)</strong></p>
 	<hr class="half mt-5 mb-5">
 <a href="#scroll-order" class="download-btn-cls ea-buttonRocking">
 <span class="elButtonMain">Download eBook Now! &ensp;<i class="fa fa-mouse-pointer"></i></span>
