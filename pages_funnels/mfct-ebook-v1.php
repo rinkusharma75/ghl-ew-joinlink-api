@@ -367,7 +367,7 @@ font-size: 24px;
 }
 	.faqs-head-cls
 	{
-		font-size: 24px;
+		font-size: 24px  !important;
     font-weight: 700;
     align-items: center;
 	}
