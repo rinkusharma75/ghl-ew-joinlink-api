@@ -873,9 +873,9 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <p class="text-center text-white display-6 pt-3 just-rel-txt">"Just Released Book Reveals The <b class="yellow">New Science Backed Way</b> To Burn Fat By Optimizing Your Metabolism <b class="yellow text-decoration-underline">Without Harsh, OR Hard To Stick To Diets Or Exhaustive Exercise.</b>"</p>
 	</div>
 	
-	<p class="text-center text-white lead"><b>And This New Way of Fat Loss And Getting Into Shape Has NOTHING To Do With Keto, Paleo, Atkins Or Any Other Fad Diets.  It's Not<br>About Working Out Any More Than You Already Are Or Even How Old You Are... </b></p>
-<p class="text-center text-white lead"><b>The Best Part Is That You Don't Have To Give Up Your Favorite Foods, Sacrifice Your Social Life Or Do Even One<br>More Minute Of Cardio...</b></p>
-<p class="text-center text-white lead"><b>As Long As You Follow The 5 Simple Rules That I Call The M-Factor You'll Soon Have The Body Of Your Dreams.</b></p>	
+	<p class="text-center text-white lead">And This New Way of Fat Loss And Getting Into Shape Has NOTHING To Do With Keto, Paleo, Atkins Or Any Other Fad Diets.  It's Not<br>About Working Out Any More Than You Already Are Or Even How Old You Are... </p>
+<p class="text-center text-white lead">The Best Part Is That You Don't Have To Give Up Your Favorite Foods, Sacrifice Your Social Life Or Do Even One<br>More Minute Of Cardio...</p>
+<p class="text-center text-white lead">As Long As You Follow The 5 Simple Rules That I Call The M-Factor You'll Soon Have The Body Of Your Dreams.</p>	
 </div>
 <div class="row" id="scroll-order">
 <div class="col-md-8">
