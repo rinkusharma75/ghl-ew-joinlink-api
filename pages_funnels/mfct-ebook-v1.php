@@ -735,7 +735,7 @@ a {
 }
 	
 .bonus-info p {
-    font-size: 10px;
+    font-size: 16px;
 }
 	
 .elButtonMain {
