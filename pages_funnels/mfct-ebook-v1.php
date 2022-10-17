@@ -798,7 +798,7 @@ a {
 }
 	
 .peek-sec .title-area h2 {
-    font-size: 17px;
+    font-size: 22px;
     color: #000;
     font-weight: 700;
 }
