@@ -1914,11 +1914,11 @@ Oct 20, 2022</h3>
 </div>
 <div class="row mt-4">
     <div class="col-md-12 text-center">
-        <a href="#" class="download-btn-cls ea-buttonRocking">
+        <a href="#scroll-order" class="download-btn-cls ea-buttonRocking">
             <span class="elButtonMain">Download eBook Now! &ensp;<i class="fa fa-mouse-pointer"></i></span>
             <span class="elButtonSub">Backed by Our 30-Day 100% Money Back Guarantee</span>
         </a>
-        <a href="#" class="click-link-cls mt-2">Click Here To Get Your eBook</a>
+        <a href="#scroll-order" class="click-link-cls mt-2">Click Here To Get Your eBook</a>
         <p class="mt-3 ebook-p">Read the book directly on your computer, phone, or tablet and start implementing right away.</p>
     </div>
     
@@ -2060,7 +2060,7 @@ Oct 20, 2022</h3>
 <div class="text-center text-white">
 <hr>
 <p class="footer-paragraph">This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.</p>	
-<a href="#" class="btn btns-primary w-100 py-3"><b>MEMBERS LOGIN HERE</b></a>
+<a href="#scroll-order" class="btn btns-primary w-100 py-3"><b>MEMBERS LOGIN HERE</b></a>
 </div>
 <div class="row pt-5">
 <div class="col-md-4">
