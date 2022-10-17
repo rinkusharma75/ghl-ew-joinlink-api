@@ -2072,7 +2072,7 @@ Oct 20, 2022</h3>
 <div class="row">
 <div class="col-md-4">
 <div class="text-center mt-2">
-<img src="/img/m-fact-main-product.webp" alt="Image" title="Image" class="main">	
+<img src="/img/m-factor-main-ebook-img.png" alt="Image" title="Image" class="main">	
 </div>	
 </div>
 <div class="col-md-4">
