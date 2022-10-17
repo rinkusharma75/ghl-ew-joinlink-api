@@ -360,6 +360,7 @@ font-size: 24px;
     font-weight: 900;
     color: #cc0000 !important;
     font-family: "Fjalla One", Helvetica, sans-serif !important;
+	    margin: 25px 0;
 }
 
 .font-styles {
