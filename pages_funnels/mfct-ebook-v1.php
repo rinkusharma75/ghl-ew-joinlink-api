@@ -1702,7 +1702,10 @@ You Can Do This Too...</h3>
 <p class="content">Absolutely! Read the M-Factor cover to cover and all the bonuses too. If you don't find it incredibly informative and life changing just let us know within 30 days. I'll even let you keep the book and all the bonuses.</p>	
 </div>
 <hr>
-<a href="#" class="btn btn-dark w-100"><b>Download The M-Factor</b></a>
+	<div class="content">
+	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
+	</div>
+
 <img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
 <h4 class="text-dangersss">$5.00</h4>
 <p class="content">(Save $32.00 today)</p>
@@ -1712,7 +1715,10 @@ You Can Do This Too...</h3>
 <div class="text-center pt-3">
 <a href="#scroll-order">Click Here To Get Your eBook</a>	
 </div>
-<a href="#" class="btn btn-dark w-100 mt-3"><b>Book Reviews</b></a>
+	<div class="content">
+	<p class="bg-black text-white text-center py-2"><b>Book Reviews</b></p>
+	</div>
+
 </div>
 </div>
 </div>
