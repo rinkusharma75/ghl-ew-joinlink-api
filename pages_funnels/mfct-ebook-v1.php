@@ -808,13 +808,13 @@ a {
 	font-weight: 400;
 }
 	
-	.value-txtt {
+	.value-txtt strong {
 	
 	font-size: 20px;
 	font-weight: 600;
 }
 
-.values-txtt {
+.values-txtt strong {
 	
 	font-size: 17px;
 	font-weight: 400;
