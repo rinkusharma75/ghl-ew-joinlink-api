@@ -654,8 +654,8 @@ color: rgb(0, 40, 63);
 }
 	
 .content p {
-	font-size: 14px;
-	line-height: 1.5rem;
+	font-size: 18px;
+	
 }
 	
 .yellows {
