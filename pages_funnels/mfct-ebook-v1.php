@@ -1769,7 +1769,97 @@ You Can Do This Too...</h3>
 <p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
 </div>
 </div>
+	<div class="row pt-3 incl-heading-bon">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus Chapter #4</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
 	
+	<div class="row pt-3 incl-heading-bon">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus Chapter #5</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
+	
+	
+	<div class="row pt-3 incl-heading-bon">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus eBook #1</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
+	<div class="row pt-3 incl-heading-bon">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus eBook #2</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
+	<div class="row pt-3 incl-heading-bon">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus eBook #3</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
+	<div class="row pt-3 incl-heading-bon">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus eBook #4</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
+	<div class="row pt-3 incl-heading-bon">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus eBook #5</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
+	<div class="row pt-3 incl-heading-bon">
+<div class="col-3">
+<div class="text-center">
+<img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+</div>
+</div>	
+<div class="col-9">
+<h5>Bonus eBook #6</h5>
+<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+</div>
+</div>
 	
 	
 </div>
