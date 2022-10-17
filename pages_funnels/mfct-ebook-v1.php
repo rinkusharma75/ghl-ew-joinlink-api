@@ -49,6 +49,15 @@ font-size: 24px;
     font-weight: normal;
     color: #000;
 }
+	.incl-heading-bon 
+	{
+		font-size:20px;
+		
+	}
+	.incl-heading-bon p 
+	{
+		font-size:14px !important;
+	}
 	.testi-text h4
 	{
 		    font-size: 22px;
@@ -1725,7 +1734,7 @@ You Can Do This Too...</h3>
 	<p class="bg-black text-white text-center py-2"><b>Included Bonuses</b></p>
 	</div>
 	
-	<div class="row pt-3 .incl-heading">
+	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
 <img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
@@ -1737,7 +1746,7 @@ You Can Do This Too...</h3>
 </div>
 </div>
 	
-	<div class="row pt-3 .incl-heading">
+	<div class="row pt-3 incl-heading-bo">
 <div class="col-3">
 <div class="text-center">
 <img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
@@ -1749,7 +1758,7 @@ You Can Do This Too...</h3>
 </div>
 </div>
 	
-	<div class="row pt-3 .incl-heading">
+	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
 <img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
