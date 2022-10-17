@@ -846,8 +846,8 @@ $shipping=array(0);
 $subscription=array(0);
 $monthly=array(0);
 $override=array(0);
-$ProdImg = CDN . '/img/m-factor-main-cover.png';
-$ProdImg1 = CDN . '/img/m-factor-main-cover.png';
+$ProdImg = CDN . 'https://funnels.liferenu.com/img/m-factor-main-cover.png';
+$ProdImg1 = CDN . 'https://funnels.liferenu.com/img/m-factor-main-cover.png';
 
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
