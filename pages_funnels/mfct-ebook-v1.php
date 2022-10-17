@@ -1861,6 +1861,8 @@ You Can Do This Too...</h3>
 </div>
 </div>
 	
+	<img src="/img/m-fact-side-girl.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
+	
 	
 </div>
 </div>
