@@ -49,7 +49,7 @@ font-size: 24px;
     font-weight: normal;
     color: #000;
 }
-	.incl-heading-bon 
+	.incl-heading-bon h5
 	{
 		font-size:20px;
 		
@@ -1676,10 +1676,10 @@ You Can Do This Too...</h3>
 
 <div class="pt-3 testi-text">
 <h4>Testimonial #1</h4>
-<p class="content">"The M-Factor Changed My Life! I can't believe losing weight could be so easy. I've lost 24 lbs n just 2 months. And I didn't change one thing about my diet."</p>
+<p class="content"> <i> "The M-Factor Changed My Life! I can't believe losing weight could be so easy. I've lost 24 lbs n just 2 months. And I didn't change one thing about my diet." </i></p>
 
 <h4>Testimonial #2</h4>
-<p class="content">" As a 47 year-old woman, I thought that my bikini days were over. Now, I can't wait to go shopping for next season! I've lost 37 lbs and I feel amazing. People can't believe I'm 47, they always guess early 30's.  I just smile and say, thank you!"</p>	
+<p class="content"> <i>" As a 47 year-old woman, I thought that my bikini days were over. Now, I can't wait to go shopping for next season! I've lost 37 lbs and I feel amazing. People can't believe I'm 47, they always guess early 30's.  I just smile and say, thank you!" </i></p>	
 </div>
 <hr>
 	<div class="content">
@@ -1746,7 +1746,7 @@ You Can Do This Too...</h3>
 </div>
 </div>
 	
-	<div class="row pt-3 incl-heading-bo">
+	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
 <img src="/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
