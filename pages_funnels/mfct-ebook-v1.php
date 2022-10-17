@@ -1874,16 +1874,16 @@ You Can Do This Too...</h3>
 	</div>
 	
 	<div class="mt-3">
-	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="230" frameborder="0" allowfullscreen></iframe>
+	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="240" frameborder="0" allowfullscreen></iframe>
 	</div>
 	<div class="mt-3">
-	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="230" frameborder="0" allowfullscreen></iframe>
+	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="240" frameborder="0" allowfullscreen></iframe>
 	</div>
 	<div class="mt-3">
-	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="230" frameborder="0" allowfullscreen></iframe>
+	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="240" frameborder="0" allowfullscreen></iframe>
 	</div>
 	<div class="mt-3">
-	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="230" frameborder="0" allowfullscreen></iframe>
+	<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="240" frameborder="0" allowfullscreen></iframe>
 	</div>
 	
 	
