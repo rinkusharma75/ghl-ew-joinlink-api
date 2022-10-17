@@ -49,6 +49,11 @@ font-size: 24px;
     font-weight: normal;
     color: #000;
 }
+	.testi-text h4
+	{
+		    font-size: 22px;
+    font-weight: 700;
+	}
 	.grn-checks
 	{
 		    color: rgb(66, 185, 85);
@@ -1660,7 +1665,7 @@ You Can Do This Too...</h3>
 	<p class="bg-black text-white text-center py-2"><b>Here's What Others Have To Say</b></p>
 	</div>
 
-<div class="pt-3">
+<div class="pt-3 testi-text">
 <h4>Testimonial #1</h4>
 <p class="content">"The M-Factor Changed My Life! I can't believe losing weight could be so easy. I've lost 24 lbs n just 2 months. And I didn't change one thing about my diet."</p>
 
@@ -1668,7 +1673,10 @@ You Can Do This Too...</h3>
 <p class="content">" As a 47 year-old woman, I thought that my bikini days were over. Now, I can't wait to go shopping for next season! I've lost 37 lbs and I feel amazing. People can't believe I'm 47, they always guess early 30's.  I just smile and say, thank you!"</p>	
 </div>
 <hr>
-<a href="#" class="btn btn-dark w-100"><b>Frequently Asked Questions</b></a>
+	<div class="content">
+	<p class="bg-black text-white text-center py-2"><b>Frequently Asked Questions</b></p>
+	</div>
+
 <div class="pt-3">
 <h4 class="faq-right-cls"><i class="fa fa-question-circle" aria-hidden="true"></i> Who is this for?</h4>
 <p class="content">The M-Factor is for anyone looking to lose weight, add muscle, increase their energy, boost their health and age slowly.</p>	
