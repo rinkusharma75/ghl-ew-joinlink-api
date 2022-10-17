@@ -235,6 +235,10 @@ font-size: 24px;
     text-align: center !important;
     text-decoration: none !important;
 }
+	.here-w-img
+	{
+		width:60%;
+	}
 
 .elBtnHP_25 {
     padding-left: 25px !important;
@@ -1759,7 +1763,7 @@ Oct 20, 2022</h3>
             For Only $5.00 Today
        </h2>
        <div>
-        <img src="/img/m-fact-main-product.webp" class="img-fluid" />
+        <img src="/img/m-factor-main-ebook-img.png" class="img-fluid here-w-img" />
        </div>
        </div>
     </div>
