@@ -176,7 +176,10 @@ font-size: 24px;
 }
 
 .elInput.elInputBR5 {
-    border-radius: 5px !important;
+  border-radius: 5px !important;
+    font-size: 15px;
+    padding: 10px;
+    height: 50px;
 }
 
 .elInputIRight {
