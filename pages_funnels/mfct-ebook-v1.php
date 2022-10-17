@@ -757,7 +757,7 @@ a {
 }
 
 .ebook-p {
-    font-size: 15px;
+    font-size: 18px;
     font-weight: 500;
 }
 	
