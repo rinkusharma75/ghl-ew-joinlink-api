@@ -38,6 +38,10 @@
 	{
 		font-size:20px;
 	}
+	.font-32txt
+	{
+		font-size:32px;
+	}
 
 .nav-link {
 	color: #fff;
@@ -1158,7 +1162,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <section class="pt-5 pb-5">
 <div class="container">
 <div class="content text-center">
-<h2 class="text-dangers">Here's How I Went From Being Fat, Tired, And Struggling To Get Into Shape...<br>
+<h2 class="text-dangers font-32txt">Here's How I Went From Being Fat, Tired, And Struggling To Get Into Shape...<br>
 To Competing In <b class="text-decoration-underline">And Winning</b> Physique Competitions After The Age Of 40<br>
 By <b class="text-decoration-underline font-styles">Ignoring The Prevaling Wisdom, Breaking All The Rules</b>, And Turning The Traditional Weight Loss And Fitness Industry Upside Down</h2>
 <p class="lead">This Is Something Completely New, Completely Different, Completely Unlike Anything You've<br>
