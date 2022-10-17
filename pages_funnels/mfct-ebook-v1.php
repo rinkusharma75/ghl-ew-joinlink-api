@@ -1656,7 +1656,10 @@ You Can Do This Too...</h3>
 <a href="#scroll-order">Click Here To Get Your eBook</a>	
 </div>
 <hr>
-<a href="#" class="btn btn-dark w-100"><b>Here's What Others Have To Say</b></a>
+	<div class="content">
+	<p class="bg-black text-white text-center py-2"><b>Here's What Others Have To Say</b></p>
+	</div>
+
 <div class="pt-3">
 <h4>Testimonial #1</h4>
 <p class="content">"The M-Factor Changed My Life! I can't believe losing weight could be so easy. I've lost 24 lbs n just 2 months. And I didn't change one thing about my diet."</p>
