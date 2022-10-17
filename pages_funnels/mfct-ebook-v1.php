@@ -2069,14 +2069,14 @@ Oct 20, 2022</h3>
 	
 <section class="desktop sticky-bottom bg-yellows">
 <div class="container">
-<div class="row">
+<div class="row align-items-center">
 <div class="col-md-4">
 <div class="text-center mt-2">
 <img src="/img/m-factor-main-ebook-img.png" alt="Image" title="Image" class="main">	
 </div>	
 </div>
 <div class="col-md-4">
-<div class="ebooks text-center px-5 py-2 mt-3">
+<div class="ebooks text-center px-5 py-2 mt-4 mb-4">
 <a href="#scroll-order" class="text-white text-decoration-none"><b>Download eBook Now!</b> &ensp;<i class="fa fa-mouse-pointer" aria-hidden="true"></i><br> 30 Day Money Back Guarantee</a>	
 </div>	
 </div>
