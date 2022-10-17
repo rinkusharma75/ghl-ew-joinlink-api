@@ -171,7 +171,7 @@ font-size: 24px;
 }
 
 .elInputIEmail.elInputIColor {
-    background-image: url("../images/icons/email.png");
+    background-image: url("/img/m-fact-email.png");
     background-repeat: no-repeat;
 }
 
@@ -184,7 +184,7 @@ font-size: 24px;
 }
 
 .elInputIPhone.elInputIColor {
-    background-image: url("../images/icons/phone.png");
+    background-image: url("/img/m-fact-phone.png");
     background-repeat: no-repeat;
 }
 
