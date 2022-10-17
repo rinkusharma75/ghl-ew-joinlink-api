@@ -322,6 +322,17 @@ font-size: 24px;
     opacity: 0.7;
     font-weight: normal;
 }
+	.value-txtt strong {
+	
+	font-size: 50px;
+	font-weight: 700;
+}
+
+.values-txtt strong {
+	
+	font-size: 28px;
+	font-weight: 700;
+}
 
 .elButtonFull {
     display: block;
@@ -808,17 +819,7 @@ a {
 	font-weight: 400;
 }
 	
-	.value-txtt strong {
 	
-	font-size: 20px;
-	font-weight: 600;
-}
-
-.values-txtt strong {
-	
-	font-size: 17px;
-	font-weight: 400;
-}
 
 .faqs {
 	font-family: fantasy;
