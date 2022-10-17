@@ -1715,10 +1715,15 @@ You Can Do This Too...</h3>
 <div class="text-center pt-3">
 <a href="#scroll-order">Click Here To Get Your eBook</a>	
 </div>
-	<div class="content">
+	<div class="content mt-5">
 	<p class="bg-black text-white text-center py-2"><b>Book Reviews</b></p>
 	</div>
-
+	
+	<img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
+	
+<div class="content mt-5">
+	<p class="bg-black text-white text-center py-2"><b>Included Bonuses</b></p>
+	</div>
 </div>
 </div>
 </div>
