@@ -1642,8 +1642,9 @@ You Can Do This Too...</h3>
 <p  class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> Why Cutting Out Your Favorite Foods Is The #1 Mistake People Make When Trying To Lose Weight (It Will Actually Make You Fatter In The Long Run) - And How To Enjoy Them Without Gaining Any Extra Pounds.</p>
 <p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>	
 </div>
-
-	<p class="bg-black text-white text-center py-2"><b>>Download The M-Factor</b></p>	
+<div class="content">
+	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
+	</div>
 <img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
 <div class="content">
 <h5 class="text-dangersss">$5.00</h5>	
