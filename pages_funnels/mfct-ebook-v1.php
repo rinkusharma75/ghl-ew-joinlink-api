@@ -696,8 +696,9 @@ color: rgb(0, 40, 63);
 	
 .dreams {
     font-family: fantasy;
-    font-size: 1rem;
-	line-height: 1.7rem;
+  font-size: 20px;
+    margin-top: 25px !important;
+    margin-bottom: 25px !important;
 }
 	
 .look {
