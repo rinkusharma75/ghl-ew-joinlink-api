@@ -33,6 +33,11 @@
 		color:rgb(66, 185, 85);
 		margin-right:8px;
 	}
+	
+	.font-20txt
+	{
+		font-size:20px;
+	}
 
 .nav-link {
 	color: #fff;
@@ -1109,7 +1114,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <section class="bg-light pt-5 pb-5">
 <div class="container">
 <div class="text-center">
-<h1 class="h4">Just Look At These M-Factor Transformations</h1>	
+<h1 class="font-20txt">Just Look At These M-Factor Transformations</h1>	
 </div>
 <div class="row pt-5">
 <div class="col-md-6">
