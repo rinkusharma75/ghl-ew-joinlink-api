@@ -2005,12 +2005,12 @@ Oct 20, 2022</h3>
 <div class="text-center">
 <h3 class="value">$194 <span class="text-decoration-underline">Of Actionable Value</span>!</h3>
 <p class="values">(Yours <span class="text-decoration-underline">For FREE</span> When You Get The M-Factor eBook)</p>
-<a href="#" class="download-btn-cls ea-buttonRocking">
+<a href="#scroll-order" class="download-btn-cls ea-buttonRocking">
 <span class="elButtonMain">Download eBook Now! &ensp;<i class="fa fa-mouse-pointer"></i></span>
 <span class="elButtonSub">Backed by Our 30-Day 100% Money Back Guarantee</span>
 </a>
 <div class="mt-4">
-<a href="#">Click Here To Get Your eBook</a>	
+<a href="#scroll-order">Click Here To Get Your eBook</a>	
 </div>
 </div>	
 </div>	
