@@ -1401,7 +1401,7 @@ My Fitness Transformation</h3>
 <div class="border text-center">
 <img src="/img/m-fact-08.webp" alt="Image" title="Image" class="img-fluid">	
 </div>
-<h3 class="dreams text-center text-dangers mt-3">And The Result Of Using This New Way?</h3>
+<h3 class="dreams text-center text-dangers mt-5 mb-5">And The Result Of Using This New Way?</h3>
 <div class="text-center">
 <img src="/img/m-fact-10.jpg" alt="Image" title="Image" class="img-fluid">	
 <p class="pt-4">Well, I Think They Speaks For Themselves</p>
