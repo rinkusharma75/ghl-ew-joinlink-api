@@ -778,6 +778,31 @@ a {
 	}
 }
 </style>
+
+<script type="text/javascript">(function e(){var e=document.createElement("script");e.type="text/javascript",e.async=true,e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)})();</script>
+	
+<?php
+
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
+
+
+$productnames=array('M-Factor Ebook');
+$sku=array('M-FACTOR-EBOOK');
+$price=array(5);
+$qty=array(1);
+$shipping=array(0);
+$subscription=array(0);
+$monthly=array(0);
+$override=array(0);
+$ProdImg = CDN . '/img/m-factor-main-book-img.png';
+$ProdImg1 = CDN . '/img/m-factor-main-book-img.png';
+
+
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
+
 <section class="bg-black">
 <div class="container">
 <ul class="bg-black nav justify-content-end py-2">
@@ -2064,4 +2089,29 @@ Oct 20, 2022</h3>
 </div>	
 </div>	
 </section>
+	
+	<script>
+ function saveData() {
+ 
+ var date = new Date();
+    date.setTime(date.getTime()+(1*24*60*60*1000));
+  document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
+  document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
+var fnames = document.getElementById('fname').value;
+var emails = document.getElementById('email').value;
+var utls = '<?= urlencode($utmvar)?>';
+var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;
+ //alert('Data Saved!');
+ addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
+}
+ //alert('SAVED DATA: '+document.cookie);
+</script>
+<?php 
+
+
+$abc = "<script>document.getElementById('fname').value</script>";
+$ccc = "<script>document.getElementById('email').value</script>";
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/mfct-co-v1';
+
+?>
 
