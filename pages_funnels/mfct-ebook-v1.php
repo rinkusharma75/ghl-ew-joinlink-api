@@ -796,8 +796,8 @@ $shipping=array(0);
 $subscription=array(0);
 $monthly=array(0);
 $override=array(0);
-$ProdImg = CDN . '/img/m-factor-main-book-img.png';
-$ProdImg1 = CDN . '/img/m-factor-main-book-img.png';
+$ProdImg = CDN . '/img/m-factor-main-ebook-img.png';
+$ProdImg1 = CDN . '/img/m-factor-main-ebook-img.png';
 
 
     require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
