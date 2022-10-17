@@ -788,7 +788,7 @@ a {
     unset($_SESSION['cartcount']);
 
 
-$productnames=array('M-Factor Ebook');
+$productnames=array('M-Factor eBook');
 $sku=array('M-FACTOR-EBOOK');
 $price=array(5);
 $qty=array(1);
