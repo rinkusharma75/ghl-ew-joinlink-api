@@ -672,12 +672,12 @@ color: rgb(0, 40, 63);
 }
 	
 .content h2 {
-	font-size: 14px;
-	line-height: 1.8rem;
+	font-size: 22px;
+    margin: 20px 0;
 }
 	
 .contents h3 {
-	font-size: 17px;
+	font-size: 22px;
 }
 	
 .read {
@@ -696,7 +696,7 @@ color: rgb(0, 40, 63);
 	
 .dreams {
     font-family: fantasy;
-  font-size: 20px;
+  font-size: 22px;
     margin-top: 25px !important;
     margin-bottom: 25px !important;
 }
