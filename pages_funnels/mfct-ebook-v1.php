@@ -2394,10 +2394,12 @@ Oct 20, 2022</h3>
     date.setTime(date.getTime()+(1*24*60*60*1000));
   document.cookie="fname="+document.getElementById('fname').value+"; expires=" + date;
   document.cookie="email="+document.getElementById('email').value+"; expires=" + date;
+document.cookie="phone="+document.getElementById('phone').value+"; expires=" + date;
 var fnames = document.getElementById('fname').value;
 var emails = document.getElementById('email').value;
+var phones = document.getElementById('phone').value;
 var utls = '<?= urlencode($utmvar)?>';
-var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;
+var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&phones='+phones+'&'+utls;
  //alert('Data Saved!');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
@@ -2408,6 +2410,7 @@ var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&'+utls;
 
 $abc = "<script>document.getElementById('fname').value</script>";
 $ccc = "<script>document.getElementById('email').value</script>";
+$ddd = "<script>document.getElementById('phone').value</script>";
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/mfct-co-v1';
 
 ?>
