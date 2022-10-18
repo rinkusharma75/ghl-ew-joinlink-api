@@ -212,8 +212,8 @@ font-size: 24px;
     padding-bottom: 20px;
 }
 
-.elInputIEmail.elInputIColor {
-    background-image: url("/img/m-fact-email.png");
+.elInputIUser.elInputIColor {
+    background-image: url("/img/mfact-user.png");
     background-repeat: no-repeat;
 }
 
@@ -228,8 +228,13 @@ font-size: 24px;
     background-position: 97%;
 }
 
-.elInputIPhone.elInputIColor {
-    background-image: url("/img/m-fact-phone.png");
+.elInputIEmail.elInputIColor {
+    background-image: url("/img/mfactemail.png");
+    background-repeat: no-repeat;
+}
+	
+	.elInputIPhone.elInputIColor {
+    background-image: url("/img/mafact-call.png");
     background-repeat: no-repeat;
 }
 
@@ -958,10 +963,10 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 	<div class="formff" id="forms">
 		<form id="subscription_order_form" method="get" action="javascript:saveData();">
 <div class="mb-3">
-<input type="text" id="fname" placeholder="First Name" name="name" required  class="form-control elInputIEmail elInputIColor elInput elInputBR5 elInputIRight">	
+<input type="text" id="fname" placeholder="First Name" name="name" required  class="form-control elInputIUser elInputIColor elInput elInputBR5 elInputIRight">	
 </div>
 <div class="mb-3">
-<input type="email"  class="form-control elInputIPhone elInputIColor elInput elInputBR5 elInputIRight" id="email" placeholder="Enter Email" name="email" required>	
+<input type="email"  class="form-control elInputIEmail elInputIColor elInput elInputBR5 elInputIRight" id="email" placeholder="Enter Email" name="email" required>	
 </div>
 <div class="mb-3">
 <input type="phone"  class="form-control elInputIPhone elInputIColor elInput elInputBR5 elInputIRight" id="phone" placeholder="Enter Phone Number" name="phone" required>	
