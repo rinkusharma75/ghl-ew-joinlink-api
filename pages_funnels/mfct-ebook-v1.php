@@ -1713,17 +1713,17 @@ You Can Do This Too...</h3>
 <div class="content">
 <p class="bg-black text-white text-center py-2"><b>Here's What's Included In The Book</b></p>	
 <p class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> Discover The Hidden M-Factor Of Fat Loss And How You Can Use It To Transform Your Metabolism. I Used It To Lose 27 Pounds Of Fat And Get Into The Best Shape Of My Life (After The Age Of 40).</p>
-<p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
+
 <p class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i>  The Exact Step-By-Step Process I Use That Allows Me And My Clients To Eat Our Favorite Foods Any Day Of The Week And Still Lose Weight (You'll Never Feel Like You're On A Diet Or That You're Being Deprived Of Anything).</p>
-<p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
+
 <p class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> How To Eat According To Your Own "Food Preferences" In Order To Burn More Fat (Without Having To Fight Off Your Cravings)</p>
-<p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
+
 <p  class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> Why Spending Hours On The Treadmill, Elliptical, Or Stair Master Is The Worst Way To Burn Fat And One Counterintuitive Trick That Will Turn Your Body Into A Fat Burning Furnace (Without Working Up A Single Bead Of Sweat)</p>
-<p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
+
 <p  class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> My System For Burning Fat 24/7 (That Allows Me To Hit All You Can Eat Buffets On The Weekend Without Gaining An Ounce Of Fat) </p>
-<p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>
+
 <p  class="chk-pp"><i class="fa fa-check" aria-hidden="true"></i> Why Cutting Out Your Favorite Foods Is The #1 Mistake People Make When Trying To Lose Weight (It Will Actually Make You Fatter In The Long Run) - And How To Enjoy Them Without Gaining Any Extra Pounds.</p>
-<p class="text-dangersss">All Explained On Page [INSERT PAGE]</p>	
+
 </div>
 <div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
@@ -1744,10 +1744,10 @@ You Can Do This Too...</h3>
 	</div>
 
 <div class="pt-3 testi-text">
-<h4>Testimonial #1</h4>
+<h4>1. Jessica R., Charleston, SC</h4>
 <p class="content"> <i> "The M-Factor Changed My Life! I can't believe losing weight could be so easy. I've lost 24 lbs n just 2 months. And I didn't change one thing about my diet." </i></p>
 
-<h4>Testimonial #2</h4>
+<h4>2. Terry L., Tampa, FL</h4>
 <p class="content"> <i>" As a 47 year-old woman, I thought that my bikini days were over. Now, I can't wait to go shopping for next season! I've lost 37 lbs and I feel amazing. People can't believe I'm 47, they always guess early 30's.  I just smile and say, thank you!" </i></p>	
 </div>
 <hr>
@@ -1811,7 +1811,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus Chapter #1</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>Amino Acids And Aging</p>
 </div>
 </div>
 	
@@ -1823,7 +1823,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus Chapter #2</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>Nutrition For A Faster Metabolism</p>
 </div>
 </div>
 	
@@ -1835,7 +1835,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus Chapter #3</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>Exercise And Weight Training</p>
 </div>
 </div>
 	<div class="row pt-3 incl-heading-bon">
@@ -1846,7 +1846,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus Chapter #4</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>Optimizing Gut Health</p>
 </div>
 </div>
 	
@@ -1858,7 +1858,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus Chapter #5</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>Maximazing Brain Health</p>
 </div>
 </div>
 	
@@ -1871,7 +1871,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus eBook #1</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>Weight Loss Tips From Hollywood Chefs</p>
 </div>
 </div>
 	<div class="row pt-3 incl-heading-bon">
@@ -1882,7 +1882,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus eBook #2</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>Ancient Superfoods</p>
 </div>
 </div>
 	<div class="row pt-3 incl-heading-bon">
@@ -1893,7 +1893,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus eBook #3</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>21 Things To Do Before Breakfast So You Feel happy All Day Long </p>
 </div>
 </div>
 	<div class="row pt-3 incl-heading-bon">
@@ -1904,7 +1904,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus eBook #4</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>What Are You Really Eating? How To Read Nutrition Facts Food Label</p>
 </div>
 </div>
 	<div class="row pt-3 incl-heading-bon">
@@ -1915,7 +1915,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus eBook #5</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>The Complete Guide To Chronic Inflammation</p>
 </div>
 </div>
 	<div class="row pt-3 incl-heading-bon">
@@ -1926,7 +1926,7 @@ You Can Do This Too...</h3>
 </div>	
 <div class="col-9">
 <h5>Bonus eBook #6</h5>
-<p>[DESCRIBE PRODUCT AND HOW IT'LL HELP THEM]</p>
+<p>The 5  Day Fitness Challenge</p>
 </div>
 </div>
 	
