@@ -1958,7 +1958,8 @@ You Can Do This Too...</h3>
 	</div>
 	<img src="/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 	
-	<div class="mammm">
+	<div class="main-div-sticy">
+	<div class="sticky-div">
 	<div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
 	</div>
@@ -1972,7 +1973,7 @@ You Can Do This Too...</h3>
 <div class="text-center pt-3">
 <a href="#scroll-order">Click Here To Get Your eBook</a>	
 </div>
-	
+		</div>
 </div>
 </div>
 	
