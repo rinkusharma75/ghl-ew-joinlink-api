@@ -1447,7 +1447,7 @@ My Fitness Transformation</h3>
 <p class="bg-yellow px-3 py-2">The Old Way Focuses On Diet And Exercise And Other External Factors While The M-Factor Focuses On Changing Things Internally.</p>
 <p class="content">Rather than doing all those things I mentioned above in an effort to lose weight and get into shape...here’s what it looks like now...</p>
 <div class="border text-center">
-<img src="/img/m-fact-08.webp" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/factor-shortcut.png" alt="Image" title="Image" class="img-fluid">	
 </div>
 <h3 class="dreams text-center text-dangers mt-5 mb-5">And The Result Of Using This New Way?</h3>
 <div class="text-center">
