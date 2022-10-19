@@ -1958,7 +1958,7 @@ You Can Do This Too...</h3>
 	</div>
 	<img src="/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 	
-	<div class="m-factor-fix">
+	
 	<div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
 	</div>
@@ -1975,7 +1975,7 @@ You Can Do This Too...</h3>
 	
 </div>
 </div>
-	<div>
+	
 </div>
 <div class="row">
 <div class="col-md-8">
