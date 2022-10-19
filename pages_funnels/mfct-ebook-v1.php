@@ -1008,7 +1008,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <p class="lead text-white text-decoration-underline">Here's how it works:</p>	
 </div>
 <div class="text-center">
-<img src="/img/factor-shortcut.webp" alt="Here's how it works" title="Here's how it works" class="img-fluid">
+<img src="/img/factor-shortcut.png" alt="Here's how it works" title="Here's how it works" class="img-fluid">
 </div>
 </div>
 <div class="col-md-4">
@@ -1024,7 +1024,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 </div>	
 <div class="col-10">
 <h5>The M-Factor E-Book</h5>
-<p>X page eBook where you learn the M-Factor of Fat Loss and how to see results from day 1.</p>
+<p>99 page eBook where you learn the M-Factor of Fat Loss and how to see results from day 1.</p>
 </div>
 </div>
 <div class="bg-black text-center text-white mx-3 pt-3 pb-1 px-3">
@@ -1038,7 +1038,8 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 </div>	
 <div class="col-10">
 <h5>M-Factor Facebook Group</h5>
-<p>[INSERT SHORT DESCRIPTION]</p>
+<p>Interactive FB Group Where You Can Ask Questions, Get Guidance And Hear From Other M-Factor Users.
+</p>
 </div>
 </div>
 <div class="row pt-3">
