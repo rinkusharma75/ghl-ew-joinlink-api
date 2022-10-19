@@ -1990,8 +1990,8 @@ In The World</h2>
 </div>	
 </div>
 <div class="col-9 px-3">
-<h4>Here’s the world’s best guarantee.</h4>
-<div class="text-justify">
+<h2 class="px-5">Here’s the world’s best guarantee.</h4>
+<div class="text-justify px-5">
 <p>I know that before I get into anything…</p>
 <p>…I’d like to know what I’m buying and that it’s backed by a solid money-back guarantee.</p>
 <p>And I want you to be comfortable with this buy.</p>
