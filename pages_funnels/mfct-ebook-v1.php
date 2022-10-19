@@ -1467,7 +1467,7 @@ My Fitness Transformation</h3>
 <p>It simply makes your body work better.</p>	
 </div>
 <div class="text-center">
-<img src="/img/m-fact-09.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-09.png" alt="Image" title="Image" class="img-fluid">
 <p class="pt-4">The results speak for themselves</p>
 </div>
 <div class="content">
