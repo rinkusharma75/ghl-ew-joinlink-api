@@ -94,15 +94,7 @@ font-size: 24px;
 		margin-right:10px;
 		color:rgb(66, 185, 85);
 	}
-	.sidebar {
-width: 100%;
-height: 100vh;
-min-height: 200px;
-overflow: auto;
-position: -webkit-sticky;
-position: sticky;
-top: 5%;
-}
+	
 	.faq-right-cls
 	{
 		    display: flex;
