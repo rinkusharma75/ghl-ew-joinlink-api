@@ -550,6 +550,19 @@ color: rgb(0, 40, 63);
 	padding-top: 24px;
 	margin: 0;
 }
+	factor {
+display: flex;
+justify-content: space-between;
+align-content: center;
+position: sticky;
+z-index: 100000;
+top: 0;
+left: 0;
+width: 100%;
+transition: 0.6s;
+padding: 40px 0;
+}
+	
 .bdr-line
 {
     border-top: 8px solid rgb(45, 45, 45);
@@ -578,11 +591,7 @@ color: rgb(0, 40, 63);
 	font-size: 30px;
 	font-weight: 400;
 }
-	.sticky {
-  position: sticky;
-  top: 0;
-  width: 100%;
-}
+	
 
 .faqs {
 	font-family: fantasy;
@@ -1963,8 +1972,8 @@ You Can Do This Too...</h3>
 	<p class="bg-black text-white text-center py-2"><b>5 Simple Steps To The Body Of Your Dreams</b></p>
 	</div>
 	<img src="/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
-	
-	<div id="navbar-sti" class="main-div-sticy  sticky">
+	<factor>
+	<div class="main-div-sticy ">
 	<div class="sticky-div">
 	<div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
@@ -1982,19 +1991,12 @@ You Can Do This Too...</h3>
 		</div>
 		
 </div>
-	<script>
-window.onscroll = function() {myFunction()};
-
-var navbar = document.getElementById("navbar-sti");
-var sticky = navbar.offsetTop;
-
-function myFunction() {
-  if (window.pageYOffset >= sticky) {
-    navbar.classList.add("sticky")
-  } else {
-    navbar.classList.remove("sticky");
-  }
-}
+		</factor>
+	<script type="text/javascript">
+window.addEventListener("scroll", function(){
+var factor = document.querySelector("factor");
+header.classList.toggle("sticky", window.scrollY > 0);
+})
 </script>
 </div>
 	
