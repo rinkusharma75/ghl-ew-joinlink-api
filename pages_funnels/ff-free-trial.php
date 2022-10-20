@@ -286,7 +286,7 @@ li {
 
 
 .sixt-sec {
-    background: url(/images/chemical-bgfreeff.png);
+    background: url(/img/chemical-bgfreeff.png);
     float: left;
 	width:100%;
 	padding:40px 0;
