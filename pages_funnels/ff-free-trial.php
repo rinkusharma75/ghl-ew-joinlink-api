@@ -202,7 +202,7 @@ background-size: cover;
 }
 
 .forth-sec {
-    background: url(/images/sarah-imgfreeff.png);
+    background: url(/img/sarah-imgfreeff.png);
     float: left;
     background-size: cover;
 	margin: 60px 0 0 0;
