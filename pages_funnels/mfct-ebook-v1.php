@@ -1990,20 +1990,7 @@ You Can Do This Too...</h3>
 		
 		
 </div>
-	<script>
-window.onscroll = function() {myFunction()};
-
-var navbar = document.getElementById("navbar");
-var sticky = navbar.offsetTop;
-
-function myFunction() {
-  if (window.pageYOffset >= sticky) {
-    navbar.classList.add("sticky")
-  } else {
-    navbar.classList.remove("sticky");
-  }
-}
-</script>	
+		
 	
 </div>
 	
@@ -2425,7 +2412,21 @@ Oct 20, 2022</h3>
 </div>	
 </div>	
 </section>
-	
+	<script src="https://ajax.googlepis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+	<script>
+window.onscroll = function() {myFunction()};
+
+var navbar = document.getElementById("navbar");
+var sticky = navbar.offsetTop;
+
+function myFunction() {
+  if (window.pageYOffset >= sticky) {
+    navbar.classList.add("sticky")
+  } else {
+    navbar.classList.remove("sticky");
+  }
+}
+</script>
 	<script>
  function saveData() {
  
