@@ -1980,7 +1980,12 @@ You Can Do This Too...</h3>
 <a href="#scroll-order">Click Here To Get Your eBook</a>	
 </div>
 		</div>
-		<script>
+		
+</div>
+</div>
+	
+</div>
+	<script>
 window.onscroll = function() {myFunction()};
 
 var navbar = document.getElementById("navbar");
@@ -1994,11 +1999,6 @@ function myFunction() {
   }
 }
 </script>
-</div>
-</div>
-	
-</div>
-	
 <div class="row">
 <div class="col-md-8">
 <div class="bg-dangers text-white text-center pt-4 pb-3">
