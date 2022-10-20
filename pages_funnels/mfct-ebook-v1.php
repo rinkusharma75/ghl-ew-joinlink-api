@@ -2408,10 +2408,10 @@ Oct 20, 2022</h3>
 	<script>
 		$(window).scroll(function(e) {
     $el = $('.main-div-sticy');
-    if ($(this).scrollTop() > 42 && $el.css('position') != 'fixed') {
+    if ($(this).scrollTop() > 1500 && $el.css('position') != 'fixed') {
       $('.main-div-sticy').css( 'position': 'fixed', 'top': '0px');
 
-    } else if ($(this).scrollTop() < 42 && $el.css('position') != 'relative') {
+    } else if ($(this).scrollTop() < 1500 && $el.css('position') != 'relative') {
       $('.main-div-sticy').css( 'relative': 'fixed', 'top': '42px');
 //this was just my previous position/formating
     }
