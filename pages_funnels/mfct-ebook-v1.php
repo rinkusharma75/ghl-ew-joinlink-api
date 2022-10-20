@@ -2404,24 +2404,7 @@ Oct 20, 2022</h3>
 </div>	
 </div>	
 </section>
-	<style>
-		.fixed {
-    position: fixed;
-    top:0; left:0;
-    width: 100%; }
-	</style>
 	
-	<script	
-		$(window).scroll(function(){
-  if ($(window).scrollTop() >= 2500) {
-    $('.main-div-sticy').addClass('fixed');
-   }
-   else {
-    $('.main-div-sticy').removeClass('fixed');
-   }
-});
-		
-	</script>
 	<script>
  function saveData() {
  
