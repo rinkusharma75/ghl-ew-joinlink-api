@@ -504,7 +504,7 @@ width: 100%;
 	.sectionvidmob{display:none;}
 	.sectionvid{display:block;}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
-	.sectionvidmob{display:block;
+	.sectionvidmob{display:none;
 	clear: left;
     padding-top: 65px;
     margin-top: 71px;
@@ -514,7 +514,7 @@ width: 100%;
 	.heroinr li:last-child {
   display: none;
 }
-	.sectionvid{display:none;}
+	.sectionvid{display:block;}
 	.product-img{display:none;}
 .product-imgmob{display:block;}
 .product-imgmob img{width:100%;}
