@@ -1964,7 +1964,7 @@ You Can Do This Too...</h3>
 	</div>
 	<img src="/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 	
-	<div id="navbar" class="main-div-sticy  sticky">
+	<div id="navbar-sti" class="main-div-sticy  sticky">
 	<div class="sticky-div">
 	<div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
@@ -1982,13 +1982,10 @@ You Can Do This Too...</h3>
 		</div>
 		
 </div>
-</div>
-	
-</div>
 	<script>
 window.onscroll = function() {myFunction()};
 
-var navbar = document.getElementById("navbar");
+var navbar = document.getElementById("navbar-sti");
 var sticky = navbar.offsetTop;
 
 function myFunction() {
@@ -1999,6 +1996,10 @@ function myFunction() {
   }
 }
 </script>
+</div>
+	
+</div>
+	
 <div class="row">
 <div class="col-md-8">
 <div class="bg-dangers text-white text-center pt-4 pb-3">
