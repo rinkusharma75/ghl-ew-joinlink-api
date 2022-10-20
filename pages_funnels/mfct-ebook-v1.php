@@ -2405,17 +2405,11 @@ Oct 20, 2022</h3>
 </div>	
 </section>
 	
-	<script>
-		$(window).scroll(function(e) {
-    $el = $('.main-div-sticy');
-    if ($(this).scrollTop() > 1500 && $el.css('position') != 'fixed') {
-      $('.main-div-sticy').css( 'position': 'fixed', 'top': '0px');
-
-    } else if ($(this).scrollTop() < 1500 && $el.css('position') != 'relative') {
-      $('.main-div-sticy').css( 'relative': 'fixed', 'top': '42px');
-//this was just my previous position/formating
-    }
-  });
+	<script>if ($(this).scrollTop() < 2000 && $el.css('position') == 'fixed'){
+    $('.main-div-sticy').css({'position': 'relative', 'top': '2000px'});
+}
+		
+		
 	</script>
 	<script>
  function saveData() {
