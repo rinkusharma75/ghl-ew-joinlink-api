@@ -1963,7 +1963,15 @@ You Can Do This Too...</h3>
 	</div>
 	<img src="/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 	
-	<div class="main-div-sticy sidebar">
+	<style>
+		.sticky {
+  position: sticky;
+  top: 0;
+  width: 100%;
+}
+
+	</style>
+	<div id="navbar" class="main-div-sticy sticky pt-5">
 	<div class="sticky-div">
 	<div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
@@ -1979,6 +1987,20 @@ You Can Do This Too...</h3>
 <a href="#scroll-order">Click Here To Get Your eBook</a>	
 </div>
 		</div>
+		<script>
+window.onscroll = function() {myFunction()};
+
+var navbar = document.getElementById("navbar");
+var sticky = navbar.offsetTop;
+
+function myFunction() {
+  if (window.pageYOffset >= sticky) {
+    navbar.classList.add("sticky")
+  } else {
+    navbar.classList.remove("sticky");
+  }
+}
+</script>
 		
 </div>
 		
