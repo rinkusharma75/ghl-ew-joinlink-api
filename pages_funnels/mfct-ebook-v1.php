@@ -2404,12 +2404,21 @@ Oct 20, 2022</h3>
 </div>	
 </div>	
 </section>
+	<style>
+		.fixed {
+    position: fixed;
+    top:0; left:0;
+    width: 100%; }
+	</style>
 	
-	<script>if ($(this).scrollTop() < 2000 && $el.css('position') == 'fixed'){
-    $('.main-div-sticy').css({'position': 'relative', 'top': '2000px'});
-}
-		
-		
+	<script		
+		$(window).scroll(function(){
+  var sticky = $('.main-div-sticy'),
+      scroll = $(window).scrollTop();
+
+  if (scroll >= 100) sticky.addClass('fixed');
+  else sticky.removeClass('fixed');
+});
 	</script>
 	<script>
  function saveData() {
