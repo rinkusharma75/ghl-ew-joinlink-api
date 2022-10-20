@@ -886,20 +886,7 @@ a {
 
 
 <script type="text/javascript">(function e(){var e=document.createElement("script");e.type="text/javascript",e.async=true,e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)})();</script>
-	<script>
-window.onscroll = function() {myFunction()};
-
-var navbar = document.getElementById("navbar");
-var sticky = navbar.offsetTop;
-
-function myFunction() {
-  if (window.pageYOffset >= sticky) {
-    navbar.classList.add("sticky")
-  } else {
-    navbar.classList.remove("sticky");
-  }
-}
-</script>
+	
 <?php
 
     /*Clear Cart*/
@@ -1976,15 +1963,7 @@ You Can Do This Too...</h3>
 	</div>
 	<img src="/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 	
-	<style>
-		.sticky {
-  position: sticky;
-  top: 0;
-  width: 100%;
-}
-
-	</style>
-	<div id="navbar" class="main-div-sticy sticky pt-5">
+	<div  class="main-div-sticy">
 	<div class="sticky-div">
 	<div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
@@ -2426,7 +2405,18 @@ Oct 20, 2022</h3>
 </div>	
 </section>
 	
-	
+	<script>
+		$(window).scroll(function(e) {
+    $el = $('.main-div-sticy');
+    if ($(this).scrollTop() > 42 && $el.css('position') != 'fixed') {
+      $('.main-div-sticy').css( 'position': 'fixed', 'top': '0px');
+
+    } else if ($(this).scrollTop() < 42 && $el.css('position') != 'relative') {
+      $('.main-div-sticy').css( 'relative': 'fixed', 'top': '42px');
+//this was just my previous position/formating
+    }
+  });
+	</script>
 	<script>
  function saveData() {
  
