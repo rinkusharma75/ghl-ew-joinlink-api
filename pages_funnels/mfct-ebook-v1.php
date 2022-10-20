@@ -94,6 +94,15 @@ font-size: 24px;
 		margin-right:10px;
 		color:rgb(66, 185, 85);
 	}
+	.sidebar {
+width: 100%;
+height: 100vh;
+min-height: 200px;
+overflow: auto;
+position: -webkit-sticky;
+position: sticky;
+top: 5%;
+}
 	.faq-right-cls
 	{
 		    display: flex;
@@ -550,18 +559,7 @@ color: rgb(0, 40, 63);
 	padding-top: 24px;
 	margin: 0;
 }
-	factor {
-display: flex;
-justify-content: space-between;
-align-content: center;
-position: sticky;
-z-index: 100000;
-top: 0;
-left: 0;
-width: 100%;
-transition: 0.6s;
-padding: 40px 0;
-}
+	
 	
 .bdr-line
 {
@@ -1972,8 +1970,8 @@ You Can Do This Too...</h3>
 	<p class="bg-black text-white text-center py-2"><b>5 Simple Steps To The Body Of Your Dreams</b></p>
 	</div>
 	<img src="/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
-	<factor>
-	<div class="main-div-sticy ">
+	
+	<div class="main-div-sticy sidebar">
 	<div class="sticky-div">
 	<div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
@@ -1991,7 +1989,7 @@ You Can Do This Too...</h3>
 		</div>
 		
 </div>
-		</factor>
+		
 	
 </div>
 	
@@ -2439,17 +2437,5 @@ $abc = "<script>document.getElementById('fname').value</script>";
 $ccc = "<script>document.getElementById('email').value</script>";
 $ddd = "<script>document.getElementById('phone').value</script>";
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/mfct-co-v1';
-
 ?>
 	
-	<script
-  src="https://code.jquery.com/jquery-3.6.1.min.js"
-  integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ="
-  crossorigin="anonymous"></script>
-	<script type="text/javascript">
-window.addEventListener("scroll", function(){
-var factor = document.querySelector("factor");
-header.classList.toggle("sticky", window.scrollY > 0);
-})
-</script>
-
