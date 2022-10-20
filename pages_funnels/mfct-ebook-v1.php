@@ -1990,9 +1990,6 @@ You Can Do This Too...</h3>
 		
 		
 </div>
-		
-	
-</div>
 	<script>
 window.onscroll = function() {myFunction()};
 
@@ -2006,7 +2003,10 @@ function myFunction() {
     navbar.classList.remove("sticky");
   }
 }
-</script>
+</script>	
+	
+</div>
+	
 </div>
 	
 <div class="row">
