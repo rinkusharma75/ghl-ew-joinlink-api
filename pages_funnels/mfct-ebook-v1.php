@@ -2411,14 +2411,16 @@ Oct 20, 2022</h3>
     width: 100%; }
 	</style>
 	
-	<script		
+	<script	
 		$(window).scroll(function(){
-  var sticky = $('.main-div-sticy'),
-      scroll = $(window).scrollTop();
-
-  if (scroll >= 100) sticky.addClass('fixed');
-  else sticky.removeClass('fixed');
+  if ($(window).scrollTop() >= 2500) {
+    $('.main-div-sticy').addClass('fixed');
+   }
+   else {
+    $('.main-div-sticy').removeClass('fixed');
+   }
 });
+		
 	</script>
 	<script>
  function saveData() {
