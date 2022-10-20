@@ -2444,4 +2444,9 @@ $ddd = "<script>document.getElementById('phone').value</script>";
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/mfct-co-v1';
 
 ?>
+	
+	<script
+  src="https://code.jquery.com/jquery-3.6.1.min.js"
+  integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ="
+  crossorigin="anonymous"></script>
 
