@@ -1992,12 +1992,7 @@ You Can Do This Too...</h3>
 		
 </div>
 		</factor>
-	<script type="text/javascript">
-window.addEventListener("scroll", function(){
-var factor = document.querySelector("factor");
-header.classList.toggle("sticky", window.scrollY > 0);
-})
-</script>
+	
 </div>
 	
 </div>
@@ -2451,4 +2446,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/mfct-co-v1';
   src="https://code.jquery.com/jquery-3.6.1.min.js"
   integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ="
   crossorigin="anonymous"></script>
+	<script type="text/javascript">
+window.addEventListener("scroll", function(){
+var factor = document.querySelector("factor");
+header.classList.toggle("sticky", window.scrollY > 0);
+})
+</script>
 
