@@ -1958,7 +1958,7 @@ You Can Do This Too...</h3>
 	</div>
 	<img src="/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 	
-	<div class="main-div-sticy">
+	<div class="main-div-sticy sticky-top">
 	<div class="sticky-div">
 	<div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
