@@ -1738,7 +1738,7 @@ You Can Do This Too...</h3>
 <div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
 	</div>
-<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5">
 <div class="content">
 <h5 class="text-dangersss">$5.00</h5>	
 <p>(Save $32.00 today)</p>
@@ -1754,10 +1754,10 @@ You Can Do This Too...</h3>
 	</div>
 
 <div class="pt-3 testi-text">
-<h4>1. Jessica R., Charleston, SC</h4>
+<h4>Jessica R., Charleston, SC</h4>
 <p class="content"> <i> "The M-Factor Changed My Life! I can't believe losing weight could be so easy. I've lost 24 lbs n just 2 months. And I didn't change one thing about my diet." </i></p>
 
-<h4>2. Terry L., Tampa, FL</h4>
+<h4>Terry L., Tampa, FL</h4>
 <p class="content"> <i>" As a 47 year-old woman, I thought that my bikini days were over. Now, I can't wait to go shopping for next season! I've lost 37 lbs and I feel amazing. People can't believe I'm 47, they always guess early 30's.  I just smile and say, thank you!" </i></p>	
 </div>
 <hr>
