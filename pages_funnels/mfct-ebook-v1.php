@@ -1630,41 +1630,41 @@ You Can Do This Too...</h3>
 <h3 class="dreams text-center text-dangers mt-3">Here's What Else You're Going To Discover In The M-Factor</h3>
 <div class="content">
 <p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>How To Put Your Metabolism On Auto-Pilot</b> So That You'll Never Again Struggle With Your Weight.</p>
-<p class="text-danger">All Explained On Page X</p>
+
 <p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>The Secret To Melting Away Belly Fat</b> So That You Can Finally Reveal That Lean And Chiseled Mid-Section You've Been Working So Hard On.</p>
-<p class="text-danger">All Explained On Page X</p>
+
 <p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>How Adding One Simple Thing To Your Bedtime Routine</b> Can Triple Your Nighttime Fat Loss Allowing You To Wake Up Each Morning Thinner.</p>
-<p class="text-danger">All Explained On Page X</p>
+
 <p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>The Step-By-Step Process To Reset Your Metabolism After Splurging</b> Going On Vacation Or To A Special Function No Problem Enjoy, This Simple Trick Get's You Back On Track Fast.</p>
-<p class="text-danger">All Explained On Page X</p>
+
 <p><i class="fa fa-check grn-checks" aria-hidden="true"></i> <b>The Little Known Loophole To Marathon Cardio</b> How To Burn More Fat In Less Time With This Little Known Trick.</p>
-<p class="text-danger">All Explained On Page X</p>
+
 <p>We’ll also show you how to consistently make progress towards all of your health and fitness goals regardless of what's going on in your life, how much time you're spending on exercise or what you're eating.</p>
 <p>If the best body you've ever had is what you seek, this is the ultimate guide on how to get it.</p>	
 </div>
 <h3 class="dreams text-center text-dangers mt-3">Plus I'm Going To Give You 5 Additional Bonus Chapters...</h3>
 <div class="text-center">
-<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">
+
 <p>Chapter 7 - Amino Acids And Aging</p>
 <p>You'll Discover The Importance Of Certain Amino Acids How They Slow Aging And Why They're Critical For An Active Lifestyle</p>
 </div>
-<div class="text-center">
-<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
+<div class="text-center mt-5">
+	
 <p>Chapter 8 - Nutrition For A Faster Metabolism</p>
 <p>In This Bonus Chapter You'll Discover A Simple Way To Use Food As A Tool To Speed Up Your Metabolism.</p>
 </div>
-<div class="text-center">
-<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
+<div class="text-center mt-5">
+	
 <p>Chapter 9 - Exercise And Weight Training</p>
 <p>In This Chapter We Uncover The Secret To Working Out Smarter Not Harder...Minimizing Your Time In The Gym While Maximizing Your Results</p>
 </div>
-<div class="text-center">
-<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
+<div class="text-center mt-5">
+	
 <p>Chapter 10 - Optimizing Gut Health</p>
 <p>At The End Of The Day You Are Only As Healthy As Your Gut. In This Chapter We Reveal A Simple Way To Keep Your Gut In Tip Top Shape</p>
 </div>
-<div class="text-center">
-<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
+<div class="text-center mt-5">
+	
 <p>Chapter 11 - Maximizing Brain Health</p>
 <p>What Good Is Looking Incredible And Not Being Mentally Fit Enough To Enjoy It. Good Brain Health Is The Key To Longevity And In This Chapter We'll Give You All Of Our Best Strategies For Excellent Brain Health</p>
 </div>
