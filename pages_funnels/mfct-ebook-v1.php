@@ -2045,7 +2045,7 @@ Oct 20, 2022</h3>
 </div>
 <div class="shadow pt-3 pb-3">
 <div class="text-center">
-<img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-5 mb-5 inner-image">
 </div>
 <div class="px-5">
 <h4 class="text-dangersss">$5.00</h4>	
@@ -2089,6 +2089,7 @@ Oct 20, 2022</h3>
     </div>
     
 </div>
+	    <!--
 <div class="row">
     <div class="col-md-4">
         <div class="bounus-box">
@@ -2226,7 +2227,7 @@ Oct 20, 2022</h3>
         </div>
     </div>
 
-</div>
+</div>-->
 <div class="row mt-4">
     <div class="col-md-12 text-center">
         <a href="#scroll-order" class="download-btn-cls ea-buttonRocking">
