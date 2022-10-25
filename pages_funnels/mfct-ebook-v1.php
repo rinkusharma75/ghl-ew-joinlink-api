@@ -1559,7 +1559,7 @@ My Fitness Transformation</h3>
 <p>It does this beautifully in 5 easy steps...</p>	
 </div>
 <div class="text-center">
-<img src="/img/m-fact-10.webp" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-side-image.png" alt="Image" title="Image" class="img-fluid">	
 </div>
 <div class="content">
 <p class="text-decoration-underline"><b>And that’s the difference here.</b></p>
@@ -1978,7 +1978,7 @@ You Can Do This Too...</h3>
 	<div class="content mt-5">
 	<p class="bg-black text-white text-center py-2"><b>5 Simple Steps To The Body Of Your Dreams</b></p>
 	</div>
-	<img src="/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
+	<img src="/img/m-fact-side-image.png" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 	
 	<div id="navbar" class="main-div-sticy sticky pt-5">
 	<div class="sticky-div">
