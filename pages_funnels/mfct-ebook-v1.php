@@ -1738,7 +1738,7 @@ You Can Do This Too...</h3>
 <div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
 	</div>
-<img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid">
 <div class="content">
 <h5 class="text-dangersss">$5.00</h5>	
 <p>(Save $32.00 today)</p>
