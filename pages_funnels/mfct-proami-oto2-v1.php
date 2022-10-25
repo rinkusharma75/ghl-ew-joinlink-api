@@ -277,6 +277,10 @@ background-color: rgb(96, 96, 96);
 {
     padding: 0 20px;
 }
+	.vid-sec-pd
+	{
+		padding:0 150px;
+	}
 </style>
 <section class="hero-sec pt-3 pb-5">
 <div class="container">
@@ -302,7 +306,7 @@ background-color: rgb(96, 96, 96);
 <div class="video-sec text-center">
 <div class="text-rightt"><span class="red-txt" >Click To Turn On The Sound</span></div>
 	
-	<div class="deskt">
+	<div class="deskt vid-sec-pd">
 		<div id="vidalytics_embed_6nBSrXUzMXF_vepT" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
