@@ -621,11 +621,20 @@ color: rgb(0, 40, 63);
 
 .desktop {display: block;}
 .mobile {display: none;}
-
+.inner-image
+	
+	{
+		width:60%;
+	}
 @media screen and (max-width: 768px) {
 
 .desktop {display: none;}
 .mobile {display: block;}
+	.inner-image
+	
+	{
+		width:100%;
+	}
 
 }
 
@@ -1339,7 +1348,9 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p>...DID work...</p>
 <p>And I spent years turning it into a system that anyone can use.</p>	
 </div>
-<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
+	<div class="text-center">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-5 mb-5 inner-image">
+	</div>
 <h3 class="dreams text-center text-dangers mt-3">I Put This Entire System In A X Page Book Called The “M-Factor” And You Can Start Reading It In Just A Few Moments From Now…</h3>
 <div class="content">
 <p>But before you grab your copy.</p>
