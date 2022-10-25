@@ -279,7 +279,7 @@ background-color: rgb(96, 96, 96);
 }
 	.vid-sec-pd
 	{
-		padding:0 150px;
+		padding:0 225px;
 	}
 </style>
 <section class="hero-sec pt-3 pb-5">
