@@ -222,6 +222,14 @@ background-color: rgb(96, 96, 96);
     font-size: 22px;
     text-align: right;
 }
+	.deskt
+{
+    display: block;
+}
+.mobss
+{
+    display: none;
+}
 
 @media screen and (max-width: 768px) {
 .red-txt {
@@ -229,7 +237,16 @@ background-color: rgb(96, 96, 96);
     font-weight: 700!important;
     font-size: 16px!important;
     text-align: center!important;
-}	
+}
+	.deskt
+{
+    display: none;
+}
+.mobss
+{
+    display: block;
+}
+
 	
 .title-area h1 {
     font-size: 20px;
@@ -262,6 +279,12 @@ background-color: rgb(96, 96, 96);
 {
     padding: 0 20px;
 }
+	
+	.vid-sec-pd
+	{
+		padding:0 225px;
+	}
+	
 </style>
 <section class="hero-sec pt-3 pb-5">
 <div class="container">
@@ -286,8 +309,31 @@ background-color: rgb(96, 96, 96);
 </div>
 <div class="video-sec text-center">
 <div class="text-rightt"><span class="red-txt" >Click To Turn On The Sound</span></div>
-<iframe src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="500" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-<p><a href="https://vimeo.com/385145267">NIKE - Chinese New Year</a> from <a href="https://vimeo.com/mskibiak">M Skibiak</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+	
+	<div class="deskt vid-sec-pd">
+		<div id="hSFE47N1HRGw89of" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'hSFE47N1HRGw89of', 'https://quick.vidalytics.com/embeds/t4218U2g/hSFE47N1HRGw89of/player.settings.json');
+</script>
+
+	</div>
+	<div class="mobss">
+		<div id="LrHf0hFJJ6EwMy7s" style="width: 100%; position:relative; padding-top: 175%;"></div>
+<script type="text/javascript">
+    (function (v, i, d, a, l, y, t, c, s) {
+        y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
+        t=function(){if(v[d]&&v[d].Embed){var ve=v[d].Embed;c=new ve();c.run(a);c.loadCss();}else{setTimeout(t,1000)}};s=new XMLHttpRequest();s.open("GET",l+'?ac='+(new Date()).getTime(),true);
+        s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
+    })(window, document, 'Vidalytics', 'LrHf0hFJJ6EwMy7s', 'https://quick.vidalytics.com/embeds/t4218U2g/LrHf0hFJJ6EwMy7s/player.settings.json');
+</script>
+
+	</div>
+	
+	
 </div>
 </div>
 </div>
