@@ -514,7 +514,7 @@ width: 100%;
 	.heroinr li:last-child {
   display: none;
 }
-	.sectionvid{display:block;}
+	.sectionvid{display:none;}
 	.product-img{display:none;}
 .product-imgmob{display:block;}
 .product-imgmob img{width:100%;}
