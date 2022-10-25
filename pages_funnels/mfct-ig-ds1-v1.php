@@ -284,6 +284,10 @@ background-color: rgb(96, 96, 96);
 {
     padding: 0 20px;
 }
+	.vid-sec-pd
+	{
+		padding:0 225px;
+	}
 </style>
 
 
