@@ -1986,7 +1986,8 @@ You Can Do This Too...</h3>
 	<p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
 	</div>
 
-<img src="/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5">
+		
 <h4 class="text-dangersss">$5.00</h4>
 <p class="content">(Save $32.00 today)</p>
 <p class="content">Download The eBook For $37 Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
