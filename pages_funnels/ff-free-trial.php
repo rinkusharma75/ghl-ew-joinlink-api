@@ -131,6 +131,7 @@ background-size: cover;
     width: 100%;
     padding: 0 0px 0 0;
 }
+	
 .sec-text {
     margin: 40px 20px 10px 20px;
 }
