@@ -7,15 +7,12 @@
 * {
 	font-family: 'Roboto', sans-serif;
 }
-
 a {
     text-decoration: none;
 }
-
 a:hover {
 	color: #f9eeee;
 }
-
 .logo img{
     width: 290px;
 }
@@ -69,11 +66,9 @@ a:hover {
 .video-sec p{
     display: none;
 }
-
 .video-sec .text-rightt {
 	padding: 0 0 0 580px;
 }
-
 .hero-sec
 {
 background-color: rgb(96, 96, 96);
@@ -95,7 +90,6 @@ background-color: rgb(96, 96, 96);
     font-weight: 700;
     color: #000;
 }
-
 .content-sec {
 	font-weight: 400;
 	outline: none;
@@ -242,7 +236,6 @@ background-color: rgb(96, 96, 96);
     font-size: 22px;
   
     margin-bottom: 0;
-
 }
 .deskt
 {
@@ -267,12 +260,10 @@ background-color: rgb(96, 96, 96);
 .title-area p {
     font-size: 18px;
 }
-
 .video-sec .text-rightt  {
 	padding: 0;
 }
 }
-
 .no-thanks-link
 {
     padding: 0 20px;
@@ -319,7 +310,6 @@ background-color: rgb(96, 96, 96);
     vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.loadScript(l+'player.min.js',function(){var vec=v[d][ve];t=new vec();t.run(a);});});
 })(window, document, 'Vidalytics', 'vidalytics_embed_6nBSrXUzMXF_vepT', 'https://quick.vidalytics.com/embeds/t4218U2g/6nBSrXUzMXF_vepT/');
 </script>
-
 	</div>
 	
 	<div class="mobss">
@@ -331,9 +321,7 @@ background-color: rgb(96, 96, 96);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
     })(window, document, 'Vidalytics', 'Td7EtbFIEKWsJsU5', 'https://quick.vidalytics.com/embeds/t4218U2g/Td7EtbFIEKWsJsU5/player.settings.json');
 </script>
-
 	</div>
-
 	</div>
 </div>
 </div>
@@ -377,7 +365,19 @@ Re: Welcome to The M-Factor</p>
 <p>The combination of PROLEAN and LIFE AMINOS gives your body the highest quality and most bioavailable protein and amino acids on the planet so that your new M-Factor optimized body has all of the building blocks it needs to transform.</p>
 <div class="btn-div mt-5">
     <a href="#" class="btn-cls text-center">
-        <div>
+        
+    <div>
+        <select>  
+            <option value="Select">Select</option>}  
+            <option value="Vineet">Vineet Saini</option>  
+            <option value="Sumit">Sumit Sharma</option>  
+            <option value="Dorilal">Dorilal Agarwal</option>  
+            <option value="Omveer">Omveer Singh</option>  
+            <option value="Rohtash">Rohtash Kumar</option>  
+            <option value="Maneesh">Maneesh Tewatia</option>  
+            <option value="Priyanka">Priyanka Sachan</option>  
+            <option value="Neha">Neha Saini</option>  
+          </select>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $59 to your order</span>
     </div>
@@ -406,9 +406,7 @@ Re: Welcome to The M-Factor</p>
 </div>
    </div>
 </div>
-
 </div>
-
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
@@ -430,9 +428,7 @@ Re: Welcome to The M-Factor</p>
         </div>
     </div>
 </div>
-
     </section>
-
     <footer class="main-footer">
         <div class="container">
             <div class="row text-center">
