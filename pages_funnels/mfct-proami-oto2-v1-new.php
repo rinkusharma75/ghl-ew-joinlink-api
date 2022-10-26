@@ -543,15 +543,11 @@ width:100%;
                         </div>
                         <div class="var-select">
                             <select>  
-                                <option value="Select">Select</option>  
-                                <option value="Vineet">Vineet Saini</option>  
-                                <option value="Sumit">Sumit Sharma</option>  
-                                <option value="Dorilal">Dorilal Agarwal</option>  
-                                <option value="Omveer">Omveer Singh</option>  
-                                <option value="Rohtash">Rohtash Kumar</option>  
-                                <option value="Maneesh">Maneesh Tewatia</option>  
-                                <option value="Priyanka">Priyanka Sachan</option>  
-                                <option value="Neha">Neha Saini</option>  
+                                <option value="Select your flavour">Select your flavour</option>}  
+                                <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>  
+                                <option value="Double Chocolate">Double Chocolate</option>  
+                                <option value="Fruity Cereal">Fruity Cereal</option>  
+                                <option value="Vanilla">Vanilla</option>
                               </select> 
 
                         </div>
