@@ -367,8 +367,8 @@ Re: Welcome to The M-Factor</p>
     <a href="#" class="btn-cls text-center">
         
     <div>
-        <select>  
-            <option value="Select">Select</option>}  
+        <select>
+            <option value="Select">Select</option>  
             <option value="Vineet">Vineet Saini</option>  
             <option value="Sumit">Sumit Sharma</option>  
             <option value="Dorilal">Dorilal Agarwal</option>  
