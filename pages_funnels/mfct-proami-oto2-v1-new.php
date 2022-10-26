@@ -1112,45 +1112,7 @@ border-radius: 4px;
                     <div class="powerful-heading">
                         <h5> <span class="pinkbg">To add an additional 6 month supply of Male Factor to your order</span></h5>
                     </div>
-                    <div class="beingsaid-texts">
-                        <p>
-                            Plus you should also know that due to our U.S. based manufacturer’s special and naturally-based preservation
-                        process…
-                        </p>
-
-                        <p>Each bottle of Male Factor stays fully active and fresh for a minimum of one year…</p>
-
-                        <p>
-                            Which means that when you stock up today...by adding an additional six bottles to your order at this
-     one-time-only offer of just $24.50 per bottle...
-                        </p>
-
-                        <p>You’ll be absolutely set for up to a year.</p>
-
-                        <p>Alright, well the balls in your court now…</p>
-
-                        <p>And it's up to you.</p>
-
-                        <p>Last thing I’m gonna say…</p>
-
-                        <p>Is that if you decide to pass up this offer... and decide to get more Male Factor later…</p>
-
-                        <p>You’re gonna be stuck with going to our website and paying $69 per bottle…over double what you could pay right now.</p>
-
-                        <p>So not only are you saving money...but your investment is 100% risk free as well due to our 60 day full money back guarantee.</p>
-
-                        <p>But...the choice is yours…</p>
-
-                        <p>
-                            If you’re ready to make, possibly one of the best decisions you’ve ever made when it comes to your
-     journey to reclaim your failing testosterone levels...
-                        </p>
-
-                        <p>Just click the big Yes, Add To Order button you see below.</p>
-
-                        <p>And I can’t wait for you to hit me up on Instagram or FB to share your experience with Male Factor!</p>
-                       
-                    </div>
+                   
                     
                     <div class="beingsaidimg">
                        <img src="https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png" />
