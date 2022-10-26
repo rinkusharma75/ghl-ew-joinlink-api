@@ -560,7 +560,7 @@ width:100%;
                              <p>6 Bottle</p>
                          </div>
                          <div class="bottle-img">
-                             <img src="/images/gl6.png">
+                             <img src="/images/gl1.png">
                          </div>
                          <div class="price">
                              <h3>$29.99/Each</h3>
@@ -586,7 +586,7 @@ width:100%;
                               <p>3 Bottle</p>
                          </div>
                          <div class="bottle3-img">
-                             <img src="/images/gl3.png">
+                             <img src="/images/gl1.png">
                          </div>
                          <div class="price">
                              <h3>$34.99/Each</h3>
@@ -624,7 +624,7 @@ width:100%;
         </div>
     </div>
   <script>
-			var TIME_TO_SHOW_THINGS = 1; // in seconds
+			var TIME_TO_SHOW_THINGS = 1095; // in seconds
 			var HIDDEN_CONTENT_ID = 'tbl';
 					var EMBED_CODE_ID = 'vidalytics_embed_Wupuc4WFW54D18pQ';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -653,7 +653,7 @@ width:100%;
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 1; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 1095; // in seconds
           var HIDDEN_CONTENT_ID1 = 'tbl';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
