@@ -541,6 +541,20 @@ width:100%;
 						                            <button id="button-18449-101" type="button" onclick="buyStandard(<?=$QtyReg?>)"> YES ADD THIS! </button>
 
                         </div>
+                        <div class="var-select">
+                            <select>  
+                                <option value="Select">Select</option>  
+                                <option value="Vineet">Vineet Saini</option>  
+                                <option value="Sumit">Sumit Sharma</option>  
+                                <option value="Dorilal">Dorilal Agarwal</option>  
+                                <option value="Omveer">Omveer Singh</option>  
+                                <option value="Rohtash">Rohtash Kumar</option>  
+                                <option value="Maneesh">Maneesh Tewatia</option>  
+                                <option value="Priyanka">Priyanka Sachan</option>  
+                                <option value="Neha">Neha Saini</option>  
+                              </select> 
+
+                        </div>
                         <div class="need-this">
                             <a href="https://funnels.liferenu.com/news/570/tz-ml-oc-v1">No I don't Need this!</a>
                         </div>
