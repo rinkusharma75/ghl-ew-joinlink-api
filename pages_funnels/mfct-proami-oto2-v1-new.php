@@ -623,8 +623,8 @@ width:100%;
 						</ul>
         </div>
     </div>
-  <!-- <script>
-			var TIME_TO_SHOW_THINGS = 1095; // in seconds
+  <script>
+			var TIME_TO_SHOW_THINGS = 0; // in seconds
 			var HIDDEN_CONTENT_ID = 'tbl';
 					var EMBED_CODE_ID = 'vidalytics_embed_Wupuc4WFW54D18pQ';
 			var EMBED_CODE_RETURNING_KEY = EMBED_CODE_ID + '_returning'
@@ -653,7 +653,7 @@ width:100%;
 
 
  <script>
-			var TIME_TO_SHOW_THINGS1 = 1095; // in seconds
+			var TIME_TO_SHOW_THINGS1 = 0; // in seconds
           var HIDDEN_CONTENT_ID1 = 'tbl';
 		  	var HIDDEN_CONTENT_ID4 = 'headeer';
 			var HIDDEN_CONTENT_ID5= 'mny';
@@ -680,7 +680,7 @@ width:100%;
                             document.getElementById(HIDDEN_CONTENT_ID1).style.display = 'block';
 						 $('#manframs').addClass('expand');
 			}
-		</script> -->
+		</script>
 <script>
   $('#button-18449-101').click(function(){
 localStorage.setItem('tzoto2' , "49.00" );
