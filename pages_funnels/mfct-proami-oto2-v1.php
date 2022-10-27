@@ -270,6 +270,17 @@ background-color: rgb(96, 96, 96);
     width: 230px;
     margin: 20px 60px;
 }
+	
+	 .err-msgg {
+    color: white;
+    font-family: montserrat;
+    font-size: 17px;
+    background: red;
+    padding: 5px;
+    box-shadow: 1px 1px 6px 1px grey;
+    width: 230px;
+    margin: 20px 60px;
+}
 
 .err-message {
     background-color: red;
@@ -668,13 +679,75 @@ Re: Welcome to The M-Factor</p>
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
-            <div class="btn-div-btm mt-4">
-                <a href="#" class="btn-cls text-center">
-                    <div>
-                    <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
-                </div>
-                </a>
+            <div class="btn-div-btm mt-5">
+	<div class="product-image-div">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
+	</div>
+	 <div class="select-block flaour-dropd">
+		 <div class="dd-arrow-icon">
+		 <img src="https://funnels.liferenu.com/img/flavour-select.svg" />
+		      </div>
+			 
+		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
+        <select name="Fruit" id="sel-opt-2" class="select-list-cls">
+          <option value="" disabled selected>Choose flavour</option>
+          <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
+          <option value="Double Chocolate">Double Chocolate</option>
+          <option value="Fruity Cereal">Fruity Cereal</option>
+          <option value="Vanilla">Vanilla</option>
+        </select>
+        <div class="selectIcon">
+          <svg focusable="false" viewBox="0 0 104 128" width="25" height="35" class="icon">
+            <path d="m2e1 95a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm14 55h68v1e1h-68zm0-3e1h68v1e1h-68zm0-3e1h68v1e1h-68z"></path>
+          </svg>
+        </div>
+      </div>
+	 <div class="err-msgg">Please select the flavour</div>
+	
+	 <div class= "main-btn btn-5"> 
+    <a class="btn-cls text-center" id="tmp_button-66324" href="javascript:;">     
+    <div>
+        <span class="elButtonMain">Select Your Flavour</span>
+       
+    </div>
+    </a>
+	</div>
+	
+	<div class= "main-btn btn-6">
+	 <a id="tmp_button-66325" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+   <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+    </div>
+    </a>
+	</div>
+	
+	 <div class= "main-btn btn-7">
+	 <a id="tmp_button-66326" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+    </div>
+    </a>
+		 </div>
+	
+	 <div class= "main-btn btn-8">
+	 <a id="tmp_button-66327" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+   <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+    </div>
+    </a>
+		 </div>
+	
+	<div class= "main-btn btn-9">
+	 <a id="tmp_button-66328" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+    </div>
+    </a>
+		 </div>
                <div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-prot-ds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
@@ -1033,7 +1106,70 @@ $('#sel-opt').on('change', function()
         false; 
       }
   });
+   
+	
+	//SECOND DROPDOWN
+	
+	 $('.btn-6').hide();
+    $('.btn-7').hide();
+    $('.btn-8').hide();
+    $('.btn-9').hide();
+   
+
+    $('.err-msgg').hide();
+
+$('.btn-5').click(function () {
+
+    $('.err-msgg').fadeIn().delay(3000).fadeOut(1000);
+    
+});
+
+$('.btn-5').click(function () {
+
+  $('.main-btn btn-5').addClass("err-message");
+
+});
+
+
+$('#sel-opt-2').on('change', function()
+{
+    value = this.value;
+    if(value=="Chocolate Peanut Butter")
+      {
+        $('.btn-5, .btn-7, .btn-8, .btn-9').hide();
+        $('.btn-6').fadeIn(1000);
+        $('.select-block').removeClass("err");
+        $('.err-msgg').hide();
+      }
+    else if(value=="Double Chocolate")
+      {
+        
+       $('.btn-5, .btn-6, .btn-8, .btn-9').hide();
+        $('.btn-7').fadeIn(1000);
+        $('.select-block').removeClass("err");
+        $('.err-msgg').hide();
+      }
+      else if(value=="Fruity Cereal")
+      {
+         $('.btn-5, .btn-6, .btn-7, .btn-9').hide();
+        $('.select-block').removeClass("err");
+        $('.btn-8').fadeIn(1000);
+        $('.err-msgg').hide();
+      }
+      else if(value=="Vanilla")
+      {
+         $('.btn-5, .btn-6, .btn-7, .btn-8').hide();
+        $('.btn-9').fadeIn(1000);
+        $('.select-block').removeClass("err");
+        $('.err-msgg').hide();
+      }
+     else
+      {
+        false; 
+      }
+  });
       
+
 
 </script>
 
