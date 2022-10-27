@@ -955,7 +955,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 </script>
 
 	</div>
-<!--<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d"  class="hero-sec-video" frameborder="0" allowfullscreen></iframe> ->
+<!--<iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d"  class="hero-sec-video" frameborder="0" allowfullscreen></iframe>--->
 </video>	
 </div>
 <p class="text-center text-white pt-3">Hit Play On The Video</p>
