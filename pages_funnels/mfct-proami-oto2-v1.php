@@ -414,7 +414,7 @@ background-color: rgb(96, 96, 96);
     font-weight: 900;
     text-transform: uppercase;
     justify-content: center;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
     user-select: none;
     padding-left: 15px;
 	}
