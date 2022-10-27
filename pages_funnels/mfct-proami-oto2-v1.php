@@ -258,56 +258,8 @@ background-color: rgb(96, 96, 96);
 {
     display: none;
 }
-@media screen and (max-width: 768px) {
-.red-txt {
-    color: rgb(255, 20, 0)!important;
-    font-weight: 700!important;
-    font-size: 16px!important;
-    text-align: center!important;
-}	
 	
-.title-area h1 {
-    font-size: 22px;
-  
-    margin-bottom: 0;
-}
-.deskt
-{
-    display: none;
-}
-.mobss
-{
-    display: block;
-}
-.video-sec iframe
-{
-    height: auto;
-}
-.content-sec {
-    padding: 40px 20px;
-}
-	
-.mainstepbox {
-    display: block;
-}
-	
-.title-area p {
-    font-size: 18px;
-}
-.video-sec .text-rightt  {
-	padding: 0;
-}
-}
-.no-thanks-link
-{
-    padding: 0 20px;
-}
-	.vid-sec-pd
-	{
-		padding:0 225px;
-	}
-	
-	
+	/*--------------dropdown css start here-------------*/
 	 .err-msg {
     color: white;
     font-family: montserrat;
@@ -448,6 +400,70 @@ background-color: rgb(96, 96, 96);
     right: -180px;
     top: -170px;
 	}
+	
+	/*--------------dropdown css end here-------------*/
+	
+@media screen and (max-width: 768px) {
+.red-txt {
+    color: rgb(255, 20, 0)!important;
+    font-weight: 700!important;
+    font-size: 16px!important;
+    text-align: center!important;
+}	
+.dd-arrow-icon
+	{
+		display:none;
+	}
+	.select-block
+	{
+		width: 100%;
+	}
+	.dd-label {
+    font-size: 14px;
+	}
+	
+.title-area h1 {
+    font-size: 22px;
+  
+    margin-bottom: 0;
+}
+.deskt
+{
+    display: none;
+}
+.mobss
+{
+    display: block;
+}
+.video-sec iframe
+{
+    height: auto;
+}
+.content-sec {
+    padding: 40px 20px;
+}
+	
+.mainstepbox {
+    display: block;
+}
+	
+.title-area p {
+    font-size: 18px;
+}
+.video-sec .text-rightt  {
+	padding: 0;
+}
+}
+.no-thanks-link
+{
+    padding: 0 20px;
+}
+	.vid-sec-pd
+	{
+		padding:0 225px;
+	}
+	
+	
 </style>
 
 <?php if(!isset($_GET['nofade'])) { ?>
