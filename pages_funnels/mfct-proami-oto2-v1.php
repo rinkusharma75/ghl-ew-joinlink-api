@@ -567,7 +567,7 @@ Re: Welcome to The M-Factor</p>
 			 
 		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
         <select name="Fruit" id="sel-opt" class="select-list-cls">
-          <option value="" disabled selected>Choose option</option>
+          <option value="" disabled selected>Choose flavour</option>
           <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
           <option value="Double Chocolate">Double Chocolate</option>
           <option value="Fruity Cereal">Fruity Cereal</option>
