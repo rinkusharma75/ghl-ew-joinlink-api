@@ -1782,7 +1782,7 @@ In The World</h2>
 <h3>This Offer Expires On<br>
 Oct 20, 2022</h3>	
 </div>
-<div class="shadow pt-3 pb-3">
+<div class="pt-3 pb-3">
 <div class="text-center">
 <img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-5 mb-5 inner-image">
 </div>
