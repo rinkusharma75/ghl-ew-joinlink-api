@@ -678,7 +678,7 @@ Re: Welcome to The M-Factor</p>
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
-           <div class="btn-div mt-5">
+           <div class="btn-div-btm mt-5">
 	<div class="product-image-div">
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
 	</div>
@@ -1053,7 +1053,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
     $('.btn-2').hide();
     $('.btn-3').hide();
     $('.btn-4').hide();
-    $('.btn-5').hide();
+  
 
     $('.err-msg').hide();
 
@@ -1137,30 +1137,30 @@ $('#sel-opt-2').on('change', function()
     value = this.value;
     if(value=="Chocolate Peanut Butter")
       {
-        $('.btn-6, .btn-7, .btn-8, .btn-9').hide();
-        $('.btn-5').fadeIn(1000);
+        $('.btn-5, .btn-7, .btn-8, .btn-9').hide();
+        $('.btn-6').fadeIn(1000);
         $('.select-block').removeClass("err");
         $('.err-msg').hide();
       }
     else if(value=="Double Chocolate")
       {
         
-       $('.btn-5, .btn-7, .btn-8, .btn-9').hide();
-        $('.btn-6').fadeIn(1000);
+       $('.btn-5, .btn-6, .btn-8, .btn-9').hide();
+        $('.btn-7').fadeIn(1000);
         $('.select-block').removeClass("err");
         $('.err-msg').hide();
       }
       else if(value=="Fruity Cereal")
       {
-         $('.btn-5, .btn-6, .btn-8, .btn-9').hide();
+         $('.btn-5, .btn-6, .btn-7, .btn-9').hide();
         $('.select-block').removeClass("err");
-        $('.btn-7').fadeIn(1000);
+        $('.btn-8').fadeIn(1000);
         $('.err-msg').hide();
       }
       else if(value=="Vanilla")
       {
-         $('.btn-5, .btn-6, .btn-7, .btn-9').hide();
-        $('.btn-8').fadeIn(1000);
+         $('.btn-5, .btn-6, .btn-7, .btn-8').hide();
+        $('.btn-9').fadeIn(1000);
         $('.select-block').removeClass("err");
         $('.err-msg').hide();
       }
