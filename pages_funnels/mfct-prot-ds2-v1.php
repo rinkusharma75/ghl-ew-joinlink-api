@@ -264,6 +264,151 @@ background-color: rgb(96, 96, 96);
 {
     display: none;
 }
+	
+	/*--------------dropdown css start here-------------*/
+	 .err-msg {
+    color: white;
+    font-family: montserrat;
+    font-size: 17px;
+    background: red;
+    padding: 5px;
+    box-shadow: 1px 1px 6px 1px grey;
+    width: 230px;
+    margin: 20px 60px;
+}
+
+.err-message {
+    background-color: red;
+}
+    .err {
+    border: 4px solid red;
+    border-radius: 9px;
+}
+
+    .main-btn a {
+    color: white;
+    padding: 20px;
+    font-family: montserrat;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+    .select-block {
+          width: 450px;
+    margin: auto;
+    position: relative;
+    margin-bottom: 20px;
+    }
+    .select-list-cls {
+      width: 100%;
+      height: 50px;
+      font-size: 100%;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 0;
+      background-color: #191919;
+      border: none;
+      font-size:14px;
+      border-radius: 4px;
+      color: white;
+      appearance: none;
+      padding: 8px 38px 10px 18px;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      transition: color 0.3s ease, background-color 0.3s ease, border-bottom-color 0.3s ease;
+	    outline:none;
+    }
+    /* For IE <= 11 */
+    select::-ms-expand {
+      display: none;
+    }
+    .selectIcon {
+      top: 7px;
+      right: 15px;
+      width: 30px;
+      height: 36px;
+      padding-left: 5px;
+      pointer-events: none;
+      position: absolute;
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+    .selectIcon svg.icon {
+      transition: fill 0.3s ease;
+      fill: white;
+    }
+     .select-list-cls:hover,
+     .select-list-cls:focus {
+      color: #fff;
+      background-color: #000;
+    }
+    
+	
+	.product-image-div
+	{
+	    text-align: center;
+		   
+	}
+	.product-image-div img
+	{
+	   
+		    width: 350px;
+	}
+	
+	.flaour-dropd
+	{
+		display: flex;
+    align-items: center;
+    background: #191919;
+    color: #d5d5d5;
+    font-size: 1.1rem;
+    position: relative;
+    font-weight: 900;
+    text-transform: uppercase;
+    justify-content: center;
+    margin-bottom: 20px;
+    user-select: none;
+    padding-left: 15px;
+	}
+	
+	.flaour-dropd::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-top: 2.5rem solid transparent;
+    border-bottom: 2.5rem solid transparent;
+    border-left: 1rem solid #fff;
+}
+	
+	.flaour-dropd::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-top: 2.5rem solid transparent;
+    border-bottom: 2.5rem solid transparent;
+    border-right: 1rem solid #fff;
+}
+	.dd-label
+	{
+	font-size: 20px;
+    width: 370px;
+    padding-left: 18px;
+    margin: 0;
+	}
+	.dd-arrow-icon
+	{
+		position: absolute;
+    right: -180px;
+    top: -170px;
+	}
+	
+	/*--------------dropdown css end here-------------*/
+	
 @media screen and (max-width: 768px) {
 .red-txt {
     color: rgb(255, 20, 0)!important;
@@ -278,6 +423,21 @@ background-color: rgb(96, 96, 96);
     margin-bottom: 0;
 
 }
+	
+	.dd-arrow-icon
+	{
+		display:none;
+	}
+	.select-block
+	{
+		width: 100%;
+	}
+	.dd-label {
+    font-size: 14px;
+		width: auto;
+	}
+	
+	
 .deskt
 {
     display: none;
@@ -418,13 +578,85 @@ Re: Welcome to The M-Factor</p>
 <p>That’s why today, I want to offer you the ability to test drive PROLEAN, absolutely free. After the trial period, every month, we’ll send you a new container of PROLEAN so you can continue to keep your metabolism revved up with a delicious, high-quality protein source without any interruption. The monthly subscription is just $49 plus $4.95 shipping and handling. If you’re not happy with PROLEAN for any reason, simply email us or call us to cancel your subscription within 14 days from today, and your subscription and charges will be canceled immediately. </p>
 <p>Just click the button below, and our warehouse will immediately send your FREE trial container of PROLEAN. I can’t wait for you to try it. Its so Delicious, You’re going to love it!</p>
 
+	<!--
 <div class="btn-div mt-5">
     <a href="#" class="btn-cls text-center">
         <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
     </div>
+    </a>-->
+	
+	<div class="btn-div mt-5">
+	<div class="product-image-div">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
+	</div>
+	 <div class="select-block flaour-dropd">
+		 <div class="dd-arrow-icon">
+		 <img src="https://funnels.liferenu.com/img/flavour-select.svg" />
+		      </div>
+			 
+		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
+        <select name="Fruit" id="sel-opt" class="select-list-cls">
+          <option value="" disabled selected>Choose flavour</option>
+          <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
+          <option value="Double Chocolate">Double Chocolate</option>
+          <option value="Fruity Cereal">Fruity Cereal</option>
+          <option value="Vanilla">Vanilla</option>
+        </select>
+        <div class="selectIcon">
+          <svg focusable="false" viewBox="0 0 104 128" width="25" height="35" class="icon">
+            <path d="m2e1 95a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm14 55h68v1e1h-68zm0-3e1h68v1e1h-68zm0-3e1h68v1e1h-68z"></path>
+          </svg>
+        </div>
+      </div>
+	 <div class="err-msg">Please select the flavour</div>
+	
+	 <div class= "main-btn btn-0"> 
+    <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;">     
+    <div>
+        <span class="elButtonMain">Select Your Flavour</span>
+       
+    </div>
     </a>
+	</div>
+	
+	<div class= "main-btn btn-1">
+	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+    </div>
+    </a>
+	</div>
+	
+	 <div class= "main-btn btn-2">
+	 <a id="tmp_button-66321" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+    </div>
+    </a>
+		 </div>
+	
+	 <div class= "main-btn btn-3">
+	 <a id="tmp_button-66322" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+    </div>
+    </a>
+		 </div>
+	
+	<div class= "main-btn btn-4">
+	 <a id="tmp_button-66323" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+    </div>
+    </a>
+		 </div>
+		
 	<div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-oc-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
