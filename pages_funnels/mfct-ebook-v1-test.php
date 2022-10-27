@@ -1157,12 +1157,14 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <p>The 5 Day Fitness Challenge</p>
 </div>
 </div>
+	<!--
 <div class="bg-black text-center text-white mx-3 pt-3 pb-1">
 <h5>M-FACTOR USERS</h5>	
 </div>
 <div class="mt-3 mx-3">
 <iframe title="vimeo-player" src="https://player.vimeo.com/video/385145267?h=2ce85e028d" width="100%" height="230px" frameborder="0" allowfullscreen></iframe>	
 </div>
+-->
 </div>	
 </div>
 </div>	
