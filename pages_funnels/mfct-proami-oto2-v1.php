@@ -411,10 +411,10 @@ Re: Welcome to The M-Factor</p>
 	 <div class="select-block">
         <select name="Fruit" id="sel-opt">
           <option value="" disabled selected>Choose option</option>
-          <option value="Apple">Apple</option>
-          <option value="Banana">Banana</option>
-          <option value="Coconut">Coconut</option>
-          <option value="Blueberry">Blueberry</option>
+          <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
+          <option value="Double Chocolate">Double Chocolate</option>
+          <option value="Fruity Cereal">Fruity Cereal</option>
+          <option value="Vanilla">Vanilla</option>
         </select>
         <div class="selectIcon">
           <svg focusable="false" viewBox="0 0 104 128" width="25" height="35" class="icon">
