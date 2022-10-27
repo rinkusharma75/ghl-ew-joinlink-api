@@ -383,14 +383,7 @@ background-color: rgb(96, 96, 96);
       color: #fff;
       background-color: #000;
     }
-    select:hover~.selectIcon,
-    select:focus~.selectIcon {
-      background-color: white;
-    }
-    select:hover~.selectIcon svg.icon,
-    select:focus~.selectIcon svg.icon {
-      fill: #1A33FF;
-    }
+    
 	
 	.product-image-div
 	{
