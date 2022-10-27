@@ -278,6 +278,18 @@ background-color: rgb(96, 96, 96);
     text-align: center;
     margin-bottom: 18px;
 }
+	.err-msgg {
+    color: white;
+    font-family: montserrat;
+    font-size: 17px;
+    background: rgb(204, 0, 0);
+    padding: 5px;
+    box-shadow: 1px 1px 6px 1px grey;
+    width: 230px;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 18px;
+}
 
 .err-message {
     background-color: red;
@@ -703,7 +715,7 @@ Re: Welcome to The M-Factor</p>
           </svg>
         </div>
       </div>
-	 <div class="err-msg">Please select the flavour</div>
+	 <div class="err-msgg">Please select the flavour</div>
 	
 	 <div class= "main-btn btn-5"> 
     <a class="btn-cls text-center" id="tmp_button-66324" href="javascript:;">     
@@ -1119,11 +1131,11 @@ $('#sel-opt').on('change', function()
     $('.btn-9').hide();
    
 
-    $('.err-msg').hide();
+    $('.err-msgg').hide();
 
 $('.btn-5').click(function () {
 
-    $('.err-msg').fadeIn().delay(3000).fadeOut(1000);
+    $('.err-msgg').fadeIn().delay(3000).fadeOut(1000);
     
 });
 
@@ -1142,7 +1154,7 @@ $('#sel-opt-2').on('change', function()
         $('.btn-5, .btn-7, .btn-8, .btn-9').hide();
         $('.btn-6').fadeIn(1000);
         $('.select-block').removeClass("err");
-        $('.err-msg').hide();
+        $('.err-msgg').hide();
       }
     else if(value=="Double Chocolate")
       {
@@ -1150,21 +1162,21 @@ $('#sel-opt-2').on('change', function()
        $('.btn-5, .btn-6, .btn-8, .btn-9').hide();
         $('.btn-7').fadeIn(1000);
         $('.select-block').removeClass("err");
-        $('.err-msg').hide();
+        $('.err-msgg').hide();
       }
       else if(value=="Fruity Cereal")
       {
          $('.btn-5, .btn-6, .btn-7, .btn-9').hide();
         $('.select-block').removeClass("err");
         $('.btn-8').fadeIn(1000);
-        $('.err-msg').hide();
+        $('.err-msgg').hide();
       }
       else if(value=="Vanilla")
       {
          $('.btn-5, .btn-6, .btn-7, .btn-8').hide();
         $('.btn-9').fadeIn(1000);
         $('.select-block').removeClass("err");
-        $('.err-msg').hide();
+        $('.err-msgg').hide();
       }
      else
       {
