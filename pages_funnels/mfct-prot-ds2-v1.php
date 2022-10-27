@@ -266,15 +266,17 @@ background-color: rgb(96, 96, 96);
 }
 	
 	/*--------------dropdown css start here-------------*/
-	 .err-msg {
+	.err-msg {
     color: white;
     font-family: montserrat;
     font-size: 17px;
-    background: red;
+    background: rgb(204, 0, 0);
     padding: 5px;
     box-shadow: 1px 1px 6px 1px grey;
     width: 230px;
-    margin: 20px 60px;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 18px;
 }
 
 .err-message {
