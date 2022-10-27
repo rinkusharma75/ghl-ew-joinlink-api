@@ -595,8 +595,8 @@ Re: Welcome to The M-Factor</p>
 	 <div class= "main-btn btn-0"> 
     <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;">     
     <div>
-        <span class="elButtonMain">Select your flavour</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+        <span class="elButtonMain">Select Your Flavour</span>
+       
     </div>
     </a>
 	</div>
