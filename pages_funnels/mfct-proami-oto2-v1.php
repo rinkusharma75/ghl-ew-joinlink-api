@@ -335,14 +335,6 @@ background-color: rgb(96, 96, 96);
     text-decoration: none;
 }
 
-.main-btn {
-    background: green;
-    margin: 10px;
-    padding: 20px;
-}
-
-
-
     .select-block {
       width: 300px;
       margin: 110px auto 30px;
