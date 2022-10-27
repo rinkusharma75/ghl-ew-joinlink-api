@@ -420,7 +420,9 @@ background-color: rgb(96, 96, 96);
 	}
 	.dd-label {
     font-size: 14px;
+		width: auto;
 	}
+	
 	
 .title-area h1 {
     font-size: 22px;
