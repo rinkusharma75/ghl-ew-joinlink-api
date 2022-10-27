@@ -947,7 +947,7 @@ $('#sel-opt').on('change', function()
       {
         $('.btn-0, .btn-1, .btn-2, .btn-3').hide();
         $('.btn-4').fadeIn(1000);
-        $('.select-block').addClass("err");
+        $('.select-block').removeClass("err");
         $('.err-msg').hide();
       }
      else
