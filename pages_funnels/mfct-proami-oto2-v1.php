@@ -491,6 +491,9 @@ Re: Welcome to The M-Factor</p>
 <p>And our essential amino acid formula, LIFE AMINOS is the perfect answer. It was expertly formulated to provide all of the essential amino acids in a clinical and highly absorbable dose. So that your body gets all of the essential amino acids it needs to help you stay youthful, strong, and energetic.</p>
 <p>The combination of PROLEAN and LIFE AMINOS gives your body the highest quality and most bioavailable protein and amino acids on the planet so that your new M-Factor optimized body has all of the building blocks it needs to transform.</p>
 <div class="btn-div mt-5">
+	<div class="product-image-div">
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
+	</div>
 	 <div class="select-block">
         <select name="Fruit" id="sel-opt">
           <option value="" disabled selected>Choose option</option>
