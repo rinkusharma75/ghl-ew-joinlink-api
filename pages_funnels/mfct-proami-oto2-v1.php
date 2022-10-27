@@ -449,6 +449,12 @@ background-color: rgb(96, 96, 96);
     padding-left: 18px;
     margin: 0;
 	}
+	.dd-arrow-icon
+	{
+		position: absolute;
+    right: -180px;
+    top: -170px;
+	}
 </style>
 
 <?php if(!isset($_GET['nofade'])) { ?>
