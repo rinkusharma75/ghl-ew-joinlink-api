@@ -669,13 +669,23 @@ color: rgb(0, 40, 63);
 	border: 1px solid rgba(0,0,0,0.13);
     border-bottom: 4px solid rgba(0,0,0,0.13);
 }
-
+.inner-image
+	
+	{
+		width:60%;
+	}
 @media screen and (max-width: 768px) {
 
 .width {
     font-size: 15px;
     margin: 0;
 }
+	.inner-image
+	
+	{
+		width:100%;
+	}
+
 	
 	.value-txtt strong {
 	
@@ -1351,7 +1361,10 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p>...DID work...</p>
 <p>And I spent years turning it into a system that anyone can use.</p>	
 </div>
-<img src="https://funnels.liferenu.com/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
+<div class="text-center">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-5 mb-5 inner-image">
+	</div>
+	
 <h3 class="dreams text-center text-dangers mt-3">I Put This Entire System In A X Page Book Called The “M-Factor” And You Can Start Reading It In Just A Few Moments From Now…</h3>
 <p>But before you grab your copy.</p>
 <p>Let me first introduce myself and tell you about how all this came to be.</p>
