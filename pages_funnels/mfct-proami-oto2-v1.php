@@ -358,6 +358,7 @@ background-color: rgb(96, 96, 96);
       -webkit-appearance: none;
       -moz-appearance: none;
       transition: color 0.3s ease, background-color 0.3s ease, border-bottom-color 0.3s ease;
+	    outline:none;
     }
     /* For IE <= 11 */
     select::-ms-expand {
