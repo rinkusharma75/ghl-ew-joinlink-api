@@ -306,6 +306,97 @@ background-color: rgb(96, 96, 96);
 	{
 		padding:0 225px;
 	}
+	
+	
+	 .err-msg {
+    color: white;
+    font-family: montserrat;
+    font-size: 17px;
+    background: red;
+    padding: 5px;
+    box-shadow: 1px 1px 6px 1px grey;
+    width: 230px;
+    margin: 20px 60px;
+}
+
+.err-message {
+    background-color: red;
+}
+    .err {
+    border: 4px solid red;
+    border-radius: 9px;
+}
+
+    .main-btn a {
+    color: white;
+    padding: 20px;
+    font-family: montserrat;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.main-btn {
+    background: green;
+    margin: 10px;
+    padding: 20px;
+}
+
+
+
+    .select-block {
+      width: 300px;
+      margin: 110px auto 30px;
+      position: relative;
+    }
+    select {
+      width: 100%;
+      height: 50px;
+      font-size: 100%;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 0;
+      background-color: #1A33FF;
+      border: none;
+      border: 2px solid #1A33FF;
+      border-radius: 4px;
+      color: white;
+      appearance: none;
+      padding: 8px 38px 10px 18px;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      transition: color 0.3s ease, background-color 0.3s ease, border-bottom-color 0.3s ease;
+    }
+    /* For IE <= 11 */
+    select::-ms-expand {
+      display: none;
+    }
+    .selectIcon {
+      top: 7px;
+      right: 15px;
+      width: 30px;
+      height: 36px;
+      padding-left: 5px;
+      pointer-events: none;
+      position: absolute;
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+    .selectIcon svg.icon {
+      transition: fill 0.3s ease;
+      fill: white;
+    }
+    select:hover,
+    select:focus {
+      color: #000000;
+      background-color: white;
+    }
+    select:hover~.selectIcon,
+    select:focus~.selectIcon {
+      background-color: white;
+    }
+    select:hover~.selectIcon svg.icon,
+    select:focus~.selectIcon svg.icon {
+      fill: #1A33FF;
+    }
 </style>
 
 <?php if(!isset($_GET['nofade'])) { ?>
@@ -443,7 +534,7 @@ Re: Welcome to The M-Factor</p>
 	</div>
 	
 	 <div class= "main-btn btn-2">
-	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66321" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
     <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $59 to your order</span>
@@ -452,7 +543,16 @@ Re: Welcome to The M-Factor</p>
 		 </div>
 	
 	 <div class= "main-btn btn-3">
-	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66322" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+    </div>
+    </a>
+		 </div>
+	
+	<div class= "main-btn btn-4">
+	 <a id="tmp_button-66323" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
     <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $59 to your order</span>
@@ -821,7 +921,7 @@ $('.btn-0').click(function () {
 $('#sel-opt').on('change', function()
 {
     value = this.value;
-    if(value=="Banana")
+    if(value=="Chocolate Peanut Butter")
       {
         $('.btn-0, .btn-1, .btn-3, .btn-4').hide();
         $('.btn-2').fadeIn(1000);
