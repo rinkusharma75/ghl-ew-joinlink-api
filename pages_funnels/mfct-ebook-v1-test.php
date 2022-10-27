@@ -2083,6 +2083,7 @@ Oct 20, 2022</h3>
     </div>
     
 </div>
+	      <!--
 <div class="row">
     <div class="col-md-4">
         <div class="bounus-box">
@@ -2220,7 +2221,7 @@ Oct 20, 2022</h3>
         </div>
     </div>
 
-</div>
+</div> -->
 <div class="row mt-4">
     <div class="col-md-12 text-center">
         <a href="#scroll-order" class="download-btn-cls ea-buttonRocking">
