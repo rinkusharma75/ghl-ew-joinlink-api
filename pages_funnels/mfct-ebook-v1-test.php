@@ -1828,8 +1828,9 @@ Oct 20, 2022</h3>
 	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
 	</div>
 	<div class="text-center">
-<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
-	</div>
+                <img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
+                    </div>
+	
 <div class="content">
 <h5 class="text-dangersss">$5.00</h5>	
 <p>(Save $32.00 today)</p>
