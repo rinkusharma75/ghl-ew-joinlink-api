@@ -350,7 +350,7 @@ background-color: rgb(96, 96, 96);
       border-radius: 0;
       background-color: #191919;
       border: none;
-      
+      font-size:14px;
       border-radius: 4px;
       color: white;
       appearance: none;
@@ -445,6 +445,8 @@ background-color: rgb(96, 96, 96);
 	{
 	font-size: 20px;
     width: 370px;
+    padding-left: 18px;
+    margin: 0;
 	}
 </style>
 
