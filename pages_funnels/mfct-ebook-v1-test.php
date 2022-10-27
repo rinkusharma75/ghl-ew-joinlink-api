@@ -1579,7 +1579,7 @@ My Fitness Transformation</h3>
 <p>It does this beautifully in 5 easy steps...</p>	
 </div>
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-10.webp" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-side-image.png" alt="Image" title="Image" class="img-fluid">	
 </div>
 <div class="content">
 <p class="text-decoration-underline"><b>And that’s the difference here.</b></p>
