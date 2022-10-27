@@ -390,6 +390,17 @@ background-color: rgb(96, 96, 96);
     select:focus~.selectIcon svg.icon {
       fill: #1A33FF;
     }
+	
+	.product-image-div
+	{
+	    text-align: center;
+		   
+	}
+	.product-image-div img
+	{
+	   
+		    width: 350px;
+	}
 </style>
 
 <?php if(!isset($_GET['nofade'])) { ?>
