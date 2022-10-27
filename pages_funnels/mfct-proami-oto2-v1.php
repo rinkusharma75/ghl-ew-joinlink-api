@@ -401,6 +401,46 @@ background-color: rgb(96, 96, 96);
 	   
 		    width: 350px;
 	}
+	
+	.flaour-dropd
+	{
+		display: flex;
+    align-items: center;
+    background: #191919;
+    color: #d5d5d5;
+    font-size: 1.1rem;
+    position: relative;
+    font-weight: 900;
+    text-transform: uppercase;
+    justify-content: center;
+    margin-bottom: 10px;
+    user-select: none;
+    padding-left: 15px;
+	}
+	
+	.flaour-dropd::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-top: 2rem solid transparent;
+    border-bottom: 2rem solid transparent;
+    border-left: 1rem solid #fff;
+}
+	
+	.flaour-dropd::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-top: 2rem solid transparent;
+    border-bottom: 2rem solid transparent;
+    border-right: 1rem solid #fff;
+}
 </style>
 
 <?php if(!isset($_GET['nofade'])) { ?>
@@ -506,7 +546,8 @@ Re: Welcome to The M-Factor</p>
 	<div class="product-image-div">
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
 	</div>
-	 <div class="select-block">
+	 <div class="select-block flaour-dropd">
+		 <label for="SingleOptionSelector-0"> Select Flavor    </label>                        
         <select name="Fruit" id="sel-opt">
           <option value="" disabled selected>Choose option</option>
           <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
