@@ -727,7 +727,7 @@ Re: Welcome to The M-Factor</p>
 	</div>
 	
 	<div class= "main-btn btn-6">
-	 <a id="tmp_button-66325" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66325" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
    <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
@@ -736,7 +736,7 @@ Re: Welcome to The M-Factor</p>
 	</div>
 	
 	 <div class= "main-btn btn-7">
-	 <a id="tmp_button-66326" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66326" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
     <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
@@ -745,7 +745,7 @@ Re: Welcome to The M-Factor</p>
 		 </div>
 	
 	 <div class= "main-btn btn-8">
-	 <a id="tmp_button-66327" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66327" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
    <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
@@ -754,7 +754,7 @@ Re: Welcome to The M-Factor</p>
 		 </div>
 	
 	<div class= "main-btn btn-9">
-	 <a id="tmp_button-66328" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66328" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
     <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
@@ -1166,14 +1166,14 @@ $('#sel-opt-2').on('change', function()
       }
       else if(value=="Fruity Cereal")
       {
-         $('.btn-5, .btn-6, .btn-7, .btn-9').hide();
+        $('.btn-5, .btn-6, .btn-7, .btn-9').hide();
         $('.select-block').removeClass("err");
         $('.btn-8').fadeIn(1000);
         $('.err-msgg').hide();
       }
       else if(value=="Vanilla")
       {
-         $('.btn-5, .btn-6, .btn-7, .btn-8').hide();
+        $('.btn-5, .btn-6, .btn-7, .btn-8').hide();
         $('.btn-9').fadeIn(1000);
         $('.select-block').removeClass("err");
         $('.err-msgg').hide();
@@ -1186,4 +1186,3 @@ $('#sel-opt-2').on('change', function()
       
 
 </script>
-
