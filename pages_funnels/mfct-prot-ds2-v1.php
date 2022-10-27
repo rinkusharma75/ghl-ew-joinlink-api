@@ -623,9 +623,9 @@ Re: Welcome to The M-Factor</p>
 	
 	<div class= "main-btn btn-1">
 	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-    <div>
+   <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
     </div>
     </a>
 	</div>
@@ -634,16 +634,16 @@ Re: Welcome to The M-Factor</p>
 	 <a id="tmp_button-66321" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
     <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
     </div>
     </a>
 		 </div>
 	
 	 <div class= "main-btn btn-3">
 	 <a id="tmp_button-66322" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-    <div>
+   <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
     </div>
     </a>
 		 </div>
@@ -652,7 +652,7 @@ Re: Welcome to The M-Factor</p>
 	 <a id="tmp_button-66323" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
     <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
     </div>
     </a>
 		 </div>
