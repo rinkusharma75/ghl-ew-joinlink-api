@@ -336,9 +336,10 @@ background-color: rgb(96, 96, 96);
 }
 
     .select-block {
-      width: 300px;
-      margin: 110px auto 30px;
-      position: relative;
+          width: 300px;
+    margin: auto;
+    position: relative;
+    margin-bottom: 20px;
     }
     select {
       width: 100%;
