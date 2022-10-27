@@ -614,7 +614,10 @@ color: rgb(0, 40, 63);
 .footer-contents {
 	font-size: 13px;
 }
-
+.mbook-side-image
+	{
+		width:250px;
+	}
 .desktop {display: block;}
 .mobile {display: none;}
 
@@ -622,7 +625,10 @@ color: rgb(0, 40, 63);
 
 .desktop {display: none;}
 .mobile {display: block;}
-
+.mbook-side-image
+	{
+		width:100%;
+	}
 }
 
 .bg-yellows:hover {
@@ -1678,7 +1684,7 @@ You Can Do This Too...</h3>
 <p>At The End Of The Day You Are Only As Healthy As Your Gut. In This Chapter We Reveal A Simple Way To Keep Your Gut In Tip Top Shape</p>
 </div>
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
+<img src="/img/m-fact-11.png" alt="Image" title="Image" class="img-fluid">	
 <p>Chapter 11 - Maximizing Brain Health</p>
 <p>What Good Is Looking Incredible And Not Being Mentally Fit Enough To Enjoy It. Good Brain Health Is The Key To Longevity And In This Chapter We'll Give You All Of Our Best Strategies For Excellent Brain Health</p>
 </div>
@@ -1698,7 +1704,7 @@ You Can Do This Too...</h3>
 </div>
 <h3 class="dreams text-center text-dangers mt-3">This Won’t Last Long</h3>
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-line.webp" alt="Image" title="Image"  class="line-w-cls">	
+<img src="/img/m-fact-line.webp" alt="Image" title="Image"  class="line-w-cls">	
 </div>
 <div class="content">
 <p class="text-decoration-underline font-styles">The truth is...</p>
@@ -1820,8 +1826,9 @@ Oct 20, 2022</h3>
 <div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
 	</div>
-<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5">
-	
+	<div class="text-center">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
+	</div>
 <div class="content">
 <h5 class="text-dangersss">$5.00</h5>	
 <p>(Save $32.00 today)</p>
