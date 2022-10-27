@@ -1390,7 +1390,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p class="look bg-yellow px-2 py-1 mt-5 mb-5"><b>And things couldn't be better...</b></p>
 <img src="https://funnels.liferenu.com/img/m-fact-07.webp" alt="Image" title="Image" class="img-fluid mb-3">
 <img src="https://funnels.liferenu.com/img/m-fact-08.jpg" alt="Image" title="Image" class="img-fluid">
-<p class="look bg-yellow px-2 py-1 mt-3"><b>And my results just keep getting better.</b></p>
+<p class="look bg-yellow px-2 py-1 mt-5 mb-5"><b>And my results just keep getting better.</b></p>
 <img src="https://funnels.liferenu.com/img/m-fact-09.jpg" alt="Image" title="Image" class="img-fluid">
 <h3 class="dreams text-center text-dangers mt-3">As We Get To Know Each Other… You’ll Quickly Realize That I’m The Luckiest Person On Earth - So Let’s Talk About Where I Was Just A Few Short Years Ago And Where I Am Today.</h3>
 <div class="content">
