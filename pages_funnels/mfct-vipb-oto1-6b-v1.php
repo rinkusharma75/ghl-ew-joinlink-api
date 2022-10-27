@@ -31,13 +31,7 @@ $SubReg = 28;
 $Shipping = 1;
 $ShippingAS = 0;
 ?>
-<?php if(!isset($_GET['nofade'])) { ?>
-    <style>
-        .salescopy .hideit {
-            display: none;
-        }
-    </style>
-<?php } ?>
+
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" >
 <style>
