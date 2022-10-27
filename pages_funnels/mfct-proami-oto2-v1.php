@@ -336,21 +336,21 @@ background-color: rgb(96, 96, 96);
 }
 
     .select-block {
-          width: 300px;
+          width: 450px;
     margin: auto;
     position: relative;
     margin-bottom: 20px;
     }
-    select {
+    .select-list-cls {
       width: 100%;
       height: 50px;
       font-size: 100%;
       font-weight: bold;
       cursor: pointer;
       border-radius: 0;
-      background-color: #1A33FF;
+      background-color: #191919;
       border: none;
-      border: 2px solid #1A33FF;
+      
       border-radius: 4px;
       color: white;
       appearance: none;
@@ -441,6 +441,11 @@ background-color: rgb(96, 96, 96);
     border-bottom: 2.5rem solid transparent;
     border-right: 1rem solid #fff;
 }
+	.SingleOptionSelector-0
+	{
+	font-size: 20px;
+    width: 370px;
+	}
 </style>
 
 <?php if(!isset($_GET['nofade'])) { ?>
@@ -548,7 +553,7 @@ Re: Welcome to The M-Factor</p>
 	</div>
 	 <div class="select-block flaour-dropd">
 		 <label for="SingleOptionSelector-0"> Select Flavor    </label>                        
-        <select name="Fruit" id="sel-opt">
+        <select name="Fruit" id="sel-opt" class="select-list-cls">
           <option value="" disabled selected>Choose option</option>
           <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
           <option value="Double Chocolate">Double Chocolate</option>
