@@ -1263,6 +1263,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 </div>
 <div class="row">
 <div class="col-md-8">
+	<div class="shadow px-5 py-5">
 <p><b>Dear Future M-Factor Success Story</b></p>	
 <p><b>From:</b> The laptop of DC Fawcett</p>	
 <p><b>Re: Achieving The Body Of Your Dreams (and why it's NOT about diet or exercise)</b></p>	
@@ -1799,6 +1800,7 @@ Oct 20, 2022</h3>
 </div>
 </div>
 </div>
+	</div>
 <div class="col-md-4">
 <div class="pb-3">
 <p class="bg-black text-white text-center py-2"><b>Here's What's Included In The Book</b></p>	
