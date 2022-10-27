@@ -388,7 +388,7 @@ background-color: rgb(0, 0, 0);
 			    </div> 
 		    
 		    <div class="mobss">
-			   <div id="rofqmnqafvztpD41" style="width: 100%; position:relative; padding-top: 175%;"></div>
+			 <div id="rofqmnqafvztpD41" style="width: 100%; position:relative; padding-top: 175%;"></div>
 <script type="text/javascript">
     (function (v, i, d, a, l, y, t, c, s) {
         y='_'+d.toLowerCase();if(!v[y]){v[y]={}}if(!v[y].embeds){v[y].embeds={}}
@@ -396,7 +396,6 @@ background-color: rgb(0, 0, 0);
         s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status==304)){var sd=JSON.parse(s.responseText);v[y].embeds[a]={type:"video",options: sd};t();}}};s.send();
     })(window, document, 'Vidalytics', 'rofqmnqafvztpD41', 'https://quick.vidalytics.com/embeds/t4218U2g/rofqmnqafvztpD41/player.settings.json');
 </script>
-
 
 		    </div>
 		    
