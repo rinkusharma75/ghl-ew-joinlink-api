@@ -616,7 +616,7 @@ color: rgb(0, 40, 63);
 }
 .mbook-side-image
 	{
-		width:280px;
+		width:160px;
 	}
 .desktop {display: block;}
 .mobile {display: none;}
