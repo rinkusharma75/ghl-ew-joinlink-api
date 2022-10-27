@@ -616,7 +616,7 @@ color: rgb(0, 40, 63);
 }
 .mbook-side-image
 	{
-		width:250px;
+		width:280px;
 	}
 .desktop {display: block;}
 .mobile {display: none;}
@@ -1898,7 +1898,9 @@ Oct 20, 2022</h3>
 	<p class="bg-black text-white text-center py-2"><b>Book Reviews</b></p>
 	</div>
 	
-	<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
+	<div class="text-center">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
+	</div>
 	
 <div class="content mt-5">
 	<p class="bg-black text-white text-center py-2"><b>Included Bonuses</b></p>
@@ -2069,7 +2071,9 @@ Oct 20, 2022</h3>
 <div class="content">
 <p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
 </div>
-<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5">
+	<div class="text-center">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
+	</div>
 	
 <h4 class="text-dangersss">$5.00</h4>
 <p class="content">(Save $32.00 today)</p>
@@ -2099,7 +2103,7 @@ Oct 20, 2022</h3>
             For Only $5.00 Today
        </h2>
        <div>
-        <img src="https://funnels.liferenu.com/img/m-factor-main-ebook-img.png" class="img-fluid here-w-img" />
+        <img src="/img/m-factor-main-ebook-img.png" class="img-fluid here-w-img" />
        </div>
        </div>
     </div>
