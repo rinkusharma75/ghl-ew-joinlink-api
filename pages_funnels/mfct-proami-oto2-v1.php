@@ -555,6 +555,10 @@ Re: Welcome to The M-Factor</p>
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
 	</div>
 	 <div class="select-block flaour-dropd">
+		 <div class="dd-arrow-icon">
+		 <img src="https://funnels.liferenu.com/img/flavour-select.svg" />
+		      </div>
+			 
 		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
         <select name="Fruit" id="sel-opt" class="select-list-cls">
           <option value="" disabled selected>Choose option</option>
