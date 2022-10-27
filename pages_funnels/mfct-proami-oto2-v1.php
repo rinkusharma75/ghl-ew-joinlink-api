@@ -408,26 +408,60 @@ Re: Welcome to The M-Factor</p>
 <p>And our essential amino acid formula, LIFE AMINOS is the perfect answer. It was expertly formulated to provide all of the essential amino acids in a clinical and highly absorbable dose. So that your body gets all of the essential amino acids it needs to help you stay youthful, strong, and energetic.</p>
 <p>The combination of PROLEAN and LIFE AMINOS gives your body the highest quality and most bioavailable protein and amino acids on the planet so that your new M-Factor optimized body has all of the building blocks it needs to transform.</p>
 <div class="btn-div mt-5">
-    <a href="#" class="btn-cls text-center">
-        
-    <div>
-        <div>
-        <select>
-            <option value="Select">Select</option>  
-            <option value="Vineet">Vineet Saini</option>
-            <option value="Sumit">Sumit Sharma</option> 
-            <option value="Dorilal">Dorilal Agarwal</option>
-            <option value="Omveer">Omveer Singh</option>
-            <option value="Rohtash">Rohtash Kumar</option>
-            <option value="Maneesh">Maneesh Tewatia</option>
-            <option value="Priyanka">Priyanka Sachan</option>
-            <option value="Neha">Neha Saini</option>
-          </select>
+	 <div class="select-block">
+        <select name="Fruit" id="sel-opt">
+          <option value="" disabled selected>Choose option</option>
+          <option value="Apple">Apple</option>
+          <option value="Banana">Banana</option>
+          <option value="Coconut">Coconut</option>
+          <option value="Blueberry">Blueberry</option>
+        </select>
+        <div class="selectIcon">
+          <svg focusable="false" viewBox="0 0 104 128" width="25" height="35" class="icon">
+            <path d="m2e1 95a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm14 55h68v1e1h-68zm0-3e1h68v1e1h-68zm0-3e1h68v1e1h-68z"></path>
+          </svg>
         </div>
+      </div>
+	 <div class="err-msg">Please select the flavour</div>
+	
+	 <div class= "main-btn btn-0"> 
+    <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;">     
+    <div>
+        <span class="elButtonMain">Select your flavour</span><br>
+        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+    </div>
+    </a>
+	</div>
+	
+	<div class= "main-btn btn-1">
+	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $59 to your order</span>
     </div>
     </a>
+	</div>
+	
+	 <div class= "main-btn btn-2">
+	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+    </div>
+    </a>
+		 </div>
+	
+	 <div class= "main-btn btn-3">
+	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+    <div>
+        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonSub">Clicking this will add $59 to your order</span>
+    </div>
+    </a>
+		 </div>
+	
+	
+	
 	 <div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-prot-ds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
@@ -755,5 +789,79 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 break;
         }
     }
+</script>
+<script>
+
+    $('#headline').hide();
+    $('#headline').delay(2000);
+    $('#headline').show();
+    $('#headline').slideUp();
+
+    $('.btn-1').hide();
+    $('.btn-2').hide();
+    $('.btn-3').hide();
+    $('.btn-4').hide();
+    $('.btn-5').hide();
+
+    $('.err-msg').hide();
+
+$('.btn-0').click(function () {
+
+    $('.err-msg').fadeIn().delay(3000).fadeOut(1000);
+    
+});
+
+$('.btn-0').click(function () {
+
+  $('.main-btn btn-0').addClass("err-message");
+
+});
+
+
+$('#sel-opt').on('change', function()
+{
+    value = this.value;
+    if(value=="Banana")
+      {
+        $('.btn-0, .btn-1, .btn-3, .btn-4').hide();
+        $('.btn-2').fadeIn(1000);
+        $('.select-block').removeClass("err");
+        $('.err-msg').hide();
+      }
+    else if(value=="Apple")
+      {
+        
+        $('.btn-0, .btn-2, .btn-3, .btn-4').hide();
+        $('.btn-1').fadeIn(1000);
+        $('.select-block').removeClass("err");
+        $('.err-msg').hide();
+      }
+      else if(value=="Coconut")
+      {
+        $('.btn-0').hide();
+        $('.btn-1').hide();
+        $('.btn-2').hide();
+        $('.btn-4').hide();
+        $('.select-block').removeClass("err");
+        $('.btn-3').fadeIn(1000);
+        $('.err-msg').hide();
+      }
+      else if(value=="Blueberry")
+      {
+        $('.btn-0').hide();
+        $('.btn-1').hide();
+        $('.btn-2').hide();
+        $('.btn-3').hide();
+        $('.btn-4').fadeIn(1000);
+        $('.select-block').addClass("err");
+        $('.err-msg').hide();
+      }
+     else
+      {
+        false; 
+      }
+  });
+      
+
 </script>
 
