@@ -678,7 +678,7 @@ color: rgb(0, 40, 63);
 .inner-image
 	
 	{
-		width:60%;
+		width:330px;
 	}
 @media screen and (max-width: 768px) {
 
