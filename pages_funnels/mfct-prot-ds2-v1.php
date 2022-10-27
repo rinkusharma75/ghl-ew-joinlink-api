@@ -1111,11 +1111,11 @@ $('#sel-opt').on('change', function()
 	
 	//SECOND DROPDOWN
 	
-	 $('.btn-1').hide();
-    $('.btn-2').hide();
-    $('.btn-3').hide();
-    $('.btn-4').hide();
-    $('.btn-5').hide();
+	 $('.btn-6').hide();
+    $('.btn-7').hide();
+    $('.btn-8').hide();
+    $('.btn-9').hide();
+   
 
     $('.err-msg').hide();
 
