@@ -425,8 +425,8 @@ background-color: rgb(96, 96, 96);
     top: 0;
     width: 0;
     height: 0;
-    border-top: 2rem solid transparent;
-    border-bottom: 2rem solid transparent;
+    border-top: 2.5rem solid transparent;
+    border-bottom: 2.5rem solid transparent;
     border-left: 1rem solid #fff;
 }
 	
@@ -437,8 +437,8 @@ background-color: rgb(96, 96, 96);
     top: 0;
     width: 0;
     height: 0;
-    border-top: 2rem solid transparent;
-    border-bottom: 2rem solid transparent;
+    border-top: 2.5rem solid transparent;
+    border-bottom: 2.5rem solid transparent;
     border-right: 1rem solid #fff;
 }
 </style>
