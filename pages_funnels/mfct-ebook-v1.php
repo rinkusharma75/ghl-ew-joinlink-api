@@ -1617,7 +1617,7 @@ My Fitness Transformation</h3>
 <p class="text-decoration-underline">Here are a few of our most recent transformations:</p>
 <div class="text-center">
 <img src="https://funnels.liferenu.com/img/m-fact-11.webp" alt="Image" title="Image" class="img-fluid">
-<p>Doesn't she look AMAZING?</p>
+<p class="mt-4 mb-4">Doesn't she look AMAZING?</p>
 </div>
 <div class="text-center">
 <img src="https://funnels.liferenu.com/img/m-fact-12.webp" alt="Image" title="Image" class="img-fluid">
