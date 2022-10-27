@@ -1805,7 +1805,8 @@ Oct 20, 2022</h3>
 <div class="content">
 	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
 	</div>
-<img src="https://funnels.liferenu.com/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5">
+	
 <div class="content">
 <h5 class="text-dangersss">$5.00</h5>	
 <p>(Save $32.00 today)</p>
@@ -1821,10 +1822,10 @@ Oct 20, 2022</h3>
 	</div>
 
 <div class="pt-3 testi-text">
-<h4>1. Jessica R., Charleston, SC</h4>
+<h4>Jessica R., Charleston, SC</h4>
 <p class="content"> <i> "The M-Factor Changed My Life! I can't believe losing weight could be so easy. I've lost 24 lbs n just 2 months. And I didn't change one thing about my diet." </i></p>
 
-<h4>2. Terry L., Tampa, FL</h4>
+<h4>Terry L., Tampa, FL</h4>
 <p class="content"> <i>" As a 47 year-old woman, I thought that my bikini days were over. Now, I can't wait to go shopping for next season! I've lost 37 lbs and I feel amazing. People can't believe I'm 47, they always guess early 30's.  I just smile and say, thank you!" </i></p>	
 </div>
 <hr>
@@ -1862,7 +1863,7 @@ Oct 20, 2022</h3>
 	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
 	</div>
 
-<img src="https://funnels.liferenu.com/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
+<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5">
 <h4 class="text-dangersss">$5.00</h4>
 <p class="content">(Save $32.00 today)</p>
 <p class="content">Download The eBook For $37 Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
@@ -1875,7 +1876,7 @@ Oct 20, 2022</h3>
 	<p class="bg-black text-white text-center py-2"><b>Book Reviews</b></p>
 	</div>
 	
-	<img src="https://funnels.liferenu.com/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
+	<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 	
 <div class="content mt-5">
 	<p class="bg-black text-white text-center py-2"><b>Included Bonuses</b></p>
@@ -2035,7 +2036,7 @@ Oct 20, 2022</h3>
 	<div class="content mt-5">
 	<p class="bg-black text-white text-center py-2"><b>5 Simple Steps To The Body Of Your Dreams</b></p>
 	</div>
-	<img src="https://funnels.liferenu.com/img/m-fact-side-image.webp" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
+	<img src="/img/m-fact-side-image.png" alt="Image" title="Image" class="img-fluid mt-5 mb-5">
 </div>
 	
 <!-- Created By Deepanshu Joshi (25th/october/2022) -->
@@ -2046,7 +2047,8 @@ Oct 20, 2022</h3>
 <div class="content">
 <p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
 </div>
-<img src="https://funnels.liferenu.com/img/m-fact-05.webp" alt="Image" title="Image" class="img-fluid">
+<<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5">
+	
 <h4 class="text-dangersss">$5.00</h4>
 <p class="content">(Save $32.00 today)</p>
 <p class="content">Download The eBook For $37 Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
