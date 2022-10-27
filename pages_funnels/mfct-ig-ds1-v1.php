@@ -1,3 +1,37 @@
+<?php
+/*Clear Cart*/
+unset($_SESSION['cart']);
+unset($_SESSION['cartcount']);
+
+$headingText = 'Month Supply';
+$Sku = 'MALE-FACTOR';
+$ProdName = 'Male Factor 6 Bottle';
+$ProdType = 'bottle';
+$QtyBest = 4;
+$QtyGood = 2;
+$QtyReg = 6;
+$ProdImgBest = CDN . '/images/10x-btl4.png';
+$ProdImgGood = CDN . '/images/10x-btl2.png';
+$ProdImgReg = CDN . '/images/6-Bottles.png';
+$PriceASBest = '44.96';
+$PriceASGood = '53.96';
+$PriceASReg = '24.50';
+$PriceBest = '49.95';
+$PriceGood = '59.95';
+$PriceReg = '24.50';
+$SaveASBest = 36;
+$SaveASGood = 23;
+$SaveASReg = 10;
+$SaveBest = 29;
+$SaveGood = 14;
+$SaveReg = 0;
+$SubBest = 30;
+$SubGood = 29;
+$SubReg = 28;
+$Shipping = 1;
+$ShippingAS = 0;
+?>
+
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" >
 <style>
   @charset "utf-8";
@@ -290,6 +324,14 @@ background-color: rgb(96, 96, 96);
 	}
 </style>
 
+<?php if(!isset($_GET['nofade'])) { ?>
+    <style>
+        .salescopy .hideit		{ display:none}
+    </style>
+<?php } ?>
+
+
+<?php /*require_once (ROOT . '/includes/page_template_parts/upsell-progress.php') */?>
 
 <section class="hero-sec pt-3 pb-5">
 <div class="container">
