@@ -986,4 +986,72 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
         }
     }
 </script>
+<script>
+
+    $('#headline').hide();
+    $('#headline').delay(2000);
+    $('#headline').show();
+    $('#headline').slideUp();
+
+    $('.btn-1').hide();
+    $('.btn-2').hide();
+    $('.btn-3').hide();
+    $('.btn-4').hide();
+    $('.btn-5').hide();
+
+    $('.err-msg').hide();
+
+$('.btn-0').click(function () {
+
+    $('.err-msg').fadeIn().delay(3000).fadeOut(1000);
+    
+});
+
+$('.btn-0').click(function () {
+
+  $('.main-btn btn-0').addClass("err-message");
+
+});
+
+
+$('#sel-opt').on('change', function()
+{
+    value = this.value;
+    if(value=="Chocolate Peanut Butter")
+      {
+        $('.btn-0, .btn-1, .btn-3, .btn-4').hide();
+        $('.btn-2').fadeIn(1000);
+        $('.select-block').removeClass("err");
+        $('.err-msg').hide();
+      }
+    else if(value=="Double Chocolate")
+      {
+        
+        $('.btn-0, .btn-2, .btn-3, .btn-4').hide();
+        $('.btn-1').fadeIn(1000);
+        $('.select-block').removeClass("err");
+        $('.err-msg').hide();
+      }
+      else if(value=="Fruity Cereal")
+      {
+       $('.btn-0, .btn-1, .btn-2, .btn-4').hide();
+        $('.select-block').removeClass("err");
+        $('.btn-3').fadeIn(1000);
+        $('.err-msg').hide();
+      }
+      else if(value=="Vanilla")
+      {
+        $('.btn-0, .btn-1, .btn-2, .btn-3').hide();
+        $('.btn-4').fadeIn(1000);
+        $('.select-block').removeClass("err");
+        $('.err-msg').hide();
+      }
+     else
+      {
+        false; 
+      }
+  });
+      
+
+</script>
 
