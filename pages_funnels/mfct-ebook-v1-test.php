@@ -2066,7 +2066,7 @@ Oct 20, 2022</h3>
 <!-- Created By Deepanshu Joshi (25th/october/2022) -->
 	
 <div class="sidebar">
-<div class="main-div-sticy pt-5">
+<div class="main-div-sticy pt-3">
 <div class="sticky-div">
 <div class="content">
 <p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
