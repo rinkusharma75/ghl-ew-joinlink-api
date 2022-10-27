@@ -378,10 +378,10 @@ background-color: rgb(96, 96, 96);
       transition: fill 0.3s ease;
       fill: white;
     }
-    select:hover,
-    select:focus {
-      color: #000000;
-      background-color: white;
+     .select-list-cls:hover,
+     .select-list-cls:focus {
+      color: #fff;
+      background-color: #000;
     }
     select:hover~.selectIcon,
     select:focus~.selectIcon {
