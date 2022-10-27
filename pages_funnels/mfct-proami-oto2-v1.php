@@ -928,7 +928,7 @@ $('#sel-opt').on('change', function()
         $('.select-block').removeClass("err");
         $('.err-msg').hide();
       }
-    else if(value=="Apple")
+    else if(value=="Double Chocolate")
       {
         
         $('.btn-0, .btn-2, .btn-3, .btn-4').hide();
@@ -936,22 +936,16 @@ $('#sel-opt').on('change', function()
         $('.select-block').removeClass("err");
         $('.err-msg').hide();
       }
-      else if(value=="Coconut")
+      else if(value=="Fruity Cereal")
       {
-        $('.btn-0').hide();
-        $('.btn-1').hide();
-        $('.btn-2').hide();
-        $('.btn-4').hide();
+       $('.btn-0, .btn-1, .btn-2, .btn-4').hide();
         $('.select-block').removeClass("err");
         $('.btn-3').fadeIn(1000);
         $('.err-msg').hide();
       }
-      else if(value=="Blueberry")
+      else if(value=="Vanilla")
       {
-        $('.btn-0').hide();
-        $('.btn-1').hide();
-        $('.btn-2').hide();
-        $('.btn-3').hide();
+        $('.btn-0, .btn-1, .btn-2, .btn-3').hide();
         $('.btn-4').fadeIn(1000);
         $('.select-block').addClass("err");
         $('.err-msg').hide();
