@@ -625,7 +625,7 @@ color: rgb(0, 40, 63);
 .book-mockup-img
 	{
 		width:50%;
-		margin-top:50px;
+		
 	}
 	.bonus-image-cls
 	{
