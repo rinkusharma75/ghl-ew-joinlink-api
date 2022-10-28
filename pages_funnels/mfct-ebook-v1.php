@@ -632,6 +632,12 @@ color: rgb(0, 40, 63);
 	width: 270px;
     margin: 15px 0px;
 	}
+	.side-ebook-image
+	{
+		width: 65px;
+    border: 2px solid #000;
+    border-radius: 10px;
+	}
 @media screen and (max-width: 768px) {
 
 .desktop {display: none;}
@@ -1990,7 +1996,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/BONUS-1.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">	
 </div>
 </div>	
 <div class="col-9">
@@ -2001,7 +2007,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/BONUS-2.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">	
 </div>
 </div>	
 <div class="col-9">
@@ -2012,7 +2018,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/BONUS-3.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">	
 </div>
 </div>	
 <div class="col-9">
@@ -2023,7 +2029,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/BONUS-4.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">	
 </div>
 </div>	
 <div class="col-9">
@@ -2034,7 +2040,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/BONUS-5.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">	
 </div>
 </div>	
 <div class="col-9">
@@ -2045,7 +2051,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/BONUS-6.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">	
 </div>
 </div>	
 <div class="col-9">
