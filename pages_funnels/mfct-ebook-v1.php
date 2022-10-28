@@ -625,6 +625,11 @@ color: rgb(0, 40, 63);
 		width:50%;
 		margin-top:50px;
 	}
+	.bonus-image-cls
+	{
+	width: 270px;
+    margin: 15px 0px;
+	}
 @media screen and (max-width: 768px) {
 
 .desktop {display: none;}
@@ -2305,21 +2310,21 @@ Oct 20, 2022</h3>
         <div class="col-md-4">
         <div class="book-box text-center">
          <h3>BONUS eBook #1</h3>
-           <img src="/img/BONUS-1.jpg" class="img-fluid" alt="">
+           <img src="/img/BONUS-1.jpg" class="img-fluid bonus-image-cls" alt="">
            <p>Weight Loss Tips From Hollywood Chefs</p>
         </div>
         </div>
         <div class="col-md-4">
             <div class="book-box text-center">
              <h3>BONUS eBook #2</h3>
-              <img src="/img/BONUS-2.jpg" class="img-fluid" alt="">
+              <img src="/img/BONUS-2.jpg" class="img-fluid bonus-image-cls" alt="">
                <p>Ancient Superfoods</p>
             </div>
             </div>
             <div class="col-md-4">
                 <div class="book-box text-center">
                  <h3>BONUS eBook #3</h3>
-                    <img src="/img/BONUS-3.jpg" class="img-fluid" alt="">
+                    <img src="/img/BONUS-3.jpg" class="img-fluid bonus-image-cls" alt="">
                    <p>21 Things To Do Before Breakfast So You Feel Happy All Day Long</p>
                 </div>
                 </div>
