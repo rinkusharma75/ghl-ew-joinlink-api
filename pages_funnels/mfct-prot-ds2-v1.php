@@ -4,19 +4,25 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'MALE-FACTOR';
-$ProdName = 'Male Factor 6 Bottle';
+$Sku1 = 'PROLEAN-ChocolatePeanutButter';
+$Sku2 = 'PROLEAN-Chocolate';
+$Sku3 = 'PROLEAN-FruityCereal';
+$Sku4 = 'PROLEAN-Vanilla';
+$ProdName1 = 'Chocolate Peanut Butter';
+$ProdName2 = 'Double Chocolate';
+$ProdName3 = 'Fruity Cereal';
+$ProdName4 = 'Vanilla';
 $ProdType = 'bottle';
-$QtyBest = 4;
+$QtyBest = 1;
 $QtyGood = 2;
 $QtyReg = 6;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
-$PriceASBest = '44.96';
+$PriceASBest = '49';
 $PriceASGood = '53.96';
 $PriceASReg = '24.50';
-$PriceBest = '49.95';
+$PriceBest = '49';
 $PriceGood = '59.95';
 $PriceReg = '24.50';
 $SaveASBest = 36;
@@ -25,11 +31,14 @@ $SaveASReg = 10;
 $SaveBest = 29;
 $SaveGood = 14;
 $SaveReg = 0;
-$SubBest = 30;
+$SubBest1 = 17;
+$SubBest2 = 16;
+$SubBest3 = 18;
+$SubBest4 = 19;
 $SubGood = 29;
 $SubReg = 28;
 $Shipping = 1;
-$ShippingAS = 0;
+$ShippingAS = 4.95;
 ?>
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" >
@@ -634,7 +643,7 @@ Re: Welcome to The M-Factor</p>
 	</div>
 	
 	<div class= "main-btn btn-1">
-	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)" class="btn-cls text-center">     
    <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
@@ -643,7 +652,7 @@ Re: Welcome to The M-Factor</p>
 	</div>
 	
 	 <div class= "main-btn btn-2">
-	 <a id="tmp_button-66321" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66321" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)" class="btn-cls text-center">     
     <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
@@ -652,7 +661,7 @@ Re: Welcome to The M-Factor</p>
 		 </div>
 	
 	 <div class= "main-btn btn-3">
-	 <a id="tmp_button-66322" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66322" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)" class="btn-cls text-center">     
    <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
@@ -661,7 +670,7 @@ Re: Welcome to The M-Factor</p>
 		 </div>
 	
 	<div class= "main-btn btn-4">
-	 <a id="tmp_button-66323" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
+	 <a id="tmp_button-66323" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)" class="btn-cls text-center">     
     <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
@@ -1028,7 +1037,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyBest?>-<?=$ProdType?>)', '<?=$Sku1?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubBest1?>, <?=$PriceASBest?>);
                 }
                 break;
             case <?=$QtyGood?>:
@@ -1042,7 +1051,21 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName2?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubBest2?>, <?=$PriceASBest?>);
+                }
+                break;
+            case <?=$QtyBest?>:
+                // Best count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyBest?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+			else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName3?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku3?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubBest3?>, <?=$PriceASBest?>);
                 }
                 break;
             case <?=$QtyBest?>:
@@ -1056,7 +1079,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName4?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku4?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest4?>, <?=$PriceASBest?>);
                 }
                 break;
         }
