@@ -2494,6 +2494,8 @@ $abc = "<script>document.getElementById('fname').value</script>";
 $ccc = "<script>document.getElementById('email').value</script>";
 $ddd = "<script>document.getElementById('phone').value</script>";
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/mfct-co-v1';
+$_SESSION['nextUrl'] = '/news/681/mfct-vipb-oto1-6b-v1';
+
 ?>
 
 	
