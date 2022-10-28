@@ -381,7 +381,7 @@ background-color: rgb(0, 0, 0);
             </div>
             <div class="video-sec text-center">
                 <div class="text-rightt"><span class="red-txt" >Click To Turn On The Sound</span></div>
-		    <div class="deskt">
+		    <div class="deskt vid-sec-pd">
               <div id="vidalytics_embed_EQ_zl1VODjYk98E0" style="width: 100%; position:relative; padding-top: 56.25%;"></div>
 <script type="text/javascript">
 (function (v, i, d, a, l, y, t, c, s) {
