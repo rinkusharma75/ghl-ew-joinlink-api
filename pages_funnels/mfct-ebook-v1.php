@@ -2305,21 +2305,21 @@ Oct 20, 2022</h3>
         <div class="col-md-4">
         <div class="book-box text-center">
          <h3>BONUS eBook #1</h3>
-           <img src="https://images.clickfunnels.com/97/b88eb8ebce4ad38f33c5e7bbedaa16/Graphics---Product-Stack---Singles.png" class="img-fluid" alt="">
+           <img src="/img/BONUS-1.jpg" class="img-fluid" alt="">
            <p>Weight Loss Tips From Hollywood Chefs</p>
         </div>
         </div>
         <div class="col-md-4">
             <div class="book-box text-center">
              <h3>BONUS eBook #2</h3>
-               <img src="https://images.clickfunnels.com/97/b88eb8ebce4ad38f33c5e7bbedaa16/Graphics---Product-Stack---Singles.png" class="img-fluid" alt="">
+              <img src="/img/BONUS-2.jpg" class="img-fluid" alt="">
                <p>Ancient Superfoods</p>
             </div>
             </div>
             <div class="col-md-4">
                 <div class="book-box text-center">
                  <h3>BONUS eBook #3</h3>
-                   <img src="https://images.clickfunnels.com/97/b88eb8ebce4ad38f33c5e7bbedaa16/Graphics---Product-Stack---Singles.png" class="img-fluid" alt="">
+                    <img src="/img/BONUS-3.jpg" class="img-fluid" alt="">
                    <p>21 Things To Do Before Breakfast So You Feel Happy All Day Long</p>
                 </div>
                 </div>
