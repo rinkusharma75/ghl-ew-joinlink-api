@@ -936,6 +936,30 @@ a {
 <script type="text/javascript">(function e(){var e=document.createElement("script");e.type="text/javascript",e.async=true,e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)})();</script>
 </head>
 <body>
+	
+	<?php
+
+    /*Clear Cart*/
+    unset($_SESSION['cart']);
+    unset($_SESSION['cartcount']);
+
+
+$productnames=array('M-Factor eBook');
+$sku=array('M-FACTOR-EBOOK');
+$price=array(5);
+$qty=array(1);
+$shipping=array(0);
+$subscription=array(0);
+$monthly=array(0);
+$override=array(0);
+$ProdImg = CDN . 'https://funnels.liferenu.com/img/m-factor-main-cover.png';
+$ProdImg1 = CDN . 'https://funnels.liferenu.com/img/m-factor-main-cover.png';
+
+
+    require_once(ROOT . '/includes/page_template_parts/multi-json-order-logic-front.php');
+    ?>
+	
+	
 <section class="bg-black">
 <div class="container">
 <ul class="bg-black nav justify-content-end py-2">
