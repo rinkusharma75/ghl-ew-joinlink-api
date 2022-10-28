@@ -1378,7 +1378,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <p>And I spent years turning it into a system that anyone can use.</p>	
 </div>
 <div class="text-center">
-<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-5 mb-5 inner-image">
+<img src="/img/m-fact-05-pro-image.png" alt="Image" title="Image" class="img-fluid mt-5 mb-5 inner-image">
 	</div>
 	
 <h3 class="dreams text-center text-dangers mt-3">I Put This Entire System In A X Page Book Called The “M-Factor” And You Can Start Reading It In Just A Few Moments From Now…</h3>
@@ -1793,7 +1793,7 @@ Oct 20, 2022</h3>
 </div>
 <div class="pt-3 pb-3">
 <div class="text-center">
-<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-5 mb-5 inner-image">
+<img src="/img/m-fact-05-pro-image.png" alt="Image" title="Image" class="img-fluid mt-5 mb-5 inner-image">
 </div>
 	
 <div class="px-5">
@@ -1837,7 +1837,7 @@ Oct 20, 2022</h3>
 	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
 	</div>
 	<div class="text-center">
-                <img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
+                <img src="/img/m-fact-05-pro-image.png" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
                     </div>
 	
 <div class="content">
@@ -1896,7 +1896,7 @@ Oct 20, 2022</h3>
 	<p class="bg-black text-white text-center py-2"><b>Download The M-Factor</b></p>
 	</div>
 <div class="text-center">
-                <img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
+                <img src="/img/m-fact-05-pro-image.png" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
                     </div>
 	
 <h4 class="text-dangersss">$5.00</h4>
@@ -1912,7 +1912,7 @@ Oct 20, 2022</h3>
 	</div>
 	
 	<div class="text-center">
-<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
+<img src="/img/m-fact-05-pro-image.png" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
 	</div>
 	
 <div class="content mt-5">
@@ -2085,7 +2085,7 @@ Oct 20, 2022</h3>
 <p class="bg-black text-white text-center py-2"><b>Get The M-Factor</b></p>
 </div>
 	<div class="text-center">
-<img src="/img/m-fact-05-pro-image.jpg" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
+<img src="/img/m-fact-05-pro-image.png" alt="Image" title="Image" class="img-fluid mt-4 mb-5 mbook-side-image">
 	</div>
 	
 <h4 class="text-dangersss">$5.00</h4>
