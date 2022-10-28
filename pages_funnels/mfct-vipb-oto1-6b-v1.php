@@ -4,28 +4,28 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'MALE-FACTOR';
-$ProdName = 'Male Factor 6 Bottle';
+$Sku = 'FEMALE-VIP-BUNDLE';
+$ProdName = 'FEMALE VIP BUNDLE';
 $ProdType = 'bottle';
-$QtyBest = 4;
+$QtyBest = 1;
 $QtyGood = 2;
-$QtyReg = 6;
+$QtyReg = 1;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
-$PriceASBest = '44.96';
+$PriceASBest = '129';
 $PriceASGood = '53.96';
 $PriceASReg = '24.50';
-$PriceBest = '49.95';
+$PriceBest = '129';
 $PriceGood = '59.95';
 $PriceReg = '24.50';
-$SaveASBest = 36;
+$SaveASBest = 129;
 $SaveASGood = 23;
 $SaveASReg = 10;
 $SaveBest = 29;
 $SaveGood = 14;
 $SaveReg = 0;
-$SubBest = 30;
+$SubBest = 20;
 $SubGood = 29;
 $SubReg = 28;
 $Shipping = 1;
@@ -481,7 +481,7 @@ background-color: rgb(0, 0, 0);
 <p>When you say yes to the VIP Metabolic Bundle, you’ll receive all five M-Factor formulas delivered right to your door each month for 70% off the individual bottle price. And the results are going to blow your mind.</p>
 
 <div class="btn-div mt-5">
-    <a href="#" class="btn-cls text-center">
+    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)">
         <div>
         <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
         <span class="elButtonSub">Clicking this will add $129 to your purchase</span>
