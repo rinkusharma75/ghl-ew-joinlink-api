@@ -620,7 +620,11 @@ color: rgb(0, 40, 63);
 	}
 .desktop {display: block;}
 .mobile {display: none;}
-
+.book-mockup-img
+	{
+		width:50%;
+		margin-top:50px;
+	}
 @media screen and (max-width: 768px) {
 
 .desktop {display: none;}
@@ -628,6 +632,11 @@ color: rgb(0, 40, 63);
 .mbook-side-image
 	{
 		width:100%;
+	}
+	.book-mockup-img
+	{
+		width:100%;
+		margin-top:50px;
 	}
 }
 
@@ -2280,7 +2289,7 @@ Oct 20, 2022</h3>
     </div>
     <div class="row">
         <div class="col-md-12 text-center">
-            <img src="/img/Book-mockup-lifefenu.png" alt="" class="img-fluid" />
+            <img src="/img/Book-mockup-lifefenu.png" alt="" class="img-fluid book-mockup-img" />
         </div>
     </div>
     </div>
