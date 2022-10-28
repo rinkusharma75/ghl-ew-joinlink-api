@@ -332,7 +332,7 @@ background-color: rgb(0, 0, 0);
 	
 	.vid-sec-pd
 	{
-		padding:0 225px;
+		padding:0 210px;
 	}
 </style>
 
