@@ -2280,7 +2280,7 @@ Oct 20, 2022</h3>
     </div>
     <div class="row">
         <div class="col-md-12 text-center">
-            <img src="https://images.clickfunnels.com/99/1b9038a5dd49f3b69ae412f24dee68/Graphics---Open-Book-Landscape-1-.png" alt="" class="img-fluid" />
+            <img src="/img/Book-mockup-lifefenu.png" alt="" class="img-fluid" />
         </div>
     </div>
     </div>
