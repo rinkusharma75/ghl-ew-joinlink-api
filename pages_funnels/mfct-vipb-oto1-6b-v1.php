@@ -521,7 +521,7 @@ background-color: rgb(0, 0, 0);
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
-                <a href="#" class="btn-cls text-center">
+                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)">
                     <div>
                     <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
                     <span class="elButtonSub">Clicking this will add $129 to your purchase</span>
