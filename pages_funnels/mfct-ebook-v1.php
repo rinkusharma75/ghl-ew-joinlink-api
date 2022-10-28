@@ -2332,21 +2332,21 @@ Oct 20, 2022</h3>
                 <div class="col-md-4">
                     <div class="book-box text-center">
                      <h3>BONUS eBook #4</h3>
-                       <img src="https://images.clickfunnels.com/97/b88eb8ebce4ad38f33c5e7bbedaa16/Graphics---Product-Stack---Singles.png" class="img-fluid" alt="">
+                    <img src="/img/BONUS-4.jpg" class="img-fluid bonus-image-cls" alt="">
                        <p>What Are You Really Eating? How To Read Nutrition Facts Food Label</p>
                     </div>
                     </div>
                     <div class="col-md-4">
                         <div class="book-box text-center">
                          <h3>BONUS eBook #5</h3>
-                           <img src="https://images.clickfunnels.com/97/b88eb8ebce4ad38f33c5e7bbedaa16/Graphics---Product-Stack---Singles.png" class="img-fluid" alt="">
+                          <img src="/img/BONUS-5.jpg" class="img-fluid bonus-image-cls" alt="">
                            <p>The Complete Guide To Chronic Inflammation</p>
                         </div>
                         </div>
                         <div class="col-md-4">
                             <div class="book-box text-center">
                              <h3>BONUS eBook #6</h3>
-                               <img src="https://images.clickfunnels.com/97/b88eb8ebce4ad38f33c5e7bbedaa16/Graphics---Product-Stack---Singles.png" class="img-fluid" alt="">
+                             <img src="/img/BONUS-6.jpg" class="img-fluid bonus-image-cls" alt="">
                                <p>The 5 Day Fitness Challenge</p>
                             </div>
                             </div>
