@@ -4,19 +4,19 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'MALE-FACTOR';
-$ProdName = 'Male Factor 6 Bottle';
+$Sku = 'IGNITE-FREE-TRIAL';
+$ProdName = 'IGNITE FREE TRIAL';
 $ProdType = 'bottle';
-$QtyBest = 4;
+$QtyBest = 1;
 $QtyGood = 2;
 $QtyReg = 6;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
-$PriceASBest = '44.96';
+$PriceASBest = '49';
 $PriceASGood = '53.96';
 $PriceASReg = '24.50';
-$PriceBest = '49.95';
+$PriceBest = '49';
 $PriceGood = '59.95';
 $PriceReg = '24.50';
 $SaveASBest = 36;
@@ -25,11 +25,11 @@ $SaveASReg = 10;
 $SaveBest = 29;
 $SaveGood = 14;
 $SaveReg = 0;
-$SubBest = 30;
+$SubBest = 21;
 $SubGood = 29;
 $SubReg = 28;
 $Shipping = 1;
-$ShippingAS = 0;
+$ShippingAS = 4.95;
 ?>
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" >	
@@ -415,7 +415,7 @@ Re: Welcome to The M-Factor </p>
 <p>Now, as you’ll soon discover in the pages of the M-Factor, the ingredients in IGNITE are designed to activate UCP1, a protein that stimulates the production of thermogenic or heat-generating brown fat and balances your hunger hormone leptin.</p>
 <p>I am so confident that IGNITE can help you lose weight and kickstart your M-Factor journey that I want you to try it for free. Every month, we’ll send you a new bottle of IGNITE so you can continue to burn off that stubborn body fat without any interruption.</p>
 <div class="btn-div mt-5">
-    <a href="#" class="btn-cls text-center">
+    <a class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)">
         <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
@@ -451,7 +451,7 @@ Re: Welcome to The M-Factor </p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
-                <a href="#" class="btn-cls text-center">
+                <a class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)">
                     <div>
                     <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
