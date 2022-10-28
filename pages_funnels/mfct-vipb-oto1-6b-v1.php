@@ -65,6 +65,11 @@ a {
     a:hover {
         color: #f9eeee;
     }
+	a:focus
+	{
+    color: snow;
+    text-decoration: none;
+}
 .logo img{
     width: 290px;
 }
