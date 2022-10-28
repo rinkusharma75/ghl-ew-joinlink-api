@@ -623,7 +623,7 @@ color: rgb(0, 40, 63);
 .book-mockup-img
 	{
 		width:50%;
-		margin-top:50px;
+		margin-top:30px;
 	}
 @media screen and (max-width: 768px) {
 
