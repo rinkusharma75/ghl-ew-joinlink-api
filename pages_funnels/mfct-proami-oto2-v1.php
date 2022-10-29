@@ -223,7 +223,7 @@ background-color: rgb(96, 96, 96);
 {
     padding: 50px 0;
   
-    background-color: rgb(0, 0, 0)
+    background-color: rgb(0, 0, 0);
 	    margin:0;
 }
 .foot-list 
