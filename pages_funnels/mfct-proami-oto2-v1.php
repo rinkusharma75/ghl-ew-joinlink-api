@@ -620,7 +620,7 @@ Re: Welcome to The M-Factor</p>
 			</div>
 			<div class="col-md-6">
 				<div class="product-image-div">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
+		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/New_Project_4_eeaab76f-d715-4fe9-adb6-67a9551ae288.png?v=1638464328" />
 	</div>
 	 <div class="select-block flaour-dropd">
 		 <div class="dd-arrow-icon">
