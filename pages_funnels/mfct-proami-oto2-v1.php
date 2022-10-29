@@ -419,6 +419,17 @@ background-color: rgb(96, 96, 96);
     padding-left: 10px;
     margin: 0;
 	}
+	.dd-arrow-icon-left 
+	{
+		position: absolute;
+    left: -90px;
+    top: -72px
+	}
+	
+	.dd-arrow-icon-left img
+	{
+		 width: 45%;
+	}
 	.dd-arrow-icon
 	{
   position: absolute;
@@ -439,7 +450,7 @@ background-color: rgb(96, 96, 96);
     font-size: 16px!important;
     text-align: center!important;
 }	
-.dd-arrow-icon
+.dd-arrow-icon,  .dd-arrow-icon-left 
 	{
 		display:none;
 	}
