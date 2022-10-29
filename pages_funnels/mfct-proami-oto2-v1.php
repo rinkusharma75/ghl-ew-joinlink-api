@@ -592,13 +592,15 @@ Re: Welcome to The M-Factor</p>
 	<div class="product-image-div">
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
 	</div>
+		<div class="row">
+			<div class="col-md-6">
 	 <div class="select-block flaour-dropd">
 		 <div class="dd-arrow-icon">
 		 <img src="https://funnels.liferenu.com/img/flavour-select.svg" />
 		      </div>
 			 
 		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
-        <select name="Fruit" id="sel-opt" class="select-list-cls">
+        <select name="Fruit" id="sel-opt1" class="select-list-cls">
           <option value="" disabled selected>Choose flavour</option>
           <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
           <option value="Double Chocolate">Double Chocolate</option>
@@ -611,6 +613,29 @@ Re: Welcome to The M-Factor</p>
           </svg>
         </div>
       </div>
+			</div>
+			<div class="col-md-6">
+	 <div class="select-block flaour-dropd">
+		 <div class="dd-arrow-icon">
+		 <img src="https://funnels.liferenu.com/img/flavour-select.svg" />
+		      </div>
+			 
+		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
+        <select name="Fruit" id="sel-opt2" class="select-list-cls">
+          <option value="" disabled selected>Choose flavour</option>
+          <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
+          <option value="Double Chocolate">Double Chocolate</option>
+          <option value="Fruity Cereal">Fruity Cereal</option>
+          <option value="Vanilla">Vanilla</option>
+        </select>
+        <div class="selectIcon">
+          <svg focusable="false" viewBox="0 0 104 128" width="25" height="35" class="icon">
+            <path d="m2e1 95a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm14 55h68v1e1h-68zm0-3e1h68v1e1h-68zm0-3e1h68v1e1h-68z"></path>
+          </svg>
+        </div>
+      </div>
+			</div>
+		</div>
 	 <div class="err-msg">Please select the flavour</div>
 	
 	 <div class= "main-btn btn-0"> 
