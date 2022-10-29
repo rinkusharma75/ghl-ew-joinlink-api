@@ -605,7 +605,10 @@ Re: Welcome to The M-Factor</p>
 					<h3 class="mt-4 mb-4 text-center">Prolean</h3>
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
 	</div>
-	 <div class="select-block flaour-dropd">		 	 
+	 <div class="select-block flaour-dropd">
+		  <div class="dd-arrow-icon-left">
+		 <img src="/img/slt-flv-lft.svg" />
+		      </div>
 		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
         <select name="Fruit" id="sel-opt1" class="select-list-cls">
           <option value="" disabled selected>Choose flavour</option>
@@ -626,7 +629,7 @@ Re: Welcome to The M-Factor</p>
 	</div>
 	 <div class="select-block flaour-dropd">
 		 <div class="dd-arrow-icon">
-		 <img src="https://funnels.liferenu.com/img/flavour-select.svg" />
+		 <img src="/img/flavour-select.svg" />
 		      </div>
 			 
 		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
