@@ -4,30 +4,30 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'MALE-FACTOR';
-$ProdName = 'Male Factor 6 Bottle';
+$Sku = 'IGN+IGNPM-BUNDLE';
+$ProdName = 'IGNITE AND IGNITE PM';
 $ProdType = 'bottle';
-$QtyBest = 4;
+$QtyBest = 1;
 $QtyGood = 2;
-$QtyReg = 6;
+$QtyReg = 1;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
-$PriceASBest = '44.96';
-$PriceASGood = '53.96';
-$PriceASReg = '24.50';
-$PriceBest = '49.95';
-$PriceGood = '59.95';
-$PriceReg = '24.50';
-$SaveASBest = 36;
-$SaveASGood = 23;
-$SaveASReg = 10;
-$SaveBest = 29;
-$SaveGood = 14;
+$PriceASBest = '0';
+$PriceASGood = '0';
+$PriceASReg = '49.00';
+$PriceBest = '0';
+$PriceGood = '0';
+$PriceReg = '49.00';
+$SaveASBest = 0;
+$SaveASGood = 0;
+$SaveASReg = 0;
+$SaveBest = 0;
+$SaveGood = 0;
 $SaveReg = 0;
-$SubBest = 30;
-$SubGood = 29;
-$SubReg = 28;
+$SubBest = 0;
+$SubGood = 0;
+$SubReg = 47;
 $Shipping = 1;
 $ShippingAS = 0;
 ?>
@@ -417,7 +417,7 @@ Re: Welcome to The M-Factor</p>
 <p>Right now, as an M-Factor book owner, you’re eligible for a special buy one get one free deal on IGNITE and IGNITE PM. </p>
 <p>Just click the button below and grab both of these fat-burning formulas for the price of just one.</p>
 <div class="btn-div mt-5">
-    <a href="#" class="btn-cls text-center">
+    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
         <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $49 to your order</span>
@@ -458,7 +458,7 @@ Re: Welcome to The M-Factor</p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
-                <a href="#" class="btn-cls text-center">
+                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
                     <div>
                     <span class="elButtonMain">Yes, please add this to my order</span><br>
                     <span class="elButtonSub">Clicking this will add $49 to your order</span>
