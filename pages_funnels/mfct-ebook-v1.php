@@ -1711,27 +1711,27 @@ You Can Do This Too...</h3>
 <h3 class="dreams text-center text-dangers mt-3">Plus I'm Going To Give You 5 Additional Bonus Chapters...</h3>
 		
 <div class="text-center">
-<p>Chapter 7 - Amino Acids And Aging</p>
+<p class="font-weight-bold">Chapter 7 - Amino Acids And Aging</p>
 <p>You'll Discover The Importance Of Certain Amino Acids How They Slow Aging And Why They're Critical For An Active Lifestyle</p>
 </div>
 <div class="text-center mt-5">
 
-<p>Chapter 8 - Nutrition For A Faster Metabolism</p>
+<p class="font-weight-bold">Chapter 8 - Nutrition For A Faster Metabolism</p>
 <p>In This Bonus Chapter You'll Discover A Simple Way To Use Food As A Tool To Speed Up Your Metabolism.</p>
 </div>
 <div class="text-center mt-5">
 
-<p>Chapter 9 - Exercise And Weight Training</p>
+<p class="font-weight-bold">Chapter 9 - Exercise And Weight Training</p>
 <p>In This Chapter We Uncover The Secret To Working Out Smarter Not Harder...Minimizing Your Time In The Gym While Maximizing Your Results</p>
 </div>
 <div class="text-center mt-5">
 	
-<p>Chapter 10 - Optimizing Gut Health</p>
+<p class="font-weight-bold">Chapter 10 - Optimizing Gut Health</p>
 <p>At The End Of The Day You Are Only As Healthy As Your Gut. In This Chapter We Reveal A Simple Way To Keep Your Gut In Tip Top Shape</p>
 </div>
 <div class="text-center mt-5">
 	
-<p>Chapter 11 - Maximizing Brain Health</p>
+<p class="font-weight-bold">Chapter 11 - Maximizing Brain Health</p>
 <p>What Good Is Looking Incredible And Not Being Mentally Fit Enough To Enjoy It. Good Brain Health Is The Key To Longevity And In This Chapter We'll Give You All Of Our Best Strategies For Excellent Brain Health</p>
 </div>
 <h3 class="dreams text-center text-dangers mt-3">And Before You Download The M-Factor EBook…<br>
