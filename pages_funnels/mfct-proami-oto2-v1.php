@@ -630,11 +630,11 @@ Re: Welcome to The M-Factor</p>
 		</div>
 	 <div class="err-msg">Please select the flavour</div>
 	<!----------- CHECKOUT BUTTON START HERE ------------>
-      <div class= "main-btn btn-0"> <a id="tmp_button-66319" href="javascript:;"> Select your flavour </a> </div>
-      <div class= "main-btn btn-1"> <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime + To My Cart Now </a> </div>
-      <div class= "main-btn btn-2"> <a id="tmp_button-66321" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade +  To My Cart Now </a> </div>
-      <div class= "main-btn btn-3"> <a id="tmp_button-66322" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Vanilla & Life Aminos Cherry-Lime + To My Cart Now </a> </div>
-      <div class= "main-btn btn-4"> <a id="tmp_button-66323" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Vanilla & Life Aminos Blueberry-Lemonade + To My Cart Now </a> </div>
+      <div class="main-btn btn-0"> <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;"> Select your flavour </a> </div>
+      <div class="main-btn btn-1"> <a class="btn-cls text-center" id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime + To My Cart Now </a> </div>
+      <div class="main-btn btn-2"> <a class="btn-cls text-center" id="tmp_button-66321" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade +  To My Cart Now </a> </div>
+      <div class="main-btn btn-3"> <a class="btn-cls text-center" id="tmp_button-66322" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Vanilla & Life Aminos Cherry-Lime + To My Cart Now </a> </div>
+      <div class="main-btn btn-4"> <a class="btn-cls text-center" id="tmp_button-66323" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Vanilla & Life Aminos Blueberry-Lemonade + To My Cart Now </a> </div>
 	<!----------- CHECKOUT BUTTON END HERE ------------>
 		
 	 <div class="text-center mt-2">
