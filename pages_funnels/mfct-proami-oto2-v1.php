@@ -304,7 +304,7 @@ background-color: rgb(96, 96, 96);
 }
 
     .select-block {
-          width: 450px;
+          width: 355px;
     margin: auto;
     position: relative;
     margin-bottom: 20px;
@@ -322,7 +322,7 @@ background-color: rgb(96, 96, 96);
       border-radius: 4px;
       color: white;
       appearance: none;
-      padding: 8px 38px 10px 18px;
+      padding:8px 35px 10px 5px;
       -webkit-appearance: none;
       -moz-appearance: none;
       transition: color 0.3s ease, background-color 0.3s ease, border-bottom-color 0.3s ease;
