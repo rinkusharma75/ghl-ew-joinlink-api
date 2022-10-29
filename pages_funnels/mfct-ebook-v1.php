@@ -2487,7 +2487,7 @@ NOV 20, 2022</h3>
 <div class="bg-dangers text-white text-center mt-3">
 <h4><b>Only <span class="text-decoration-line-through">$37</span> $5.00 Today</b></h4>	
 </div>	
-<p class="footer-contents pt-1"><b>(Save $32.00 today) Download The eBook For $37 Just<br>$5.00! Delivered instantly. Start reading in the next 2 minutes.</b></p>
+<p class="footer-contents pt-1"><b>(Save $32.00 today) Download The eBook For <!-- $37--> Just<br>$5.00! Delivered instantly. Start reading in the next 2 minutes.</b></p>
 </div>
 </div>	
 </div>	
