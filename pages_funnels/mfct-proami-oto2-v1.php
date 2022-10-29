@@ -405,9 +405,9 @@ background-color: rgb(96, 96, 96);
 }
 	.dd-label
 	{
-	font-size: 20px;
-    width: 370px;
-    padding-left: 18px;
+	font-size: 16px;
+    width: 230px;
+    padding-left: 10px;
     margin: 0;
 	}
 	.dd-arrow-icon
@@ -594,11 +594,7 @@ Re: Welcome to The M-Factor</p>
 	</div>
 		<div class="row">
 			<div class="col-md-6">
-	 <div class="select-block flaour-dropd">
-		 <div class="dd-arrow-icon">
-		 <img src="https://funnels.liferenu.com/img/flavour-select.svg" />
-		      </div>
-			 
+	 <div class="select-block flaour-dropd">		 	 
 		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
         <select name="Fruit" id="sel-opt1" class="select-list-cls">
           <option value="" disabled selected>Choose flavour</option>
