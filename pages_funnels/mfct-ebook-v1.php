@@ -2447,7 +2447,7 @@ NOV 20, 2022</h3>
 <div class="text-center text-white">
 <hr>
 <p class="footer-paragraph">This site is not a part of the Facebook website or Facebook Inc. Additionally, This site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.</p>	
-<a href="#scroll-order" class="btn btns-primary w-100 py-3"><b>MEMBERS LOGIN HERE</b></a>
+<!--<a href="#scroll-order" class="btn btns-primary w-100 py-3"><b>MEMBERS LOGIN HERE</b></a>-->
 </div>
 <div class="row pt-5">
 <div class="col-md-4">
