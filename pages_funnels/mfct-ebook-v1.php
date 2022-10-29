@@ -1107,7 +1107,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 </div>	
 <div class="col-10">
 <h5>The M-Factor E-Book</h5>
-<p>99 page eBook where you learn the M-Factor of Fat Loss and how to see results from day 1.</p>
+<p>130 page eBook where you learn the M-Factor of Fat Loss and how to see results from day 1.</p>
 </div>
 </div>
 <div class="bg-black text-center text-white mx-3 pt-3 pb-1 px-3">
@@ -1418,7 +1418,7 @@ Ever Seen Or Heard of Before - <b class="text-decoration-underline font-styles">
 <img src="/img/m-fact-05-pro-image.png" alt="Image" title="Image" class="img-fluid mt-5 mb-5 inner-image">
 	</div>
 	
-<h3 class="dreams text-center text-dangers mt-3">I Put This Entire System In A X Page Book Called The “M-Factor” And You Can Start Reading It In Just A Few Moments From Now…</h3>
+<h3 class="dreams text-center text-dangers mt-3">I Put This Entire System In A 130 Page Book Called The “M-Factor” And You Can Start Reading It In Just A Few Moments From Now…</h3>
 <p>But before you grab your copy.</p>
 <p>Let me first introduce myself and tell you about how all this came to be.</p>
 <p class="font-styles"><b>My name’s DC Fawcett…</b></p>
