@@ -479,7 +479,7 @@ font-size: 24px;
 {
 color: rgb(0, 40, 63);
    
-    font-size: 26px;
+    font-size: 25px;
 
     color: #000;
     font-weight: bold;
