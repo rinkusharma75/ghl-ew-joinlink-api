@@ -1034,7 +1034,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="text-center bg-white px-3 py-3 mt-3">
 <h4 class="few-txtt">Only A Few Days Left</h4>
 <img src="https://funnels.liferenu.com/img/m-fact-line.webp" alt="Line" title="Line"  class="line-w-cls" />
-<div class="w-100 bg-dangerss py-2 mt-3">This Offer Expires By Oct 13, 2022</div>
+<div class="w-100 bg-dangerss py-2 mt-3">This Offer Expires By NOV 20, 2022</div>
 <img src="https://funnels.liferenu.com/img/m-factor-main-ebook-img.png" alt="Main Product" title="Main Product" class="img-fluid mt-3 mb-2">
 </div>	
 <div class="bg-white px-3">
@@ -1822,11 +1822,11 @@ In The World</h2>
 </div>	
 </div>
 <div class="shadow pt-3 pb-3 px-3">
-<p><b>And since you’ve made it this far, I’ll assume that you’re ready to order,<br>so with that in mind...</b></p>	
+<p><b>And since you’ve made it this far, I’ll assume that you’re ready to order, so with that in mind...</b></p>	
 </div>
 <div class="bg-black text-white text-center pt-3 pb-3">
 <h3>This Offer Expires On<br>
-Oct 20, 2022</h3>	
+NOV 20, 2022</h3>	
 </div>
 <div class="pt-3 pb-3">
 <div class="text-center">
