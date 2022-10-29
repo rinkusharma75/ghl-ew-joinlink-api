@@ -413,12 +413,12 @@ background-color: rgb(96, 96, 96);
 	.dd-arrow-icon
 	{
   position: absolute;
-    right: -220px;
-    top: -100px;
+    right: -218px;
+    top: -62px;
 	}
 	.dd-arrow-icon img
 	{
-		    width: 65%;
+		    width: 45%;
 	}
 	
 	/*--------------dropdown css end here-------------*/
