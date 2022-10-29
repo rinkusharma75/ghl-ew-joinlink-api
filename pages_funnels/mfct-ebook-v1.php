@@ -1959,7 +1959,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/Bonus-Chapter-1.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">
 </div>
 </div>	
 <div class="col-9">
@@ -1971,7 +1971,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/Bonus-Chapter-2.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">
 </div>
 </div>	
 
@@ -1984,7 +1984,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/Bonus-Chapter-3.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">	
 </div>
 </div>	
 <div class="col-9">
@@ -1995,7 +1995,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/Bonus-Chapter-4.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">	
 </div>
 </div>	
 <div class="col-9">
@@ -2007,7 +2007,7 @@ Oct 20, 2022</h3>
 	<div class="row pt-3 incl-heading-bon">
 <div class="col-3">
 <div class="text-center">
-<img src="https://funnels.liferenu.com/img/m-fact-bonus-chapter.webp" alt="Arrow" title="Arrow" class="img-fluid">	
+<img src="/img/Bonus-Chapter-5.jpg" alt="Arrow" title="Arrow" class="img-fluid side-ebook-image">
 </div>
 </div>	
 <div class="col-9">
