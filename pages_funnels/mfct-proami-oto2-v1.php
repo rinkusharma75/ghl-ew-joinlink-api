@@ -629,54 +629,14 @@ Re: Welcome to The M-Factor</p>
 			</div>
 		</div>
 	 <div class="err-msg">Please select the flavour</div>
-	
-	 <div class= "main-btn btn-0"> 
-    <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;">     
-    <div>
-        <span class="elButtonMain">Select Your Flavour</span>
-       
-    </div>
-    </a>
-	</div>
-	
-	<div class= "main-btn btn-1">
-	 <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-    <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
-    </div>
-    </a>
-	</div>
-	
-	 <div class= "main-btn btn-2">
-	 <a id="tmp_button-66321" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-    <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
-    </div>
-    </a>
-		 </div>
-	
-	 <div class= "main-btn btn-3">
-	 <a id="tmp_button-66322" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-    <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
-    </div>
-    </a>
-		 </div>
-	
-	<div class= "main-btn btn-4">
-	 <a id="tmp_button-66323" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-    <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $59 to your order</span>
-    </div>
-    </a>
-		 </div>
-	
-	
-	
+	<!----------- CHECKOUT BUTTON START HERE ------------>
+      <div class= "main-btn btn-0"> <a id="tmp_button-66319" href="javascript:;"> Select your flavour </a> </div>
+      <div class= "main-btn btn-1"> <a id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime + To My Cart Now </a> </div>
+      <div class= "main-btn btn-2"> <a id="tmp_button-66321" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade +  To My Cart Now </a> </div>
+      <div class= "main-btn btn-3"> <a id="tmp_button-66322" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Vanilla & Life Aminos Cherry-Lime + To My Cart Now </a> </div>
+      <div class= "main-btn btn-4"> <a id="tmp_button-66323" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Vanilla & Life Aminos Blueberry-Lemonade + To My Cart Now </a> </div>
+	<!----------- CHECKOUT BUTTON END HERE ------------>
+		
 	 <div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-prot-ds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
@@ -1068,6 +1028,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
         }
     }
 </script>
+
 <script>
 
     $('#headline').hide();
@@ -1079,7 +1040,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
     $('.btn-2').hide();
     $('.btn-3').hide();
     $('.btn-4').hide();
-  
+   
 
     $('.err-msg').hide();
 
@@ -1095,108 +1056,47 @@ $('.btn-0').click(function () {
 
 });
 
+$('select').on("change", function() {
+  prolean = $('#sel-opt1').val();
+  aminos = $('#sel-opt2').val();
 
-$('#sel-opt').on('change', function()
-{
-    value = this.value;
-    if(value=="Chocolate Peanut Butter")
-      {
-        $('.btn-0, .btn-1, .btn-3, .btn-4').hide();
-        $('.btn-2').fadeIn(1000);
-        $('.select-block').removeClass("err");
-        $('.err-msg').hide();
-      }
-    else if(value=="Double Chocolate")
-      {
-        
-        $('.btn-0, .btn-2, .btn-3, .btn-4').hide();
-        $('.btn-1').fadeIn(1000);
-        $('.select-block').removeClass("err");
-        $('.err-msg').hide();
-      }
-      else if(value=="Fruity Cereal")
-      {
-       $('.btn-0, .btn-1, .btn-2, .btn-4').hide();
-        $('.select-block').removeClass("err");
-        $('.btn-3').fadeIn(1000);
-        $('.err-msg').hide();
-      }
-      else if(value=="Vanilla")
-      {
-        $('.btn-0, .btn-1, .btn-2, .btn-3').hide();
-        $('.btn-4').fadeIn(1000);
-        $('.select-block').removeClass("err");
-        $('.err-msg').hide();
-      }
-     else
-      {
-        false; 
-      }
-  });
-   
-	
-	//SECOND DROPDOWN
-	
-	 $('.btn-6').hide();
-    $('.btn-7').hide();
-    $('.btn-8').hide();
-    $('.btn-9').hide();
-   
-
-    $('.err-msgg').hide();
-
-$('.btn-5').click(function () {
-
-    $('.err-msgg').fadeIn().delay(3000).fadeOut(1000);
-    
+ if (prolean == "Chocolate Peanut Butter" && aminos == "Cherry-Lime" ) 
+   {
+    //  alert('Chocolate Peanut Butter + Cherry-Lime');
+    $('.btn-0, .btn-2, .btn-3, .btn-4').hide();
+      $('.btn-1').fadeIn(1000);
+      $('.select-block').removeClass("err");
+      $('.err-msg').hide();
+   }
+   else if(prolean == "Chocolate Peanut Butter" && aminos == "Blueberry Lemonade" ) 
+   {
+    // alert('Chocolate Peanut Butter + Blueberry Lemonade');
+    $('.btn-0, .btn-1, .btn-3, .btn-4').hide();
+      $('.btn-2').fadeIn(1000);
+      $('.select-block').removeClass("err");
+      $('.err-msg').hide();
+   }
+   else if(prolean == "Vanilla" && aminos == "Cherry-Lime" ) 
+   {
+    // alert('Vanilla + Cherry-Lime');
+    $('.btn-0, .btn-1, .btn-2, .btn-4').hide();
+      $('.btn-3').fadeIn(1000);
+      $('.select-block').removeClass("err");
+      $('.err-msg').hide();
+   }
+   else if(prolean == "Vanilla" && aminos == "Blueberry Lemonade" ) 
+   {
+    // alert('Vanilla + Blueberry Lemonade');
+    $('.btn-0, .btn-1, .btn-2 ,.btn-3').hide();
+      $('.btn-4').fadeIn(1000);
+      $('.select-block').removeClass("err");
+      $('.err-msg').hide();
+   }
+ else
+    {
+     false; 
+    }
 });
-
-$('.btn-5').click(function () {
-
-  $('.main-btn btn-5').addClass("err-message");
-
-});
-
-
-$('#sel-opt-2').on('change', function()
-{
-    value = this.value;
-    if(value=="Chocolate Peanut Butter")
-      {
-        $('.btn-5, .btn-7, .btn-8, .btn-9').hide();
-        $('.btn-6').fadeIn(1000);
-        $('.select-block').removeClass("err");
-        $('.err-msgg').hide();
-      }
-    else if(value=="Double Chocolate")
-      {
-        
-       $('.btn-5, .btn-6, .btn-8, .btn-9').hide();
-        $('.btn-7').fadeIn(1000);
-        $('.select-block').removeClass("err");
-        $('.err-msgg').hide();
-      }
-      else if(value=="Fruity Cereal")
-      {
-         $('.btn-5, .btn-6, .btn-7, .btn-9').hide();
-        $('.select-block').removeClass("err");
-        $('.btn-8').fadeIn(1000);
-        $('.err-msgg').hide();
-      }
-      else if(value=="Vanilla")
-      {
-         $('.btn-5, .btn-6, .btn-7, .btn-8').hide();
-        $('.btn-9').fadeIn(1000);
-        $('.select-block').removeClass("err");
-        $('.err-msgg').hide();
-      }
-     else
-      {
-        false; 
-      }
-  });
       
 
-
 </script>
-
