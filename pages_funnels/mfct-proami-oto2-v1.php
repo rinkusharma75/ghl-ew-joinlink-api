@@ -4,40 +4,40 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku1 = 'PRO-CHOCOPEANTBUTR+AMINO-CHRYLME';
-$Sku2 = 'PRO-CHOCOPEANTBUTR+AMINO-BLUBRYLMDE';
-$Sku3 = 'PRO-VNILA+AMINO-CHRYLME';
-$Sku4 = 'PRO-VNILA+AMINO-BLUBRYLMDE';
-$ProdName1 = 'Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime';
-$ProdName2 = 'Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade';
-$ProdName3 = 'Prolean Vanilla & Life Aminos Cherry-Lime';
-$ProdName4 = 'Prolean Vanilla & Life Aminos Blueberry-Lemonade';
+$Sku = 'PRO-CHOCOPEANTBUTR+AMINO-CHRYLME';
+$Sku1 = 'PRO-CHOCOPEANTBUTR+AMINO-BLUBRYLMDE';
+$Sku2 = 'PRO-VNILA+AMINO-CHRYLME';
+$Sku3 = 'PRO-VNILA+AMINO-BLUBRYLMDE';
+$ProdName = 'Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime';
+$ProdName1 = 'Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade';
+$ProdName2 = 'Prolean Vanilla & Life Aminos Cherry-Lime';
+$ProdName3 = 'Prolean Vanilla & Life Aminos Blueberry-Lemonade';
 $ProdType = 'bottle';
 $QtyBest = 1;
 $QtyGood = 2;
-$QtyReg = 6;
+$QtyReg = 1;
 $ProdImgBest = CDN . '/images/10x-btl4.png';
 $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
-$PriceASBest = '59';
-$PriceASGood = '53.96';
-$PriceASReg = '24.50';
-$PriceBest = '59';
-$PriceGood = '59.95';
-$PriceReg = '24.50';
-$SaveASBest = 36;
-$SaveASGood = 23;
-$SaveASReg = 10;
-$SaveBest = 29;
-$SaveGood = 14;
+$PriceASBest = '0';
+$PriceASGood = '0';
+$PriceASReg = '59.00';
+$PriceBest = '0';
+$PriceGood = '0';
+$PriceReg = '59.00';
+$SaveASBest = 0;
+$SaveASGood = 0;
+$SaveASReg = 0;
+$SaveBest = 0;
+$SaveGood = 0;
 $SaveReg = 0;
-$SubBest1 = 30;
-$SubBest2 = 30;
-$SubBest3 = 30;
-$SubBest4 = 30;
-$SubGood = 29;
-$SubReg = 28;
-$Shipping = 1;
+$SubBest = 0;
+$SubGood = 0;
+$SubReg = 49;
+$SubReg1 = 50;
+$SubReg2 = 51;
+$SubReg3 = 52;
+$Shipping = 0;
 $ShippingAS = 0;
 ?>
 
@@ -646,10 +646,10 @@ Re: Welcome to The M-Factor</p>
 	 <div class="err-msg">Please select the flavour</div>
 	<!----------- CHECKOUT BUTTON START HERE ------------>
       <div class="main-btn btn-0"> <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;"> Select your flavour </a> </div>
-      <div class="main-btn btn-1"> <a class="btn-cls text-center" id="tmp_button-66320" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime + To My Cart Now </a> </div>
-      <div class="main-btn btn-2"> <a class="btn-cls text-center" id="tmp_button-66321" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade +  To My Cart Now </a> </div>
-      <div class="main-btn btn-3"> <a class="btn-cls text-center" id="tmp_button-66322" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Vanilla & Life Aminos Cherry-Lime + To My Cart Now </a> </div>
-      <div class="main-btn btn-4"> <a class="btn-cls text-center" id="tmp_button-66323" href="javascript:;" onclick="buySubscribe()"> Yes, Add + Prolean Vanilla & Life Aminos Blueberry-Lemonade + To My Cart Now </a> </div>
+      <div class="main-btn btn-1"> <a class="btn-cls text-center" id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add  Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime  To My Cart Now </a> </div>
+      <div class="main-btn btn-2"> <a class="btn-cls text-center" id="tmp_button-66321" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add  Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade   To My Cart Now </a> </div>
+      <div class="main-btn btn-3"> <a class="btn-cls text-center" id="tmp_button-66322" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add  Prolean Vanilla & Life Aminos Cherry-Lime  To My Cart Now </a> </div>
+      <div class="main-btn btn-4"> <a class="btn-cls text-center" id="tmp_button-66323" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add  Prolean Vanilla & Life Aminos Blueberry-Lemonade  To My Cart Now </a> </div>
 	<!----------- CHECKOUT BUTTON END HERE ------------>
 		
 	 <div class="text-center mt-2">
@@ -1023,7 +1023,21 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyGood?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASGood?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubGood?>, <?=$PriceASGood?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubReg1?>, <?=$PriceASReg?>);
+                }
+                break;
+			case <?=$QtyGood?>:
+                // Good count, subscription
+                if(offerType == 'front') {
+                    //FE Order
+                    addItem('jsondataAS<?=$QtyGood?>', skipEmailModal);
+                    if(!skipEmailModal) {
+                        openModal('vsl_optin_ns.php')
+                    }
+                }
+                else {
+                    //Upsell Order
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName2?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyGood?>, <?=$SubReg2?>, <?=$PriceASReg?>);
                 }
                 break;
             case <?=$QtyBest?>:
@@ -1037,7 +1051,7 @@ ButtonUpsale('rotate_funnel', $ProdName . ' (' . $QtyReg . '-' . $ProdType . ')'
                 }
                 else {
                     //Upsell Order
-                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyBest?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASBest?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubBest?>, <?=$PriceASBest?>);
+                    ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName3?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku3?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyBest?>, <?=$SubReg3?>, <?=$PriceASReg?>);
                 }
                 break;
         }
