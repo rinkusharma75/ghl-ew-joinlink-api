@@ -680,6 +680,7 @@ Re: Welcome to The M-Factor</p>
    </div>
 </div>
 </div>
+	<!--
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
@@ -759,7 +760,7 @@ Re: Welcome to The M-Factor</p>
             </div>
         </div>
     </div>
-</div>
+</div>-->
         </div>
     </div>
 </div>
