@@ -486,7 +486,7 @@ background-color: rgb(0, 0, 0);
 <p>When you say yes to the VIP Metabolic Bundle, you’ll receive all five M-Factor formulas delivered right to your door each month for 70% off the individual bottle price. And the results are going to blow your mind.</p>
 
 <div class="btn-div mt-5">
-    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)">
+    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
         <div>
         <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
         <span class="elButtonSub">Clicking this will add $129 to your purchase</span>
@@ -521,7 +521,7 @@ background-color: rgb(0, 0, 0);
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
-                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyBest?>)">
+                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
                     <div>
                     <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
                     <span class="elButtonSub">Clicking this will add $129 to your purchase</span>
