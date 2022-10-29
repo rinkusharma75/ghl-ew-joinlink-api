@@ -1040,7 +1040,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <div class="bg-white px-3">
 <div class="text-danger h4">Only $5.00 Today</div>
 <p>(Save $32.00 today)</p>	
-<p>Download The eBook For $37 Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
+<p>Download The eBook For <!-- $37--> Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
 <h5 class="instant">Now Available For Instant Download</h5>
 <i class="fa fa-arrow-down"></i>
 	<div class="formff" id="forms">
@@ -1756,7 +1756,7 @@ You Can Do This Too...</h3>
 <p class="text-decoration-underline font-styles">The truth is...</p>
 <p><b>I was planning on selling this book for $47</b>, but that meant I had to print copies of it, store them and ship them.</p>
 <p>Which would eat up profits and also make it much more difficult to help more people.</p>
-<p class="text-decoration-underline"><b>Then I sold the M-Factor book for $37 and over 5000 people downloaded it at that price....</b></p>
+<p class="text-decoration-underline"><b>Then I sold the M-Factor book for $5 and over 5000 people downloaded it at that price....</b></p>
 <p>...Which was was great, but then I realized hey - this is an eBook it doesn't cost me anything to sell other than a few bucks to advertise it.</p>	
 </div>
 <h3 class="dreams text-center text-dangers mt-3">By Lowering The Price To $5.00 It Allows Me To Impact More People And Help Them Finally Achieve The Body Of Their Dreams Without All The Hassle.</h3>
