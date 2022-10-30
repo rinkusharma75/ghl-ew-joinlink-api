@@ -330,6 +330,16 @@ if(!isset($_SESSION['funnelFlow'])){
 			$funnelFlow = array('gz-vid-ml-oto1-6b-v7','glucozine-vid-ml-oto2-v7','gz-vid-ml-oc-v7');
 		}
 
+    if($FunnelId == 681){
+        if(isset($_GET['Sku']) && $_GET['Sku'] == 'MALE-VIP-BUNDLE') {
+            $funnelFlow = array('mfct-proami-oto2-v1','mfct-oc-v1');
+            
+        else {
+                $funnelFlow = array('mfct-glucothy-noto1-v1','mfct-oc-v1');
+            }
+        }
+        
+
 
 
 	# End funnel flows  
@@ -359,5 +369,3 @@ if($funnelFlow[$_SESSION['Place'] - 1 ] != ''){
 	redirect("/news/$FunnelId/thankyou?".$getVariables);
 }
 ?>
-
-
