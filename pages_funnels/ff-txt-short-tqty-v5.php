@@ -2301,8 +2301,8 @@ if(strpos($uturl, '?') !== false){
                 </div>
 		</div>
             </div>
-            <div class="row">
-                <div class="col-md-4 fistbottle one-bottle">
+            <div class="row justify-content-center">
+             <!--   <div class="col-md-4 fistbottle one-bottle">
                     <div class="price-box">
                         <div class="tb-name">
                             <h3>SAMPLER PACKAGE</h3>
@@ -2438,9 +2438,9 @@ if(strpos($uturl, '?') !== false){
                         </div>
                     </div>
                 </div>
+-->
 
-
-                <div class="col-md-4 fistbottle">
+                <div class="col-md-5 fistbottle">
                     <div class="price-box">
                         <div class="tb-name">
                             <h3>MOST POPULAR</h3>
