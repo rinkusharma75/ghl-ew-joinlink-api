@@ -660,10 +660,10 @@ Re: Welcome to The M-Factor</p>
 	 <div class="err-msg">Please select the flavour</div>
 	<!----------- CHECKOUT BUTTON START HERE ------------>
       <div class="main-btn btn-0"> <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;"> Select your flavour </a> </div>
-      <div class="main-btn btn-1"> <a class="btn-cls text-center" id="tmp_button-66320" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add  Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime  To My Cart Now </a> </div>
-      <div class="main-btn btn-2"> <a class="btn-cls text-center" id="tmp_button-66321" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add  Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade   To My Cart Now </a> </div>
-      <div class="main-btn btn-3"> <a class="btn-cls text-center" id="tmp_button-66322" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add  Prolean Vanilla & Life Aminos Cherry-Lime  To My Cart Now </a> </div>
-      <div class="main-btn btn-4"> <a class="btn-cls text-center" id="tmp_button-66323" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> Yes, Add  Prolean Vanilla & Life Aminos Blueberry-Lemonade  To My Cart Now </a> </div>
+      <div class="main-btn btn-1"> <a class="btn-cls text-center" id="tmp_button-66320" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);"> Yes, Add  Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime  To My Cart Now </a> </div>
+      <div class="main-btn btn-2"> <a class="btn-cls text-center" id="tmp_button-66321" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);"> Yes, Add  Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade   To My Cart Now </a> </div>
+      <div class="main-btn btn-3"> <a class="btn-cls text-center" id="tmp_button-66322" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName2?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg2?>, <?=$PriceASReg?>);"> Yes, Add  Prolean Vanilla & Life Aminos Cherry-Lime  To My Cart Now </a> </div>
+      <div class="main-btn btn-4"> <a class="btn-cls text-center" id="tmp_button-66323" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName3?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku3?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg3?>, <?=$PriceASReg?>);"> Yes, Add  Prolean Vanilla & Life Aminos Blueberry-Lemonade  To My Cart Now </a> </div>
 	<!----------- CHECKOUT BUTTON END HERE ------------>
 		
 	 <div class="text-center mt-2">
@@ -691,87 +691,7 @@ Re: Welcome to The M-Factor</p>
    </div>
 </div>
 </div>
-	<!--
-<div class="container">
-    <div class="row">
-        <div class="col-md-12 p-0">
-            <div class="btn-div-btm mt-5">
-	<div class="product-image-div">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
-	</div>
-	 <div class="select-block flaour-dropd">
-		 <div class="dd-arrow-icon">
-		 <img src="https://funnels.liferenu.com/img/flavour-select.svg" />
-		      </div>
-			 
-		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
-        <select name="Fruit" id="sel-opt-2" class="select-list-cls">
-          <option value="" disabled selected>Choose flavour</option>
-          <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
-          <option value="Double Chocolate">Double Chocolate</option>
-          <option value="Fruity Cereal">Fruity Cereal</option>
-          <option value="Vanilla">Vanilla</option>
-        </select>
-        <div class="selectIcon">
-          <svg focusable="false" viewBox="0 0 104 128" width="25" height="35" class="icon">
-            <path d="m2e1 95a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm14 55h68v1e1h-68zm0-3e1h68v1e1h-68zm0-3e1h68v1e1h-68z"></path>
-          </svg>
-        </div>
-      </div>
-	 <div class="err-msgg">Please select the flavour</div>
 	
-	 <div class= "main-btn btn-5"> 
-    <a class="btn-cls text-center" id="tmp_button-66324" href="javascript:;">     
-    <div>
-        <span class="elButtonMain">Select Your Flavour</span>
-       
-    </div>
-    </a>
-	</div>
-	
-	<div class= "main-btn btn-6">
-	 <a id="tmp_button-66325" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-   <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
-    </div>
-    </a>
-	</div>
-	
-	 <div class= "main-btn btn-7">
-	 <a id="tmp_button-66326" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-    <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
-    </div>
-    </a>
-		 </div>
-	
-	 <div class= "main-btn btn-8">
-	 <a id="tmp_button-66327" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-   <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
-    </div>
-    </a>
-		 </div>
-	
-	<div class= "main-btn btn-9">
-	 <a id="tmp_button-66328" href="javascript:;" onclick="buySubscribe()" class="btn-cls text-center">     
-    <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
-    </div>
-    </a>
-		 </div>
-               <div class="text-center mt-2">
-        <a href="https://funnels.liferenu.com/news/681/mfct-prot-ds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
-    </div>
-  
-            </div>
-        </div>
-    </div>
-</div>-->
         </div>
     </div>
 </div>
