@@ -17,10 +17,7 @@ if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
     $reponse = json_decode($reponse, true);
     $ContactId = $reponse['value'];
 
-    if($listId != '' && ACTIVECAMPAIGNURL != '' && ACTIVECAMPAIGNKEY != ''){
-        # add contact to active campaign
-        $response = activeCampaignAdd($email, $listId);
-    }
+
 
 
     if($tagId != ''){
