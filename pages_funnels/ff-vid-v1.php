@@ -939,7 +939,7 @@ $_SESSION['secureUrl'] = $secureurl;
 
 
  <script>
-			var TIME_TO_SHOW_THINGS = 15; // in seconds
+			var TIME_TO_SHOW_THINGS = 20; // in seconds
 			var HIDDEN_CONTENT_ID = 'offer-div';
 			var HIDDEN_CONTENT_ID2 = 'headeer';
 			var HIDDEN_CONTENT_ID3 = 'mny';
