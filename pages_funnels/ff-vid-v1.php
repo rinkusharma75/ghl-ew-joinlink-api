@@ -393,8 +393,10 @@ text-align: center;
 	.head-txt h2 
 	{
 		text-align: center;
-    font-size: 40px;
+    font-size: 32px;
     color: rgb(255, 255, 255);
+    font-weight: bold;
+    line-height: 40px;
 	}
 	
 	.head-txt h2  span
