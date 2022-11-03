@@ -390,6 +390,18 @@ text-align: center;
     width: 86%;
     margin: 0 auto;
 }
+	.head-txt h2 
+	{
+		text-align: center;
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+	}
+	
+	.head-txt h2  span
+	{
+		color: rgb(216, 61, 137);
+	}
+	
 	@media only screen and (min-width: 320px) and (max-width: 940px) {
 	.desktop-tables {
 		display: none !important;
@@ -481,6 +493,10 @@ $_SESSION['secureUrl'] = $secureurl;
 			<div class="logo">
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
 			</div>
+			<div class="head-txt">
+				<h2>The One Often-Overlooked Hormone Every Woman Needs to Know About That Causes <span> Weight Gain, Lack of Energy, Accelerated Aging,<span> and more… 
+					Yet Doctors Completely Ignore It… </h2>
+				</div>
 		</header>
 
 		
