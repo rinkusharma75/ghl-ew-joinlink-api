@@ -494,7 +494,7 @@ $_SESSION['secureUrl'] = $secureurl;
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
 			</div>
 			<div class="head-txt">
-				<h2>The One Often-Overlooked Hormone Every Woman Needs to Know About That Causes <span> Weight Gain, Lack of Energy, Accelerated Aging,<span> and more… 
+				<h2>The One Often-Overlooked Hormone Every Woman Needs to Know About That Causes <span> Weight Gain, Lack of Energy, Accelerated Aging,</span> and more… 
 					Yet Doctors Completely Ignore It… </h2>
 				</div>
 		</header>
