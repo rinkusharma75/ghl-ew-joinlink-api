@@ -389,6 +389,7 @@ text-align: center;
 .video-setion-mobile-desktp {
     width: 86%;
     margin: 0 auto;
+	    margin-top: 30px;
 }
 	.head-txt h2 
 	{
