@@ -429,6 +429,15 @@ text-align: center;
 		display:none;	
 	}
 		
+		.head-txt h2 {
+    text-align: center;
+    font-size: 22px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    line-height: 33px;
+    padding: 0 25px;
+}
+		
 	.video-setion-mobile{
 		display:block;
 	}
