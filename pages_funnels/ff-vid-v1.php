@@ -477,7 +477,7 @@ $_SESSION['secureUrl'] = $secureurl;
 	?>
 
 
-		<header id="headeer">
+		<header id="headeer-top">
 			<div class="logo">
 				<img src="https://funnels.liferenu.com/images/footerlogo.png">
 			</div>
