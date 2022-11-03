@@ -386,7 +386,10 @@ text-align: center;
 	.video-setion{
 		display:block;
 	}
-
+.video-setion-mobile-desktp {
+    width: 86%;
+    margin: 0 auto;
+}
 	@media only screen and (min-width: 320px) and (max-width: 940px) {
 	.desktop-tables {
 		display: none !important;
