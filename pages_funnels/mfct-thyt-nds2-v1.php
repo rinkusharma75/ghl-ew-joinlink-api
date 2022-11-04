@@ -269,7 +269,9 @@ background-color: rgb(96, 96, 96);
 {
     display: none;
 }
-
+.igg-image {
+    width: 250px;
+}
 @media screen and (max-width: 768px) {
 .red-txt {
     color: rgb(255, 20, 0)!important;
@@ -424,10 +426,14 @@ Re: Welcome to The M-Factor</p>
 <p>So today, I want to offer you the ability to test drive THYROZINE, our best-selling thyroid supplement, absolutely free.</p>
 <p>Optimizing your thyroid function is one of the best ways to jump-start your weight loss.</p>
 <p>And nothing does it better than THYROZINE.</p>
+	
+	<div class="text-center">
+<img src="/img/Single-Bottle-thyt-nds2.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image">
+	</div>
 <div class="btn-div mt-5">
     <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
         <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
+        <span class="elButtonMain">Yes, I Want in on the THYROZINE Free Trial</span><br>
         <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
     </div>
     </a>
@@ -436,7 +442,7 @@ Re: Welcome to The M-Factor</p>
     </div>
 <div class=" pt-5">
 <h3 class="text-center">You'll Save On Thyrozine Month After Month</h3>
-<p class="text-left">After the trial period, every month, we’ll send you a new bottle of THYROZINE so you can continue to keep your metabolism revved up without any interruption. The monthly subscription is just $49 plus $4.95 shipping and handling.</p>
+<p class="text-left">After the trial period, every month, we’ll send you a new bottle of THYROZINE so you can continue to keep your metabolism revved up without any interruption. The monthly subscription is just $49 plus $0.00 shipping and handling.</p>
 </div>
 </div>
 <div class="red-text text-center">
@@ -464,8 +470,8 @@ Re: Welcome to The M-Factor</p>
             <div class="btn-div-btm mt-4">
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
                     <div>
-                    <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
+                   <span class="elButtonMain">Yes, I Want in on the THYROZINE Free Trial</span><br>
+                   <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
                 </div>
                 </a>
                <div class="text-center mt-2">
