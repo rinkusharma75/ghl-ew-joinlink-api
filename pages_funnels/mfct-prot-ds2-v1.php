@@ -714,41 +714,36 @@ Re: Welcome to The M-Factor</p>
 		<div class="col-md-6">
 						<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
-							<h3>Donna I </h3>
-							<p>"I love the LIFE RENU Thyrozine it's help curb my appetite and <strong> I've lost 8 pounds so far</strong> using it.
-								Love y'all's products! My new favorite is Thyrozine it's help me shed  inches and pounds" 
+							<h3>Ayesha M </h3>
+							<p>"<strong>I’ve tried so many protein powders where they taste chalky and have an after taste but this one literally
+								tastes like a chocolate milk shake! </strong>It’s so good!! I started adding it to my coffee in the morning 
+								like an iced coffee and it made my morning routine even better. 
+								<br>
+								
+  <strong>     I have IBS and many different kinds of protein powers have made me feel super bloated before, but this one made me feel so good.
+								I didn’t feel any types of acid or bloat going through! </strong>
+								<br>
+								It also helped me use the bathroom so much more! <strong>I lost 2 pounds in 4 days drinking this!</strong>
+								I recommend getting it and also get ready to purchase another one because it’s that freaking tasty 🤩🤩" 
+
+
 							</p>
 						</div>
-						<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
-							<h3> Meredith S</h3>
-							<p>
-"Loving this!!! I added it to my morning routine with Female Factor and I feel it already making a difference towards my fitness goals, <strong> I’m leaner now at 44 then in my early 30s</strong> 
-								. Thank you Life Renu for creating such amazing products! Love this company and there products!"  </p>
-						</div>
+						
 					</div>
 		
 		<div class="col-sm-6">
 			<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
-							<h3> Jana M</h3>
-							<p><strong> "Seriously. This Company!!!</strong> I've become a real skeptic, but I still try things. I originally tried Female Factor and loved it. 
-								I finally decided to try their Thyrozine and I cannot say enough good things about it.
-								The extra pounds are melting away.
-								<br><strong>A week into this, my mood began to change and I was myself again</strong>. Obviously their ingredient blend is spot on to support my thyroid medication. 
-								I'm only close to a month into it and I just LOVE IT."
+							<h3>Nima A</h3>
+							<p>"I’ve been using this protein powder for two weeks, Two times during my workout day and once during my rest day.
+							<strong>	I can tell you that I can see the results, and even my wife noticed some changes in my body</strong>. It gives me more energy without making me heavy in the gym.
+								It’s tasty as well. I mix it with almond milk and water. I love it and will keep using this brand till I get my goal.” 
 							</p>
 						</div>
 			
 						
-						<div class="benefits-box box-paddign">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
-							<h3>Lisa T</h3>
-							<p>
-								“<strong>I am now on the 3rd bottle and have lost 15 pounds</strong>. I do exercise and follow a diet. In 2018, my doctor did some blood work and found a high level of thyroid antibodies.
-								My weight was steadily going up. I am so excited to be losing weight.”
-							</p>
-						</div>
+						
 					</div>
 	</div>
 <div class="red-text text-center">
