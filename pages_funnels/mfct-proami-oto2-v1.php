@@ -331,7 +331,7 @@ background-color: rgb(96, 96, 96);
       border-radius: 4px;
       color: white;
       appearance: none;
-      padding:8px 35px 10px 5px;
+      padding:8px 0px 10px 5px;
       -webkit-appearance: none;
       -moz-appearance: none;
       transition: color 0.3s ease, background-color 0.3s ease, border-bottom-color 0.3s ease;
