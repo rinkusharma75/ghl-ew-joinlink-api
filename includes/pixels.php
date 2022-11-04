@@ -296,7 +296,13 @@ $data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'], 'TsH4P6', $firstNam
         }
                 elseif($FunnelId == 666) {
 $data=klaviyoFrontEndOrderListAdd($_SESSION['contactEmail'], 'TsH4P6', $firstName, $lastName, $phone, true, 'F',  $billingOrderid, $billingExtsku, $salesurl, $billingAddress1, $billingCity, $billingState, $billingZip, $billingCountry);		       
-        }				   
+        }	
+		elseif($FunnelId == 681) {
+maropostAdd($_SESSION['ContactId'], 3);
+        }	
+					   
+			
+					   
 	 else {
             $data=activeCampaignAdd($Email);
         }
