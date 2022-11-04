@@ -709,9 +709,6 @@ Re: Welcome to The M-Factor</p>
 <p>The monthly subscription is just $49 plus $4.95 shipping and handling. </p>
 </div>
 </div>
-<div class="red-text text-center">
-<p>60-day money-back guarantee.</p>
-</div>
 	
 	<div class="row mt-5">
 		<div class="col-md-6">
@@ -754,6 +751,11 @@ Re: Welcome to The M-Factor</p>
 						</div>
 					</div>
 	</div>
+<div class="red-text text-center">
+<p>60-day money-back guarantee.</p>
+</div>
+	
+	
 <div class="yellow-box mt-2">
     <div class="row align-items-center">
    <div class="col-md-3">
