@@ -268,6 +268,32 @@ background-color: rgb(96, 96, 96);
 	{
 		width:350px;
 	}
+	
+	.benefits-box {
+    width: 80%;
+    box-shadow: 0 4px 7px #ccc;
+    margin-bottom: 40px;
+    float: right;
+    margin-right: 1%;
+}
+	.benefits-box img {
+    width: 100%;
+}
+	.benefits-box h3 {
+    padding: 15px;
+    margin: 0;
+    font-size: 22px;
+    color: #b30d6a;
+		text-align: center;
+		    font-weight: bold;
+}
+	.benefits-box p {
+    margin: 0;
+    padding: 0 18px 18px;
+    text-align: center;
+    font-size: 18px;
+}
+	
 @media screen and (max-width: 768px) {
 .red-txt {
     color: rgb(255, 20, 0)!important;
@@ -415,6 +441,35 @@ Re: Welcome to The M-Factor</p>
 <p>Now before you download your book and all of the bonus materials, I did want to share something else with you.</p>
 <p>As I mentioned previously, each formula I described works to optimize a specific hormone.</p>
 <p>That being said, if losing weight is your primary focus, then I highly suggest you try both:</p>
+	
+	<div class="row">
+		<div class="col-md-6">
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
+							<h3>Get a BETTER MID-LIFE</h3>
+							<p>Your change of life doesn't have to mean the end of living! You see, testosterone does a LOT more than just help you burn fat, build lean muscle, explode your energy and resuscitate your sex drive. It actually controls how fast you age, how quickly you heal and how much endurance you have too.</p>
+						</div>
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
+							<h3>Get RIGHT</h3>
+							<p>Daily use can help you "get right" with more energy and a better mood - Keeping your mind, body and spirit young!</p>
+						</div>
+					</div>
+		
+		<div class="col-sm-6">
+						<div class="benefits-box1">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
+							<h3>Get YOUNG</h3>
+							<p>As you age you have two choices. You can get older or live younger. FEMALE FACTOR helps you live younger, lift your mood and regain the energy and desire you had as a young woman.</p>
+						</div>
+						<div class="benefits-box1 box-paddign">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
+							<h3>Get PASSIONATE</h3>
+							<p>It’s time to flip the “on” switch to your metabolism, and the “off” switch to Cortisol which will help you shred fat, improve your sex drive, kick start your energy, and rapidly improve your health.</p>
+						</div>
+					</div>
+	</div>
+	
 <h3 class="mt-4 mb-4 text-center">IGNITE and IGNITE PM</h3>
 	<div class="text-center">
 <img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-0 mb-4 igg-image">
