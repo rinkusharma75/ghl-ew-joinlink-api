@@ -444,7 +444,7 @@ Re: Welcome to The M-Factor</p>
 <p>As I mentioned previously, each formula I described works to optimize a specific hormone.</p>
 <p>That being said, if losing weight is your primary focus, then I highly suggest you try both:</p>
 	
-	<div class="row">
+	<div class="row mt-5">
 		<div class="col-md-6">
 						<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
