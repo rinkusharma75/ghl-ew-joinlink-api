@@ -448,13 +448,18 @@ Re: Welcome to The M-Factor</p>
 		<div class="col-md-6">
 						<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
-							<h3>Get a BETTER MID-LIFE</h3>
-							<p>Your change of life doesn't have to mean the end of living! You see, testosterone does a LOT more than just help you burn fat, build lean muscle, explode your energy and resuscitate your sex drive. It actually controls how fast you age, how quickly you heal and how much endurance you have too.</p>
+							<h3>Zania F</h3>
+							<p>"This works! Loving this product. <strong> I’m already down 16lbs in three weeks </strong> , and I sleep soo much better at night , 
+								and feel completely refreshed in the morning Shipping was super fast too"
+							</p>
 						</div>
 						<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
-							<h3>Get RIGHT</h3>
-							<p>Daily use can help you "get right" with more energy and a better mood - Keeping your mind, body and spirit young!</p>
+							<h3> Teri H</h3>
+							<p>"I have a long history of intermittent insomnia. This worsened after menopause and
+								again after chemo. After trying ignite pm for 3 days, I had better sleep.
+								My sleep scores improved greatly.<strong> I allowed myself  to run out and again my
+								night sweats and troublesome sleep returned. I will not be without again.</strong>” </p>
 						</div>
 					</div>
 		
