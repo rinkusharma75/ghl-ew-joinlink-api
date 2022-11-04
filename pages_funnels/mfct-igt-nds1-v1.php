@@ -429,7 +429,7 @@ Re: Welcome to The M-Factor </p>
     <a class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
         <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+        <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
     </div>
     </a>
 	<div class="text-center mt-2">
