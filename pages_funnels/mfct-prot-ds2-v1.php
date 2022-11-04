@@ -619,7 +619,7 @@ Re: Welcome to The M-Factor</p>
 			 
 		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
         <select name="Fruit" id="sel-opt" class="select-list-cls">
-          <option value="" disabled selected>Choose flavour</option>
+          <option value="" disabled selected>Choose Flavor</option>
           <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
           <option value="Double Chocolate">Double Chocolate</option>
           <option value="Fruity Cereal">Fruity Cereal</option>
@@ -631,12 +631,12 @@ Re: Welcome to The M-Factor</p>
           </svg>
         </div>
       </div>
-	 <div class="err-msg">Please select the flavour</div>
+	 <div class="err-msg">Please select the flavor</div>
 	
 	 <div class= "main-btn btn-0"> 
     <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;">     
     <div>
-        <span class="elButtonMain">Select Your Flavour</span>
+        <span class="elButtonMain">Select Your Flavor</span>
        
     </div>
     </a>
