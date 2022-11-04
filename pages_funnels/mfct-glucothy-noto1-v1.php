@@ -264,7 +264,10 @@ background-color: rgb(96, 96, 96);
 {
     display: none;
 }
-
+.igg-image
+	{
+		width:300px;
+	}
 @media screen and (max-width: 768px) {
 .red-txt {
     color: rgb(255, 20, 0)!important;
@@ -427,7 +430,7 @@ Re: Welcome to The M-Factor<br> </p>
 <p>Along with IGNITE and IGNITE PM, these two formulas help to optimize your metabolism.</p>
 <h3 class="mt-4 mb-4 text-center">Try THYROZINE and GLUCOZINE At 72% Off</h3>
 	<div class="text-center">
-<img src="/img/THYROZINE-and-GLUCOZINE.png" alt="ignite" class="img-fluid mt-4  mb-4 igg-image">
+<img src="/img/THYROZINE-and-GLUCOZINE.png" alt="ignite" class="img-fluid mt-2  mb-4 igg-image">
 	</div>
 	
 <p>Normally $178, Just pay the discounted rate of $49, and you’ll receive a 30-day supply of each. </p>
