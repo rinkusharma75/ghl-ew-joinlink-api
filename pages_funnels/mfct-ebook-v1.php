@@ -964,7 +964,7 @@ $ProdImg1 = CDN . 'https://funnels.liferenu.com/img/m-factor-main-cover.png';
 <div class="container">
 <ul class="bg-black nav justify-content-end py-2">
 <li class="nav-item">
-<a class="nav-link active" aria-current="page" href="#"><b>Need Help?</b> Email Me HERE</a>
+<a class="nav-link active" aria-current="page" href="mailto:help@LIFERENU.com"><b>Need Help?</b> Email Me HERE</a>
 </li>
 </ul>	
 </div>	
