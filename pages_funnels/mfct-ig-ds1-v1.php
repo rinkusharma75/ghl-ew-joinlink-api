@@ -396,7 +396,7 @@ background-color: rgb(96, 96, 96);
     <div class="row">
         <div class="col-md-12">
             <div class="title-info text-center">
-                <h2>I'm Going To Give You The Chance To Try Two Of<br>Our Premium Formula For The Price Of One!</h2>
+                <h2>I'm Going To Give You The Chance To Try Two Of<br>Our Premium Formulas For The Price Of One!</h2>
             </div>
         </div>
     </div>
