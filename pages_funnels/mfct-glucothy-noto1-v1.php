@@ -266,7 +266,7 @@ background-color: rgb(96, 96, 96);
 }
 .igg-image
 	{
-		width:300px;
+		width:350px;
 	}
 @media screen and (max-width: 768px) {
 .red-txt {
