@@ -439,7 +439,7 @@ Re: Welcome to The M-Factor </p>
 <h3>You'll Save On Ignite Month After Month</h3>
 </div>
 <div class="pt-4">
-<p>The monthly subscription is just $49 plus $4.95 shipping and handling.</p>	
+<p>The monthly subscription is just $49 plus $0.00 shipping and handling.</p>	
 </div>
 </div>
 <div class="red-text text-center">
@@ -465,7 +465,7 @@ Re: Welcome to The M-Factor </p>
                 <a class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
                     <div>
                     <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+        <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
                 </div>
                 </a>
               <div class="text-center mt-2">
