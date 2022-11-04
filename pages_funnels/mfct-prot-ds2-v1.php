@@ -682,7 +682,7 @@ Re: Welcome to The M-Factor</p>
         <a href="https://funnels.liferenu.com/news/681/mfct-oc-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
 <div class=" pt-5">
-<h3 class="text-center">You'll Save On Ignite Month After Month</h3>
+<h3 class="text-center">You'll Save On Prolean Month After Month</h3>
 <p>The monthly subscription is just $49 plus $4.95 shipping and handling. </p>
 </div>
 </div>
