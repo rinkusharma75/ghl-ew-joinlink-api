@@ -622,7 +622,7 @@ Re: Welcome to The M-Factor</p>
 		      </div>
 		 <label for="SingleOptionSelector-0" class="dd-label"> Select Flavor    </label>                        
         <select name="Fruit" id="sel-opt1" class="select-list-cls">
-          <option value="" disabled selected>Choose flavour</option>
+          <option value="" disabled selected>Choose Flavor</option>
           <option value="Chocolate Peanut Butter">Chocolate Peanut Butter</option>
           <option value="Vanilla">Vanilla</option>
         </select>
@@ -657,9 +657,9 @@ Re: Welcome to The M-Factor</p>
       </div>
 			</div>
 		</div>
-	 <div class="err-msg">Please select the flavour</div>
+	 <div class="err-msg">Please select the flavor</div>
 	<!----------- CHECKOUT BUTTON START HERE ------------>
-      <div class="main-btn btn-0"> <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;"> Select your flavour </a> </div>
+      <div class="main-btn btn-0"> <a class="btn-cls text-center" id="tmp_button-66319" href="javascript:;"> Select your flavor </a> </div>
       <div class="main-btn btn-1"> <a class="btn-cls text-center" id="tmp_button-66320" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);"> Yes, Add  Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime  To My Cart Now </a> </div>
       <div class="main-btn btn-2"> <a class="btn-cls text-center" id="tmp_button-66321" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);"> Yes, Add  Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade   To My Cart Now </a> </div>
       <div class="main-btn btn-3"> <a class="btn-cls text-center" id="tmp_button-66322" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName2?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg2?>, <?=$PriceASReg?>);"> Yes, Add  Prolean Vanilla & Life Aminos Cherry-Lime  To My Cart Now </a> </div>
