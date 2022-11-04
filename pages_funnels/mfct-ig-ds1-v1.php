@@ -412,6 +412,10 @@ Re: Welcome to The M-Factor</p>
 <p>As I mentioned previously, each formula I described works to optimize a specific hormone.</p>
 <p>That being said, if losing weight is your primary focus, then I highly suggest you try both:</p>
 <h3 class="mt-4 mb-4 text-center">IGNITE and IGNITE PM</h3>
+	<div class="text-center">
+<img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-4 mb-4 igg-image">
+	</div>
+	
 <p>This daytime and nighttime stack is designed to accelerate your metabolism by optimizing the UCP1 protein causing an increase in brown fat and a thermogenic or heat-producing fat-burning response. </p>
 <p>The nighttime formula helps you sleep longer and deeper and helps to regulate Growth Hormone and Cortisol. Two critical hormones for weight loss.</p>
 <p>Right now, as an M-Factor book owner, you’re eligible for a special buy one get one free deal on IGNITE and IGNITE PM. </p>
