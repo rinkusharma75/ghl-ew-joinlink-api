@@ -466,13 +466,20 @@ Re: Welcome to The M-Factor</p>
 		<div class="col-sm-6">
 						<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
-							<h3>Get YOUNG</h3>
-							<p>As you age you have two choices. You can get older or live younger. FEMALE FACTOR helps you live younger, lift your mood and regain the energy and desire you had as a young woman.</p>
+							<h3>Carrie-Ann F </h3>
+							<p>"Hands down the best product for nite time rest! <strong>I’m down with this product 8 pounds !!!</strong>
+								This company is amazing !!! If you have been waiting for “ that product “ to get you going ,the wait is over !!!
+								Order up and SEE results !!!<strong> I love all this company</strong> 👏 The customer services is fantastic! 
+								<strong>The products actually WORK! </strong>Recommend 5 Stars ⭐️ plus !!"
+							</p>
 						</div>
 						<div class="benefits-box box-paddign">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
-							<h3>Get PASSIONATE</h3>
-							<p>It’s time to flip the “on” switch to your metabolism, and the “off” switch to Cortisol which will help you shred fat, improve your sex drive, kick start your energy, and rapidly improve your health.</p>
+							<h3>Linda W </h3>
+							<p>
+								“So glad I did it! You will be too.<strong> The naturopathy practitioner recommended the IGNITE PM </strong>and I had immediate improvement with sleep issues. I no longer take hours to fall Sleep. AND,
+								in 3 weeks without dieting, I have a 3.5 pound weight loss. Both of the benefits are helping with my diabetes aic.”
+							</p>
 						</div>
 					</div>
 	</div>
