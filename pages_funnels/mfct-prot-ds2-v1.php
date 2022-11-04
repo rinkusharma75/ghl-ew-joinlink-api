@@ -436,7 +436,30 @@ top: -100px;
 	}
 	
 	/*--------------dropdown css end here-------------*/
-	
+		.benefits-box {
+    width: 96%;
+    box-shadow: 0 4px 7px #ccc;
+    margin-bottom: 40px;
+    float: right;
+    margin-right: 1%;
+}
+	.benefits-box img {
+    width: 100%;
+}
+	.benefits-box h3 {
+    padding: 15px;
+    margin: 0;
+    font-size: 22px;
+    color: #599039;
+		text-align: center;
+		    font-weight: bold;
+}
+	.benefits-box p {
+    margin: 0;
+    padding: 0 18px 18px;
+    text-align: center;
+    font-size: 18px;
+}
 @media screen and (max-width: 768px) {
 .red-txt {
     color: rgb(255, 20, 0)!important;
@@ -689,6 +712,48 @@ Re: Welcome to The M-Factor</p>
 <div class="red-text text-center">
 <p>60-day money-back guarantee.</p>
 </div>
+	
+	<div class="row mt-5">
+		<div class="col-md-6">
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
+							<h3>Donna I </h3>
+							<p>"I love the LIFE RENU Thyrozine it's help curb my appetite and <strong> I've lost 8 pounds so far</strong> using it.
+								Love y'all's products! My new favorite is Thyrozine it's help me shed  inches and pounds" 
+							</p>
+						</div>
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
+							<h3> Meredith S</h3>
+							<p>
+"Loving this!!! I added it to my morning routine with Female Factor and I feel it already making a difference towards my fitness goals, <strong> I’m leaner now at 44 then in my early 30s</strong> 
+								. Thank you Life Renu for creating such amazing products! Love this company and there products!"  </p>
+						</div>
+					</div>
+		
+		<div class="col-sm-6">
+			<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
+							<h3> Jana M</h3>
+							<p><strong> "Seriously. This Company!!!</strong> I've become a real skeptic, but I still try things. I originally tried Female Factor and loved it. 
+								I finally decided to try their Thyrozine and I cannot say enough good things about it.
+								The extra pounds are melting away.
+								<br><strong>A week into this, my mood began to change and I was myself again</strong>. Obviously their ingredient blend is spot on to support my thyroid medication. 
+								I'm only close to a month into it and I just LOVE IT."
+							</p>
+						</div>
+			
+						
+						<div class="benefits-box box-paddign">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
+							<h3>Lisa T</h3>
+							<p>
+								“<strong>I am now on the 3rd bottle and have lost 15 pounds</strong>. I do exercise and follow a diet. In 2018, my doctor did some blood work and found a high level of thyroid antibodies.
+								My weight was steadily going up. I am so excited to be losing weight.”
+							</p>
+						</div>
+					</div>
+	</div>
 <div class="yellow-box mt-2">
     <div class="row align-items-center">
    <div class="col-md-3">
