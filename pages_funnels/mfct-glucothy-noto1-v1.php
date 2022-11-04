@@ -459,39 +459,39 @@ Re: Welcome to The M-Factor<br> </p>
 		<div class="col-md-6">
 						<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
-							<h3>Carrie-Ann F </h3>
-							<p>"Hands down the best product for nite time rest! <strong>I’m down with this product 8 pounds !!!</strong>
-								This company is amazing !!! If you have been waiting for “ that product “ to get you going ,the wait is over !!!
-								Order up and SEE results !!!<strong> I love all this company</strong> 👏 The customer services is fantastic! 
-								<strong>The products actually WORK! </strong>Recommend 5 Stars ⭐️ plus !!"
+							<h3>Donna I </h3>
+							<p>"I love the LIFE RENU Thyrozine it's help curb my appetite and <strong> I've lost 8 pounds so far</strong> using it.
+								Love y'all's products! My new favorite is Thyrozine it's help me shed  inches and pounds" 
 							</p>
 						</div>
 						<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
-							<h3> Teri H</h3>
-							<p>"I have a long history of intermittent insomnia. This worsened after menopause and
-								again after chemo. After trying ignite pm for 3 days, I had better sleep.
-								My sleep scores improved greatly.<strong> I allowed myself  to run out and again my
-								night sweats and troublesome sleep returned. I will not be without again.</strong>” </p>
+							<h3> Meredith S</h3>
+							<p>
+"Loving this!!! I added it to my morning routine with Female Factor and I feel it already making a difference towards my fitness goals, <strong> I’m leaner now at 44 then in my early 30s</strong> 
+								. Thank you Life Renu for creating such amazing products! Love this company and there products!"  </p>
 						</div>
 					</div>
 		
 		<div class="col-sm-6">
 			<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
-							<h3>Zania F</h3>
-							<p>"This works! Loving this product. <strong> I’m already down 16lbs in three weeks </strong> , and I sleep soo much better at night , 
-								and feel completely refreshed in the morning Shipping was super fast too"
+							<h3> Jana M</h3>
+							<p><strong> "Seriously. This Company!!!</strong> I've become a real skeptic, but I still try things. I originally tried Female Factor and loved it. 
+								I finally decided to try their Thyrozine and I cannot say enough good things about it.
+								The extra pounds are melting away.
+								<br><strong>A week into this, my mood began to change and I was myself again</strong>. Obviously their ingredient blend is spot on to support my thyroid medication. 
+								I'm only close to a month into it and I just LOVE IT."
 							</p>
 						</div>
 			
 						
 						<div class="benefits-box box-paddign">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
-							<h3>Linda W </h3>
+							<h3>Lisa T</h3>
 							<p>
-								“So glad I did it! You will be too.<strong> The naturopathy practitioner recommended the IGNITE PM </strong>and I had immediate improvement with sleep issues. I no longer take hours to fall Sleep. AND,
-								in 3 weeks without dieting, I have a 3.5 pound weight loss. Both of the benefits are helping with my diabetes aic.”
+								“<strong>I am now on the 3rd bottle and have lost 15 pounds</strong>. I do exercise and follow a diet. In 2018, my doctor did some blood work and found a high level of thyroid antibodies.
+								My weight was steadily going up. I am so excited to be losing weight.”
 							</p>
 						</div>
 					</div>
