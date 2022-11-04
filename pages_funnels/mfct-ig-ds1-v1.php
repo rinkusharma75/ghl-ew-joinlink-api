@@ -270,7 +270,7 @@ background-color: rgb(96, 96, 96);
 	}
 	
 	.benefits-box {
-    width: 80%;
+    width: 96%;
     box-shadow: 0 4px 7px #ccc;
     margin-bottom: 40px;
     float: right;
