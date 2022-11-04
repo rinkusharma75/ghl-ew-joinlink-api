@@ -428,7 +428,7 @@ Re: Welcome to The M-Factor</p>
 <p>And nothing does it better than THYROZINE.</p>
 	
 	<div class="text-center">
-<img src="/img/Single-Bottle-thyt-nds2.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image">
+<img src="/img/Single-Bottle-thyt-nds2.webp" alt="ignite" class="img-fluid mt-4  igg-image">
 	</div>
 <div class="btn-div mt-5">
     <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
