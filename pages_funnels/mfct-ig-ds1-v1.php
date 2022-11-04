@@ -513,6 +513,51 @@ Re: Welcome to The M-Factor</p>
 <p>Remember, each bottle retails for $89 Each, so…</p>
 <p>Instead of $178, you’ll pay just $49 for both.</p>
 <p>That’s just $24.50 per bottle. That's a 72% Discount. </p>	
+	
+	
+	<div class="row mt-5">
+		<div class="col-md-6">
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
+							<h3>Carrie-Ann F </h3>
+							<p>"Hands down the best product for nite time rest! <strong>I’m down with this product 8 pounds !!!</strong>
+								This company is amazing !!! If you have been waiting for “ that product “ to get you going ,the wait is over !!!
+								Order up and SEE results !!!<strong> I love all this company</strong> 👏 The customer services is fantastic! 
+								<strong>The products actually WORK! </strong>Recommend 5 Stars ⭐️ plus !!"
+							</p>
+						</div>
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
+							<h3> Teri H</h3>
+							<p>"I have a long history of intermittent insomnia. This worsened after menopause and
+								again after chemo. After trying ignite pm for 3 days, I had better sleep.
+								My sleep scores improved greatly.<strong> I allowed myself  to run out and again my
+								night sweats and troublesome sleep returned. I will not be without again.</strong>” </p>
+						</div>
+					</div>
+		
+		<div class="col-sm-6">
+			<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
+							<h3>Zania F</h3>
+							<p>"This works! Loving this product. <strong> I’m already down 16lbs in three weeks </strong> , and I sleep soo much better at night , 
+								and feel completely refreshed in the morning Shipping was super fast too"
+							</p>
+						</div>
+			
+						
+						<div class="benefits-box box-paddign">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
+							<h3>Linda W </h3>
+							<p>
+								“So glad I did it! You will be too.<strong> The naturopathy practitioner recommended the IGNITE PM </strong>and I had immediate improvement with sleep issues. I no longer take hours to fall Sleep. AND,
+								in 3 weeks without dieting, I have a 3.5 pound weight loss. Both of the benefits are helping with my diabetes aic.”
+							</p>
+						</div>
+					</div>
+	</div>
+	
+	
 </div>
 </div>
 <div class="red-text text-center">
