@@ -268,6 +268,32 @@ background-color: rgb(96, 96, 96);
 	{
 		width:350px;
 	}
+	
+	.benefits-box {
+    width: 96%;
+    box-shadow: 0 4px 7px #ccc;
+    margin-bottom: 40px;
+    float: right;
+    margin-right: 1%;
+}
+	.benefits-box img {
+    width: 100%;
+}
+	.benefits-box h3 {
+    padding: 15px;
+    margin: 0;
+    font-size: 22px;
+    color: #599039;
+		text-align: center;
+		    font-weight: bold;
+}
+	.benefits-box p {
+    margin: 0;
+    padding: 0 18px 18px;
+    text-align: center;
+    font-size: 18px;
+}
+	
 @media screen and (max-width: 768px) {
 .red-txt {
     color: rgb(255, 20, 0)!important;
@@ -428,6 +454,49 @@ Re: Welcome to The M-Factor<br> </p>
 <p>GLUCOZINE helps improve insulin sensitivity and balances blood sugar.</p>
 <p>While THYROZINE works to optimize your thyroid hormones, which help your body convert stored fat into usable energy. </p>
 <p>Along with IGNITE and IGNITE PM, these two formulas help to optimize your metabolism.</p>
+	
+	<div class="row mt-5">
+		<div class="col-md-6">
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
+							<h3>Carrie-Ann F </h3>
+							<p>"Hands down the best product for nite time rest! <strong>I’m down with this product 8 pounds !!!</strong>
+								This company is amazing !!! If you have been waiting for “ that product “ to get you going ,the wait is over !!!
+								Order up and SEE results !!!<strong> I love all this company</strong> 👏 The customer services is fantastic! 
+								<strong>The products actually WORK! </strong>Recommend 5 Stars ⭐️ plus !!"
+							</p>
+						</div>
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
+							<h3> Teri H</h3>
+							<p>"I have a long history of intermittent insomnia. This worsened after menopause and
+								again after chemo. After trying ignite pm for 3 days, I had better sleep.
+								My sleep scores improved greatly.<strong> I allowed myself  to run out and again my
+								night sweats and troublesome sleep returned. I will not be without again.</strong>” </p>
+						</div>
+					</div>
+		
+		<div class="col-sm-6">
+			<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
+							<h3>Zania F</h3>
+							<p>"This works! Loving this product. <strong> I’m already down 16lbs in three weeks </strong> , and I sleep soo much better at night , 
+								and feel completely refreshed in the morning Shipping was super fast too"
+							</p>
+						</div>
+			
+						
+						<div class="benefits-box box-paddign">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
+							<h3>Linda W </h3>
+							<p>
+								“So glad I did it! You will be too.<strong> The naturopathy practitioner recommended the IGNITE PM </strong>and I had immediate improvement with sleep issues. I no longer take hours to fall Sleep. AND,
+								in 3 weeks without dieting, I have a 3.5 pound weight loss. Both of the benefits are helping with my diabetes aic.”
+							</p>
+						</div>
+					</div>
+	</div>
+	
 <h3 class="mt-4 mb-4 text-center">Try THYROZINE and GLUCOZINE At 72% Off</h3>
 	<div class="text-center">
 <img src="/img/THYROZINE-and-GLUCOZINE.png" alt="ignite" class="img-fluid mt-2  mb-4 igg-image">
@@ -447,6 +516,48 @@ Re: Welcome to The M-Factor<br> </p>
 	 <div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-thyt-nds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
+	
+	
+	<div class="row mt-5">
+		<div class="col-md-6">
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
+							<h3>Gilster S </h3>
+							<p>“Great product. I don’t feel jittery after I take it but it gives 
+								me boosts on my workouts.<strong> I’ve already lost 7 pounds on this product and
+								the 1st bottle is not yet finished.</strong>” 
+							</p>
+						</div>
+						<div class="benefits-box box-paddign">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
+							<h3>Stefanie A </h3>
+							<p>
+								"I love this product IGNITE. 
+								<strong>I like the fuel it gives me without the jitters</strong>. I will buy this product again. BUY IT! YOU WILL BE HAPPY!!! I have never had any problems with the shipping.”
+							</p>
+						</div>
+			
+					</div>
+		
+		<div class="col-sm-6">
+			<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
+							<h3>Howard W</h3>
+							<p>“I started using ignite about 7 weeks ago. <strong>I am down 24 lbs</strong>. and feeling increased energy levels. My productivity at work and activity on my days off has increased and I am back up to putting in 5 
+								miles per day on the hiking trails. Looking forward to reaching my weight goal of 195 to 205lbs. Thanks for the great product.”
+							</p>
+						</div>
+			
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
+							<h3> Phil A</h3>
+							<p>“Good stuff. I feel like I have more energy. <strong>I've lost about 5lbs in 2 weeks</strong>. I will be purchasing again.” </p>
+						</div>
+			
+						
+					</div>
+	</div>
+	
 <div class="text-center pt-5">
 <h3>100% Guaranteed</h3>
 </div>
