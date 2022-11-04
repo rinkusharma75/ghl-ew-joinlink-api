@@ -522,18 +522,18 @@ Re: Welcome to The M-Factor<br> </p>
 		<div class="col-md-6">
 						<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
-							<h3>Gilster S </h3>
-							<p>“Great product. I don’t feel jittery after I take it but it gives 
-								me boosts on my workouts.<strong> I’ve already lost 7 pounds on this product and
-								the 1st bottle is not yet finished.</strong>” 
+							<h3>Carrie-Ann F </h3>
+							<p>“This product is AMAZING ! <strong>It’s helped me to be down 9 pounds in 2 weeks!</strong> If you are struggling with your weight, this
+								product is a life saver , it will get your body moving to burn that fat!” 
 							</p>
 						</div>
 						<div class="benefits-box box-paddign">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
-							<h3>Stefanie A </h3>
+							<h3>Janet H </h3>
 							<p>
-								"I love this product IGNITE. 
-								<strong>I like the fuel it gives me without the jitters</strong>. I will buy this product again. BUY IT! YOU WILL BE HAPPY!!! I have never had any problems with the shipping.”
+									
+“Wonderful product.<strong> Well I could tell after about a week, I wasn’t having suger or carb cravings anymore</strong>...love this product...the ingredients are so
+								so healthy for you too...it would cost a fortune to buy all of them separately. Thx”
 							</p>
 						</div>
 			
@@ -542,16 +542,16 @@ Re: Welcome to The M-Factor<br> </p>
 		<div class="col-sm-6">
 			<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
-							<h3>Howard W</h3>
-							<p>“I started using ignite about 7 weeks ago. <strong>I am down 24 lbs</strong>. and feeling increased energy levels. My productivity at work and activity on my days off has increased and I am back up to putting in 5 
-								miles per day on the hiking trails. Looking forward to reaching my weight goal of 195 to 205lbs. Thanks for the great product.”
+							<h3>Sandra C</h3>
+							<p>“You guys are great. It works. I have been hypoglycemic for years and have tried so many things but<strong> this really works.
+								All of your products work</strong>. Female Factor is amazing and Thyrozine. Your products are off the hook.” 
 							</p>
 						</div>
 			
 						<div class="benefits-box">
 							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
-							<h3> Phil A</h3>
-							<p>“Good stuff. I feel like I have more energy. <strong>I've lost about 5lbs in 2 weeks</strong>. I will be purchasing again.” </p>
+							<h3> Mindy L</h3>
+							<p><strong> "Crushes my afternoon snacking!!!</strong> Decreases appetite!!! Improved mood and energy levels without any jitters"  </p>
 						</div>
 			
 						
