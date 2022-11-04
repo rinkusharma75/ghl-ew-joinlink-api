@@ -524,11 +524,15 @@ Re: Welcome to The M-Factor</p>
 								me boosts on my workouts. I’ve already lost 7 pounds on this product and the 1st bottle is not yet finished.” 
 							</p>
 						</div>
-						<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
-							<h3> Phil A</h3>
-							<p>“Good stuff. I feel like I have more energy. I've lost about 5lbs in 2 weeks. I will be purchasing again.” </p>
+						<div class="benefits-box box-paddign">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
+							<h3>Stefanie A </h3>
+							<p>
+								"I love this product IGNITE. 
+								I like the fuel it gives me without the jitters. I will buy this product again. BUY IT! YOU WILL BE HAPPY!!! I have never had any problems with the shipping.”
+							</p>
 						</div>
+			
 					</div>
 		
 		<div class="col-sm-6">
@@ -540,15 +544,13 @@ Re: Welcome to The M-Factor</p>
 							</p>
 						</div>
 			
-						
-						<div class="benefits-box box-paddign">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
-							<h3>Stefanie A </h3>
-							<p>
-								"I love this product IGNITE. 
-								I like the fuel it gives me without the jitters. I will buy this product again. BUY IT! YOU WILL BE HAPPY!!! I have never had any problems with the shipping.”
-							</p>
+						<div class="benefits-box">
+							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
+							<h3> Phil A</h3>
+							<p>“Good stuff. I feel like I have more energy. I've lost about 5lbs in 2 weeks. I will be purchasing again.” </p>
 						</div>
+			
+						
 					</div>
 	</div>
 	
