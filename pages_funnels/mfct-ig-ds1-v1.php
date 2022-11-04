@@ -283,7 +283,7 @@ background-color: rgb(96, 96, 96);
     padding: 15px;
     margin: 0;
     font-size: 22px;
-    color: #b30d6a;
+    color: #599039;
 		text-align: center;
 		    font-weight: bold;
 }
