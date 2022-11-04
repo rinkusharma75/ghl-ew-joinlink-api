@@ -489,7 +489,7 @@ background-color: rgb(0, 0, 0);
     <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
         <div>
         <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
-        <span class="elButtonSub">Clicking this will add $129 to your purchase</span>
+        <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
     </div>
     </a>
     <div class="text-center mt-2">
@@ -524,7 +524,7 @@ background-color: rgb(0, 0, 0);
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
                     <div>
                     <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
-                    <span class="elButtonSub">Clicking this will add $129 to your purchase</span>
+                    <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
                 </div>
                 </a>
               
