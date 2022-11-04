@@ -269,6 +269,10 @@ background-color: rgb(96, 96, 96);
 {
     display: none;
 }
+	.igg-image
+	{
+		width:250px;
+	}
 @media screen and (max-width: 768px) {
 .red-txt {
     color: rgb(255, 20, 0)!important;
@@ -416,7 +420,9 @@ Re: Welcome to The M-Factor </p>
 <h3 class="mt-4 mb-4 text-center">The M-Factor Is That Something</h3>
 <p>Now, because most people DO want to lose weight, it is helpful to get a little jump start in the process. And that’s why I wanted to make you one last offer. An offer so good you won’t want to refuse.</p>
 <p><b>And that offer is a FREE trial of our best-selling fat burner IGNITE.</b> </p>	
-<img src="/img/ignite-trial-image-nds1.webp" alt="ignite" class="img-fluid mt-4 mb-4" />
+	<div class="text-center">
+<img src="/img/ignite-trial-image-nds1.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image" />
+	</div>
 <p>Now, as you’ll soon discover in the pages of the M-Factor, the ingredients in IGNITE are designed to activate UCP1, a protein that stimulates the production of thermogenic or heat-generating brown fat and balances your hunger hormone leptin.</p>
 <p>I am so confident that IGNITE can help you lose weight and kickstart your M-Factor journey that I want you to try it for free. Every month, we’ll send you a new bottle of IGNITE so you can continue to burn off that stubborn body fat without any interruption.</p>
 <div class="btn-div mt-5">
