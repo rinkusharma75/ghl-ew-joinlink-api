@@ -790,7 +790,7 @@ Re: Welcome to The M-Factor</p>
 
 <script>
     localStorage.removeItem('otodown');
-var x = document.cookie; 
+    var x = document.cookie; 
 	 
   var amount = <?php echo $_SESSION['Total'];?>;
   //alert(x);
@@ -814,30 +814,30 @@ var x = document.cookie;
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfctmLdownsell2Offer',
- 'firstorder': amount
+ 'down2price': amount
  });  
  </script>
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "49.00" );
+localStorage.setItem('tzoto1' , "53.95" );
 });
   </script>
 
 <script>
   $('#tmp_button-66321').click(function(){
-localStorage.setItem('tzoto1' , "49.00" );
+localStorage.setItem('tzoto1' , "59.95" );
 });
   </script>
 
 <script>
   $('#tmp_button-66322').click(function(){
-localStorage.setItem('tzoto1' , "49.00" );
+localStorage.setItem('tzoto1' , "53.95" );
 });
   </script>
 <script>
   $('#tmp_button-66323').click(function(){
-localStorage.setItem('tzoto1' , "49.00" );
+localStorage.setItem('tzoto1' , "53.95" );
 });
   </script>
 
