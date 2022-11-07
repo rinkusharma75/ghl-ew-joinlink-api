@@ -738,7 +738,7 @@ var x = document.cookie;
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfctmLcrosssellOffer',
- 'firstorder': amount
+ 'price': amount
  });  
  </script>
 
