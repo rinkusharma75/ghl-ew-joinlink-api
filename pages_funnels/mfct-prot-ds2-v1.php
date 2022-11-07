@@ -813,20 +813,31 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'mfmLCoreOffer',
+ 'event': 'mfctmLdownsell2Offer',
  'firstorder': amount
  });  
  </script>
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('tzoto1' , "49.00" );
 });
   </script>
 
 <script>
-  $('#button-92757').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+  $('#tmp_button-66321').click(function(){
+localStorage.setItem('tzoto1' , "49.00" );
+});
+  </script>
+
+<script>
+  $('#tmp_button-66322').click(function(){
+localStorage.setItem('tzoto1' , "49.00" );
+});
+  </script>
+<script>
+  $('#tmp_button-66323').click(function(){
+localStorage.setItem('tzoto1' , "49.00" );
 });
   </script>
 
