@@ -475,24 +475,26 @@ Re: Welcome to The M-Factor</p>
 	<div class="row mt-5">
 		<div class="col-md-6">
 						<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
+							<img src="/img/testi-doona.png">
 							<h3>Donna I </h3>
 							<p>"I love the LIFE RENU Thyrozine it's help curb my appetite and <strong> I've lost 8 pounds so far</strong> using it.
 								Love y'all's products! My new favorite is Thyrozine it's help me shed  inches and pounds" 
 							</p>
 						</div>
-						<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
-							<h3> Meredith S</h3>
+			<div class="benefits-box box-paddign">
+							<img src="/img/testi-lisa.png">
+							<h3>Lisa T</h3>
 							<p>
-"Loving this!!! I added it to my morning routine with Female Factor and I feel it already making a difference towards my fitness goals, <strong> I’m leaner now at 44 then in my early 30s</strong> 
-								. Thank you Life Renu for creating such amazing products! Love this company and there products!"  </p>
+								“<strong>I am now on the 3rd bottle and have lost 15 pounds</strong>. I do exercise and follow a diet. In 2018, my doctor did some blood work and found a high level of thyroid antibodies.
+								My weight was steadily going up. I am so excited to be losing weight.”
+							</p>
 						</div>
+						
 					</div>
 		
 		<div class="col-sm-6">
 			<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
+							<img src="/img/testi-jana.png">
 							<h3> Jana M</h3>
 							<p><strong> "Seriously. This Company!!!</strong> I've become a real skeptic, but I still try things. I originally tried Female Factor and loved it. 
 								I finally decided to try their Thyrozine and I cannot say enough good things about it.
@@ -501,16 +503,15 @@ Re: Welcome to The M-Factor</p>
 								I'm only close to a month into it and I just LOVE IT."
 							</p>
 						</div>
-			
-						
-						<div class="benefits-box box-paddign">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
-							<h3>Lisa T</h3>
+			<div class="benefits-box">
+							<img src="/img/testi-Meredith.png">
+							<h3> Meredith S</h3>
 							<p>
-								“<strong>I am now on the 3rd bottle and have lost 15 pounds</strong>. I do exercise and follow a diet. In 2018, my doctor did some blood work and found a high level of thyroid antibodies.
-								My weight was steadily going up. I am so excited to be losing weight.”
-							</p>
+"Loving this!!! I added it to my morning routine with Female Factor and I feel it already making a difference towards my fitness goals, <strong> I’m leaner now at 44 then in my early 30s</strong> 
+								. Thank you Life Renu for creating such amazing products! Love this company and there products!"  </p>
 						</div>
+						
+						
 					</div>
 	</div>
 	
