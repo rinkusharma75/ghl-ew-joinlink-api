@@ -772,32 +772,23 @@ Re: Welcome to The M-Factor</p>
   
     <!---------------- //SECTION : 2----------------->
 
-<script>
-  //  localStorage.removeItem('otodown');
-var x = document.cookie; 
-	 
-  var amount = <?php echo $_SESSION['Total'];?>;
-  //alert(x);
-//var amount = Cookies.get('my_order_value3');
-//var amount1 = parseFloat(amount)
-//amount = amount.replace("$","");
-//alert(amount);
-   //var g = getCookie("my_order_value2"); 
-   //var amount = d.substring(4, 7);
-
-  //$('input[name=custom_type]').val(amount1);
-  console.log(amount);
- //console.log(sto);
-</script>
-
 
 <script>
+ window.dataLayer = window.dataLayer || [];
+ window.dataLayer.push({
+ 'event': 'mfctmLupsellOffer',
+ 'otoprice': amount
+ });  
+ </script>
+
+
+<!-- <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfctmLcrosssellOffer',
  'price': amount
  });  
- </script>
+ </script> -->
 
 <script>
   $('#tmp_button-66320').click(function(){
