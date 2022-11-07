@@ -773,7 +773,7 @@ Re: Welcome to The M-Factor</p>
     <!---------------- //SECTION : 2----------------->
 
 <script>
-    localStorage.removeItem('otodown');
+  //  localStorage.removeItem('otodown');
 var x = document.cookie; 
 	 
   var amount = <?php echo $_SESSION['Total'];?>;
@@ -790,9 +790,6 @@ var x = document.cookie;
  //console.log(sto);
 </script>
 
-<script>
-
-</script>
 
 <script>
  window.dataLayer = window.dataLayer || [];
@@ -804,26 +801,29 @@ var x = document.cookie;
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "59.00" );
+localStorage.setItem('proamiup2' , "59.00" );
 });
   </script>
 <script>
   $('#tmp_button-66321').click(function(){
-localStorage.setItem('tzoto1' , "59.00" );
+localStorage.setItem('proamiup2' , "59.00" );
 });
   </script>
 <script>
   $('#tmp_button-66322').click(function(){
-localStorage.setItem('tzoto1' , "59.00" );
+localStorage.setItem('proamiup2' , "59.00" );
 });
   </script>
 <script>
   $('#tmp_button-66323').click(function(){
-localStorage.setItem('tzoto1' , "59.00" );
+localStorage.setItem('proamiup2' , "59.00" );
 });
   </script>
 
 
+<script>
+  localStorage.removeItem('vipboto1');
+</script>
 
 
 
