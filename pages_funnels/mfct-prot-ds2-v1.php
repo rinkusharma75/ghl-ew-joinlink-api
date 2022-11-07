@@ -713,7 +713,7 @@ Re: Welcome to The M-Factor</p>
 	<div class="row mt-5">
 		<div class="col-md-6">
 						<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
+							<img src="/img/testi-ayesha.png">
 							<h3>Ayesha M </h3>
 							<p>"<strong>I’ve tried so many protein powders where they taste chalky and have an after taste but this one literally
 								tastes like a chocolate milk shake! </strong>It’s so good!! I started adding it to my coffee in the morning 
@@ -734,7 +734,7 @@ Re: Welcome to The M-Factor</p>
 		
 		<div class="col-sm-6">
 			<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
+							<img src="/img/testi-nima.png">
 							<h3>Nima A</h3>
 							<p>"I’ve been using this protein powder for two weeks, Two times during my workout day and once during my rest day.
 							<strong>	I can tell you that I can see the results, and even my wife noticed some changes in my body</strong>. It gives me more energy without making me heavy in the gym.
