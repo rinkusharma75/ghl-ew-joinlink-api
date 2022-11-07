@@ -1,3 +1,14 @@
+<?php 
+$uturl = $_SERVER['REQUEST_URI'];
+
+$utmvarurl = substr($uturl, strrpos($uturl, '?' )+1)."\n";
+
+
+if(strpos($uturl, '?') !== false){
+ $utmvar = $utmvarurl;
+} else{
+    $utmvar = '1';
+}?>
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
 <style>
