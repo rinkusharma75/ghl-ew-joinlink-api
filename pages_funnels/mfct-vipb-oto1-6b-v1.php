@@ -575,13 +575,13 @@ background-color: rgb(0, 0, 0);
  //console.log(sto);
 </script>
 
-<!-- <script>
+<script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'mfctmLupsellOffer',
- 'otoprice': amount
+ 'event': 'mfctmLCoreOffer',
+ 'firstorder': amount
  });  
- </script> -->
+ </script>
 
 <script>
   $('#tmp_button-66320').click(function(){
