@@ -2563,27 +2563,9 @@ $(document).ready(function() {
 });	
 </script>
 	
-	<script>
-    localStorage.removeItem('otodown');
-var x = document.cookie; 
-	 
-  var amount = <?php echo $_SESSION['Total'];?>;
-  //alert(x);
-//var amount = Cookies.get('my_order_value3');
-//var amount1 = parseFloat(amount)
-//amount = amount.replace("$","");
-//alert(amount);
-   //var g = getCookie("my_order_value2"); 
-   //var amount = d.substring(4, 7);
+	
 
-  //$('input[name=custom_type]').val(amount1);
-  console.log(amount);
- //console.log(sto);
-</script>
 
-<script>
-
-</script>
 
 <script>
  window.dataLayer = window.dataLayer || [];
@@ -2595,7 +2577,7 @@ var x = document.cookie;
 
 <script>
   $('#btn-submit-frm').click(function(){
-localStorage.setItem('ffoto1' , "5.00" );
+localStorage.setItem('mfoffer' , "5.00" );
 });
   </script>
 
