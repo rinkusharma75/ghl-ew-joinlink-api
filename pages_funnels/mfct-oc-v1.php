@@ -661,7 +661,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		
 	<script>
 
-var getvaluecrs = localStorage.getItem("ffoto3price")
+var getvaluecrs = localStorage.getItem("proamiup2")
 
 
   console.log(getvaluecrs);
@@ -670,18 +670,18 @@ var getvaluecrs = localStorage.getItem("ffoto3price")
 	if(getvaluecrs != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'fffMoto3Offer',
- 'oto3price': getvaluecrs
+ 'event': 'mfctmLcrosssellOffer',
+ 'price': getvaluecrs
  });
 	 }
 	
-	  var getotodownnew = localStorage.getItem("ffdown3price")
+	  var getotodownnew = localStorage.getItem("protds2")
     console.log(getotodownnew);
     if (getotodown != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
             'event': 'fffMdownsell3Offer',
-            'down3price': getotodownnew
+            'down2price': getotodownnew
         });
     }
 
