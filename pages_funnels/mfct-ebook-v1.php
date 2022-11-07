@@ -2579,7 +2579,7 @@ $(document).ready(function() {
   $('#btn-submit-frm').click(function(){
 localStorage.setItem('mfoffer' , "5.00" );
 });
-  </script>
+ </script>
 
 
 
