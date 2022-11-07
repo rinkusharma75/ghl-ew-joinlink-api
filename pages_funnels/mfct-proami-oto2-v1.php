@@ -813,7 +813,22 @@ localStorage.setItem('proamiup2' , "59.00" );
 
 
 <script>
-  localStorage.removeItem('vipboto1');
+    var getoto1 = localStorage.getItem("vipboto1")
+    console.log(getoto1);
+    if (getoto1 != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'mfctmLupsellOffer',
+            'otoprice': getoto1
+        });
+	    
+	    else {
+	
+		false;
+		
+	};
+    }
+
 </script>
 
 
