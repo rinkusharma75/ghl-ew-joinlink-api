@@ -442,7 +442,30 @@ background-color: rgb(96, 96, 96);
 	}
 	
 	/*--------------dropdown css end here-------------*/
-	
+			.benefits-box {
+    width: 96%;
+    box-shadow: 0 4px 7px #ccc;
+    margin-bottom: 40px;
+    float: right;
+    margin-right: 1%;
+}
+	.benefits-box img {
+    width: 100%;
+}
+	.benefits-box h3 {
+    padding: 15px;
+    margin: 0;
+    font-size: 22px;
+    color: #599039;
+		text-align: center;
+		    font-weight: bold;
+}
+	.benefits-box p {
+    margin: 0;
+    padding: 0 18px 18px;
+    text-align: center;
+    font-size: 18px;
+}
 @media screen and (max-width: 768px) {
 .red-txt {
     color: rgb(255, 20, 0)!important;
