@@ -557,7 +557,7 @@ background-color: rgb(0, 0, 0);
   
     <!---------------- //SECTION : 2----------------->
 
-<script>
+ <script>
     localStorage.removeItem('otodown');
 var x = document.cookie; 
 	 
@@ -576,10 +576,6 @@ var x = document.cookie;
 </script>
 
 <script>
-
-</script>
-
-<script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfctmLupsellOffer',
@@ -589,14 +585,14 @@ var x = document.cookie;
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "129.00" );
+localStorage.setItem('vipboto1' , "129.00" );
 });
   </script>
 
 <script>
   $('#tmp_button-66321').click(function(){
-localStorage.setItem('tzoto1' , "129.00" );
-});
+   localStorage.setItem('vipboto1' , "129.00" );
+  });
   </script>
 
 
