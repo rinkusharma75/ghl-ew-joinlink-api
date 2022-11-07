@@ -458,14 +458,14 @@ Re: Welcome to The M-Factor<br> </p>
 	<div class="row mt-5">
 		<div class="col-md-6">
 						<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
+							<img src="/img/testi-doona.png">
 							<h3>Donna I </h3>
 							<p>"I love the LIFE RENU Thyrozine it's help curb my appetite and <strong> I've lost 8 pounds so far</strong> using it.
 								Love y'all's products! My new favorite is Thyrozine it's help me shed  inches and pounds" 
 							</p>
 						</div>
 						<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
+							<img src="/img/testi-Meredith.png">
 							<h3> Meredith S</h3>
 							<p>
 "Loving this!!! I added it to my morning routine with Female Factor and I feel it already making a difference towards my fitness goals, <strong> I’m leaner now at 44 then in my early 30s</strong> 
@@ -475,7 +475,7 @@ Re: Welcome to The M-Factor<br> </p>
 		
 		<div class="col-sm-6">
 			<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
+							<img src="/img/testi-jana.png">
 							<h3> Jana M</h3>
 							<p><strong> "Seriously. This Company!!!</strong> I've become a real skeptic, but I still try things. I originally tried Female Factor and loved it. 
 								I finally decided to try their Thyrozine and I cannot say enough good things about it.
@@ -487,7 +487,7 @@ Re: Welcome to The M-Factor<br> </p>
 			
 						
 						<div class="benefits-box box-paddign">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
+							<img src="/img/testi-lisa.png">
 							<h3>Lisa T</h3>
 							<p>
 								“<strong>I am now on the 3rd bottle and have lost 15 pounds</strong>. I do exercise and follow a diet. In 2018, my doctor did some blood work and found a high level of thyroid antibodies.
@@ -521,14 +521,14 @@ Re: Welcome to The M-Factor<br> </p>
 	<div class="row mt-5">
 		<div class="col-md-6">
 						<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/2_2fa917c0-70a6-4fcd-973b-83bf01911ec8.png?v=1608205999">
+							<img src="/img/testi-carrie-ann.png">
 							<h3>Carrie-Ann F </h3>
 							<p>“This product is AMAZING ! <strong>It’s helped me to be down 9 pounds in 2 weeks!</strong> If you are struggling with your weight, this
 								product is a life saver , it will get your body moving to burn that fat!” 
 							</p>
 						</div>
 						<div class="benefits-box box-paddign">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/4_8b44bb18-f084-4963-89e8-c921fc9db9b2.png?v=1608206002">
+							<img src="/img/testi-janet.png">
 							<h3>Janet H </h3>
 							<p>
 									
@@ -541,7 +541,7 @@ Re: Welcome to The M-Factor<br> </p>
 		
 		<div class="col-sm-6">
 			<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/1_a9c3f0b2-6ce6-42c4-9369-bfecec027165.png?v=1608205999">
+							<img src="/img/testi-sandra.png">
 							<h3>Sandra C</h3>
 							<p>“You guys are great. It works. I have been hypoglycemic for years and have tried so many things but<strong> this really works.
 								All of your products work</strong>. Female Factor is amazing and Thyrozine. Your products are off the hook.” 
@@ -549,7 +549,7 @@ Re: Welcome to The M-Factor<br> </p>
 						</div>
 			
 						<div class="benefits-box">
-							<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/3_b9cf252e-e53a-4d61-bdf9-2b8035380ece.png?v=1608206002">
+							<img src="/img/testi-mindy.png">
 							<h3> Mindy L</h3>
 							<p><strong> "Crushes my afternoon snacking!!!</strong> Decreases appetite!!! Improved mood and energy levels without any jitters"  </p>
 						</div>
