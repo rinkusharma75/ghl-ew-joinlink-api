@@ -528,15 +528,13 @@ Re: Welcome to The M-Factor<br> </p>
 								product is a life saver , it will get your body moving to burn that fat!” 
 							</p>
 						</div>
-						<div class="benefits-box box-paddign">
-							<img src="/img/testi-janet.png">
-							<h3>Janet H </h3>
-							<p>
-									
-“Wonderful product.<strong> Well I could tell after about a week, I wasn’t having suger or carb cravings anymore</strong>...love this product...the ingredients are so
-								so healthy for you too...it would cost a fortune to buy all of them separately. Thx”
-							</p>
+			<div class="benefits-box">
+							<img src="/img/testi-mindy.png">
+							<h3> Mindy L</h3>
+							<p><strong> "Crushes my afternoon snacking!!!</strong> Decreases appetite!!! Improved mood and energy levels without any jitters"  </p>
 						</div>
+			
+						
 			
 					</div>
 		
@@ -549,12 +547,16 @@ Re: Welcome to The M-Factor<br> </p>
 							</p>
 						</div>
 			
-						<div class="benefits-box">
-							<img src="/img/testi-mindy.png">
-							<h3> Mindy L</h3>
-							<p><strong> "Crushes my afternoon snacking!!!</strong> Decreases appetite!!! Improved mood and energy levels without any jitters"  </p>
+						
+			<div class="benefits-box box-paddign">
+							<img src="/img/testi-janet.png">
+							<h3>Janet H </h3>
+							<p>
+									
+“Wonderful product.<strong> Well I could tell after about a week, I wasn’t having suger or carb cravings anymore</strong>...love this product...the ingredients are so
+								so healthy for you too...it would cost a fortune to buy all of them separately. Thx”
+							</p>
 						</div>
-			
 						
 					</div>
 	</div>
