@@ -464,13 +464,15 @@ Re: Welcome to The M-Factor<br> </p>
 								Love y'all's products! My new favorite is Thyrozine it's help me shed  inches and pounds" 
 							</p>
 						</div>
-						<div class="benefits-box">
-							<img src="/img/testi-Meredith.png">
-							<h3> Meredith S</h3>
+			<div class="benefits-box box-paddign">
+							<img src="/img/testi-lisa.png">
+							<h3>Lisa T</h3>
 							<p>
-"Loving this!!! I added it to my morning routine with Female Factor and I feel it already making a difference towards my fitness goals, <strong> I’m leaner now at 44 then in my early 30s</strong> 
-								. Thank you Life Renu for creating such amazing products! Love this company and there products!"  </p>
+								“<strong>I am now on the 3rd bottle and have lost 15 pounds</strong>. I do exercise and follow a diet. In 2018, my doctor did some blood work and found a high level of thyroid antibodies.
+								My weight was steadily going up. I am so excited to be losing weight.”
+							</p>
 						</div>
+						
 					</div>
 		
 		<div class="col-sm-6">
@@ -484,16 +486,15 @@ Re: Welcome to The M-Factor<br> </p>
 								I'm only close to a month into it and I just LOVE IT."
 							</p>
 						</div>
-			
-						
-						<div class="benefits-box box-paddign">
-							<img src="/img/testi-lisa.png">
-							<h3>Lisa T</h3>
+			<div class="benefits-box">
+							<img src="/img/testi-Meredith.png">
+							<h3> Meredith S</h3>
 							<p>
-								“<strong>I am now on the 3rd bottle and have lost 15 pounds</strong>. I do exercise and follow a diet. In 2018, my doctor did some blood work and found a high level of thyroid antibodies.
-								My weight was steadily going up. I am so excited to be losing weight.”
-							</p>
+"Loving this!!! I added it to my morning routine with Female Factor and I feel it already making a difference towards my fitness goals, <strong> I’m leaner now at 44 then in my early 30s</strong> 
+								. Thank you Life Renu for creating such amazing products! Love this company and there products!"  </p>
 						</div>
+						
+						
 					</div>
 	</div>
 	
