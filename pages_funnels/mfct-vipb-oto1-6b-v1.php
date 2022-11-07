@@ -558,8 +558,8 @@ background-color: rgb(0, 0, 0);
     <!---------------- //SECTION : 2----------------->
 
  <script>
-    localStorage.removeItem('otodown');
-var x = document.cookie; 
+   localStorage.removeItem('mfoffer');
+   var x = document.cookie; 
 	 
   var amount = <?php echo $_SESSION['Total'];?>;
   //alert(x);
