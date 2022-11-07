@@ -1404,32 +1404,32 @@ $(document).ready(function () {
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('Male Factor 3 Bottles ');
+$productnames3=array('Female Factor 3 Bottles');
 $sku3=array('FEMALE-FACTOR');
 $price3=array(39.00);
 $qty3=array(3);
 $shipping3=array(0);
 $subscription3=array(0);
 $monthly3=array(117);
-$ProdImg3 ='https://images.clickfunnels.com/c8/01636b469e4a6bbc7f70091753b97d/3-male-Bottles-2nd-variation.png';
+$ProdImg3 ='https://images.clickfunnels.com/f5/390eeaf9484db4adace7d132659d1a/3-bottles-copy-2nd-variaon-.png';
 
-	$productnames6=array('Male Factor 6 Bottles');
+$productnames6=array('Female Factor 6 Bottles');
 $sku6=array('FEMALE-FACTOR');
 $price6=array(29.00);
 $qty6=array(6);
 $shipping6=array(0);
 $subscription6=array(0);
 $monthly6=array(174);
-$ProdImg6 = 'https://images.clickfunnels.com/0c/0d8c1476fd46cbb10352f48167b878/6-male-bottle-.png';
+$ProdImg6 = 'https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png';
 
-$productnames1=array('Male Factor 1 Bottles');
+$productnames1=array('Female Factor 1 Bottle');
 $sku1=array('FEMALE-FACTOR');
 $price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Single_bottle_131d0756-566b-4ba2-b87e-27e40aa9ca5c.png?v=1607087487g';
+$ProdImg1 = 'https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png';
 $_SESSION['secureUrl'] = 'https://secure.liferenu.com/ff-nw-co-v5';
 
 $uturl = $_SERVER['REQUEST_URI'];
