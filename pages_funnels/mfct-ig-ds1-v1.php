@@ -641,7 +641,7 @@ var x = document.cookie;
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfctmLdownsellOffer',
- 'firstorder': amount
+ 'downprice': amount
  });  
  </script>
 
