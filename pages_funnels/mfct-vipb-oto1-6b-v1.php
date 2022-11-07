@@ -583,7 +583,7 @@ var x = document.cookie;
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfctmLupsellOffer',
- 'firstorder': amount
+ 'otoprice': amount
  });  
  </script>
 
