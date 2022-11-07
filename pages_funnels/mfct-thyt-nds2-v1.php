@@ -459,7 +459,7 @@ Re: Welcome to The M-Factor</p>
 <img src="/img/Single-Bottle-thyt-nds2.png" alt="ignite" class="img-fluid mt-4  igg-image">
 	</div>
 <div class="btn-div mt-5">
-    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
+    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66320">
         <div>
         <span class="elButtonMain">Yes, I Want in on the THYROZINE Free Trial</span><br>
         <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
@@ -541,7 +541,7 @@ Re: Welcome to The M-Factor</p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
-                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
+                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
                     <div>
                    <span class="elButtonMain">Yes, I Want in on the THYROZINE Free Trial</span><br>
                    <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
@@ -601,20 +601,20 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'mfmLCoreOffer',
+ 'event': 'mfctmLdownsell3Offer',
  'firstorder': amount
  });  
  </script>
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('tzoto1' , "0.00" );
 });
   </script>
 
 <script>
-  $('#button-92757').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+  $('#tmp_button-66321').click(function(){
+localStorage.setItem('tzoto1' , "0.00" );
 });
   </script>
 
