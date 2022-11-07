@@ -486,7 +486,7 @@ background-color: rgb(0, 0, 0);
 <p>When you say yes to the VIP Metabolic Bundle, you’ll receive all five M-Factor formulas delivered right to your door each month for 70% off the individual bottle price. And the results are going to blow your mind.</p>
 
 <div class="btn-div mt-5">
-    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
+    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66320">
         <div>
         <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
         <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
@@ -521,7 +521,7 @@ background-color: rgb(0, 0, 0);
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
-                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
+                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
                     <div>
                     <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
                     <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
@@ -582,20 +582,20 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'mfmLCoreOffer',
+ 'event': 'mfctmLupsellOffer',
  'firstorder': amount
  });  
  </script>
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('tzoto1' , "129.00" );
 });
   </script>
 
 <script>
-  $('#button-92757').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+  $('#tmp_button-66321').click(function(){
+localStorage.setItem('tzoto1' , "129.00" );
 });
   </script>
 
