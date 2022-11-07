@@ -525,14 +525,12 @@ Re: Welcome to The M-Factor</p>
 								the 1st bottle is not yet finished.</strong>” 
 							</p>
 						</div>
-						<div class="benefits-box box-paddign">
-							<img src="/img/testi-Stefanie.png">
-							<h3>Stefanie A </h3>
-							<p>
-								"I love this product IGNITE. 
-								<strong>I like the fuel it gives me without the jitters</strong>. I will buy this product again. BUY IT! YOU WILL BE HAPPY!!! I have never had any problems with the shipping.”
-							</p>
+			<div class="benefits-box">
+							<img src="/img/testi-phil.png">
+							<h3> Phil A</h3>
+							<p>“Good stuff. I feel like I have more energy. <strong>I've lost about 5lbs in 2 weeks</strong>. I will be purchasing again.” </p>
 						</div>
+						
 			
 					</div>
 		
@@ -545,11 +543,16 @@ Re: Welcome to The M-Factor</p>
 							</p>
 						</div>
 			
-						<div class="benefits-box">
-							<img src="/img/testi-phil.png">
-							<h3> Phil A</h3>
-							<p>“Good stuff. I feel like I have more energy. <strong>I've lost about 5lbs in 2 weeks</strong>. I will be purchasing again.” </p>
+						
+			<div class="benefits-box box-paddign">
+							<img src="/img/testi-Stefanie.png">
+							<h3>Stefanie A </h3>
+							<p>
+								"I love this product IGNITE. 
+								<strong>I like the fuel it gives me without the jitters</strong>. I will buy this product again. BUY IT! YOU WILL BE HAPPY!!! I have never had any problems with the shipping.”
+							</p>
 						</div>
+			
 			
 						
 					</div>
