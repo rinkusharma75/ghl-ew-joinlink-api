@@ -507,7 +507,7 @@ Re: Welcome to The M-Factor<br> </p>
 <p>That’s two great fat-burning products for the price of one. This is the only time you’ll see this one-time offer. If you leave this page and decide to buy it later, it will be at the regular price. </p>
 <p>Click the button below, and we’ll add those to your order.</p>
 <div class="btn-div mt-5">
-    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)"> 
+    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66320"> 
         <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $49 to your order</span>
@@ -584,7 +584,7 @@ Re: Welcome to The M-Factor<br> </p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
-                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
+                <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
                     <div>
                     <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $49 to your order</span>
@@ -643,20 +643,20 @@ var x = document.cookie;
 <script>
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
- 'event': 'mfmLCoreOffer',
+ 'event': 'mfctmLoto3Offer',
  'firstorder': amount
  });  
  </script>
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('tzoto1' , "49.00" );
 });
   </script>
 
 <script>
-  $('#button-92757').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+  $('#tmp_button-66321').click(function(){
+localStorage.setItem('tzoto1' , "49.00" );
 });
   </script>
 
