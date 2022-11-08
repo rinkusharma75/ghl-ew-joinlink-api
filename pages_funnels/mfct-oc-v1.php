@@ -136,7 +136,7 @@
 }
 	.thank-heading h1
 	{
-		font-size:50px;
+		font-size:50px !important;
 	}
 	
 	.down-all-link {
