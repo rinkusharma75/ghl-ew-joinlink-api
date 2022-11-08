@@ -66,6 +66,10 @@
 .video-setion-mobile {
     display: none;
 }
+	.bonus-down
+	{
+		    margin-top: 50px;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
 .video-setion-mobile {
@@ -476,7 +480,7 @@
 					
 					
 					<!-- DOWNLOAD SECTION --->
-					<div class="thanku-section">
+					<div class="thanku-section bonus-down">
 			  <div class="thank-heading">
 				  <h1>Download Bounus</h1>
 				  <p>Download Here all Bounus PDF's</p>
