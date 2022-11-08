@@ -81,7 +81,7 @@ p {
 <section class="bg">
 <div class="container">
 <div class="text-center pt-5 pb-5">
-<img src="/img/ty-liferenu-logo.svg" alt="LIFERENU" title="LIFERENU" class="img-fluid">
+<img src="img/lr-white-logo-new.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
 </div>
 <div class="bg-green">
 <h4>BOOK A FREE CONSULTATION</h4>
