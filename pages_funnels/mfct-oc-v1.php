@@ -632,7 +632,7 @@
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
 						 <div class="d-box">
-							 <img src="/img/thanku-mfactor.jpg"  />
+							 <img src="/img/all-downlads.png"  />
 							
 						   </div>
 					   </div>
