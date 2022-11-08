@@ -609,18 +609,11 @@
 							 </div>
 						   </div>
 					   </div>
-					    <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#">  <img src="/img/all-downlads.png"  /></a>
-							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download all files at once </a>
-							 </div>
-						   </div>
-					   </div>
+					    
 					   
-					   <div class="col-md-12 text-center mb-4">
+					<!--   <div class="col-md-12 text-center mb-4">
 						   <a  href="#" class="down-all-link">Click here to all download the bonus </a>
-					   </div>
+					   </div> -->
 					   
 					   
 						</div>
