@@ -88,6 +88,23 @@
 	.down-link:hover {
 		background: linear-gradient(74.29deg, #599039 5.84%, rgba(118, 164, 92, 0.78) 50.9%, rgb(99, 200, 42) 95.96%);
 	}
+	
+	.down-all-link {
+    background: #599039;
+    display: inline-block;
+    width: 100%;
+    color: #fff !important;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 5px;
+    text-decoration: none !important;
+}
+	.down-all-link:hover {
+		background: linear-gradient(74.29deg, #599039 5.84%, rgba(118, 164, 92, 0.78) 50.9%, rgb(99, 200, 42) 95.96%);
+	}
+	
+	
+	
 	.d-box
 	{
     box-shadow: 0 1px 5px rgb(0 0 0 / 20%);
@@ -582,6 +599,10 @@
 								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
 						   </div>
+					   </div>
+					   
+					   <div class="col-md-12">
+						   <a  href="#" class="down-all-link">Click Here Download All PDF </a>
 					   </div>
 					   
 					   
