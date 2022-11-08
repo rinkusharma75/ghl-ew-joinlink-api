@@ -620,49 +620,47 @@ Re: Welcome to The M-Factor<br> </p>
         </div>
     </footer>
   
-    <!---------------- //SECTION : 2----------------->
-<script>
-    localStorage.removeItem('otodown');
-var x = document.cookie; 
-	 
-  var amount = <?php echo $_SESSION['Total'];?>;
-  //alert(x);
-//var amount = Cookies.get('my_order_value3');
-//var amount1 = parseFloat(amount)
-//amount = amount.replace("$","");
-//alert(amount);
-   //var g = getCookie("my_order_value2"); 
-   //var amount = d.substring(4, 7);
-
-  //$('input[name=custom_type]').val(amount1);
-  console.log(amount);
- //console.log(sto);
-</script>
-
-<script>
-
-</script>
-
-<script>
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'mfctmLoto3Offer',
- 'firstorder': amount
- });  
- </script>
+<!---------------- ***** START - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "49.00" );
+localStorage.setItem('gluthynoto1' , "49.00" );
 });
   </script>
 
 <script>
   $('#tmp_button-66321').click(function(){
-localStorage.setItem('tzoto1' , "49.00" );
+localStorage.setItem('gluthynoto1' , "49.00" );
 });
   </script>
 
+
+<script>
+    var getigigmds1Val = localStorage.getItem("igigmds1")
+    console.log(getigigmds1Val);
+    if (getigigmds1Val != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'mfctmLdownsellOffer',
+            'downprice': getigigmds1Val
+        });
+    }
+
+
+    var getigtnds1Val = localStorage.getItem("igtnds1")
+    console.log(getigtnds1Val);
+    if (getigtnds1Val != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'mfctmLdownsell4Offer',
+            'down4price': getigtnds1Val
+        });
+    }
+
+</script>
+
+
+ <!---------------- ***** END - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 
  <script>
