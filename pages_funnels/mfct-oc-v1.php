@@ -519,6 +519,15 @@ margin-top: 40px;
 	.fb-txt h3 {
     font-size: 28px;
 	}
+	.fb-img img {
+    width: 100%;
+    margin-top: -75px;
+}
+	.cons-section
+	{
+		    margin-top: 20px;
+		    margin-bottom: 0;
+	}
 
 	}
 	</style>
