@@ -129,7 +129,7 @@
 	.fb-img
 	{
 		position: absolute;
-    top: -65px;
+    top: -125px;
 	}
 	.fb-link-btn
 	{
