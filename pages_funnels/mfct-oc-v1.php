@@ -153,6 +153,18 @@ margin-top: 40px;
 	{
 		    font-size: 18px;
 	}
+	.cons-txt h3
+	{
+	font-size: 30px;
+    color: #000;
+    font-weight: 700;	
+		    margin-bottom: 25px;
+	}
+	.cons-txt p
+	{
+		    font-size: 18px;
+	}
+	
 	.fb-txt
 	{
 		padding-right: 60px;
@@ -734,7 +746,7 @@ margin-top: 40px;
 							</div>
 							</div>
 							<div class="col-md-7">
-								<div class="fb-txt">
+								<div class="cons-txt">
 									<h3>CLAIM YOUR FREE ONE ON ONE <br> WELLNESS CONSULTATION</h3>
 									<p>As part of your M-Factor purchase, you get a FREE wellness consultation with our team of experts. Click the button below to book an appointment.</p>
 									<div>
