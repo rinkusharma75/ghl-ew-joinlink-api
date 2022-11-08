@@ -74,6 +74,25 @@
 	{
 		text-align:center;
 	}
+	.down-link
+	{
+		background: red;
+    display: inline-block;
+    width: 100%;
+    color: #fff;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 5px;
+    text-decoration: none;
+	}
+	.d-box
+	{
+		box-shadow: 0 1px 5px rgb(0 0 0 / 20%);
+	}
+	.d-box img
+	{
+		width:100%;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
 .video-setion-mobile {
