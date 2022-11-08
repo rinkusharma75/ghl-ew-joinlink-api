@@ -185,6 +185,25 @@ margin-top: 40px;
 .video-setion-mobile {
     display: block;
 }
+	
+	.fb-section
+	{
+		    padding: 20px;
+	}
+	.fb-img {
+    position: initial;
+    top: 0;
+}
+	.fb-txt {
+    padding-right: 0;
+    padding-left: 0;
+}
+	.fb-link-btn
+	{
+		    margin-top: 35px;
+    margin-bottom: 20px;
+	}
+	
 .video-setion {
     display: none;
 }
