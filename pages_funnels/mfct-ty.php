@@ -33,8 +33,13 @@ p {
     text-align: center;
     height: 70vh;
     padding: 40px;
-    margin: 0;
+    margin: auto;
+    width:70%;
 }
+    h1
+    {
+        font-size:70px;
+    }
 
 @media screen and (max-width: 768px) {
 
@@ -43,7 +48,8 @@ p {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: -webkit-fill-available;
+     margin: auto;
+    width:70%;
 }
 
 .bg-green {
