@@ -158,6 +158,10 @@ margin-top: 40px;
 		padding-right: 60px;
     padding-left: 25px;
 	}
+	.cons-img img
+	{
+		width:100%;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
 .video-setion-mobile {
