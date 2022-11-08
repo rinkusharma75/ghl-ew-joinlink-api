@@ -529,49 +529,6 @@
 							 </div>
 						   </div>
 					   </div>
-					    <div class="col-md-4">
-						 <div class="d-box">
-							 <a  href="#"> <img src="/img/Bonus-Chapter-1.jpg" /></a>
-							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download PDF </a>
-							 </div>
-						   </div>
-					   </div>
-					    <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"><img src="/img/Bonus-Chapter-2.jpg" /></a>
-							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download PDF </a>
-							 </div>
-						   </div>
-					   </div>
-					   
-					   <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"><img src="/img/Bonus-Chapter-3.jpg" /></a>
-							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download PDF </a>
-							 </div>
-						   </div>
-					   </div>
-					   
-					   <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"> <img src="/img/Bonus-Chapter-4.jpg" /></a>
-							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click Here Download PDF </a>
-							 </div>
-						   </div>
-					   </div>
-					   
-					   <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"> <img src="/img/Bonus-Chapter-5.jpg" /></a>
-							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click Here Download PDF </a>
-							 </div>
-						   </div>
-					   </div>
 					   
 					    <div class="col-md-4">
 						   <div class="d-box">
@@ -609,6 +566,14 @@
 					    <div class="col-md-4">
 						   <div class="d-box">
 							   <a  href="#"> <img src="/img/BONUS-5.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click Here Download PDF </a>
+							 </div>
+						   </div>
+					   </div>
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-6.jpg" /></a>
 							 <div class="mt-4">
 								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
