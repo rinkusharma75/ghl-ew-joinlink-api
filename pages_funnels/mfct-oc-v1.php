@@ -527,9 +527,9 @@
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
 						 <div class="d-box">
-							 <a  href="#"><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
+							 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
 							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download PDF </a>
+								 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" class="down-link" download>Click Here Download PDF </a>
 							 </div>
 						   </div>
 					   </div>
