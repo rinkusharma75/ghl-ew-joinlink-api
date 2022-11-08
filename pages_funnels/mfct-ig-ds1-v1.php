@@ -616,50 +616,22 @@ Re: Welcome to The M-Factor</p>
         </div>
     </footer>
   
-    <!---------------- //SECTION : 2----------------->
+    <!---------------- ***** START - CONVERSION TRACKING SCRIPT ***** ----------------->
 
-<script>
-    localStorage.removeItem('otodown');
-var x = document.cookie; 
-	 
-  var amount = <?php echo $_SESSION['Total'];?>;
-  //alert(x);
-//var amount = Cookies.get('my_order_value3');
-//var amount1 = parseFloat(amount)
-//amount = amount.replace("$","");
-//alert(amount);
-   //var g = getCookie("my_order_value2"); 
-   //var amount = d.substring(4, 7);
-
-  //$('input[name=custom_type]').val(amount1);
-  console.log(amount);
- //console.log(sto);
-</script>
-
-<script>
-
-</script>
-
-<script>
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'mfctmLdownsellOffer',
- 'downprice': amount
- });  
- </script>
 
 <script>
   $('#tmp_button-66380').click(function(){
-localStorage.setItem('tzoto1' , "49.00" );
+localStorage.setItem('igigmds1' , "49.00" );
 });
   </script>
 
 <script>
   $('#tmp_button-66381').click(function(){
-localStorage.setItem('tzoto1' , "49.00" );
+localStorage.setItem('igigmds1' , "49.00" );
 });
   </script>
 
+    <!---------------- ***** END - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 
  <script>
