@@ -753,11 +753,12 @@ function international($Ip){
 ###		MAROPOST		 ###
 ############################
 
-function maropostAdd($ContactId, $ListId){
+function maropostAdd($ContactId, $ListId, $sms=''){
     $url = 'http://' . CRM . '/IPN2/maropost_add.php';
     $fields = array(
         'ListId' => urlencode($ListId),
-        'ContactId' => urlencode($ContactId)
+        'ContactId' => urlencode($ContactId),
+        'sms' => urlencode($sms)
     );
     return sendCurl($url, $fields);
 }

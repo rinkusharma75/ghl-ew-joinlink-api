@@ -3,46 +3,34 @@ define('ROOT', $_SERVER['DOCUMENT_ROOT']);
 require_once (ROOT.'/includes/configs.php');
 
 $email = $_GET['email'];
-$tagId = $_GET['tagId'];
+$firstName = $_GET['firstName'];
+$phone = $_GET['phone'];
+$sms = $_GET['sms'];
 $listId = $_GET['listId'];
 $nextUrl	= $_GET['nextUrl'];
 $noticeText = $_GET['noticeText'];
-$formId = $_GET['formId'];
+
+
 if($noticeText == ''){ $noticeText = 'You have been opted in'; }
 
 if($email == ''){ $email = $_POST['email']; }
 $email=trim($email);
 if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    $reponse = contactAdd($email);
+    $reponse = contactAdd($email, $firstName, '', $phone);
     $reponse = json_decode($reponse, true);
     $ContactId = $reponse['value'];
 
 
-
-
-    if($tagId != ''){
-        $data = addTag($ContactId, $tagId);
+    if($listId != ''){
+        # new code to add to maropost
+        $response = maropostAdd($ContactId, $listId, $sms);
     }
-
-    if($formId != ''){
-        echo "<script>
-            heap.identify('".$ContactId."');
-            document.forms[\"".$formId."\"].submit();
-            </script>";
-    }
-
 
     if($nextUrl != ''){
         echo $noticeText;
         echo "
             <script>
                  setTimeout(function() {   window.location = '$nextUrl';  }, 2000);
-            </script>";
-    } else {
-        echo $noticeText;
-        echo "
-            <script>
-                setTimeout(function() { hideDiv('.popupFrame');  }, 2000);
             </script>";
     }
 
