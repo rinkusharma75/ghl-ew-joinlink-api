@@ -770,8 +770,8 @@ Re: Welcome to The M-Factor</p>
         </div>
     </footer>
   
-    <!---------------- //SECTION : 2----------------->
 
+<!---------------- ***** START - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 
 <script>
@@ -797,18 +797,19 @@ localStorage.setItem('proamiup2' , "59.00" );
 
 
 <script>
-    var getoto1 = localStorage.getItem("vipboto1")
-    console.log(getoto1);
-    if (getoto1 != null) {
+    var getvipboto1Val = localStorage.getItem("vipboto1")
+    console.log(getvipboto1Val);
+    if (getvipboto1Val != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
             'event': 'mfctmLupsellOffer',
-            'otoprice': getoto1
+            'otoprice': getvipboto1Val
         });
     }
 
 </script>
 
+<!---------------- ***** END - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 
  <script>
