@@ -24,12 +24,7 @@ p {
     background-size: cover;
     padding-bottom:60px;
 }
-    .book
-    {
-        font-size: 18px;
-    margin-top: 15px;
-    border-radius: 5px;
-    }
+   
 
 .bg-green {
     background-color: #7BAD53;
@@ -49,6 +44,9 @@ p {
     color: #fff;
     padding: 10px 30px;
     margin: 0;
+     font-size: 18px;
+    margin-top: 15px;
+    border-radius: 5px;
 }
 
 @media screen and (max-width: 768px) {
