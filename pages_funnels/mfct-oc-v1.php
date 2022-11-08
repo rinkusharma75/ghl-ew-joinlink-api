@@ -629,7 +629,7 @@
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
 						 <div class="d-box">
-							 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
+							 <a  href="https://www.facebook.com/groups/1285115715575015/?ref=share" download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
 							
 						   </div>
 					   </div>
