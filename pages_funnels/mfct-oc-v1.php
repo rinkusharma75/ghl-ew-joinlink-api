@@ -98,6 +98,7 @@
     padding: 8px 0;
     border-radius: 5px;
     text-decoration: none !important;
+		font-size:20px;
 }
 	.down-all-link:hover {
 		background: linear-gradient(74.29deg, #599039 5.84%, rgba(118, 164, 92, 0.78) 50.9%, rgb(99, 200, 42) 95.96%);
