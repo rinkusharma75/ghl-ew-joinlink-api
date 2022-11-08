@@ -786,61 +786,32 @@ Re: Welcome to The M-Factor</p>
         </div>
     </footer>
   
-    <!---------------- //SECTION : 2----------------->
-
-<script>
-    localStorage.removeItem('otodown');
-    var x = document.cookie; 
-	 
-  var amount = <?php echo $_SESSION['Total'];?>;
-  //alert(x);
-//var amount = Cookies.get('my_order_value3');
-//var amount1 = parseFloat(amount)
-//amount = amount.replace("$","");
-//alert(amount);
-   //var g = getCookie("my_order_value2"); 
-   //var amount = d.substring(4, 7);
-
-  //$('input[name=custom_type]').val(amount1);
-  console.log(amount);
- //console.log(sto);
-</script>
-
-<script>
-
-</script>
-
-<script>
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'mfctmLdownsell2Offer',
- 'down2price': amount
- });  
- </script>
+<!---------------- ***** START - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "53.95" );
+localStorage.setItem('protds2' , "53.95" );
 });
   </script>
 
 <script>
   $('#tmp_button-66321').click(function(){
-localStorage.setItem('tzoto1' , "59.95" );
+localStorage.setItem('protds2' , "53.95" );
 });
   </script>
 
 <script>
   $('#tmp_button-66322').click(function(){
-localStorage.setItem('tzoto1' , "53.95" );
+localStorage.setItem('protds2' , "53.95" );
 });
   </script>
 <script>
   $('#tmp_button-66323').click(function(){
-localStorage.setItem('tzoto1' , "53.95" );
+localStorage.setItem('protds2' , "53.95" );
 });
   </script>
 
+<!---------------- ***** END - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 
  <script>

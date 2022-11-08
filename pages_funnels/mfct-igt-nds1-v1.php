@@ -451,7 +451,7 @@ Re: Welcome to The M-Factor </p>
 <p>Now, as you’ll soon discover in the pages of the M-Factor, the ingredients in IGNITE are designed to activate UCP1, a protein that stimulates the production of thermogenic or heat-generating brown fat and balances your hunger hormone leptin.</p>
 <p>I am so confident that IGNITE can help you lose weight and kickstart your M-Factor journey that I want you to try it for free. Every month, we’ll send you a new bottle of IGNITE so you can continue to burn off that stubborn body fat without any interruption.</p>
 <div class="btn-div mt-5">
-    <a class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
+    <a id="tmp_button-66320" class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
         <div>
         <span class="elButtonMain">Yes, I Want in on the IGNITE Free Trial</span><br>
         <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
@@ -533,7 +533,7 @@ Re: Welcome to The M-Factor </p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
-                <a class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
+                <a id="tmp_button-66321" class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
                     <div>
                     <span class="elButtonMain">Yes, I Want in on the IGNITE Free Trial</span><br>
         <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
@@ -566,50 +566,21 @@ Re: Welcome to The M-Factor </p>
         </div>
     </footer>
   
-    <!---------------- //SECTION : 2----------------->
-
-<script>
-    localStorage.removeItem('otodown');
-var x = document.cookie; 
-	 
-  var amount = <?php echo $_SESSION['Total'];?>;
-  //alert(x);
-//var amount = Cookies.get('my_order_value3');
-//var amount1 = parseFloat(amount)
-//amount = amount.replace("$","");
-//alert(amount);
-   //var g = getCookie("my_order_value2"); 
-   //var amount = d.substring(4, 7);
-
-  //$('input[name=custom_type]').val(amount1);
-  console.log(amount);
- //console.log(sto);
-</script>
-
-<script>
-
-</script>
-
-<script>
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'mfmLCoreOffer',
- 'firstorder': amount
- });  
- </script>
+<!---------------- ***** START - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+localStorage.setItem('igtnds1' , "0.00" );
 });
   </script>
 
 <script>
-  $('#button-92757').click(function(){
-localStorage.setItem('tzoto1' , "147.00" );
+  $('#tmp_button-66321').click(function(){
+localStorage.setItem('igtnds1' , "0.00" );
 });
   </script>
 
+ <!---------------- ***** END - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 
  <script>

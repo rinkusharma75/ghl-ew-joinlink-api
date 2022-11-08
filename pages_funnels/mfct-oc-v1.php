@@ -66,14 +66,138 @@
 .video-setion-mobile {
     display: none;
 }
+	.bonus-down
+	{
+		    margin-top: 50px;
+	}
+	.bonus-down .thank-heading h3
+	{
+		text-align:center;
+		    margin-top: 10px;
+	}
+	.down-link {
+    background: #599039;
+    display: inline-block;
+    width: 100%;
+    color: #fff !important;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 5px;
+    text-decoration: none !important;
+}
+	.down-link:hover {
+		background: linear-gradient(74.29deg, #599039 5.84%, rgba(118, 164, 92, 0.78) 50.9%, rgb(99, 200, 42) 95.96%);
+	}
+	
+	.down-all-link {
+    background: #599039;
+    display: inline-block;
+    width: 350px;
+    color: #fff !important;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 5px;
+    text-decoration: none !important;
+		font-size:20px;
+}
+	.down-all-link:hover {
+		background: linear-gradient(74.29deg, #599039 5.84%, rgba(118, 164, 92, 0.78) 50.9%, rgb(99, 200, 42) 95.96%);
+	}
+	
+	
+	
+	.d-box
+	{
+    box-shadow: 0 1px 5px rgb(0 0 0 / 20%);
+    padding: 10px;
+    border-radius: 5px;
+		    margin-bottom: 30px;
+
+	}
+	.d-box img
+	{
+		width:100%;
+	}
+	.conf-p
+	{
+		font-size: 18px;
+	}
+	.mf-image
+	{
+		    height: 389px;
+	}
+	.fb-img img
+	{
+		width:100%;
+	}
+	.fb-img
+	{
+		position: absolute;
+    top: -145px;
+	}
+	.fb-link-btn
+	{
+		background: #7BAD53;
+    color: #fff !important;
+		text-decoration:none!important;
+    padding: 10px 20px;
+    display: inline-block;
+    border-radius: 5px;
+    font-size: 18px;
+margin-top: 40px;
+	}
+	.fb-txt h3
+	{
+	font-size: 30px;
+    color: #000;
+    font-weight: 700;	
+		    margin-bottom: 25px;
+	}
+	.fb-txt p
+	{
+		    font-size: 18px;
+	}
+	.cons-txt h3
+	{
+	font-size: 30px;
+    color: #000;
+    font-weight: 700;	
+		    margin-bottom: 25px;
+	}
+	.cons-txt p
+	{
+		    font-size: 18px;
+	}
+	
+	.fb-txt
+	{
+		padding-right: 60px;
+    padding-left: 25px;
+	}
+	.cons-img img
+	{
+		width: 385px;
+    margin-top: -45px;
+}
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
 .video-setion-mobile {
     display: block;
 }
+	
+	
 .video-setion {
     display: none;
 }
+	.thank-heading h1
+	{
+		font-size:50px !important;
+	}
+	
+	.down-all-link {
+		width:100%;
+	}
 }
 	/* New Section Css End Here */
 
@@ -261,7 +385,7 @@
 	.thanku-section {
 		outline: none;
 		margin-bottom: 0px;
-		width: 85%;
+		width: 86%;
 		max-width: 100%;
 		margin-left: auto;
 		margin-right: auto;
@@ -276,7 +400,51 @@
 		padding: 15px;
 		background:#fff;
 	}
-
+	
+	.fb-section {
+    outline: none;
+    margin-bottom: 0px;
+    width: 86%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    /* border-color: #E6118E; */
+    /* border-width: 5px; */
+    /* border-style: solid; */
+    box-shadow: 0px 4px 104px 70px rgb(237 237 237 / 95%);
+    border-radius: 10px;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    padding-bottom: 15px;
+    padding: 70px;
+    background: #fff;
+    margin-top: 100px;
+    position: relative;
+    margin-bottom: 30px;
+}
+.cons-section {
+    outline: none;
+    margin-bottom: 0px;
+    width: 86%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    /* border-color: #E6118E; */
+    /* border-width: 5px; */
+    /* border-style: solid; */
+    box-shadow: 0px 4px 104px 70px rgb(237 237 237 / 95%);
+    border-radius: 10px;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    padding-bottom: 15px;
+    padding: 20px 20px 0 20px;
+    background: #fff;
+    margin-top: 80px;
+    position: relative;
+    margin-bottom: 30px;
+}
 	.thank-heading h1 {
 		text-align: center;
 		font-size: 72px;
@@ -319,7 +487,52 @@
 		padding: 5px;
 		margin-top: 40px;
 	}
+	
+@media only screen and (min-width: 320px) and (max-width: 940px)
+{
+	.fb-section
+	{
+		    padding: 20px !important;
+	}
+	.fb-img {
+    position: initial;
+    top: 0;
+}
+	.fb-txt {
+    padding-right: 0;
+    padding-left: 0;
+}
+	.cons-img img {
+    width: 100%;
+    margin-top: -45px;
+}
+	.cons-section .fb-link-btn
+	{
+		    margin-top: 20px;
+    margin-bottom: 30px;
+	}
+	.fb-link-btn
+	{
+  margin-top: 35px;
+    margin-bottom: 20px;
+	}
+	.fb-txt h3 {
+    font-size: 26px;
+	}
+	.fb-img img {
+    width: 100%;
+    margin-top: -75px;
+}
+	.cons-section
+	{
+		    margin-top: 20px;
+		    margin-bottom: 0;
+	}
+	.cons-txt h3 {
+    font-size: 26px;
+	}
 
+	}
 	</style>
 
 	<?php
@@ -459,20 +672,146 @@
 
 		} else {
 			echo'<h1 class="featured">We weren&apos;t able to find your order details</h1>';
-			echo'<p><strong>If you just placed your order</strong> please try refreshing this page; it&apos;s possible we were still building your order when the page loaded.</p>';
-			echo'<p><strong>If your order was placed more than 2 hours ago</strong> your confirmation page has expired for your security. You should have received an email containing your order details (if you don&apos;t see it make sure to check your junk/spam folder).</p> ';
-			echo'<p>If you need any further assistance please call our customer support team at ' . PHONE . ' or you can email us using the email address you used to place your order at ' . SUPPORT_EMAIL . '</p>';
+			echo'<p class="conf-p"><strong>If you just placed your order</strong> please try refreshing this page; it&apos;s possible we were still building your order when the page loaded.</p>';
+			echo'<p class="conf-p"><strong>If your order was placed more than 2 hours ago</strong> your confirmation page has expired for your security. You should have received an email containing your order details (if you don&apos;t see it make sure to check your junk/spam folder).</p> ';
+			echo'<p class="conf-p">If you need any further assistance please call our customer support team at ' . PHONE . ' or you can email us using the email address you used to place your order at ' . SUPPORT_EMAIL . '</p>';
 
 		}
 
 		?>
-		<p>All the best,</p>
-		<p>The <?=COMPANY?> Team</p>
+		<p class="conf-p">All the best,</p>
+		<p class="conf-p">The <?=COMPANY?> Team</p>
 
 	</div><!--close #order-wrapper-->
 
 				   </div>
 					</div>
+					
+					
+					<!-- DOWNLOAD SECTION --->
+					<div class="thanku-section bonus-down">
+			  <div class="thank-heading">
+				  <h1>Download Bounus</h1>
+				  <h3>Download Here all Bounus PDF's</h3>
+			  </div>
+								   
+				   <div class="product-list clearfix">
+					   <div class="col-md-4">
+						 <div class="d-box">
+							 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
+							 <div class="mt-4">
+								 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" class="down-link" download>Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+					   
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-1.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-2.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-3.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+					   
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-4.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-5.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-6.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+					    
+					   
+					<!--   <div class="col-md-12 text-center mb-4">
+						   <a  href="#" class="down-all-link">Click here to all download the bonus </a>
+					   </div> -->
+					   
+					   
+						</div>
+						</div>
+					<!--// DOWNLOAD SECTION --->
+					
+					
+					
+					
+					<!-- FB SECTION --->
+					<div class="fb-section bonus-down">
+						<div class="row">
+						<div class="col-md-5"> 
+							<div class="fb-img">
+							<img src="/img/iphone-fb-gruop.png" >
+							</div>
+							</div>
+							<div class="col-md-7">
+								<div class="fb-txt">
+									<h3> Join The M-Factor on <br> Facebook Group</h3>
+									<p>This facebook group is exclusively for M-Factor Buyers. This is a Q&A group for THE M FACTOR book published by LIFE RENU founders, DC & Sarah Fawcett.</p>
+									<p>By following the group, you can say goodbye to yo-yo dieting and say hello to a renewed energy and zest for life.</p>
+									<div>
+										<a href="https://www.facebook.com/groups/1285115715575015" target="_blank" class="fb-link-btn">Join Our Facebook Group</a>
+										</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!--// FB SECTION --->
+					
+					<!-- FB SECTION --->
+					<div class="cons-section bonus-down">
+						<div class="row">
+						<div class="col-md-5"> 
+							<div class="cons-img">
+							<img src="/img/consul-sarah-dc-bg-1.png" >
+							</div>
+							</div>
+							<div class="col-md-7">
+								<div class="cons-txt">
+									<h3>CLAIM YOUR FREE ONE ON ONE <br> WELLNESS CONSULTATION</h3>
+									<p>As part of your M-Factor purchase, you get a FREE wellness consultation with our team of experts. Click the button below to book an appointment.</p>
+									<div>
+										<a href="https://funnels.liferenu.com/news/681/mfct-appointment" target="_blank" class="fb-link-btn">Book Your FREE Consultation</a>
+										</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!--// FB SECTION --->
+					
+
 				</div>
 			</div>
 			
@@ -659,33 +998,57 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		</div>
 	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
 		
-	<script>
 
-var getvaluecrs = localStorage.getItem("proamiup2")
+<!---------------- ***** START - CONVERSION TRACKING SCRIPT ***** ----------------->
+
+<script>
+
+var getoto2Val = localStorage.getItem("proamiup2")
+
+console.log(getoto2Val);
 
 
-  console.log(getvaluecrs);
-
-
-	if(getvaluecrs != null){
+	if(getoto2Val != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfctmLcrosssellOffer',
- 'price': getvaluecrs
+ 'price': getoto2Val
  });
 	 }
 	
-	  var getotodownnew = localStorage.getItem("protds2")
-    console.log(getotodownnew);
-    if (getotodown != null) {
+	  var getgluthynoto1Val = localStorage.getItem("gluthynoto1")
+    console.log(getgluthynoto1Val);
+    if (getgluthynoto1Val != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'fffMdownsell3Offer',
-            'down2price': getotodownnew
+            'event': 'mfctmLoto3Offer',
+            'oto3price': getgluthynoto1Val
+        });
+    }
+		
+		var getprotds2Val = localStorage.getItem("protds2")
+    console.log(getprotds2Val);
+    if (getprotds2Val != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'mfctmLdownsell2Offer',
+            'down2price': getprotds2Val
+        });
+    }
+	
+	var gettznds2Val = localStorage.getItem("tznds2")
+    console.log(gettznds2Val);
+    if (gettznds2Val != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'mfctmLdownsell3Offer',
+            'down3price': gettznds2Val
         });
     }
 
   </script>
+
+<!---------------- ***** END - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 	<script>
 		// dynamically change the page title.

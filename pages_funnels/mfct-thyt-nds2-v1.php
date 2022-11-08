@@ -575,51 +575,21 @@ Re: Welcome to The M-Factor</p>
         </div>
     </footer>
   
-    <!---------------- //SECTION : 2----------------->
-
-<script>
-    localStorage.removeItem('otodown');
-var x = document.cookie; 
-	 
-  var amount = <?php echo $_SESSION['Total'];?>;
-  //alert(x);
-//var amount = Cookies.get('my_order_value3');
-//var amount1 = parseFloat(amount)
-//amount = amount.replace("$","");
-//alert(amount);
-   //var g = getCookie("my_order_value2"); 
-   //var amount = d.substring(4, 7);
-
-  //$('input[name=custom_type]').val(amount1);
-  console.log(amount);
- //console.log(sto);
-</script>
-
-<script>
-
-</script>
-
-<script>
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'mfctmLdownsell3Offer',
- 'firstorder': amount
- });  
- </script>
+<!---------------- ***** START - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('tzoto1' , "0.00" );
+localStorage.setItem('tznds2' , "0.00" );
 });
   </script>
 
 <script>
   $('#tmp_button-66321').click(function(){
-localStorage.setItem('tzoto1' , "0.00" );
+localStorage.setItem('tznds2' , "0.00" );
 });
   </script>
 
-
+<!---------------- ***** END - CONVERSION TRACKING SCRIPT ***** ----------------->
 
  <script>
 			var TIME_TO_SHOW_THINGS = 510; // in seconds

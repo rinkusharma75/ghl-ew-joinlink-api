@@ -457,14 +457,14 @@ $subscription6=array(0);
 $monthly6=array(174);
 $ProdImg6 = 'https://images.clickfunnels.com/82/22c98b9bfc44d6983faacfbd776dbf/female-6-3-bottles-copy-.png';
 
-$productnames1=array('FEMALE FACTOR 1 Bottles');
+$productnames1=array('FEMALE FACTOR 1 Bottle');
 $sku1=array('FEMALE-FACTOR');
 $price1=array(49.00);
 $qty1=array(1);
 $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
-$ProdImg6 = 'https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png';
+$ProdImg1 = 'https://d2saw6je89goi1.cloudfront.net/uploads/digital_asset/file/899026/New_Project_8_.png';
 
 $secureurl = 'https://secure.liferenu.com/ff-nw-co-v4';
 $_SESSION['secureUrl'] = $secureurl;
