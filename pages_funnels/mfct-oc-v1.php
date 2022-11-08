@@ -73,6 +73,7 @@
 	.bonus-down .thank-heading h3
 	{
 		text-align:center;
+		    margin-top: 10px;
 	}
 	.down-link {
     background: #599039;
