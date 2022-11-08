@@ -89,6 +89,7 @@ p {
 <div class="row pt-3 justify-content-center">
 
 <div class="col-md-6">
+    <div class="rounded bg-white pt-4 pb-2 px-4">
 <form action='https://api-us1.chd01.com/accounts/2411/forms/2/subscribe/29476d226b4e987274075eb4c8c633e9e24ca179' class='full_length_box' method='post'>
 <div class="mb-3">
 <input type="text" include_blank="true" start_year="1950" name="contact_fields[first_name]" id="contact_fields_first_name" class="form-control" placeholder="First Name" required>
@@ -116,7 +117,7 @@ p {
 </div>
 </form>
 </div>
-
+</div>
 </div>
 </div>
 </div>
