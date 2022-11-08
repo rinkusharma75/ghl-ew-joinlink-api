@@ -623,7 +623,7 @@
 					<div class="thanku-section bonus-down">
 			  <div class="thank-heading">
 				  <h1>Facebook</h1>
-				  <h3>Download Here all Bounus PDF's</h3>
+				  <!---<h3>Download Here all Bounus PDF's</h3>-->
 			  </div>
 								   
 				   <div class="product-list clearfix">
