@@ -378,24 +378,27 @@ margin-top: 40px;
 	}
 	
 	.fb-section {
-		outline: none;
-		margin-bottom: 0px;
-		width: 86%;
-		max-width: 100%;
-		margin-left: auto;
-		margin-right: auto;
-		border-color: #E6118E;
-		border-width: 5px;
-		border-style: solid;
-		box-shadow: 0px 4px 104px 70px rgba(237, 237, 237, 0.95);
-		border-radius: 10px;
-		border-bottom: none;
-		border-left: none;
-		border-right: none;
-		padding-bottom: 15px;
-		padding: 15px;
-		background:#fff;
-	}
+    outline: none;
+    margin-bottom: 0px;
+    width: 86%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    /* border-color: #E6118E; */
+    /* border-width: 5px; */
+    /* border-style: solid; */
+    box-shadow: 0px 4px 104px 70px rgb(237 237 237 / 95%);
+    border-radius: 10px;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    padding-bottom: 15px;
+    padding: 70px;
+    background: #fff;
+    margin-top: 80px;
+    position: relative;
+    margin-bottom: 30px;
+}
 
 	.thank-heading h1 {
 		text-align: center;
