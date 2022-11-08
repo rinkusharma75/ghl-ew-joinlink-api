@@ -504,8 +504,8 @@
 		}
 
 		?>
-		<p>All the best,</p>
-		<p>The <?=COMPANY?> Team</p>
+		<p class="conf-p">All the best,</p>
+		<p class="conf-p">The <?=COMPANY?> Team</p>
 
 	</div><!--close #order-wrapper-->
 
