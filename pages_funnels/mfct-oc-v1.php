@@ -803,7 +803,7 @@ margin-top: 40px;
 									<h3>CLAIM YOUR FREE ONE ON ONE <br> WELLNESS CONSULTATION</h3>
 									<p>As part of your M-Factor purchase, you get a FREE wellness consultation with our team of experts. Click the button below to book an appointment.</p>
 									<div>
-										<a href="#" target="_blank" class="fb-link-btn">Book Your FREE Consultation</a>
+										<a href="https://funnels.liferenu.com/news/681/mfct-appointment" target="_blank" class="fb-link-btn">Book Your FREE Consultation</a>
 										</div>
 								</div>
 							</div>
