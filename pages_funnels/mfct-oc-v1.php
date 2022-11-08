@@ -87,7 +87,9 @@
 	}
 	.d-box
 	{
-		box-shadow: 0 1px 5px rgb(0 0 0 / 20%);
+    box-shadow: 0 1px 5px rgb(0 0 0 / 20%);
+    padding: 10px;
+    border-radius: 5px;
 	}
 	.d-box img
 	{
