@@ -134,6 +134,10 @@
 .video-setion {
     display: none;
 }
+	.thank-heading h1
+	{
+		font-size:50px;
+	}
 	
 	.down-all-link {
 		width:100%;
