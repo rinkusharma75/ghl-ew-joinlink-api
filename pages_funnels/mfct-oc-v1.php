@@ -659,7 +659,10 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		</div>
 	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
 		
-	<script>
+
+<!---------------- ***** START - CONVERSION TRACKING SCRIPT ***** ----------------->
+
+<script>
 
 var getoto2Val = localStorage.getItem("proamiup2")
 
@@ -680,21 +683,23 @@ console.log(getoto2Val);
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
             'event': 'mfctmLoto3Offer',
-            'down2price': getgluthynoto1Val
+            'oto3price': getgluthynoto1Val
         });
     }
 		
-		var getgluthynoto1Val = localStorage.getItem("gluthynoto1")
-    console.log(getgluthynoto1Val);
-    if (getgluthynoto1Val != null) {
+		var getprotds2Val = localStorage.getItem("protds2")
+    console.log(getprotds2Val);
+    if (getprotds2Val != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'mfctmLoto3Offer',
-            'down2price': getgluthynoto1Val
+            'event': 'mfctmLdownsell2Offer',
+            'down2price': getprotds2Val
         });
     }
 
   </script>
+
+<!---------------- ***** END - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 	<script>
 		// dynamically change the page title.
