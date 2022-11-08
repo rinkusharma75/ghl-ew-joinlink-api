@@ -140,6 +140,17 @@
     border-radius: 5px;
     font-size: 18px;
 	}
+	.fb-txt h3
+	{
+	font-size: 30px;
+    color: #000;
+    font-weight: 700;	
+		    margin-bottom: 25px;
+	}
+	.fb-txt p
+	{
+		    font-size: 18px;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
 .video-setion-mobile {
