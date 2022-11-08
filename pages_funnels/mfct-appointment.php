@@ -121,8 +121,8 @@ p {
 </div>
 </div>
 </div>
+</section>
+</body>
 <div class="footer">
 <p>Copyright 2022. LifeRenu</p>
 </div>
-</section>
-
