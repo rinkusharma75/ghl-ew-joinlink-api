@@ -79,7 +79,7 @@ p {
 </div>
 <div class="pb-5">
 <div class="bg-green">
-<h4>THANK YOU!</h4>
+<h1>THANK YOU!</h1>
 <p>Your registration was successful. We have received your request for an appointment.<br>Our team will get in touch with you at your preferred time.</p>
 </div>
 </div>
