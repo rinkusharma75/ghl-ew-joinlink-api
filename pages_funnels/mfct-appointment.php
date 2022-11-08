@@ -42,6 +42,14 @@ p {
     margin: 0;
 }
 
+.book {
+    background-color: #000;
+    border: none;
+    color: #fff;
+    padding: 10px 30px;
+    margin: 0;
+}
+
 @media screen and (max-width: 768px) {
 
 .bg-green {
@@ -104,7 +112,7 @@ p {
 <textarea include_blank="true" start_year="1950" name="custom_fields[what_are_your_health_and_or_fitness_goals_for_the_next_12_months]" id="custom_fields_what_are_your_health_and_or_fitness_goals_for_the_next_12_months" rows="4" cols="30" class="form-control" placeholder="What Are Your Health And/Or Fitness Goals For The Next 12 Months?" required></textarea>
 </div>
 <div class="mb-3">
-<input type="submit" name="commit" value="Book An Appointment" data-disable-with="Book An Appointment">
+<input type="submit" name="commit" class="book" value="Book An Appointment" data-disable-with="Book An Appointment">
 </div>
 </form>
 </div>
