@@ -523,7 +523,7 @@
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
 						 <div class="d-box">
-							 <a  href="#"> <img src="/img/thanku-mfactor.jpg" style="height:324px;" /></a>
+							 <a  href="#"><img src="/img/thanku-mfactor.jpg" /></a>
 							 <div class="mt-4">
 								 <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
