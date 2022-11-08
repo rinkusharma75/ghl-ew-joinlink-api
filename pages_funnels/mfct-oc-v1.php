@@ -104,6 +104,10 @@
 	{
 		font-size: 18px;
 	}
+	.mf-image
+	{
+		    height: 389px;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
 .video-setion-mobile {
@@ -523,7 +527,7 @@
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
 						 <div class="d-box">
-							 <a  href="#"><img src="/img/thanku-mfactor.jpg" /></a>
+							 <a  href="#"><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
 							 <div class="mt-4">
 								 <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
