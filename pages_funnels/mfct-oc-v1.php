@@ -70,6 +70,10 @@
 	{
 		    margin-top: 50px;
 	}
+	.bonus-down .thank-heading p
+	{
+		text-align:center;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
 .video-setion-mobile {
