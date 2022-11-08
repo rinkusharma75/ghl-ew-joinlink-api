@@ -155,7 +155,7 @@ margin-top: 40px;
 	}
 	.fb-txt
 	{
-		padding-right: 110px;
+		padding-right: 60px;
     padding-left: 25px;
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
