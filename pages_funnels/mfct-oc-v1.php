@@ -619,7 +619,29 @@
 						</div>
 					<!--// DOWNLOAD SECTION --->
 					
+					<!-- FB SECTION --->
+					<div class="thanku-section bonus-down">
+			  <div class="thank-heading">
+				  <h1>Facebook</h1>
+				  <h3>Download Here all Bounus PDF's</h3>
+			  </div>
+								   
+				   <div class="product-list clearfix">
+					   <div class="col-md-4">
+						 <div class="d-box">
+							 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
+							
+						   </div>
+					   </div>
+					   
+					  
+					   
+					   
+						</div>
+						</div>
+					<!--// FB SECTION --->
 					
+
 				</div>
 			</div>
 			
