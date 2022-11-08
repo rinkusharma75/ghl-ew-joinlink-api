@@ -661,13 +661,12 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
 		
 	<script>
 
-var getvaluecrs = localStorage.getItem("proamiup2")
+var getoto2Val = localStorage.getItem("proamiup2")
+
+console.log(getoto2Val);
 
 
-  console.log(getvaluecrs);
-
-
-	if(getvaluecrs != null){
+	if(getoto2Val != null){
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfctmLcrosssellOffer',
