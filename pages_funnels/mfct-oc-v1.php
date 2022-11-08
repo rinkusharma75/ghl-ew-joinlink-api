@@ -74,16 +74,18 @@
 	{
 		text-align:center;
 	}
-	.down-link
-	{
-		background: red;
+	.down-link {
+    background: #599039;
     display: inline-block;
     width: 100%;
-    color: #fff;
+    color: #fff !important;
     text-align: center;
     padding: 8px 0;
     border-radius: 5px;
-    text-decoration: none;
+    text-decoration: none !important;
+}
+	.down-link:hover {
+		background: linear-gradient(74.29deg, #599039 5.84%, rgba(118, 164, 92, 0.78) 50.9%, rgb(99, 200, 42) 95.96%);
 	}
 	.d-box
 	{
@@ -518,50 +520,50 @@
 						 <div class="d-box">
 							 <img src="/img/thanku-mfactor.jpg" />
 							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download M-Factor </a>
+								 <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
 						   </div>
 					   </div>
 					    <div class="col-md-4">
 						 <div class="d-box">
-							 <img src="/img/thanku-mfactor.jpg" />
+							 <img src="/img/Bonus-Chapter-1.jpg" />
 							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download M-Factor </a>
+								 <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
 						   </div>
 					   </div>
 					    <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/thanku-mfactor.jpg" />
+							 <img src="/img/Bonus-Chapter-2.jpg" />
 							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download M-Factor </a>
+								 <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
 						   </div>
 					   </div>
 					   
 					   <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/thanku-mfactor.jpg" />
+							 <img src="/img/Bonus-Chapter-3.jpg" />
 							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download M-Factor </a>
+								 <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
 						   </div>
 					   </div>
 					   
 					   <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/thanku-mfactor.jpg" />
+							 <img src="/img/Bonus-Chapter-4.jpg" />
 							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download M-Factor </a>
+								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
 						   </div>
 					   </div>
 					   
 					   <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/thanku-mfactor.jpg" />
+							 <img src="/img/Bonus-Chapter-5.jpg" />
 							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download M-Factor </a>
+								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
 						   </div>
 					   </div>
