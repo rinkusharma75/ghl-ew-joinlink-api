@@ -696,6 +696,16 @@ console.log(getoto2Val);
             'down2price': getprotds2Val
         });
     }
+	
+	var gettznds2Val = localStorage.getItem("tznds2")
+    console.log(gettznds2Val);
+    if (gettznds2Val != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'mfctmLdownsell3Offer',
+            'down3price': gettznds2Val
+        });
+    }
 
   </script>
 
