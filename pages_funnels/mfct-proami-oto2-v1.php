@@ -773,22 +773,6 @@ Re: Welcome to The M-Factor</p>
     <!---------------- //SECTION : 2----------------->
 
 
-<script>
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'mfctmLupsellOffer',
- 'otoprice': amount
- });  
- </script>
-
-
-<!-- <script>
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'mfctmLcrosssellOffer',
- 'price': amount
- });  
- </script> -->
 
 <script>
   $('#tmp_button-66320').click(function(){
@@ -821,12 +805,6 @@ localStorage.setItem('proamiup2' , "59.00" );
             'event': 'mfctmLupsellOffer',
             'otoprice': getoto1
         });
-	    
-	    else {
-	
-		false;
-		
-	};
     }
 
 </script>
