@@ -492,7 +492,12 @@
 								   
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
-						   1
+						 <div class="d-box">
+							 <img src="/img/thanku-mfactor.jpg" />
+							 <div class="mt-4">
+								 <a  href="#" class="down-link">Click Here Download M-Factor </a>
+							 </div>
+						   </div>
 					   </div>
 					    <div class="col-md-4">
 						    2
