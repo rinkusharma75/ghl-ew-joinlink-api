@@ -555,7 +555,7 @@
 						 <div class="d-box">
 							 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
 							 <div class="mt-4">
-								 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" class="down-link" download>Click Here Download PDF </a>
+								 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" class="down-link" download>Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
@@ -564,7 +564,7 @@
 						   <div class="d-box">
 							   <a  href="#"> <img src="/img/BONUS-1.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click Here Download PDF </a>
+								  <a  href="#" class="down-link">Click here to download the bonusF </a>
 							 </div>
 						   </div>
 					   </div>
@@ -572,7 +572,7 @@
 						   <div class="d-box">
 							   <a  href="#"> <img src="/img/BONUS-2.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click Here Download PDF </a>
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
@@ -580,7 +580,7 @@
 						   <div class="d-box">
 							   <a  href="#"> <img src="/img/BONUS-3.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click Here Download PDF </a>
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
@@ -589,7 +589,7 @@
 						   <div class="d-box">
 							   <a  href="#"> <img src="/img/BONUS-4.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click Here Download PDF </a>
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
@@ -597,7 +597,7 @@
 						   <div class="d-box">
 							   <a  href="#"> <img src="/img/BONUS-5.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click Here Download PDF </a>
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
@@ -605,13 +605,13 @@
 						   <div class="d-box">
 							   <a  href="#"> <img src="/img/BONUS-6.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click Here Download PDF </a>
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
 					   
 					   <div class="col-md-12 text-center mb-4">
-						   <a  href="#" class="down-all-link">Click Here Download All PDF </a>
+						   <a  href="#" class="down-all-link">Click here to all download the bonus </a>
 					   </div>
 					   
 					   
