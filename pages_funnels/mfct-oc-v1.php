@@ -188,7 +188,7 @@ margin-top: 40px;
 	
 	.fb-section
 	{
-		    padding: 20px;
+		    padding: 20px !important;
 	}
 	.fb-img {
     position: initial;
