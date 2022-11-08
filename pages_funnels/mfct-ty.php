@@ -80,6 +80,7 @@ p {
 <body>
 <section class="bg">
 <div class="container">
+  <div class="row">  
 <div class="text-center pt-5 pb-5">
 <img src="/img/ty-liferenu-logo.svg" alt="LIFERENU" title="LIFERENU" class="img-fluid">
 </div>
@@ -88,6 +89,7 @@ p {
 <h1>THANK YOU!</h1>
 <p>Your registration was successful. We have received your request for an appointment.<br>Our team will get in touch with you at your preferred time.</p>
 </div>
+    </div>
 </div>
 </div>
 </section>
