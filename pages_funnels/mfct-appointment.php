@@ -22,8 +22,14 @@ p {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: -webkit-fill-available;
+    padding-bottom:60px;
 }
+    .book
+    {
+        font-size: 18px;
+    margin-top: 15px;
+    border-radius: 5px;
+    }
 
 .bg-green {
     background-color: #7BAD53;
