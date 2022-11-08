@@ -24,7 +24,7 @@ p {
 }
 
 .bg {
-    background-image: url('images/01.png');
+    background-image: url('/img/appon-Hero-BG.png');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -81,7 +81,7 @@ p {
 <section class="bg">
 <div class="container">
 <div class="text-center pt-5 pb-5">
-<img src="images/logo.png" alt="LIFERENU" title="LIFERENU" class="img-fluid">
+<img src="/img/ty-liferenu-logo.svg" alt="LIFERENU" title="LIFERENU" class="img-fluid">
 </div>
 <div class="bg-green">
 <h4>BOOK A FREE CONSULTATION</h4>
