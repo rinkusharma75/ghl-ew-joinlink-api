@@ -419,7 +419,7 @@ margin-top: 40px;
     padding-bottom: 15px;
     padding: 70px;
     background: #fff;
-    margin-top: 80px;
+    margin-top: 100px;
     position: relative;
     margin-bottom: 30px;
 }
