@@ -516,6 +516,9 @@ margin-top: 40px;
   margin-top: 35px;
     margin-bottom: 20px;
 	}
+	.fb-txt h3 {
+    font-size: 28px;
+	}
 
 	}
 	</style>
