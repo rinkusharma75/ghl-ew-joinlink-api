@@ -4,7 +4,7 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'GCZ+TYZ-BUNDLE';
+$Sku = 'GCZ-TYZ-BUNDLE';
 $ProdName = 'THYROZINE AND GLUCOZINE';
 $ProdType = 'bottle';
 $QtyBest = 1;
