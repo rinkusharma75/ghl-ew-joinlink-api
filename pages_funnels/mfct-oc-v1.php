@@ -691,8 +691,8 @@ margin-top: 40px;
 					<!-- DOWNLOAD SECTION --->
 					<div class="thanku-section bonus-down">
 			  <div class="thank-heading">
-				  <h1>Download Bounus</h1>
-				  <h3>Download Here all Bounus PDF's</h3>
+				  <h1>Download Bonuses</h1>
+				  <h3>Download All of Your Bonus Books Here</h3>
 			  </div>
 								   
 				   <div class="product-list clearfix">
