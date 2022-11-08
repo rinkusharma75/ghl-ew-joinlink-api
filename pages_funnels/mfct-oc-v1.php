@@ -692,7 +692,7 @@ margin-top: 40px;
 									<p>This facebook group is exclusively for M-Factor Buyers. This is a Q&A group for THE M FACTOR book published by LIFE RENU founders, DC & Sarah Fawcett.</p>
 									<p>By following the group, you can say goodbye to yo-yo dieting and say hello to a renewed energy and zest for life.</p>
 									<div>
-										<a href="#" class="fb-link-btn">Join Our Facebook Group</a>
+										<a href="https://www.facebook.com/groups/1285115715575015" target="_blank" class="fb-link-btn">Join Our Facebook Group</a>
 										</div>
 								</div>
 							</div>
