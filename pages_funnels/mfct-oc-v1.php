@@ -186,32 +186,6 @@ margin-top: 40px;
     display: block;
 }
 	
-	.fb-section
-	{
-		    padding: 20px !important;
-	}
-	.fb-img {
-    position: initial;
-    top: 0;
-}
-	.fb-txt {
-    padding-right: 0;
-    padding-left: 0;
-}
-	.cons-img img {
-    width: 100%;
-    margin-top: -45px;
-}
-	.cons-section .fb-link-btn
-	{
-		    margin-top: 20px;
-    margin-bottom: 30px;
-	}
-	.fb-link-btn
-	{
-		    margin-top: 35px;
-    margin-bottom: 20px;
-	}
 	
 .video-setion {
     display: none;
@@ -513,7 +487,37 @@ margin-top: 40px;
 		padding: 5px;
 		margin-top: 40px;
 	}
+	
+@media only screen and (min-width: 320px) and (max-width: 940px)
+{
+	.fb-section
+	{
+		    padding: 20px !important;
+	}
+	.fb-img {
+    position: initial;
+    top: 0;
+}
+	.fb-txt {
+    padding-right: 0;
+    padding-left: 0;
+}
+	.cons-img img {
+    width: 100%;
+    margin-top: -45px;
+}
+	.cons-section .fb-link-btn
+	{
+		    margin-top: 20px;
+    margin-bottom: 30px;
+	}
+	.fb-link-btn
+	{
+  margin-top: 35px;
+    margin-bottom: 20px;
+	}
 
+	}
 	</style>
 
 	<?php
