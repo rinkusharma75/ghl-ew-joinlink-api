@@ -630,10 +630,12 @@
 			  </div>
 								   
 				   <div class="product-list clearfix">
+					   <div class="row    justify-content-center;-">
 					   <div class="col-md-4">
 						 <div class="d-box">
 							 <img src="/img/all-downlads.png"  />
 							
+						   </div>
 						   </div>
 					   </div>
 					   
