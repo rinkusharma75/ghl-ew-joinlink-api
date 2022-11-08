@@ -605,7 +605,7 @@
 						   </div>
 					   </div>
 					   
-					   <div class="col-md-12">
+					   <div class="col-md-12 text-center mb-4">
 						   <a  href="#" class="down-all-link">Click Here Download All PDF </a>
 					   </div>
 					   
