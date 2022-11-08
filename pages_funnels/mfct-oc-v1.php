@@ -523,7 +523,7 @@
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
 						 <div class="d-box">
-							 <img src="/img/thanku-mfactor.jpg" style="height:324px;" />
+							 <a  href="#"> <img src="/img/thanku-mfactor.jpg" style="height:324px;" /></a>
 							 <div class="mt-4">
 								 <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
@@ -531,7 +531,7 @@
 					   </div>
 					    <div class="col-md-4">
 						 <div class="d-box">
-							 <img src="/img/Bonus-Chapter-1.jpg" />
+							 <a  href="#"> <img src="/img/Bonus-Chapter-1.jpg" /></a>
 							 <div class="mt-4">
 								 <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
@@ -539,16 +539,7 @@
 					   </div>
 					    <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/Bonus-Chapter-2.jpg" />
-							 <div class="mt-4">
-								 <a  href="#" class="down-link">Click Here Download PDF </a>
-							 </div>
-						   </div>
-					   </div>
-					   
-					   <div class="col-md-4">
-						   <div class="d-box">
-							 <img src="/img/Bonus-Chapter-3.jpg" />
+							   <a  href="#"><img src="/img/Bonus-Chapter-2.jpg" /></a>
 							 <div class="mt-4">
 								 <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
@@ -557,7 +548,16 @@
 					   
 					   <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/Bonus-Chapter-4.jpg" />
+							   <a  href="#"><img src="/img/Bonus-Chapter-3.jpg" /></a>
+							 <div class="mt-4">
+								 <a  href="#" class="down-link">Click Here Download PDF </a>
+							 </div>
+						   </div>
+					   </div>
+					   
+					   <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/Bonus-Chapter-4.jpg" /></a>
 							 <div class="mt-4">
 								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
@@ -566,7 +566,7 @@
 					   
 					   <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/Bonus-Chapter-5.jpg" />
+							   <a  href="#"> <img src="/img/Bonus-Chapter-5.jpg" /></a>
 							 <div class="mt-4">
 								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
@@ -575,7 +575,7 @@
 					   
 					    <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/BONUS-1.jpg" />
+							   <a  href="#"> <img src="/img/BONUS-1.jpg" /></a>
 							 <div class="mt-4">
 								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
@@ -583,7 +583,7 @@
 					   </div>
 					    <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/BONUS-2.jpg" />
+							   <a  href="#"> <img src="/img/BONUS-2.jpg" /></a>
 							 <div class="mt-4">
 								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
@@ -591,7 +591,7 @@
 					   </div>
 					    <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/BONUS-3.jpg" />
+							   <a  href="#"> <img src="/img/BONUS-3.jpg" /></a>
 							 <div class="mt-4">
 								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
@@ -600,7 +600,7 @@
 					   
 					    <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/BONUS-4.jpg" />
+							   <a  href="#"> <img src="/img/BONUS-4.jpg" /></a>
 							 <div class="mt-4">
 								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
@@ -608,7 +608,7 @@
 					   </div>
 					    <div class="col-md-4">
 						   <div class="d-box">
-							 <img src="/img/BONUS-5.jpg" />
+							   <a  href="#"> <img src="/img/BONUS-5.jpg" /></a>
 							 <div class="mt-4">
 								  <a  href="#" class="down-link">Click Here Download PDF </a>
 							 </div>
