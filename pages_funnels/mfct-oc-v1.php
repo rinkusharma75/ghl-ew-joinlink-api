@@ -176,7 +176,9 @@ margin-top: 40px;
 	}
 	.cons-img img
 	{
-		width:100%;
+		width: 385px;
+    margin-top: -45px;
+}
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
