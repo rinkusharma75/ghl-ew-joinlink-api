@@ -90,6 +90,8 @@
     box-shadow: 0 1px 5px rgb(0 0 0 / 20%);
     padding: 10px;
     border-radius: 5px;
+		    margin-bottom: 30px;
+
 	}
 	.d-box img
 	{
