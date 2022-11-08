@@ -139,6 +139,7 @@
     display: inline-block;
     border-radius: 5px;
     font-size: 18px;
+		margin-top: 20px;
 	}
 	.fb-txt h3
 	{
@@ -150,6 +151,11 @@
 	.fb-txt p
 	{
 		    font-size: 18px;
+	}
+	.fb-txt
+	{
+		padding-right: 110px;
+    padding-left: 25px;
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
