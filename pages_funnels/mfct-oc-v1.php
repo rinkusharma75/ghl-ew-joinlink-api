@@ -126,6 +126,20 @@
 	{
 		    height: 389px;
 	}
+	.fb-img
+	{
+		position: absolute;
+    top: -65px;
+	}
+	.fb-link-btn
+	{
+		background: #7BAD53;
+    color: #fff;
+    padding: 10px 20px;
+    display: inline-block;
+    border-radius: 5px;
+    font-size: 18px;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px)
 {
 .video-setion-mobile {
@@ -646,12 +660,12 @@
 					<!-- FB SECTION --->
 					<div class="fb-section bonus-down">
 						<div class="row">
-						<div class="col-md-4"> 
+						<div class="col-md-5"> 
 							<div class="fb-img">
 							<img src="/img/iphone-fb-gruop.png" >
 							</div>
 							</div>
-							<div class="col-md-8">
+							<div class="col-md-7">
 								<div class="fb-txt">
 									<h3> Join The M-Factor on <br> Facebook Group</h3>
 									<p>This facebook group is exclusively for M-Factor Buyers. This is a Q&A group for THE M FACTOR book published by LIFE RENU founders, DC & Sarah Fawcett.</p>
