@@ -261,7 +261,7 @@
 	.thanku-section {
 		outline: none;
 		margin-bottom: 0px;
-		width: 85%;
+		width: 86%;
 		max-width: 100%;
 		margin-left: auto;
 		margin-right: auto;
