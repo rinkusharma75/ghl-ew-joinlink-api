@@ -134,12 +134,13 @@
 	.fb-link-btn
 	{
 		background: #7BAD53;
-    color: #fff;
+    color: #fff !important;
+		text-decoration:none!important;
     padding: 10px 20px;
     display: inline-block;
     border-radius: 5px;
     font-size: 18px;
-		margin-top: 20px;
+margin-top: 40px;
 	}
 	.fb-txt h3
 	{
