@@ -198,6 +198,15 @@ margin-top: 40px;
     padding-right: 0;
     padding-left: 0;
 }
+	.cons-img img {
+    width: 100%;
+    margin-top: -45px;
+}
+	.cons-section .fb-link-btn
+	{
+		    margin-top: 20px;
+    margin-bottom: 30px;
+	}
 	.fb-link-btn
 	{
 		    margin-top: 35px;
