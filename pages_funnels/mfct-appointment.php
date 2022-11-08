@@ -116,6 +116,9 @@ p {
 <input type="submit" name="commit" class="book" value="Book An Appointment" data-disable-with="Book An Appointment">
 </div>
 </form>
+<div class="footer">
+<p>Copyright 2022. LifeRenu</p>
+</div>
 </div>
 </div>
 </div>
