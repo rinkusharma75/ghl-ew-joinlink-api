@@ -399,9 +399,8 @@ margin-top: 40px;
     position: relative;
     margin-bottom: 30px;
 }
-.cons-section
-	{
-		  outline: none;
+.cons-section {
+    outline: none;
     margin-bottom: 0px;
     width: 86%;
     max-width: 100%;
@@ -416,12 +415,12 @@ margin-top: 40px;
     border-left: none;
     border-right: none;
     padding-bottom: 15px;
-    padding: 70px;
+    padding: 20px 20px 0 20px;
     background: #fff;
     margin-top: 80px;
     position: relative;
     margin-bottom: 30px;
-	}
+}
 	.thank-heading h1 {
 		text-align: center;
 		font-size: 72px;
