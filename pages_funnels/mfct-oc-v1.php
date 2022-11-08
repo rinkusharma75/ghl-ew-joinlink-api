@@ -473,6 +473,21 @@
 
 				   </div>
 					</div>
+					
+					
+					<!-- DOWNLOAD SECTION --->
+					<div class="thanku-section">
+			  <div class="thank-heading">
+				  <h1>Download Bounus</h1>
+				  <p>Download Here all Bounus PDF's</p>
+			  </div>
+								   
+				   <div class="product-list clearfix">
+						</div>
+						</div>
+					<!--// DOWNLOAD SECTION --->
+					
+					
 				</div>
 			</div>
 			
