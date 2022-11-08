@@ -126,10 +126,14 @@
 	{
 		    height: 389px;
 	}
+	.fb-img img
+	{
+		width:100%;
+	}
 	.fb-img
 	{
 		position: absolute;
-    top: -125px;
+    top: -145px;
 	}
 	.fb-link-btn
 	{
