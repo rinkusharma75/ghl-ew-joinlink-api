@@ -294,12 +294,12 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
 
 
 
-             function addLead(listId, email, firstName, phone, sms, nextUrl='', noticeText='') {
+             function addLead(listId, email, firstName, phone, nextUrl='', noticeText='') {
                  console.log('signup');
                  jQuery('.notice').html('Validating your information');
                  jQuery('.notice').show();
 
-                 jQuery('.notice').load('/handlers/optin.php?listId=' + listId + '&email=' + email + '&firstName=' + firstName + '&phone=' + phone + '&sms=' + sms + '&noticeText=' + noticeText + '&nextUrl=' + nextUrl, function () {
+                 jQuery('.notice').load('/handlers/optin.php?listId=' + listId + '&email=' + email + '&firstName=' + firstName + '&phone=' + phone + '&noticeText=' + noticeText + '&nextUrl=' + nextUrl, function () {
                      setTimeout(function () {
                          jQuery('.notice').slideUp();
                      }, 5000);
