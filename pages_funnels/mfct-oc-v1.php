@@ -70,7 +70,7 @@
 	{
 		    margin-top: 50px;
 	}
-	.bonus-down .thank-heading p
+	.bonus-down .thank-heading h3
 	{
 		text-align:center;
 	}
@@ -510,7 +510,7 @@
 					<div class="thanku-section bonus-down">
 			  <div class="thank-heading">
 				  <h1>Download Bounus</h1>
-				  <p>Download Here all Bounus PDF's</p>
+				  <h3>Download Here all Bounus PDF's</h3>
 			  </div>
 								   
 				   <div class="product-list clearfix">
