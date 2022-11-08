@@ -619,6 +619,35 @@
 						</div>
 					<!--// DOWNLOAD SECTION --->
 					
+					
+					
+					
+						<!-- DOWNLOAD SECTION ALL--->
+					<div class="thanku-section bonus-down">
+			  <div class="thank-heading">
+				  <h1>Click here to download all files at once</h1>
+				  <h3>Download Here all Bounus PDF's</h3>
+			  </div>
+								   
+				   <div class="product-list clearfix">
+					   <div class="col-md-4">
+						 <div class="d-box">
+							 <img src="/img/thanku-mfactor.jpg"  />
+							
+						   </div>
+					   </div>
+					   
+					   
+					   
+					   <div class="col-md-12 text-center mb-4">
+						   <a  href="#" class="down-all-link">Click here to all download the bonus </a>
+					   </div>
+					   
+					   
+						</div>
+						</div>
+					<!--// DOWNLOAD SECTION ALL--->
+					
 					<!-- FB SECTION --->
 					<div class="thanku-section bonus-down">
 			  <div class="thank-heading">
