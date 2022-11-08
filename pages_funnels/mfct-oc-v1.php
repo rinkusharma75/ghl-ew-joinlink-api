@@ -564,7 +564,7 @@
 						   <div class="d-box">
 							   <a  href="#"> <img src="/img/BONUS-1.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonusF </a>
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
