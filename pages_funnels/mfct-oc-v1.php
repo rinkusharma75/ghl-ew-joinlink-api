@@ -399,7 +399,29 @@ margin-top: 40px;
     position: relative;
     margin-bottom: 30px;
 }
-
+.cons-section
+	{
+		  outline: none;
+    margin-bottom: 0px;
+    width: 86%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    /* border-color: #E6118E; */
+    /* border-width: 5px; */
+    /* border-style: solid; */
+    box-shadow: 0px 4px 104px 70px rgb(237 237 237 / 95%);
+    border-radius: 10px;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    padding-bottom: 15px;
+    padding: 70px;
+    background: #fff;
+    margin-top: 80px;
+    position: relative;
+    margin-bottom: 30px;
+	}
 	.thank-heading h1 {
 		text-align: center;
 		font-size: 72px;
@@ -693,6 +715,27 @@ margin-top: 40px;
 									<p>By following the group, you can say goodbye to yo-yo dieting and say hello to a renewed energy and zest for life.</p>
 									<div>
 										<a href="https://www.facebook.com/groups/1285115715575015" target="_blank" class="fb-link-btn">Join Our Facebook Group</a>
+										</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!--// FB SECTION --->
+					
+					<!-- FB SECTION --->
+					<div class="cons-section bonus-down">
+						<div class="row">
+						<div class="col-md-5"> 
+							<div class="cons-img">
+							<img src="/img/consul-sarah-dc-bg-1.png" >
+							</div>
+							</div>
+							<div class="col-md-7">
+								<div class="fb-txt">
+									<h3>CLAIM YOUR FREE ONE ON ONE <br> WELLNESS CONSULTATION</h3>
+									<p>As part of your M-Factor purchase, you get a FREE wellness consultation with our team of experts. Click the button below to book an appointment.</p>
+									<div>
+										<a href="#" target="_blank" class="fb-link-btn">Book Your FREE Consultation</a>
 										</div>
 								</div>
 							</div>
