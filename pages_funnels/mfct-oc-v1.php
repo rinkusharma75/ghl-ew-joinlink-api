@@ -670,17 +670,27 @@ console.log(getoto2Val);
  window.dataLayer = window.dataLayer || [];
  window.dataLayer.push({
  'event': 'mfctmLcrosssellOffer',
- 'price': getvaluecrs
+ 'price': getoto2Val
  });
 	 }
 	
-	  var getotodownnew = localStorage.getItem("protds2")
-    console.log(getotodownnew);
-    if (getotodown != null) {
+	  var getgluthynoto1Val = localStorage.getItem("gluthynoto1")
+    console.log(getgluthynoto1Val);
+    if (getgluthynoto1Val != null) {
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
-            'event': 'fffMdownsell3Offer',
-            'down2price': getotodownnew
+            'event': 'mfctmLoto3Offer',
+            'down2price': getgluthynoto1Val
+        });
+    }
+		
+		var getgluthynoto1Val = localStorage.getItem("gluthynoto1")
+    console.log(getgluthynoto1Val);
+    if (getgluthynoto1Val != null) {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            'event': 'mfctmLoto3Offer',
+            'down2price': getgluthynoto1Val
         });
     }
 
