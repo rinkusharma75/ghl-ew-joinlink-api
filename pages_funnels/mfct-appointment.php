@@ -1,9 +1,3 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BOOK A FREE CONSULTATION - LIFERENU</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
 <style>
@@ -39,7 +33,8 @@ p {
     text-align: center;
     height: -webkit-fill-available;
     padding: 40px;
-    margin: 0;
+    margin:auto;
+    width:70%;
 }
 
 .book {
@@ -59,7 +54,8 @@ p {
     text-align: center;
     height: -webkit-fill-available;
     padding: 20px 14px;
-    margin: 0;
+    margin: auto;
+    width: 100%;
 }
 
 h4 {
@@ -86,9 +82,9 @@ p {
 <div class="bg-green">
 <h4>BOOK A FREE CONSULTATION</h4>
 <p>Please fill out the form below to connect with our team of<br>experts. We will get in touch with you at your preferred time.</p>
-<div class="row pt-3">
-<div class="col-md-4"></div>
-<div class="col-md-4">
+<div class="row pt-3 justify-content-center">
+
+<div class="col-md-6">
 <form action='https://api-us1.chd01.com/accounts/2411/forms/2/subscribe/29476d226b4e987274075eb4c8c633e9e24ca179' class='full_length_box' method='post'>
 <div class="mb-3">
 <input type="text" include_blank="true" start_year="1950" name="contact_fields[first_name]" id="contact_fields_first_name" class="form-control" placeholder="First Name" required>
@@ -116,10 +112,9 @@ p {
 </div>
 </form>
 </div>
-<div class="col-md-4"></div>
+
 </div>
 </div>
 </div>
 </section>
-</body>
-</html>
+
