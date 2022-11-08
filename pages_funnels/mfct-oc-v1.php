@@ -92,7 +92,7 @@
 	.down-all-link {
     background: #599039;
     display: inline-block;
-    width: 100%;
+    width: 350px;
     color: #fff !important;
     text-align: center;
     padding: 8px 0;
@@ -133,6 +133,10 @@
 .video-setion {
     display: none;
 }
+	
+	.down-all-link {
+		width:100%;
+	}
 }
 	/* New Section Css End Here */
 
