@@ -4,7 +4,7 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'IGN+IGNPM-BUNDLE';
+$Sku = 'IGN-IGNPM-BUNDLE';
 $ProdName = 'IGNITE AND IGNITE PM';
 $ProdType = 'bottle';
 $QtyBest = 1;
