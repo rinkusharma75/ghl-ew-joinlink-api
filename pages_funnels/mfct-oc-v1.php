@@ -344,6 +344,26 @@
 		padding: 15px;
 		background:#fff;
 	}
+	
+	.fb-section {
+		outline: none;
+		margin-bottom: 0px;
+		width: 86%;
+		max-width: 100%;
+		margin-left: auto;
+		margin-right: auto;
+		border-color: #E6118E;
+		border-width: 5px;
+		border-style: solid;
+		box-shadow: 0px 4px 104px 70px rgba(237, 237, 237, 0.95);
+		border-radius: 10px;
+		border-bottom: none;
+		border-left: none;
+		border-right: none;
+		padding-bottom: 15px;
+		padding: 15px;
+		background:#fff;
+	}
 
 	.thank-heading h1 {
 		text-align: center;
@@ -624,25 +644,25 @@
 					
 					
 					<!-- FB SECTION --->
-					<div class="thanku-section bonus-down">
-			  <div class="thank-heading">
-				  <h1>Facebook</h1>
-				  <!---<h3>Download Here all Bounus PDF's</h3>-->
-			  </div>
-								   
-				   <div class="product-list clearfix">
-					   <div class="col-md-4">
-						 <div class="d-box">
-							 <a  href="https://www.facebook.com/groups/1285115715575015/?ref=share"  target="_blank"><img src="https://pngimg.com/uploads/facebook_logos/facebook_logos_PNG19762.png"  /></a>
-							
-						   </div>
-					   </div>
-					   
-					  
-					   
-					   
+					<div class="fb-section bonus-down">
+						<div class="row">
+						<div class="col-md-4"> 
+							<div class="fb-img">
+							<img src="/img/iphone-fb-gruop.png" >
+							</div>
+							</div>
+							<div class="col-md-8">
+								<div class="fb-txt">
+									<h3> Join The M-Factor on <br> Facebook Group</h3>
+									<p>This facebook group is exclusively for M-Factor Buyers. This is a Q&A group for THE M FACTOR book published by LIFE RENU founders, DC & Sarah Fawcett.</p>
+									<p>By following the group, you can say goodbye to yo-yo dieting and say hello to a renewed energy and zest for life.</p>
+									<div>
+										<a href="#" class="fb-link-btn">Join Our Facebook Group</a>
+										</div>
+								</div>
+							</div>
 						</div>
-						</div>
+					</div>
 					<!--// FB SECTION --->
 					
 
