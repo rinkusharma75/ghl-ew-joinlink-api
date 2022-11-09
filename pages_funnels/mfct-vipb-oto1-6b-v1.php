@@ -144,6 +144,9 @@ background-color: rgb(0, 0, 0);
     background-color: rgb(242, 242, 242);
     padding-bottom: 90px;
 }
+.text-center.mt-2 {
+  margin-bottom: 60px;
+}
 .title-info h2
 {
     color: rgb(228, 59, 44);
@@ -217,7 +220,6 @@ background-color: rgb(0, 0, 0);
 {
     background-color: rgb(204, 0, 0);
     padding: 13px;
-   
     
 }
 .red-text p{
@@ -286,6 +288,11 @@ background-color: rgb(0, 0, 0);
 {
     display: block;
 }
+
+.mt-5 {
+  margin-top: -2rem !important;
+}
+
 .mobss
 {
     display: none;
