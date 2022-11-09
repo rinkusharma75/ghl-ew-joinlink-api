@@ -83,7 +83,17 @@
 	{
 		text-align:center;
 		    margin-top: 10px;
+			margin-bottom: 40px;
 	}
+	.main-download-heading h3 {
+  text-align: center;
+  padding: 0px 90px;
+  font-weight: 200;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  font-family: Montserrat;
+}
+
 	.down-link {
     background: #599039;
     display: inline-block;
