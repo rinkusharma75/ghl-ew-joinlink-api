@@ -25,6 +25,15 @@
     margin-bottom: 30px;
     font-weight: 600;
 }
+
+.main-download-heading h1 {
+  text-align: center;
+  font-size: 38px;
+  color: rgb(27, 30, 36);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
 	.hh-cls
 	{
 		 font-weight: 600;
