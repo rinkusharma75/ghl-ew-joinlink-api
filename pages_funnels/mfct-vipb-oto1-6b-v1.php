@@ -30,6 +30,7 @@ $SaveReg = 0;
 $SubBest = 0;
 $SubGood = 0;
 $SubReg = 27;
+$SubReg1 = 20;
 $Shipping = 0;
 $ShippingAS = 0;
 ?>
@@ -517,7 +518,7 @@ background-color: rgb(0, 0, 0);
 <img src="/img/f-vip-bundle.png" class="img-fluid mb-4 mt-3" alt="">
 
 <div class="btn-div mt-5">
-    <a  class="btn-cls fvip text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66320">
+    <a  class="btn-cls fvip text-center" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);" id="tmp_button-66320">
         <div>
         <span class="elButtonMain">YES, Add FEMALE VIP Bundle to My ORDER</span><br>
         <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
@@ -553,7 +554,7 @@ background-color: rgb(0, 0, 0);
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
             <img src="/img/m-vip-bundle.png" alt="" class="img-fluid mb-3 mt-3">
-                <a  class="btn-cls mvip text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
+                <a  class="btn-cls mvip text-center" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" id="tmp_button-66321">
                     <div>
                     <span class="elButtonMain">YES, Add MALE VIP Bundle to My ORDER</span><br>
                     <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
