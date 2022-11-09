@@ -1068,7 +1068,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <input type="phone"  class="form-control elInputIPhone elInputIColor elInput elInputBR5 elInputIRight" id="phone" placeholder="Enter Phone Number" name="phone" required>	
 </div>
 
-			<input type="submit" name="lead-submit" id="btn-submit-frm" class="elButton elButtonSize1 elButtonColor1 elButtonRounded elButtonPadding2 elBtnVP_10 elBtnHP_25 elButtonShadowN1 elButtonNoShadow elButtonFull elButtonTxtColor3 mfs_22 ea-buttonRocking elButtonCorner0 elBTN_b_0 frm-btn-cls" value="> Go To Step #2">
+			<input type="submit" onclick="getformVal();" name="lead-submit" id="btn-submit-frm" class="elButton elButtonSize1 elButtonColor1 elButtonRounded elButtonPadding2 elBtnVP_10 elBtnHP_25 elButtonShadowN1 elButtonNoShadow elButtonFull elButtonTxtColor3 mfs_22 ea-buttonRocking elButtonCorner0 elBTN_b_0 frm-btn-cls" value="> Go To Step #2">
 
 		<!--	<a href="#submit-form" class="elButton elButtonSize1 elButtonColor1 elButtonRounded elButtonPadding2 elBtnVP_10 elBtnHP_25 elButtonShadowN1 elButtonNoShadow elButtonFull elButtonTxtColor3 mfs_22 ea-buttonRocking elButtonCorner0 elBTN_b_0"  rel="noopener noreferrer" id="undefined-668-496-1044-498-892-160" data-previous-content="<span class=&quot;elButtonMain&quot;><i class=&quot;fa_prepended fa fa-angle-right&quot;></i>Go To Step #2 </span><span class=&quot;elButtonSub&quot; style=&quot;font-size: 14px;&quot;>Get Your eBook Now!</span>" data-href-original="#submit-form"><span class="elButtonMain"><img src="https://funnels.liferenu.com/img/m-fact-next.png" alt="NEXT" title="NEXT"  class="go-to-cls"> Go To Step #2 </span><span class="elButtonSub" style="font-size: 14px;">Get Your eBook Now!</span></a>-->
 		</form>
@@ -2520,6 +2520,7 @@ var phones = document.getElementById('phone').value;
 var utls = '<?= urlencode($utmvar)?>';
 var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&phones='+phones+'&'+utls;
  //alert('Data Saved!');
+     addLead(2, 'chad.nelson@befulfilledsystems.com', 'Chad', '3334445555');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
  //alert('SAVED DATA: '+document.cookie);
