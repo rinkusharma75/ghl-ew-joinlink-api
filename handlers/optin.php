@@ -23,7 +23,7 @@ if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
 
     if($listId != ''){
         # new code to add to maropost
-        $response = maropostAdd($ContactId, $listId, $sms);
+        $response = maropostAdd($ContactId, $listId);
     }
 
     if($nextUrl != ''){
