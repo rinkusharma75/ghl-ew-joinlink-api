@@ -15,10 +15,10 @@ $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
 $PriceASBest = '0';
 $PriceASGood = '0';
-$PriceASReg = '49.00';
+$PriceASReg = '0.00';
 $PriceBest = '0';
 $PriceGood = '0';
-$PriceReg = '49.00';
+$PriceReg = '0.00';
 $SaveASBest = 0;
 $SaveASGood = 0;
 $SaveASReg = 0;
@@ -28,8 +28,8 @@ $SaveReg = 0;
 $SubBest = 0;
 $SubGood = 0;
 $SubReg = 22;
-$Shipping = 1;
-$ShippingAS = 4.95;
+$Shipping = 0;
+$ShippingAS = 0;
 ?>
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" >
