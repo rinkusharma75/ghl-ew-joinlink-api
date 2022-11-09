@@ -795,25 +795,25 @@ margin-top: 40px;
 					   
 					    <div class="col-md-4">
 						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-4.jpg" /></a>
+							   <a href="https://www.liferenu.com/what-are-you-really-eating" target='_blank'> <img src="/img/BONUS-4.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
+								  <a href="https://www.liferenu.com/what-are-you-really-eating" target='_blank' class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
 					    <div class="col-md-4">
 						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-5.jpg" /></a>
+							   <a href="https://www.liferenu.com/The-Complete-Guide-to-Chronic-Inflammation" target='_blank'> <img src="/img/BONUS-5.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
+								  <a href="https://www.liferenu.com/The-Complete-Guide-to-Chronic-Inflammation" target='_blank' class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
 					    <div class="col-md-4">
 						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-6.jpg" /></a>
+							   <a href="https://www.liferenu.com/5-Day-Fitness-Challenge" target='_blank'> <img src="/img/BONUS-6.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
+								  <a href="https://www.liferenu.com/5-Day-Fitness-Challenge" target='_blank' class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
