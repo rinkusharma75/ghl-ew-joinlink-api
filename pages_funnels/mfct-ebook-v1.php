@@ -11,13 +11,6 @@ if(strpos($uturl, '?') !== false){
 }?>
 
 
-<?php
-      
-        if(isset($_POST['lead-submit'])) {
-            addLead("fname", "email", "phone");
-        }
-    ?>
-
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
 <style>
