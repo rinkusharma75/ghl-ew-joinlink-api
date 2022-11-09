@@ -183,7 +183,6 @@ background-color: rgb(0, 0, 0);
 {
     color: rgb(255, 255, 255);
     border: 1px solid rgba(0,0,0,0.2);
-    background-color: rgb(222 14 164);  
     box-shadow: inset 0 1px 0 rgb(255 255 255 / 20%);
     display: inline-block;
     width: 100%;
