@@ -692,7 +692,7 @@ margin-top: 40px;
 					   
 					<div class="thanku-section bonus-down">
 
-			  <div class="thank-heading">
+			  <div class="main-download-heading">
 				  <h1>Download the M-Factor eBook</h1>
 				  <h3>Click on the "Download" button below or just directly click on the name of the image to start the download</h3>
 			  </div>	
