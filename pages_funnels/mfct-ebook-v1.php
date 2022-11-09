@@ -1054,7 +1054,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <p>(Save $32.00 today)</p>	
 <p>Download The eBook For <!-- $37--> Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
 <h5 class="instant">Now Available For Instant Download</h5>
-<button onclick="myFunction()">Try it</button>
+<button onclick="getformVal()">Try it</button>
 <i class="fa fa-arrow-down"></i>
 	<div class="formff" id="forms">
 		<form id="subscription_order_form" method="get" action="javascript:saveData();">
@@ -2578,14 +2578,23 @@ $(document).ready(function() {
 	
 	
 <script>
-function myFunction() {
-  var x = document.getElementById("subscription_order_form");
-  var txt = "";
-  var i;
-  for (i = 0; i < x.length; i++) {
-    txt = txt + x.elements[i].value + "<br>";
-  }
-  console.log (txt);
+function getformVal() {
+  
+    var fname = document.querySelector("#fname").value;
+    var email = document.querySelector("#email").value;
+    var phone = document.querySelector("#phone").value;
+  
+    console.log (fname);
+    console.log (email);
+    console.log (phone);
+
+
+//     var x = document.getElementById("subscription_order_form");
+//     var txt = "";
+//     var i;
+//     for (i = 0; i < x.length; i++) {
+//     txt = txt + x.elements[i].value + "<br>";
+//   }
 }
 </script>
 
