@@ -4,10 +4,10 @@ unset($_SESSION['cart']);
 unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
-$Sku = 'PRO-CHOCOPEANTBUTR+AMINO-CHRYLME';
-$Sku1 = 'PRO-CHOCOPEANTBUTR+AMINO-BLUBRYLMDE';
-$Sku2 = 'PRO-VNILA+AMINO-CHRYLME';
-$Sku3 = 'PRO-VNILA+AMINO-BLUBRYLMDE';
+$Sku = 'PRO-CHOCOPEANTBUTR-AMINO-CHRYLME';
+$Sku1 = 'PRO-CHOCOPEANTBUTR-AMINO-BLUBRYLMDE';
+$Sku2 = 'PRO-VNILA-AMINO-CHRYLME';
+$Sku3 = 'PRO-VNILA-AMINO-BLUBRYLMDE';
 $ProdName = 'Prolean Chocolate Peanut Butter & Life Aminos Cherry-Lime';
 $ProdName1 = 'Prolean Chocolate Peanut Butter & Life Aminos Blueberry-Lemonade';
 $ProdName2 = 'Prolean Vanilla & Life Aminos Cherry-Lime';
