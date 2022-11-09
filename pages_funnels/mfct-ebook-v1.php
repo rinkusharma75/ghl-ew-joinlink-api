@@ -11,11 +11,6 @@ if(strpos($uturl, '?') !== false){
 
 
 
-<?php      
-            addLead("Rajesh", "rajesh@liferenu.com", "+11918171615");
-?>
-
-
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
 
