@@ -2585,9 +2585,9 @@ function getformVal() {
     var email = document.querySelector("#email").value;
     var phone = document.querySelector("#phone").value;
   
-    console.log (fname);
-    console.log (email);
-    console.log (phone);
+    // console.log (fname);
+    // console.log (email);
+    // console.log (phone);
 
     var x = addLead (2, email, fname, phone, '', '', '');
     console.log(x);
