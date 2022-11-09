@@ -77,11 +77,11 @@ a {
 }
 
 .mvip {
-  background: #51A122;
+  background-color: #51A122;
 }
 
 .fvip {
-  background: #C91B7B;
+  background-color: #C91B7B;
 }
 
 .mainstepbox
