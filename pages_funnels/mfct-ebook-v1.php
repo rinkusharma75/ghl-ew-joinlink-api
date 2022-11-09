@@ -12,7 +12,7 @@ if(strpos($uturl, '?') !== false){
 
 <?php
         if(isset($_POST['lead-submit'])) {
-            addLead("email"), "phone";
+            addLead("email", "phone");
         }
 ?>
 
