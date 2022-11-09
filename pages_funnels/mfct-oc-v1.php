@@ -82,16 +82,20 @@
 	.bonus-down .thank-heading h3
 	{
 		text-align:center;
-		    margin-top: 10px;
-			margin-bottom: 40px;
+		margin-top: 10px;
+		margin-bottom: 40px;
+		font-family: Montserrat;
+  		font-size: 18px;
+  		font-weight: 200;
 	}
 	.main-download-heading h3 {
   text-align: center;
   padding: 0px 90px;
   font-weight: 200;
-  margin-top: 25px;
+  margin-top: 15px;
   margin-bottom: 40px;
   font-family: Montserrat;
+  font-size: 18px;
 }
 
 	.down-link {

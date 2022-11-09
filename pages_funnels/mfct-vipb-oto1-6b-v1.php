@@ -5,10 +5,12 @@ unset($_SESSION['cartcount']);
 
 $headingText = 'Month Supply';
 $Sku = 'MALE-VIP-BUNDLE';
+$Sku1 = 'FEMALE-VIP-BUNDLE';
 $ProdName = 'Liferenu Male VIP Bundle';
+$ProdName1 = 'Liferenu Female VIP Bundle';
 $ProdType = 'bottle';
 $QtyBest = 1;
-$QtyGood = 2;
+$QtyGood = 1;
 $QtyReg = 1;
 $ProdImgBest = CDN . '/img/m-fact-multi-bottle.webp';
 $ProdImgGood = CDN . '/img/m-fact-multi-bottle.webp';
