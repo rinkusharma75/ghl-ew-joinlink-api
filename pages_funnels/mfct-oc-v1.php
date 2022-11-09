@@ -696,6 +696,47 @@ margin-top: 40px;
 				  <h1>Download Bonuses</h1>
 				  <h3>Download All of Your Bonus Books Here</h3>
 			  </div>
+
+			  <div class="product-list clearfix">
+					   <div class="col-md-4">
+						 <div class="d-box">
+							 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
+							 <div class="mt-4">
+								 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" class="down-link" download>Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+					   
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-1.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-2.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+					    <div class="col-md-4">
+						   <div class="d-box">
+							   <a  href="#"> <img src="/img/BONUS-3.jpg" /></a>
+							 <div class="mt-4">
+								  <a  href="#" class="down-link">Click here to download the bonus </a>
+							 </div>
+						   </div>
+					   </div>
+
+			  <div class="thank-heading">
+				  <h1>Download Bonuses</h1>
+				  <h3>Download All of Your Bonus Books Here</h3>
+			  </div>
 								   
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
@@ -715,7 +756,7 @@ margin-top: 40px;
 							 </div>
 						   </div>
 					   </div>
-					   
+
 					    <div class="col-md-4">
 						   <div class="d-box">
 							   <a  href="#"> <img src="/img/BONUS-2.jpg" /></a>
