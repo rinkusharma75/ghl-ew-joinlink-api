@@ -1054,6 +1054,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <p>(Save $32.00 today)</p>	
 <p>Download The eBook For <!-- $37--> Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
 <h5 class="instant">Now Available For Instant Download</h5>
+<button onclick="myFunction()">Try it</button>
 <i class="fa fa-arrow-down"></i>
 	<div class="formff" id="forms">
 		<form id="subscription_order_form" method="get" action="javascript:saveData();">
@@ -1850,7 +1851,6 @@ In The World</h2>
 <p>(Save $32.00 today)</p>
 <p>Download The eBook For <span class="text-decoration-line-through">$37</span> Just $5.00! Delivered instantly. Start reading in the next 2 minutes.</p>
 <p class="text-success">Available For Instant Download</p>
-<button onclick="myFunction()">Try it</button>
 <a href="#scroll-order" class="elButton elButtonSize1 elButtonColor1 elButtonRounded elButtonPadding2 elBtnVP_10 elBtnHP_25 elButtonShadowN1 elButtonNoShadow elButtonFull elButtonTxtColor3 mfs_22 ea-buttonRocking elButtonCorner0 elBTN_b_0" style="color: rgb(0, 40, 63); background: rgb(255, 169, 0); font-size: 22px;" rel="noopener noreferrer" id="undefined-668-496-1044-498-892-160" data-previous-content="<span class=&quot;elButtonMain&quot;><i class=&quot;fa_prepended fa fa-angle-right&quot;></i>Go To Step #2 </span><span class=&quot;elButtonSub&quot; style=&quot;font-size: 14px;&quot;>Get Your eBook Now!</span>" data-href-original="#submit-form"><span class="elButtonMain">Download eBook Now! &nbsp;<i class="fa fa-mouse-pointer" aria-hidden="true"></i></span><span class="elButtonSub" style="font-size: 14px;">Backed By Our 30 Day 100% Money Back Guarantee</span></a>
 <div class="text-center pt-3">
 <a href="#scroll-order">Click Here To Get Your eBook</a>	
