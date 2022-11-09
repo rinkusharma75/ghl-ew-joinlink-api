@@ -11,8 +11,8 @@ if(strpos($uturl, '?') !== false){
 
 
 <?php
-        if(isset($_GET['lead-submit'])) {
-            addLead("email");
+        if(isset($_POST['lead-submit'])) {
+            addLead("email"), "phone";
         }
 ?>
 
@@ -1065,7 +1065,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 	<div class="formff" id="forms">
 		<form id="subscription_order_form" method="get" action="javascript:saveData();">
 <div class="mb-3">
-<input type="text" id="fname" placeholder="First Name" name="name" required  class="form-control elInputIUser elInputIColor elInput elInputBR5 elInputIRight">	
+<input type="text" id="fname" placeholder="First Name" name="name" required  class="form-control elInputIUser elInputIColor elInput elInputBR5 elInputIRight">
 </div>
 <div class="mb-3">
 <input type="email"  class="form-control elInputIEmail elInputIColor elInput elInputBR5 elInputIRight" id="email" placeholder="Enter Email" name="email" required>	
