@@ -506,7 +506,7 @@ background-color: rgb(0, 0, 0);
         <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
 </div>
-<img src="/images/product-bundle-sales.png" alt="" class="img-fluid mb-3 mt-3">
+<img src="img/m-vip-bundle.png" alt="" class="img-fluid mb-3 mt-3">
 
 <div class="red-text text-center">
     <p>In fact, I’m so confident that the VIP Metabolic bundle will work wonders for you that you can try it today risk-free for the next 60 days. </p>
