@@ -334,7 +334,7 @@ if(!isset($_SESSION['funnelFlow'])){
         if(isset($_GET['Sku']) && $_GET['Sku'] == 'MALE-VIP-BUNDLE') {
             $funnelFlow = array('mfct-proami-oto2-v1','mfct-oc-v1');
 	}
-		else if(isset($_GET['Sku']) && $_GET['Sku'] == 'FEMALE-VIP-BUNDLE') {
+		elseif (isset($_GET['Sku']) && $_GET['Sku'] == 'FEMALE-VIP-BUNDLE') {
 		$funnelFlow = array('mfct-proami-oto2-v1','mfct-oc-v1');
 }
         else {
