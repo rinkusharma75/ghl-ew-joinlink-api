@@ -56,6 +56,18 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     }
     ?>
 <script type="text/javascript">
+
+    function addLead(listId, email, firstName, phone, nextUrl='', noticeText='') {
+        console.log('signup');
+        jQuery('.notice').html('Validating your information');
+        jQuery('.notice').show();
+
+        jQuery('.notice').load('/handlers/optin.php?listId=' + listId + '&email=' + email + '&firstName=' + firstName + '&phone=' + phone + '&noticeText=' + noticeText + '&nextUrl=' + nextUrl, function () {
+            setTimeout(function () {
+                jQuery('.notice').slideUp();
+            }, 5000);
+        });
+    }
              
 			 let formData = 'firstName=name&lastName=name';
            
@@ -291,22 +303,6 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
                 }
             });
         }
-
-
-
-             function addLead(listId, email, firstName, phone, nextUrl='', noticeText='') {
-                 console.log('signup');
-                 jQuery('.notice').html('Validating your information');
-                 jQuery('.notice').show();
-
-                 jQuery('.notice').load('/handlers/optin.php?listId=' + listId + '&email=' + email + '&firstName=' + firstName + '&phone=' + phone + '&noticeText=' + noticeText + '&nextUrl=' + nextUrl, function () {
-                     setTimeout(function () {
-                         jQuery('.notice').slideUp();
-                     }, 5000);
-                 });
-             }
-
-		
 		
         var refreshSn = function () {
             var time = 600000; // 10 mins
