@@ -9,7 +9,7 @@ if(strpos($uturl, '?') !== false){
     $utmvar = '1';
 }?>
 
-<?php      
+<?php
         if(isset($_POST['lead-submit'])) {
             addLead(
                 "listId" => "2",
@@ -19,7 +19,6 @@ if(strpos($uturl, '?') !== false){
             );
         }
 ?>
-
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
 
