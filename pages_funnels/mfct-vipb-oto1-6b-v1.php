@@ -498,6 +498,7 @@ background-color: rgb(0, 0, 0);
 <div class="btn-div mt-5">
     <a  class="btn-cls fvip text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66320">
         <div>
+        <img src="/img/m-vip-bundle.png" alt="" class="img-fluid mb-3 mt-3">
         <span class="elButtonMain">YES, Add FEMALE VIP Bundle to My ORDER</span><br>
         <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
     </div>
@@ -506,7 +507,7 @@ background-color: rgb(0, 0, 0);
         <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
 </div>
-<img src="/img/m-vip-bundle.png" alt="" class="img-fluid mb-3 mt-3">
+
 
 <div class="red-text text-center">
     <p>In fact, I’m so confident that the VIP Metabolic bundle will work wonders for you that you can try it today risk-free for the next 60 days. </p>
