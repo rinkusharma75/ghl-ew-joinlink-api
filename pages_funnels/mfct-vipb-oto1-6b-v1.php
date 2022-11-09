@@ -266,7 +266,7 @@ background-color: rgb(0, 0, 0);
 }
 
 .rotate {
-  animation: rotation 8s infinite linear;
+  animation: rotation 10s infinite linear;
 }
 
 @keyframes rotation {
