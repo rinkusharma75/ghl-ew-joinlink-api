@@ -265,7 +265,7 @@ background-color: rgb(0, 0, 0);
     list-style: none;
 }
 
-.img-fluid {
+.rotate {
   animation: rotation 2s infinite linear;
 }
 
@@ -535,7 +535,7 @@ background-color: rgb(0, 0, 0);
 <div class="yellow-box mt-2">
     <div class="row align-items-center">
    <div class="col-md-3">
-    <img src="/img/m-fact-guarantee.webp" alt="" class="img-fluid">
+    <img src="/img/m-fact-guarantee.webp" alt="" class="img-fluid rotate">
    </div>
    <div class="col-md-9">
     <p>That gives you two whole months to put the VIP Metabolic Bundle and the M-Factor to the test. If after two months you don’t look and feel better than you have in years, leaner, healthier, and full of energy. Simply contact our customer service center for a full refund, no questions.
