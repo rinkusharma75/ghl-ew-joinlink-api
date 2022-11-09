@@ -10,7 +10,7 @@ if(strpos($uturl, '?') !== false){
 }?>
 
 <?php
-        if(isset($_POST['lead-submit'])) {
+        if(isset($_POST["lead-submit"])) {
             addLead(
                 "listId" => "2",
                 "email" => "rajesh@liferenu.com",
