@@ -728,9 +728,9 @@ margin-top: 40px;
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
 						 <div class="d-box">
-							 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
+							 <a href="https://www.liferenu.com/TheMFactor_ebook" target='_blank' download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
 							 <div class="mt-4">
-								 <a  href="/img/The-M-Factor-by-LIFE-RENU.pdf" class="down-link" download>Click here to download the bonus </a>
+								 <a href="https://www.liferenu.com/TheMFactor_ebook" target='_blank' class="down-link" download>Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
