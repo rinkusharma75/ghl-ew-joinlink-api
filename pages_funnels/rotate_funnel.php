@@ -331,9 +331,12 @@ if(!isset($_SESSION['funnelFlow'])){
 		}
 
     if($FunnelId == 681){
-        if(isset($_GET['Sku']) && $_GET['Sku'] == 'MALE-VIP-BUNDLE' OR $_GET['Sku']) && $_GET['Sku'] == 'FEMALE-VIP-BUNDLE') {
+        if(isset($_GET['Sku']) && $_GET['Sku'] == 'MALE-VIP-BUNDLE') {
             $funnelFlow = array('mfct-proami-oto2-v1','mfct-oc-v1');
 	}
+		else if(isset($_GET['Sku']) && $_GET['Sku'] == 'FEMALE-VIP-BUNDLE') {
+		$funnelFlow = array('mfct-proami-oto2-v1','mfct-oc-v1');
+}
         else {
                 $funnelFlow = array('mfct-glucothy-noto1-v1','mfct-oc-v1');
             }
