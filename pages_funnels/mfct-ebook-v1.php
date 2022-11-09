@@ -2589,13 +2589,7 @@ function getformVal() {
     console.log (email);
     console.log (phone);
 
-    function addLead (
-        listId => "2",
-        email => email,
-        firtName => fname,
-        phone => phone,
-        sms => ''
-    );
+    function addLead (2, email, fname, phone);
 
     console.log("Success");
 
