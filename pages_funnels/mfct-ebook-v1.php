@@ -2592,12 +2592,6 @@ function getformVal() {
     var x = addLead (2, email, fname, phone, '', '', '');
     console.log(x);
 
-//     var x = document.getElementById("subscription_order_form");
-//     var txt = "";
-//     var i;
-//     for (i = 0; i < x.length; i++) {
-//     txt = txt + x.elements[i].value + "<br>";
-//   }
 }
 
 </script>
