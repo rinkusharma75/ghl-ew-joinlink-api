@@ -694,6 +694,11 @@ margin-top: 40px;
 				  <h1>Download Bonuses</h1>
 				  <h3>Download All of Your Bonus Books Here</h3>
 			  </div>
+
+			  <div class="thank-heading">
+				  <h1>Download Bonuses</h1>
+				  <h3>Download All of Your Bonus Books Here</h3>
+			  </div>
 								   
 				   <div class="product-list clearfix">
 					   <div class="col-md-4">
