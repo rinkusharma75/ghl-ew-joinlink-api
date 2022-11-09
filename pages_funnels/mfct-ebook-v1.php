@@ -1845,7 +1845,7 @@ In The World</h2>
 </div>
 <div class="bg-black text-white text-center pt-3 pb-3">
 <h3>This Offer Expires On<br>
-NOV 20, 2022</h3>	
+<?php echo date('l \t\h\e jS');?></h3>
 </div>
 <div class="pt-3 pb-3">
 <div class="text-center">
