@@ -89,7 +89,7 @@
   text-align: center;
   padding: 0px 90px;
   font-weight: 200;
-  margin-top: 10px;
+  margin-top: 25px;
   margin-bottom: 40px;
   font-family: Montserrat;
 }
