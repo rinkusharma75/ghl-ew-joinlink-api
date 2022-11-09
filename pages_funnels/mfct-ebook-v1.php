@@ -1845,7 +1845,7 @@ In The World</h2>
 </div>
 <div class="bg-black text-white text-center pt-3 pb-3">
 <h3>This Offer Expires On<br>
-<?php echo date('l \t\h\e jS');?></h3>
+<?php echo date("F j, Y, g:i a");?></h3>
 </div>
 <div class="pt-3 pb-3">
 <div class="text-center">
