@@ -777,18 +777,18 @@ margin-top: 40px;
 
 					    <div class="col-md-4">
 						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-2.jpg" /></a>
+							   <a href="https://www.liferenu.com/ancient-superfoods" target='_blank'> <img src="/img/BONUS-2.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
+								  <a href="https://www.liferenu.com/ancient-superfoods" target='_blank' class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
 
 					    <div class="col-md-4">
 						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-3.jpg" /></a>
+							   <a href="https://www.liferenu.com/21-Things-To-Do-Feel-Happy-All-Day" target='_blank'> <img src="/img/BONUS-3.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
+								  <a href="https://www.liferenu.com/21-Things-To-Do-Feel-Happy-All-Day" target='_blank' class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
