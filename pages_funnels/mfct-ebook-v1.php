@@ -10,13 +10,6 @@ if(strpos($uturl, '?') !== false){
 }?>
 
 
-<?php
-        if(isset($_POST['lead-submit'])) {
-            addLead("2", "email", "fname",  "phone");
-        }
-?>
-
-
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
 
 <style>
@@ -2583,7 +2576,17 @@ $(document).ready(function() {
 </script>
 	
 	
-
+<script>
+function myFunction() {
+  var x = document.getElementById("subscription_order_form");
+  var txt = "";
+  var i;
+  for (i = 0; i < x.length; i++) {
+    txt = txt + x.elements[i].value + "<br>";
+  }
+  console.log (txt);
+}
+</script>
 
 
 <script>
