@@ -689,8 +689,8 @@ margin-top: 40px;
 					
 					
 					<!-- DOWNLOAD SECTION --->
-					<div class="thanku-section bonus-down">
-			  <div class="thank-heading">
+					
+					<div class="thank-heading">
 				  <h1>Download Bonuses</h1>
 				  <h3>Download All of Your Bonus Books Here</h3>
 			  </div>
@@ -704,6 +704,9 @@ margin-top: 40px;
 							 </div>
 						   </div>
 					   </div>
+					   
+					<div class="thanku-section bonus-down">
+			 
 
 			  <div class="thank-heading">
 				  <h1>Download Bonuses</h1>
