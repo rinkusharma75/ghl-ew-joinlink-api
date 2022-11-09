@@ -8,6 +8,7 @@
 		min-height:auto;
 	}
 	
+	
 	.new-sec-cls .latrs {
     text-align: left;
     margin-top: 40px;	
