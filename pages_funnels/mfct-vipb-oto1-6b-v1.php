@@ -487,7 +487,7 @@ background-color: rgb(0, 0, 0);
 <p>Finally, we had our team of experts formulate a nighttime fat burner that helps you fall asleep faster and stay asleep longer. It also helps you sleep deeper too. And that does two things.</p>
 <p>It increases growth hormone production, which helps you burn fat while you sleep, and, number two, it balances your cortisol levels, a hormone commonly associated with fat storage and weight gain.</p>
 
-<img src="/img/m-fact-multi-bottle.webp" class="img-fluid mb-4 mt-3" alt="">
+<img src="img/f-vip-bundle.png" class="img-fluid mb-4 mt-3" alt="">
 
 <p>Together these five proprietary blends activate the M-Factor. Which means you lose weight faster and you reach your fitness goals sooner.</p>
 <p>Sold separately, each formula costs $89 for a one-month supply, but right now, on this page only, you can get all five M-Factor formulas for just $25.80 each when you subscribe to what we call the monthly VIP Metabolic Bundle.</p>
