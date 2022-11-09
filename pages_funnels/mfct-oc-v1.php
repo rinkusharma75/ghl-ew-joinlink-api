@@ -7,7 +7,7 @@
 	.new-sec-cls  .prods {
 		min-height:auto;
 	}
-	
+
 	
 	.new-sec-cls .latrs {
     text-align: left;

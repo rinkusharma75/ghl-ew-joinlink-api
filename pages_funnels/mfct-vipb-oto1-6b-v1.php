@@ -264,6 +264,20 @@ background-color: rgb(0, 0, 0);
     padding: 0;
     list-style: none;
 }
+
+.img-fluid {
+  animation: rotation 2s infinite linear;
+}
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(359deg);
+  }
+}
+
 .foot-list li span
 {
     color: rgb(255, 255, 255);
