@@ -531,6 +531,7 @@ background-color: rgb(0, 0, 0);
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
+            <img src="/img/m-vip-bundle.png" alt="" class="img-fluid mb-3 mt-3">
                 <a  class="btn-cls mvip text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
                     <div>
                     <span class="elButtonMain">YES, Add MALE VIP Bundle to My ORDER</span><br>
@@ -539,7 +540,6 @@ background-color: rgb(0, 0, 0);
                 </a>
               
             </div>
-            <img src="/img/m-vip-bundle.png" alt="" class="img-fluid mb-3 mt-3">
             <div class="text-center mt-4">
                 <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
             </div>
