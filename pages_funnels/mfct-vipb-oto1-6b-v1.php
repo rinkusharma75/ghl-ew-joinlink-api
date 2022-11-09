@@ -172,7 +172,7 @@ background-color: rgb(0, 0, 0);
 {
     color: rgb(255, 255, 255);
     border: 1px solid rgba(0,0,0,0.2);
-    background-color: rgb(62, 162, 68);
+    background-color: rgb(222 14 164);  
     box-shadow: inset 0 1px 0 rgb(255 255 255 / 20%);
     display: inline-block;
     width: 100%;
@@ -488,7 +488,7 @@ background-color: rgb(0, 0, 0);
 <div class="btn-div mt-5">
     <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66320">
         <div>
-        <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
+        <span class="elButtonMain">YES, Add FEMALE VIP Bundle to My ORDER</span><br>
         <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
     </div>
     </a>
@@ -496,7 +496,7 @@ background-color: rgb(0, 0, 0);
         <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
 </div>
-<img src="/img/m-fact-multi-bottle.webp" alt="" class="img-fluid mb-3 mt-3">
+<img src="/images/product-bundle-sales.png" alt="" class="img-fluid mb-3 mt-3">
 
 <div class="red-text text-center">
     <p>In fact, I’m so confident that the VIP Metabolic bundle will work wonders for you that you can try it today risk-free for the next 60 days. </p>
@@ -523,7 +523,7 @@ background-color: rgb(0, 0, 0);
             <div class="btn-div-btm mt-4">
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
                     <div>
-                    <span class="elButtonMain">Yes, Please Add VIP Bundle To My Order</span><br>
+                    <span class="elButtonMain">YES, Add MALE VIP Bundle to My ORDER</span><br>
                     <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
                 </div>
                 </a>
