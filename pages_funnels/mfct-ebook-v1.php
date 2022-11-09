@@ -2589,6 +2589,9 @@ function getformVal() {
     console.log (email);
     console.log (phone);
 
+    var x = addLead (2, email, fname, phone, '', '', '');
+    console.log(x);
+
 //     var x = document.getElementById("subscription_order_form");
 //     var txt = "";
 //     var i;
@@ -2599,13 +2602,13 @@ function getformVal() {
 
 </script>
 
-<script>
+<!-- <script>
 
-function addLead (2, email, fname, phone);
+function addLead(2, email, fname, phone);
 
 console.log("Success");
 
-</script>
+</script> -->
 
 
 
