@@ -2578,6 +2578,7 @@ $(document).ready(function() {
 	
 	
 <script>
+
 function getformVal() {
   
     var fname = document.querySelector("#fname").value;
@@ -2588,6 +2589,15 @@ function getformVal() {
     console.log (email);
     console.log (phone);
 
+    function addLead (
+        listId => "2",
+        email => email,
+        firtName => fname,
+        phone => phone,
+        sms => ''
+    );
+
+    console.log("Success");
 
 //     var x = document.getElementById("subscription_order_form");
 //     var txt = "";
@@ -2596,6 +2606,7 @@ function getformVal() {
 //     txt = txt + x.elements[i].value + "<br>";
 //   }
 }
+
 </script>
 
 
