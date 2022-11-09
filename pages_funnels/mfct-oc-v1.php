@@ -707,57 +707,15 @@ margin-top: 40px;
 						   </div>
 					   </div>
 					   
-					    <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-1.jpg" /></a>
-							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
-							 </div>
-						   </div>
-					   </div>
+					    
 
-					    <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-2.jpg" /></a>
-							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
-							 </div>
-						   </div>
-					   </div>
 					   
-					    <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-3.jpg" /></a>
-							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
-							 </div>
-						   </div>
-					   </div>
 					   
-					    <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-4.jpg" /></a>
-							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
-							 </div>
-						   </div>
-					   </div>
-					    <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-5.jpg" /></a>
-							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
-							 </div>
-						   </div>
-					   </div>
-					    <div class="col-md-4">
-						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-6.jpg" /></a>
-							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
-							 </div>
-						   </div>
-					   </div>
+					    
+					   
+					   
+					   
+					    
 					    
 					   
 					<!--   <div class="col-md-12 text-center mb-4">
