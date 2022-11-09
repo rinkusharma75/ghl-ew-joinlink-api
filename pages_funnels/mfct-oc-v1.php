@@ -768,9 +768,9 @@ margin-top: 40px;
 					   
 					    <div class="col-md-4">
 						   <div class="d-box">
-							   <a  href="#"> <img src="/img/BONUS-1.jpg" /></a>
+							   <a href="https://www.liferenu.com/Weight-Loss-Tips-from-Hollywood-Chefs" target='_blank'> <img src="/img/BONUS-1.jpg" /></a>
 							 <div class="mt-4">
-								  <a  href="#" class="down-link">Click here to download the bonus </a>
+								  <a href="https://www.liferenu.com/Weight-Loss-Tips-from-Hollywood-Chefs" target='_blank' class="down-link">Click here to download the bonus </a>
 							 </div>
 						   </div>
 					   </div>
