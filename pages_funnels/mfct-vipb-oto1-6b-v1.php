@@ -75,6 +75,15 @@ a {
 .logo img{
     width: 290px;
 }
+
+.mvip {
+  background: #51A122;
+}
+
+.fvip {
+  background: #C91B7B;
+}
+
 .mainstepbox
 {
     display: flex;
