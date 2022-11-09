@@ -487,13 +487,13 @@ background-color: rgb(0, 0, 0);
 <p>Finally, we had our team of experts formulate a nighttime fat burner that helps you fall asleep faster and stay asleep longer. It also helps you sleep deeper too. And that does two things.</p>
 <p>It increases growth hormone production, which helps you burn fat while you sleep, and, number two, it balances your cortisol levels, a hormone commonly associated with fat storage and weight gain.</p>
 
-<img src="img/f-vip-bundle.png" class="img-fluid mb-4 mt-3" alt="">
-
 <p>Together these five proprietary blends activate the M-Factor. Which means you lose weight faster and you reach your fitness goals sooner.</p>
 <p>Sold separately, each formula costs $89 for a one-month supply, but right now, on this page only, you can get all five M-Factor formulas for just $25.80 each when you subscribe to what we call the monthly VIP Metabolic Bundle.</p>
 <p>That’s all five formulas for over 70% off! And that price is locked in as long as you stay a subscriber. And you can cancel anytime. </p>
 <p>You can effortlessly activate the M-Factor month after month for a fraction of what you’d usually pay. Transforming your body and your life. That’s less than one session with a top personal trainer or a night out on the town. But this offer is only available on this page.</p>
 <p>When you say yes to the VIP Metabolic Bundle, you’ll receive all five M-Factor formulas delivered right to your door each month for 70% off the individual bottle price. And the results are going to blow your mind.</p>
+
+<img src="img/f-vip-bundle.png" class="img-fluid mb-4 mt-3" alt="">
 
 <div class="btn-div mt-5">
     <a  class="btn-cls fvip text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66320">
