@@ -2519,11 +2519,7 @@ var emails = document.getElementById('email').value;
 var phones = document.getElementById('phone').value;
 var utls = '<?= urlencode($utmvar)?>';
 var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&phones='+phones+'&'+utls;
-console.log (fnames);
-console.log (emails);
-console.log (phones);
-
-    addLead (2, emails, fnames, phones);
+ //alert('Data Saved!');
  addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
 }
  //alert('SAVED DATA: '+document.cookie);
@@ -2589,12 +2585,12 @@ function getformVal() {
     var email = document.querySelector("#email").value;
     var phone = document.querySelector("#phone").value;
   
-    console.log (fname);
-    console.log (email);
-    console.log (phone);
+    // console.log (fname);
+    // console.log (email);
+    // console.log (phone);
 
-    addLead (2, email, fname, phone, '', '', '');
-
+    var x = addLead (2, email, fname, phone, '', '', '');
+    console.log(x);
 
 //     var x = document.getElementById("subscription_order_form");
 //     var txt = "";
