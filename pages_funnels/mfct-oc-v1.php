@@ -1,5 +1,9 @@
 <style>
 	/* New Section Css Start Here */
+	
+	* {
+		font-family: Montserrat !important;
+	}	
 	.new-sec-cls  .prods {
 		min-height:auto;
 	}
