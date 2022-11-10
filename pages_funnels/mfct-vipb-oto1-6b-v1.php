@@ -210,7 +210,7 @@ background-color: rgb(0, 0, 0);
 .no-thanks-link
 {
     color: rgb(204, 54, 54);
-    font-size: 14px;
+    font-size: 16px;
     display: inline-block;
 }
 .no-thanks-link:hover{
