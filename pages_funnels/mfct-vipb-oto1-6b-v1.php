@@ -537,7 +537,7 @@ background-color: rgb(0, 0, 0);
    </div>
 </div>
 
-<br><br>
+<br>
 <div class="row">
 	<div class="col-md-6">
 		<div class="oto-box">
