@@ -705,8 +705,6 @@ margin-top: 40px;
 					
 					
 				
-					</div>
-		</section>
 
 
 
