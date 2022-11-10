@@ -312,7 +312,10 @@ background-color: rgb(0, 0, 0);
 {
     display: none;
 }
-	
+	.oto-box
+	{
+		box-shadow: 0 4px 7px #ccc;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .mainstepbox
     
@@ -534,8 +537,9 @@ background-color: rgb(0, 0, 0);
 </div>
 
 
-<div class="row">
+<div class="row mt-4">
 	<div class="col-md-6">
+		<div class="oto-box">
 <img src="/img/f-vip-bundle.png" class="img-fluid mb-5 mt-3" alt="">
 <div class="btn-div mt-5">
     <a  class="btn-cls fvip text-center" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);" id="tmp_button-66320">
@@ -548,8 +552,10 @@ background-color: rgb(0, 0, 0);
         <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
 	</div>
+		</div>
 		</div> <!--col-md-6 end -->
 	<div class="col-md-6">	
+			<div class="oto-box">
             <img src="/img/m-vip-bundle.png" alt="" class="img-fluid mb-3 mt-3">
                 <a  class="btn-cls mvip text-center" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" id="tmp_button-66321">
                     <div>
@@ -562,7 +568,7 @@ background-color: rgb(0, 0, 0);
                 <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
 		</div>
 	</div>
-	
+	</div>
 	</div> <!-- Row End -->
 	
 	
