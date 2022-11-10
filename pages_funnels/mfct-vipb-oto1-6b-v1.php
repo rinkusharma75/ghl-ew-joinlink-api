@@ -198,7 +198,7 @@ background-color: rgb(0, 0, 0);
 }
 .btn-cls .elButtonMain
 {
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 600;
 }
 .btn-cls .elButtonSub
@@ -210,7 +210,7 @@ background-color: rgb(0, 0, 0);
 .no-thanks-link
 {
     color: rgb(204, 54, 54);
-    font-size: 16px;
+    font-size: 14px;
     display: inline-block;
 }
 .no-thanks-link:hover{
@@ -312,10 +312,11 @@ background-color: rgb(0, 0, 0);
 {
     display: none;
 }
-	.oto-box
-	{
-		box-shadow: 0 4px 7px #ccc;
-	}
+	.oto-box {
+    box-shadow: 0 4px 7px #ccc;
+    padding: 5px;
+    border-radius: 5px;
+}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .mainstepbox
     
