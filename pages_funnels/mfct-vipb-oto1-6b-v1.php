@@ -515,20 +515,7 @@ background-color: rgb(0, 0, 0);
 <p>You can effortlessly activate the M-Factor month after month for a fraction of what you’d usually pay. Transforming your body and your life. That’s less than one session with a top personal trainer or a night out on the town. But this offer is only available on this page.</p>
 <p>When you say yes to the VIP Metabolic Bundle, you’ll receive all five M-Factor formulas delivered right to your door each month for 70% off the individual bottle price. And the results are going to blow your mind.</p>
 
-<img src="/img/f-vip-bundle.png" class="img-fluid mb-4 mt-3" alt="">
-
-<div class="btn-div mt-5">
-    <a  class="btn-cls fvip text-center" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);" id="tmp_button-66320">
-        <div>
-        <span class="elButtonMain">YES, Add FEMALE VIP Bundle to My ORDER</span><br>
-        <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
-    </div>
-    </a>
-    <div class="text-center mt-2">
-        <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
-    </div>
-</div>
-
+		    
 
 <div class="red-text text-center">
     <p>In fact, I’m so confident that the VIP Metabolic bundle will work wonders for you that you can try it today risk-free for the next 60 days. </p>
@@ -548,6 +535,21 @@ background-color: rgb(0, 0, 0);
 </div>
 
 </div>
+		    
+<img src="/img/f-vip-bundle.png" class="img-fluid mb-4 mt-3" alt="">
+
+<div class="btn-div mt-5">
+    <a  class="btn-cls fvip text-center" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);" id="tmp_button-66320">
+        <div>
+        <span class="elButtonMain">YES, Add FEMALE VIP Bundle to My ORDER</span><br>
+        <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
+    </div>
+    </a>
+    <div class="text-center mt-2">
+        <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+    </div>
+</div>
+
 
 <div class="container">
     <div class="row">
