@@ -948,6 +948,15 @@ a {
 <script type="text/javascript">(function e(){var e=document.createElement("script");e.type="text/javascript",e.async=true,e.src="//staticw2.yotpo.com/OpW0C7UxWDYRk1ZnK1OhrFzzhlVSYFUIM1ashMdf/widget.js";var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t)})();</script>
 </head>
 <body>
+
+<div class="noticeFix">
+    <div class="alert alert-warning notice shadow" style="display: none">
+        <!--ajax--><img src="<?=CDN10X?>/images/ajax-loader-3.gif" alt="loading" />
+        <small> <b>Please wait, validating...</b></small>
+    </div>
+    <div class="alert alert-danger error shadow cursor" onClick="hideDiv('.error')" style="display: none"></div>
+    <div class="data" style="display:none"></div>
+</div>
 	
 	<?php
 
