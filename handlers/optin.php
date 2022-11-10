@@ -5,7 +5,6 @@ require_once (ROOT.'/includes/configs.php');
 $email = $_GET['email'];
 $firstName = $_GET['firstName'];
 $phone = $_GET['phone'];
-$sms = $_GET['sms'];
 $listId = $_GET['listId'];
 $noticeText = $_GET['noticeText'];
 
