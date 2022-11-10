@@ -701,6 +701,49 @@ margin-top: 40px;
 						</div>
 						</div>
 					<!--// BONUS DOWNLOAD SECTION --->
+
+					<!-- FB SECTION --->
+					<div class="fb-section bonus-down">
+						<div class="row">
+						<div class="col-md-5"> 
+							<div class="fb-img">
+							<img src="/img/iphone-fb-gruop.png" >
+							</div>
+							</div>
+							<div class="col-md-7">
+								<div class="fb-txt">
+									<h3> Join The M-Factor on <br> Facebook Group</h3>
+									<p>This facebook group is exclusively for M-Factor Buyers. This is a Q&A group for THE M FACTOR book published by LIFE RENU founders, DC & Sarah Fawcett.</p>
+									<p>By following the group, you can say goodbye to yo-yo dieting and say hello to a renewed energy and zest for life.</p>
+									<div>
+										<a href="https://www.facebook.com/groups/1285115715575015" target="_blank" class="fb-link-btn">Join Our Facebook Group</a>
+										</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!--// FB SECTION --->
+					
+					<!-- FREE CONSULT SECTION --->
+					<div class="cons-section bonus-down">
+						<div class="row">
+						<div class="col-md-5"> 
+							<div class="cons-img">
+							<img src="/img/consul-sarah-dc-bg-1.png" >
+							</div>
+							</div>
+							<div class="col-md-7">
+								<div class="cons-txt">
+									<h3>CLAIM YOUR FREE ONE ON ONE <br> WELLNESS CONSULTATION</h3>
+									<p>As part of your M-Factor purchase, you get a FREE wellness consultation with our team of experts. Click the button below to book an appointment.</p>
+									<div>
+										<a href="https://funnels.liferenu.com/news/681/mfct-appointment" target="_blank" class="fb-link-btn">Book Your FREE Consultation</a>
+										</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!--// FREE CONSULT SECTION --->
 					
 			</div>
 </section>

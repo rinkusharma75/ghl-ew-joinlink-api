@@ -851,7 +851,7 @@ margin-top: 40px;
 					</div>
 					<!--// FB SECTION --->
 					
-					<!-- FB SECTION --->
+					<!-- FREE CONSULT SECTION --->
 					<div class="cons-section bonus-down">
 						<div class="row">
 						<div class="col-md-5"> 
@@ -870,7 +870,7 @@ margin-top: 40px;
 							</div>
 						</div>
 					</div>
-					<!--// FB SECTION --->
+					<!--// FREE CONSULT SECTION --->
 					
 
 			
