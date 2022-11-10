@@ -534,9 +534,8 @@ background-color: rgb(0, 0, 0);
 </div>
 
 
-		    
+<div>		    
 <img src="/img/f-vip-bundle.png" class="img-fluid mb-4 mt-3" alt="">
-
 <div class="btn-div mt-5">
     <a  class="btn-cls fvip text-center" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);" id="tmp_button-66320">
         <div>
@@ -547,8 +546,11 @@ background-color: rgb(0, 0, 0);
     <div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
     </div>
+	</div>
+	
+	
 </div>
-		</div>
+</div>
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
