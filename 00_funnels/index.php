@@ -66,7 +66,6 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
 
         jQuery('.notice').load('/handlers/optin.php?listId=' + listId + '&email=' + email + '&firstName=' + firstName + '&phone=' + phone + '&noticeText=' + noticeText, function () {
             setTimeout(function () {
-                console.log('here');
                 jQuery('.notice').slideUp();
                 if (dataname == "jsondata1") {
                     var jsondata = "<?=$jsondata1?>";
@@ -140,7 +139,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
                         alert('There was a problem adding this item. If this problem persists please refresh the page or call us at <?=PHONE?>');
                     }
                 });
-            }, 5000);
+            }, 2000);
         });
     }
 			
