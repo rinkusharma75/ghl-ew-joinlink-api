@@ -2519,9 +2519,7 @@ var emails = document.getElementById('email').value;
 var phones = document.getElementById('phone').value;
 var utls = '<?= urlencode($utmvar)?>';
 var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&phones='+phones+'&'+utls;
- //alert('Data Saved!');
-     addLead(2, 'chad.nelson@befulfilledsystems.com', 'Chad', '3334445555');
- addItemform('jsondata1', fulls );  openModal('vsl_optin_ns.php');
+ addItemFormPlusLead('jsondata1', fulls, 2, emails, fnames, phones );
 }
  //alert('SAVED DATA: '+document.cookie);
 </script>
