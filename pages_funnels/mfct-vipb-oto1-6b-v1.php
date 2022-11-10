@@ -256,7 +256,7 @@ background-color: rgb(0, 0, 0);
 .main-footer
 {
     padding: 50px 0;
-  
+  margin:0;
     background-color: rgb(0, 0, 0)
 }
 .foot-list 
