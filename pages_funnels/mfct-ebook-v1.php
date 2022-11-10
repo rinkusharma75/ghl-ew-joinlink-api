@@ -2528,7 +2528,11 @@ var emails = document.getElementById('email').value;
 var phones = document.getElementById('phone').value;
 var utls = '<?= urlencode($utmvar)?>';
 var fulls = 'type=ffftlead&firstName='+fnames+'&emails='+emails+'&phones='+phones+'&'+utls;
- addItemFormPlusLead('jsondata1', fulls, 2, emails, fnames, phones );
+
+var leadName = encodeURI(fnames);
+var leadEmail = encodeURI(emails);
+var leadPhone = encodeURI(phones);
+ addItemFormPlusLead('jsondata1', fulls, 2, leadEmail, leadName, leadPhone);
 }
  //alert('SAVED DATA: '+document.cookie);
 </script>
