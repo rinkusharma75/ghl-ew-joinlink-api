@@ -873,8 +873,6 @@ margin-top: 40px;
 					<!--// FB SECTION --->
 					
 
-				</div>
-			</div>
 			
 			<!---- NEW SECTION START -->
 			<section class="new-sec-cls">
