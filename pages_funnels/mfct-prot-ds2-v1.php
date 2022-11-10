@@ -21,10 +21,10 @@ $ProdImgGood = CDN . '/images/10x-btl2.png';
 $ProdImgReg = CDN . '/images/6-Bottles.png';
 $PriceASBest = '0';
 $PriceASGood = '0';
-$PriceASReg = '00.00';
+$PriceASReg = '0.00';
 $PriceBest = '0';
 $PriceGood = '0';
-$PriceReg = '00.00';
+$PriceReg = '0.00';
 $SaveASBest = 0;
 $SaveASGood = 0;
 $SaveASReg = 0;
@@ -664,24 +664,27 @@ Re: Welcome to The M-Factor</p>
     </div>
     </a>
 	</div>
+
+
+    <!----------- CHECKOUT BUTTON START HERE ------------>
 	
 	<div class= "main-btn btn-1">
-	 <a id="tmp_button-66320" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
-   <div>
-        <span class="elButtonMain">Yes, I Want In On the PROLEAN Trial</span><br>
+	 <a id="tmp_button-66320" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" class="btn-cls text-center">  
+     <div> 
+        <span class="elButtonMain">Yes, I Want In On the PROLEAN Trial</span><br> 
         <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
     </div>
     </a>
 	</div>
 	
 	 <div class= "main-btn btn-2">
-	 <a id="tmp_button-66321" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
-    <div>
-        <span class="elButtonMain">Yes, I Want In On the PROLEAN Trial</span><br>
-        <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
-    </div>
-    </a>
-		 </div>
+	    <a id="tmp_button-66321" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
+        <div>
+            <span class="elButtonMain">Yes, I Want In On the PROLEAN Trial</span><br>
+            <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
+        </div>
+        </a>
+	</div>
 	
 	 <div class= "main-btn btn-3">
 	 <a id="tmp_button-66322" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName2?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg2?>, <?=$PriceASReg?>);" class="btn-cls text-center">
@@ -700,6 +703,8 @@ Re: Welcome to The M-Factor</p>
     </div>
     </a>
 		 </div>
+
+    <!----------- CHECKOUT BUTTON END HERE ------------>
 		
 	<div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-oc-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
