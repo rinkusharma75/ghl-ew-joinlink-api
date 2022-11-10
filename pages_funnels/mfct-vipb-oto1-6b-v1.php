@@ -324,6 +324,11 @@ background-color: rgb(0, 0, 0);
 {
     display: block;
 }
+	.btn-cls .elButtonSub {
+    opacity: 0.7;
+    font-weight: normal;
+    font-size: 10px;
+}
 .title-area p
 {
     font-size: 18px;
