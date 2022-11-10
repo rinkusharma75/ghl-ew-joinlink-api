@@ -684,7 +684,7 @@ Re: Welcome to The M-Factor</p>
 		 </div>
 	
 	 <div class= "main-btn btn-3">
-	 <a id="tmp_button-66322" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName2?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg2?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
+	 <a id="tmp_button-66322" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName2?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg2?>, <?=$PriceASReg?>);" class="btn-cls text-center">
    <div>
         <span class="elButtonMain">Yes, I Want In On the PROLEAN Trial</span><br>
         <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
