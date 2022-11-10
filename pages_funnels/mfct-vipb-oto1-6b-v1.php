@@ -577,7 +577,7 @@ background-color: rgb(0, 0, 0);
 	</div>
 	</div>
 	<div class="col-md-12">
-	 <div class="text-center mt-2">
+	 <div class="text-center mt-4">
                 <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
 		</div>
 	</div>
