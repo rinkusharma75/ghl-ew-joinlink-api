@@ -475,7 +475,7 @@ margin-top: 40px;
 }
 	.thank-heading h1 {
 		text-align: center;
-		font-size: 72px;
+		font-size: 38px;
 		color: rgb(27, 30, 36);
 		font-family: 'Montserrat', sans-serif;
 		font-weight: 700;
@@ -558,6 +558,10 @@ margin-top: 40px;
 	}
 	.cons-txt h3 {
     font-size: 26px;
+	}
+	.main-download-heading h3
+	{
+		padding: 0 10px;
 	}
 
 	}
