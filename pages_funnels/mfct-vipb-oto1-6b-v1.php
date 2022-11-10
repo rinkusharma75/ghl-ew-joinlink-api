@@ -549,6 +549,20 @@ background-color: rgb(0, 0, 0);
     </div>
 	</div>
 		</div> <!--col-md-6 end -->
+	<div class="col-md-6">	
+            <img src="/img/m-vip-bundle.png" alt="" class="img-fluid mb-3 mt-3">
+                <a  class="btn-cls mvip text-center" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" id="tmp_button-66321">
+                    <div>
+                    <span class="elButtonMain">YES, Add MALE VIP Bundle to My ORDER</span><br>
+                    <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
+                </div>
+                </a>
+           
+            <div class="text-center mt-4">
+                <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+		</div>
+	</div>
+	
 	</div> <!-- Row End -->
 	
 	
@@ -557,19 +571,7 @@ background-color: rgb(0, 0, 0);
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
-            <div class="btn-div-btm mt-4">
-            <img src="/img/m-vip-bundle.png" alt="" class="img-fluid mb-3 mt-3">
-                <a  class="btn-cls mvip text-center" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" id="tmp_button-66321">
-                    <div>
-                    <span class="elButtonMain">YES, Add MALE VIP Bundle to My ORDER</span><br>
-                    <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
-                </div>
-                </a>
-              
-            </div>
-            <div class="text-center mt-4">
-                <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
-            </div>
+           
         </div>
     </div>
 </div>
