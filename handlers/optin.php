@@ -24,6 +24,8 @@ if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
         $response = maropostAdd($ContactId, $listId);
     }
 
+    echo $noticeText;
+
 }
 else {
     echo 'Please enter a valid email.';
