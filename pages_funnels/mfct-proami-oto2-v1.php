@@ -466,6 +466,13 @@ background-color: rgb(96, 96, 96);
     text-align: center;
     font-size: 18px;
 }
+	.oto2-box
+	{
+		box-shadow: 0 4px 7px #ccc;
+    padding: 5px;
+    border-radius: 5px;
+   
+	}
 @media screen and (max-width: 768px) {
 .red-txt {
     color: rgb(255, 20, 0)!important;
@@ -635,6 +642,7 @@ Re: Welcome to The M-Factor</p>
 	
 		<div class="row">
 			<div class="col-md-6">
+				<div class="oto2-box">
 				<div class="product-image-div">
 					<h3 class="mt-4 mb-4 text-center">Prolean</h3>
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/products/chocklate-penut_1024x1024@2x.jpg?v=1635156514" />
@@ -656,7 +664,9 @@ Re: Welcome to The M-Factor</p>
         </div>
       </div>
 			</div>
+				</div>
 			<div class="col-md-6">
+				<div class="oto2-box">
 				<div class="product-image-div">
 					<h3 class="mt-4 mb-4 text-center">Essential Amino Acids</h3>
 		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/New_Project_4_eeaab76f-d715-4fe9-adb6-67a9551ae288.png?v=1638464328" />
@@ -677,7 +687,7 @@ Re: Welcome to The M-Factor</p>
             <path d="m2e1 95a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm0-3e1a9 9 0 0 1 -9 9 9 9 0 0 1 -9 -9 9 9 0 0 1 9 -9 9 9 0 0 1 9 9zm14 55h68v1e1h-68zm0-3e1h68v1e1h-68zm0-3e1h68v1e1h-68z"></path>
           </svg>
         </div>
-      </div>
+      </div></div>
 			</div>
 		</div>
 	 <div class="err-msg">Please select the flavor</div>
