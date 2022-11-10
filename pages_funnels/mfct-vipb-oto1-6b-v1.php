@@ -537,8 +537,8 @@ background-color: rgb(0, 0, 0);
    </div>
 </div>
 
-
-<div class="row mt-4">
+<br><br>
+<div class="row">
 	<div class="col-md-6">
 		<div class="oto-box">
 <img src="/img/f-vip-bundle.png" class="img-fluid mb-5 mt-3" alt="">
