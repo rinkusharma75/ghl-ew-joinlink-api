@@ -316,6 +316,7 @@ background-color: rgb(0, 0, 0);
     box-shadow: 0 4px 7px #ccc;
     padding: 5px;
     border-radius: 5px;
+		margin-top:20px;
 }
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .mainstepbox
