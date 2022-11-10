@@ -9,7 +9,7 @@ $listId = $_GET['listId'];
 $noticeText = $_GET['noticeText'];
 
 
-if($noticeText == ''){ $noticeText = 'You have been opted in'; }
+if($noticeText == ''){ $noticeText = 'Your information has been validated!'; }
 
 if($email == ''){ $email = $_POST['email']; }
 $email=trim($email);

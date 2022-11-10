@@ -59,7 +59,7 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
              
 			 let formData = 'firstName=name&lastName=name';
 
-    function addItemFormPlusLead(dataname = "jsondata1", formData, listId, email, firstName, phone, noticeText='') {
+    function addItemFormPlusLead(dataname = "jsondata1", formData, listId, email, firstName, phone, noticeText='Your information has been validated!') {
         console.log('signup');
         jQuery('.notice').html('Validating your information');
         jQuery('.notice').show();
