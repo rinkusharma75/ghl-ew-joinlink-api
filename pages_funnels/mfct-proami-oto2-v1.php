@@ -471,7 +471,7 @@ background-color: rgb(96, 96, 96);
 		box-shadow: 0 4px 7px #ccc;
     padding: 5px;
     border-radius: 5px;
-   
+   margin-bottom: 35px;
 	}
 @media screen and (max-width: 768px) {
 .red-txt {
