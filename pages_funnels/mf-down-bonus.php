@@ -604,7 +604,7 @@ margin-top: 40px;
 						 <div class="d-box">
 							 <a href="https://www.liferenu.com/TheMFactor_ebook" target='_blank' download><img src="/img/thanku-mfactor.jpg" class="mf-image" /></a>
 							 <div class="mt-4">
-								 <a href="https://www.liferenu.com/TheMFactor_ebook" target='_blank' class="down-link" download>Click here to download the M-Factor eBook </a>
+								 <a href="https://www.liferenu.com/TheMFactor_ebook" target='_blank' class="down-link" download>Click here to download the eBook</a>
 							 </div>
 						   </div>
 					   </div>
