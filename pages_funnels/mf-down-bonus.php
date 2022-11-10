@@ -700,38 +700,7 @@ margin-top: 40px;
 					
 					
 					
-					
-				<div class="container">
-			<div class="row latrs">
-
-		<div class="container">
-
-		
-		<div class="col-md-4 col-sm-4">
-	<div class="prods">
-	<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/Ignite_1_Bottle.png" class="img-responsive">
-	<h3>Ignite</h3>
-	<a href="https://store.liferenu.com/products/ignite">Buy Now</a>
-	</div>
-	</div>
-
-		<div class="col-md-4 col-sm-4">
-		<div class="prods">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/newpr.png?v=1635157793" class="img-responsive">
-		<h3>Prolean</h3>
-		<a href="https://store.liferenu.com/products/prolean">Buy Now</a>
-		</div>
-		</div>
-
-		<div class="col-md-4 col-sm-4">
-		<div class="prods">
-		<img src="https://cdn.shopify.com/s/files/1/0013/0731/2174/files/madeinusa.png?v=1632920656" class="img-responsive">
-		<h3>Nitrofuel</h3>
-		<a href="https://store.liferenu.com/products/nitrofuel">Buy Now</a>
-		</div>
-		</div>
-		</div>
-		</div>
+				
 					</div>
 		</section>
 
@@ -755,59 +724,9 @@ margin-top: 40px;
 	<?php #echo '<small><pre>'; print_r($response); echo '</pre></small>'; ?>
 		
 
-<!---------------- ***** START - CONVERSION TRACKING SCRIPT ***** ----------------->
-
-<script>
-
-var getoto2Val = localStorage.getItem("proamiup2")
-
-console.log(getoto2Val);
-
-
-	if(getoto2Val != null){
- window.dataLayer = window.dataLayer || [];
- window.dataLayer.push({
- 'event': 'mfctmLcrosssellOffer',
- 'price': getoto2Val
- });
-	 }
-	
-	  var getgluthynoto1Val = localStorage.getItem("gluthynoto1")
-    console.log(getgluthynoto1Val);
-    if (getgluthynoto1Val != null) {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({
-            'event': 'mfctmLoto3Offer',
-            'oto3price': getgluthynoto1Val
-        });
-    }
-		
-		var getprotds2Val = localStorage.getItem("protds2")
-    console.log(getprotds2Val);
-    if (getprotds2Val != null) {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({
-            'event': 'mfctmLdownsell2Offer',
-            'down2price': getprotds2Val
-        });
-    }
-	
-	var gettznds2Val = localStorage.getItem("tznds2")
-    console.log(gettznds2Val);
-    if (gettznds2Val != null) {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({
-            'event': 'mfctmLdownsell3Offer',
-            'down3price': gettznds2Val
-        });
-    }
-
-  </script>
-
-<!---------------- ***** END - CONVERSION TRACKING SCRIPT ***** ----------------->
 
 	<script>
 		// dynamically change the page title.
-		jQuery(document).prop('title', 'Thank You');
+		jQuery(document).prop('title', 'M-Factor Download');
 	</script>
 	
