@@ -568,14 +568,7 @@ background-color: rgb(0, 0, 0);
 	
 </div>
 </div>
-<div class="container">
-    <div class="row">
-        <div class="col-md-12 p-0">
-           
-        </div>
-    </div>
-</div>
-        </div>
+
     </div>
 </div>
 
