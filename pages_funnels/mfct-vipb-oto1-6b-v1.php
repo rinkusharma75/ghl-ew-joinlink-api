@@ -559,9 +559,7 @@ background-color: rgb(0, 0, 0);
         <span class="elButtonSub">Clicking this will add $129/mo to your purchase</span>
     </div>
     </a>
-    <div class="text-center mt-2">
-        <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
-    </div>
+    
 	</div>
 		</div>
 		</div> <!--col-md-6 end -->
@@ -575,11 +573,15 @@ background-color: rgb(0, 0, 0);
                 </div>
                 </a>
            
-            <div class="text-center mt-2">
+           
+	</div>
+	</div>
+	<div class="col-md-12">
+	 <div class="text-center mt-2">
                 <a href="https://funnels.liferenu.com/news/681/mfct-ig-ds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
 		</div>
 	</div>
-	</div>
+	
 	</div> <!-- Row End -->
 	
 	
