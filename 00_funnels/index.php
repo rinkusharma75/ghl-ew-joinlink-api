@@ -56,27 +56,15 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
     }
     ?>
 <script type="text/javascript">
-
-    function addLead(listId, email, firstName, phone, nextUrl='', noticeText='') {
-        console.log('signup');
-        jQuery('.notice').html('Validating your information');
-        jQuery('.notice').show();
-
-        jQuery('.notice').load('/handlers/optin.php?listId=' + listId + '&email=' + email + '&firstName=' + firstName + '&phone=' + phone + '&noticeText=' + noticeText + '&nextUrl=' + nextUrl, function () {
-            setTimeout(function () {
-                jQuery('.notice').slideUp();
-            }, 5000);
-        });
-    }
              
 			 let formData = 'firstName=name&lastName=name';
 
-    function addItemFormPlusLead(dataname = "jsondata1", formData, listId, email, firstName, phone) {
+    function addItemFormPlusLead(dataname = "jsondata1", formData, listId, email, firstName, phone, noticeText='') {
         console.log('signup');
         jQuery('.notice').html('Validating your information');
         jQuery('.notice').show();
 
-        jQuery('.notice').load('/handlers/optin.php?listId=' + listId + '&email=' + email + '&firstName=' + firstName + '&phone=' + phone + '&noticeText=' + noticeText + '&nextUrl=' + nextUrl, function () {
+        jQuery('.notice').load('/handlers/optin.php?listId=' + listId + '&email=' + email + '&firstName=' + firstName + '&phone=' + phone + '&noticeText=' + noticeText, function () {
             setTimeout(function () {
                 jQuery('.notice').slideUp();
                 if (dataname == "jsondata1") {
