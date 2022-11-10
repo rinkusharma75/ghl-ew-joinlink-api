@@ -702,7 +702,8 @@ margin-top: 40px;
 						</div>
 					<!--// BONUS DOWNLOAD SECTION --->
 					
-					
+			</div>
+</section>
 					
 				
 
