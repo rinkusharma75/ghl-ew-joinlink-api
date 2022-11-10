@@ -668,8 +668,8 @@ Re: Welcome to The M-Factor</p>
 	<div class= "main-btn btn-1">
 	 <a id="tmp_button-66320" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
    <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+        <span class="elButtonMain">Yes, I Want In On the PROLEAN Trial</span><br>
+        <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
     </div>
     </a>
 	</div>
@@ -677,8 +677,8 @@ Re: Welcome to The M-Factor</p>
 	 <div class= "main-btn btn-2">
 	 <a id="tmp_button-66321" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName1?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku1?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg1?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
     <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+        <span class="elButtonMain">Yes, I Want In On the PROLEAN Trial</span><br>
+        <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
     </div>
     </a>
 		 </div>
@@ -686,8 +686,8 @@ Re: Welcome to The M-Factor</p>
 	 <div class= "main-btn btn-3">
 	 <a id="tmp_button-66322" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName2?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku2?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg2?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
    <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+        <span class="elButtonMain">Yes, I Want In On the PROLEAN Trial</span><br>
+        <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
     </div>
     </a>
 		 </div>
@@ -695,8 +695,8 @@ Re: Welcome to The M-Factor</p>
 	<div class= "main-btn btn-4">
 	 <a id="tmp_button-66323" href="javascript:;" onclick="ButtonChange('Upsell', 'rotate_funnel', '<?=$ProdName3?> (<?=$QtyReg?>-<?=$ProdType?>s)', '<?=$Sku3?>', <?=$PriceASReg?>, <?=$ShippingAS?>, <?=$QtyReg?>, <?=$SubReg3?>, <?=$PriceASReg?>);" class="btn-cls text-center">     
     <div>
-        <span class="elButtonMain">Yes, please add this to my order</span><br>
-        <span class="elButtonSub">Clicking this will add $4.95 to your order</span>
+        <span class="elButtonMain">Yes, I Want In On the PROLEAN Trial</span><br>
+        <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
     </div>
     </a>
 		 </div>
