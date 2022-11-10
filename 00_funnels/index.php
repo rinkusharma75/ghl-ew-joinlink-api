@@ -61,13 +61,11 @@ if(strpos($_SERVER['REQUEST_URI'], 'rotate_funnel') === false) {
 
     function addItemFormPlusLead(dataname = "jsondata1", formData, listId, email, firstName, phone, noticeText='') {
         console.log('signup');
-        jQuery('.notice').html('Validating your information');
-        jQuery('.notice').show();
 
         jQuery('.notice').load('/handlers/optin.php?listId=' + listId + '&email=' + email + '&firstName=' + firstName + '&phone=' + phone + '&noticeText=' + noticeText, function () {
             setTimeout(function () {
                 console.log('here');
-                jQuery('.notice').slideUp();
+
                 if (dataname == "jsondata1") {
                     var jsondata = "<?=$jsondata1?>";
                 }
