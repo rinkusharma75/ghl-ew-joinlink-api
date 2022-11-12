@@ -571,7 +571,7 @@ background-color: rgb(0, 0, 0);
 
 <br>
 		    <div class="row">
-			    <div class="col-md-6">
+			    <div class="col-md-12">
 				    <div class="vundle-txt">
 					    <h3>Select the <span class="ml"> MALE </span> or <span class="fml"> FEMALE </span> VIP Bundle Below</h3>
 					    <p class="p-1">This is the Best Deal You Will Ever See on Our Life Changing Supplements.</p>
@@ -581,7 +581,6 @@ background-color: rgb(0, 0, 0);
 		    </div>
 		    
 <div class="row">
-	<div class="col-md-6">
 	<div class="col-md-6">
 		<div class="oto-box">
 <img src="/img/f-vip-bundle.png" class="img-fluid mb-5 mt-3" alt="">
