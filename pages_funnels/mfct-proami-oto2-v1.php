@@ -694,7 +694,7 @@ Re: Welcome to The M-Factor</p>
 </div>
 	
         </div>
-    </div>
+	
 	
 	
 	<div class="btn-div mt-5">
@@ -768,6 +768,9 @@ Re: Welcome to The M-Factor</p>
 </div>
 </div>
 	
+	
+	
+    </div>	
 </div>
 	
 	
