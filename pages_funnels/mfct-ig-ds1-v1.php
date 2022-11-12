@@ -498,7 +498,7 @@ Re: Welcome to The M-Factor</p>
     </div>-->
 	
 	
-<div class="text-center pt-5">
+<div class="text-center">
 <h3>72% Off The Retail Price</h3>
 </div>
 <div class="pt-4">
