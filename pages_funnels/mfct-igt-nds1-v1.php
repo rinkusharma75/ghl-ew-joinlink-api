@@ -193,6 +193,11 @@ background-color: rgb(96, 96, 96);
     color: rgb(204, 54, 54);
     text-decoration: underline;
 }
+	.highlgt-txt
+	{
+		color: rgb(204, 0, 0);
+	}
+	
 .red-text
 {
     background-color: rgb(204, 0, 0);
@@ -445,6 +450,10 @@ Re: Welcome to The M-Factor </p>
 <h3 class="mt-4 mb-4 text-center">The M-Factor Is That Something</h3>
 <p>Now, because most people DO want to lose weight, it is helpful to get a little jump start in the process. And that’s why I wanted to make you one last offer. An offer so good you won’t want to refuse.</p>
 <p><b>And that offer is a FREE trial of our best-selling fat burner IGNITE.</b> </p>	
+	
+	 <h2>REGULAR PRICE: $89.00 </h3>
+			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
+			    <h2>(You cancel anytime no questions asked.) </h2>
 	<div class="text-center">
 <img src="/img/ignite-trial-image-nds1.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image" />
 	</div>
@@ -533,6 +542,10 @@ Re: Welcome to The M-Factor </p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
+		     <h2>REGULAR PRICE: $89.00 </h3>
+			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
+			    <h2>(You cancel anytime no questions asked.) </h2>
+		    
 		    <div class="text-center">
 <img src="/img/ignite-trial-image-nds1.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image">
 	</div>
