@@ -305,7 +305,10 @@ background-color: rgb(96, 96, 96);
     font-size: 16px!important;
     text-align: center!important;
 }	
-	
+.btn-cls .elButtonMain {
+    font-size: 15px;
+    font-weight: 600;
+}	
 .deskt
 {
     display: none;
