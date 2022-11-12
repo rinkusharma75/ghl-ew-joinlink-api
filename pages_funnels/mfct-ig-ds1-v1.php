@@ -486,15 +486,6 @@ Re: Welcome to The M-Factor</p>
 					</div>
 	</div>
 	
-<h3 class="mt-4 mb-4 text-center">IGNITE and IGNITE PM</h3>
-	<div class="text-center">
-<img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-0 mb-4 igg-image">
-	</div>
-	
-<p>This daytime and nighttime stack is designed to accelerate your metabolism by optimizing the UCP1 protein causing an increase in brown fat and a thermogenic or heat-producing fat-burning response. </p>
-<p>The nighttime formula helps you sleep longer and deeper and helps to regulate Growth Hormone and Cortisol. Two critical hormones for weight loss.</p>
-<p>Right now, as an M-Factor book owner, you’re eligible for a special buy one get one free deal on IGNITE and IGNITE PM. </p>
-<p>Just click the button below and grab both of these fat-burning formulas for the price of just one.</p>
 <div class="btn-div mt-5">
     <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66380"> 
         <div>
@@ -582,7 +573,18 @@ Re: Welcome to The M-Factor</p>
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
-            <div class="btn-div-btm mt-4">
+		
+            <div class="btn-div-btm mt-4 content-sec">
+		    <h3 class="mt-4 mb-4 text-center">IGNITE and IGNITE PM</h3>
+	<div class="text-center">
+<img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-0 mb-4 igg-image">
+	</div>
+	
+<p>This daytime and nighttime stack is designed to accelerate your metabolism by optimizing the UCP1 protein causing an increase in brown fat and a thermogenic or heat-producing fat-burning response. </p>
+<p>The nighttime formula helps you sleep longer and deeper and helps to regulate Growth Hormone and Cortisol. Two critical hormones for weight loss.</p>
+<p>Right now, as an M-Factor book owner, you’re eligible for a special buy one get one free deal on IGNITE and IGNITE PM. </p>
+<p>Just click the button below and grab both of these fat-burning formulas for the price of just one.</p>
+
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66381">
                     <div>
                     <span class="elButtonMain">Yes, please add this to my order</span><br>
