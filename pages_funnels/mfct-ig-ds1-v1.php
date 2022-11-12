@@ -573,7 +573,9 @@ Re: Welcome to The M-Factor</p>
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
-		<h3 class="mt-4 mb-4 text-center">IGNITE and IGNITE PM</h3>
+		
+            <div class="btn-div-btm mt-4">
+		    <h3 class="mt-4 mb-4 text-center">IGNITE and IGNITE PM</h3>
 	<div class="text-center">
 <img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-0 mb-4 igg-image">
 	</div>
@@ -583,7 +585,6 @@ Re: Welcome to The M-Factor</p>
 <p>Right now, as an M-Factor book owner, you’re eligible for a special buy one get one free deal on IGNITE and IGNITE PM. </p>
 <p>Just click the button below and grab both of these fat-burning formulas for the price of just one.</p>
 
-            <div class="btn-div-btm mt-4">
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66381">
                     <div>
                     <span class="elButtonMain">Yes, please add this to my order</span><br>
