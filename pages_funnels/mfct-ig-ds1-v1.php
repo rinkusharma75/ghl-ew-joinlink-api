@@ -578,6 +578,11 @@ Re: Welcome to The M-Factor</p>
 		
             <div class="btn-div-btm mt-4 content-sec">
 		    <h3 class="mt-0 mb-4 text-center" >IGNITE and IGNITE PM</h3>
+		    
+		     <h2>REGULAR PRICE: $178 </h3>
+			    <h2>TODAY’s SPECIAL: $49  (72% SAVINGS) </h3>
+			  
+		    
 	<div class="text-center">
 <img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-0 mb-4 igg-image">
 	</div>
