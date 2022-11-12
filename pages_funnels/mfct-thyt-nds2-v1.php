@@ -114,7 +114,7 @@ a:focus
 }
 .highlgt-txt
 	{
-		color:red;
+		color: rgb(204, 0, 0);
 	}
 .hero-sec
 {
@@ -199,9 +199,7 @@ background-color: rgb(96, 96, 96);
 .red-text
 {
     background-color: rgb(204, 0, 0);
-    padding: 13px;
-   
-    
+    padding: 13px;    
 }
 .red-text p{
     font-size: 28px;
