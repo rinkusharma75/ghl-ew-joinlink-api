@@ -336,6 +336,7 @@ background-color: rgb(96, 96, 96);
 .btn-div-btm.mt-4 h3 {
     font-size: 26px;
     text-align: center;
+    padding: 0;
     margin-top: 21px;
     margin-bottom: 21px;
 }
