@@ -498,16 +498,8 @@ Re: Welcome to The M-Factor<br> </p>
 					</div>
 	</div>
 	
-<h3 class="mt-4 mb-4 text-center">Try THYROZINE and GLUCOZINE At 72% Off</h3>
-	<div class="text-center">
-<img src="/img/THYROZINE-and-GLUCOZINE.png" alt="ignite" class="img-fluid mt-2  mb-4 igg-image">
-	</div>
-	
-<p>Normally $178, Just pay the discounted rate of $49, and you’ll receive a 30-day supply of each. </p>
-<p>That's a 72% Discount</p>
-<p>That’s two great fat-burning products for the price of one. This is the only time you’ll see this one-time offer. If you leave this page and decide to buy it later, it will be at the regular price. </p>
-<p>Click the button below, and we’ll add those to your order.</p>
-<div class="btn-div mt-5">
+
+<!--<div class="btn-div mt-5">
     <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66320"> 
         <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
@@ -516,7 +508,7 @@ Re: Welcome to The M-Factor<br> </p>
     </a>
 	 <div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-thyt-nds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
-    </div>
+    </div>-->
 	
 	
 	<div class="row mt-5">
@@ -586,10 +578,20 @@ Re: Welcome to The M-Factor<br> </p>
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
-            <div class="btn-div-btm mt-4">
+            <div class="btn-div-btm mt-4 content-sec">
+		    <h3 class="mt-4 mb-4 text-center">Try THYROZINE and GLUCOZINE At 72% Off</h3>
+	<div class="text-center">
+<img src="/img/THYROZINE-and-GLUCOZINE.png" alt="ignite" class="img-fluid mt-2  mb-4 igg-image">
+	</div>
+	
+<p>Normally $178, Just pay the discounted rate of $49, and you’ll receive a 30-day supply of each. </p>
+<p>That's a 72% Discount</p>
+<p>That’s two great fat-burning products for the price of one. This is the only time you’ll see this one-time offer. If you leave this page and decide to buy it later, it will be at the regular price. </p>
+<p>Click the button below, and we’ll add those to your order.</p>
+		    
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
                     <div>
-                    <span class="elButtonMain">Yes, please add this to my order</span><br>
+                    <span class="elButtonMain">YES, Add the THYROZINE/GLUCOZINE Bundle to My Order</span><br>
         <span class="elButtonSub">Clicking this will add $49 to your order</span>
                 </div>
                 </a>
