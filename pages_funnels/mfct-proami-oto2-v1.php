@@ -639,62 +639,6 @@ Re: Welcome to The M-Factor</p>
 <p>The combination of PROLEAN and LIFE AMINOS gives your body the highest quality and most bioavailable protein and amino acids on the planet so that your new M-Factor optimized body has all of the building blocks it needs to transform.</p>
 
 	
-	<div class="row mt-5">
-		<div class="col-md-6">
-						<div class="benefits-box">
-							<img src="/img/testi-ayesha.png">
-							<h3>Ayesha M </h3>
-							<p>"<strong>I’ve tried so many protein powders where they taste chalky and have an after taste but this one literally
-								tastes like a chocolate milk shake! </strong>It’s so good!! I started adding it to my coffee in the morning 
-								like an iced coffee and it made my morning routine even better. 
-								<br>
-								
-  <strong>     I have IBS and many different kinds of protein powers have made me feel super bloated before, but this one made me feel so good.
-								I didn’t feel any types of acid or bloat going through! </strong>
-								<br>
-								It also helped me use the bathroom so much more! <strong>I lost 2 pounds in 4 days drinking this!</strong>
-								I recommend getting it and also get ready to purchase another one because it’s that freaking tasty 🤩🤩" 
-
-
-							</p>
-						</div>
-						
-					</div>
-		
-		<div class="col-sm-6">
-			<div class="benefits-box">
-							<img src="/img/testi-nima.png">
-							<h3>Nima A</h3>
-							<p>"I’ve been using this protein powder for two weeks, Two times during my workout day and once during my rest day.
-							<strong>	I can tell you that I can see the results, and even my wife noticed some changes in my body</strong>. It gives me more energy without making me heavy in the gym.
-								It’s tasty as well. I mix it with almond milk and water. I love it and will keep using this brand till I get my goal.” 
-							</p>
-						</div>
-			
-						
-						
-					</div>
-	</div>
-	
-<div class="red-text text-center">
-<p>And you’re still protected by our 60-day money-back guarantee.</p>
-</div>
-<div class="yellow-box mt-2">
-    <div class="row align-items-center">
-   <div class="col-md-3">
-    <img src="/img/m-fact-guarantee.webp" alt="" class="img-fluid">
-   </div>
-   <div class="col-md-9">
-<p class="pb-3">So take advantage of this deal while you still can. </p>
-<p class="pb-3">Two of our most popular protein supplements for the price of one. </p>
-<p class="pb-3">Click the button below now, and I’ll see you on the other side.</p>
-</div>
-   </div>
-</div>
-</div>
-	
-        </div>
-	
 	
 	
 	<div class="btn-div mt-5">
@@ -767,6 +711,62 @@ Re: Welcome to The M-Factor</p>
 <p>You can now try PROLEAN and LIFE AMINOS for just $59. Each product sells separately on our website for $59, but you can get a 30-day supply of both for just $59. You get two products for the price of one. </p>
 </div>
 </div>
+	
+	<div class="row mt-5">
+		<div class="col-md-6">
+						<div class="benefits-box">
+							<img src="/img/testi-ayesha.png">
+							<h3>Ayesha M </h3>
+							<p>"<strong>I’ve tried so many protein powders where they taste chalky and have an after taste but this one literally
+								tastes like a chocolate milk shake! </strong>It’s so good!! I started adding it to my coffee in the morning 
+								like an iced coffee and it made my morning routine even better. 
+								<br>
+								
+  <strong>     I have IBS and many different kinds of protein powers have made me feel super bloated before, but this one made me feel so good.
+								I didn’t feel any types of acid or bloat going through! </strong>
+								<br>
+								It also helped me use the bathroom so much more! <strong>I lost 2 pounds in 4 days drinking this!</strong>
+								I recommend getting it and also get ready to purchase another one because it’s that freaking tasty 🤩🤩" 
+
+
+							</p>
+						</div>
+						
+					</div>
+		
+		<div class="col-sm-6">
+			<div class="benefits-box">
+							<img src="/img/testi-nima.png">
+							<h3>Nima A</h3>
+							<p>"I’ve been using this protein powder for two weeks, Two times during my workout day and once during my rest day.
+							<strong>	I can tell you that I can see the results, and even my wife noticed some changes in my body</strong>. It gives me more energy without making me heavy in the gym.
+								It’s tasty as well. I mix it with almond milk and water. I love it and will keep using this brand till I get my goal.” 
+							</p>
+						</div>
+			
+						
+						
+					</div>
+	</div>
+	
+<div class="red-text text-center">
+<p>And you’re still protected by our 60-day money-back guarantee.</p>
+</div>
+<div class="yellow-box mt-2">
+    <div class="row align-items-center">
+   <div class="col-md-3">
+    <img src="/img/m-fact-guarantee.webp" alt="" class="img-fluid">
+   </div>
+   <div class="col-md-9">
+<p class="pb-3">So take advantage of this deal while you still can. </p>
+<p class="pb-3">Two of our most popular protein supplements for the price of one. </p>
+<p class="pb-3">Click the button below now, and I’ll see you on the other side.</p>
+</div>
+   </div>
+</div>
+</div>
+	
+        </div>
 	
 	
 	
