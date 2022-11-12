@@ -542,6 +542,9 @@ Re: Welcome to The M-Factor</p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
+		    <div class="text-center">
+<img src="/img/Single-Bottle-thyt-nds2.png" alt="ignite" class="img-fluid mt-4  igg-image">
+	</div>
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
                     <div>
                    <span class="elButtonMain">Yes, I Want in on the THYROZINE Free Trial</span><br>
