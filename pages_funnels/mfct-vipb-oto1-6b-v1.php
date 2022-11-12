@@ -321,13 +321,14 @@ background-color: rgb(0, 0, 0);
 	
 	.vundle-txt .vhead
 	{
-		font-size:30px;
+		font-size:35px;
+		color:#000;
 	}
-	.vundle-txt .vhead ml
+	.vundle-txt .vhead .ml
 	{
 		color:#C91B7B;
 	}
-	.vundle-txt .vhead fml
+	.vundle-txt .vhead .fml
 	{
 		color:#51A122;
 	}
