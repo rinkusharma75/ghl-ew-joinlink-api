@@ -314,6 +314,10 @@ background-color: rgb(96, 96, 96);
 	{
 		padding:25px;
 	}
+	.btn-cls .elButtonMain {
+    font-size: 15px;
+    font-weight: 600;
+}
 	
 .deskt
 {
