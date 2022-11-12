@@ -318,6 +318,28 @@ background-color: rgb(0, 0, 0);
     border-radius: 5px;
 		margin-top:20px;
 }
+	
+	.vundle-txt h3
+	{
+		font-size:30px;
+	}
+	.vundle-txt h3 ml
+	{
+		color:#C91B7B;
+	}
+	.vundle-txt h3 fml
+	{
+		color:#51A122;
+	}
+	.vundle-txt p-1
+	{
+		font-size:20px;
+	}
+	.vundle-txt p-2
+	{
+		font-size:20px;
+		color:red;
+	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
     .mainstepbox
     
@@ -548,7 +570,18 @@ background-color: rgb(0, 0, 0);
 </div>
 
 <br>
+		    <div class="row">
+			    <div class="col-md-6">
+				    <div class="vundle-txt">
+					    <h3>Select the <span class="ml"> MALE </span> or <span class="fml"> FEMALE </span> VIP Bundle Below</h3>
+					    <p class="p-1">This is the Best Deal You Will Ever See on Our Life Changing Supplements.</p>
+					    <p class="p-2">If You Leave this Page Without Purchasing It, This Offer Will be Gone Forever.
+				    </div>
+			    </div>
+		    </div>
+		    
 <div class="row">
+	<div class="col-md-6">
 	<div class="col-md-6">
 		<div class="oto-box">
 <img src="/img/f-vip-bundle.png" class="img-fluid mb-5 mt-3" alt="">
