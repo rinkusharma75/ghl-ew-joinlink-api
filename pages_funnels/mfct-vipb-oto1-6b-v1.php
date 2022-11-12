@@ -132,6 +132,11 @@ a {
     color: rgb(255, 255, 255);
   
 }
+	.highlgt-txt
+	{
+		color: rgb(204, 0, 0);
+	}
+	
 .video-sec p{
     display: none;
 }
@@ -582,7 +587,11 @@ background-color: rgb(0, 0, 0);
 				    <div class="vundle-txt">
 					    <h3 class="vhead">Select the <span class="ml"> MALE </span> or <span class="fml"> FEMALE </span> VIP Bundle Below</h3>
 					    <p class="p-1">This is the Best Deal You Will Ever See on Our Life Changing Supplements.</p>
-					    <p class="p-2">If You Leave this Page Without Purchasing It, This Offer Will be Gone Forever.
+					    <p class="p-2">If You Leave this Page Without Purchasing It, This Offer Will be Gone Forever.</p>
+					    
+					     <h2>REGULAR PRICE: $445.00 </h3>
+			    <h2>Today’s Special: Today’s Special: $129  (71% DISCOUNT)</h3>
+			 
 				    </div>
 			    </div>
 		    </div>
