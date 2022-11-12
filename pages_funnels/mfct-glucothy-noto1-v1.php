@@ -499,7 +499,7 @@ Re: Welcome to The M-Factor<br> </p>
 	</div>
 	
 
-<!--<div class="btn-div mt-5">
+<div class="btn-div mt-5">
     <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66320"> 
         <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
@@ -508,7 +508,7 @@ Re: Welcome to The M-Factor<br> </p>
     </a>
 	 <div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-thyt-nds2-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
-    </div>-->
+    </div>
 	
 	
 	<div class="row mt-5">
