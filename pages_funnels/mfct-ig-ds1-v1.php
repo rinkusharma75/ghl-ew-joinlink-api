@@ -318,7 +318,7 @@ background-color: rgb(96, 96, 96);
 }
 .btn-cls .elButtonMain
 {
-    font-size: 15px;
+    font-size: 12px;
 }
 .btn-cls .elButtonSub
 {
