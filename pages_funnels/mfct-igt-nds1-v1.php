@@ -449,7 +449,7 @@ Re: Welcome to The M-Factor </p>
 	
 <div class="btn-div mt-5">
    
-<div class="text-center pt-5">
+<div class="text-center">
 <h3>You'll Save On Ignite Month After Month</h3>
 </div>
 <div class="pt-4">
