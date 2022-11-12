@@ -220,7 +220,7 @@ background-color: rgb(96, 96, 96);
 .btn-div-btm
 {
     background-color: rgb(255, 255, 255);
-    padding: 50px;
+    padding: 25px;
     box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
     border-radius: 5px;
 }
@@ -305,10 +305,7 @@ background-color: rgb(96, 96, 96);
     font-size: 16px!important;
     text-align: center!important;
 }	
-.btn-cls .elButtonMain {
-    font-size: 15px;
-    font-weight: 600;
-}	
+	
 .deskt
 {
     display: none;
@@ -445,11 +442,25 @@ Re: Welcome to The M-Factor </p>
 <p>I get it you want to read the M-Factor book first.</p>
 <p>No problem, I understand completely. I’m just trying to save you some time AND some money. Remember, the M-Factor is all about hormones, and our five core formulas support each of the five metabolic hormones.</p>
 <p>So, using each formula to maximize your M-Factor journey is like taking a shortcut to the body of your dreams. It gets you there a LOT faster and gives you more time to enjoy it. That said, most people who buy the M-Factor book are looking to lose weight. They’re tired of the fad diets and grueling workouts, and they just want something that’s proven to work…no more BS.</p>
-
-	
+<h3 class="mt-4 mb-4 text-center">The M-Factor Is That Something</h3>
+<p>Now, because most people DO want to lose weight, it is helpful to get a little jump start in the process. And that’s why I wanted to make you one last offer. An offer so good you won’t want to refuse.</p>
+<p><b>And that offer is a FREE trial of our best-selling fat burner IGNITE.</b> </p>	
+	<div class="text-center">
+<img src="/img/ignite-trial-image-nds1.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image" />
+	</div>
+<p>Now, as you’ll soon discover in the pages of the M-Factor, the ingredients in IGNITE are designed to activate UCP1, a protein that stimulates the production of thermogenic or heat-generating brown fat and balances your hunger hormone leptin.</p>
+<p>I am so confident that IGNITE can help you lose weight and kickstart your M-Factor journey that I want you to try it for free. Every month, we’ll send you a new bottle of IGNITE so you can continue to burn off that stubborn body fat without any interruption.</p>
 <div class="btn-div mt-5">
-   
-<div class="text-center">
+    <a id="tmp_button-66320" class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
+        <div>
+        <span class="elButtonMain">Yes, I Want in on the IGNITE Free Trial</span><br>
+        <span class="elButtonSub">Clicking this will add $0.00 to your order</span>
+    </div>
+    </a>
+	<div class="text-center mt-2">
+        <a href="https://funnels.liferenu.com/news/681/mfct-glucothy-noto1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
+    </div>
+<div class="text-center pt-5">
 <h3>You'll Save On Ignite Month After Month</h3>
 </div>
 <div class="pt-4">
@@ -521,16 +532,7 @@ Re: Welcome to The M-Factor </p>
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
-            <div class="btn-div-btm mt-4 content-sec">
-		    <h3 class="mt-0 mb-4 text-center">The M-Factor Is That Something</h3>
-<p>Now, because most people DO want to lose weight, it is helpful to get a little jump start in the process. And that’s why I wanted to make you one last offer. An offer so good you won’t want to refuse.</p>
-<p><b>And that offer is a FREE trial of our best-selling fat burner IGNITE.</b> </p>	
-	<div class="text-center">
-<img src="/img/ignite-trial-image-nds1.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image" />
-	</div>
-<p>Now, as you’ll soon discover in the pages of the M-Factor, the ingredients in IGNITE are designed to activate UCP1, a protein that stimulates the production of thermogenic or heat-generating brown fat and balances your hunger hormone leptin.</p>
-<p>I am so confident that IGNITE can help you lose weight and kickstart your M-Factor journey that I want you to try it for free. Every month, we’ll send you a new bottle of IGNITE so you can continue to burn off that stubborn body fat without any interruption.</p>
-		    
+            <div class="btn-div-btm mt-4">
                 <a id="tmp_button-66321" class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
                     <div>
                     <span class="elButtonMain">Yes, I Want in on the IGNITE Free Trial</span><br>
