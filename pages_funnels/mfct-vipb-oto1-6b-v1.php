@@ -319,15 +319,15 @@ background-color: rgb(0, 0, 0);
 		margin-top:20px;
 }
 	
-	.vundle-txt h3
+	.vundle-txt .vhead
 	{
 		font-size:30px;
 	}
-	.vundle-txt h3 ml
+	.vundle-txt .vhead ml
 	{
 		color:#C91B7B;
 	}
-	.vundle-txt h3 fml
+	.vundle-txt .vhead fml
 	{
 		color:#51A122;
 	}
@@ -573,7 +573,7 @@ background-color: rgb(0, 0, 0);
 		    <div class="row">
 			    <div class="col-md-12">
 				    <div class="vundle-txt">
-					    <h3>Select the <span class="ml"> MALE </span> or <span class="fml"> FEMALE </span> VIP Bundle Below</h3>
+					    <h3 class="vhead">Select the <span class="ml"> MALE </span> or <span class="fml"> FEMALE </span> VIP Bundle Below</h3>
 					    <p class="p-1">This is the Best Deal You Will Ever See on Our Life Changing Supplements.</p>
 					    <p class="p-2">If You Leave this Page Without Purchasing It, This Offer Will be Gone Forever.
 				    </div>
