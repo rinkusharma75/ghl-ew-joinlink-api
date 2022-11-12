@@ -114,7 +114,8 @@ a:focus
 }
 .highlgt-txt
 	{
-		color: rgb(204, 0, 0);
+		color: rgb(0 161 34);
+        text-decoration: underline;
 	}
 .hero-sec
 {
@@ -299,6 +300,20 @@ background-color: rgb(96, 96, 96);
     font-size: 18px;
 }
 
+.btn-div-btm.mt-4 h2 {
+    font-size: 50px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4 h3 {
+    font-size: 42px;
+    padding: 20px 80px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4 h4 {
+    text-align: center;
+}
 	
 	
 @media screen and (max-width: 768px) {
@@ -464,7 +479,7 @@ Re: Welcome to The M-Factor</p>
 <p>Optimizing your thyroid function is one of the best ways to jump-start your weight loss.</p>
 <p>And nothing does it better than THYROZINE.</p>
 	 <h2>REGULAR PRICE: $89.00 </h3>
-			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
+			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then <span class="highlgt-txt">Only $49/mo plus $4.95 S&H </span></h3>
 			    <h2>(You cancel anytime no questions asked.) </h2>
 	
 	<div class="text-center">
