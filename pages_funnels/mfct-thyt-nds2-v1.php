@@ -220,7 +220,7 @@ background-color: rgb(96, 96, 96);
 .btn-div-btm
 {
     background-color: rgb(255, 255, 255);
-    padding: 25px;
+    padding: 50px;
     box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
     border-radius: 5px;
 }
