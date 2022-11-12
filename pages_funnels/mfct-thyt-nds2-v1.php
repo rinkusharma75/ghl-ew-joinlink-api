@@ -479,7 +479,7 @@ Re: Welcome to The M-Factor</p>
 <p>Optimizing your thyroid function is one of the best ways to jump-start your weight loss.</p>
 <p>And nothing does it better than THYROZINE.</p>
 	 <h2>REGULAR PRICE: $89.00 </h3>
-			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then <span class="highlgt-txt">Only $49/mo plus $4.95 S&H </span></h3>
+			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only <span class="highlgt-txt">$49/mo plus $4.95 S&H </span> </h3>
 			    <h2>(You cancel anytime no questions asked.) </h2>
 	
 	<div class="text-center">
