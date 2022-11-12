@@ -551,6 +551,10 @@ Re: Welcome to The M-Factor</p>
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
 		    <div class="text-center">
+			    <h3>REGULAR PRICE: $89.00 </h3>
+			    <h3>Today’s Special: 1st Bottle 100% Free Then Only $49/mo plus $4.95 S&H </h3>
+			    <p>(You cancel anytime no questions asked.) </p>
+
 <img src="/img/Single-Bottle-thyt-nds2.png" alt="ignite" class="img-fluid mt-0 mb-4  igg-image">
 	</div>
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
