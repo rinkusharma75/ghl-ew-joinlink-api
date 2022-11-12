@@ -38,7 +38,7 @@ $SubReg1 = 16;
 $SubReg2 = 18;
 $SubReg3 = 19;
 $Shipping = 1;
-$ShippingAS = 4.95;
+$ShippingAS = 0.00;
 ?>
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" >
