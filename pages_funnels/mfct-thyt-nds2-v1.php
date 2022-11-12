@@ -465,6 +465,9 @@ Re: Welcome to The M-Factor</p>
 <p>So today, I want to offer you the ability to test drive THYROZINE, our best-selling thyroid supplement, absolutely free.</p>
 <p>Optimizing your thyroid function is one of the best ways to jump-start your weight loss.</p>
 <p>And nothing does it better than THYROZINE.</p>
+	 <h2>REGULAR PRICE: $89.00 </h3>
+			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
+			    <h2>(You cancel anytime no questions asked.) </h2>
 	
 	<div class="text-center">
 <img src="/img/Single-Bottle-thyt-nds2.png" alt="ignite" class="img-fluid mt-4  igg-image">
@@ -559,7 +562,7 @@ Re: Welcome to The M-Factor</p>
 		    <div class="text-center">
 			   
 
-<img src="/img/Single-Bottle-thyt-nds2.png" alt="ignite" class="img-fluid mt-0 mb-4  igg-image">
+<img src="/img/Single-Bottle-thyt-nds2.png" alt="ignite" class="img-fluid mt-3 mb-4  igg-image">
 	</div>
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
                     <div>
