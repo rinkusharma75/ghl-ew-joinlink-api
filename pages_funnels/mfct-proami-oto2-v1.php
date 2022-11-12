@@ -695,7 +695,7 @@ Re: Welcome to The M-Factor</p>
 	
         </div>
     </div>
-</div>
+	
 	
 	<div class="btn-div mt-5">
 	
@@ -767,6 +767,10 @@ Re: Welcome to The M-Factor</p>
 <p>You can now try PROLEAN and LIFE AMINOS for just $59. Each product sells separately on our website for $59, but you can get a 30-day supply of both for just $59. You get two products for the price of one. </p>
 </div>
 </div>
+	
+</div>
+	
+	
     </section>
     <footer class="main-footer">
         <div class="container">
