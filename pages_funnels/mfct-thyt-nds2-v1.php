@@ -315,7 +315,15 @@ background-color: rgb(96, 96, 96);
 {
     display: block;
 }
-
+	
+	.btn-div-btm
+	{
+		padding:25px;
+	}
+.btn-cls .elButtonMain {
+    font-size: 15px;
+   
+}
 	
 .title-area h1 {
     font-size: 20px;
