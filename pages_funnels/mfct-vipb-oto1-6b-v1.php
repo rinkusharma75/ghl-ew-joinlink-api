@@ -319,6 +319,11 @@ background-color: rgb(0, 0, 0);
 		margin-top:20px;
 }
 	
+	.vundle-txt
+	{
+		text-align:center;
+	}
+	
 	.vundle-txt .vhead
 	{
 		font-size:35px;
@@ -332,11 +337,11 @@ background-color: rgb(0, 0, 0);
 	{
 		color:#51A122;
 	}
-	.vundle-txt p-1
+	.vundle-txt .p-1
 	{
 		font-size:20px;
 	}
-	.vundle-txt p-2
+	.vundle-txt .p-2
 	{
 		font-size:20px;
 		color:red;
