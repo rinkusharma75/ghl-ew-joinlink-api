@@ -555,8 +555,8 @@ Re: Welcome to The M-Factor</p>
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
 		     <h2>REGULAR PRICE: $89.00 </h3>
-			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
-			    <h2>(You cancel anytime no questions asked.) </h2>
+			    <h3>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
+			    <h4>(You cancel anytime no questions asked.) </h4>
 		    <div class="text-center">
 			   
 
