@@ -583,7 +583,7 @@ Re: Welcome to The M-Factor<br> </p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4 content-sec">
-		    <h3 class="mt-4 mb-4 text-center">Try THYROZINE and GLUCOZINE At 72% Off</h3>
+		    <h3 class="mt-0 mb-4 text-center">Try THYROZINE and GLUCOZINE At 72% Off</h3>
 	<div class="text-center">
 <img src="/img/THYROZINE-and-GLUCOZINE.png" alt="ignite" class="img-fluid mt-2  mb-4 igg-image">
 	</div>
