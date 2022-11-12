@@ -584,7 +584,7 @@ Re: Welcome to The M-Factor</p>
 			  
 		    
 	<div class="text-center">
-<img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-0 mb-4 igg-image">
+<img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-4 mb-4 igg-image">
 	</div>
 	
 <p>This daytime and nighttime stack is designed to accelerate your metabolism by optimizing the UCP1 protein causing an increase in brown fat and a thermogenic or heat-producing fat-burning response. </p>
