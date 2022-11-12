@@ -589,7 +589,7 @@ Re: Welcome to The M-Factor</p>
 
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66381">
                     <div>
-                    <span class="elButtonMain">Yes, please add this to my order</span><br>
+                    <span class="elButtonMain">YES, Add the IGNITE/IGNITE Pm Bundle to My Order</span><br>
                     <span class="elButtonSub">Clicking this will add $49 to your order</span>
                 </div>
                 </a>
