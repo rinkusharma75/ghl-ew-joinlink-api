@@ -220,7 +220,7 @@ background-color: rgb(96, 96, 96);
 .btn-div-btm
 {
     background-color: rgb(255, 255, 255);
-    padding: 25px;
+    padding: 50px;
     box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
     border-radius: 5px;
 }
@@ -527,7 +527,7 @@ Re: Welcome to The M-Factor </p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4 content-sec">
-		    <h3 class="mt-4 mb-4 text-center">The M-Factor Is That Something</h3>
+		    <h3 class="mt-0 mb-4 text-center">The M-Factor Is That Something</h3>
 <p>Now, because most people DO want to lose weight, it is helpful to get a little jump start in the process. And that’s why I wanted to make you one last offer. An offer so good you won’t want to refuse.</p>
 <p><b>And that offer is a FREE trial of our best-selling fat burner IGNITE.</b> </p>	
 	<div class="text-center">
