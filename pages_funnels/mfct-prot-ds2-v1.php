@@ -798,24 +798,24 @@ Re: Welcome to The M-Factor</p>
 
 <script>
   $('#tmp_button-66320').click(function(){
-localStorage.setItem('protds2' , "53.95" );
+localStorage.setItem('protds2' , "49" );
 });
   </script>
 
 <script>
   $('#tmp_button-66321').click(function(){
-localStorage.setItem('protds2' , "53.95" );
+localStorage.setItem('protds2' , "49" );
 });
   </script>
 
 <script>
   $('#tmp_button-66322').click(function(){
-localStorage.setItem('protds2' , "53.95" );
+localStorage.setItem('protds2' , "49" );
 });
   </script>
 <script>
   $('#tmp_button-66323').click(function(){
-localStorage.setItem('protds2' , "53.95" );
+localStorage.setItem('protds2' , "49" );
 });
   </script>
 
