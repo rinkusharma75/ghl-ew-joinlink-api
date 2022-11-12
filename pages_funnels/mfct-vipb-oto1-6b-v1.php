@@ -339,11 +339,12 @@ background-color: rgb(0, 0, 0);
 	}
 	.vundle-txt .p-1
 	{
-		font-size:20px;
+		font-size:22px;
+		margin-bottom:0;
 	}
 	.vundle-txt .p-2
 	{
-		font-size:20px;
+		font-size:18px;
 		color:red;
 	}
 @media only screen and (min-width: 320px) and (max-width: 940px) {
