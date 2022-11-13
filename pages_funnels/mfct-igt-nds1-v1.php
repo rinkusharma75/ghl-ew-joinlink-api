@@ -335,7 +335,19 @@ background-color: rgb(96, 96, 96);
     font-size: 15px;
     font-weight: 600;
 }
-	
+
+.btn-div-btm.mt-4 h2 {
+    font-size: 28px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4 h3 {
+    font-size: 23px;
+    text-align: center;
+    margin-top: 12px;
+}
+
+
 .deskt
 {
     display: none;
