@@ -186,10 +186,14 @@ background-color: rgb(96, 96, 96);
 }
 
 .btn-div-btm.mt-4.content-sec h2 {
-    font-size: 45px;
+    font-size: 35px;
     text-align: center;
 }
 
+.btn-div-btm.mt-4.content-sec h4 {
+    font-size: 40px;
+    text-align: center;
+}
 
 .no-thanks-link:hover{
     color: rgb(204, 54, 54);
