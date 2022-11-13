@@ -184,6 +184,13 @@ background-color: rgb(96, 96, 96);
     font-size: 16px;
     display: inline-block;
 }
+
+.btn-div-btm.mt-4.content-sec h2 {
+    font-size: 45px;
+    text-align: center;
+}
+
+
 .no-thanks-link:hover{
     color: rgb(204, 54, 54);
     text-decoration: underline;
@@ -580,7 +587,7 @@ Re: Welcome to The M-Factor</p>
 		    <h3 class="mt-0 mb-4 text-center" >IGNITE and IGNITE PM</h3>
 		    
 		     <h2>REGULAR PRICE: $178 </h3>
-			    <h2>TODAY’s SPECIAL: $49  (72% SAVINGS) </h3>
+			    <h4>TODAY’s SPECIAL: $49  (72% SAVINGS) </h4>
 			  
 		    
 	<div class="text-center">
