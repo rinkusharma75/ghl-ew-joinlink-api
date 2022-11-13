@@ -325,6 +325,16 @@ background-color: rgb(96, 96, 96);
 {
     display: none;
 }
+
+.btn-div-btm.mt-4.content-sec h2 {
+    font-size: 26px;
+}
+
+.btn-div-btm.mt-4.content-sec h4 {
+    font-size: 23px;
+    margin-top: 9px;
+}
+
 .mobss
 {
     display: block;
