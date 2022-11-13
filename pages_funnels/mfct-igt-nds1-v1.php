@@ -109,12 +109,12 @@ a:hover {
     display: none;
 }
 
-.btn-div-btm.mt-4.content-sec h2 {
+.col-md-12 p-0 h2 {
     font-size: 35px;
     text-align: center;
 }
 
-.btn-div-btm.mt-4.content-sec h4 {
+.col-md-12 p-0 h4 {
     font-size: 40px;
     text-align: center;
 }
