@@ -109,6 +109,23 @@ a:hover {
     display: none;
 }
 
+.btn-div-btm.mt-4.content-sec h2 {
+    font-size: 35px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4.content-sec h4 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.highlgt-txt
+	{
+		color: rgb(0 161 34);
+        text-decoration: underline;
+	}
+
+
 .video-sec .text-rightt {
 	padding: 0 0 0 580px;
 }
@@ -193,10 +210,6 @@ background-color: rgb(96, 96, 96);
     color: rgb(204, 54, 54);
     text-decoration: underline;
 }
-	.highlgt-txt
-	{
-		color: rgb(204, 0, 0);
-	}
 	
 .red-text
 {
@@ -551,8 +564,8 @@ Re: Welcome to The M-Factor </p>
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
 		     <h2>REGULAR PRICE: $89.00 </h3>
-			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
-			    <h2>(You cancel anytime no questions asked.) </h2>
+			    <h3>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
+			    <h4>(You cancel anytime no questions asked.) </h4>
 		    
 		    <div class="text-center">
 <img src="/img/ignite-trial-image-nds1.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image">
