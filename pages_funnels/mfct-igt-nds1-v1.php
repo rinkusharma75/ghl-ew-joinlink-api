@@ -114,12 +114,12 @@ a:hover {
     text-align: center;
 }
 
-.btn-div-btm.mt-4 h4 {
+.btn-div-btm.mt-4 h3 {
     font-size: 40px;
     text-align: center;
 }
 
-.btn-div-btm.mt-4 h3 {
+.btn-div-btm.mt-4 h4 {
     text-align: center;
 }
 
