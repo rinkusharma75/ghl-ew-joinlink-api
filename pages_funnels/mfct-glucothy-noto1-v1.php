@@ -64,6 +64,23 @@ a:hover {
     padding: 5px 20px;
     border-radius: 5px;
 }
+
+.btn-div-btm.mt-4.content-sec h2 {
+    font-size: 35px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4.content-sec h4 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.highlgt-txt
+	{
+		color: rgb(0 161 34);
+        text-decoration: underline;
+	}
+
 .stp p{
     font-size: 16px;
     font-weight: 700;
@@ -301,6 +318,15 @@ background-color: rgb(96, 96, 96);
     font-size: 16px!important;
     text-align: center!important;
 }	
+
+.btn-div-btm.mt-4.content-sec h2 {
+    font-size: 26px;
+}
+
+.btn-div-btm.mt-4.content-sec h4 {
+    font-size: 23px;
+    margin-top: 9px;
+}
 	
 .title-area h1 {
     font-size: 20px;
@@ -576,6 +602,8 @@ Re: Welcome to The M-Factor<br> </p>
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4 content-sec">
 		    <h3 class="mt-0 mb-4 text-center">Try THYROZINE and GLUCOZINE At 72% Off</h3>
+            <h2>REGULAR PRICE: $178 </h3>
+			    <h4>TODAY’s SPECIAL: <span class="highlgt-txt">$49 ONLY (72% SAVINGS)</span></h4>
 	<div class="text-center">
 <img src="/img/THYROZINE-and-GLUCOZINE.png" alt="ignite" class="img-fluid mt-2  mb-4 igg-image">
 	</div>
