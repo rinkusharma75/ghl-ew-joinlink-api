@@ -327,6 +327,7 @@ background-color: rgb(96, 96, 96);
     font-size: 23px;
     margin-top: 9px;
 }
+
 	
 .title-area h1 {
     font-size: 20px;
