@@ -123,6 +123,13 @@ background-color: rgb(96, 96, 96);
     font-size: 38px;
     font-weight: 700;
 }
+
+.highlgt-txt
+	{
+		color: rgb(0 161 34);
+        text-decoration: underline;
+	}
+
 .title-info p
 {
     font-size: 23px;
@@ -591,7 +598,7 @@ Re: Welcome to The M-Factor</p>
 		    <h3 class="mt-0 mb-4 text-center" >IGNITE and IGNITE PM</h3>
 		    
 		     <h2>REGULAR PRICE: $178 </h3>
-			    <h4>TODAY’s SPECIAL: $49  (72% SAVINGS) </h4>
+			    <h4>TODAY’s SPECIAL: <span class="highlgt-txt">$49 (72% SAVINGS)</span></h4>
 			  
 		    
 	<div class="text-center">
