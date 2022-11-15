@@ -849,7 +849,7 @@ $qty2=array(2);
 $shipping2=array(0);
 $subscription2=array(0);
 $monthly2=array(59.99);
-$ProdImg2 ='https://funnels.liferenu.com/images/3-gluco.png';
+$ProdImg2 ='https://funnels.liferenu.com/img/glu-img-2-bottle-v7.png';
 
 // $productnames6=array('GLUCOZINE 6 Bottles');
 // $sku6=array('GLUCOZINE');
@@ -1593,7 +1593,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v7';
                                 <img src="/img/free-ship-11.png"  class="img-fluid">
                             </div>
                             <div class="text-center tbl-btn">
-                            <a href="javascript:;" onclick="addItemredirect('jsondata3', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                            <a href="javascript:;" onclick="addItemredirect('jsondata2', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
                             </div>
                         </div>
                     </div>
