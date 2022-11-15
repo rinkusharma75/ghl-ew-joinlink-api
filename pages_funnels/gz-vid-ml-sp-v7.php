@@ -833,16 +833,11 @@ display: inline-block;
 	}
 	</style>
 
-
-
-
-	<?php
-	/*Clear Cart*/
-	unset($_SESSION['cart']);
-	unset($_SESSION['cartcount']);
-
-
-$productnames2=array('GLUCOZINE 2 Bottles ');
+<?php
+/*Clear Cart*/
+unset($_SESSION['cart']);
+unset($_SESSION['cartcount']);
+$productnames2=array('GLUCOZINE 2 Bottles');
 $sku2=array('GLUCOZINE');
 $price2=array(29.99);
 $qty2=array(2);
