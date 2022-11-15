@@ -1566,69 +1566,12 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     Your Body, Mind, Energy, And<br>
                     Supercharge Your Metabolism!</h2>
             </div>
-            <div class="row pt-5">
-                <div class="col-md-4 pt-3">
-                    <div class="sampler-package">
-                        <h4>Sampler Package</h4>
-                        <p>1 Bottle - <b>1 Month Supply</b></p>
-                    </div>
-                    <div class="text-center">
-                        <img src="/images/glu-v6-01.png" class="img-fluid">
-                    </div>
-                    <div class="package">
-                        <div class="product-content-space px-4 pt-5">
-                            <div class="product-spc">
-                                <div class="left pt-4">
-                                    <img src="/img/save-tag-10.jpeg"  class="img-fluid">
-                                </div>
-                                <div class="right pt-4">
-                                    <div class="text-rgt">Regular Price: $89</div>
-                                    <h4 class="sale-price-clss">Sale Price: <b class="premium">$49</b></h4>
-                                </div>
-                            </div>
-                            <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$49 Each</button>
-                            <div class="text-center pt-3">
-                                <img src="/img/free-ship-11.png"  class="img-fluid">
-                            </div>
-                            <div class="text-center tbl-btn">
-		          <a href="javascript:;" onclick="addItemredirect('jsondata1', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-                                </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 pt-3" id="tbl-offr">
-                    <div class="sampler-package">
-                        <h4>Best Seller</h4>
-                        <p>6 Bottles - <b>6 Month Supply</b></p>
-                    </div>
-                    <div class="text-center">
-                        <img src="/images/glu-v6-02.png"  class="img-fluid">
-                    </div>
-                    <div class="packages">
-                        <div class="product-content-spaces px-4 pt-5">
-                           <div class="product-spc">
-                                <div class="left pt-4">
-                                    <img src="/img/save-tag-11.jpg"  class="img-fluid">
-                                </div>
-                                <div class="right pt-4">
-                                    <div class="text-white tt-rgt">Regular Price: $534</div>
-                                    <h4 class="text-white sale-price-cls-1">Sale Price: <b class="text-white">$174</b></h4>
-                                </div>
-                            </div>
-                            <button type="button" class="btn-outline-white w-100 btn-space each-cls">$29 Each</button>
-                            <div class="text-center pt-3">
-                                <img src="/img/free-ship-13.jpeg"  class="img-fluid">
-                            </div>
-                           <div class="text-center tbl-btn btn-wte">
-                           <a href="javascript:;"  onclick="addItemredirect('jsondata6', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-                               </div> 
-                        </div>
-                    </div>
-                </div>
+            <div class="row pt-5 justify-content-center">
+               
                 <div class="col-md-4 pt-3">
                     <div class="sampler-package">
                         <h4>Most Popular</h4>
-                        <p>3 Bottle - <b>3 Month Supply</b></p>
+                        <p>2 Bottle - <b>3 Month Supply</b></p>
                     </div>
                     <div class="text-center">
                         <img src="/images/glu-v6-03.png"  class="img-fluid">
@@ -1640,11 +1583,11 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                     <img src="/img/save-tag-12.jpeg" class="img-fluid">
                                 </div>
                                 <div class="right pt-4">
-                                    <div class="text-rgt">Regular Price: $267</div>
-                                    <h4 class="sale-price-clss">Sale Price: <b class="premium">$117</b></h4>
+                                    <div class="text-rgt">Regular Price: $178</div>
+                                    <h4 class="sale-price-clss">Sale Price: <b class="premium">$59.99</b></h4>
                                 </div>
                             </div>
-                            <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$39 Each</button>
+                            <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$29.99 Each</button>
                             <div class="text-center pt-3">
                                 <img src="/img/free-ship-11.png"  class="img-fluid">
                             </div>
