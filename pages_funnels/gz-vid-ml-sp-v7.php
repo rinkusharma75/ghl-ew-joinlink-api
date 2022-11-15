@@ -842,33 +842,34 @@ display: inline-block;
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('GLUCOZINE 3 Bottles ');
-$sku3=array('GLUCOZINE');
-$price3=array(39.00);
-$qty3=array(3);
-$shipping3=array(0);
-$subscription3=array(0);
-$monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-gluco.png';
+$productnames2=array('GLUCOZINE 2 Bottles ');
+$sku2=array('GLUCOZINE');
+$price2=array(29.99);
+$qty2=array(2);
+$shipping2=array(0);
+$subscription2=array(0);
+$monthly2=array(59.99);
+$ProdImg2 ='https://funnels.liferenu.com/images/3-gluco.png';
 
-	$productnames6=array('GLUCOZINE 6 Bottles');
-$sku6=array('GLUCOZINE');
-$price6=array(29.00);
-$qty6=array(6);
-$shipping6=array(0);
-$subscription6=array(0);
-$monthly6=array(174);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
+// $productnames6=array('GLUCOZINE 6 Bottles');
+// $sku6=array('GLUCOZINE');
+// $price6=array(29.00);
+// $qty6=array(6);
+// $shipping6=array(0);
+// $subscription6=array(0);
+// $monthly6=array(174);
+// $ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
 
-$productnames1=array('GLUCOZINE 1 Bottles');
-$sku1=array('GLUCOZINE');
-$price1=array(49.00);
-$qty1=array(1);
-$shipping1=array(0);
-$subscription1=array(0);
-$monthly1=array(49);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
+// $productnames1=array('GLUCOZINE 1 Bottles');
+// $sku1=array('GLUCOZINE');
+// $price1=array(49.00);
+// $qty1=array(1);
+// $shipping1=array(0);
+// $subscription1=array(0);
+// $monthly1=array(49);
+// $ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
+
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v7';
 
 
 
