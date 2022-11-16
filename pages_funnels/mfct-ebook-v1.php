@@ -1008,7 +1008,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <p class="text-center text-white lead">The Best Part Is That You Don't Have To Give Up Your Favorite Foods, Sacrifice Your Social Life Or Do Even One<br>More Minute Of Cardio...</p>
 <p class="text-center text-white lead">As Long As You Follow The 5 Simple Rules That I Call The M-Factor You'll Soon Have The Body Of Your Dreams.</p>	
 </div>
-<div class="row" id="scroll-order">
+<div class="row" >
 <div class="col-md-8">
 <div class="mt-3">
 	<div class="desktop"> 
@@ -1051,7 +1051,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 <p class="lead text-white">As a result...you don't have to rely on will-power, constantly battle your cravings, or spend hours in the gym doing cardio. With the M-Factor you'll never struggle again.</p>	
 </div>
 </div>
-<div class="col-md-4">
+<div class="col-md-4" id="scroll-order">
 <div class="text-center bg-white px-3 py-3 mt-3">
 <h4 class="few-txtt">Only A Few Days Left</h4>
 <img src="https://funnels.liferenu.com/img/m-fact-line.webp" alt="Line" title="Line"  class="line-w-cls" />
