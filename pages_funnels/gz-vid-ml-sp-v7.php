@@ -1564,7 +1564,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v7';
             </div>
             <div class="row pt-5 justify-content-center">
                
-                <div class="col-md-4 pt-3">
+                <div class="col-md-4 pt-3" id="tbl-offr">
                     <div class="sampler-package">
                         <h4>Most Popular</h4>
                         <p>2 Bottle - <b>3 Month Supply</b></p>
