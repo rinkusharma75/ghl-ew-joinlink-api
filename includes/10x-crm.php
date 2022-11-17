@@ -927,6 +927,91 @@ function klaviyoListAdd($email, $listId){
 }
 
 ############################
+###	 FB CONVERSION API   ###
+############################
+
+function fbConversion($pixelId, $accessToken) {
+
+    $fbcContact = $_SESSION['ContactId'];
+    $fbcOrder = $_SESSION['OrderId'];
+
+    if($fbcContact !== '' && $fbcOrder !== '') {
+
+        //Get order data
+        $orderData = orderGet($fbcOrder, $fbcContact);
+        $orderData = json_decode($orderData, true);
+
+        //Get contact data
+        $contactData = getProfile($fbcContact);
+        $contactData = json_decode($contactData, true);
+
+        //Remove all spaces in this data
+        $fbcEmail = trimRemoveSpaces($contactData['value']['Email']);
+        $fbcCity = trimRemoveSpaces($contactData['value']['BillingCity']);
+        $fbcState = trimRemoveSpaces($contactData['value']['BillingState']);
+        $fbcZip = trimRemoveSpaces($contactData['value']['BillingZip']);
+        //First 5 digits of zip code only
+        $fbcZip = substr($fbcZip, 0, 5);
+
+        $fbcData = array(
+            'data' => array(
+                array(
+                    'event_name' => 'Purchase',
+                    'event_time' => strtotime($orderData['Order'][$fbcOrder]['DateCreated']),
+                    'event_source_url' => $_SERVER['SERVER_NAME'],
+                    'action_source' => 'website',
+                    'user_data' => array(
+                        'fbp' => $_COOKIE['_fbp'], //Created and stored by FB tracking pixel
+                        'fbc' => $_COOKIE['_fbc'], //Created and stored by FB tracking pixel
+                        'client_ip_address' => getUserIP(),
+                        'external_id' => array(
+                            $fbcContact
+                        ),
+                        'em' => array(
+                            hash('sha256', strtolower($fbcEmail))
+                        ),
+                        'fn' => array(
+                            hash('sha256', strtolower($contactData['value']['FirstName']))
+                        ),
+                        'ln' => array(
+                            hash('sha256', strtolower($contactData['value']['LastName']))
+                        ),
+                        'ct' => array(
+                            hash('sha256', strtolower($fbcCity))
+                        ),
+                        'st' => array(
+                            hash('sha256', strtolower($fbcState))
+                        ),
+                        'zp' => array(
+                            hash('sha256', strtolower($fbcZip))
+                        )
+                    ),
+                    'custom_data' => array(
+                        'currency' => 'USD',
+                        'value' => number_format($_SESSION['Total'] + $_SESSION['Tax'] + $_SESSION['Shipping'], 2),
+                        'order_id' => $fbcOrder
+                    ),
+                ),
+            ),
+            'access_token' => $accessToken
+        );
+
+        $fbcData = json_encode($fbcData);
+        $ch = curl_init('https://graph.facebook.com/v12.0/' . $pixelId . '/events');
+        curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'POST');
+        curl_setopt($ch, CURLOPT_POSTFIELDS, $fbcData);
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+        curl_setopt($ch, CURLOPT_HTTPHEADER, array(
+                'Content-Type: application/json',
+                'Content-Length: ' . strlen($fbcData))
+        );
+        $response = curl_exec($ch);
+        curl_close($ch);
+        return $response;
+    }
+}
+
+############################
 ###	 Global function for all POST curl
 function sendCurl($url, $fields){
 
