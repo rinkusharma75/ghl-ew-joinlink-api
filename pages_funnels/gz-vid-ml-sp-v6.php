@@ -87,6 +87,18 @@ a.btn-premium {
     margin-top: 20px;
 }
 
+	.btl-1 img
+	{
+		width:320px;
+	}
+	.btl-2 img
+	{
+		width:305px;
+	}
+	.btl-3 img
+	{
+		width:290px;
+	}
 	
 @media screen and (max-width: 768px) {
     .heading {
@@ -1572,7 +1584,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                         <h4>Sampler Package</h4>
                         <p>1 Bottle - <b>1 Month Supply</b></p>
                     </div>
-                    <div class="text-center">
+                    <div class="text-center btl-1">
                         <img src="/images/glu-v6-01.png" class="img-fluid">
                     </div>
                     <div class="package">
@@ -1601,7 +1613,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                         <h4>Best Seller</h4>
                         <p>6 Bottles - <b>6 Month Supply</b></p>
                     </div>
-                    <div class="text-center">
+                    <div class="text-center btl-2">
                         <img src="/images/glu-v6-02.png"  class="img-fluid">
                     </div>
                     <div class="packages">
@@ -1630,7 +1642,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                         <h4>Most Popular</h4>
                         <p>3 Bottle - <b>3 Month Supply</b></p>
                     </div>
-                    <div class="text-center">
+                    <div class="text-center btl-3">
                         <img src="/images/glu-v6-03.png"  class="img-fluid">
                     </div>
                     <div class="package">
