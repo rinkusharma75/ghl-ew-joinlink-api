@@ -104,8 +104,8 @@ a.btn-premium {
 background: linear-gradient(to right, #69a544 0%, #528331 100%);
     color: #fff;
     display: flex;
-    height: 65px;
-    width: 100px;
+    height: 60px;
+    width: 95px;
     justify-content: center;
     align-items: center;
     border-radius: 30px 0px;
@@ -114,7 +114,7 @@ background: linear-gradient(to right, #69a544 0%, #528331 100%);
 	.sve-box p
 	{
 		margin: 0;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 600;
     line-height: 1.2;
     text-align: right;
@@ -1643,7 +1643,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                         <div class="product-content-spaces px-4 pt-5">
                            <div class="product-spc">
                                 <div class="left pt-4">
-                                    <img src="/img/save-tag-11.jpg"  class="img-fluid">
+                                <!--    <img src="/img/save-tag-11.jpg"  class="img-fluid"> -->
+											  <div class="sve-box">
+						<p>Save <br> $360 </p>
+					</div>
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-white tt-rgt">Regular Price: $534</div>
@@ -1672,7 +1675,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                         <div class="product-content-spacess px-4 pt-5">
                          <div class="product-spc">
                                 <div class="left pt-4">
-                                    <img src="/img/save-tag-12.jpeg" class="img-fluid">
+					<div class="sve-box">
+						<p>Save <br> $150 </p>
+					</div>
+                                 <!--   <img src="/img/save-tag-12.jpeg" class="img-fluid"> -->
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $267</div>
