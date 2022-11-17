@@ -1692,7 +1692,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                             </div>
                             <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$39 Each</button>
                             <div class="text-center pt-3 ship-money-img">
-                                < <img src="/img/free-ship-money-icon.svg"  class="img-fluid">
+                                 <img src="/img/free-ship-money-icon.svg"  class="img-fluid">
                             </div>
                             <div class="text-center tbl-btn">
                             <a href="javascript:;" onclick="addItemredirect('jsondata3', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
