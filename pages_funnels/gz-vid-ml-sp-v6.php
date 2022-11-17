@@ -675,7 +675,7 @@ display: inline-block;
     }
 
 .dash-bdr {
-    border: 1px dashed #A9A9A9;
+    border-top: 2px dashed #A9A9A9;
 	width:100%;
 }
 	.ques-txt
