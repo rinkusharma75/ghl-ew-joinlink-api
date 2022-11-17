@@ -275,7 +275,7 @@ span.undervideo {
     display: none;
 }
 .firstbottle .bottle1-img img {
-    width: 195px;
+    width: 90%;
 }
 .bottle3-img img {
     width: 100%;
