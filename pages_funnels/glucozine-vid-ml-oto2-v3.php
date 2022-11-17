@@ -505,12 +505,8 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 <section class="table-section" id="tbl" style="display:none;">
     <div class="container">
         <div class="row">
-
             <div class="mobs">
-
-
                 <div class="col-sm-4">
-
                     <div class="table-boxs">
                         <div class="most-poplar">
                             <h3>MOST POPULAR</h3>
@@ -537,7 +533,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <button id="button-61375-139" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/680/gz-vid-ml-oc-v7">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/590/gz-vid-ml-oc-v3">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -566,7 +562,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                             <button id="button-96581-171" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/680/gz-vid-ml-oc-v7">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/590/gz-vid-ml-oc-v3">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -601,7 +597,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
 
                         </div>
                         <div class="need-this">
-                            <a href="https://funnels.liferenu.com/news/680/gz-vid-ml-oc-v7">No I don't Need this!</a>
+                            <a href="https://funnels.liferenu.com/news/590/gz-vid-ml-oc-v3">No I don't Need this!</a>
                         </div>
                     </div>
                 </div>
@@ -634,7 +630,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                                 <button id="button-61375-1391" type="button" onclick="buyStandard(<?=$QtyBest?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/680/gz-vid-ml-oc-v7">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/590/gz-vid-ml-oc-v3">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
@@ -663,7 +659,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                                 <button id="button-96581-1721" type="button" onclick="buyStandard(<?=$QtyGood?>)"> YES ADD THIS! </button>
                             </div>
                             <div class="need-this">
-                                <a href="https://funnels.liferenu.com/news/680/gz-vid-ml-oc-v7">No I don't Need this!</a>
+                                <a href="https://funnels.liferenu.com/news/590/gz-vid-ml-oc-v3">No I don't Need this!</a>
                             </div>
                         </div>
                     </div>
