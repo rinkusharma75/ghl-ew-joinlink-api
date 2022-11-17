@@ -1585,7 +1585,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                         <p>1 Bottle - <b>1 Month Supply</b></p>
                     </div>
                     <div class="text-center btl-1">
-                        <img src="/images/glu-v6-01.png" class="img-fluid">
+                        <img src="/img/gluco-pro-1-bottle.svg" class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-space px-4 pt-5">
@@ -1614,7 +1614,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                         <p>6 Bottles - <b>6 Month Supply</b></p>
                     </div>
                     <div class="text-center btl-2">
-                        <img src="/images/glu-v6-02.png"  class="img-fluid">
+                        <img src="/img/gluco-pro-6-bottle.svg"  class="img-fluid">
                     </div>
                     <div class="packages">
                         <div class="product-content-spaces px-4 pt-5">
@@ -1643,7 +1643,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                         <p>3 Bottle - <b>3 Month Supply</b></p>
                     </div>
                     <div class="text-center btl-3">
-                        <img src="/images/glu-v6-03.png"  class="img-fluid">
+                        <img src="/img/gluco-pro-3-bottle.svg"  class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-spacess px-4 pt-5">
