@@ -470,7 +470,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                              <p>6 Bottle</p>
                          </div>
                          <div class="bottle-img">
-                             <img src="/images/gl6.png">
+                             <img src="/img/gl6.png">
                          </div>
                          <div class="price">
                              <h3>$29.99/Each</h3>
@@ -496,7 +496,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                               <p>3 Bottle</p>
                          </div>
                          <div class="bottle3-img">
-                             <img src="/images/gl3.png">
+                             <img src="/img/gl3.png">
                          </div>
                          <div class="price">
                              <h3>$34.99/Each</h3>
@@ -530,7 +530,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                              <p>1 Bottle</p>
                          </div>
                          <div class="bottle1-img">
-                             <img src="/images/gl1.png">
+                             <img src="/img/gl1.png">
                          </div>
                          <div class="price oneprices">
                              <h3>$49.99</h3>
@@ -558,7 +558,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                              <p>6 Bottle</p>
                          </div>
                          <div class="bottle-img">
-                             <img src="/images/gl6.png">
+                             <img src="/img/gl6.png">
                          </div>
                          <div class="price">
                              <h3>$29.99/Each</h3>
@@ -584,7 +584,7 @@ s.onreadystatechange=function(){if(s.readyState==4){if((s.status==200||s.status=
                               <p>3 Bottle</p>
                          </div>
                          <div class="bottle3-img">
-                             <img src="/images/gl3.png">
+                             <img src="/img/gl3.png">
                          </div>
                          <div class="price">
                              <h3>$34.99/Each</h3>
