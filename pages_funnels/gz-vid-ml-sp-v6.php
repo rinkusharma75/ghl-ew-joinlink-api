@@ -1591,7 +1591,10 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                         <div class="product-content-space px-4 pt-5">
                             <div class="product-spc">
                                 <div class="left pt-4">
-                                    <img src="/img/save-tag-10.jpeg"  class="img-fluid">
+                                   <!-- <img src="/img/save-tag-10.jpeg"  class="img-fluid">-->
+					<div class="sve-box">
+						<p>save <br> $40 </p>
+					</div>
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $89</div>
