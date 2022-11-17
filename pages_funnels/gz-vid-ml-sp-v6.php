@@ -99,6 +99,26 @@ a.btn-premium {
 	{
 		width:290px;
 	}
+	.sve-box
+	{
+background: linear-gradient(to right, #69a544 0%, #528331 100%);
+    color: #fff;
+    display: flex;
+    height: 65px;
+    width: 100px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px 0px;
+    border: 3px solid #fff;
+	}
+	.sve-box p
+	{
+		margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: right;
+	}
 	
 @media screen and (max-width: 768px) {
     .heading {
