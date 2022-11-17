@@ -1613,7 +1613,7 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
                                 <div class="left pt-4">
                                    <!-- <img src="/img/save-tag-10.jpeg"  class="img-fluid">-->
 					<div class="sve-box">
-						<p>save <br> $40 </p>
+						<p>Save <br> $40 </p>
 					</div>
                                 </div>
                                 <div class="right pt-4">
