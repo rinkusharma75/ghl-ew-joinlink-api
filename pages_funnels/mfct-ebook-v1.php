@@ -1085,7 +1085,7 @@ For Anyone Looking To <b class="font-style">Lose Weight, Feel Great, And Look Yo
 		
 	<div class="text-center py-3">
 <p>100% Secure 256-Bit Encrypted Checkout</p>
-<img src="https://funnels.liferenu.com/img/icons-visa-form.webp" alt="Visa" title="Visa" class="visa-form-cls" >
+<img src="/img/cc-icons.svg" alt="Visa" title="Visa" class="visa-form-cls" >
 <p class="pt-3">Backed by Our 100% <b>Money Back Guarantee.</b></p>
 <img src="https://funnels.liferenu.com/img/icons-safe-form.jpg" alt="Safe" title="Safe" class="img-fluid">
 </div>
