@@ -833,42 +833,38 @@ display: inline-block;
 	}
 	</style>
 
+<?php
+/*Clear Cart*/
+unset($_SESSION['cart']);
+unset($_SESSION['cartcount']);
+$productnames2=array('GLUCOZINE 2 Bottles');
+$sku2=array('GLUCOZINE');
+$price2=array(29.99);
+$qty2=array(2);
+$shipping2=array(0);
+$subscription2=array(0);
+$monthly2=array(59.99);
+$ProdImg2 ='https://funnels.liferenu.com/img/glu-img-2-bottle-v7.png';
 
+// $productnames6=array('GLUCOZINE 6 Bottles');
+// $sku6=array('GLUCOZINE');
+// $price6=array(29.00);
+// $qty6=array(6);
+// $shipping6=array(0);
+// $subscription6=array(0);
+// $monthly6=array(174);
+// $ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
 
+// $productnames1=array('GLUCOZINE 1 Bottles');
+// $sku1=array('GLUCOZINE');
+// $price1=array(49.00);
+// $qty1=array(1);
+// $shipping1=array(0);
+// $subscription1=array(0);
+// $monthly1=array(49);
+// $ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
 
-	<?php
-	/*Clear Cart*/
-	unset($_SESSION['cart']);
-	unset($_SESSION['cartcount']);
-
-
-	$productnames3=array('GLUCOZINE 3 Bottles ');
-$sku3=array('GLUCOZINE');
-$price3=array(39.00);
-$qty3=array(3);
-$shipping3=array(0);
-$subscription3=array(0);
-$monthly3=array(117);
-$ProdImg3 ='https://funnels.liferenu.com/images/3-gluco.png';
-
-	$productnames6=array('GLUCOZINE 6 Bottles');
-$sku6=array('GLUCOZINE');
-$price6=array(29.00);
-$qty6=array(6);
-$shipping6=array(0);
-$subscription6=array(0);
-$monthly6=array(174);
-$ProdImg6 = 'https://funnels.liferenu.com/images/6-gluco.png';
-
-$productnames1=array('GLUCOZINE 1 Bottles');
-$sku1=array('GLUCOZINE');
-$price1=array(49.00);
-$qty1=array(1);
-$shipping1=array(0);
-$subscription1=array(0);
-$monthly1=array(49);
-$ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v7';
 
 
 
@@ -1566,72 +1562,15 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                     Your Body, Mind, Energy, And<br>
                     Supercharge Your Metabolism!</h2>
             </div>
-            <div class="row pt-5">
-                <div class="col-md-4 pt-3">
-                    <div class="sampler-package">
-                        <h4>Sampler Package</h4>
-                        <p>1 Bottle - <b>1 Month Supply</b></p>
-                    </div>
-                    <div class="text-center">
-                        <img src="/images/glu-v6-01.png" class="img-fluid">
-                    </div>
-                    <div class="package">
-                        <div class="product-content-space px-4 pt-5">
-                            <div class="product-spc">
-                                <div class="left pt-4">
-                                    <img src="/img/save-tag-10.jpeg"  class="img-fluid">
-                                </div>
-                                <div class="right pt-4">
-                                    <div class="text-rgt">Regular Price: $89</div>
-                                    <h4 class="sale-price-clss">Sale Price: <b class="premium">$49</b></h4>
-                                </div>
-                            </div>
-                            <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$49 Each</button>
-                            <div class="text-center pt-3">
-                                <img src="/img/free-ship-11.png"  class="img-fluid">
-                            </div>
-                            <div class="text-center tbl-btn">
-		          <a href="javascript:;" onclick="addItemredirect('jsondata1', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-                                </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="row pt-5 justify-content-center">
+               
                 <div class="col-md-4 pt-3" id="tbl-offr">
                     <div class="sampler-package">
-                        <h4>Best Seller</h4>
-                        <p>6 Bottles - <b>6 Month Supply</b></p>
-                    </div>
-                    <div class="text-center">
-                        <img src="/images/glu-v6-02.png"  class="img-fluid">
-                    </div>
-                    <div class="packages">
-                        <div class="product-content-spaces px-4 pt-5">
-                           <div class="product-spc">
-                                <div class="left pt-4">
-                                    <img src="/img/save-tag-11.jpg"  class="img-fluid">
-                                </div>
-                                <div class="right pt-4">
-                                    <div class="text-white tt-rgt">Regular Price: $534</div>
-                                    <h4 class="text-white sale-price-cls-1">Sale Price: <b class="text-white">$174</b></h4>
-                                </div>
-                            </div>
-                            <button type="button" class="btn-outline-white w-100 btn-space each-cls">$29 Each</button>
-                            <div class="text-center pt-3">
-                                <img src="/img/free-ship-13.jpeg"  class="img-fluid">
-                            </div>
-                           <div class="text-center tbl-btn btn-wte">
-                           <a href="javascript:;"  onclick="addItemredirect('jsondata6', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
-                               </div> 
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 pt-3">
-                    <div class="sampler-package">
                         <h4>Most Popular</h4>
-                        <p>3 Bottle - <b>3 Month Supply</b></p>
+                        <p>2 Bottle - <b>3 Month Supply</b></p>
                     </div>
                     <div class="text-center">
-                        <img src="/images/glu-v6-03.png"  class="img-fluid">
+                        <img src="/img/glu-img-2-bottle-v7.png"  class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-spacess px-4 pt-5">
@@ -1640,16 +1579,16 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                     <img src="/img/save-tag-12.jpeg" class="img-fluid">
                                 </div>
                                 <div class="right pt-4">
-                                    <div class="text-rgt">Regular Price: $267</div>
-                                    <h4 class="sale-price-clss">Sale Price: <b class="premium">$117</b></h4>
+                                    <div class="text-rgt">Regular Price: $178</div>
+                                    <h4 class="sale-price-clss">Sale Price: <b class="premium">$59.99</b></h4>
                                 </div>
                             </div>
-                            <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$39 Each</button>
+                            <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$29.99 Each</button>
                             <div class="text-center pt-3">
                                 <img src="/img/free-ship-11.png"  class="img-fluid">
                             </div>
                             <div class="text-center tbl-btn">
-                            <a href="javascript:;" onclick="addItemredirect('jsondata3', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
+                            <a href="javascript:;" onclick="addItemredirect('jsondata2', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
                             </div>
                         </div>
                     </div>

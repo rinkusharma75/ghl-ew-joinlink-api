@@ -87,6 +87,43 @@ a.btn-premium {
     margin-top: 20px;
 }
 
+	.btl-1 img
+	{
+		width:320px;
+	}
+	.btl-2 img
+	{
+		width:305px;
+	}
+	.btl-3 img
+	{
+		width:290px;
+	}
+	.sve-box
+	{
+background: linear-gradient(to right, #69a544 0%, #528331 100%);
+    color: #fff;
+    display: flex;
+    height: 60px;
+    width: 95px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px 0px;
+    border: 3px solid #fff;
+	}
+	.sve-box p
+	{
+		margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: right;
+	}
+	.ship-money-img img
+	
+	{
+		width: 270px;
+	}
 	
 @media screen and (max-width: 768px) {
     .heading {
@@ -638,7 +675,7 @@ display: inline-block;
     }
 
 .dash-bdr {
-    border: 1px dashed #A9A9A9;
+    border-top: 2px dashed #A9A9A9;
 	width:100%;
 }
 	.ques-txt
@@ -842,7 +879,7 @@ display: inline-block;
 	unset($_SESSION['cartcount']);
 
 
-	$productnames3=array('GLUCOZINE 3 Bottles ');
+$productnames3=array('GLUCOZINE 3 Bottles');
 $sku3=array('GLUCOZINE');
 $price3=array(39.00);
 $qty3=array(3);
@@ -851,7 +888,7 @@ $subscription3=array(0);
 $monthly3=array(117);
 $ProdImg3 ='https://funnels.liferenu.com/images/3-gluco.png';
 
-	$productnames6=array('GLUCOZINE 6 Bottles');
+$productnames6=array('GLUCOZINE 6 Bottles');
 $sku6=array('GLUCOZINE');
 $price6=array(29.00);
 $qty6=array(6);
@@ -868,7 +905,7 @@ $shipping1=array(0);
 $subscription1=array(0);
 $monthly1=array(49);
 $ProdImg6 = 'https://funnels.liferenu.com/images/1-gluco.png';
-$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
+$_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v6';
 
 
 
@@ -1572,14 +1609,17 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <h4>Sampler Package</h4>
                         <p>1 Bottle - <b>1 Month Supply</b></p>
                     </div>
-                    <div class="text-center">
-                        <img src="/images/glu-v6-01.png" class="img-fluid">
+                    <div class="text-center btl-1">
+                        <img src="/img/gluco-pro-1-bottle.svg" class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-space px-4 pt-5">
                             <div class="product-spc">
                                 <div class="left pt-4">
-                                    <img src="/img/save-tag-10.jpeg"  class="img-fluid">
+                                   <!-- <img src="/img/save-tag-10.jpeg"  class="img-fluid">-->
+					<div class="sve-box">
+						<p>Save <br> $40 </p>
+					</div>
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $89</div>
@@ -1587,8 +1627,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                 </div>
                             </div>
                             <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$49 Each</button>
-                            <div class="text-center pt-3">
-                                <img src="/img/free-ship-11.png"  class="img-fluid">
+                            <div class="text-center pt-3 ship-money-img">
+                                <img src="/img/free-ship-money-icon.svg"  class="img-fluid">
                             </div>
                             <div class="text-center tbl-btn">
 		          <a href="javascript:;" onclick="addItemredirect('jsondata1', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
@@ -1601,14 +1641,17 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <h4>Best Seller</h4>
                         <p>6 Bottles - <b>6 Month Supply</b></p>
                     </div>
-                    <div class="text-center">
-                        <img src="/images/glu-v6-02.png"  class="img-fluid">
+                    <div class="text-center btl-2">
+                        <img src="/img/gluco-pro-6-bottle.svg"  class="img-fluid">
                     </div>
                     <div class="packages">
                         <div class="product-content-spaces px-4 pt-5">
                            <div class="product-spc">
                                 <div class="left pt-4">
-                                    <img src="/img/save-tag-11.jpg"  class="img-fluid">
+                                <!--    <img src="/img/save-tag-11.jpg"  class="img-fluid"> -->
+											  <div class="sve-box">
+						<p>Save <br> $360 </p>
+					</div>
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-white tt-rgt">Regular Price: $534</div>
@@ -1616,8 +1659,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                 </div>
                             </div>
                             <button type="button" class="btn-outline-white w-100 btn-space each-cls">$29 Each</button>
-                            <div class="text-center pt-3">
-                                <img src="/img/free-ship-13.jpeg"  class="img-fluid">
+                            <div class="text-center pt-3 ship-money-img">
+                                  <img src="/img/free-ship-money-icon-white.svg"  class="img-fluid">
                             </div>
                            <div class="text-center tbl-btn btn-wte">
                            <a href="javascript:;"  onclick="addItemredirect('jsondata6', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>
@@ -1630,14 +1673,17 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                         <h4>Most Popular</h4>
                         <p>3 Bottle - <b>3 Month Supply</b></p>
                     </div>
-                    <div class="text-center">
-                        <img src="/images/glu-v6-03.png"  class="img-fluid">
+                    <div class="text-center btl-3">
+                        <img src="/img/gluco-pro-3-bottle.svg"  class="img-fluid">
                     </div>
                     <div class="package">
                         <div class="product-content-spacess px-4 pt-5">
                          <div class="product-spc">
                                 <div class="left pt-4">
-                                    <img src="/img/save-tag-12.jpeg" class="img-fluid">
+					<div class="sve-box">
+						<p>Save <br> $150 </p>
+					</div>
+                                 <!--   <img src="/img/save-tag-12.jpeg" class="img-fluid"> -->
                                 </div>
                                 <div class="right pt-4">
                                     <div class="text-rgt">Regular Price: $267</div>
@@ -1645,8 +1691,8 @@ $_SESSION['secureUrl'] = 'https://secure.liferenu.com/gz-vid-ml-co-v1';
                                 </div>
                             </div>
                             <button type="button" class="btn-outline-premium w-100 mt-4 each-cls">$39 Each</button>
-                            <div class="text-center pt-3">
-                                <img src="/img/free-ship-11.png"  class="img-fluid">
+                            <div class="text-center pt-3 ship-money-img">
+                                 <img src="/img/free-ship-money-icon.svg"  class="img-fluid">
                             </div>
                             <div class="text-center tbl-btn">
                             <a href="javascript:;" onclick="addItemredirect('jsondata3', '<?= urlencode($utmvar)?>'); openModal('vsl_optin_ns.php')""><span><i class="fa fa-shopping-cart" aria-hidden="true"></i></span> Add to cart ></a>

@@ -123,6 +123,13 @@ background-color: rgb(96, 96, 96);
     font-size: 38px;
     font-weight: 700;
 }
+
+.highlgt-txt
+	{
+		color: rgb(0 161 34);
+        text-decoration: underline;
+	}
+
 .title-info p
 {
     font-size: 23px;
@@ -184,6 +191,17 @@ background-color: rgb(96, 96, 96);
     font-size: 16px;
     display: inline-block;
 }
+
+.btn-div-btm.mt-4.content-sec h2 {
+    font-size: 35px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4.content-sec h4 {
+    font-size: 40px;
+    text-align: center;
+}
+
 .no-thanks-link:hover{
     color: rgb(204, 54, 54);
     text-decoration: underline;
@@ -215,7 +233,7 @@ background-color: rgb(96, 96, 96);
 .btn-div-btm
 {
     background-color: rgb(255, 255, 255);
-    padding: 25px;
+    padding: 50px;
     box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
     border-radius: 5px;
 }
@@ -307,6 +325,16 @@ background-color: rgb(96, 96, 96);
 {
     display: none;
 }
+
+.btn-div-btm.mt-4.content-sec h2 {
+    font-size: 26px;
+}
+
+.btn-div-btm.mt-4.content-sec h4 {
+    font-size: 23px;
+    margin-top: 9px;
+}
+
 .mobss
 {
     display: block;
@@ -318,7 +346,7 @@ background-color: rgb(96, 96, 96);
 }
 .btn-cls .elButtonMain
 {
-    font-size: 15px;
+    font-size: 12px;
 }
 .btn-cls .elButtonSub
 {
@@ -486,17 +514,8 @@ Re: Welcome to The M-Factor</p>
 					</div>
 	</div>
 	
-<h3 class="mt-4 mb-4 text-center">IGNITE and IGNITE PM</h3>
-	<div class="text-center">
-<img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-0 mb-4 igg-image">
-	</div>
-	
-<p>This daytime and nighttime stack is designed to accelerate your metabolism by optimizing the UCP1 protein causing an increase in brown fat and a thermogenic or heat-producing fat-burning response. </p>
-<p>The nighttime formula helps you sleep longer and deeper and helps to regulate Growth Hormone and Cortisol. Two critical hormones for weight loss.</p>
-<p>Right now, as an M-Factor book owner, you’re eligible for a special buy one get one free deal on IGNITE and IGNITE PM. </p>
-<p>Just click the button below and grab both of these fat-burning formulas for the price of just one.</p>
 <div class="btn-div mt-5">
-    <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66380"> 
+  <!--  <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66380"> 
         <div>
         <span class="elButtonMain">Yes, please add this to my order</span><br>
         <span class="elButtonSub">Clicking this will add $49 to your order</span>
@@ -504,8 +523,10 @@ Re: Welcome to The M-Factor</p>
     </a>
 	 <div class="text-center mt-2">
         <a href="https://funnels.liferenu.com/news/681/mfct-igt-nds1-v1" class="no-thanks-link">No thanks, I'm not interested in making my M-Factor journey easier</a>
-    </div>
-<div class="text-center pt-5">
+    </div>-->
+	
+	
+<div class="text-center">
 <h3>72% Off The Retail Price</h3>
 </div>
 <div class="pt-4">
@@ -582,10 +603,26 @@ Re: Welcome to The M-Factor</p>
 <div class="container">
     <div class="row">
         <div class="col-md-12 p-0">
-            <div class="btn-div-btm mt-4">
+		
+            <div class="btn-div-btm mt-4 content-sec">
+		    <h3 class="mt-0 mb-4 text-center" >IGNITE and IGNITE PM</h3>
+		    
+		     <h2>REGULAR PRICE: $178 </h3>
+			    <h4>TODAY’s SPECIAL: <span class="highlgt-txt">$49 ONLY (72% SAVINGS)</span></h4>
+			  
+		    
+	<div class="text-center">
+<img src="/img/mf-ig-ig-pm.png" alt="ignite" class="img-fluid mt-4 mb-4 igg-image">
+	</div>
+	
+<p>This daytime and nighttime stack is designed to accelerate your metabolism by optimizing the UCP1 protein causing an increase in brown fat and a thermogenic or heat-producing fat-burning response. </p>
+<p>The nighttime formula helps you sleep longer and deeper and helps to regulate Growth Hormone and Cortisol. Two critical hormones for weight loss.</p>
+<p>Right now, as an M-Factor book owner, you’re eligible for a special buy one get one free deal on IGNITE and IGNITE PM. </p>
+<p>Just click the button below and grab both of these fat-burning formulas for the price of just one.</p>
+
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66381">
                     <div>
-                    <span class="elButtonMain">Yes, please add this to my order</span><br>
+                    <span class="elButtonMain">YES, Add the IGNITE/IGNITE Pm Bundle to My Order</span><br>
                     <span class="elButtonSub">Clicking this will add $49 to your order</span>
                 </div>
                 </a>

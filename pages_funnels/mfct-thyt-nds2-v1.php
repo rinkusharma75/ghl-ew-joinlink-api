@@ -112,7 +112,11 @@ a:focus
 .video-sec .text-rightt {
 	padding: 0 0 0 580px;
 }
-
+.highlgt-txt
+	{
+		color: rgb(0 161 34);
+        text-decoration: underline;
+	}
 .hero-sec
 {
 background-color: rgb(96, 96, 96);
@@ -196,9 +200,7 @@ background-color: rgb(96, 96, 96);
 .red-text
 {
     background-color: rgb(204, 0, 0);
-    padding: 13px;
-   
-    
+    padding: 13px;    
 }
 .red-text p{
     font-size: 28px;
@@ -220,7 +222,7 @@ background-color: rgb(96, 96, 96);
 .btn-div-btm
 {
     background-color: rgb(255, 255, 255);
-    padding: 25px;
+    padding: 50px;
     box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
     border-radius: 5px;
 }
@@ -298,6 +300,20 @@ background-color: rgb(96, 96, 96);
     font-size: 18px;
 }
 
+.btn-div-btm.mt-4 h2 {
+    font-size: 50px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4 h3 {
+    font-size: 42px;
+    padding: 20px 80px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4 h4 {
+    text-align: center;
+}
 	
 	
 @media screen and (max-width: 768px) {
@@ -311,11 +327,33 @@ background-color: rgb(96, 96, 96);
 {
     display: none;
 }
+
+
+.btn-div-btm.mt-4 h2 {
+    font-size: 43px;
+}
+
+.btn-div-btm.mt-4 h3 {
+    font-size: 26px;
+    text-align: center;
+    padding: 0;
+    margin-top: 21px;
+    margin-bottom: 21px;
+}
+
 .mobss
 {
     display: block;
 }
-
+	
+	.btn-div-btm
+	{
+		padding:25px;
+	}
+.btn-cls .elButtonMain {
+    font-size: 15px;
+   
+}
 	
 .title-area h1 {
     font-size: 20px;
@@ -454,6 +492,9 @@ Re: Welcome to The M-Factor</p>
 <p>So today, I want to offer you the ability to test drive THYROZINE, our best-selling thyroid supplement, absolutely free.</p>
 <p>Optimizing your thyroid function is one of the best ways to jump-start your weight loss.</p>
 <p>And nothing does it better than THYROZINE.</p>
+	 <h2>REGULAR PRICE: $89.00 </h3>
+			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only <span class="highlgt-txt">$49/mo plus $4.95 S&H </span> </h3>
+			    <h2>(You cancel anytime no questions asked.) </h2>
 	
 	<div class="text-center">
 <img src="/img/Single-Bottle-thyt-nds2.png" alt="ignite" class="img-fluid mt-4  igg-image">
@@ -542,6 +583,14 @@ Re: Welcome to The M-Factor</p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
+		     <h2>REGULAR PRICE: $89.00 </h3>
+			    <h3>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
+			    <h4>(You cancel anytime no questions asked.) </h4>
+		    <div class="text-center">
+			   
+
+<img src="/img/Single-Bottle-thyt-nds2.png" alt="ignite" class="img-fluid mt-3 mb-4  igg-image">
+	</div>
                 <a  class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)" id="tmp_button-66321">
                     <div>
                    <span class="elButtonMain">Yes, I Want in on the THYROZINE Free Trial</span><br>

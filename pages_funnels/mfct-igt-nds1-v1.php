@@ -109,6 +109,27 @@ a:hover {
     display: none;
 }
 
+.btn-div-btm.mt-4 h2 {
+    font-size: 35px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4 h3 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4 h4 {
+    text-align: center;
+}
+
+.highlgt-txt
+	{
+		color: rgb(0 161 34);
+        text-decoration: underline;
+	}
+
+
 .video-sec .text-rightt {
 	padding: 0 0 0 580px;
 }
@@ -193,6 +214,7 @@ background-color: rgb(96, 96, 96);
     color: rgb(204, 54, 54);
     text-decoration: underline;
 }
+	
 .red-text
 {
     background-color: rgb(204, 0, 0);
@@ -220,7 +242,7 @@ background-color: rgb(96, 96, 96);
 .btn-div-btm
 {
     background-color: rgb(255, 255, 255);
-    padding: 25px;
+    padding: 50px;
     box-shadow: 0 1px 5px rgb(0 0 0 / 10%);
     border-radius: 5px;
 }
@@ -304,8 +326,28 @@ background-color: rgb(96, 96, 96);
     font-weight: 700!important;
     font-size: 16px!important;
     text-align: center!important;
-}	
-	
+}
+	.btn-div-btm
+	{
+		padding:25px;
+	}
+	.btn-cls .elButtonMain {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.btn-div-btm.mt-4 h2 {
+    font-size: 28px;
+    text-align: center;
+}
+
+.btn-div-btm.mt-4 h3 {
+    font-size: 23px;
+    text-align: center;
+    margin-top: 12px;
+}
+
+
 .deskt
 {
     display: none;
@@ -445,6 +487,10 @@ Re: Welcome to The M-Factor </p>
 <h3 class="mt-4 mb-4 text-center">The M-Factor Is That Something</h3>
 <p>Now, because most people DO want to lose weight, it is helpful to get a little jump start in the process. And that’s why I wanted to make you one last offer. An offer so good you won’t want to refuse.</p>
 <p><b>And that offer is a FREE trial of our best-selling fat burner IGNITE.</b> </p>	
+	
+	 <h2>REGULAR PRICE: $89.00 </h3>
+			    <h2>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
+			    <h2>(You cancel anytime no questions asked.) </h2>
 	<div class="text-center">
 <img src="/img/ignite-trial-image-nds1.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image" />
 	</div>
@@ -533,6 +579,13 @@ Re: Welcome to The M-Factor </p>
     <div class="row">
         <div class="col-md-12 p-0">
             <div class="btn-div-btm mt-4">
+		     <h2>REGULAR PRICE: $89.00 </h3>
+			    <h3>Today’s Special: <span class="highlgt-txt"> 1st Bottle 100% Free </span> Then Only $49/mo plus $4.95 S&H </h3>
+			    <h4>(You cancel anytime no questions asked.) </h4>
+		    
+		    <div class="text-center">
+<img src="/img/ignite-trial-image-nds1.webp" alt="ignite" class="img-fluid mt-4 mb-4 igg-image">
+	</div>
                 <a id="tmp_button-66321" class="btn-cls text-center" href="javascript:;" onclick="buySubscribe(<?=$QtyReg?>)">
                     <div>
                     <span class="elButtonMain">Yes, I Want in on the IGNITE Free Trial</span><br>

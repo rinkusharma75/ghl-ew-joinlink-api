@@ -282,7 +282,7 @@ span.undervideo {
     display: none;
 }
 .firstbottle .bottle1-img img {
-    width: 196px;
+    width: 90%;
 }
 .bottle3-img {
     text-align: center;
@@ -571,7 +571,7 @@ width:100%;
                             <p>6 Bottle</p>
                         </div>
                         <div class="bottle-img">
-                            <img src="/images/6-Bottles-thyrozine.png">
+                            <img src="/img/6-Bottles-thyrozine.png">
                         </div>
                         <div class="price">
                             <h3>$29.99/Each</h3>
@@ -600,7 +600,7 @@ width:100%;
                             <p>3 Bottle</p>
                         </div>
                         <div class="bottle3-img">
-                            <img src="/images/3-Bottles-thyrozine.png">
+                            <img src="/img/3-Bottles-thyrozine.png">
                         </div>
                         <div class="price">
                             <h3>$34.99/Each</h3>
@@ -637,7 +637,7 @@ width:100%;
                             <p>1 Bottle</p>
                         </div>
                         <div class="bottle1-img">
-                            <img src="/images/1-Bottles-thyrozine.png">
+                            <img src="/img/1-Bottles-thyrozine.png">
                         </div>
                         <div class="price oneprices">
                             <h3>$49.99</h3>
@@ -668,7 +668,7 @@ width:100%;
                                 <p>6 Bottle</p>
                             </div>
                             <div class="bottle-img">
-                                <img src="/images/6-Bottles-thyrozine.png">
+                                <img src="/img/6-Bottles-thyrozine.png">
                             </div>
                             <div class="price">
                                 <h3>$29.99/Each</h3>
@@ -697,7 +697,7 @@ width:100%;
                                 <p>3 Bottle</p>
                             </div>
                             <div class="bottle3-img">
-                                <img src="/images/3-Bottles-thyrozine.png">
+                                <img src="/img/3-Bottles-thyrozine.png">
                             </div>
                             <div class="price">
                                 <h3>$34.99/Each</h3>
