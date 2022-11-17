@@ -619,7 +619,7 @@ vsl(l+'loader.min.js',function(){if(!vli){var vlc=v[c][vl];vli=new vlc();}vli.lo
                                 <p>6 Bottle</p>
                             </div>
                             <div class="bottle-img">
-                                <img src="/images/6-Bottles-thyrozine.png">
+                                <img src="/img/6-Bottles-thyrozine.png">
                             </div>
                             <div class="price">
                                 <h3>$29.99/Each</h3>
